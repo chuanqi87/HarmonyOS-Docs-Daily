@@ -32,3 +32,9 @@
  
  
 - [DevEco Studio环境配置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0010)
+ 
+ 
+- [DevEco Studio无法登录成功](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0011)
+ 
+ 
+- [DevEco Studio快捷键配置与使用常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0012)

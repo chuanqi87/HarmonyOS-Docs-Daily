@@ -10,3 +10,6 @@
  
  
 - [如何开展MDM应用测试](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/mdm-faq-0001)
+ 
+ 
+- [MDM应用安装升级与双空间问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/mdm-faq-0002)

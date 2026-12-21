@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-21",
   "documents": {
     "24-hour-battery-usage-event": {
       "title": "24h功耗器件分解统计事件",
@@ -1344,7 +1344,7 @@
     "ability-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq",
-      "hash": "81d76eedf5c782c1d5786d108d5cf43b9e73b58d850a0c8ef35c795db8b3d3df"
+      "hash": "3f670e43ed510d3ff624765f5ee6b379134968dc923b5da947ea7fad4aaaa490"
     },
     "ability-kit-faq-0001": {
       "title": "Context功能使用常见问题",
@@ -1426,15 +1426,115 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0016",
       "hash": "66d73fa1aeb8bde31f99366cf3a133f37f04349873bc7c52efee5d0f379ca331"
     },
+    "ability-kit-faq-0017": {
+      "title": "自定义文件类型关联与打开方式问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0017",
+      "hash": "7d93c2fa5e2dfb9abfa67a92f3f9536f9ccbce59efb1aec58132a02d66736f87"
+    },
+    "ability-kit-faq-0018": {
+      "title": "HarmonyOS深色模式关闭常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0018",
+      "hash": "6af28603679bc83ffdd332c36901ec35c9744f03d5112d6ba8526e67ad546724"
+    },
+    "ability-kit-faq-0019": {
+      "title": "鸿蒙媒体库受限权限申请全场景常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0019",
+      "hash": "41389437794969e6f25d8fefe9d873f62054dde658d0f5ba4dc6fd35b4e2d26a"
+    },
+    "ability-kit-faq-0020": {
+      "title": "应用图标名称包名来源覆盖与显示常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0020",
+      "hash": "1932421c718f8b5450df2b3d94266855eb2f212027dd3e5e26ed121d70ace880"
+    },
+    "ability-kit-faq-0021": {
+      "title": "应用签名与标识信息获取及排查常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0021",
+      "hash": "d89dfc839d5422aa5aca1285964f7b75d78643b08772b56bb77062820e7ba332"
+    },
+    "ability-kit-faq-0022": {
+      "title": "HAR/HSP环境变量监听订阅常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0022",
+      "hash": "b0fe377188d8af72dbd3fba24a7d8c08fa0bb13103ba890ce44c3d8b9f0553fb"
+    },
+    "ability-kit-faq-0023": {
+      "title": "如何判断应用是release包还是debug包",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0023",
+      "hash": "18384a953c2aa818eaacb868376ce779fbbbf96d4bf221e353d3eb06a06fd82d"
+    },
+    "ability-kit-faq-0024": {
+      "title": "包信息、已安装应用与MDM权限常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0024",
+      "hash": "5472c3ef72fb413976520d1405ee47dbaff3f8abe78cd70e7aa720ee55029f00"
+    },
+    "ability-kit-faq-0025": {
+      "title": "生产和调试签名的appIdentifier/fingerprint是否相同",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0025",
+      "hash": "24613f57fcaf88b4bcab1fd5769eff8cc491512bc5bc8ae53c8b43a18b87628d"
+    },
     "ability-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting",
-      "hash": "c6fe0cb90ed06eb97727e2fb54d213c392f060c6dea31b3b2e287e4486a08c00"
+      "hash": "f65a64be757a2c4dd93c3f3a31b725717d190f627e83926fb877b7f6187f0c2a"
     },
     "ability-kit-troubleshooting-0001": {
       "title": "UIAbility生命周期与启动问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0001",
       "hash": "927d43d559eccdab9fbbc23d4ce78e7c70bcaa213c430c6a80a40588906705f8"
+    },
+    "ability-kit-troubleshooting-0002": {
+      "title": "应用图标名称显示异常问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0002",
+      "hash": "41db32bfd5f4efb7d51de6d68eb107b289d1c077f12551e7437749dca3c929e8"
+    },
+    "ability-kit-troubleshooting-0003": {
+      "title": "应用退到后台再打开，页面会回到首页",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0003",
+      "hash": "b618ce5ab30d3808cb7fdf3047b0babe74cbd1267dc0e95d16c8ba073dc71ab7"
+    },
+    "ability-kit-troubleshooting-0004": {
+      "title": "应用内点击拉起第三方应用失败",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0004",
+      "hash": "84e85c6b46c27f94a1ebae2f540c04e3792c4a9a024eb07820b031ea03d259d3"
+    },
+    "ability-kit-troubleshooting-0005": {
+      "title": "应用内字体未跟随系统设置变化",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0005",
+      "hash": "448376c6c235af49643fd26b9a2c5de79bd80d72f02228443b3b77d589e91bf6"
+    },
+    "ability-kit-troubleshooting-0006": {
+      "title": "应用链接跳转与拉起异常问题定位",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0006",
+      "hash": "c2a27a69765936bd48c2a51da1f3a6f1c64910ea1da9ceb9f5179f5d4b9c77a7"
+    },
+    "ability-kit-troubleshooting-0007": {
+      "title": "第三方软件打开文件失败",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0007",
+      "hash": "7f25e9c6324c2ba52ab1819790016cf3c606db2afbcac3f2b43df96e69d01e4a"
+    },
+    "ability-kit-troubleshooting-0008": {
+      "title": "应用在设备上显示的图标和应用名称与应用市场不一致",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0008",
+      "hash": "33dc5a7dc9c781a25935699bde4cf10d1c6f8c15873e849659fcfb2cd99eb691"
+    },
+    "ability-kit-troubleshooting-0009": {
+      "title": "应用启动闪屏",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0009",
+      "hash": "9482ab237b4b46b697fe73e6e314e7c90dd505fe84dd4b8c0084ddc66b923843"
+    },
+    "ability-kit-troubleshooting-0010": {
+      "title": "在设置中修改字体大小和显示缩放大小后，应用页面布局异常",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0010",
+      "hash": "d0b68b0e894148f94487238320cfe3829ebb90c7d2a0adb912fbda002ac18edb"
+    },
+    "ability-kit-troubleshooting-0011": {
+      "title": "启动页未铺满屏幕，存在黑边问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0011",
+      "hash": "2ebab2ec6ece4c3f4e9b7621d89fc7024a4d1cc2b29f54bfa0d8e6b4a3595d77"
+    },
+    "ability-kit-troubleshooting-0012": {
+      "title": "打开方式选项中没有已下载的应用",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0012",
+      "hash": "d39c637c9b71140bc32176ba38fbff974a2c3b5154169b84f0138568871e34d5"
     },
     "ability-module": {
       "title": "模块",
@@ -1524,12 +1624,17 @@
     "access-control-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/access-control-faq",
-      "hash": "0609793ee1049f0a79c8323b7bce4793faee0c5adc535cc8acba72bef9d91a56"
+      "hash": "0c730d583674dd6e6de879e82286113df470a5a8289cdb480c8449360198a8a3"
     },
     "access-control-faq-0001": {
       "title": "应用权限授权类型与状态查询常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/access-control-faq-0001",
       "hash": "a6acbbf893ce75b2d893c1f5e4b03efc3c617cb4beb7bd6a317dcab9b23ed3b2"
+    },
+    "access-control-faq-0002": {
+      "title": "应用权限申请授权与设置检查常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/access-control-faq-0002",
+      "hash": "29d0ff32e4fdf9a9a19de71bd33d9aec9d9812b2938705489e4b730ea767410c"
     },
     "access-token-overview": {
       "title": "访问控制概述",
@@ -2194,12 +2299,42 @@
     "account-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-faq",
-      "hash": "98253cf00aeaaad40318fc3dae3c624ba9140f37d9151f57b47d3032e58093bf"
+      "hash": "9dd542e7686f4d39024116936fe08941aa8977a76007b7536ba9872089098bb8"
     },
     "account-kit-faq-0001": {
       "title": "华为账号登录与授权常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-faq-0001",
       "hash": "3fa22b0583054b42bc8f9db751efd732fe7e5b1eee3de3ff2a38e24bf6a5aef4"
+    },
+    "account-kit-faq-0002": {
+      "title": "华为账号一键登录集成与账号切换问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-faq-0002",
+      "hash": "2b2eaaa62f3d95188f967cbaf9a47800fff1fcae021456d85c39b5f1499d027b"
+    },
+    "account-kit-faq-0003": {
+      "title": "如何取消华为账号对其他应用/服务的授权",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-faq-0003",
+      "hash": "28a2af0f2bc3100d4b96080fee06b8c26a1e6636129a4471141b060d6b82f30a"
+    },
+    "account-kit-faq-0004": {
+      "title": "仅支持三方用户账号登录的应用如何对接华为一键登录",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-faq-0004",
+      "hash": "61dae4a44e175ce34ff003ed2ca2d9cf4e1a6a152d50cb9bf8338c09ce786d0d"
+    },
+    "account-kit-faq-0005": {
+      "title": "华为账号云服务数据同步存储及内测常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-faq-0005",
+      "hash": "70cebf9412681976b214b288e0db2c3f3f6670d6acd5ac1d7e498004aa3f8bf6"
+    },
+    "account-kit-faq-0006": {
+      "title": "华为账号及一键登录全场景问题排查FAQ",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-faq-0006",
+      "hash": "07ec8647e049a1b806f18085d4c892809536d70d4d64f58e51ae44fdf81310ee"
+    },
+    "account-kit-faq-0007": {
+      "title": "华为账号未成年人模式与设备发现问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-faq-0007",
+      "hash": "7239a36f8ea0070af367a4d377910b647d53c922139f1cd23b3fa9564a43a963"
     },
     "account-kit-guide": {
       "title": "Account Kit（华为账号服务）",
@@ -2209,12 +2344,17 @@
     "account-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-troubleshooting",
-      "hash": "98b8265036b0d2974a3fe75f84a592aedb9e08b6ce20fb2a5782bd27d42f4a4d"
+      "hash": "a858b54b6bd8957c57d8449fd1dc88b82ae216244864841d81ade8e75d1a8100"
     },
     "account-kit-troubleshooting-0001": {
       "title": "华为账号一键登录问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-troubleshooting-0001",
       "hash": "c6c15a4d2c0a91ffd0348f112bc6b149df2a1410903afb2b6b0faf396d27e201"
+    },
+    "account-kit-troubleshooting-0002": {
+      "title": "未成年人模式状态同步与获取异常排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/account-kit-troubleshooting-0002",
+      "hash": "fa0a757637c6fe4a02232fd5a28c25d665db779de49b5007be27146229c0829f"
     },
     "account-management": {
       "title": "账号管理",
@@ -2420,6 +2560,16 @@
       "title": "广告",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ads-kit-atomicservice",
       "hash": "a354d921ebb8e0ed13825ca861ba4438ea3238cc651cc4f62e5b0a5da18f6d05"
+    },
+    "ads-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ads-kit-faq",
+      "hash": "2a49a5138b9a8774ba47e23efb35812e55940d2b6b3beddcedf11ca132a903a0"
+    },
+    "ads-kit-faq-0001": {
+      "title": "华为开屏广告接入与闪屏问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ads-kit-faq-0001",
+      "hash": "63d79706a690371118059b85cf4c67a98197f8e32f040db9d70a275292d96b02"
     },
     "ads-kit-glossary": {
       "title": "Ads Kit术语",
@@ -7236,6 +7386,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/agent-extension-configuration",
       "hash": "cb0061a622ef99e8d59f69ca1e4c6c35c690ad7818638a33bd2b6125ac9ef915"
     },
+    "agent-framework-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/agent-framework-kit-faq",
+      "hash": "9d590d6ae062e02d4958b0e20a6f25c0708af25c3b6e61348eaf4512f77f1ca8"
+    },
+    "agent-framework-kit-faq-0001": {
+      "title": "智能体如何获取华为账号手机号",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/agent-framework-kit-faq-0001",
+      "hash": "a0c06fef3854cc6e19e75973137fa391c9c46871e3a909b366ba68433b9f1e1e"
+    },
     "agent-function-0000002437785802": {
       "title": "Agent功能",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-celia/agent-function-0000002437785802",
@@ -8534,7 +8694,7 @@
     "app-debugging-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq",
-      "hash": "6f202e1a2044fe0719ed77458d450cd01a53e62e95ca248ebe8baf8f080527f7"
+      "hash": "bad0294a007ebd2e55452694d70ed8aa55ac4e088542cdaee37da666867e8aeb"
     },
     "app-debugging-faq-0001": {
       "title": "Native应用运行ABI配置报错问题排查",
@@ -8606,15 +8766,35 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0014",
       "hash": "806126ad8d63426985c9a55ae38ed2e2cebf4c2a33341c7d4ff0015458d49e9f"
     },
+    "app-debugging-faq-0015": {
+      "title": "云真机调试黑屏及告警问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0015",
+      "hash": "393cc626a6d2cb837430ba468e2cdf2993bedde83ed97dc774e2cfe7e9cbe533"
+    },
+    "app-debugging-faq-0016": {
+      "title": "Hypium中，如何判断当前屏幕为横屏或竖屏",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0016",
+      "hash": "bca74ca3aba9067f875628e84cf6693d916e10267908bdfb4464791463b0c2f1"
+    },
+    "app-debugging-faq-0017": {
+      "title": "如何搭建远程真机平台",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0017",
+      "hash": "d86957c460027a1f470ba51813c6c0757ad702767fa9159db3b259ff3e81b392"
+    },
     "app-debugging-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-troubleshooting",
-      "hash": "3851c387ae60b5db99afe1651fa6f7c7c5c426b4ba31424f8d3e7621c67a1f65"
+      "hash": "85ed207e2f3edb855187b2a4c7877ec0a1c6b590f4902db21a570c334ea51a36"
     },
     "app-debugging-troubleshooting-0001": {
       "title": "真机安装HAP包失败故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-troubleshooting-0001",
       "hash": "dbd29deb3221ce6232ed04ab11e746545cf720a4bddbec823a7f7987a78eb46c"
+    },
+    "app-debugging-troubleshooting-0003": {
+      "title": "OpenHarmony应用调试与运行报错故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-troubleshooting-0003",
+      "hash": "581aa02372fe1c33ea9d3b25319c3e4570f8bc35cd30e0416f47a38b55bb1806"
     },
     "app-design-0000002353509845": {
       "title": "应用设计",
@@ -8959,7 +9139,7 @@
     "appgallery-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq",
-      "hash": "fdb333b242e42cbfbdc96dd869b9cd0ed465462245ad82cec00a8406a04b0f13"
+      "hash": "77ae8d0a48c50038ca2df3f2a2df9be7477ca9a261e73d76cb471a238c2f49e6"
     },
     "appgallery-kit-faq-0001": {
       "title": "AppGallery邀请测试创建与使用常见问题",
@@ -9026,10 +9206,100 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0013",
       "hash": "6eab283ddd4e108027f230c7a1e3f15e1bc3e18e4317b9780649749556c320d7"
     },
+    "appgallery-kit-faq-0014": {
+      "title": "In-house应用发布与安装问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0014",
+      "hash": "3e2705646e0b7b687dffa2cd3c736b1b6ca0462fdb2b27e0c6fa9179e2135176"
+    },
+    "appgallery-kit-faq-0015": {
+      "title": "应用误删恢复与包名重建问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0015",
+      "hash": "dd08943378902b4128c80dbf0b66d296807845bb6ffc32d3ebb85c2d2a2d557d"
+    },
+    "appgallery-kit-faq-0016": {
+      "title": "应用搜索安装与版本兼容常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0016",
+      "hash": "bf87a12209ff757f06710d7b0d6f54fa4e0f57c97f68e064997a90c05d34861c"
+    },
+    "appgallery-kit-faq-0017": {
+      "title": "隐私声明和用户协议，若用户没同意该如何处理",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0017",
+      "hash": "d352e47e5b30f731c612b27fbe4ba87344bd3f05f8b439c665de216e63d5f9c9"
+    },
+    "appgallery-kit-faq-0018": {
+      "title": "动态图标及名称配置切换常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0018",
+      "hash": "8164676cb866dadc744310171376bcd13a416d5b43aa820b587a505500a01208"
+    },
+    "appgallery-kit-faq-0019": {
+      "title": "应用发布签名证书与配置文件常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0019",
+      "hash": "2cd34a9bed52afe4edf98f58239ea8257c68d21c22abfacfd91d5debc152a9b6"
+    },
+    "appgallery-kit-faq-0020": {
+      "title": "鸿蒙上架证书公钥指纹appId常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0020",
+      "hash": "9fca2f09d375529d2464c2476822f687951756f56fde3745da7af9f1ce405496"
+    },
+    "appgallery-kit-faq-0022": {
+      "title": "开发者账号证书申请共用与生命周期常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0022",
+      "hash": "067ed2e704e7f6b1a18f5326b52bde2e5bae419b690f2d6f21f14de25ec65b29"
+    },
+    "appgallery-kit-faq-0023": {
+      "title": "应用上架审核驳回常见问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0023",
+      "hash": "ccba052d399011cd0ffa00ceed89282fb4194c319ba4ad757f0367a2952a233e"
+    },
+    "appgallery-kit-faq-0024": {
+      "title": "应用测试及上架发布全流程常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0024",
+      "hash": "61ac37dbf16670faf5b6bca1b332304862a80d127434bc01607182f5bbf9e19d"
+    },
+    "appgallery-kit-faq-0025": {
+      "title": "已发布应用是否会被要求强制升级",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0025",
+      "hash": "6d09707c91ec6d81acbb8b809ded0f1a73df13fdd1edf991f782f76b9de681c5"
+    },
+    "appgallery-kit-faq-0026": {
+      "title": "集成三方SDK是否必须在隐私政策中标注",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0026",
+      "hash": "4cccf3aa3f0378f19cc965f6eb57bbe63e8196356a94033027367be5a36507c7"
+    },
+    "appgallery-kit-faq-0027": {
+      "title": "隐私协议弹窗与托管常见问题FAQ",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0027",
+      "hash": "7886a8ae06dcaf386248f1fb8cfffd8127e4aa1cd7a54a01c747270e5e9237f9"
+    },
+    "appgallery-kit-faq-0028": {
+      "title": "应用推广引擎用户互动服务常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0028",
+      "hash": "c8488307184bf85224c1642868b72e31969de001a172c8a5f7ec67b07fd9b1f6"
+    },
+    "appgallery-kit-faq-0029": {
+      "title": "应用市场更新检测与版本兼容问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0029",
+      "hash": "0ea0e81d9ce97b16c95189f617d26f6361ffab72a3de1b2bfe33e2be8b7ffd0e"
+    },
+    "appgallery-kit-faq-0030": {
+      "title": "Publishing API提交应用返回204144660的几种场景和解决方法",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0030",
+      "hash": "71e8760ceeafb2993991e58d9e62c25a19521c2a7bb56bbbe76301d3612158b3"
+    },
+    "appgallery-kit-faq-0031": {
+      "title": "应用上架版本号设置与要求常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0031",
+      "hash": "7e5d8b9c0b1a38107ea96dd37244700a52056ad4613d3093ae11800ac02178b5"
+    },
+    "appgallery-kit-faq-0032": {
+      "title": "应用签名证书与打包上传常见问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0032",
+      "hash": "beff2b38b31e75f84969bb1be750be1642c7a581204d29c579c3216cbc058801"
+    },
     "appgallery-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting",
-      "hash": "2637a2e7fef03c1ec124b9f8324edb107098a748e86a657ff3ba8b9b6aa05c44"
+      "hash": "bee7ccb7af3453199d841803632a9ed77f4769f7272f16b261984cf520ee4bbb"
     },
     "appgallery-kit-troubleshooting-0001": {
       "title": "HarmonyOS 开发者中心平台创建应用包名已存在问题排查与解决",
@@ -9040,6 +9310,46 @@
       "title": "HarmonyOS 开发者中心软件包上传报错996问题排查与解决",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting-0002",
       "hash": "08ee4543a11db68946b3e52a0cbd71baa2762769d41ed5a456450050f8781cf1"
+    },
+    "appgallery-kit-troubleshooting-0003": {
+      "title": "如何解决首次运行弹出两个隐私政策弹窗的问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting-0003",
+      "hash": "7657500fc1f3638c6728eef048c28aff2caba474eab5a2f4267574fdfad14d17"
+    },
+    "appgallery-kit-troubleshooting-0004": {
+      "title": "如何解决内部测试安装失败，报错误码17700018的问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting-0004",
+      "hash": "9cbf27217039d1bc5b00ec2005579a61c27c59439d1bdb6d747fd9f4c8bf69ab"
+    },
+    "appgallery-kit-troubleshooting-0005": {
+      "title": "上架发布应用失败，提示“请使用发布版本的API开发应用申请上架”",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting-0005",
+      "hash": "dce98a1a50b397daefe40d78411dd0465782d00ce867e0009f46162c83fa8867"
+    },
+    "appgallery-kit-troubleshooting-0006": {
+      "title": "应用上架检测反馈存在RS前台空跑现象",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting-0006",
+      "hash": "11799ad0499e7d035f2291f19347d9bea0f8df65041562859ac14b2dae1215da"
+    },
+    "appgallery-kit-troubleshooting-0007": {
+      "title": "隐私政策同意前收集个人信息问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting-0007",
+      "hash": "c0a948970a9dfa1d2973a4c31236470fc6170fe327aa330b1d7b237b52b19c47"
+    },
+    "appgallery-kit-troubleshooting-0008": {
+      "title": "应用市场搜索不到应用排查指导",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting-0008",
+      "hash": "75b7f5f52f00bdae6847d3aab4a19641feef0cedc1a9abacc6258994b4b3d3cd"
+    },
+    "appgallery-kit-troubleshooting-0009": {
+      "title": "如何解决应用市场更新失败，报错code“17700073”的问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting-0009",
+      "hash": "619905c7af78263c78e9f2b5425e1bd4e5b9d2d48a923503ac4a8ae143f52720"
+    },
+    "appgallery-kit-troubleshooting-0010": {
+      "title": "应用打包签名及上传上架问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-troubleshooting-0010",
+      "hash": "06354b83527e18e1705bea7e3fc506a06b7a37a6315e9a51b17ba26c9f551aff"
     },
     "appgallery-productview-addshortcut": {
       "title": "添加桌面快捷方式",
@@ -9709,7 +10019,7 @@
     "arkdata-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkdata-kit-faq",
-      "hash": "f2e45bab7ac610b37fbc471bc88111d7657f3379458de3cf257b0a8387b31660"
+      "hash": "22ed53ab0e477b8b3c244595aed82da20636b26a8a3d532fb996a5c96d4c3363"
     },
     "arkdata-kit-faq-0001": {
       "title": "数据存储沙箱路径获取常见问题",
@@ -9720,6 +10030,16 @@
       "title": "RdbStore多线程常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkdata-kit-faq-0002",
       "hash": "ab74a4718e850b5a79da06ef4909bc243e84b104d9a63502e4c10eca10fd70cf"
+    },
+    "arkdata-kit-faq-0003": {
+      "title": "数据持久化存储方案的区别及适用场景",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkdata-kit-faq-0003",
+      "hash": "75121c5acc96f848eae866c3de4ab1509ded72845bb7f2f4173b0d1af31cef1c"
+    },
+    "arkdata-kit-faq-0004": {
+      "title": "后台定时器与数据持久化问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkdata-kit-faq-0004",
+      "hash": "9867f23edd9bc6373f45dd5a2e0e1b3ee0d685ee987f2a24bb6039cb8c7597cb"
     },
     "arkdata-kit-troubleshooting": {
       "title": "故障排查",
@@ -9814,12 +10134,22 @@
     "arkgraphics2d-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkgraphics2d-kit-faq",
-      "hash": "e9c118f274bd4a520dd59ab1d6bf1dd5ebc7a3340dd73b62a1cb06e8b7348e04"
+      "hash": "dfeda3d7021052a65c74debb5a02b337c2e96bbbce4d6b02c96514799fd92ec8"
     },
     "arkgraphics2d-kit-faq-0001": {
       "title": "如何实现图片模糊效果",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkgraphics2d-kit-faq-0001",
       "hash": "9e799aa4ad3315b7df0c0a83bf6a2701754a4d4da04940343934e55b734b1a14"
+    },
+    "arkgraphics2d-kit-faq-0002": {
+      "title": "图片视频添加水印与动态水印常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkgraphics2d-kit-faq-0002",
+      "hash": "3e7ca2d4f98e2352dcc0d1e1650d71971b848a961b8b92631313c6cfa9b27d0c"
+    },
+    "arkgraphics2d-kit-faq-0003": {
+      "title": "Canvas图片加载绘制转换导出常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkgraphics2d-kit-faq-0003",
+      "hash": "b82de0a097e9964b9337f27a92cab0b8fbcf32191583ade2e15d545a17ab21d6"
     },
     "arkgraphics3d-animation": {
       "title": "场景动画控制与管理",
@@ -12309,7 +12639,7 @@
     "arkts-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-faq",
-      "hash": "1aea734574188bb3b0c03701dd0a11aba397ad0836853c450afd6be45c315280"
+      "hash": "ae2c4e818e09881ebb4659c88948b7d9f0768dfebd03cd1ea4ca65d92a4cf351"
     },
     "arkts-kit-faq-0001": {
       "title": "ArkTS-ArrayList元素获取与截取常见问题",
@@ -12376,15 +12706,70 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-faq-0013",
       "hash": "09c7c0ebf8e5fb270763eecd0604e9990774d269beb3e4ebfd517b395335fb3d"
     },
+    "arkts-kit-faq-0014": {
+      "title": "常见数据格式与ArrayBuffer的互相转换",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-faq-0014",
+      "hash": "d7d0dd15b67f663fdf62190736bf724f02199e9b979c070903930215511e97e8"
+    },
+    "arkts-kit-faq-0015": {
+      "title": "如何使用泛型定义接口数据",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-faq-0015",
+      "hash": "669eebe7388c028ec93ff395914ec772007cc901a9d99cd52a5aa5dcc4bc39fc"
+    },
+    "arkts-kit-faq-0016": {
+      "title": "异步接口如何以同步的方式进行调用",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-faq-0016",
+      "hash": "86e4f0cbcfbff1ca78bfae13f8c2f13cfcc7b7847ce6dc96104e35cc198c158a"
+    },
+    "arkts-kit-faq-0017": {
+      "title": "URL参数解析与哈希路由参数获取问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-faq-0017",
+      "hash": "b7f6174e6b3fdcc4709c3f8cc61da96220b9702e5c2846695a5a7d0de44a6bb1"
+    },
+    "arkts-kit-faq-0018": {
+      "title": "编译时class-transformer中-Type报错该如何解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-faq-0018",
+      "hash": "501bc716c59a2434c5a500b450c90fad7a4f495e1104cfff3f863f8196b61823"
+    },
+    "arkts-kit-faq-0019": {
+      "title": "ArkTS随机数及安全随机串生成常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-faq-0019",
+      "hash": "9351305fc9fac021f4b70681f1ff5d51c9d1259e6d43fc5b16f7a3e13a0ab898"
+    },
+    "arkts-kit-faq-0020": {
+      "title": "ArkTS断言与JSON反序列化问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-faq-0020",
+      "hash": "0773146624904d38446d1bf13adbdf84d5c0b36b45a20a99b69796c42a4d6caf"
+    },
     "arkts-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-troubleshooting",
-      "hash": "f22239ef1c1b844f7cfd9bac8eea98525ac923c949354d078ca60f909e29d484"
+      "hash": "3a7785cbe226455f6fa713a9a2fad8a4ca153da53b29ee4eea21282b4aed484c"
     },
     "arkts-kit-troubleshooting-0001": {
       "title": "页面上展示的日期与实际时间不符",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-troubleshooting-0001",
       "hash": "4e2ad8a8a9c013ff47253795b436b5de1104e33e2e54a4d7955805a5577e4167"
+    },
+    "arkts-kit-troubleshooting-0002": {
+      "title": "华为登录页面白屏，点击无响应",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-troubleshooting-0002",
+      "hash": "632362287aa7e7e4d5bb4411bf79180ffaf9dabd2417f1241ec5d3b6dd542a76"
+    },
+    "arkts-kit-troubleshooting-0003": {
+      "title": "验证码后台计时不准确",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-troubleshooting-0003",
+      "hash": "a87823fa987f02849170c321d394e970e05ddcf9ff80a9d850ea92f17048b526"
+    },
+    "arkts-kit-troubleshooting-0004": {
+      "title": "Release模式下对象无法使用Object.attribute方式获取属性",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-troubleshooting-0004",
+      "hash": "bcef704f7d1d8628511b8c84e0beace2c8c04c742fa66b086e2182c717e04041"
+    },
+    "arkts-kit-troubleshooting-0005": {
+      "title": "如何解决网络传输中字节流解码为UTF-8时出现的乱码问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkts-kit-troubleshooting-0005",
+      "hash": "c2cd1d4ed6ed89c7a759209128133ac9906af89d64f79bad3b2551377cf34a38"
     },
     "arkts-language-guide": {
       "title": "ArkTS语法",
@@ -13759,7 +14144,7 @@
     "arkui-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq",
-      "hash": "dc29edaad3bca02a286e48f0ba67bb5b6202c4df57aafb5e14274ba8d368e91d"
+      "hash": "1a123e7d9266825406fd50d05d28e7e7c82a027869bbc91ce84bde0024a3200c"
     },
     "arkui-kit-faq-0001": {
       "title": "图片多场景加载与缓存问题排查",
@@ -13901,10 +14286,100 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0028",
       "hash": "cd9d9dc07ee12f520dc5773198ac67f1db67c0db5b2cc3c4cde121a06c4ed695"
     },
+    "arkui-kit-faq-0029": {
+      "title": "Swiper指示器自定义样式问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0029",
+      "hash": "c4dcbd4e60c7412b88436730a4eee54688c32a464b6d0f3279a1f233ec9dd309"
+    },
+    "arkui-kit-faq-0030": {
+      "title": "拖拽功能跨设备应用流转及拖动区别常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0030",
+      "hash": "c41a0e108716e8c882d1f5680e2b6642c15ab33d6c1dceaf214cb77e49498aac"
+    },
+    "arkui-kit-faq-0031": {
+      "title": "导航组件页面跳转返回显隐监听问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0031",
+      "hash": "d16f21279349f0c20a0bd5aaba4b25830ef27326f0d14e013e17d36ee57eedf3"
+    },
+    "arkui-kit-faq-0032": {
+      "title": "如何监听手机音量键动作",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0032",
+      "hash": "68d95a29979342bab58d4085c475733f3707b5103d85224b7753f66111e97553"
+    },
+    "arkui-kit-faq-0033": {
+      "title": "Web组件加载富文本及列表场景常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0033",
+      "hash": "36412ac8e483d6c752c40766e0740e244743f89549557f9708cfd09817e10554"
+    },
+    "arkui-kit-faq-0035": {
+      "title": "GridRow布局滚动拖拽及点击问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0035",
+      "hash": "e2d577ab4258e4b7ebada3f3e7d9cf1d608cecacddcb00df169be1607fc5624a"
+    },
+    "arkui-kit-faq-0036": {
+      "title": "懒加载列表数据变更与树形渲染问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0036",
+      "hash": "9a150a7ba1a3085a12f16be63b759ae03947cb4e9d3bb470e922307d34e6662f"
+    },
+    "arkui-kit-faq-0037": {
+      "title": "视频横竖屏全屏Tabs安全区适配问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0037",
+      "hash": "6619988ed437213566dbbcdf375c02cb46f0626152dd381e04321342fb227d86"
+    },
+    "arkui-kit-faq-0038": {
+      "title": "Image组件点击区域调整常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0038",
+      "hash": "57026fae616294efd68e4f5bc1435654b634a1d1fa2b706e9519d7ef9ecb6b2c"
+    },
+    "arkui-kit-faq-0039": {
+      "title": "PersistenceV2持久化保存数据如何实现整体赋值",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0039",
+      "hash": "1da4931f555913b7ce341aebe80f8d5ab130b969cb3b108c8d10b4fa64b9dbe7"
+    },
+    "arkui-kit-faq-0040": {
+      "title": "NavDestination嵌套使用Tabs，TabContent页面如何跳转至目标页面",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0040",
+      "hash": "6ac52bd728d09dc6dbc812b48297444013f950400f14c75707fa957afc93bb74"
+    },
+    "arkui-kit-faq-0041": {
+      "title": "如何解决启动页背景和startWindowIcon属性设置为同一张图时出现的闪屏问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0041",
+      "hash": "a25f2d06fad6decf52d2f589f8e64802d9509d4d653967f49ebbd97e99dac8b4"
+    },
+    "arkui-kit-faq-0042": {
+      "title": "列表渲染更新复用与性能常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0042",
+      "hash": "57ff4267c1446ce19315f15185236bd5ff6fea77d7ced8c007b099b0b6c7f7a7"
+    },
+    "arkui-kit-faq-0043": {
+      "title": "V2/Trace反序列化与可观测问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0043",
+      "hash": "ff7427670bd073bce9fb404d3458e11cb1114fa67bd1fde845b31e4ec62bbd9d"
+    },
+    "arkui-kit-faq-0044": {
+      "title": "弹窗在平板横竖屏切换后不显示",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0044",
+      "hash": "9d9604f853a395cd1b307422868045efb0247c0c0ecad160944d75ae09bc045a"
+    },
+    "arkui-kit-faq-0045": {
+      "title": "属性修改器常见报错与使用问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0045",
+      "hash": "948537f3bfe522eb86f84c2ff1abbe8bcf8e8eb5cd232340b175664f27199aee"
+    },
+    "arkui-kit-faq-0046": {
+      "title": "TextInput软键盘及输入法常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0046",
+      "hash": "db64a872d1707354a752fe43b89baf715b148cdfedea39ceba08ef96eba13a5b"
+    },
+    "arkui-kit-faq-0047": {
+      "title": "Video播放系统图库视频",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0047",
+      "hash": "5e005f6b9ac3cf5f2087e22c10ef9c889782aa9c5e151943b010fa365677dcaf"
+    },
     "arkui-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting",
-      "hash": "dcb665217ce939118990095f321f7ef12f8b8e9ad47ceb3fb1cf2eef05f5c5ad"
+      "hash": "67db530c2b12b7f368ef455893463896db25b660f76fbe9236bcc7e4be0683f9"
     },
     "arkui-kit-troubleshooting-0001": {
       "title": "ArkUI-RichEditor键盘弹出与焦点问题定位",
@@ -13971,6 +14446,36 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0013",
       "hash": "f9414cf05605ede1019f4af0e6227d4c3785a538a96d3b0794911985e32a9b01"
     },
+    "arkui-kit-troubleshooting-0014": {
+      "title": "Pura X设备人脸识别黑屏",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0014",
+      "hash": "c0760b9c3f164e2e13199ca32de988a56172dd8e1dfd651202ee12cbc9fbfb12"
+    },
+    "arkui-kit-troubleshooting-0015": {
+      "title": "PC上不能通过鼠标控制图片滑动",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0015",
+      "hash": "820e98dc7a3b45c1868f81f0cc6b825960e18ca4b68c2bdae089b5ad94d936fe"
+    },
+    "arkui-kit-troubleshooting-0016": {
+      "title": "TextInput输入与粘贴异常问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0016",
+      "hash": "ba0f9ca36482844fff90d491155d6069495d7cc07a5e3930f621df00ba6c2060"
+    },
+    "arkui-kit-troubleshooting-0017": {
+      "title": "侧滑返回关闭退出异常问题定位",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0017",
+      "hash": "4b9e6825f4f7b926b45f7cc5a2c83afd5d2e392ce832fbd79078f986121c52e9"
+    },
+    "arkui-kit-troubleshooting-0018": {
+      "title": "分栏模式下，页面切换无响应",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0018",
+      "hash": "d8fe9aab0aa783eee34d7ddef464fcd859497085cb2feee393ff07424878526b"
+    },
+    "arkui-kit-troubleshooting-0019": {
+      "title": "点击跳转按钮无反应",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0019",
+      "hash": "e51a73852172d797c026f1c3cc29625d7dc9634284cbcbc894ae608ddb19f9be"
+    },
     "arkui-module": {
       "title": "模块",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkui-module",
@@ -14034,7 +14539,7 @@
     "arkui-uimana-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq",
-      "hash": "7e70971329aa041eb46c519a054416070a0d8433784aed285a6f73f2c8e6838f"
+      "hash": "c31adef7ce4b75c8d525deec02bde4add0c58e1e05b99f93dc7dbe0ad9865fd0"
     },
     "arkui-uimana-faq-0001": {
       "title": "List列表子组件顺序动画展示常见问题",
@@ -14166,10 +14671,80 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0026",
       "hash": "90f95022689fa729903537650481e2c37e4e4c2310c201a1599309382bd42b50"
     },
+    "arkui-uimana-faq-0027": {
+      "title": "多设备与折叠屏布局适配问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0027",
+      "hash": "674e8085d703bd9ab295989459d8f1bcd7152f43d998d0993584e6955fe52add"
+    },
+    "arkui-uimana-faq-0028": {
+      "title": "动态缩放与宽高伸缩动画实现常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0028",
+      "hash": "c8b57b4d86ae35e4830ea250c67086011808d9a07e8577e75445e933211955d9"
+    },
+    "arkui-uimana-faq-0029": {
+      "title": "粒子动画播放恢复与跟手抖动问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0029",
+      "hash": "5d11a223f3c7c0560da4b2214501f3df79342bab5a62a0647c7fa670c771bb71"
+    },
+    "arkui-uimana-faq-0030": {
+      "title": "商品切换与3D图片轮播动效常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0030",
+      "hash": "9a18a6faac06c839646ba819060ab8b54a612435229ba6cb6b066ce8113395f6"
+    },
+    "arkui-uimana-faq-0031": {
+      "title": "导航Web组件侧边返回与侧栏手势常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0031",
+      "hash": "e9c10fb98ff54491f42de6441d2dd751bdc1543ce75f903adbc8fa3ed68099bb"
+    },
+    "arkui-uimana-faq-0032": {
+      "title": "Video组件控制器定制与显示问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0032",
+      "hash": "e5f8de14aed7aa01521beeb5cb3f1902193982e09282af639fa607877483d2a0"
+    },
+    "arkui-uimana-faq-0033": {
+      "title": "如何实现九宫格抽奖",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0033",
+      "hash": "1d8693c42cf67a4e6f806bcaabb128f30743d6c0e262db921cda4b90d5e9b003"
+    },
+    "arkui-uimana-faq-0034": {
+      "title": "FormLink如何使用if/else进行渲染控制",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0034",
+      "hash": "16fe0d11ebb0a2ebf4805210060bfed393348042e6c28b31fe0de3065635a0bf"
+    },
+    "arkui-uimana-faq-0035": {
+      "title": "适老化与主题切换适配常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0035",
+      "hash": "ff512c21ea78e4033e507c15b514890359920af5c46800cf3dbbddf766318ba7"
+    },
+    "arkui-uimana-faq-0036": {
+      "title": "@Consume和@ObjectLink的核心差异是什么",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0036",
+      "hash": "8945e835493c12a2e76b8d4467f2fb75508d9e4de5e81f7484d4df26aca6a1e8"
+    },
+    "arkui-uimana-faq-0037": {
+      "title": "输入组件输入控制与排查常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0037",
+      "hash": "13e2c6c6f0d46e500c434bec2af9eeab61d42c1fc0d4dba2a7f432fb3986c396"
+    },
+    "arkui-uimana-faq-0038": {
+      "title": "实现横屏分栏模式下视频全屏播放",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0038",
+      "hash": "10f42a58fb7a16d67c4767e5eb5874b4569add872aed6a977730af40099ec511"
+    },
+    "arkui-uimana-faq-0039": {
+      "title": "Tabs预加载与切换生命周期常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0039",
+      "hash": "ab796eca6be4cddde2ef3d3458d37f2935f7560b78a8fff10fc54d63929f45b6"
+    },
+    "arkui-uimana-faq-0040": {
+      "title": "Navigation页面切换与事件监听常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0040",
+      "hash": "fda975baf2f51c54d06bdc5660716c95246b0eb9f0c10995a14277d40fe8172c"
+    },
     "arkui-uimana-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting",
-      "hash": "77eca2b2ec6813d298fc713fa1b39f94e66e3df7cb092b203d12f99be778edd5"
+      "hash": "d35d999ff4c23c52b4050dea2612bcb9f77feae9966b132b0eb88d081d0164ba"
     },
     "arkui-uimana-troubleshooting-0001": {
       "title": "ArkUI一多适配布局问题定位",
@@ -14236,10 +14811,70 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0013",
       "hash": "a37da21d3531ea85f5797769e7f41f4ffac92ae768d26835270c92fd6c924d8c"
     },
+    "arkui-uimana-troubleshooting-0014": {
+      "title": "页面溢出显示区域，显示不全",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0014",
+      "hash": "e4bd5b19ac37fc4229e6bb3e7cde453623d3cd75098aa66b4972640a4ebe39e1"
+    },
+    "arkui-uimana-troubleshooting-0015": {
+      "title": "跨端全屏显示适配问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0015",
+      "hash": "b3cd4c08d4e17a0f7b9e2909dd675be5ce3f854d4b0a6df1b1d7934a96672e23"
+    },
+    "arkui-uimana-troubleshooting-0016": {
+      "title": "应用启动页图片截断",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0016",
+      "hash": "34e5fd256381dbe04cdd038db810894f3d2f607d23df18e8b595f5333b3d253f"
+    },
+    "arkui-uimana-troubleshooting-0017": {
+      "title": "点击进入页面后，页面内的单个组件异常闪动",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0017",
+      "hash": "870d8422ee1da0582357132d026254b61ab6da8626b38ae7c510435fade0c0db"
+    },
+    "arkui-uimana-troubleshooting-0018": {
+      "title": "上层组件滑动时，下层组件同步滑动",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0018",
+      "hash": "bf55f88f118c6c8269aac8639ae1e3b800aa9a873a73044ea3d087af4f16bb99"
+    },
+    "arkui-uimana-troubleshooting-0019": {
+      "title": "三折叠布局与折叠屏弹幕显示问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0019",
+      "hash": "7d694c4d834c68c52793d7b9cd724ebc125dd01e5f277fcc736e32f8171c52b1"
+    },
+    "arkui-uimana-troubleshooting-0020": {
+      "title": "如何控制Popup在指定时机消失",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0020",
+      "hash": "1ba3761cf1152d6e2ca3635a343738c3eac8c2f3cd30922ab1dbdfcc2351fde5"
+    },
+    "arkui-uimana-troubleshooting-0021": {
+      "title": "视频全屏时，侧滑返回不是退出全屏，而是退出视频播放页",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0021",
+      "hash": "4e91fef79f0b24935025aa76b934ac617ca5d8850903888d6a091a8b34291b15"
+    },
+    "arkui-uimana-troubleshooting-0022": {
+      "title": "软键盘遮挡页面、焦点丢失与滚动位置跳动如何解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0022",
+      "hash": "df195a3ae0105c6fad76a72243c1fde9fb33d8ae888e7ef81f594731794036a0"
+    },
+    "arkui-uimana-troubleshooting-0023": {
+      "title": "标签页预加载及后台重开弹窗故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0023",
+      "hash": "7a9e29334230dce8346fc9e74a253f84ea637b5f9564ada3e1b1224446b4d5fe"
+    },
+    "arkui-uimana-troubleshooting-0024": {
+      "title": "平板上自定义键盘弹出，显示不全",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0024",
+      "hash": "28a6090d64cd6e43730ff4db9cb89063bd32548e51c9c2b57236f2d27c573809"
+    },
+    "arkui-uimana-troubleshooting-0025": {
+      "title": "Pura X系列内屏布局问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0025",
+      "hash": "d455e7edcdbe6b4d56edfb21df6e7dec43338b7fc4eb19df2ade51bcb365b268"
+    },
     "arkui-windmana-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq",
-      "hash": "d31a42222d6dbe2ae07db7664029e0c06d2137627ce14367a9bce412e38b9fb4"
+      "hash": "047dfdcb32622bb9bb3cfe12b93aa377832b0fc3597c0bbbc56a3cb296694a1e"
     },
     "arkui-windmana-faq-0001": {
       "title": "分屏与悬浮窗配置及常见问题排查",
@@ -14276,10 +14911,45 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0007",
       "hash": "35e7374e552b392302e3ff57423901433e74679d983b754a353036727f66d97e"
     },
+    "arkui-windmana-faq-0008": {
+      "title": "Native窗口管理与多ID传入常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0008",
+      "hash": "13020a39785648a811773dab2c95b139ced1f4ab570e81f3676fcf212838bc95"
+    },
+    "arkui-windmana-faq-0009": {
+      "title": "PC上如何实现全局悬浮窗效果",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0009",
+      "hash": "0fa19a05a64d80e371d33a43ab39fe6e6782083a7c142a0e2ffe14581d185495"
+    },
+    "arkui-windmana-faq-0010": {
+      "title": "应用多窗口多实例管理常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0010",
+      "hash": "f87b0e6e527f48aee1158e5be9cbbe977050730233f1b17e7d5a7b576d837044"
+    },
+    "arkui-windmana-faq-0011": {
+      "title": "MatePad Edge设备上如何区分平板模式与PC模式",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0011",
+      "hash": "a351bbcaf6ccddf6506f0702de486ae66434c529fe957df888b029c1d8b3ff3d"
+    },
+    "arkui-windmana-faq-0012": {
+      "title": "PC端点击Dock栏关闭窗口时，如何弹窗确认",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0012",
+      "hash": "d265064c07937984e4182249d5d276d98eb9aaca2bf09bbcf830a861e56089f5"
+    },
+    "arkui-windmana-faq-0013": {
+      "title": "应用多任务监听与冷启动事件常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0013",
+      "hash": "2ef1019d73699307294a471d6ab08089ea2a6dde1833f2a581c66f9c463483fa"
+    },
+    "arkui-windmana-faq-0014": {
+      "title": "如何实现子窗口复用及跨模块加载",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0014",
+      "hash": "0efeb2d0f91da0d5345576e8eb239cc306a3a26e639911eb82b780f2769699d1"
+    },
     "arkui-windmana-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-troubleshooting",
-      "hash": "87630d5330de256e72aa3bbfb71bef5907b0f623e3135e523559443a0c119848"
+      "hash": "0f069c66988121c432b229ab65e594215c69b2a7db526c52424a333971f7ec15"
     },
     "arkui-windmana-troubleshooting-0001": {
       "title": "应用所有页面不允许截图和录屏",
@@ -14295,6 +14965,31 @@
       "title": "startAbility启动小窗口后requestFocus原页面组件报错问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-troubleshooting-0003",
       "hash": "d808a8cd30abfdf6e94a1bfa8a3925c0f5e52a5cca671b217e07e7165255bf5b"
+    },
+    "arkui-windmana-troubleshooting-0004": {
+      "title": "切换横屏操作后侧滑退出，页面仍为横屏",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-troubleshooting-0004",
+      "hash": "9adf66cbdf64c51c4d6e740bd6f4300ab176072b4ef339321071f186310c1d32"
+    },
+    "arkui-windmana-troubleshooting-0005": {
+      "title": "如何防止视频播放时自动熄屏",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-troubleshooting-0005",
+      "hash": "5e2c01f85b5c26c89dcf1a575da57d835842e2735c2973e41e4786af212eed87"
+    },
+    "arkui-windmana-troubleshooting-0006": {
+      "title": "H5页面实现的登录界面可以被截屏",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-troubleshooting-0006",
+      "hash": "cd0351f72478a3217ca3361b1326c110e8f025cf55d1d41aada7798efcfb2df3"
+    },
+    "arkui-windmana-troubleshooting-0007": {
+      "title": "从侧边栏启动应用，切换全屏后底部未避让导航栏问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-troubleshooting-0007",
+      "hash": "c669bb13c90320a78c5d880ebaa53b9fbb49427db5199256082a783734783cd4"
+    },
+    "arkui-windmana-troubleshooting-0008": {
+      "title": "分屏、悬浮窗及自由多窗适配问题定位",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-troubleshooting-0008",
+      "hash": "f68738a53df45a35a022cca4aac033d89edf21b3041e67c6dc779d7880b5bcab"
     },
     "arkweb": {
       "title": "ArkWeb（方舟Web）",
@@ -14344,7 +15039,7 @@
     "arkweb-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq",
-      "hash": "dc44bb405c889c3d942288e0fe1ad4b2ddfdebd194c416a951b7110eabe52cd2"
+      "hash": "28140f35d156c394c237a307db879f94a4d07c163c724244eed5cc707fababc2"
     },
     "arkweb-kit-faq-0001": {
       "title": "ArkWeb执行JS脚本常见问题",
@@ -14386,10 +15081,55 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0008",
       "hash": "433ffe73da9fa0722f0b9975849714470790ab167a26c879e4da6d483fe0ce46"
     },
+    "arkweb-kit-faq-0009": {
+      "title": "PC浏览器中网页无法正常显示如何处理",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0009",
+      "hash": "8dfe82ed4da60eb9238da2aa0cd341f1457df97d6a5701ad0e2aec5829bcaa8e"
+    },
+    "arkweb-kit-faq-0010": {
+      "title": "H5定时器后台与短时任务限制常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0010",
+      "hash": "99c689e38b556c1f2aa2558d503e6ee4d37079f36facc6379c1a8c0846927cae"
+    },
+    "arkweb-kit-faq-0011": {
+      "title": "Web组件如何实现页面截图",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0011",
+      "hash": "fb6d6ee06331fc28fc021f388f57c203372bb8353b95f6ae02c26ce4a5a82a22"
+    },
+    "arkweb-kit-faq-0012": {
+      "title": "Web组件PDF预览下载与常见问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0012",
+      "hash": "f001c5f6258040ceef30c72c5d90a20e3eebcf9b6346258eb22c88d0661ad31d"
+    },
+    "arkweb-kit-faq-0013": {
+      "title": "如何实现长按识别H5页面的二维码图片",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0013",
+      "hash": "9111a8789c8aadc09cec995d4db968d376d8d30f29100e4c34e4cba7d1481d8b"
+    },
+    "arkweb-kit-faq-0014": {
+      "title": "Web组件标题来源获取与返回URL问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0014",
+      "hash": "ab1cccb7ac971df5be639859e86dbae30c5956379442da64165876b9bc05e459"
+    },
+    "arkweb-kit-faq-0015": {
+      "title": "Web组件缓存清理与资源释放问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0015",
+      "hash": "0a7469ac492e10eae783ef00c17dcf79113a4f5071f3867a9e0d251216007a9b"
+    },
+    "arkweb-kit-faq-0016": {
+      "title": "Web组件H5权限请求与部分授权常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0016",
+      "hash": "e279d8206445bc613dee0ff1f78d3c5132be85588e374dc273c70c8f7e1b6ed6"
+    },
+    "arkweb-kit-faq-0017": {
+      "title": "Webview中如何使用自定义字体",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-faq-0017",
+      "hash": "b3a4d0504db0736750e641409e0c798c64cc4b8b3aa46bc576f67049fe834e73"
+    },
     "arkweb-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-troubleshooting",
-      "hash": "37abc1abe6be91fa6d540cc345ee1f39b38c816c3fe6699995f4f0f8cd9bdae5"
+      "hash": "bcb1b4b0e3b423bea9900d4988f4ee2d845c69d9a32062e464ded87d3f92e95d"
     },
     "arkweb-kit-troubleshooting-0001": {
       "title": "ArkWeb视频加载布局异常问题定位",
@@ -14435,6 +15175,26 @@
       "title": "loadUrl添加headers参数失败问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-troubleshooting-0009",
       "hash": "e9fa7b447428cf1bab9af852b38afce79dd8f7202d7c717e5ca0f6577eb01bb8"
+    },
+    "arkweb-kit-troubleshooting-0010": {
+      "title": "系统浏览器UA问题导致网页显示异常",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-troubleshooting-0010",
+      "hash": "bcf67ba733351a43a36657793bbc3201890058c08a02aa714ef928d84b848194"
+    },
+    "arkweb-kit-troubleshooting-0011": {
+      "title": "Web页面深色模式适配异常问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-troubleshooting-0011",
+      "hash": "ae81ec9f1095b049ac4ad9ec60aee76e153d5acf6f9ec0a3bfea6631fcaa7995"
+    },
+    "arkweb-kit-troubleshooting-0012": {
+      "title": "如何解决应用侧从H5侧接收参数报错问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-troubleshooting-0012",
+      "hash": "c569ebba784515eeeaa42727fc5d84075fd05f50f7bb408766915e432885d9a4"
+    },
+    "arkweb-kit-troubleshooting-0013": {
+      "title": "Scroll嵌套Web滚动问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkweb-kit-troubleshooting-0013",
+      "hash": "dd2577e11a1bc11d2e556ee4779aa7b15a37197953924ca80462d9bb3f2d89c6"
     },
     "arkweb-module": {
       "title": "模块",
@@ -15789,7 +16549,7 @@
     "audio-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq",
-      "hash": "85ece04906ed2ecae42b0492ca52e0f3eae15be894385a5efb25875ad02e4289"
+      "hash": "f18052fbebd9145bd503b187dc2a958be131fcc546d9c130d2262e0d3534762a"
     },
     "audio-kit-faq-0001": {
       "title": "音频播放与通话场景投播及路由常见问题",
@@ -15821,6 +16581,21 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0006",
       "hash": "1b58b0f3cf70d44da8af1b01200bf7462c1905be6756b8767598173d90fdb400"
     },
+    "audio-kit-faq-0007": {
+      "title": "系统媒体音量调节与后台控制常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0007",
+      "hash": "d5559bdec3866cc51b60e0629bcbd8075cec3429a6e0c9b57c2461241ce04d8b"
+    },
+    "audio-kit-faq-0008": {
+      "title": "怎么在播放音频时不打断其他APP音频",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0008",
+      "hash": "e591dfc4bc2cf840c04a2bc6b5bbb1bf67007578ff3c8d9ca3c64c9834cf1b64"
+    },
+    "audio-kit-faq-0009": {
+      "title": "如何判断设备正在播放音频",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0009",
+      "hash": "43371cf96326feb7f13d59acd9f3da9b19d8fc1a46442f7adc163ab5f8f1007d"
+    },
     "audio-kit-intro": {
       "title": "Audio Kit简介",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-kit-intro",
@@ -15829,7 +16604,7 @@
     "audio-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-troubleshooting",
-      "hash": "0d82b696ed7805192a39daf7c87ac1f68de54b197829ea35c30193d8dcc1d5f2"
+      "hash": "e85e268dc110a2611f17c0fe1d538cf25bc4fc73ea51ee266c9f950bd4a09bbf"
     },
     "audio-kit-troubleshooting-0001": {
       "title": "AudioRenderer播放音频杂音问题定位",
@@ -15845,6 +16620,31 @@
       "title": "音视频播放音量不同步与被打断后状态异常问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-troubleshooting-0003",
       "hash": "2fff230defd040aae7b53a80b992e4357f647c5648f7f839afc54e6f9a868233"
+    },
+    "audio-kit-troubleshooting-0004": {
+      "title": "应用打开时中断了听书功能",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-troubleshooting-0004",
+      "hash": "46bdf194cb0497e3964d7a3d623ff6aab3c53ecec658becfacb4e8bae5d80342"
+    },
+    "audio-kit-troubleshooting-0005": {
+      "title": "AudioCapturer录音失败",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-troubleshooting-0005",
+      "hash": "46c191a59d6f5ef3ac9b3e037e77cc3fcc977a9f3c56aa76a7744a29c4d1c988"
+    },
+    "audio-kit-troubleshooting-0006": {
+      "title": "播放视频，耳机断开链接后暂停播放，再次链接后未恢复播放",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-troubleshooting-0006",
+      "hash": "e4159c5d57256a502e63f0cdaf1d1f7cfde66568c249438923ec3b2e90aecfe8"
+    },
+    "audio-kit-troubleshooting-0007": {
+      "title": "退出视频播放页面后，还有短暂声音残留",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-troubleshooting-0007",
+      "hash": "bef1960f39e3afb2e9fe777b149accdf8478b24dd90cfbe4ed72f58148ba8a32"
+    },
+    "audio-kit-troubleshooting-0008": {
+      "title": "如何优化OHAudio音频播放卡顿的问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-troubleshooting-0008",
+      "hash": "e6dc6d3a7a7597f4277a64cbbcc277d060e573370d2c2712bdcd4a174f005a74"
     },
     "audio-module": {
       "title": "模块",
@@ -16154,12 +16954,22 @@
     "avcodec-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avcodec-kit-faq",
-      "hash": "c556b8be560c07db8ebac1ec5e1084421d0806d5e2c1c97d59a8e7ae1131ab03"
+      "hash": "47e66fa320e615312caa41c7df18cafb1aaf3b1066d761d0377f8cfa1656b87d"
     },
     "avcodec-kit-faq-0001": {
       "title": "音视频编解码与转码常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avcodec-kit-faq-0001",
       "hash": "45bb89ce8dc36ac5841dcdc89d2b9e0abc5c4816035a70fb968fc124a86e25b2"
+    },
+    "avcodec-kit-faq-0002": {
+      "title": "使用hdr解封装和解码后的视频大小不一致",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avcodec-kit-faq-0002",
+      "hash": "da57beea2516987c4a6a9d14a701e94d8615d1d72e9825dbb49ca73fb219e3d3"
+    },
+    "avcodec-kit-faq-0003": {
+      "title": "视频压缩实现分辨率进度与方案选型常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avcodec-kit-faq-0003",
+      "hash": "35ea3fa659b5556a2601da85f015b99787392082866665f75b3987fe732b8d6d"
     },
     "avcodec-kit-intro": {
       "title": "AVCodec Kit简介",
@@ -16169,12 +16979,17 @@
     "avcodec-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avcodec-kit-troubleshooting",
-      "hash": "0b7c287031c0fd2085b6e2efcd57476cf38e26ef27554e8cb2f92adf7d01f049"
+      "hash": "4d07a3ced8dac762235542b9baa3d7e88416e737379f49ef9bea3fa0fdb58334"
     },
     "avcodec-kit-troubleshooting-0001": {
       "title": "视频播放画面异常常见问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avcodec-kit-troubleshooting-0001",
       "hash": "381504bd1560efd32013b5e0c497a12a9fecdb2581eba763135145ee17739bf8"
+    },
+    "avcodec-kit-troubleshooting-0002": {
+      "title": "视频画面模糊，清晰度低",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avcodec-kit-troubleshooting-0002",
+      "hash": "8812d220e01b46ac0746ed4057ea357953e998c242c1da14b37267c2bc2fde76"
     },
     "avcodec-module": {
       "title": "模块",
@@ -16341,10 +17156,15 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avsession-kit-faq-0001",
       "hash": "05963ba53737fb41d940eaed81467b05d0c61f74ca258836cebefda357cfd87f"
     },
+    "avsession-kit-faq-0003": {
+      "title": "播控中心通知栏功能与权限常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avsession-kit-faq-0003",
+      "hash": "8e7ed721b7533b7f027c0275a39ddd26acfba55dc7d1211ec0c2eebd20c67d3a"
+    },
     "avsession-kit-faqs": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/avsession-kit-faqs",
-      "hash": "7db39ec04e9fa81c87cefb31c841ae4e4cb3929bcdb4c4268a1bcf17187e7a56"
+      "hash": "6d75be976d74ef97ef0bd4f98eac2f49cbe1a78e47bc42d090f2475da11ee43c"
     },
     "avsession-kit-troubleshooting": {
       "title": "故障排查",
@@ -16564,7 +17384,7 @@
     "basic-services-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq",
-      "hash": "5da6786040dc7d34c3a56713f7b5e240b8707ec2cb6eab4ecc049557d3546f13"
+      "hash": "c86247dc6e01b321149d7674eb82913f51c3051920f06ae0a910e01f75efa2f9"
     },
     "basic-services-kit-faq-0001": {
       "title": "API兼容性保护判断常见问题",
@@ -16601,6 +17421,26 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0007",
       "hash": "cbce6f29b3a5d885f3d5fb424165836b93fe4753ba1ebf451b84c947271eb734"
     },
+    "basic-services-kit-faq-0008": {
+      "title": "Pocket2和PuraX机型进行UI适配，怎么区分",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0008",
+      "hash": "6594dc39bd9310a1de00e155afc0060c9b0c35d1181f26fdd8b8cfd4cb43ebe1"
+    },
+    "basic-services-kit-faq-0009": {
+      "title": "USB设备与串口访问报错排查常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0009",
+      "hash": "0df0c08522d0d9f133be9e2832946356d228e0eec186533a5c9b0c21ac8a962a"
+    },
+    "basic-services-kit-faq-0010": {
+      "title": "上传下载选型与任务管理常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0010",
+      "hash": "1be28721ea2a80ee41174ed7db90d25b3325983184dffcc5bd3a3534e94d72df"
+    },
+    "basic-services-kit-faq-0011": {
+      "title": "剪贴板复制粘贴权限与安全管控常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0011",
+      "hash": "367dca0c17a26f41b397f6fb1a6cef604959063fcef4ded8a7002a95e4f37b87"
+    },
     "basic-services-kit-overview": {
       "title": "Basic Services Kit简介",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/basic-services-kit-overview",
@@ -16609,12 +17449,27 @@
     "basic-services-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-troubleshooting",
-      "hash": "2450ae044a3f265ef7978948db420e512fee6727faac168dded8ea4509ddabb2"
+      "hash": "4db074a0206274fd5134fa7285fa73a549bc9b83b225deb60be319588440e02e"
     },
     "basic-services-kit-troubleshooting-0001": {
       "title": "剪贴板权限请求弹窗频繁问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-troubleshooting-0001",
       "hash": "7d1225732d2ebed176801bd61584e45170af9f0a1b6a036ec4221ed5f879002c"
+    },
+    "basic-services-kit-troubleshooting-0002": {
+      "title": "Emitter订阅与UI刷新问题定位",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-troubleshooting-0002",
+      "hash": "5ecea9f38d8fbb51910710485c94ff6abacec351c0bf1190ca18fe1fc19fa8e5"
+    },
+    "basic-services-kit-troubleshooting-0003": {
+      "title": "应用内电量与系统电量显示不一致",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-troubleshooting-0003",
+      "hash": "99f7881df90cbcb03478bafae4bc6e5e532b7b60642fff917903cb0a93811d61"
+    },
+    "basic-services-kit-troubleshooting-0004": {
+      "title": "应用复制粘贴功能异常分析",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-troubleshooting-0004",
+      "hash": "f6d2fd26ca086250431d45b21de233e0ab726863a027e884334f6bb30b8d5b2f"
     },
     "basic-services-module": {
       "title": "模块",
@@ -19366,6 +20221,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/calendar-kit-faq-0001",
       "hash": "782767591a72ede02358e18ee640f059cedfb405be53c9420cfd6380e58c7bab"
     },
+    "calendar-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/calendar-kit-troubleshooting",
+      "hash": "faabbe9d12824095fdb92408bcf2e1fa039b36ae79ed12ff9e37473051fa210d"
+    },
+    "calendar-kit-troubleshooting-0001": {
+      "title": "系统日历无法同步应用的日程信息",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/calendar-kit-troubleshooting-0001",
+      "hash": "fb05fb01ecd7da9bb4a23a1852ec4dc6855d3073d5221afcfbbd3d6d242a621b"
+    },
     "calendar-service": {
       "title": "注册并管理一键服务日程",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/calendar-service",
@@ -19654,12 +20519,62 @@
     "camera-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-faq",
-      "hash": "c52f7ac9357caba7894838d8e502b069937d78becc381a2e18b8df2e4fc1828e"
+      "hash": "fda85980b7dc96c9ab0661b00c8ca33c0d665cc4fc2a61eb835cfb0c5b443ecf"
     },
     "camera-kit-faq-0001": {
       "title": "相机设备查询与获取常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-faq-0001",
       "hash": "cd6e2d74d0019ec5bba120f6160589f31ad6872a8cca8af6224e04d8a74f24dc"
+    },
+    "camera-kit-faq-0002": {
+      "title": "如何正确关闭释放相机流",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-faq-0002",
+      "hash": "d6a10c1edcecae25ea72ca05ff3110a21122ef58b3f63553e9f181b08c329557"
+    },
+    "camera-kit-faq-0003": {
+      "title": "自定义相机拍照如何自定义快门声音",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-faq-0003",
+      "hash": "89bcff30cd7c875188879c032b3279f1231d0025b8c46a6f6633381984ee9fe1"
+    },
+    "camera-kit-faq-0004": {
+      "title": "自定义相机定时截帧保存及回调停止问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-faq-0004",
+      "hash": "5f052f3d2f61c81e5c9fd8e80aab5e9b1291449aa54ce6ef859704fbdfbd8e17"
+    },
+    "camera-kit-faq-0005": {
+      "title": "相机对焦设置与对焦异常排查常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-faq-0005",
+      "hash": "6a47d9c3a51715806868fae6d4a7f2a94c03633dc32f4d6709bb5478937c0d9c"
+    },
+    "camera-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-troubleshooting",
+      "hash": "6ffcf115bde288b3b8c5cf4cdda3915f256931ae2d30072da3a68abe8649e154"
+    },
+    "camera-kit-troubleshooting-0001": {
+      "title": "相机连续拍照及连拍缩略图问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-troubleshooting-0001",
+      "hash": "e47d1831dfb9e4a94b678d4da4f06640a0352c98f8072cbdc1ea2b90661d68a7"
+    },
+    "camera-kit-troubleshooting-0002": {
+      "title": "相机切换预配置与拍照异常问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-troubleshooting-0002",
+      "hash": "f020919585f4f57264270408d8fd231a4e7948b9adcdc79e65e174a30e3e017f"
+    },
+    "camera-kit-troubleshooting-0003": {
+      "title": "相机服务异常排查指南",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-troubleshooting-0003",
+      "hash": "8baee8fec28f8d7eae08910138bfc6ef1a908409ea7109e2cb9f9a911250d702"
+    },
+    "camera-kit-troubleshooting-0004": {
+      "title": "应用打开前置摄像头拍摄，点击闪光灯应用闪退",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-troubleshooting-0004",
+      "hash": "d4a55dfd3c5bd1cace38ed188f833162eab22b8d668b21942dccfefa57fa2036"
+    },
+    "camera-kit-troubleshooting-0005": {
+      "title": "设备熄屏或者应用退后台能否继续维持相机录制状态",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/camera-kit-troubleshooting-0005",
+      "hash": "b063fd0ff536f40e5d7d2986b0c66318c0f0ed759cc9e2442407212998d40b1e"
     },
     "camera-macro": {
       "title": "微距能力设置(ArkTS)",
@@ -30216,6 +31131,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-introduction",
       "hash": "2d1e52c35266371539e373d05da80f18e81e98d407deeb100e51e97db55783d6"
     },
+    "cloudfoundation-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/cloudfoundation-kit-faq",
+      "hash": "c61e5dcc2d12c87f83e7fb6ab96ac81e36c0ff5566a50f50d22fe91decfd050f"
+    },
+    "cloudfoundation-kit-faq-0001": {
+      "title": "使用HarmonyOS 开发者中心云数据库端云一体化开发，能否不使用服务器进行ICP备案",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/cloudfoundation-kit-faq-0001",
+      "hash": "419bf2f42f54d45d8b2b5f5f6050bb6fcf0a17a1244e01d89177c151f70020f1"
+    },
     "cloudfoundation-personal-data": {
       "title": "个人数据处理说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-personal-data",
@@ -30406,6 +31331,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/color-picker-0000002574393143",
       "hash": "4a02dab90d454c51c1950a3bfd95739c84b020be5c7e32887d09a939e37d3e84"
     },
+    "command-line-tool-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/command-line-tool-faq",
+      "hash": "de2ea1e431a1de5f6e2c528b574f91ff31e88b89c3203a6363a42ded11b5c5dc"
+    },
+    "command-line-tool-faq-0001": {
+      "title": "OHPM依赖安装异常与使用常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/command-line-tool-faq-0001",
+      "hash": "629eb258cfef1ab4fbae2489a1706a421fb384bf9181fb7b2350533f28f2f881"
+    },
     "command-line-tools-overview": {
       "title": "SDK命令行工具简介",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/command-line-tools-overview",
@@ -30569,7 +31504,7 @@
     "compiling-and-building-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq",
-      "hash": "e5a5c135574b24540cf7e96e0bfad4738b1c5779fa2d08ac38e80650f18ae882"
+      "hash": "e5cb9f6deef4c1205338c5df6acd5b34dd467a4471cd11cb9019fb15ce43dafc"
     },
     "compiling-and-building-faq-0001": {
       "title": "App加固与代码混淆配置常见问题",
@@ -30736,15 +31671,35 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0034",
       "hash": "d5f6c22d7d37d22b5df83caed8031e91103ff86d757470d0f7c4320876466944"
     },
+    "compiling-and-building-faq-0035": {
+      "title": "HAP安装与元服务缓存清理常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0035",
+      "hash": "aa62e8fc2403f5b02cd33ba844f98445c73a7ed5b2b8b6d49e579486aab1c790"
+    },
     "compiling-and-building-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting",
-      "hash": "51c1a5ac23ff52e9aef2c9f0e8a529ea35e534f41751ef78b56e255c7536cfc2"
+      "hash": "6f989e39c63a9323fd96ea696279d5109edeb02cf0d43b785cbb0a6388a1f2a2"
     },
     "compiling-and-building-troubleshooting-0001": {
       "title": "编译报错00308002问题汇总",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting-0001",
       "hash": "7193b1dfc6896bee8505ea134af7d5b20b2eaa7d0860c70407465027ee6653cc"
+    },
+    "compiling-and-building-troubleshooting-0002": {
+      "title": "HAR构建打包与多环境问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting-0002",
+      "hash": "51a382bdc710c044d4321162f2732642aa344dcd5f6903afaed21408d1f397d0"
+    },
+    "compiling-and-building-troubleshooting-0003": {
+      "title": "打包App报错：input module vendor is different",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting-0003",
+      "hash": "7b45011e5dc800c7f7888f1348cdac02052fcc3517b361f21f92792a1a3bc2da"
+    },
+    "compiling-and-building-troubleshooting-0004": {
+      "title": "通过命令行获取profile文件中的bundleName信息失败怎么办",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-troubleshooting-0004",
+      "hash": "549b37d653ffb81e0e6a3c4f45cc3a6ff64fb1c6c7b5d5bafd8fa614ce379bfe"
     },
     "complex-drawing-effect-arkts": {
       "title": "复杂绘制效果（ArkTS）",
@@ -31259,7 +32214,7 @@
     "connectivity-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-faq",
-      "hash": "03774f3b3afa496b257fdb4d5424b8ec2248c0abd0db0d02a98fcde024d27db6"
+      "hash": "86ffb39cf80ef8e492c912e5a4a7074e250169a5594c90c9c082e41f2d031030"
     },
     "connectivity-kit-faq-0001": {
       "title": "HID蓝牙配对后如何实现自动连接",
@@ -31281,6 +32236,36 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-faq-0004",
       "hash": "3f5fbbf65c54e3cd3b028ffc720a44ee1b0a3439cbb7df91ea3ca3421833aaac"
     },
+    "connectivity-kit-faq-0005": {
+      "title": "代码实现Wi-Fi热点与搜索连接重连常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-faq-0005",
+      "hash": "56c1478e2dc0afffec052aaef7ada79de830ab9c960a69bd74fe1a051574c6c2"
+    },
+    "connectivity-kit-faq-0006": {
+      "title": "蓝牙/星闪MTU协商与发送限制常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-faq-0006",
+      "hash": "35ce822169a8300c5f8cb3b159b71b95454a158c9c9b2a2ee020a191e8f34cb5"
+    },
+    "connectivity-kit-faq-0007": {
+      "title": "蓝牙设备系统界面连接状态显示常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-faq-0007",
+      "hash": "51286594b254be86819e896780fc94699480b03c03547eb98abda523c622aadd"
+    },
+    "connectivity-kit-faq-0009": {
+      "title": "BLE免扫描回连与虚拟MAC固化常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-faq-0009",
+      "hash": "15d77b2692dde630dca99eeab781cbb3d62a817d8e87fa2c8a71626a3fcece06"
+    },
+    "connectivity-kit-faq-0010": {
+      "title": "HarmonyOS蓝牙音频模块连接能力与2900099问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-faq-0010",
+      "hash": "e3a5f893428edbab28ac83edddfe5c7b5faccbe0629e9dabcd3d9aba3f558c23"
+    },
+    "connectivity-kit-faq-0011": {
+      "title": "无网Wi-Fi弹窗断连与外网访问问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-faq-0011",
+      "hash": "ae786edb66f20066c2b37aa65515043e63503f51a81879a420ed199a31feb94d"
+    },
     "connectivity-kit-intro": {
       "title": "Connectivity Kit简介",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/connectivity-kit-intro",
@@ -31289,7 +32274,7 @@
     "connectivity-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-troubleshooting",
-      "hash": "6607a0a3cb0bcd3b710a7bc4062d661ee21a64702ebb3a6d89c58ce7effcb482"
+      "hash": "7a7d03afda86d34ed05177229ae8b05c80233046a93911b6c41cfd19652e66b1"
     },
     "connectivity-kit-troubleshooting-0001": {
       "title": "BLE蓝牙数据传输与广播报错问题排查",
@@ -31310,6 +32295,21 @@
       "title": "BLE蓝牙连接问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-troubleshooting-0004",
       "hash": "ad31d1a2550bb67f7fc0e628bccd2364bc3efaf771effed728c07ec1d67b5131"
+    },
+    "connectivity-kit-troubleshooting-0005": {
+      "title": "socket.sppReadAsync循环读取异常",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-troubleshooting-0005",
+      "hash": "a80800de85422d6a32d65148e91992cc8c2483b9c269992477cd238d61e2bce1"
+    },
+    "connectivity-kit-troubleshooting-0006": {
+      "title": "连接过的蓝牙设备，重新连接失败",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-troubleshooting-0006",
+      "hash": "9b60ba7c8781c7eac8d03f01ba5b73a21184ea39e3d556f92dd201364660b02b"
+    },
+    "connectivity-kit-troubleshooting-0007": {
+      "title": "蓝牙/星闪MTU协商与修改故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/connectivity-kit-troubleshooting-0007",
+      "hash": "b9965be061cd1c06e778b1cf2ae907b17ade2a0dc4574899c4bfcbc4c7584e4c"
     },
     "connectivity-module": {
       "title": "模块",
@@ -31619,12 +32619,22 @@
     "core-file-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-file-kit-troubleshooting",
-      "hash": "1255d240559e0cc673b5740dd13dcf1509fadfd9ddb95de9d8617292f064fcf8"
+      "hash": "93bf168105c3b5353a5c8ff8c1f21e38490fbb61dc4ff3bf537c154de31b885b"
     },
     "core-file-kit-troubleshooting-0001": {
       "title": "应用缓存无法彻底清除问题排查与解决",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-file-kit-troubleshooting-0001",
       "hash": "8f7a52c7d70a1a80d931339d82aa56932aa864c569b8e31b42a4c813dd8e46a7"
+    },
+    "core-file-kit-troubleshooting-0002": {
+      "title": "相册选择图片缩略图不显示",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-file-kit-troubleshooting-0002",
+      "hash": "ec413317e0ea363f1279a3edaae31ab5314f396ec739ceac24d79f4a4a45cf8e"
+    },
+    "core-file-kit-troubleshooting-0003": {
+      "title": "通过API获取文件系统总存储空间、空闲可用存储空间与手机存储内存显示不一致",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-file-kit-troubleshooting-0003",
+      "hash": "140685d7438fc3b8abfe9595781ecfeeae6cc8159af97fe2af02ba4fee549ee4"
     },
     "core-file-module": {
       "title": "模块",
@@ -31664,12 +32674,22 @@
     "core-speech-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-speech-kit-faq",
-      "hash": "10b898abbd52e1b5611393b5d9484e9cf1522f5f2cf032241fcd709ed9f513d8"
+      "hash": "800424d53bd97ec33c5b88fd205a1640b4011d351582b2976ee7fdc464e31217"
     },
     "core-speech-kit-faq-0001": {
       "title": "文本转语音男声音色无效",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-speech-kit-faq-0001",
       "hash": "aa71d156dbeee1bb57c18045fd428ae271ccdfb057854e41ff9ef5225e30d32c"
+    },
+    "core-speech-kit-faq-0002": {
+      "title": "文本转语音音量与回调问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-speech-kit-faq-0002",
+      "hash": "7e658681dd3e338006b2afe3f6f980080614f05a65192171529037845ca3fde9"
+    },
+    "core-speech-kit-faq-0004": {
+      "title": "文本转语音引擎播报与回调常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-speech-kit-faq-0004",
+      "hash": "dfc9d59cb2f941b382b60ccedbb174469e6ec0119fb8a9111ed4be819d980228"
     },
     "core-speech-kit-guide": {
       "title": "Core Speech Kit（基础语音服务）",
@@ -31679,12 +32699,17 @@
     "core-speech-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-speech-kit-troubleshooting",
-      "hash": "99e0c3eea113971fd8618d0afd0a251324643280b38ce067c7ee26aba9a1d704"
+      "hash": "1fe67679b8319a6c62cfe79cf0c0608eaf680c123b39be6644b1291fdb1135c7"
     },
     "core-speech-kit-troubleshooting-0001": {
       "title": "初始化语音识别引擎报错",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-speech-kit-troubleshooting-0001",
       "hash": "5f0ac9901bc9e78073b2874ff7e9d811ca56c6bbbce4774388020cb770632b2e"
+    },
+    "core-speech-kit-troubleshooting-0002": {
+      "title": "语音识别自动停止或初始化失败问题解决方案",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/core-speech-kit-troubleshooting-0002",
+      "hash": "daef963a33c13aa2d527df878de388a8a0038d9c3d333804069db3b2a50a2d6e"
     },
     "core-vision-api": {
       "title": "Core Vision Kit（基础视觉服务）",
@@ -32079,12 +33104,32 @@
     "crypto-architecture-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/crypto-architecture-kit-faq",
-      "hash": "da899981e9bf9fed371d8274bb252c5c7147648c8ec9c9fae6c2b9fb3fd8a684"
+      "hash": "ddac0af56fd41d45a0a020ceb95dc6bc77bebbb336a589c46e6150f007f92a10"
     },
     "crypto-architecture-kit-faq-0001": {
       "title": "公钥数据格式转换常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/crypto-architecture-kit-faq-0001",
       "hash": "0443ddc364249809550934d560f85d5724d33cb255c6ab38938a7e7a882b2d31"
+    },
+    "crypto-architecture-kit-faq-0002": {
+      "title": "SM2密文签名格式转换与解密问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/crypto-architecture-kit-faq-0002",
+      "hash": "45100b32a2c435ec223fcfe933d0e9628bd499b7ab3c6f13ec3a18dab4d7c579"
+    },
+    "crypto-architecture-kit-faq-0003": {
+      "title": "实现高效且安全的RSA与AES混合加密过程",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/crypto-architecture-kit-faq-0003",
+      "hash": "43c39825dd95487aa073d2f59ca1a9065b2109fa9ba4436b829d70979655083f"
+    },
+    "crypto-architecture-kit-faq-0004": {
+      "title": "文件一致性校验方法及问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/crypto-architecture-kit-faq-0004",
+      "hash": "534a190ae0ea4cdee4944deeb8581f27a83987705b0d96dca6372fa06f7c829f"
+    },
+    "crypto-architecture-kit-faq-0005": {
+      "title": "文件加解密与敏感数据处理常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/crypto-architecture-kit-faq-0005",
+      "hash": "bad891e8ac03159b96702fde1a24e1589abc5c2e10af54c86c4c46e9d9733cfe"
     },
     "crypto-architecture-kit-intro": {
       "title": "Crypto Architecture Kit简介",
@@ -33719,7 +34764,7 @@
     "development-environment-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq",
-      "hash": "b48de76d40cc3c302da915be30bc85e56917009ed2f0cd5267a82b5dd4295130"
+      "hash": "20884d850b5f34bb17a7a579146b707cf56bb791baf094a2218e95d546abfa23"
     },
     "development-environment-faq-0002": {
       "title": "npm包安装失败问题排查",
@@ -33765,6 +34810,16 @@
       "title": "DevEco Studio环境配置常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0010",
       "hash": "f606d1c84b2a550763793a2631a1a243e7c73f086f6401ffba2e91a1383f9c5c"
+    },
+    "development-environment-faq-0011": {
+      "title": "DevEco Studio无法登录成功",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0011",
+      "hash": "e057248507d7dcc1f90b20b9c392fb7e2078e5733fb5443c7c971dcba48d1851"
+    },
+    "development-environment-faq-0012": {
+      "title": "DevEco Studio快捷键配置与使用常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0012",
+      "hash": "c2e7eb8b20817b51afe88addb767b62dd894163950a98dd52f825a937a7476eb"
     },
     "development-fundamentals": {
       "title": "开发基础知识",
@@ -33879,7 +34934,7 @@
     "device-certificate-kit": {
       "title": "Device Certificate Kit（设备证书服务）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device-certificate-kit",
-      "hash": "109c324e2ccb2abdc2e7b52c484d11eb5e5d8e3ff8d022d6cf75adfe197ae03e"
+      "hash": "9ff0bc427cba7ca375fad4053177ecb36790497d9ccfe3d9bf7a83cbfdda3d43"
     },
     "device-certificate-kit-intro": {
       "title": "Device Certificate Kit简介",
@@ -33915,6 +34970,16 @@
       "title": "Device Security Kit（设备安全服务）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/device-security-api",
       "hash": "87c5d28137aaadab18ad6c0a3ae76e1d208621c08388539488780c53597d902a"
+    },
+    "device-security-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/device-security-faq",
+      "hash": "8364f010a9db1d70ac929251e1a6575e7e80d7cfa9e0607cbdcd86db24fdb38c"
+    },
+    "device-security-faq-0002": {
+      "title": "使用ArkTS语言完成JWT鉴权令牌",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/device-security-faq-0002",
+      "hash": "df479f1c4a5eb48a3503a0cc614cca0982946f1bf7a16f87c6f306343de49676"
     },
     "device-security-kit-guide": {
       "title": "Device Security Kit（设备安全服务）",
@@ -37009,7 +38074,7 @@
     "faq-calendar-kit": {
       "title": "日历服务（Calendar Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-calendar-kit",
-      "hash": "dc9f3f7d8d4fc67d1d5b1506805a1d8f4806d1ef1c9034083931577a6d876280"
+      "hash": "66c7dbe976f6ab714cee3acced6d09111bc05f43dd92e39ca9aab3917cb2a362"
     },
     "faq-card-distribution-0000002536248275": {
       "title": "卡片分发",
@@ -37049,12 +38114,22 @@
     "faq-contacts-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-contacts-kit-faq",
-      "hash": "c3c74b01c4143b1d0d7f38376f92306493550e7527c5496eb7f7976a14a57241"
+      "hash": "c9c65d60ffa5d65158d9dbe8943499ba1e132a7df48ef9c6937ac43fd9e2d724"
+    },
+    "faq-contacts-kit-faq-0001": {
+      "title": "联系人管理功能实现与接口常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-contacts-kit-faq-0001",
+      "hash": "9af8c80e583e02aabee0d8953128bcd60fc1db1002c2291726d89aadb5a75f32"
     },
     "faq-contacts-kit-faq-0002": {
       "title": "查询联系人信息常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-contacts-kit-faq-0002",
       "hash": "23026c21b6c6a2212a6f415c06fc28458fdf68c6563248febb3a4566f3ca9391"
+    },
+    "faq-contacts-kit-faq-0003": {
+      "title": "如何通过拉起通讯录添加联系人",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-contacts-kit-faq-0003",
+      "hash": "8c3078584a7dff39e33218abb8d16096ee5cddce5cfb03e86186bac704b8f83b"
     },
     "faq-merchant-coupons-0000002504448462": {
       "title": "商家券对接",
@@ -37074,7 +38149,7 @@
     "faq-simulator": {
       "title": "模拟器",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/faq-simulator",
-      "hash": "fa5d9d10b68d30ad8af90b5d43a4bc0d114c3fae189d5771127ef0efb135a0f1"
+      "hash": "7b56ca2f5076036297a00955d4ba60c02310773707eecfeaa5122d2eb1ce3bbf"
     },
     "faq-stability-1": {
       "title": "应用切换深色模式时发生闪退",
@@ -37454,7 +38529,7 @@
     "faq-stability-kit": {
       "title": "稳定性",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-kit",
-      "hash": "28bf9d665587dbc9e201f0b09751bc7bd93943ca9f013f080876893f524c4acd"
+      "hash": "f0e77f664d53efccc32ef8b9b9259c7efcbc8224180ee9a26c9c96a5e37b3e09"
     },
     "faq-stability-kit-new-00001": {
       "title": "API23/24版本JS OOM上报在CPP Crash中的原因",
@@ -38074,7 +39149,7 @@
     "faqs-accessibility-localization": {
       "title": "无障碍和本地化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-accessibility-localization",
-      "hash": "fc72dac0e35b491c8ebaa50f0fc07bd935738bde753becfea1ff4c4276b15827"
+      "hash": "eedf278d0275574d726faa5c462bf699e62d784d431aa0afa39cf6b8ac632d67"
     },
     "faqs-account-10": {
       "title": "华为账号一键登录后是否可以与应用自身账号体系解绑",
@@ -38209,7 +39284,7 @@
     "faqs-ads-kit": {
       "title": "广告变现服务（Ads Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ads-kit",
-      "hash": "f859cc0bec2c9a09fcdc24141231f5a523b3e10135071e78ea0cd32542b0a5a9"
+      "hash": "dfd8ddaaf62851947494211c063f81dd79766fb32c5be35ab7f6bdd887e44cd3"
     },
     "faqs-agent-framework-1": {
       "title": "智能体如何获取华为账号手机号",
@@ -38254,7 +39329,7 @@
     "faqs-agent-framework-kit": {
       "title": "智能体框架（Agent Framework）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-agent-framework-kit",
-      "hash": "3ce8c100fdeea5beaed4a81428466b11e69d575c43aaa2fc1d55027237b0a7e7"
+      "hash": "ed7a3bebda4e9e2f2fb16f9bd605d66a100e6114a8f8af07d6b0c9a931f1b909"
     },
     "faqs-ai": {
       "title": "元服务SKILL",
@@ -47949,7 +49024,7 @@
     "faqs-audio-video": {
       "title": "音频和视频",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-audio-video",
-      "hash": "40d32b759600cf225c298a0396c1a9c9314bf6239a696387396ba24521d03555"
+      "hash": "1fb4bca81d67ae6f6bafd1b14c29cc3f3d543b485b626fd1507ae5ef3681a6ad"
     },
     "faqs-avcodec-1": {
       "title": "VideoDecoder支持的包装方式是AVCC还是AnnexB",
@@ -48274,7 +49349,27 @@
     "faqs-callservice-kit": {
       "title": "VoIP通话服务（Call Service Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-callservice-kit",
-      "hash": "76cd71cd180b738b51ec07e6640ca34bdadc5097fac9c94ccb139ae6ec8aafed"
+      "hash": "fb87738d44a17a7eeb5f204869274481618cf6bdd17d9c2c146d6519a366687f"
+    },
+    "faqs-callservice-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-callservice-kit-faq",
+      "hash": "2cbb9307d9e3fc872f3c59be48dc7cacb2a128ed8f3031200814e1ac31f00d2a"
+    },
+    "faqs-callservice-kit-faq-0001": {
+      "title": "VoIP通话低延时模式场景下系统是否支持回声消除",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-callservice-kit-faq-0001",
+      "hash": "dbe042b5284dc10b8d1b6bdc0a8800a91505c42fb25056f966e88055d2ebe105"
+    },
+    "faqs-callservice-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-callservice-kit-troubleshooting",
+      "hash": "ef4ea1d3eb19f9fdbc904021f87770d93ef16b9371026be321aabe95ff31f8ec"
+    },
+    "faqs-callservice-kit-troubleshooting-0001": {
+      "title": "应用内发起通话，已经接通后通话状态显示错误",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-callservice-kit-troubleshooting-0001",
+      "hash": "57bc51a157e871554e62db2795109e87b583ae8b2f2963e2f5693381067cb353"
     },
     "faqs-camera-1": {
       "title": "使用XComponent组件显示相机的预览输出流时，如何获取相机的帧数据",
@@ -48564,12 +49659,12 @@
     "faqs-camera-kit": {
       "title": "相机开发（Camera）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-camera-kit",
-      "hash": "b39e162158504cc8f6eca818133cc0db8b550bbc361b8bbcf1876e848e41b93a"
+      "hash": "c9126da7c59913790c084c50bfd0863514df54e6efc4fe9f13512b1924a2e6da"
     },
     "faqs-cann-kit": {
       "title": "CANN异构计算框架（CANN Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-cann-kit",
-      "hash": "e669dcd32f81c892732e106473ee59a4ec620226529ec61876cf2ad2aecf2715"
+      "hash": "8e87f59cccdd028c0e8c164f3464004a832302b8bb57fd971eaa877b44e5ac8a"
     },
     "faqs-cann-kit-1": {
       "title": "CANN Kit离线模型转换工具使用报错",
@@ -48659,7 +49754,7 @@
     "faqs-cloudfoundation-kit": {
       "title": "云开发服务（Cloud Foundation Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-cloudfoundation-kit",
-      "hash": "2b57f1b4be819712b03057e6f367c1d3493acc675eec5754f267cf3e2f7f442f"
+      "hash": "b539ab1602202396f74036161c5c0e0b0ab8f939274d0d10b2a9260828c939ac"
     },
     "faqs-codegenie": {
       "title": "AI辅助编程",
@@ -48754,7 +49849,7 @@
     "faqs-command-line-tool": {
       "title": "命令行工具",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/faqs-command-line-tool",
-      "hash": "bb18ad068273898329628f0f803acf4889fe50f960d2a99d89dd13da20a47bec"
+      "hash": "cd15ae353bec33c96eb6ce6d752639913ea92c9ba48b5f0010d5d7f3e9523814"
     },
     "faqs-command-line-tool-1": {
       "title": "通过命令行或终端可以正常发布，在Git Bash上发布时提示错误：私钥路径中的私钥内容错误",
@@ -49816,6 +50911,36 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-computing-platform",
       "hash": "7939f7a52439e7877971d33f3f1d27ae46ee1c093da028603a97ccd869ae71c2"
     },
+    "faqs-computing-platform-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-computing-platform-faq",
+      "hash": "f40053a61af0de1e0e3107d79d17bff14a06840691fee6ef4c713ab9220d4c0f"
+    },
+    "faqs-computing-platform-faq-0001": {
+      "title": "Lite模型转换与多硬件推理常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-computing-platform-faq-0001",
+      "hash": "b8a66f022a7441dff514942a42e8e084f2f998ec2da77f5093890aa2ff60641e"
+    },
+    "faqs-computing-platform-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-computing-platform-troubleshooting",
+      "hash": "7707cf2740f61fce4b740ae55d9bc73f83efac8acb45c093d4c137cad132be4a"
+    },
+    "faqs-computing-platform-troubleshooting-0001": {
+      "title": "CANN Kit离线模型转换工具使用报错",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-computing-platform-troubleshooting-0001",
+      "hash": "7e0cc8ed0ae7da0fa549210cecdf94456698bb6fe14f0e9e84e24d99b24405a9"
+    },
+    "faqs-computing-platform-troubleshooting-0002": {
+      "title": "使用OMG工具将ONNX模型转换为OM离线模型报错",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-computing-platform-troubleshooting-0002",
+      "hash": "d91e8d2f0ce597672bb716a70748f0bea306bddbe57626003931afbd69f2d2c8"
+    },
+    "faqs-computing-platform-troubleshooting-0003": {
+      "title": "使用CANN Kit加载ONNX模型转换后的OM模型报错",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-computing-platform-troubleshooting-0003",
+      "hash": "8419e0aad56bd8fd7dcf336472bba788a98e8c99294afc17afd7f551f7a5b11b"
+    },
     "faqs-connectivity-1": {
       "title": "三方应用如何获取蓝牙mac地址",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-connectivity-1",
@@ -50069,7 +51194,17 @@
     "faqs-core-vision-kit": {
       "title": "基础视觉（Core Vision）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-core-vision-kit",
-      "hash": "1d149de33fef1d79713839ba2a2ec3a14ec3a34a2c5f7d2bbca709ab48f03cdc"
+      "hash": "46726a8ab5f7595adcc0cb2595e5c258ce45a64570e4b088baf8be56c255a888"
+    },
+    "faqs-core-vision-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-core-vision-kit-troubleshooting",
+      "hash": "6165d0041c29c6b56de25cbb426c88ca881643422490e827d3aaf9031d53c33f"
+    },
+    "faqs-core-vision-kit-troubleshooting-0001": {
+      "title": "人脸检测FaceRectangle坐标值偏差问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-core-vision-kit-troubleshooting-0001",
+      "hash": "504960820f063c1e2606afb96700d7e0cd6312b76612d4704acab62f30b14113"
     },
     "faqs-crypto-architecture-11": {
       "title": "如何对大文件进行SM4加密",
@@ -50639,7 +51774,7 @@
     "faqs-device-security": {
       "title": "设备安全服务（Device Security）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-device-security",
-      "hash": "e9992f94468866455411053d24097f3048d436d42f881432da9f19fce1eec10f"
+      "hash": "c85aed3e5d2c34ceb9715f2827a40eb57d4a5e763765f27a2917a77dfe56cf6b"
     },
     "faqs-device-security-1": {
       "title": "安全审计API使用常见问题及解决方案",
@@ -50685,6 +51820,21 @@
       "title": "如何判断系统是否root",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-device-security-9",
       "hash": "ecd822a82f4243984794e4f6a89dc1dde1e6bb6b2266be1c9aac5f15aae79de8"
+    },
+    "faqs-device-security-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-device-security-troubleshooting",
+      "hash": "406d468770c5b81134baca5e113c35b734c711a2329c5eaad51364f31c582e42"
+    },
+    "faqs-device-security-troubleshooting-0001": {
+      "title": "安全审计API使用问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-device-security-troubleshooting-0001",
+      "hash": "65a2e18f63f4fe49f08f0b40e8f82ff2c52526582f2c356c33e193c79c4e8940"
+    },
+    "faqs-device-security-troubleshooting-0002": {
+      "title": "系统安全性检测",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-device-security-troubleshooting-0002",
+      "hash": "a54054c11fa1dc36615c41b08d930c288708f24c0fc4023a59e51e9f60b3248a"
     },
     "faqs-diff-ascf-applets": {
       "title": "ASCF框架与小程序的差异",
@@ -50844,7 +51994,7 @@
     "faqs-form-kit": {
       "title": "卡片开发（Form）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-form-kit",
-      "hash": "5f8215a513ccf098439a6697c26489cdcdabae05cb9411813b1b48e7e56b8709"
+      "hash": "19e55610c6668adebdce260ecedce3350927529aea41f228ad3b8971fbd61195"
     },
     "faqs-function-flow-runtime": {
       "title": "任务并发调度（Function Flow Runtime）",
@@ -50879,7 +52029,7 @@
     "faqs-hardware": {
       "title": "硬件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-hardware",
-      "hash": "cbe5399fd08e301b31668b0fcddc7b77008e7481d5dd272c3dcfdafadc517a21"
+      "hash": "80c30e200e1394718162d923ccbb8756b7e2773080843862b307d8b617b87759"
     },
     "faqs-healthservice-1": {
       "title": "无法连接穿戴类设备",
@@ -50929,7 +52079,7 @@
     "faqs-healthservice-kit": {
       "title": "运动健康数据服务（Health Service Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-healthservice-kit",
-      "hash": "32e8705d18c80b81b8c06a2ced512732e88ff90e935ef9db2bff8337a4ab2d5f"
+      "hash": "ad92f969d2a737b9a71b3a7c14e44cb02c067177486a130302dc0f3a1a096075"
     },
     "faqs-hsp-dependency-check-error": {
       "title": "hsp依赖检查错误",
@@ -51234,12 +52384,27 @@
     "faqs-ime-kit": {
       "title": "输入法开发（IME）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-kit",
-      "hash": "7344d70457d0384d5ee17e1d38eaafa9bea2864e4fb160aa0b72dc1525d82c71"
+      "hash": "02da440ad83685e1a7e0fe95924346d00f7226832b48bf204137488ed1e0b375"
+    },
+    "faqs-ime-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-kit-faq",
+      "hash": "90ef8c3f0476e23d3d3be490f4c81b255b9ceb357bff478e23518d11e3884238"
+    },
+    "faqs-ime-kit-faq-0001": {
+      "title": "实现小艺输入法的输入效果",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-kit-faq-0001",
+      "hash": "f8973b958ab0c6bd29825b3fb54cb2a4f2faf8192f16c9b0cda7637526cac32f"
+    },
+    "faqs-ime-kit-faq-0002": {
+      "title": "如何实现悬浮键盘的拖动效果",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-kit-faq-0002",
+      "hash": "5689843f6f714b67bff98f5c8f9f34a7f291e7667a0b6ec9b21f86631bfcb610"
     },
     "faqs-inform-access": {
       "title": "常见服务通知接入问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access",
-      "hash": "e2068eee9eb265436a41e254eeb4dcc11b02599c63922f42c32ae4717ac5dae7"
+      "hash": "1a38123a131750941f4249a056e266fa3317c3022a5be2045100add93ae99bee"
     },
     "faqs-inform-access-1": {
       "title": "一次性订阅消息的订阅面板上，为什么不展示“总是保持以上选择”？",
@@ -51276,10 +52441,20 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-8",
       "hash": "d3a4f1028c86c2b258b10a3d2495d351c739ed8b5601be61d0727c4df0ad10f2"
     },
+    "faqs-inform-access-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-faq",
+      "hash": "899ee7248ac5be40b966d31482b9612b505b0720e78a85b43b00fb307025835f"
+    },
+    "faqs-inform-access-faq-0001": {
+      "title": "元服务Push Kit消息推送问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-inform-access-faq-0001",
+      "hash": "2f222fe40e4c8c4d2338cacd39556c29940f9a563c2a53b51209ae8c7f2700f1"
+    },
     "faqs-input": {
       "title": "多模输入（Input）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-input",
-      "hash": "e1777dcafc65f90c1f88428100196e81be73f91c03811bfe64a36626c688c54b"
+      "hash": "c79ee56485d730eec23f6a2553d578a172aaeab85c94a3898138b9de8297a7ab"
     },
     "faqs-input-1": {
       "title": "大写字母键无效",
@@ -51309,12 +52484,12 @@
     "faqs-input-method-framework": {
       "title": "输入法框架",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-input-method-framework",
-      "hash": "4964289f5e3ff37aa72dc73a07f51b48ec40e175486f7a3fd67f41a5498bae54"
+      "hash": "1e0a0fe24141af4ce22a55199e859330f8077446ffe8be401f4e1f65a4828b87"
     },
     "faqs-intents-kit": {
       "title": "意图框架服务（Intents Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-intents-kit",
-      "hash": "69afa24be923f33cc2b323dea4c7da149424ac3ad7d8bed6e4d7260892b629f4"
+      "hash": "c8fd6f2b862e86175bf6a8d2d0e0ebf59b788ad9ddea94cc294cd6bd4c576eb7"
     },
     "faqs-intents-kit-1": {
       "title": "POI场景近场服务接入",
@@ -51345,6 +52520,16 @@
       "title": "InsightIntent debugging什么时候会被调用",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-intents-kit-6",
       "hash": "2d6d9d00d6f05882df20e718a482b68fff30fab28083151f7c2a8edd2afb2044"
+    },
+    "faqs-intents-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-intents-kit-faq",
+      "hash": "0290f186c39b66b2661dc1e81e84815d6e4d67ee83f9d504c06ff743d11bfa79"
+    },
+    "faqs-intents-kit-faq-0001": {
+      "title": "近场服务接入配置与问题排查FAQ",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-intents-kit-faq-0001",
+      "hash": "d473d9c73276ff57682ec33cbbd6c2e338b6ab75c0aa6cc491de33f622e7a372"
     },
     "faqs-ipc-kit": {
       "title": "进程间通信（IPC）",
@@ -52091,6 +53276,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-localization-kit",
       "hash": "2b45e67ae6075f8d26d3fd0cfd139553780d07647f8e794f3a53be9ff9863dc8"
     },
+    "faqs-localization-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-localization-kit-faq",
+      "hash": "40b6ddd373c77af183ec1c1170e4909b4a699cdbc34ac03452c43f4ad55d7892"
+    },
+    "faqs-localization-kit-faq-0001": {
+      "title": "如何根据系统语言动态切换字体",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-localization-kit-faq-0001",
+      "hash": "be62ab54464cb5f05ab1e131cc5254da55806e300fc16e81baa8e1dbd1c70cb6"
+    },
     "faqs-location-10": {
       "title": "位置权限关闭后，如何实现在应用内一步操作重新开启",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-location-10",
@@ -52234,7 +53429,7 @@
     "faqs-machine-learning-kit": {
       "title": "机器学习",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-machine-learning-kit",
-      "hash": "df760e01bca769d81ae5a7dc4125c6a3d487b5340be2d2b7668b385ffa0750f0"
+      "hash": "707e5b15534286e2a5b1c3dbc6139f7ce0136af2e9ea1908a78041be8b72c6f6"
     },
     "faqs-map-1": {
       "title": "定位结果在地图上显示时存在偏差",
@@ -52779,7 +53974,7 @@
     "faqs-media-kit": {
       "title": "媒体（Media ）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-media-kit",
-      "hash": "f0f9dabf508626f00ad3d112b293a41121d32d7632cef98952a0395cedbaccd8"
+      "hash": "0402534b66b3afc5a89e255cafe78f59def40d97e6e5cd635a23fbab603551fc"
     },
     "faqs-media-library-1": {
       "title": "如何监听文件或文件目录的变化",
@@ -52899,7 +54094,7 @@
     "faqs-media-library-kit": {
       "title": "媒体文件管理（Media Library）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-media-library-kit",
-      "hash": "fc9ed29d042dd56595c01975be928d3596d62ffc95bfe4dfc22e6135a2340f92"
+      "hash": "868e909cc7ae0e1367f71a37f27cf1daf22fb80610f7d1f2d380d12bca468290"
     },
     "faqs-mindspore-lite-1": {
       "title": "MindSpore Lite Kit使用三方框架模型的方法",
@@ -53354,7 +54549,7 @@
     "faqs-nearlink": {
       "title": "星闪（NearLink）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-nearlink",
-      "hash": "794ae823d7e345d666012e61f48eee23a1ff07257506f8d5af43510160b9a0e3"
+      "hash": "1bffd28195a3b6a8c952ad014c333e076a848f2dbfd32fed26a835ad856ca901"
     },
     "faqs-nearlink-1": {
       "title": "星闪API外设设备名称获取方式",
@@ -53366,10 +54561,30 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-nearlink-2",
       "hash": "1ab0d5ed0be640dab5fe2f5eea228017eb5f21bbea6fae84f658e77650716c86"
     },
+    "faqs-nearlink-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-nearlink-faq",
+      "hash": "74f7cd5c18b13c7d642bae57620ddc8f1e837a5760776dc1704a464d87ed20ee"
+    },
+    "faqs-nearlink-faq-0001": {
+      "title": "星闪扫描结果设备名称与广播更新常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-nearlink-faq-0001",
+      "hash": "8a14ca459a737c59cc0e0ba3f42760174482079b275983f6ee7989ab8254fead"
+    },
+    "faqs-nearlink-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-nearlink-troubleshooting",
+      "hash": "0ec9b6b86f0877c4f935d72fadf034918944dda10edbf82109d2cbb6d33b8e50"
+    },
+    "faqs-nearlink-troubleshooting-0001": {
+      "title": "解决星闪扫描的设备广播名称只有9个字符长度的问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-nearlink-troubleshooting-0001",
+      "hash": "1e479e4e6710f3f8acd8e8e55fb9cc10c606706f49fa9e2acf63666bc3350604"
+    },
     "faqs-network": {
       "title": "网络",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-network",
-      "hash": "1097ebfd090bcacf33d77aa93cb741a58d6ce095b73770354163b6bebe2bc083"
+      "hash": "39a315ebf5352669119b3ceda183330aa2b76378a63d59b64561e7233034c48f"
     },
     "faqs-network-100": {
       "title": "HarmonyOS系统对标其他平台的网络方案",
@@ -53949,7 +55164,7 @@
     "faqs-notification-kit": {
       "title": "用户通知服务（Notification Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-notification-kit",
-      "hash": "f645fda8e3dbc2fb25873e1ff4dd67314250dbb75f57d69e36c100e9ff193dec"
+      "hash": "68a8a2fb4b7feb56db03e24d75449a982cd7db252c935331e6d0490dfe21fa31"
     },
     "faqs-notification-kit-2": {
       "title": "如何让事件只在一个UIAbility实例中传递",
@@ -54369,7 +55584,7 @@
     "faqs-pdf-kit": {
       "title": "PDF文档解析服务（PDF Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-pdf-kit",
-      "hash": "42d22bb1834f0879a912e03f819509525fd11940bd2b224dc78e214de69f553f"
+      "hash": "ed9d1b962d82921fd72e8d78d7e0729578951b163662aac3be2bcf5428988504"
     },
     "faqs-performance": {
       "title": "性能",
@@ -54939,7 +56154,7 @@
     "faqs-preview-kit": {
       "title": "通用文件预览服务（Preview Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-preview-kit",
-      "hash": "cedec8cddd1bef6832a5919b03afbe0cc6565ff2366f7a76bbb02ccddafeb487"
+      "hash": "e849bb98a00c7861f1662553deeedfc706f35e7003fa7cb095577bfd4392bd49"
     },
     "faqs-previewer-operating": {
       "title": "界面预览",
@@ -55514,7 +56729,17 @@
     "faqs-reader-kit": {
       "title": "电子书阅读服务（Reader Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-reader-kit",
-      "hash": "143f315e52f4c2d3cba1c6b10dfb590f851eb1735935d7fac17fe61eab28e92c"
+      "hash": "c5de79819be568a04aea536a1482c30173ad06645eac29075673fd2a0c15e5eb"
+    },
+    "faqs-reader-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-reader-kit-faq",
+      "hash": "58cfbc5b5109e60472ed5995cf8a89a3ad4c5e58cc344e4df80459e9b35f5e52"
+    },
+    "faqs-reader-kit-faq-0001": {
+      "title": "Reader Kit阅读能力及使用问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-reader-kit-faq-0001",
+      "hash": "534a86d4c0b37c84eccfe86e837a21fb840d9e115426af36bb1ad195558555a3"
     },
     "faqs-referenced-asynchronously-displayed": {
       "title": "异步引用主包或本包组件，无法显示",
@@ -55619,7 +56844,7 @@
     "faqs-remote-communication": {
       "title": "远场通信（Remote Communication）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-remote-communication",
-      "hash": "8ff050c4fc86df89fcc5790635fc7e6541387414be4ad33fc9b2f0fd2c78c168"
+      "hash": "6bce26a665f2e258cb21590c1d34ccf4ca3c0d5499a2002b2953fa8e00ced33e"
     },
     "faqs-remote-communication-1": {
       "title": "rcp模块发起请求时如何设置超时时间",
@@ -55904,12 +57129,22 @@
     "faqs-screentimeguard-kit": {
       "title": "屏幕时长守护服务（Screen Time Guard Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-screentimeguard-kit",
-      "hash": "03497a952611b276b75b74bbdcb03d6608fe388b9dc740a16a5d7e4603752b8f"
+      "hash": "4164b935232f1b43793ae65582fc467a6c3855d1da988c646c68b446f8b35a92"
+    },
+    "faqs-screentimeguard-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-screentimeguard-kit-faq",
+      "hash": "087a6106cc05433e372d57d64888112189f7a3250070c52b31d2f0d3809113da"
+    },
+    "faqs-screentimeguard-kit-faq-0001": {
+      "title": "屏幕时间守护服务使用与限制信息常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-screentimeguard-kit-faq-0001",
+      "hash": "58b8a791230e93ed5ed71d31f72b2550e27399dc04a4c94314371f163578dd78"
     },
     "faqs-security": {
       "title": "安全",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-security",
-      "hash": "d7ee9bf86c204772db83070c743841119fcc48613b278a44309dde54c60cc50e"
+      "hash": "0f477f56b6eacb85788e286db5ef1dacab0a51af8bc92ee77963a1f74c48b83c"
     },
     "faqs-security-basic-quality-test": {
       "title": "安全基础质量测试",
@@ -55999,7 +57234,7 @@
     "faqs-sensor-service-kit": {
       "title": "传感器（Sensor Service）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-sensor-service-kit",
-      "hash": "f065229cabb1e48bf0c482bd09be7a7431ceb741e71dc541b68f3d905319668f"
+      "hash": "fb269e197a7be80a6412814fc7d0344f1ec035a94c5352dc2c55244221ce51b7"
     },
     "faqs-share-10": {
       "title": "如何隔空传送打开App Linking链接直达应用",
@@ -56234,7 +57469,7 @@
     "faqs-technology": {
       "title": "技术",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-technology",
-      "hash": "c6a52fcc125c342dbfd80897aad36184a76151a2b36293e7afc83bcc5064e7f7"
+      "hash": "28d9bfc17a75abd838c325347cc7f06c9ca7b300c33d249c6eec9a06586e3c81"
     },
     "faqs-technology-1": {
       "title": "是否有开发Demo，包括App内嵌元服务实现的功能实战案例？",
@@ -56849,7 +58084,7 @@
     "faqs-user-authentication-kit": {
       "title": "用户身份认证（User Authentication）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-user-authentication-kit",
-      "hash": "96fbea6aa60fd6427c8ba7f846872c934df73bdff1be1dc3ac57a8ef1e14efc0"
+      "hash": "16bb7eb2e69cde50a8bb40ce1c5bfac8c1f135bcf423d035e60d2d143d3fe61f"
     },
     "faqs-userauthenticationkit": {
       "title": "User Authentication Kit常见问题",
@@ -57049,7 +58284,17 @@
     "faqs-wear-engine-kit": {
       "title": "穿戴服务（Wear Engine Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-wear-engine-kit",
-      "hash": "0a43453992144fd8ca78e137ce8a656426138dfc527a64aebbc551ac16f064b8"
+      "hash": "117eddd92e4b43fcd0f7a85e787781941def8c1d787329eb3179fffc6e9f57ea"
+    },
+    "faqs-wear-engine-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-wear-engine-kit-faq",
+      "hash": "77f6b1b6dfdb43895fb82960d90ecb609bfad356931146fdc74210b6313a6413"
+    },
+    "faqs-wear-engine-kit-faq-0001": {
+      "title": "Wear Engine接入与使用常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-wear-engine-kit-faq-0001",
+      "hash": "ddea9f5e8bdb950de80e5380b782165815704b38b733725c362faf5e628643fc"
     },
     "faqs-wear-engine-kit-new-00001": {
       "title": "获取穿戴设备SN号作为设备唯一标识的实现方式",
@@ -57064,7 +58309,27 @@
     "faqs-weatherservice-kit": {
       "title": "天气数据服务（Weather Service Kit）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-weatherservice-kit",
-      "hash": "655ff0aac209f5729a1f02863e1bc36ff8aa675be957b87d74befb9e8542c882"
+      "hash": "df18ecfefb045707ba254a95ee21353246e74a319afa770fe65347efba7c167d"
+    },
+    "faqs-weatherservice-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-weatherservice-kit-faq",
+      "hash": "68aefbad485fc460ea3a2a2644005ecb35e13bad1ec1240411505e6971e1d682"
+    },
+    "faqs-weatherservice-kit-faq-0001": {
+      "title": "天气服务Kit开通接入及数据异常常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-weatherservice-kit-faq-0001",
+      "hash": "b84701aed101890cbffaaf66f880ebb3b9c8fc57f0d4c97165eabf7f7c25f84a"
+    },
+    "faqs-weatherservice-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-weatherservice-kit-troubleshooting",
+      "hash": "a50ba026be45869277690d9cbdb856d6b88f2edc1b244eb1e7cd11def0b8081c"
+    },
+    "faqs-weatherservice-kit-troubleshooting-0001": {
+      "title": "天气数据错误码及未返回问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-weatherservice-kit-troubleshooting-0001",
+      "hash": "214eef9eab6f5aa95441b832fa368321b63c8b224c21b73372a14c4441e61127"
     },
     "faqs-web-page-framework": {
       "title": "Web框架",
@@ -57854,12 +59119,32 @@
     "form-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/form-kit-faq",
-      "hash": "837b06e906709ff415c4db020a7d500d521950e53de30f84dd8bf130f0fb0c81"
+      "hash": "168e45f503bc96d8abcd20fa79d576797faa681fdd6063309057c185a05c2018"
     },
     "form-kit-faq-0001": {
       "title": "元服务卡片多张图片刷新展示常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/form-kit-faq-0001",
       "hash": "ad08d372b8c1476d75caf682a4e73ce1c62cf4b1cf9ba4e73b32dede48f30bfe"
+    },
+    "form-kit-faq-0002": {
+      "title": "卡片跳转应用页面与路由栈重复问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/form-kit-faq-0002",
+      "hash": "2d6a0d94ee405fcb095311eaf60c0cf1dfe52f2c61012d806c74e4b8d905e730"
+    },
+    "form-kit-faq-0003": {
+      "title": "如何通过AddFormMenuItem组件将沙箱图片刷新至卡片",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/form-kit-faq-0003",
+      "hash": "f8f88a15a01ed32bf5d6813ee117e6b774d03f2d7569119801e6ab5c3b0a83d5"
+    },
+    "form-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/form-kit-troubleshooting",
+      "hash": "c152bcff976572116641bfd8fcf3aa6c1bcc32ae0f17b1fba8782dc87ee472f6"
+    },
+    "form-kit-troubleshooting-0001": {
+      "title": "应用桌面服务卡片上图片显示不全",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/form-kit-troubleshooting-0001",
+      "hash": "51c27be88df8bb14312486b3e49564c2150ec1266da3bca863efaa1d84b0e13b"
     },
     "form-refresh-and-data-interaction": {
       "title": "卡片更新与数据交互",
@@ -65396,6 +66681,41 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-weight",
       "hash": "830507f6007415ea93b19a3d3082f0e094151c354f3d6e1f6b4b528a985a2944"
     },
+    "healthservice-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/healthservice-kit-faq",
+      "hash": "03bbd5e0de0740b50935791641bb8c421b0228fa30564b3ec5f252a60a822b95"
+    },
+    "healthservice-kit-faq-0001": {
+      "title": "运动健康服务接口调用与数据常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/healthservice-kit-faq-0001",
+      "hash": "eae6323e1b645faa3b92eba1764cdce2f5d9567e60f49ce974080fb15dddbfaf"
+    },
+    "healthservice-kit-faq-0002": {
+      "title": "运动健康服务申请与数据开放常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/healthservice-kit-faq-0002",
+      "hash": "7ce70286720b08e791e1b83bf958857c24446600a1be7eae5aafd3d309a0c1ae"
+    },
+    "healthservice-kit-faq-0003": {
+      "title": "如何获取运动健康全量数据副本",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/healthservice-kit-faq-0003",
+      "hash": "c33b7b1df24388d4d218bed6f95cf547429225cba6fccd080034a476d6f51a92"
+    },
+    "healthservice-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/healthservice-kit-troubleshooting",
+      "hash": "9bedae236555cffc62df592ea38b95d6fa35adc11f7539745c7492d589e337c6"
+    },
+    "healthservice-kit-troubleshooting-0001": {
+      "title": "运动健康服务授权与初始化故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/healthservice-kit-troubleshooting-0001",
+      "hash": "71ae4470ff7127d3f2a240ced712fb530e9f999b61a70ea8a35a01bdde68ddcd"
+    },
+    "healthservice-kit-troubleshooting-0002": {
+      "title": "无法连接穿戴类设备",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/healthservice-kit-troubleshooting-0002",
+      "hash": "de5e287166c06624089d592693a250939c731554d3a9e98db814daf5cc5db71f"
+    },
     "heif-adapter-faq": {
       "title": "如何处理HEIF图片",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/heif-adapter-faq",
@@ -66874,7 +68194,7 @@
     "iap-kit-faqs": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/iap-kit-faqs",
-      "hash": "5239b71d0af1d2437d4b99c4ad69a9a8654617addd73b6d593cf378bcf13ab49"
+      "hash": "d8a67eb02f4bcfb3f3ec4183fd49d4eb99326f3a1d3c910c2ba15db2db995aec"
     },
     "iap-kit-faqs-0001": {
       "title": "JWS数据解码与验签常见问题",
@@ -66885,6 +68205,16 @@
       "title": "单机应用与元服务接入IAP Kit支付常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/iap-kit-faqs-0002",
       "hash": "237827355db5af075e7d5c8e6090dc087e1584bfdde1c61576960f33580567c5"
+    },
+    "iap-kit-faqs-0003": {
+      "title": "应用内支付自动续期订阅全流程常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/iap-kit-faqs-0003",
+      "hash": "64c5db7d261b0afb2943082fbb323596f103bc25e9966b9947cfdef318820dd3"
+    },
+    "iap-kit-faqs-0004": {
+      "title": "华为应用内支付沙盒测试常见问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/iap-kit-faqs-0004",
+      "hash": "c09b3f919657da127ed6f1fafac194f26b08ed88c4e8f223826d2449aa5f9944"
     },
     "iap-kit-guide": {
       "title": "IAP Kit（应用内支付服务）",
@@ -73499,7 +74829,7 @@
     "image-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq",
-      "hash": "3244d269ebf33f2a750eb8766b94f46fa000acb18df4841e9020c83999bf5f7d"
+      "hash": "6802cb43bbaa8c2e4110105df9126f2be6d7f09e6d7a7cef7b0158ba0b1abf75"
     },
     "image-kit-faq-0001": {
       "title": "图片压缩常见问题",
@@ -73526,10 +74856,20 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0005",
       "hash": "737dacc8e2ffe2e4b2129f4f5578cd8b3215bffa1280e6abe528ac0951054bc6"
     },
+    "image-kit-faq-0006": {
+      "title": "如何实现将图片分割成九宫格并保存至图库",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0006",
+      "hash": "03c8a96342c8db94b687909f16b568bd8d4e5b53b5eb6c79e33f8793e3c8f76c"
+    },
+    "image-kit-faq-0007": {
+      "title": "PixelMap图像变换与方向问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0007",
+      "hash": "fd8da78fdccb2c5a1dd27bf9badbc7bf8fadfb0820ed9208d1ecb66bfbfd9992"
+    },
     "image-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-troubleshooting",
-      "hash": "98bae9d80575f0f77ccb098b81d610150c020e6038dc180e96cafd2473608405"
+      "hash": "2e6eb7bee2b3460cd57f51ea0c68e71149f015b118d0cbebd0948dba9f374c11"
     },
     "image-kit-troubleshooting-0001": {
       "title": "PixelMap创建崩溃问题定位",
@@ -73540,6 +74880,16 @@
       "title": "系统相册大图加载与解码报错问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-troubleshooting-0002",
       "hash": "8c2713a5782479b4ffd26bde0c51834021ad8da1732421a6624c26be27cf81ce"
+    },
+    "image-kit-troubleshooting-0003": {
+      "title": "图片加载失败",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-troubleshooting-0003",
+      "hash": "30aac71350e39d0e1c7feb8d6188440aa39f4e6898117725891b394728bb960a"
+    },
+    "image-kit-troubleshooting-0004": {
+      "title": "上传原图却显示模糊图片",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-troubleshooting-0004",
+      "hash": "418a4e228425657bb6778b63f6719ddc37781d6cded264765653694c9770dddf"
     },
     "image-metadata-arkts": {
       "title": "图片元数据处理",
@@ -73876,6 +75226,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/input-c",
       "hash": "dc1ee3aa1cd39e59b6029457238910e24ee107f5ac16dd6d6f33e8d93c8eb6d5"
     },
+    "input-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/input-faq",
+      "hash": "67561bc05dd1e9574775ef6eea6c736393bc1b3bc6d6894ec6aedd742209b3de"
+    },
+    "input-faq-0001": {
+      "title": "云桌面应用是否支持对键盘按键事件的拦截",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/input-faq-0001",
+      "hash": "609ba0ce297409f972acea0153a95821a432c3cc08a8dfecbd0e2c61fcc36725"
+    },
     "input-file-settings-0000002775710043": {
       "title": "输入文件设置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-celia/input-file-settings-0000002775710043",
@@ -73899,12 +75259,17 @@
     "input-method-framework-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/input-method-framework-faq",
-      "hash": "2c16388853d400e6ca1787d1c3580aeff2cf9a112d22f5dcc3af2f174f4cc76b"
+      "hash": "fe1a10cbd3a357afc10f76c84517ae80719d89a19a6d8303e3282d391d887950"
     },
     "input-method-framework-faq-0001": {
       "title": "悬浮键盘位置尺寸修改防抖",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/input-method-framework-faq-0001",
       "hash": "159b43bbfa8ff80408bc07291ccf2b23511b5a177b2857953a40bea6af2bcb44"
+    },
+    "input-method-framework-faq-0002": {
+      "title": "如何关闭安全键盘",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/input-method-framework-faq-0002",
+      "hash": "f8496583168390ec132fa30f4f1e0f3e791f7cc3ba1cc112f230a2dc8d0ed777"
     },
     "input-method-subtype-guide": {
       "title": "输入法子类型开发指南",
@@ -84639,12 +86004,17 @@
     "linking-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/linking-kit-faq",
-      "hash": "816c5de61378ecd206e8e6e659b5f48bf3c5a0f18530632f29457a4e48843e82"
+      "hash": "1ad4a0c3b349289962ada792615b99f77c41786b567f5dc4c972c5da3c50cd97"
     },
     "linking-kit-faq-0001": {
       "title": "App Linking常见问题排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/linking-kit-faq-0001",
       "hash": "e0984bb8b8f7b2ed8e75547b952e298324eb5cb280e0bae20168cede211e954e"
+    },
+    "linking-kit-faq-0002": {
+      "title": "如何在上架之前测试AppLinking导向自己App的链接",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/linking-kit-faq-0002",
+      "hash": "da6be49316b458df6cb685bbfc78043a9df6994436c42b25653d847fe265522f"
     },
     "linx-api": {
       "title": "Linx Kit（灵犀加速库）",
@@ -84799,12 +86169,22 @@
     "liveview-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/liveview-kit-faq",
-      "hash": "d5b680b68bd16889c06e6cf368cb73904481ccf6aa782fc1a19a845a94441f3b"
+      "hash": "4ece91acc3fb22674125a56ed3254dc53724f70b4cb8744634d8f6efb29b5428"
     },
     "liveview-kit-faq-0001": {
       "title": "系统服务自动接入实况窗常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/liveview-kit-faq-0001",
       "hash": "2ef1ee7e3266e8832480fc227de82e3e5efa8ce9636ad4af1b488506005fea10"
+    },
+    "liveview-kit-faq-0002": {
+      "title": "实况窗内容自定义及胶囊图标配置常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/liveview-kit-faq-0002",
+      "hash": "e02496770c0eb0e3a0850a051305f0b1bc861336ab04fe414b7d58222d718d6c"
+    },
+    "liveview-kit-faq-0003": {
+      "title": "实况窗场景申请接入与显示同步问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/liveview-kit-faq-0003",
+      "hash": "8751c5d6718c65380855071b4af71b62a1ad18bb1c43b4b41aa59f99a2417325"
     },
     "liveview-kit-terminology": {
       "title": "Live View Kit术语",
@@ -84999,12 +86379,27 @@
     "location-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-faq",
-      "hash": "fdfdad509b02b4bc4f417f79a6cc1a3be62eb4198428d43e0793e89e7e100103"
+      "hash": "502e2481e012bc432ab1c8e4aa68fd3916365cc691f6a8887af303c661f48364"
     },
     "location-kit-faq-0001": {
       "title": "模拟器虚拟定位设置常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-faq-0001",
       "hash": "643d8ec7b4946a4e605fbd5e06adb656a62bf3ce5303d0e761d3c15c3eca005a"
+    },
+    "location-kit-faq-0002": {
+      "title": "定位服务持续定位常见问题与排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-faq-0002",
+      "hash": "2dbdd9c0bbf30a1227d602a35bff6963a80da54dd66878a57d22edde5b93ff48"
+    },
+    "location-kit-faq-0003": {
+      "title": "位置服务海拔高度获取与排查常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-faq-0003",
+      "hash": "54c03a589876d077f932afbfff667b324e72c85d874bb14bbcff96fb7d5407c0"
+    },
+    "location-kit-faq-0004": {
+      "title": "地理围栏功能使用与开通常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-faq-0004",
+      "hash": "f65f98407e3936a7203ba7c4a580e587b527536d926f2a4837e3d1dfc892adb7"
     },
     "location-kit-intro": {
       "title": "Location Kit简介",
@@ -85014,7 +86409,7 @@
     "location-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-troubleshooting",
-      "hash": "76b91ee5860565d8fca8b85db0c7ab85e0a938ec7bfe3173ae85c000904598b6"
+      "hash": "93f7cbb69416077e1a17291b0453d0d93caf060bb809d6dbdd3c54a653ac7727"
     },
     "location-kit-troubleshooting-0001": {
       "title": "定位与地图权限申请问题排查与解决",
@@ -85025,6 +86420,16 @@
       "title": "应用获取设备定位信息问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-troubleshooting-0002",
       "hash": "1d97882a80c6cbad6ec216ca992033b5e4343a8535a4724eeec4edfde1ff1b1a"
+    },
+    "location-kit-troubleshooting-0003": {
+      "title": "当前位置信息获取异常问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-troubleshooting-0003",
+      "hash": "fcfb332f12fa1fc48d4800ac9d9d70cf99718793216e21b3e90251d208bf8ca6"
+    },
+    "location-kit-troubleshooting-0004": {
+      "title": "获取当前海拔高度信息失败",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/location-kit-troubleshooting-0004",
+      "hash": "63de9f2b90a46967057c1e1d4faf4d834e231db89539517561f5dc9879ca059c"
     },
     "location-module": {
       "title": "模块",
@@ -85190,6 +86595,16 @@
       "title": "照片修复",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/lrsuperres-0000002819967047",
       "hash": "c239166a634366f52a4e62b7ec27737707b64efaafc96229d12c9ea0074b1448"
+    },
+    "machine-learning-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/machine-learning-kit-troubleshooting",
+      "hash": "6c2079bf8c749cad4c95992129421c436eb10d38bc14eeb2b00be4ebc6833412"
+    },
+    "machine-learning-kit-troubleshooting-0001": {
+      "title": "组件拉起智能体对话框问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/machine-learning-kit-troubleshooting-0001",
+      "hash": "c31699aa8f096bdac1a1be1f64775b8c723540f59e6c53baafbc20c22afe95b5"
     },
     "main-thread-jank-events": {
       "title": "主线程超时事件",
@@ -85419,7 +86834,7 @@
     "map-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq",
-      "hash": "753a7d6ae9742f446004f63ae77f9d2585033771ce606e6951402e29580bce62"
+      "hash": "3b91e91cd73b02cfdafd525c5fd3d05f81a0d8b1e7e87bc3e1e62d8bb1ed2c1b"
     },
     "map-kit-faq-0001": {
       "title": "地图Marker标记全场景常见问题",
@@ -85436,6 +86851,46 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq-0003",
       "hash": "92df090cd534b90b07f70d74a740067a52cbf079fd3038e6e5b9c92b984a4660"
     },
+    "map-kit-faq-0004": {
+      "title": "地图服务功能兼容与报错常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq-0004",
+      "hash": "93772393dbba8e2544e25467c03e1f7ca9e78d7b987d81a4d4446004ff50ebbe"
+    },
+    "map-kit-faq-0005": {
+      "title": "Map Kit使用报错1002600003如何解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq-0005",
+      "hash": "7083c6abb797d6c89d71ad2cb36828e58421935f27036fe6ebd6b88ae32a41bf"
+    },
+    "map-kit-faq-0006": {
+      "title": "坐标转换与定位偏差问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq-0006",
+      "hash": "68bae92e0d04897af4f530be5c5b21a64acfcccc46a4a93b39ed8675d7c2a56f"
+    },
+    "map-kit-faq-0007": {
+      "title": "Map Kit位置搜索报错与结果范围问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq-0007",
+      "hash": "3dff554fe41b6522a7935f18a23bf3115c1a30ed2d01b06c62fff97381b3143b"
+    },
+    "map-kit-faq-0008": {
+      "title": "地图相机移动监听问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq-0008",
+      "hash": "e43b6ef31a51287afde433c069b37e0d715e23bb5085bfd64466dec78eddc53d"
+    },
+    "map-kit-faq-0009": {
+      "title": "Map Kit地图绘制与交互问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq-0009",
+      "hash": "505a4479123e5258df41eb0da08e484a7a3690c5f0e2d668a7513f1314d3a6ec"
+    },
+    "map-kit-faq-0010": {
+      "title": "Map Kit坐标系与屏幕坐标获取问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq-0010",
+      "hash": "74c53f28e977fa4c98eee5cb3cf3b0f7cb606aa510f771f335603617cff3dc0d"
+    },
+    "map-kit-faq-0011": {
+      "title": "Map Kit离线地图与资源管理常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-faq-0011",
+      "hash": "55c87bd98531a2954ec5ea396df4ef2f7e3f0b794556c2627a4e24ded606d5d1"
+    },
     "map-kit-guide": {
       "title": "Map Kit（地图服务）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-kit-guide",
@@ -85444,12 +86899,37 @@
     "map-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-troubleshooting",
-      "hash": "e0b86b2ab4f4a5466462d72f210cd10a443509571f9db6baa6742a57f7cc79e6"
+      "hash": "fa1ef14e6edd7340267c4fa79cefe3a0621903e43427683f7fcf12726fb3eab5"
     },
     "map-kit-troubleshooting-0001": {
       "title": "Map Kit地图加载Marker不展示问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-troubleshooting-0001",
       "hash": "a274931e9fff6c99843f5b1e4aeb4731dc0933f5f372512b534105591490482f"
+    },
+    "map-kit-troubleshooting-0002": {
+      "title": "定位结果在地图上显示时存在偏差",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-troubleshooting-0002",
+      "hash": "9a0ecf58ff58caee403eab9285626bc7b77418a2b24d9692bbea008f38600e12"
+    },
+    "map-kit-troubleshooting-0003": {
+      "title": "地图标记点在缩放地图时发生位置偏移",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-troubleshooting-0003",
+      "hash": "341260cee5b2126ae8d52108fc9a70ef96c50e62fa60de196a8207a6a9613c5a"
+    },
+    "map-kit-troubleshooting-0004": {
+      "title": "Map Kit地图无法加载显示",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-troubleshooting-0004",
+      "hash": "3063c17a73147aa99b5e8a4bc1dbe33e5edd69a57f2c0dde3eb5c677c4860c63"
+    },
+    "map-kit-troubleshooting-0005": {
+      "title": "路径规划场景中绘制颜色渐变的路径，颜色不生效问题如何解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-troubleshooting-0005",
+      "hash": "2c8757a5673ad3da3d26db71751ce2646ee9cdb21827a47616807527e96be375"
+    },
+    "map-kit-troubleshooting-0006": {
+      "title": "搜索的地理位置信息不符合用户期望",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/map-kit-troubleshooting-0006",
+      "hash": "b436f08ca5c6da68bf8755f1388c918fbb016e1d96900a0fac3c29d8358939bc"
     },
     "map-language": {
       "title": "支持的语言",
@@ -85919,12 +87399,17 @@
     "mdm-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/mdm-faq",
-      "hash": "cb043acb0844a48e366aaed945b70fa426d1e973528fa5471652b72905a3cebf"
+      "hash": "2a6f8c75e2c0bd9306600cc95b653193a41ba6c88c6ba9c9d8de0a2bebce6b1f"
     },
     "mdm-faq-0001": {
       "title": "如何开展MDM应用测试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/mdm-faq-0001",
       "hash": "e44ba935861679b1e0141608f96f662dfad509e0b4e1ccdcb8d847da5ca085d6"
+    },
+    "mdm-faq-0002": {
+      "title": "MDM应用安装升级与双空间问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/mdm-faq-0002",
+      "hash": "4a057919804a1d5f1892ff314aac517d3ee7a6216a677dd872e7b2b309b773c2"
     },
     "mdm-kit": {
       "title": "MDM Kit（企业设备管理服务）",
@@ -86061,6 +87546,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-dev--c",
       "hash": "ad6510ea964ef06153cc7369a07dba2a419e506caf85761aae434074289ead8c"
     },
+    "media-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-kit-faq",
+      "hash": "b30534ede070b302ec4ab53f556f1b60c2fc8f05206e894349ba3a1a9b123ff6"
+    },
+    "media-kit-faq-0001": {
+      "title": "屏幕录制初始化及接口报错常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-kit-faq-0001",
+      "hash": "482a9f59491eef7d3decc163b1821814dab020c499eab9199e89934bfdc49561"
+    },
     "media-kit-frequently-asked-questions": {
       "title": "Media Kit常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-frequently-asked-questions",
@@ -86070,6 +87565,31 @@
       "title": "Media Kit简介",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-intro",
       "hash": "40c860e60e3dfc89c7ec68a87294b0e45e8da3bca96ee98c1d8e64347d6c5592"
+    },
+    "media-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-kit-troubleshooting",
+      "hash": "41b64372229442de75f5ece14a230d179e3a558da93c5203265014149d3b7ea8"
+    },
+    "media-kit-troubleshooting-0001": {
+      "title": "媒体文件存在多个格式后缀",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-kit-troubleshooting-0001",
+      "hash": "a0afa1c08151ae4c9003154662030b1fe78a3755126e95984adda59519b8cbda"
+    },
+    "media-kit-troubleshooting-0002": {
+      "title": "应用下发音频数据不及时导致音频卡顿或有杂音",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-kit-troubleshooting-0002",
+      "hash": "990f4125fff37a52ceb9bc6b931dd42af2659d3a8c8f9f1c7f6904117e950df3"
+    },
+    "media-kit-troubleshooting-0003": {
+      "title": "音频被收藏操作打断",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-kit-troubleshooting-0003",
+      "hash": "b7b62c00ff75152f1e4bb4cfb70b7353f1c0f7876ccdd211a3e061654467d86b"
+    },
+    "media-kit-troubleshooting-0004": {
+      "title": "点击音频播放按钮，音频未播放",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-kit-troubleshooting-0004",
+      "hash": "29b5ab7326e5f238de1a504f15959fedba1363125fe722316dc31c2fd77aceb4"
     },
     "media-library-api": {
       "title": "Media Library Kit（媒体文件管理服务）",
@@ -86104,7 +87624,7 @@
     "media-library-kit-faqs": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-faqs",
-      "hash": "362a4c1566ddceb7a4f88a6e7d0942be3b87c98f4068bfada57f8adaa6a51d6f"
+      "hash": "c8e6d9aac5064151205eb2e3d106f5c0cf4a3e40e70afcba7078fabb614f9915"
     },
     "media-library-kit-faqs-0001": {
       "title": "媒体资源保存常见问题",
@@ -86126,10 +87646,35 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-faqs-0004",
       "hash": "c05821f05267b052fb5af0c9233e4a3e0d9bc05d32451b2d4e4c8806318578a6"
     },
+    "media-library-kit-faqs-0005": {
+      "title": "如何实现动态照片压缩",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-faqs-0005",
+      "hash": "a0c8cf820dd711e1fb4917e6fc300491c21601442928834429a1829764ce8f03"
+    },
+    "media-library-kit-faqs-0006": {
+      "title": "系统图库图片重命名及按名称过滤常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-faqs-0006",
+      "hash": "26e6d515a7921a1d5586a24d20c6d175885bc9643e6b5463e1fce1c9a2966495"
+    },
+    "media-library-kit-faqs-0007": {
+      "title": "批量保存图片视频至相册权限弹窗常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-faqs-0007",
+      "hash": "66404785a4654bdc5f0837541f0125b3f3d0d87094302201e0bf9a11b8c67e34"
+    },
     "media-library-kit-frequently-asked-questions": {
       "title": "Media Library Kit常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-library-kit-frequently-asked-questions",
       "hash": "11e4d9303bbc972d805e808fbf92c8218b44cc6b5604878798adee91de78ee48"
+    },
+    "media-library-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-troubleshooting",
+      "hash": "3f2ec2695f8d3785578abcfe86972c736f0b4710a20b791aefeec23022062788"
+    },
+    "media-library-kit-troubleshooting-0001": {
+      "title": "保存视频失败",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-troubleshooting-0001",
+      "hash": "0f837e2227c7b7e10cae278fc9030388b72128afe45422ed8b9885b661aa4c60"
     },
     "media-library-module": {
       "title": "模块",
@@ -87124,7 +88669,7 @@
     "ndk-development-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq",
-      "hash": "c38ec47f6dfa60eea62d730c5ecd70caeaf3d8d47d754788efdc9d7bf2e3d40d"
+      "hash": "7e4a081d9557a2a4d22bce7393717e11a36b5740203bf89f77b2f9386b7166d9"
     },
     "ndk-development-faq-0001": {
       "title": "Native侧文件操作常见问题",
@@ -87160,6 +88705,16 @@
       "title": "如何通过AKI三方库实现ArkTS调用C/C++",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0007",
       "hash": "8fe6189101642c8bc56dfb5a90395d3692bba2790f8d0f7c431b9459dbf4a158"
+    },
+    "ndk-development-faq-0008": {
+      "title": "修改编译配置文件参数后导致so文件异常变大的问题如何处理",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0008",
+      "hash": "3204ce05f947475918de1294450b63cb084869e6ff852381dfae01015ab5509b"
+    },
+    "ndk-development-faq-0009": {
+      "title": "如何避免调用napi_release_threadsafe_function释放tsfn后js_cb被再次执行",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0009",
+      "hash": "05c0e87976641f3e5c08e48db3d7d4b1b5184c36c64f121aba74e88b28203ed6"
     },
     "ndk-development-overview": {
       "title": "NDK开发导读",
@@ -87684,7 +89239,7 @@
     "network-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq",
-      "hash": "7b98885c8abbdce3fdf85fda83c495a4f572c8c98acb33506b55ad55c4e7e91d"
+      "hash": "fbd700eab93c59088c19b6fd71b4a1d16c7d08a3b8e31ee0921639ae81fca3ce"
     },
     "network-kit-faq-0001": {
       "title": "WebSocket协议支持问题",
@@ -87716,6 +89271,76 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0006",
       "hash": "c8ce399fff7dcfad2e003441b8177027318522707f8f94ffd67353a63621e3be"
     },
+    "network-kit-faq-0007": {
+      "title": "UDP套接字绑定与广播网络限制排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0007",
+      "hash": "841b9b891aa287ddc15d28dfd34ed8dbf3e045ee15ddc4396fbafaadca064511"
+    },
+    "network-kit-faq-0009": {
+      "title": "RCP下载传参与流式接收常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0009",
+      "hash": "6ddd17779e405da9b364bef813a85d65864d9613f843ae43d0f2dee7719b18d8"
+    },
+    "network-kit-faq-0010": {
+      "title": "本地HTTP服务与投屏资源常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0010",
+      "hash": "3a1e48dd07de8ad4d71ad0dc228deda360faab55c931ba97939e55938b885265"
+    },
+    "network-kit-faq-0011": {
+      "title": "网络速度与质量获取及回调常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0011",
+      "hash": "db7f3f88ca8369ce2ca81230bb836d84719f062c63d8315962ba85fc161d7a7e"
+    },
+    "network-kit-faq-0012": {
+      "title": "流式请求接口使用与响应处理常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0012",
+      "hash": "52f6ed4df09ff1ed4b3c5a8657ad97a6a4231f202722d73439cb9258a35a97a1"
+    },
+    "network-kit-faq-0013": {
+      "title": "VPN DNS配置与安全逃生通道常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0013",
+      "hash": "4bb5904b89defbea19f561a326dd39eef518b62c640a07491482b8ef72707a8c"
+    },
+    "network-kit-faq-0014": {
+      "title": "是否可以用手机作为Socket服务器",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0014",
+      "hash": "ffbf6a717bbb6fad55e0d64c570402cb7554c3c84021b6c3016dcd043a55b09a"
+    },
+    "network-kit-faq-0015": {
+      "title": "应用切换到后台后VPN功能保活的解决方案",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0015",
+      "hash": "fc4eb5df0192df5dc84391535456903643f744f5ada266098524791cfbcf284a"
+    },
+    "network-kit-faq-0016": {
+      "title": "WebSocket弱网连接报错问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0016",
+      "hash": "ad63c10ca375d404290709dcce1aaf07a05f779084d9c0600cb42fb3d7be19fc"
+    },
+    "network-kit-faq-0017": {
+      "title": "应用后台保活与网络消息收发常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0017",
+      "hash": "5b15488f8616b6d0259c1811efa35dc7553b273e5256ce2b0dd2e8677ec9e482"
+    },
+    "network-kit-faq-0018": {
+      "title": "Native侧如何实现socket连接",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0018",
+      "hash": "cdbc63aa88a470197ae12101482bb5e9529ead47712ddfac26ffb24bb16deb2e"
+    },
+    "network-kit-faq-0019": {
+      "title": "网络代理配置获取与问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0019",
+      "hash": "5eae2fa2ac4aaf39bf5faa15abe97c34eb0b80f8999cd6305c8e85d25857c409"
+    },
+    "network-kit-faq-0020": {
+      "title": "套接字绑定与端口占用常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0020",
+      "hash": "a77fa4ea3e72ece470eb5a1e57cc09ce988b2a944d467bfe87e6a5dbd5f175c0"
+    },
+    "network-kit-faq-0021": {
+      "title": "HarmonyOS中如何使用SSE方式请求大模型流式数据",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0021",
+      "hash": "dadb5dc64a1767fcba62952a7e0cb77d1def8907abfe3aee4338fb3b28896bbd"
+    },
     "network-kit-network-connection-development-practice": {
       "title": "连接网络开发实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/network-kit-network-connection-development-practice",
@@ -87734,7 +89359,7 @@
     "network-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-troubleshooting",
-      "hash": "4f7acb95b3f64bd2726b31179d15250d53b04d53e4f781a2f183ed39acff406f"
+      "hash": "6361a28613e73fb10cdbdc62315b9c7608f747b63476e70374e4672b95024b4b"
     },
     "network-kit-troubleshooting-0001": {
       "title": "HTTP分片上传报错问题定位",
@@ -87750,6 +89375,41 @@
       "title": "Socket访问IPv6报错问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-troubleshooting-0003",
       "hash": "5fdf0c025a7f398ef19b0a45d9ac92b27f2b9e485c6dcb7531a0b04b33b18a7f"
+    },
+    "network-kit-troubleshooting-0004": {
+      "title": "应用前后台切换后出现通信不可达、网络异常",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-troubleshooting-0004",
+      "hash": "4c901489c7380c28835c0cea5ee7294758851abc04f1bd456aa6c31d2fbd6d2a"
+    },
+    "network-kit-troubleshooting-0005": {
+      "title": "网络恢复后，页面内容无法刷新",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-troubleshooting-0005",
+      "hash": "e0c4aa2c108a38b2d0f10b3dd05fc3118724662d756cbc03f491da6d5709df82"
+    },
+    "network-kit-troubleshooting-0006": {
+      "title": "解决调用mdns.removeLocalService移除mdns服务报错401问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-troubleshooting-0006",
+      "hash": "6711f60fb6be5cc5abf194208886816fcb69681d92133dab80054584807a6ebb"
+    },
+    "network-kit-troubleshooting-0007": {
+      "title": "WIFI环境下无法检测出IPv6地址",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-troubleshooting-0007",
+      "hash": "e1551d68e72f8a0d6d46c4ad1bd495d88debbfe41fd2dce8ef26ad1438825ac0"
+    },
+    "network-kit-troubleshooting-0008": {
+      "title": "如何解决Socket bind失败问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-troubleshooting-0008",
+      "hash": "e7de69f3948efd6667395a434eb50de58726b0075ebc8e13785da73a495f7383"
+    },
+    "network-kit-troubleshooting-0009": {
+      "title": "下载文件时，下载代理提示已下载完成，并且有实际下载内容，但是保存文件时为空",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-troubleshooting-0009",
+      "hash": "02ea568c3081399ef6b5c323a595dd7e3db3c2684c6a12604fba3db5383065aa"
+    },
+    "network-kit-troubleshooting-0010": {
+      "title": "如何解决TCPSocket发送数据报错\"send failed, socket is 72, errno is 32\"",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-troubleshooting-0010",
+      "hash": "fe37fd0e06a2ac01947792fecf90ab61f56616c47e5ef76edca1fffb16a3d1f4"
     },
     "network-module": {
       "title": "模块",
@@ -88189,7 +89849,7 @@
     "notification-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/notification-kit-faq",
-      "hash": "2eeda31ede5b911a660db51ee5c6bf5414221e63a2a96c9d8d5a4b7061f0dd41"
+      "hash": "f77839f978114a84eccfd756205fcb1f2e61dd992213e681e639054a67f8427f"
     },
     "notification-kit-faq-0001": {
       "title": "系统公共事件监听",
@@ -88200,6 +89860,31 @@
       "title": "用户通知服务常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/notification-kit-faq-0002",
       "hash": "7fa47008425b39d870a10edf5767a569c9dc58ad7746f60165254afa4d9dc07f"
+    },
+    "notification-kit-faq-0003": {
+      "title": "应用上架审核驳回常见问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/notification-kit-faq-0003",
+      "hash": "9a4980e9dd79e41ce3012a432e1fd7f4487bc008139bf2966807154c6b2f32a9"
+    },
+    "notification-kit-faq-0004": {
+      "title": "应用内提示音与音效播放常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/notification-kit-faq-0004",
+      "hash": "2c126e5bc6ce1114c40198cbf8056f78f4e7dee5270278ce890fcd624193d50b"
+    },
+    "notification-kit-troubleshootin-0001": {
+      "title": "应用通知点击跳转异常",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/notification-kit-troubleshootin-0001",
+      "hash": "ba305ba5252d3108391333f56a7e37e054c389a4b31a84246bac9f4db005559a"
+    },
+    "notification-kit-troubleshootin-0002": {
+      "title": "通知消息的角标信息显示不正确",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/notification-kit-troubleshootin-0002",
+      "hash": "52243337149966946de51cfc0c6e1bd822c3ad4c0b59ecb310074f7f87582770"
+    },
+    "notification-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/notification-kit-troubleshooting",
+      "hash": "0559a274de20ac858c913201769ee69e1accf728d9946e2e15f3640dd8e16727"
     },
     "notification-module": {
       "title": "模块",
@@ -89219,7 +90904,7 @@
     "package-structure-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/package-structure-faq",
-      "hash": "e16fd307fadf3a7e37f9f5acf01b4194cd1c0fc44ea06817e95a4d626ec29baa"
+      "hash": "22c25f1500feb7d92aa2d821f6fb7838be341c178d2a657466716ba82882d3f6"
     },
     "package-structure-faq-0001": {
       "title": "应用安装状态检查常见问题",
@@ -89270,6 +90955,11 @@
       "title": "HAP/HAR/HSP包常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/package-structure-faq-0010",
       "hash": "acab79fcb1e16887fbe0fa17465b165ecd19a73a764060bc4ad0ecc6c16924d4"
+    },
+    "package-structure-faq-0011": {
+      "title": "如何解决HAR包资源被覆盖问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/package-structure-faq-0011",
+      "hash": "7d17c52f324a987518e14a6e75bbf0fde430c4978333f99892043eb44dc3d6c8"
     },
     "packaging-configuration-csharp-0000002395350565": {
       "title": "打包配置（C#）",
@@ -89874,12 +91564,22 @@
     "payment-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/payment-kit-faq",
-      "hash": "a21a61b8e03ed1ef28d1617ae63f831a041d3970cc24dea2b3b9be6a7886cee3"
+      "hash": "bae48304f7cc9a5c05c43231797d48eddaea435d2248cc6292de6c97a1060394"
     },
     "payment-kit-faq-0001": {
       "title": "收银台支付报错排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/payment-kit-faq-0001",
       "hash": "ebcc1788d538a4a1487ce8a29b813938315c56adb4e18a596df3a73e9a654e34"
+    },
+    "payment-kit-faq-0002": {
+      "title": "华为钱包与华为支付区别及常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/payment-kit-faq-0002",
+      "hash": "3a5516191efac768151128cb4644430afa1f05572c741cac53b8fa7ddb5c74b8"
+    },
+    "payment-kit-faq-0003": {
+      "title": "华为支付商户号无效与商户类型问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/payment-kit-faq-0003",
+      "hash": "5614692499adeec7d35919e6cee940524698212d04dfa3badac01c5e881315d7"
     },
     "payment-kit-guide": {
       "title": "Payment Kit（鸿蒙支付服务）",
@@ -90681,10 +92381,30 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-isencrypt-removesecurity",
       "hash": "7e56039ece7c83ff246334c77a1930c119e20f3b379ee9bf3b098d1b706f019d"
     },
+    "pdf-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/pdf-kit-faq",
+      "hash": "d8c1b71768d99ed6a6c2700aa2d096e55985bcf50cb107cab170c85555e9c478"
+    },
+    "pdf-kit-faq-0001": {
+      "title": "PDF预览缩略图展示常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/pdf-kit-faq-0001",
+      "hash": "d74a33cb6fb732e1da6b895df629c82a9c4f4784b7820f9a9e06e5b1630d35e2"
+    },
     "pdf-kit-guide": {
       "title": "PDF Kit（PDF服务）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-kit-guide",
       "hash": "5c7c3cf8c8eeeb5d5454ca10d35858f09bb1c3bdf3c8fe6b8b48845f23c0e29a"
+    },
+    "pdf-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/pdf-kit-troubleshooting",
+      "hash": "77cc9f7ae30643775cbe91a01838e613edbc216db7edba91de69a4a1de2330d7"
+    },
+    "pdf-kit-troubleshooting-0001": {
+      "title": "HarmonyOS PDF预览空白与组件报错问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/pdf-kit-troubleshooting-0001",
+      "hash": "c0232ea29f9605d85e6a9dea39cf4a5eb23d06bea4935c3f6f6433ebf733397d"
     },
     "pdf-open-document": {
       "title": "打开和保存PDF文档",
@@ -91171,10 +92891,20 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0004",
       "hash": "978ad33b8995d807d8fbe4603fdf9fbbd83addfd2fda7391f54ed1b0621e3155"
     },
+    "performance-troubleshootin-0005": {
+      "title": "横竖屏切换卡顿问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0005",
+      "hash": "39ec2d8d35be28a7a6d4a9444a665c958036d5c07ba78fb74885f2969bc4fc9e"
+    },
+    "performance-troubleshootin-0006": {
+      "title": "如何获取CPU使用率",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0006",
+      "hash": "12a56c6b9fdbb33a3c20c7747a26c17eaf3f2e9c7c0e99270d5e399e9ae6a64a"
+    },
     "performance-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshooting",
-      "hash": "26130abb547a35bf6df65f82bbb8aaf88c92bfb85bbc8a2773d3b17bf1ac836c"
+      "hash": "63c6ec2860e87085fe771aca9a86fcd707478b968eaeaaf68afd5cd2b68273fe"
     },
     "perftest-guideline": {
       "title": "白盒性能测试框架使用指导",
@@ -92281,6 +94011,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-introduction",
       "hash": "d79d5748d5e2f5d2ec5ae866aa04781a743209c2ba68393ed6383365f946edf3"
     },
+    "preview-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/preview-kit-faq",
+      "hash": "252ffff3f2d3546bb89a6a9e7159dc66ac579733cae0f77a6108bb736bfe39ca"
+    },
+    "preview-kit-faq-0001": {
+      "title": "如何实现通过文件选择器（FilePicker）选择文件进行预览",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/preview-kit-faq-0001",
+      "hash": "5b3f7cb8c065542365c2d07327488bfba0110bdc4bfc9cf4231ded57d25b81a1"
+    },
     "preview-kit-glossary": {
       "title": "Preview Kit术语",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-kit-glossary",
@@ -92290,6 +94030,16 @@
       "title": "Preview Kit（文件预览服务）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-kit-guide",
       "hash": "9fe9127cd4efc71e31748ac808c04a5a145631ad26095112bfdbc2025c16f894"
+    },
+    "preview-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/preview-kit-troubleshooting",
+      "hash": "301c59c828b4cbec1eefc58320ffa8058c092c39ca924ffea9076cf3a7522292"
+    },
+    "preview-kit-troubleshooting-0001": {
+      "title": "Preview Kit预览文件失败",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/preview-kit-troubleshooting-0001",
+      "hash": "83a6db96f8a3c4bf1e1159e2fd791919bcd207c91ace77e65bac4f9f58ae7ff2"
     },
     "preview-openfileboost": {
       "title": "文件打开加速（C/C++）",
@@ -92834,12 +94584,27 @@
     "push-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-faq",
-      "hash": "6d14ef1b4ea27202bf669026e6bb19945f240afa3555e1b80856e3f8a2dd4e7c"
+      "hash": "ffafc5a36b6dfc7cc2531a8058bb31da4e7e11315ce7eb35c48e228ee1b0e927"
     },
     "push-kit-faq-0001": {
       "title": "Push Kit推送服务接入常见错误码和解决方案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-faq-0001",
       "hash": "f9570aa31d0fe54a78ec4dfaf442feff1bcb06f461cb4bc34d18c546a7f031a4"
+    },
+    "push-kit-faq-0002": {
+      "title": "鸿蒙推送版本兼容与令牌鉴权问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-faq-0002",
+      "hash": "dcd2734f265ecf76ca6328830f21848d98f86abada4871045866b2069e75c709"
+    },
+    "push-kit-faq-0003": {
+      "title": "如何判断APP是用户通过点击通知栏推送而唤起的",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-faq-0003",
+      "hash": "65a5e0886c38dd2e873ae6248159b6917799fa7264c2fbe5e2e94c0ab130593a"
+    },
+    "push-kit-faq-0004": {
+      "title": "消息推送回执、限制与管控问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-faq-0004",
+      "hash": "11a97b374f14c9eb7133c866a6b73d7068e617c7e8000d279a32424919ef158b"
     },
     "push-kit-guide": {
       "title": "Push Kit（推送服务）",
@@ -92859,12 +94624,22 @@
     "push-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-troubleshooting",
-      "hash": "b3528a968fb90e0f6334e95c86c50b77b488a2674ad227921e01a2ea88f51251"
+      "hash": "c06eaaac50aba0e97ea416019d6ea0b857a2e2fe5585e59e48cc946a9894664f"
     },
     "push-kit-troubleshooting-0001": {
       "title": "消息推送后手机未收到消息提示怎么处理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-troubleshooting-0001",
       "hash": "506d0e1c41a40653c77381d6b8e21c05d240b46f1ec4681704b238b649e7b939"
+    },
+    "push-kit-troubleshooting-0002": {
+      "title": "进入应用阅读消息后，下滑通知栏中的消息通知没有自动消失",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-troubleshooting-0002",
+      "hash": "be2388240c7cba09fea70825bfd41ea83f5fc187d2aa80e8f4459a1f351bd92d"
+    },
+    "push-kit-troubleshooting-0003": {
+      "title": "设备收不到服务端手动推送的离线消息",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-troubleshooting-0003",
+      "hash": "0216339fe8eb874f281f0bb132aae276544284c8b9229a0562f1a1f8bfebbb6c"
     },
     "push-mdm": {
       "title": "推送MDM消息",
@@ -93724,12 +95499,22 @@
     "remote-communication-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/remote-communication-faq",
-      "hash": "8cf4372d96141549cd649150174bdaaf1c69ad2f510f9402b1cccf75920ce106"
+      "hash": "5c36561752136f0fbcf5023536b24070d3ffdf4d42320adda7f285c3b26490f4"
     },
     "remote-communication-faq-0001": {
       "title": "rcp如何实现文件上传",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/remote-communication-faq-0001",
       "hash": "1416296009b624fa1a22b6cf2fc32d09c3f7395c41234064b4d201f8e8644d82"
+    },
+    "remote-communication-faq-0002": {
+      "title": "ArkTs中如何使用切面编程",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/remote-communication-faq-0002",
+      "hash": "2f8159d21254320fda0450eab7c85efdd51f34d7f21fdf85ad12c50372de0bc2"
+    },
+    "remote-communication-faq-0003": {
+      "title": "RCP请求异常、长连接与请求机制常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/remote-communication-faq-0003",
+      "hash": "acda3a1fcaa2e3f8693a3e104571fcfc13fa561e6448da28d9703573b7dfc624"
     },
     "remote-communication-filetransfer": {
       "title": "文件上传下载",
@@ -93870,6 +95655,16 @@
       "title": "基于TracingConfiguration实现性能维测",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/remote-communication-tpms",
       "hash": "a8b0cfbb901e81c70a4c021f73fd4f2b1307248f3519c0eca7c3171b72242411"
+    },
+    "remote-communication-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/remote-communication-troubleshooting",
+      "hash": "02eab1fe87b52ca3ca3ce2e9a75e32cb9c8bdaa310e7d126bc95b601bbd8af02"
+    },
+    "remote-communication-troubleshooting-0001": {
+      "title": "rcp请求未正常执行且catch未捕获异常",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/remote-communication-troubleshooting-0001",
+      "hash": "1547b9694026f5c725aa8029d4af338f9f39338feb86a782e87557a10a460452"
     },
     "remote-communication-urpc": {
       "title": "URPC场景",
@@ -94814,12 +96609,17 @@
     "scan-kit-faq": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/scan-kit-faq",
-      "hash": "c6f9f46048dffc9480fae3864089c4ed2288ced61183ddb81d38fbed9d9fcfcb"
+      "hash": "7a9d966f9215ec921cb962e04d63518ccff2ce0688b567046abd6dbefdbeca60"
     },
     "scan-kit-faq-0001": {
       "title": "自定义界面扫码黑屏问题排查与解决",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/scan-kit-faq-0001",
       "hash": "b02e2bf7cb3b7bbc4878f8b28da3430a25fb3f7eeab880c9df50b0f615eebeb8"
+    },
+    "scan-kit-faq-0002": {
+      "title": "如何解决自定义扫码只能扫描一次-无法持续扫码的问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/scan-kit-faq-0002",
+      "hash": "135b29803bb2ffedaad96d78ef59b838cb5bdae86c1aaa607fa14e611c44d138"
     },
     "scan-kit-guide": {
       "title": "Scan Kit（统一扫码服务）",
@@ -95636,10 +97436,30 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/sensor-service-kit-faq-0001",
       "hash": "7bb3d6faba64242329fe7c0d8e4da9aad8d9294cb8a5c6edb01aca4945e12e19"
     },
+    "sensor-service-kit-faq-0002": {
+      "title": "设备传感器列表获取与心率支持常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/sensor-service-kit-faq-0002",
+      "hash": "fca60a2384ade8160d16e57b61b1f094c28ca6fba7cd24e3ea70debdddc9ee83"
+    },
+    "sensor-service-kit-faq-0004": {
+      "title": "如何实现接近身体自动灭屏的功能",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/sensor-service-kit-faq-0004",
+      "hash": "e0c5fc7c0ce4757c35e4d5157e4fde29e9953b7115d0d62893495eae776d7b1b"
+    },
     "sensor-service-kit-faqs": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/sensor-service-kit-faqs",
-      "hash": "39beb886a3434ade2890f746569d7660f339aca444b8fd2bd7aa817cf426b8af"
+      "hash": "f467dd698c36f22833bd9b9490e6b028193fa9b079f6cd2e1437bd36cac1957d"
+    },
+    "sensor-service-kit-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/sensor-service-kit-troubleshooting",
+      "hash": "63d30c4cca04bbf11762be230fbf1e7cfb8ce29fe3b5c5132e732d90edbc92c2"
+    },
+    "sensor-service-kit-troubleshooting-0001": {
+      "title": "应用屏幕旋转行为异常的定位与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/sensor-service-kit-troubleshooting-0001",
+      "hash": "b233ec08d5463c8c6d4a51921a439039dc13c04a690f7feae965b2bb6f0d2ae3"
     },
     "sensor-service-module": {
       "title": "模块",
@@ -96144,12 +97964,17 @@
     "share-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/share-kit-faq",
-      "hash": "6601a7522d408608ee6d4468dc74045ec6a4c05405af40d69903a2ecc523276c"
+      "hash": "5d20395a46576181d568ddeeeabb25af690c771af141baa09f43d6b93ec225c2"
     },
     "share-kit-faq-0001": {
       "title": "系统分享与数据接收常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/share-kit-faq-0001",
       "hash": "8bfea3acc0c5e06443d7ce0981305563010c5de88f2fa0d5781fc6a77dc5cf1e"
+    },
+    "share-kit-faq-0002": {
+      "title": "碰一碰分享及数据互传问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/share-kit-faq-0002",
+      "hash": "8c103fb0d26695f1d4c181e84b6e68825257bbb5945fe5e31e005eacebeaf27e"
     },
     "share-kit-guide": {
       "title": "Share Kit（分享服务）",
@@ -96329,12 +98154,27 @@
     "simulator-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-faq",
-      "hash": "05c40df17c42722311873cae38499183f6f7a7743629a49c2f87ca8b8bd16d78"
+      "hash": "64391d48267b387c5f540fe6bb830dceda64364603b6441cbe7e5cfc7aa470fa"
     },
     "simulator-faq-0001": {
       "title": "模拟器真机预览器调试差异常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-faq-0001",
       "hash": "00bf722e84e03fcc112388347ac16af9a0112a401fa55c49f30e4ea1742a5fa2"
+    },
+    "simulator-faq-0002": {
+      "title": "工程配置与API版本不匹配报错常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-faq-0002",
+      "hash": "963b6ea375394a8ffc670c2b4873f061914bd10e47ebed0bbb3fa937c3a560b8"
+    },
+    "simulator-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-troubleshooting",
+      "hash": "a7a9b8328d245ff4a0afbb3ee7143ad102df9184e4d1e68b14b4c1d063bae522"
+    },
+    "simulator-troubleshooting-0001": {
+      "title": "模拟器无法连接网络问题定位",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/simulator-troubleshooting-0001",
+      "hash": "0c865388299854e15a6ad7da5b7c0ee27e408c7d1c64cdb229093d4b8c324df6"
     },
     "single-0000001931995708": {
       "title": "修改单个商品",
@@ -96751,10 +98591,30 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/sta-development-guide",
       "hash": "f4228e589f0440df24bc2701f96da85d1f4e95e06deea98d519e389eb22020ce"
     },
+    "stability-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-faq",
+      "hash": "405b1af356d734118b84f26d051b0747ee0ba0722b586296a6396e9031354296"
+    },
+    "stability-kit-faq-0001": {
+      "title": "应用闪退无faultlog日志，如何定位解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-faq-0001",
+      "hash": "f9ec0b64a5c5348318b09ac73cb33b216e25522e8d55860571e99f1a13916855"
+    },
+    "stability-kit-faq-0003": {
+      "title": "hilog日志查看与输出问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-faq-0003",
+      "hash": "95cb3ccdec1e54c67718d9668c36e3ea5d75fc72d7f67041194cfd2a0077eef4"
+    },
+    "stability-kit-faq-0004": {
+      "title": "如何通过hdc命令获取当前真机调试的页面信息",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-faq-0004",
+      "hash": "201c5cde1e3a28f1364b33b0857dbad3ce2f0ff2eedc2ded5a00133bf4ce0291"
+    },
     "stability-kit-troubleshooting": {
       "title": "故障排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting",
-      "hash": "fde366d11b98f4402f93bd3455a5d1c81d2956fc52c537e2259fbc2752ca8430"
+      "hash": "15dd2514457439f1423a268038e12d0f78499c2dabbed861fb2f0aa72643b0c8"
     },
     "stability-kit-troubleshooting-0001": {
       "title": "hdc file recv命令接收文件失败问题排查与解决",
@@ -96800,6 +98660,51 @@
       "title": "应用卡死问题定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0009",
       "hash": "88c5983c2dbf0232cfd2a1c7bcbba0b3027ecae42be44ad2329746327c53ab67"
+    },
+    "stability-kit-troubleshooting-0010": {
+      "title": "使用PersistenceV2.globalConnect获取持久化数据时应用闪退",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0010",
+      "hash": "09d29960a8b6a3ce3fee40349cbceaf75b01384091a23d2375ade4a3e2e6bda5"
+    },
+    "stability-kit-troubleshooting-0011": {
+      "title": "未申请JIT权限导致应用卡死在启动页",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0011",
+      "hash": "223ea16e124c3e472e0f9cb69b33dfe97b61d1a20d6fec46b9bb484c8fb0a039"
+    },
+    "stability-kit-troubleshooting-0012": {
+      "title": "点击桌面图标跳转到设置界面",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0012",
+      "hash": "98eef35a61d1f67c5263b02e02445dc8b3326375acc2010728866449b5092020"
+    },
+    "stability-kit-troubleshooting-0013": {
+      "title": "点击音频播放按钮，应用无响应",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0013",
+      "hash": "fa021fe8a8dfb68a9edb00eb61787a56a3ee2fc56f1d5168f014c7dc1f82e3b7"
+    },
+    "stability-kit-troubleshooting-0014": {
+      "title": "aa命令常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0014",
+      "hash": "294f86541c9cad9434e4384441da50aeb149c1252fd6c58a9a1c455069639379"
+    },
+    "stability-kit-troubleshooting-0015": {
+      "title": "扫码及相机流时序异常问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0015",
+      "hash": "f122b21518fbaf0c5ad24e1e36f3ef86524b1bbcb6d0a5704a1679fd8ce2d646"
+    },
+    "stability-kit-troubleshooting-0016": {
+      "title": "内存泄漏-ion(KERNEL_MEMORY)问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0016",
+      "hash": "8237be54981ab1fa1a3dd2e184e2d0f7fa1fde823939c39e13897a2e91fb24e5"
+    },
+    "stability-kit-troubleshooting-0017": {
+      "title": "OOM内存溢出多场景问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0017",
+      "hash": "066aaaf4ea4e56a6ebfa9d99dd4ffc37aa4d890bd30c75cffc50ab18786374b7"
+    },
+    "stability-kit-troubleshooting-0018": {
+      "title": "应用多场景异常信号闪退问题排查与解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0018",
+      "hash": "b8846b5b950d66bc082a75cd35cabdc4da8fc997c555a4a2516fbe29bb52fb74"
     },
     "stability-testing": {
       "title": "稳定性测试",
@@ -97895,6 +99800,71 @@
       "title": "管理团队账号与成员账号",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/team-0000002476725124",
       "hash": "0bafde36f432253f71edfd32bb7cd31b668f1a73156d3a2575ec3ecda1b4c745"
+    },
+    "technology-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq",
+      "hash": "a1d4648d565419c9fa08e42d502efa455880d93187ed59b3e0d788e7a45ea62a"
+    },
+    "technology-faq-0001": {
+      "title": "元服务如何将PixelMap数据保存到系统相册中",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0001",
+      "hash": "ebd923d86153f0ccbaf2c3250dbb458b1190d09d328fd13d1d2f03c82681460a"
+    },
+    "technology-faq-0002": {
+      "title": "应用与元服务拉起跳转及运行模式常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0002",
+      "hash": "2a61e4f322f7e0bfc4e621cbd537b74bfb505c4bb7e9b35fff40de0a9092d3d6"
+    },
+    "technology-faq-0003": {
+      "title": "ASCF元服务IAP Kit接入常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0003",
+      "hash": "7b9b2dde5d1804641d598ee95ca620929b50a7b8421bc826daeff4b9bb17ddeb"
+    },
+    "technology-faq-0004": {
+      "title": "元服务沙箱文件查看与模拟器支持常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0004",
+      "hash": "26c1674a043c4fa5cee7149e0897b8b76e2fa482aa699e212d3f0e2d2496f148"
+    },
+    "technology-faq-0005": {
+      "title": "元服务胶囊位置尺寸获取与覆盖问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0005",
+      "hash": "1b2a0977167c66d5cee1e4a66cf0ca72db307ce77641b9ea70212eb5e095273f"
+    },
+    "technology-faq-0006": {
+      "title": "元服务web-view与H5交互适配问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0006",
+      "hash": "82ed4e8181bf1aa71de456e3cae2c72109f34b2543d4cc47415bffb4ca5aaf88"
+    },
+    "technology-faq-0008": {
+      "title": "元服务ArkTS与H5交互跳转常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0008",
+      "hash": "1b4479ce1f41317ebdfc0a22459d154774b1156f52ebe1366ba29d82d19a6acf"
+    },
+    "technology-faq-0009": {
+      "title": "元服务卡片数据刷新问题排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-faq-0009",
+      "hash": "3e02553a63c57f2562e47d5d95a1813c44b74f68dd3b1a2ccfd8dafcdffc35b1"
+    },
+    "technology-troubleshooting": {
+      "title": "故障排查",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting",
+      "hash": "5736bfa1ae2ecc6cd953b346d1bf1dfb0444c40720296ca59896e566e604afed"
+    },
+    "technology-troubleshooting-0001": {
+      "title": "元服务加载H5页面白屏如何解决",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting-0001",
+      "hash": "cd1d914b0fe68826c25fa2bde89c34800445bec193f8c97ff33dc32316b39c68"
+    },
+    "technology-troubleshooting-0003": {
+      "title": "服务卡片加载图片不显示",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting-0003",
+      "hash": "b368d16d6d49bb017fd6bd41edca40ce519d7544557ce1b5061b28b47ceca4af"
+    },
+    "technology-troubleshooting-0004": {
+      "title": "uniapp框架适配ASCF元服务后，服务直达卡片无法跳转至指定页面",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting-0004",
+      "hash": "23d903f5b82f060ee21b6d04e05e9122a05ae2a3ca6b6d3e90e44bf924629fba"
     },
     "telephony-api": {
       "title": "Telephony Kit（蜂窝通信服务）",
@@ -101286,6 +103256,26 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/user-authentication-kit",
       "hash": "adfaf071d8d5ec5960ed86db8d16464ff0a0e4c461c42c7fcce4f26a572c4182"
     },
+    "user-authentication-kit-faq": {
+      "title": "常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/user-authentication-kit-faq",
+      "hash": "0ec2330e9147a5bbedf825845a4aae39cec87f5204da01837203e41f0a652f35"
+    },
+    "user-authentication-kit-faq-0001": {
+      "title": "指纹登录指纹变化检测与认证前确认常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/user-authentication-kit-faq-0001",
+      "hash": "79172bac128d1239269d2f421c38443b2c2ac79b8e5030ff3e0c13bf95c05498"
+    },
+    "user-authentication-kit-faq-0002": {
+      "title": "生物认证功能配置回调常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/user-authentication-kit-faq-0002",
+      "hash": "164d2c1be7662cd8d27e2b567ef358f5488a05673746d3d4955696d46e2f03c1"
+    },
+    "user-authentication-kit-faq-0003": {
+      "title": "指纹登录错误、超时及锁定常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/user-authentication-kit-faq-0003",
+      "hash": "0065a9081b7ad54973202c22c1dfdfd0d3f7bc89a6b82640ee179690e6b2de88"
+    },
     "user-authentication-overview": {
       "title": "User Authentication Kit简介",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/user-authentication-overview",
@@ -101869,7 +103859,7 @@
     "vision-kit-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/vision-kit-faq",
-      "hash": "5c68ecbf287cbaca0de509263bfa8027adfe023fa580a0e0ff84ff41d8d84a3f"
+      "hash": "0a97dfbb2e2b9e61b3444d3ae4b6eb71e4fdfe2fdffe14461066cbf68e7c1782"
     },
     "vision-kit-faq-0001": {
       "title": "卡证识别PixelMap转换问题排查",
@@ -101880,6 +103870,16 @@
       "title": "AI识图识别沙箱图片问题排查",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/vision-kit-faq-0002",
       "hash": "0b9c0ce84630003a413752b0f75946356d7e6662b46eb94a8f52f958f79daa22"
+    },
+    "vision-kit-faq-0003": {
+      "title": "视觉服务文档识别与表格提取常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/vision-kit-faq-0003",
+      "hash": "aaa440c172c348135ad936fe9086a946aba2664bb1cf98af45a1cd3cea1f12d0"
+    },
+    "vision-kit-faq-0004": {
+      "title": "人脸活体检测接入与安全常见问题",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/vision-kit-faq-0004",
+      "hash": "296d1ba3b94b46e1804d9052de6dc7f75c32c327562a4f1c5a1e10bad4e64f70"
     },
     "vision-kit-guide": {
       "title": "Vision Kit（场景化视觉服务）",

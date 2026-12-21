@@ -10,6 +10,9 @@
 - [音频（Audio）](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-audio-kit)
  
  
+- [媒体（Media ）](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-media-kit)
+ 
+ 
 - [音视频播控（AVSession）](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-avsession-kit)
  
  

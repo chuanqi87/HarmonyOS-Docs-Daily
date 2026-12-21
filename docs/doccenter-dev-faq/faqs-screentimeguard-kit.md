@@ -7,4 +7,4 @@
  
  
  
-- [屏幕时间守护服务的策略设置与使用时长查询](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-screentimeguard-1)
+- [常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-screentimeguard-kit-faq)

@@ -9,13 +9,4 @@
  
  
  
-- [如何解决华为开屏广告闪屏问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ads-1)
- 
- 
-- [激励广告回调中无法弹出Toast弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ads-2)
- 
- 
-- [如何解决获取OAID异常的问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ads-3)
- 
- 
-- [如何解决开屏广告未生效](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ads-4)
+- [常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ads-kit-faq)

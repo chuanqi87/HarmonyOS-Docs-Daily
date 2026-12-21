@@ -25,3 +25,12 @@
  
  
 - [ArkWeb网页音频播放中断与续播适配](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0006)
+ 
+ 
+- [系统媒体音量调节与后台控制常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0007)
+ 
+ 
+- [怎么在播放音频时不打断其他APP音频](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0008)
+ 
+ 
+- [如何判断设备正在播放音频](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0009)

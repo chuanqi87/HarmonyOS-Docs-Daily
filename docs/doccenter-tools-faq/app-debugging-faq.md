@@ -49,3 +49,12 @@
  
  
 - [DevEco Studio安装HAP报错FileTransfer Failed问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0014)
+ 
+ 
+- [云真机调试黑屏及告警问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0015)
+ 
+ 
+- [Hypium中，如何判断当前屏幕为横屏或竖屏](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0016)
+ 
+ 
+- [如何搭建远程真机平台](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0017)

@@ -19,3 +19,9 @@
  
  
 - [H5页面加载缓慢](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0004)
+ 
+ 
+- [横竖屏切换卡顿问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0005)
+ 
+ 
+- [如何获取CPU使用率](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/performance-troubleshootin-0006)

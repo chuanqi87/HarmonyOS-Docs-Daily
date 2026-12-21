@@ -35,3 +35,6 @@
  
  
 - [HAP/HAR/HSP包常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/package-structure-faq-0010)
+ 
+ 
+- [如何解决HAR包资源被覆盖问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/package-structure-faq-0011)

@@ -7,7 +7,4 @@
  
  
  
-- [无障碍开发（Accessibility）](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-accessibility-kit)
- 
- 
-- [本地化开发（Localization）](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-localization-kit)
+- [常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-localization-kit-faq)

@@ -104,3 +104,6 @@
  
  
 - [如何解决编译报错“ Error: 'icon' value `$media:icons` invalid value.”的问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0034)
+ 
+ 
+- [HAP安装与元服务缓存清理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0035)

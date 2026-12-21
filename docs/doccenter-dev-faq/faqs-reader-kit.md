@@ -9,10 +9,4 @@
  
  
  
-- [Reader Kit获取书籍具体页数](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-reader-1)
- 
- 
-- [Reader Kit中PageDataInfo的startDomPos或endDomPos值的含义是什么](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-reader-2)
- 
- 
-- [Reader Kit（阅读服务）支持的能力及使用注意事项](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-reader-3)
+- [常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-reader-kit-faq)

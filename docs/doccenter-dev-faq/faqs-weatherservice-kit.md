@@ -9,4 +9,7 @@
  
  
  
-- [查询天气数据失败怎么解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-weatherservice-1)
+- [常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-weatherservice-kit-faq)
+ 
+ 
+- [故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-weatherservice-kit-troubleshooting)

@@ -44,3 +44,21 @@
  
  
 - [LazyForEach懒加载界面不刷新问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0013)
+ 
+ 
+- [Pura X设备人脸识别黑屏](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0014)
+ 
+ 
+- [PC上不能通过鼠标控制图片滑动](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0015)
+ 
+ 
+- [TextInput输入与粘贴异常问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0016)
+ 
+ 
+- [侧滑返回关闭退出异常问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0017)
+ 
+ 
+- [分栏模式下，页面切换无响应](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0018)
+ 
+ 
+- [点击跳转按钮无反应](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0019)

@@ -22,3 +22,9 @@
  
  
 - [图片压缩转换与Base64处理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0005)
+ 
+ 
+- [如何实现将图片分割成九宫格并保存至图库](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0006)
+ 
+ 
+- [PixelMap图像变换与方向问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0007)

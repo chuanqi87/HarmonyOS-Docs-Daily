@@ -17,3 +17,6 @@
  
  
 - [蜂窝通信（Telephony）](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-telephony-kit)
+ 
+ 
+- [星闪（NearLink）](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-nearlink)

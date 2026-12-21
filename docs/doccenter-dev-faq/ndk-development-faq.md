@@ -28,3 +28,9 @@
  
  
 - [如何通过AKI三方库实现ArkTS调用C/C++](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0007)
+ 
+ 
+- [修改编译配置文件参数后导致so文件异常变大的问题如何处理](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0008)
+ 
+ 
+- [如何避免调用napi_release_threadsafe_function释放tsfn后js_cb被再次执行](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0009)

@@ -28,3 +28,15 @@
  
  
 - [蓝牙SPP传输网络图片常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0007)
+ 
+ 
+- [Pocket2和PuraX机型进行UI适配，怎么区分](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0008)
+ 
+ 
+- [USB设备与串口访问报错排查常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0009)
+ 
+ 
+- [上传下载选型与任务管理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0010)
+ 
+ 
+- [剪贴板复制粘贴权限与安全管控常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0011)
