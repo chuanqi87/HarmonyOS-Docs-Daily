@@ -108,7 +108,7 @@ store:
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/9docPyqpTAqMcsAdzMCWqA/zh-cn_image_0000002821823445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/oaSVAYSlQKmXaf5JBqs58w/zh-cn_image_0000002810430038.png)
  
 
  

@@ -11,7 +11,7 @@ Command Line Tools集合了HarmonyOS应用开发所用到的系列工具，包�
 
 请前往[下载中心](https://developer.huawei.com/consumer/cn/download/command-line-tools-for-hmos)获取命令行工具Command Line Tools，并根据下载中心页面工具完整性指导进行完整性校验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/ROatc4GLSSCqETDoGbpC9A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ohoatlaJRteX94E8KgVhDQ/note_3.0-zh-cn.png) 
 
 HarmonyOS SDK已嵌入命令行工具中，无需额外下载配置。
  
@@ -31,7 +31,7 @@ HarmonyOS SDK已嵌入命令行工具中，无需额外下载配置。
  
 例如将命令行工具解压到D盘根目录，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/scuv_sqHTXixZ8y0yN-KzQ/zh-cn_image_0000002821823639.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rmXy5l4UQnmLpZU0ha6oKA/zh-cn_image_0000002838591191.png)
  
  
 []()[]()
@@ -87,6 +87,6 @@ source ~/.zshrc
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/tV8ju4X3TLyAbecrzKW7fg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WkXV7_3OTIGfOlKG4l6I1g/note_3.0-zh-cn.png) 
 
 如需验证是否配置成功，可以使用相关命令验证，例如执行codelinter -v指令，检查是否可以正确获取codelinter工具版本。

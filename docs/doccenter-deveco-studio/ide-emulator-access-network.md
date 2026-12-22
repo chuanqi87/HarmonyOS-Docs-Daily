@@ -13,7 +13,7 @@
  
 如果访问网络时需要安装数字证书，请参考[使用模拟器发起HTTPS请求时如何安装数字证书](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/network-kit-faq-0005)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Y5fAyfGpRkCqA_mu0-Sphg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/svYmqmZXQI2Jl8CKJSvHvw/note_3.0-zh-cn.png) 
 
 由于模拟器的虚拟以太网一直处于连接状态，断开本地计算机的网络或模拟器内的WiFi，无法使模拟器进入网络完全断开的状态。
  
@@ -49,7 +49,7 @@ hdc -t 127.0.0.1:5555 fport tcp:<localPort> tcp:<serverPort>
 - 在模拟器A上，设置客户端连接到10.0.2.2:<localPort>，其中10.0.2.2为模拟器的默认网关。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/crS7suPQSm6ng46eZQKiDw/zh-cn_image_0000002821741939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vrYZAWAsRqmrZHCjQxOJLg/zh-cn_image_0000002810429968.png)
  
  
 []()[]()
@@ -57,4 +57,4 @@ hdc -t 127.0.0.1:5555 fport tcp:<localPort> tcp:<serverPort>
 
 从26.0.0版本开始，模拟器支持断网模拟。启动模拟器后，下拉控制中心，打开飞行模式，即可模拟断网场景，调试应用在断网状态下的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/k_R9_kypTNq-OrKpiM8dQw/zh-cn_image_0000002793021988.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/FXgSyB7JS_a5EEtkXrfeDQ/zh-cn_image_0000002810429972.png)

@@ -25,7 +25,7 @@ CodeGenie当前支持生成美食、旅游、购物、新闻和教育五大垂�
 - 在模块右键选择New > Page > Generate Pages with AI。DevEco Studio 6.0.2 Beta1版本新增。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Pa1WxdOEQ5it8qhU77u5BQ/zh-cn_image_0000002821743921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/VKBiMrx2TueiVQZ2DjGSXA/zh-cn_image_0000002838711969.png)
  
 
 
@@ -34,14 +34,14 @@ CodeGenie当前支持生成美食、旅游、购物、新闻和教育五大垂�
 
 
 
-- 在对话框输入页面主题要求，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eIdeJ9oCQlGz_zrVGAfAXA/zh-cn_image_0000002793023980.png)图标，等待生成页面；
+- 在对话框输入页面主题要求，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Q3V-n5Q6TP2yjtGycf-Crg/zh-cn_image_0000002838711967.png)图标，等待生成页面；
 
 - 勾选模板中的APP分类（APP Category）和功能模块（Feature Modules），点击Generate Prompt，根据提示信息生成页面；
 
 - 点击对话框中 @Add Context > Add Image，直接上传一张页面参考图片，等待生成页面。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/GQxpGJ3FSlu51di64TjhiA/zh-cn_image_0000002821823925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/r8ejURV9TSyu4WW-ykjGfg/zh-cn_image_0000002810592034.png)
  
 
 
@@ -49,7 +49,7 @@ CodeGenie当前支持生成美食、旅游、购物、新闻和教育五大垂�
 - 对生成的页面进行预览，预览时支持切换亮色和暗色模式；点击历史对话中的Back to Current Session回退到之前的页面；点击Generate UI files查看生成的UI文件内容；新增和修改页面/页面中的关键信息，通过多轮对话完善页面。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/GCU8zBDDQgaWkMa2k9EcKA/zh-cn_image_0000002793023978.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/CdaFVQP3S4-01XrkM_utVA/zh-cn_image_0000002810592038.png)
  
 
 
@@ -57,7 +57,7 @@ CodeGenie当前支持生成美食、旅游、购物、新闻和教育五大垂�
 - 点击Save to Project，在弹窗中设置页面名称及指定页面所保存的模块。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/ccCymlLkTwqAbT8fJne3yg/zh-cn_image_0000002792864018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/XVR14u8-Q_qhT8iv6MlPlQ/zh-cn_image_0000002838711971.png)
  
 
 
@@ -65,4 +65,4 @@ CodeGenie当前支持生成美食、旅游、购物、新闻和教育五大垂�
 - 点击Next将生成的代码文件及资源保存至工程中。弹窗中绿色文件为新增，蓝色文件表示该文件存在更改，点击Finish完成添加。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/FKZolzMuQI2rV06zUVbvcw/zh-cn_image_0000002821743923.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/kVxaMMU3Sa2k--4bFS7cbQ/zh-cn_image_0000002810592036.png)

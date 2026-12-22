@@ -55,11 +55,11 @@
 - 点击菜单栏View > Tool Windows > Database Inspector，打开Database Inspector。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Puu75qqbSWu4w6nw5_7Pkw/zh-cn_image_0000002821742973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EDpQChaMR-O-IajxcMPkWg/zh-cn_image_0000002810431032.png)
  
 Database Inspector打开后，页面各区域作用如下：①选择设备，②选择应用包名，③数据库和表信息展示，④SQL执行和数据查看。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/1TMM1ujXTGGvZ6GAuCb-HQ/zh-cn_image_0000002821742975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Nzu-9k4sQKmFV-gkQkK6Rg/zh-cn_image_0000002810431036.png)
  
 
 
@@ -69,13 +69,13 @@ Database Inspector打开后，页面各区域作用如下：①选择设备，�
 - 选择包名，点击右侧的Connect to Databases按钮，即可查看数据库相关信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/l1Y30PGbRmeI8iQyNxLU9Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/2jz3RN7_Sfa3QJKL9KXD9g/note_3.0-zh-cn.png) 
 
 设备系统版本低于API 22时，Database Inspector会将数据库下载到本地计算机，界面上显示的是本地计算机路径，设备系统为API 22及以上版本时，界面上显示的是设备上的数据库路径。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/QhLjPGFITGG-QSNtyGYOgw/zh-cn_image_0000002792863064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4nc4o7AdQ3CyiKAvY8Tv6Q/zh-cn_image_0000002838710959.png)
  
 
 
@@ -85,7 +85,7 @@ Database Inspector打开后，页面各区域作用如下：①选择设备，�
 
 从26.0.0版本开始，支持可视化修改表中的数据（仅支持常规基础数据类型：字符串、数值、布尔等，不支持二进制数据类型）。双击单元格，输入数据后，按Enter键或点击其他区域提交。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/g9XAw-0VTdq75uGjdTHnEQ/zh-cn_image_0000002792863056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/iNByyu16TTm-dlI5ihNEFQ/zh-cn_image_0000002810591030.png)
  
 
 
@@ -95,7 +95,7 @@ Database Inspector打开后，页面各区域作用如下：①选择设备，�
 
 修改数据后，点击SQL输入框下方的Refresh Table刷新页面上的数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/tzeBtw0sS8CwdPX9LEMVnA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/LBhvFrqdQ2S_kVaGPq5OYA/note_3.0-zh-cn.png) 
 
 
 - 通过SQL修改数据或应用更新数据后，数据展示页面不支持自动刷新，需要重新执行查询语句或者点击刷新按钮。
@@ -105,4 +105,4 @@ Database Inspector打开后，页面各区域作用如下：①选择设备，�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/x1jdNaa2RJWCc1ZaU8xw6g/zh-cn_image_0000002821822975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/IT9JG_MmQtengb0avLIaHQ/zh-cn_image_0000002838590947.png)

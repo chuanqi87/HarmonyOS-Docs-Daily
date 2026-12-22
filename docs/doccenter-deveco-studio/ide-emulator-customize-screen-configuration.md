@@ -22,8 +22,8 @@
 #### 操作步骤
 
 
-- 在模拟器关闭状态下，点击模拟器的修改按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/EjuXR_BuRYelCSEWko_kig/zh-cn_image_0000002821821977.png)，进入Virtual Device Configure界面。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Mx8mm92QSQawODh0d-XaUA/zh-cn_image_0000002793022026.png)
+- 在模拟器关闭状态下，点击模拟器的修改按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/2chOu63iTbSi3jjYbdCdgA/zh-cn_image_0000002838589867.png)，进入Virtual Device Configure界面。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Tn1w1dwhSUeKBpaUFX_ynQ/zh-cn_image_0000002838709877.png)
  
 
 - 点击Customize按钮，可以自定义设备的屏幕尺寸、分辨率和DPI配置，取值范围参考界面提示。
@@ -37,4 +37,4 @@
  
 确认所有参数后，点击Finish完成修改，并保存为新的预置配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/CSOeqdPfRwC7jr_kuaVQDw/zh-cn_image_0000002821741983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/am6rGAigTVK2p3K8W-HqFg/zh-cn_image_0000002838709883.png)

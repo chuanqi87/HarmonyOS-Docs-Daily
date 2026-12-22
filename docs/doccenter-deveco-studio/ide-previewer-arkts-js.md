@@ -6,7 +6,7 @@
 
 预览器支持ArkTS/JS应用/元服务“实时预览”和“动态预览”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/q_mlXA8xSOGEgfRWu1XsGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/0M0hNMETRqi7_g9V_CkWLg/note_3.0-zh-cn.png) 
 
 
 - 预览支持Phone、Tablet、2in1、Car、Wearable、TV设备的ArkTS工程，支持Lite Wearable和Wearable设备的JS工程。
@@ -33,18 +33,18 @@
 
  
 
-- 实时预览：在开发界面UI代码过程中，如果添加或删除了UI组件，您只需Ctrl+S进行保存，然后预览器就会立即刷新预览结果。如果修改了组件的属性，则预览器会实时（亚秒级）刷新预览结果，达到极速预览的效果（当前版本极速预览仅支持ArkTS组件。支持部分数据绑定场景，如@State装饰的变量）。实时预览默认开启，如果不需要实时预览，请单击预览器右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/1XR_rz-fSuinTuPBdR-4VQ/zh-cn_image_0000002821742751.png)按钮，关闭实时预览功能。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Q7ZpMRKJRTKXHJZQb6r0Sw/note_3.0-zh-cn.png) 
+- 实时预览：在开发界面UI代码过程中，如果添加或删除了UI组件，您只需Ctrl+S进行保存，然后预览器就会立即刷新预览结果。如果修改了组件的属性，则预览器会实时（亚秒级）刷新预览结果，达到极速预览的效果（当前版本极速预览仅支持ArkTS组件。支持部分数据绑定场景，如@State装饰的变量）。实时预览默认开启，如果不需要实时预览，请单击预览器右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/56ygKYuIQ8OJm_uFNeDWZw/zh-cn_image_0000002810432032.png)按钮，关闭实时预览功能。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/sfN5xMtSQuKx6FJTa53sQA/note_3.0-zh-cn.png) 
 
-开发者修改resources/base/profile目录下的配置文件（如main_pages.json/form_config.json），不支持触发实时预览，开发者需要点击重新加载![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5PUXBT3ESveoupNicezyZg/zh-cn_image_0000002821822751.png)。
+开发者修改resources/base/profile目录下的配置文件（如main_pages.json/form_config.json），不支持触发实时预览，开发者需要点击重新加载![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Dc9gNZOGRAu0TrpQrETDvQ/zh-cn_image_0000002838591947.png)。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/0oUpuwLtTyuLLbk8voCvRQ/zh-cn_image_0000002821742747.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/HS9VHjAdTZC3gMPFQKonTw/zh-cn_image_0000002810592030.gif)
  
 
 - 动态预览：在预览器界面，可以在预览器中操作应用/元服务的界面交互动作，如单击、跳转、滑动等，与应用/元服务运行在真机设备上的界面交互体验一致。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/cWUV7gLmTyKyLPACIxUCPw/zh-cn_image_0000002792862850.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/SjXm-z_0QvSz1NGcSxE2fA/zh-cn_image_0000002838591945.gif)
  
 
  
@@ -64,9 +64,9 @@
 - 在编辑窗口右上角的侧边工具栏，单击Previewer，打开预览器。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/FQYL-SDgRsWixjqkfRcUGQ/zh-cn_image_0000002793022808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8D0CKHRFRsi2Go4HKKcHog/zh-cn_image_0000002838711961.png)
  
 
 
 
-- 点击按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/glks4AJtQq2Z4gpe440Muw/zh-cn_image_0000002821822757.png)，停止预览。
+- 点击按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/L8O4hFymTTG9rEHLmwZeRw/zh-cn_image_0000002838711963.png)，停止预览。

@@ -15,7 +15,7 @@ ohpm [command] --help
 alias: -h
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/MFkTjLBtSQGYVB9cQak_rg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wmiPqfQkQJalLtzxoJVxCg/note_3.0-zh-cn.png) 
 
 command：命令名称。
  
@@ -41,4 +41,4 @@ ohpm -h
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/8PvEaHGtS8-5IWmFHF8ZJA/zh-cn_image_0000002792863418.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/LIv_C6XLT66UtHbY-A1jTw/zh-cn_image_0000002838592051.png)

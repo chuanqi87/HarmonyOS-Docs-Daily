@@ -95,7 +95,7 @@ TTL以记录的最后更新时间开始计算，记忆过期后不会直接删�
  
 通过空格或回车切换启用状态（已启用/已禁用），切换启用状态后需重启生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/wT3_mNyJSEGLQX1KDXmA1A/zh-cn_image_0000002793022770.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NeCkxZu5RKWFtjEjY7swJw/zh-cn_image_0000002810590900.png)
  
  
 []()[]()
@@ -111,7 +111,7 @@ TTL以记录的最后更新时间开始计算，记忆过期后不会直接删�
  
 通过Ctrl+D（macOS：Command+D）快捷键删除记忆，用户确认后即可删除。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/3r0R1sQtSt2RIIGpy3B_QQ/zh-cn_image_0000002821742711.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/_HcRRukxS1e63KoA1Yohcw/zh-cn_image_0000002838710829.png)
  
  
 []()[]()

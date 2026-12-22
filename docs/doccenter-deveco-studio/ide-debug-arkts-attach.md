@@ -23,7 +23,7 @@ attach不支持的场景：
 - 本地无源码。
 
 - bundleName不匹配，将出现提示“The selected process does not match the bundlename of the current project!”，但不阻塞调试过程。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/_9EpaPBpT26GucjyUmulog/zh-cn_image_0000002821823431.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/MZ2kPRxjTnCuanuxTJMN4w/zh-cn_image_0000002810592208.png)
  
 
  
@@ -32,10 +32,10 @@ attach不支持的场景：
 #### 操作步骤
 
 
-- 在工具栏中，选择调试的设备，并单击Attach Debugger to Process![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/U0bcJ1udTm-cRwCjInir-g/zh-cn_image_0000002793023490.png)启动调试。
+- 在工具栏中，选择调试的设备，并单击Attach Debugger to Process![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/ewzdsHE4Tm2gGsbO7i7B9A/zh-cn_image_0000002810432216.png)启动调试。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/2UvHJcG3RTq4NZdhRm0P8A/zh-cn_image_0000002792863520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4bwv7rssRii1zaIQdHONxg/zh-cn_image_0000002810592206.png)
  
 
 
@@ -43,9 +43,9 @@ attach不支持的场景：
 - 选择要调试的应用进程，若应用bundleName与当前工程不一致，则需勾选Show all processes。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/gqVhq-BCRQWLBioVRtA7EA/zh-cn_image_0000002821823437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/CKt1Z1OvSRi9kbNFAH3vyg/zh-cn_image_0000002838592127.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZAAPLu4iTwepk_RyMvqCrw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/OQmdzK7sSa6naiTTZxrbdg/note_3.0-zh-cn.png) 
 
 正常情况下，attach调试仅支持debug签名的应用，从DevEco Studio 6.0.2 Beta1版本开始，PC/2in1上的应用，如果使用了release签名并且配置了ohos.permission.kernel.ALLOW_DEBUG权限，也支持被attach调试。
  
@@ -57,7 +57,7 @@ attach不支持的场景：
 - 选择需要使用的调试配置，或者使用默认配置。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/s9HXxPGsQHOHJNHwqsaYNQ/zh-cn_image_0000002821743419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/UDxShHnlQWOeTdYdqybIkA/zh-cn_image_0000002838592129.png)
  
 
 
@@ -65,11 +65,11 @@ attach不支持的场景：
 - 选择需要调试的Debug type，若选择已创建的Run/Debug configuration进行attach调试，此时Debug type不可改变，只可在Run/Debug configuration界面修改。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/W9TW4jqnTbmnSyNS_hmaig/zh-cn_image_0000002793023476.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/pQf_530YTRSIhK2GKTKOZQ/zh-cn_image_0000002838712143.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/d-P6VPOkQn62Y2GqSeBgwQ/zh-cn_image_0000002821743421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ttQXGxwZR5uoyLXoNvpbUQ/zh-cn_image_0000002838712139.png)
  
 
 
@@ -77,4 +77,4 @@ attach不支持的场景：
 - 点击OK开始attach调试。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/B7mLzxfCS0aABytG81mohA/zh-cn_image_0000002821823429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/RXNvOt9WRkajW6-iuC2Jcg/zh-cn_image_0000002838712141.png)

@@ -45,19 +45,19 @@ CodeGenie提供了几类意图装饰器，开发者可根据业务场景进行�
 
 
 - 打开module.json5文件，配置abilities > skills > uris字段。uri格式要求请参考[应用链接说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-uri-config)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/LRkCk3mrR8eRjJueVCaScA/zh-cn_image_0000002821823203.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/sMC8JXg6S26BeS-qTJ_UVA/zh-cn_image_0000002838710851.png)
  
 
 - 在class头部或内部位置，右键选择 CodeGenie > Insight Intent > Link Insight Intent。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/gZtuKT7kRJSUlP6CKckH5g/zh-cn_image_0000002792863288.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/iUunpBXmQv6WfxzbN_C9nA/zh-cn_image_0000002838710837.png)
  
 
 - 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/WiHnXasRRKehAdUqNpE49A/zh-cn_image_0000002821823195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Jkv-SfOvR0iyVEi8L6rxbQ/zh-cn_image_0000002810430908.png)
  
 
 - 生成结果后，点击对话框中生成代码块右上方的插入按钮，在class上方插入生成的代码。开发者可基于结果微调，实现意图调用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/pFDJbOrSSPWfRobw9pfzng/zh-cn_image_0000002821823201.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/k5dMK9rDTgGcrdifa-wIrw/zh-cn_image_0000002838590839.png)
  
 
  
@@ -69,15 +69,15 @@ CodeGenie提供了几类意图装饰器，开发者可根据业务场景进行�
  
 
 - 在@Component头部\struct结构体内部\选中整个结构体区域，点击右键 > CodeGenie > Insight Intent > Page Insight Intent。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/lfc1CBknQySRgo4moVr2Dg/zh-cn_image_0000002821743211.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/p32-kKEJQwSeCb6nhyK5jA/zh-cn_image_0000002810590906.png)
  
 
 - 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/24N5e1PMRiu5PiHLZdlKhg/zh-cn_image_0000002793023260.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/69DpKkD3QhWiT8B6WD7lGg/zh-cn_image_0000002810430936.png)
  
 
 - 生成结果后，点击对话框中生成代码块右上方的插入按钮，在@Entry上方插入生成的代码。开发者可基于结果微调，实现意图调用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/YyS50jWLR_u7HZ6zZpBKnw/zh-cn_image_0000002792863302.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/gwJ43XCXTX-dz7ElS88Utg/zh-cn_image_0000002838710835.png)
  
 
  
@@ -87,15 +87,15 @@ CodeGenie提供了几类意图装饰器，开发者可根据业务场景进行�
 
 
 - 在类中静态方法区域，右键选择  CodeGenie > Insight Intent > Function Insight Intent。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/1kCPCM_hSYSi3ejMdynDRA/zh-cn_image_0000002792863300.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ANDE6T1DQ1-fPKvIqXlXRw/zh-cn_image_0000002810590910.png)
  
 
 - 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/pP4dg1-pRpWm5t5hFoTF0w/zh-cn_image_0000002793023246.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/TK551dTWQ9Kyw-JJ0tQGHA/zh-cn_image_0000002810430924.png)
  
 
 - 生成结果后，点击对话框中生成代码块右上方的插入按钮，在class上方插入@InsightIntentFunction，在class内部插入@InsightIntentFunctionMethod生成内容。开发者可基于结果微调，实现意图调用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/60_Kq-LiTtyJL7NRfCXrLw/zh-cn_image_0000002821743195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/bZC9_SnARlq75V0WtD0dJA/zh-cn_image_0000002838590849.png)
  
 
  
@@ -105,15 +105,15 @@ CodeGenie提供了几类意图装饰器，开发者可根据业务场景进行�
 
 
 - 基于FormExtensionAbility使用，在继承FormExtensionAbility的class头部或内部，右键选择CodeGenie >  Insight Intent  > Form Insight Intent。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/66pFNzOaThK6w5HTj99BGw/zh-cn_image_0000002792863290.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/VbBKiTdaRuyVawspgK7ezA/zh-cn_image_0000002838710869.png)
  
 
 - 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/9Ad54Y-cRw6ACrnQh-tppQ/zh-cn_image_0000002821743205.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/yRv9RvA9RcO3nz05WszKGA/zh-cn_image_0000002838710839.png)
  
 
 - 生成结果后，点击对话框中生成代码块右上方的插入按钮，在class上方插入生成的代码，开发者可基于结果微调，实现意图调用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/3IAzVbJ1QOSgyrU9j_RG5w/zh-cn_image_0000002821743213.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/j02McGKPTi66BhVBsFyP_g/zh-cn_image_0000002810590922.png)
  
 
  
@@ -123,15 +123,15 @@ CodeGenie提供了几类意图装饰器，开发者可根据业务场景进行�
 
 
 - 基于InsightIntentEntryExecutor使用，在直接继承InsightIntentEntryExecutor的class头部或内部，右键选择CodeGenie > Insight Intent  > Entry Insight Intent。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/f1FftM66SpqhtcY6sl92MA/zh-cn_image_0000002821743197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ke8UBAJfSJCOtj275-eWuA/zh-cn_image_0000002810430934.png)
  
 
 - 意图装饰器自动添加至CodeGenie对话框中，可选择输入或不输入提示词，CodeGenie根据代码上下文分析输出结果。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/UpM0jyBOTGmrCJAMPc-8WA/zh-cn_image_0000002793023254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/hqit7XzDTciQTnHsn51s_A/zh-cn_image_0000002810590914.png)
  
 
 - 生成结果后，点击对话框中生成代码块右上方的插入按钮，在class上方插入生成的代码，开发者可基于结果微调，实现意图调用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/JToZuYvPSCyZEM3sJNcJXg/zh-cn_image_0000002792863306.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/SO22fbOQSU2Q74MIbQFtpQ/zh-cn_image_0000002838590845.png)
  
 
  
@@ -141,8 +141,8 @@ CodeGenie提供了几类意图装饰器，开发者可根据业务场景进行�
 
  
 
-- 点击DevEco Studio右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/U5LawUFAS3K4y0RdcONzKw/zh-cn_image_0000002793023258.png)图标登录个人账号，再切换至个人所在的团队账号。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/gst7z298Rz-2K6YvRltnCQ/note_3.0-zh-cn.png) 
+- 点击DevEco Studio右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/al7Y2zH9QPG7AHoRojYG6A/zh-cn_image_0000002810590908.png)图标登录个人账号，再切换至个人所在的团队账号。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/USkZX6kbS2OYKiKTwi2t9A/note_3.0-zh-cn.png) 
 
 
 - 个人账号需要完成实名认证。
@@ -152,11 +152,11 @@ CodeGenie提供了几类意图装饰器，开发者可根据业务场景进行�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/4L3AgpFxSaiEAEMCCn91OA/zh-cn_image_0000002821743215.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/eWci2y7yRxSz19-72uDzHA/zh-cn_image_0000002838590829.png)
  
 
 - 在意图注解代码块内部任意位置，右键选择CodeGenie > Add Intent Plugin，生成的意图注解插件将注册到小艺智能平台中。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/7w8uO2r-S0mRHc8tEqFfkA/zh-cn_image_0000002821823209.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/o5AvdtXnQiKmFLuDzqHUhg/zh-cn_image_0000002810430942.png)
  
 
 - 在DevEco Studio菜单栏点击View > Tool Windows >  Application Agent ，打开内嵌的小艺智能平台新建智能体和添加插件。

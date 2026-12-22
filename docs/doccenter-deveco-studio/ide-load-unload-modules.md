@@ -137,7 +137,7 @@
  
 点击Unload All可将加载的模块全部添加到卸载模块中，点击Load All可将卸载的模块全部添加到加载模块中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/R7BOJRRIQJ2CzEc854M-gg/zh-cn_image_0000002792862880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/fON2XhP_Q2eSei4-ncYzbg/zh-cn_image_0000002838591479.png)
  
 
 
@@ -145,6 +145,6 @@
 - 点击OK，工程会根据配置的加载/卸载模块初始化。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/HmpejlMdRNSDGPKjLjjq3w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-8PeHlEeRH6E9WfcXJlgdQ/note_3.0-zh-cn.png) 
 
 开发者可以在[projectPath]/.idea/.deveco/unload/unload.modules.json文件中查看卸载模块信息。

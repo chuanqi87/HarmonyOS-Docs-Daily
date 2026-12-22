@@ -18,7 +18,7 @@
  
 其中工程级和模块级的任务，build和help目录下是Hvigor的默认任务，other目录下是开发者[自定义的任务](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-task)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/JcUbgMgxT3qD9VRRfZQBSw/zh-cn_image_0000002821743253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/XsiHVXvGSxOMffbaqcyOSA/zh-cn_image_0000002810591174.png)
  
 
-- 可以通过鼠标双击、鼠标右键或Enter键快速执行一个选中的任务，也可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/LAOoXNT8RYiSYOYcK0kz7g/zh-cn_image_0000002793023310.png)打开Run Anything窗口，搜索任务并双击执行。
+- 可以通过鼠标双击、鼠标右键或Enter键快速执行一个选中的任务，也可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Y4_2iZISRv--Qpb0eQb4WQ/zh-cn_image_0000002838591089.png)打开Run Anything窗口，搜索任务并双击执行。

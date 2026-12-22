@@ -31,11 +31,11 @@ H:APP_TABS_FLING
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/hJL7EJ5UTwitJ-r0N-rfmQ/zh-cn_image_0000002792863232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Y6bnjtBBRCOkMCocxdmm9A/zh-cn_image_0000002838711105.png)
  
 
 - 总时长(s)：【最后一个“H:Waiting for Present Fence xxxx” 时间（如图标记2）】 - 【第一个“H:Waiting for Present Fence xxxx” 时间（如图标记1）】。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/1Zacv7oiQLG164WV0KHv-Q/zh-cn_image_0000002793023198.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/VdEeyYK7SfC8GE78w5E7Iw/zh-cn_image_0000002838591095.png)
  
 
  
@@ -43,13 +43,13 @@ H:APP_TABS_FLING
 - 每帧时长(ms)：1000ms / 刷新率。
 
 - 刷新率：在泳道范围内查找关键词H:RSHardwareThread::CommitAndReleaseLayers rate，如下图：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/krIqCG4PQGuoutmG52Q3RQ/zh-cn_image_0000002821823143.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/xim4MrSmSOmuX_ITWl1lFw/zh-cn_image_0000002810591178.png)
  
 
  
 
 - 每帧渲染实际耗时(ms)：【下一个H:Waiting for Present Fence xxxx的起始时间】 - 【当前H:Waiting for Present Fence xxxx的起始时间】如下图 【标记2 - 标记1】。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/2M-PoGvKRpyWK69-Vx6jDA/zh-cn_image_0000002821823147.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/pLC5I74ITVSCf8Jb7Gq8nQ/zh-cn_image_0000002838711107.png)
  
 
  

@@ -21,9 +21,9 @@
 
 问题现象
  
-使用Allocation模板录制时，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/xs47CMBqT--WH3Y2npSkmQ/zh-cn_image_0000002824684387.png)开启启动模式后，单击任务窗口左上角的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/cxzxgiltTaqmnMrL-CEkPw/zh-cn_image_0000002796204356.png)或左侧的任务列表中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/d5PaBOS8T_eX9J0j3lWw1A/zh-cn_image_0000002796044412.png)，启动录制。当前仅能录制Memory泳道数据，不录制其它泳道数据；以及重启应用后，应用的进程号不变。
+使用Allocation模板录制时，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/WHGXtEQLRzCY6qJW35ZnUQ/zh-cn_image_0000002810431572.png)开启启动模式后，单击任务窗口左上角的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ass-xMOeRBKN6qHzfCDfOw/zh-cn_image_0000002838591485.png)或左侧的任务列表中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/E5ZCsErzTwmM74mm2H2loA/zh-cn_image_0000002810431574.png)，启动录制。当前仅能录制Memory泳道数据，不录制其它泳道数据；以及重启应用后，应用的进程号不变。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/E94raOBfSXqPdeUEupsoGg/zh-cn_image_0000002824564397.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/hi9i8bppQA2XASag_IjeQA/zh-cn_image_0000002838591489.png)
  
 可能原因
  

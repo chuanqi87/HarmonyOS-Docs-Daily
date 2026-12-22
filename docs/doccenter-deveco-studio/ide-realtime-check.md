@@ -14,9 +14,9 @@
  
 对于ArkTS代码，从DevEco Studio 4.0 Release版本开始，当compileSdkVersion≥10时，编辑器代码实时检查支持ArkTS性能语法规范检查。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/hX2qW0gZSqC1ItbDZAxXag/zh-cn_image_0000002792863074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/kxCiD2PRRX6itzzs12gotQ/zh-cn_image_0000002838712133.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/fSN132BgR96_6t4pLQd1uQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/PKvUsAnZRQu18tEQNAaZWw/note_3.0-zh-cn.png) 
 
 当前compileSdkVersion≥10且arkTSVersion≥1.1（默认）时，ArkTS严格类型检查支持实时检查。
  
@@ -34,7 +34,7 @@ DevEco Studio支持代码快速修复能力，辅助开发者快速修复ArkTS�
  
 快速修复：将光标放在错误告警的位置，可在弹出的悬浮窗中查看问题描述和对应修复方式；单击More actions可查看更多修复方法。或是在页面出现灯泡图标时，可点击图标并根据相应建议，实现代码快速修复。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Z6nEm43PT4OdPjdi5lSUvw/zh-cn_image_0000002821742983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/wTnUFT8eQmW_RZrpK6P2ig/zh-cn_image_0000002810592198.png)
  
 C++快速修复使用演示
  
@@ -42,8 +42,8 @@ C++快速修复使用演示
  
 
 - 光标悬浮在switch表达式的条件变量处，点击灯泡图标，在下拉菜单中选择Create missing switch cases，完成缺失的case条件补充。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/vK-YiJqETOSTiLRZT4nLfA/zh-cn_image_0000002821822987.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/UWRYoHe9SRq85F3b-E1DlA/zh-cn_image_0000002810432204.gif)
  
 
 - 点击构造函数名称，左侧出现红色灯泡后，点击灯泡图标选择Create new constructor 'xxx'生成构造函数。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jLvceSJGTra2ferhPqrVcA/zh-cn_image_0000002793023036.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/4ZeMw3VzS-e7DXtlJo8eKg/zh-cn_image_0000002838592115.gif)

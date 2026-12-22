@@ -6,7 +6,7 @@
 
 有网络环境可参考以下步骤创建模拟器，如果是无网络环境，请查看[离线部署模拟器](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-no-network)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/XdgzPu4oSRW5MqWKk7DMvA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/xFXyh6TYTYCsRgG-5z6JTw/note_3.0-zh-cn.png) 
 
 在macOS中，您可能在活动监视器中发现模拟器进程占用的内存超过设置的内存。实际上，活动监视器中的Memory并不代表模拟器进程实际使用的物理内存，更多详情请参考[本地模拟器启动与运行问题排查常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-running-faq-0003)。
  
@@ -17,7 +17,7 @@
 
 从DevEco Studio 6.1.0 Beta2版本开始，如果本地没有模拟器，DevEco Studio会预置模拟器，开发者无需创建即可快速使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/zWadVUhRSzajlCsSAromEQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/bvJ8SLjFQoa5sSdbQIn-qg/note_3.0-zh-cn.png) 
 
 该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
  
@@ -25,15 +25,15 @@
  
 
 - 选择预置模拟器：在设备选择框中，选择预置的模拟器。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Y0sTfQZ3TQe1hlgd8S9yOw/zh-cn_image_0000002821822081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/gQyBQrTaRei0byr1421hOQ/zh-cn_image_0000002838589713.png)
  
 
 - 下载镜像：首次使用时需要下载模拟器镜像，可通过以下任一方式完成。
 
-- 方式一：点击运行按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/x3GpTSUwQ8SWxxl2hSNbBQ/zh-cn_image_0000002792862202.png)，根据界面提示下载镜像。
+- 方式一：点击运行按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/KbhsPEddQc-cmK9wk15Y5A/zh-cn_image_0000002838709639.png)，根据界面提示下载镜像。
 
-- 方式二：点击菜单栏Tools > Device Manager >![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Y7W0LxUZR2GB0o5IXhu2kg/zh-cn_image_0000002821742089.png)下载镜像。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/3NTUEj7ATA-sRQt8PvOJ1A/zh-cn_image_0000002821742125.png)
+- 方式二：点击菜单栏Tools > Device Manager >![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/0qnv-di0Qtm9l_l6AqnlxQ/zh-cn_image_0000002838709625.png)下载镜像。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/HHuilcUqRBW8gCzwge2RTQ/zh-cn_image_0000002838589653.png)
  
 
  
@@ -45,7 +45,7 @@
 []()[]()
 #### 创建新的模拟器
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UcxtAC0pSneY4v1SgY6paA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/y1anIPH0TIi65mbzLfZKdg/note_3.0-zh-cn.png) 
 
 创建模拟器时，如果无法选择模拟器支持的设备类型，请排查当前电脑环境或华为账号是否在模拟器支持的国家/地区内，或DevEco Studio是否升级到对应版本，模拟器支持的国家/地区、设备类型的起始版本号请参考[设备支持类型](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-devicetype)。
  
@@ -55,7 +55,7 @@
 - 点击菜单栏的Tools > Device Manager，点击右下角的Edit设置模拟器实例的存储路径Local Emulator Location，Mac默认存储在~/.Huawei/Emulator/deployed下，Windows默认存储在C:\Users\xxx\AppData\Local\Huawei\Emulator\deployed下。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/JHBfSGVRSIe6UNJkY-bjOg/zh-cn_image_0000002792862124.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/arQJxcb7SVqP3PT1k3Rutw/zh-cn_image_0000002838589631.png)
  
 
 
@@ -63,17 +63,17 @@
 - 在Local Emulator页签中，单击右下角的New Emulator按钮，创建一个模拟器。
 
 
-在模拟器配置界面，可以选择一个默认的设备模板，首次使用时需点击设备右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jPPdnOVkRNmivT5MKLzHTw/zh-cn_image_0000002821742061.png)下载模拟器镜像，您也可以在该界面更新或删除不同设备的模拟器镜像。
+在模拟器配置界面，可以选择一个默认的设备模板，首次使用时需点击设备右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VrJ-D0NMTJeMv4I_kYJt-A/zh-cn_image_0000002838709711.png)下载模拟器镜像，您也可以在该界面更新或删除不同设备的模拟器镜像。
  
 单击Edit可以设置镜像文件的存储路径。macOS默认存储在~/Library/Huawei/Sdk下，Windows默认存储在C:\Users\xxx\AppData\Local\Huawei\Sdk下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/zZauF6RoSJCzLgLoMX8Bcg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/gp8BTunRSg-mUmnpb9TQ_Q/note_3.0-zh-cn.png) 
 
 如果配置界面显示异常，例如设备列表为空等，可先关闭DevEco Studio，并进入~/Library/Huawei（Windows路径为C:\Users\xxx\AppData\Local\Huawei）目录，删除DevEcoStudiox.x文件夹（如DevEcoStudio6.0，具体文件夹名称和安装的DevEco Studio版本相关）以清理缓存。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/kkLUxkZlQPKqpXubIwAkZA/zh-cn_image_0000002793022168.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/i2mlLkiVRCyqbXD2V3rLHg/zh-cn_image_0000002810589740.png)
  
 
  
@@ -113,7 +113,7 @@
  
 确认所有参数后，点击Finish创建模拟器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/9vcqsaLyTjOYrt-R9lFfYg/zh-cn_image_0000002821742101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/DW2iJ3KhRTie9qxWErtNbA/zh-cn_image_0000002838589617.png)
  
 
  
@@ -126,12 +126,12 @@
 
 
 
-- 从DevEco Studio 6.1.0 Beta2版本开始，创建后的模拟器会展示在设备列表中（最多10个），选择模拟器后，点击运行按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/a1qH1dDCTayGko-3xF24bA/zh-cn_image_0000002792862214.png)，即可一键完成启动模拟器、编译构建、推包运行操作。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/UDCBkAiKRYGghaWi4Lqf1A/zh-cn_image_0000002821822069.png)
+- 从DevEco Studio 6.1.0 Beta2版本开始，创建后的模拟器会展示在设备列表中（最多10个），选择模拟器后，点击运行按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/tTUzRqWDTdqcnGdGDBXwVQ/zh-cn_image_0000002810589776.png)，即可一键完成启动模拟器、编译构建、推包运行操作。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/OWcL2VkvT2uKXmJvsKZnGQ/zh-cn_image_0000002838709693.png)
  
 
-- 在设备管理器页面，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/7ca4nfZMQRi4ftt5a33qdQ/zh-cn_image_0000002792862092.png)启动模拟器。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/XpWaf6C6T6G_vbwviDAKcw/zh-cn_image_0000002793022156.png)
+- 在设备管理器页面，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/tjLB4X_2R-6vKIdcE-5EmA/zh-cn_image_0000002810429792.png)启动模拟器。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/nDV3MUH9QueEdREVM2zxSQ/zh-cn_image_0000002838589639.png)
  
 
  
@@ -140,10 +140,10 @@
 
 
 
-- 单击DevEco Studio的Run > Run '模块名称'或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Hdcz2fK-TmWS1gT3ot61Lw/zh-cn_image_0000002821742015.png)。
+- 单击DevEco Studio的Run > Run '模块名称'或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ZiGubhnFTcOXDsNn8GIUlQ/zh-cn_image_0000002810429748.png)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/JbJi1BtTT22XggZ_p-ahjQ/zh-cn_image_0000002793022096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/VtF1GLRqQ4udeXh3nZJ13A/zh-cn_image_0000002838589671.png)
  
 
 
@@ -151,4 +151,4 @@
 - DevEco Studio会启动应用/元服务的编译构建与推包，完成后应用/元服务即可运行在模拟器上。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/HGyVqqc9R92AtWNq3L1uPg/zh-cn_image_0000002793022060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XGCYvFaVTjaMGBPObu_70w/zh-cn_image_0000002838589701.png)

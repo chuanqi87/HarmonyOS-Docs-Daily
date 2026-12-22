@@ -21,9 +21,9 @@
 []()[]()
 #### 变量监视
 
-在"Watches"列表中输入表达式，然后点击Add to Watches 图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ul5lpAYpRhiB5aOQZRK7Pw/zh-cn_image_0000002821823885.png)，或在某个变量右键菜单中的“Add to Watches”添加监视的表达式，在每次程序停住之后会计算表达式的值。
+在"Watches"列表中输入表达式，然后点击Add to Watches 图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/tLkXMzb6Tv2sjA3SzihMZg/zh-cn_image_0000002810432136.png)，或在某个变量右键菜单中的“Add to Watches”添加监视的表达式，在每次程序停住之后会计算表达式的值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/BmDJg_eLQKqxStkzMRYyXg/zh-cn_image_0000002793023940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/y2bjhV2NTaWwSC7hl86uFA/zh-cn_image_0000002810592130.png)
  
  
 []()[]()
@@ -31,7 +31,7 @@
 
 通过点击“Evaluate Expression...”按钮，或Watches 页面中的输入行中，输入表达式进行计算。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/etpiom2TQXyotcjOa3_fZA/zh-cn_image_0000002821743879.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/poQXEpsMTpW1SGAhQi5HPQ/zh-cn_image_0000002838592049.png)
  
  
 []()[]()
@@ -39,7 +39,7 @@
 
 在“Variables”页面点击鼠标右键，弹出框中选择“Show As Hex Values”，此时页面中的整型变量会以十六进制进行展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/_bwA5T1ZT56Sqo2yrkAajw/zh-cn_image_0000002792863978.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Zdrkkr1MST22guwPBQ7tgQ/zh-cn_image_0000002838712067.png)
  
  
 []()[]()
@@ -47,9 +47,9 @@
 
 当使用“Step Out”从一个函数内步出后，变量列表中的“ReturnValues”会展示所步出函数的返回值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QEGIoAOBQ0u_sEqbOzEe1A/zh-cn_image_0000002793023936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/zDIKJuWcRVaVe0gW8QgOAQ/zh-cn_image_0000002810432138.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/lH2MHNInS4qnpYMeLgAkLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/r6hEGw5lQ-yxmfBgRs2pGw/note_3.0-zh-cn.png) 
 
 
 - 无法查看长度超过64位的数据结构。
@@ -75,4 +75,4 @@
 - ...View：支持展开查看较长的字符串。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ey6joUF4RKO9USYn0fw5rQ/zh-cn_image_0000002821743881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/nQdC2-OXS_mvwhzUd4ge5A/zh-cn_image_0000002838592047.png)

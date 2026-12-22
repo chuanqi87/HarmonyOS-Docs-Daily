@@ -16,4 +16,4 @@
 - [证书管理服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/certmanager)
  
  
-- [Device Certificate Kit术语](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device-certificate-glossary)
+- [Device Certificate Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device-certificate-glossary)

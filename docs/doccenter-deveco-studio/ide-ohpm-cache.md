@@ -13,7 +13,7 @@
 ohpm cache clean  [<@group>/]<pkg> [options]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/e_gkhlg0TOqopluqVDo-VQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/7ufyRIzUT4qIoiRpKGBXgg/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。ohpm 26.0.0.410版本新增。
@@ -83,7 +83,7 @@ ohpm cache clean
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/vtjFO-wjTf-wz-Xxi-sxig/zh-cn_image_0000002821743325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/FA01Iym6SS6gjtX8Pxhzlw/zh-cn_image_0000002838712015.png)
  
 示例2
  

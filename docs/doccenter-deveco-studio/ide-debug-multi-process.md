@@ -13,7 +13,7 @@
 - 新建一个Ability，该Ability继承AbilityStage，作为独立进程的入口。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Eh5lkADiSdmrcn9C8BYJjQ/zh-cn_image_0000002821742625.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/zoD4vJh6QfWOIMGJy6ktUQ/zh-cn_image_0000002810431470.png)
  
 
 
@@ -21,7 +21,7 @@
 - 右键ets目录，新建其它需要作为独立进程启动的UIAbility。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/MWV7c9uoSNibbegA_kLOsA/zh-cn_image_0000002792862712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Z2owV8PmQu6XbS7xOKLRtA/zh-cn_image_0000002810591470.png)
  
 
 
@@ -29,7 +29,7 @@
 - 修改module.json5配置文件，增加独立进程入口及isolationProcess配置项。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/5d0KNNY4Toye_fCIB0IW3g/zh-cn_image_0000002793022676.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kRlLomGWSPy1WXCFJLDvCg/zh-cn_image_0000002810591464.png)
  
 
 
@@ -43,7 +43,7 @@
 - 编写跳转UIAbility的代码。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/5vrftqhmRjGJp-oJqsQfzg/zh-cn_image_0000002821742619.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/IaJbu9emTa6A_x8eW4kYKg/zh-cn_image_0000002838591385.png)
  
 
 
@@ -51,8 +51,8 @@
 - 在跳转的UIAbility中或独立进程入口处设置断点，启动调试。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/pAYMuVznTkOVji-NL-wmIw/zh-cn_image_0000002793022682.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/LGMr8zgXSbGBXKnIXUKhcg/zh-cn_image_0000002810431468.png)
  
 跳转到以独立进程启动的UIAbility时将会新启动一个调试会话窗口。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/edptcXP7SoGY3As06EQ3Dg/zh-cn_image_0000002821822615.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/XnNL7fEJRCmrLklt8PxRcA/zh-cn_image_0000002838591381.png)

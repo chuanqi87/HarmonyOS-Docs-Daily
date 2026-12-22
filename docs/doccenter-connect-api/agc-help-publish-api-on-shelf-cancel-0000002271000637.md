@@ -1,188 +1,188 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-on-shelf-cancel-0000002271000637)
 
-[]()[]()   
+[]()[]()  
 # 撤销审核
-   
-    
-     []()[]()     
-#### 功能介绍
-     
-此接口用于HarmonyOS应用/元服务的撤销审核，当应用发布方式为“全网”时，只有处于“审核中”、“预审中”、“升级审核中”、“待上架/预约上架”、“申请下架”状态的应用可以撤销审核；当应用发布方式为“HarmonyOS测试发布方式（API>=10）”时，只有处于“正在审核”状态的应用可以撤销审核。
-     
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/nF7alAaxS-KCbEYjm23dvw/note_3.0-zh-cn.png)       
-       
-可通过查询应用信息接口的appInfo参数获取应用状态，具体请参见[releaseState应用状态说明](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-data-appinfo-0000002236041454#ZH-CN_TOPIC_0000002748528523__zh-cn_topic_0000002093216050_zh-cn_topic_0000001057964443_p38168214)。
-      
-     
-     
-接口调用者的角色：账号持有者、管理员、APP管理员。
-    
-    
-     []()[]()     
-#### 接口原型
-     
-      
-               
-          |           
-承载协议
-                   |           
-HTTPS PUT
-                 
-        
-          |           
-接口方向
-                   |           
-开发者服务器 -> 华为服务器
-                 
-        
-          |           
-接口URL
-                   |           
-https://connect-api.cloud.huawei.com/api/publish/v3/version/on-shelf/cancel
-                 
-        
-          |           
-数据格式
-                   |           
-请求：Content-Type: application/json
-          
-响应：Content-Type: application/json
-                 
-             
-     
-    
-    
-     []()[]()     
-#### 请求参数
-     
+ 
 
-    
-    
-     []()[]()     
+[]()[]()
+#### 功能介绍
+
+此接口用于HarmonyOS应用/元服务的撤销审核，当应用发布方式为“全网”时，只有处于“审核中”、“预审中”、“升级审核中”、“待上架/预约上架”、“申请下架”状态的应用可以撤销审核；当应用发布方式为“HarmonyOS测试发布方式（API>=10）”时，只有处于“正在审核”状态的应用可以撤销审核。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Wb-VWdopRY-97u0kTc4Wag/note_3.0-zh-cn.png) 
+
+可通过查询应用信息接口的appInfo参数获取应用状态，具体请参见[releaseState应用状态说明](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-data-appinfo-0000002236041454)。
+ 
+
+ 
+接口调用者的角色：账号持有者、管理员、APP管理员。
+ 
+ 
+[]()[]()
+#### 接口原型
+ 
+
+
+ | 
+承载协议
+   | 
+HTTPS PUT
+  
+ 
+ | 
+接口方向
+   | 
+开发者服务器 -> 华为服务器
+  
+ 
+ | 
+接口URL
+   | 
+https://connect-api.cloud.huawei.com/api/publish/v3/version/on-shelf/cancel
+  
+ 
+ | 
+数据格式
+   | 
+请求：Content-Type: application/json
+ 
+响应：Content-Type: application/json
+  
+  
+ 
+ 
+ 
+[]()[]()
+#### 请求参数
+
+
+ 
+ 
+[]()[]()
 #### [h2]Header
-     
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/b_77WC5YQmyKGA91UGGZuA/note_3.0-zh-cn.png)       
-       
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/xLHXJGJLRmaOlQGtaEdVYg/note_3.0-zh-cn.png) 
+
 本接口支持使用Service Account方式和API客户端方式，二者区别请参见[获取服务端授权](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-obtain-server-auth-0000002271134661)。
-      
-     
-     
+ 
+
+ 
 Service Account方式：
-     
-      
-               
-          |           
+  
+
+
+ | 
 参数名称
-                   |           
+   | 
 必选(M)/可选(O)
-                   |           
+   | 
 类型
-                   |           
+   | 
 参数说明
-                 
-                      
-          |           
+  
+  
+ | 
 Authorization
-                   |           
+   | 
 M
-                   |           
+   | 
 String
-                   |           
+   | 
 认证信息，格式为“Authorization: Bearer ${JWT}”。JWT为[通过Service Account方式获取授权](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-obtain-server-auth-0000002271134661#section104621343151212)中获取的鉴权令牌。
-                 
-        
-          |           
+  
+ 
+ | 
 appId
-                   |           
+   | 
 M
-                   |           
+   | 
 String(32)
-                   |           
+   | 
 应用ID，获取方法参考[查看应用信息](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-view-app-info-0000002282674569)。
-                 
-             
-     
-     
+  
+  
+ 
+ 
 API客户端方式：
-     
-      
-               
-          |           
+  
+
+
+ | 
 参数名称
-                   |           
+   | 
 必选(M)/可选(O)
-                   |           
+   | 
 类型
-                   |           
+   | 
 参数说明
-                 
-                      
-          |           
+  
+  
+ | 
 client_id
-                   |           
+   | 
 M
-                   |           
+   | 
 String
-                   |           
-客户端ID，获取方法参考[创建API客户端](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-obtain-server-auth-0000002271134661#section103mcpsimp)。
-                 
-        
-          |           
+   | 
+客户端ID，获取方法参考[创建API客户端](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-obtain-server-auth-0000002271134661#section1679462873111)。
+  
+ 
+ | 
 Authorization
-                   |           
+   | 
 M
-                   |           
+   | 
 String
-                   |           
+   | 
 认证信息，格式为“Authorization: Bearer ${access_token}”。access_token为[获取Token](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-obtain-server-auth-0000002271134661#section09831133141712)中获取的access_token。
-                 
-        
-          |           
+  
+ 
+ | 
 appId
-                   |           
+   | 
 M
-                   |           
+   | 
 String(32)
-                   |           
+   | 
 应用ID，获取方法参考[查看应用信息](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-view-app-info-0000002282674569)。
-                 
-             
-     
-    
-    
-     []()[]()     
+  
+  
+ 
+ 
+ 
+[]()[]()
 #### [h2]Body
-     
+
 请求Body中使用JSON格式携带撤销审核信息，参数如下表所示。
-    
-    
-     
-             
-         |          
+ 
+  
+
+
+ | 
 参数名称
-                 |          
+   | 
 必选(M)/可选(O)
-                 |          
+   | 
 类型
-                 |          
+   | 
 参数说明
-               
-                   
-         |          
+  
+  
+ | 
 versionId
-                 |          
+   | 
 M
-                 |          
+   | 
 String
-                 |          
+   | 
 版本ID。
-               
-           
-    
-    
-     []()[]()     
+  
+  
+ 
+ 
+[]()[]()
 #### 请求示例
-     
+
 ```screen
 PUT /api/publish/v3/version/on-shelf/cancel HTTP/1.1
 Host: connect-api.cloud.huawei.com
@@ -194,39 +194,39 @@ appId: 1******57
     "versionId": "******"
 }
 ```
-    
-    
-     []()[]()     
+ 
+ 
+[]()[]()
 #### 响应参数
-     
-      
-               
-          |           
+ 
+
+
+ | 
 参数名称
-                   |           
+   | 
 必选(M)/可选(O)
-                   |           
+   | 
 类型
-                   |           
+   | 
 参数说明
-                 
-                      
-          |           
+  
+  
+ | 
 ret
-                   |           
+   | 
 M
-                   |           
+   | 
 [ConnectRet](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-data-connectret-0000002271160589)
-                   |           
+   | 
 包含返回码及描述信息的结果。
-                 
-             
-     
-    
-    
-     []()[]()     
+  
+  
+ 
+ 
+ 
+[]()[]()
 #### 响应示例
-     
+
 ```screen
 {
     "ret": {
@@ -235,13 +235,13 @@ M
     }
 }
 ```
-    
-    
-     []()[]()     
+ 
+ 
+[]()[]()
 #### 调用示例
-     
+
 Java代码示例如下：
-     
+ 
 ```screen
 public static void cancelOnshelfAudit(String domain, String token, Integer teamId, String appId, String versionId) {
     HttpPut put = new HttpPut(domain + "/publish/v3/version/on-shelf/cancel");

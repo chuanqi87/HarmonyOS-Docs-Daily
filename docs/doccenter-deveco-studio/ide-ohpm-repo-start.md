@@ -25,7 +25,7 @@ ohpm-repo start
 
 用于启动ohpm-repo服务，创建一个ohpm-repo实例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/5Ldayf3pTESxeOfVv6ANaA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/8gJxxuLdSTaIk80XXwi47w/note_3.0-zh-cn.png) 
 
 启动时将ohpm-repo服务的pid存放到<deploy_root>/runtime/.pid文件中，其中<deploy_root>为[ohpm-repo私仓部署目录](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#section77641227123)。
  
@@ -43,4 +43,4 @@ ohpm-repo start
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/RHr2531DRAC9MFQIHFFFig/zh-cn_image_0000002821823641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9yvy-_qYSRyLcemun-wCmQ/zh-cn_image_0000002810430022.png)

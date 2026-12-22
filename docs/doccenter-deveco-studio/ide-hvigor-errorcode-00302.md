@@ -78,9 +78,9 @@ import { hvigor } from '@ohos/hvigor';
 console.log(hvigor.getParameter().getWorkspaceDir())
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Kzs_hgm3TKqny_oxV_Obwg/zh-cn_image_0000002793023112.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/nROY3xh9T7O1bDXJzAAUOQ/zh-cn_image_0000002838592023.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/R0rfTY3lQWO_9tSmXJ2t1w/zh-cn_image_0000002793023130.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/1CG3Ou6mQ_qhL2U37AHxQg/zh-cn_image_0000002838712043.png)
  
 
 - 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node_modules下，请删除这个node_modules。
@@ -88,7 +88,7 @@ console.log(hvigor.getParameter().getWorkspaceDir())
 console.log(require.resolve('@ohos/hvigor'));
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/TYoaQSkvSQaY4zvbqoCHzw/zh-cn_image_0000002793023122.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/tKU2jJA8S6KfNxPi5fxkDA/zh-cn_image_0000002838712041.png)
  
 
  
@@ -121,9 +121,9 @@ import { hvigor } from '@ohos/hvigor';
 console.log(hvigor.getParameter().getWorkspaceDir())
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/vjq2JBemTHirsY9Qx-leEg/zh-cn_image_0000002821823071.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/PiqdqdDPTLaquZ6Uq1mcbw/zh-cn_image_0000002810592110.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/tjOn-KkkTFef4tok605bpw/zh-cn_image_0000002792863152.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/b1JVEiXdTAyfR-_gtVyvBg/zh-cn_image_0000002810592108.png)
  
 
 - 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node_modules下，请删除这个node_modules。
@@ -131,7 +131,7 @@ console.log(hvigor.getParameter().getWorkspaceDir())
 console.log(require.resolve('@ohos/hvigor'));
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/eB_mu7GnTlafAEuIvYV8mA/zh-cn_image_0000002821823067.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/sZLoDUbSRqianK8Jf9AqKg/zh-cn_image_0000002810432112.png)
  
 
  
@@ -613,9 +613,9 @@ import { hvigor } from '@ohos/hvigor';
 console.log(hvigor.getParameter().getWorkspaceDir())
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/R4Skp3C1R_akRjZ_kkpRbA/zh-cn_image_0000002821823077.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/fhiMDdHuTfaW-3y_wVEq6A/zh-cn_image_0000002838592025.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/FQ_NMNX9Sz243SZfJedvzg/zh-cn_image_0000002821823075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/RGH_NDJ7RWSczIcAToOTfQ/zh-cn_image_0000002838712039.png)
  
 
 - 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node_modules下，请删除这个node_modules。
@@ -623,7 +623,7 @@ console.log(hvigor.getParameter().getWorkspaceDir())
 console.log(require.resolve('@ohos/hvigor'));
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/-G-IUBbxT9Sk6dcyqDFkeA/zh-cn_image_0000002821743063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/1FOVNDobTcuv6Iio-0oZ8w/zh-cn_image_0000002838592027.png)
  
 
  
@@ -686,9 +686,9 @@ import { hvigor } from '@ohos/hvigor';
 console.log(hvigor.getParameter().getWorkspaceDir())
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/aFM7NcCZR8Gx1RfMxlgRjw/zh-cn_image_0000002793023120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/YKz8HgIIQ0eEOxzGQfbzSw/zh-cn_image_0000002810432114.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ICzwQIQDRuKRtVtuYg2fag/zh-cn_image_0000002821823061.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/GCCdLu4GTPOsiVcfgj8CIg/zh-cn_image_0000002810592106.png)
  
 
 - 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node_modules下，请删除这个node_modules。
@@ -696,7 +696,7 @@ console.log(hvigor.getParameter().getWorkspaceDir())
 console.log(require.resolve('@ohos/hvigor'));
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/A3zNvghCSrGuv3XJ0XHIIQ/zh-cn_image_0000002793023126.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/YiRead7lQUS4dnZt2mmGuA/zh-cn_image_0000002810432110.png)
  
 
  

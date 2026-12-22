@@ -6,7 +6,7 @@
 
 从DevEco Studio 5.1.1 Beta1版本开始，开发者可通过打开异步堆栈跟踪开关、设置异步调用链深度来跟踪异步函数调用的顺序。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/o-w9JP_gT6yHyRQQOTS2Og/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/NZadmTtkQe-JpfKt4TUCjA/note_3.0-zh-cn.png) 
 
 
 - 异步堆栈跟踪开关为全局设置，开启后所有工程都生效。
@@ -28,8 +28,8 @@
 - 设置异步调用链深度Async call chain depth大于0，才能在调试堆栈时展示调用链对应层数。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ZqHwwQX6QUi-8Q7bwC4xeg/zh-cn_image_0000002821743833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/gvM8mGQ8THKjgSi_owUm8Q/zh-cn_image_0000002810432102.png)
  
 
 - 在异步调用链中设置断点，启动调试，命中断点后，堆栈列表将展示对应调用链层数。如果实际的调用链层数比设置的异步调用链深度小，则只展示实际调用链层数。每个异步调用链以Async call from分隔，后面是调用函数。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/01Ei2ifSR3OLXjn80tqtaA/zh-cn_image_0000002821823839.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8EROn6QwQCuXrZwFVHnp1A/zh-cn_image_0000002838592013.png)

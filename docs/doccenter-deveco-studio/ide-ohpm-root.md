@@ -65,7 +65,7 @@ ohpm root
 
 项目结构为：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/cWRgqhbsTSO4uPxpNyjzKw/zh-cn_image_0000002793022500.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/LnUaqAUhQZitifMZNORPPA/zh-cn_image_0000002838711871.png)
  
 在entry模块的src目录下执行：
  
@@ -75,4 +75,4 @@ ohpm root
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/z1mz-YQ5R4mSFjuI87KdHA/zh-cn_image_0000002792862528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/I5TJQyUoTRuWx88hmvgWbA/zh-cn_image_0000002838591857.png)

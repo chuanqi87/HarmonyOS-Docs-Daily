@@ -100,7 +100,7 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
 - 进行codelinter代码检查与修复。若您的工程存在多个product，请使用--product/-p指令，指定生效的product和执行检查的工程根目录。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/NJe9W1eLRCCX3WnIenVgaQ/zh-cn_image_0000002821823877.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/vm47fZGxRSitd1tDnZr6XQ/zh-cn_image_0000002810592054.png)
 
 - 在工程根目录下使用命令行工具：
 
@@ -109,7 +109,7 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
 codelinter // 进行codelinter检查
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/jiHq5LwYSSeEO2V2ub74dA/zh-cn_image_0000002793023930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/oVeKFXHmSFyTxJZISCgWGQ/zh-cn_image_0000002838711979.png)
  
 
 - 执行如下命令，指定codelinter检查所使用的code-linter.json5规则配置文件，并进行代码检查。
@@ -117,7 +117,7 @@ codelinter // 进行codelinter检查
 codelinter -c filepath // 指定执行检查的规则配置文件位置
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/kx314QwYQm6DXrl3jKH5Xw/zh-cn_image_0000002793023928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/ZqZYY5B1RhG_NZAp_EyBgg/zh-cn_image_0000002838711983.png)
  
 
 - 执行如下命令，对指定工程将根据指定的规则配置文件执行codelinter检查，并对部分支持修复的告警信息进行自动修复。
@@ -125,7 +125,7 @@ codelinter -c filepath // 指定执行检查的规则配置文件位置
 codelinter -c filepath --fix // 对工程中的告警进行修复
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/m_ulA1jqRtiE7wCJmFx3Ag/zh-cn_image_0000002793023926.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/P_kDamS8Ts2jysaypxLkwA/zh-cn_image_0000002810592050.png)
  
 
  
@@ -137,7 +137,7 @@ codelinter -c filepath --fix // 对工程中的告警进行修复
 codelinter dir [filepath] [dir1] // 指定执行检查的工程目录或文件路径。支持同时配置多个文件/文件夹路径。 filepath为待检查的文件所在位置，dir、dir1指定待检查的工程目录
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/O6qEOpmnSfm-gxmwHYE88A/zh-cn_image_0000002821823881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/xV40RmjASqGPYOUXsngf1g/zh-cn_image_0000002838711981.png)
  
 
 - 在指定的工程目录下，根据指定的codelinter规则配置文件进行代码检查。
@@ -151,7 +151,7 @@ codelinter -c filepath dir // filepath为指定的规则配置文件所在位置
 codelinter -c filepath dir --fix // 对指定工程中的告警进行修复。支持配置同时多个工程路径
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/u3oPo0YERkyMDuRpyN0CWA/zh-cn_image_0000002821823879.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0RK-mT2vRiCmaQbP6ud0uA/zh-cn_image_0000002810592052.png)
  
 
  
@@ -168,7 +168,7 @@ codelinter -c filepath dir --fix // 对指定工程中的告警进行修复。�
 codelinter [dir] -f json  //[dir]为待检查的工程根目录             
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zbv9XX21RMG1z451vn6_DA/zh-cn_image_0000002793023932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/T2dHbCT-QXeKXSCh3F0KQg/zh-cn_image_0000002810592048.png)
  
 
 
@@ -180,4 +180,4 @@ codelinter [dir] -f json  //[dir]为待检查的工程根目录
 codelinter [dir] -f json -o filepath2     // [dir]为待检查的工程根目录，filepath2为指定存放代码检查结果的文件路径           
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/_vQSkgWGQeqde53WqHpUkg/zh-cn_image_0000002792863976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/zXyGWOAyTfuxnDrYgORiwA/zh-cn_image_0000002838711985.png)

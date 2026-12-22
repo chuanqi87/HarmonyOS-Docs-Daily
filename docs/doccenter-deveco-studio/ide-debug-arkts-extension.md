@@ -19,7 +19,7 @@
 - 参考[等待调试](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-attach-to-process)对当前调试工程进行调试。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/EARpQ6THTLOvP-xTaj3ssw/zh-cn_image_0000002821743603.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/63vVYZFFQcyfNiPjPRTRzw/zh-cn_image_0000002810432282.png)
  
 
 
@@ -27,7 +27,7 @@
 - 在Extension Ability生命周期内设置断点。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/WTV2tB7bRzmIaQ0QYyX4HA/zh-cn_image_0000002792863698.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/gNSN6yM7RoKTygO8u3DERA/zh-cn_image_0000002810592276.png)
  
 
 
@@ -35,7 +35,7 @@
 - 等待Extension Ability生命周期函数代码调用从而命中断点。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/GfZpMVncR9uxdjqdvfs2yw/zh-cn_image_0000002792863696.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/C8NduxKNSHqElqqVykJ5mg/zh-cn_image_0000002838592193.png)
  
 
 
@@ -49,7 +49,7 @@
 - 在运行调试窗口，运行配置项Launch Options选择Specified Ability。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/cc0oLRoNQAS-Tu84c1hfRg/zh-cn_image_0000002821743609.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/8Gb5qLjuQm2QrEpUDYgdWw/zh-cn_image_0000002810592278.png)
  
 
 
@@ -57,12 +57,12 @@
 - 选择需要进行调试的Extension Ability。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/8VLien4MRLGZ6HT4RtL0_g/zh-cn_image_0000002821743607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/AIJl7BaXRfWTd3OBI9aabg/zh-cn_image_0000002810592280.png)
  
 
 
 
-- 点击OK保存配置后，点击调试按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8B31zJpyThapNXGZ2bAEzg/zh-cn_image_0000002792863706.png)，启动调试即可命中 Extension Ability 中的生命周期函数断点。
+- 点击OK保存配置后，点击调试按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/EZm4y6c4R6OOlWbgKADOkA/zh-cn_image_0000002838712211.png)，启动调试即可命中 Extension Ability 中的生命周期函数断点。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/lmQlZB6zToO4nGtWruKjAw/zh-cn_image_0000002792863702.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/E46blVglQhu-HJsS7T-4fA/zh-cn_image_0000002838712213.png)

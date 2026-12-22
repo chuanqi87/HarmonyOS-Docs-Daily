@@ -11,7 +11,7 @@
 - DevEco Studio版本要求：DevEco Studio 6.0.0、DevEco Studio 6.0.1、DevEco Studio 6.0.2、DevEco Studio 6.1.0、DevEco Studio 6.1.1、DevEco Studio 26.0.0 Beta2及以上版本。
 
 - DevEco Code插件依赖CodeGenie，需要在DevEco Studio菜单栏点击File > Settings（macOS为DevEco Studio > Preferences/Settings）> Plugins，搜索和启用CodeGenie插件。CodeGenie插件默认已启用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/v2OQmtKkTX2kw8Wc2vhAgQ/zh-cn_image_0000002821743175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/GeAg0ibzRK68IsHWAi5Lvg/zh-cn_image_0000002810431110.png)
  
 
  
@@ -23,7 +23,7 @@
  
 若未开启允许来自非应用市场的应用开关，会导致DevEco Code新建会话失败，需要重启DevEco Studio。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/a012hdE6RvG56SpLCgnCNQ/zh-cn_image_0000002795880980.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/lZPrXnRoS6CeLtkyrtqdNw/zh-cn_image_0000002810591112.png)
  
  
 []()[]()
@@ -34,19 +34,19 @@
 #### [h2]一键安装
 
 
-- 在DevEco Studio左侧边栏点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4edTE-Z0Qa-yYqAh38oiJQ/zh-cn_image_0000002792863252.png)图标，打开DevEco Code。
+- 在DevEco Studio左侧边栏点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/D2Yg_6QfSwaqX8uR9hTTbQ/zh-cn_image_0000002810431104.png)图标，打开DevEco Code。
 
 - 点击Install Now安装DevEco Code插件。若未登录请先点击Sign in，在华为账号登录页面完成登录。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ZMPrbP9eSxagZZQwp6mw8g/zh-cn_image_0000002821823167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/C4taljWSSYaA94oQJuCBsw/zh-cn_image_0000002810431098.png)
  
 
 - 点击Installation complete.Restart IDE.，重启DevEco Studio后开始使用。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7JtAyRvaRRK1EVo2MFbFwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/8ZZC7CJfQzemKdod-E7-tA/note_3.0-zh-cn.png) 
 
 
-- 若Windows/macOS版DevEco Studio的左侧边栏未出现![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/rbQFt-VLSfS37eyYCwFdiQ/zh-cn_image_0000002793023236.png)图标，需先点击弹窗中的立即更新，升级CodeGenie版本后，再安装DevEco Code插件。
+- 若Windows/macOS版DevEco Studio的左侧边栏未出现![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Jl1Yc6x6RBuXA07RCsRwcg/zh-cn_image_0000002810591086.png)图标，需先点击弹窗中的立即更新，升级CodeGenie版本后，再安装DevEco Code插件。
 
 - 鸿蒙电脑版DevEco Code插件安装后，无需重启DevEco Studio，即可开始使用。
 
@@ -74,15 +74,15 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
 下载完成后，插件安装包无需解压，依照下方步骤进行安装：
  
 
-- 在DevEco Studio菜单栏，点击File > Settings（macOS为DevEco Studio > Preferences/Settings）> Plugins，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/6FZ2XGeeRF6rJM5N9zgJHA/zh-cn_image_0000002821823169.png) > Install Plugin from Disk…安装本地插件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/SbiU504qTKmOTzcWBFQg2A/zh-cn_image_0000002821823183.png)
+- 在DevEco Studio菜单栏，点击File > Settings（macOS为DevEco Studio > Preferences/Settings）> Plugins，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/sqr9n10oQBaKLtUyTtN4KQ/zh-cn_image_0000002810591100.png) > Install Plugin from Disk…安装本地插件。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/7_X2EXzATbKqA2VkUr59yw/zh-cn_image_0000002838591005.png)
  
 
 - 在弹出的文件选择窗口中，选择未解压的插件包的存放位置，点击OK确认安装插件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/bhfFuVxdTd63aXeB1KaggQ/zh-cn_image_0000002821743167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/EQ5EXhwoRSC1xV5TgRKbBw/zh-cn_image_0000002838711017.png)
  
 
-- 在DevEco Studio左侧边栏点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ykPmmSzwToWl9PGcAWkNDA/zh-cn_image_0000002793023232.png)图标，登录后开始体验DevEco Code。
+- 在DevEco Studio左侧边栏点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/uXWSEN4nR8SaLmqtN0j4gA/zh-cn_image_0000002810431100.png)图标，登录后开始体验DevEco Code。
 
  
  
@@ -93,7 +93,7 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
  
 进入File > Settings（macOS为DevEco Studio > Preferences/Settings） > CodeGenie > General页面，勾选Auto Update，可以自动升级插件配置。开启自动升级后，若管理台配置的插件可以静默升级，且系统检测到插件需要更新时，插件会自动升级；若管理台配置的插件不支持静默升级，会有弹框提示用户手动升级。未开启自动升级，也会有弹框提示用户手动升级。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ae_L3L9lSZ-xmIGD9HWoAQ/zh-cn_image_0000002825297763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qkUp5aKaQ-u5LAZIV_NDVA/zh-cn_image_0000002838591023.png)
  
  
 []()[]()
@@ -111,20 +111,20 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
 - 删除会话：在会话标题上点删除图标（鸿蒙电脑版DevEco Code为在会话标题上右键点击Delete），即可以删除会话。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/HtPrAT-gQ1ecS9U_gD1gug/zh-cn_image_0000002792863254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/K5A0-YH5TtmukbzIE0gdBg/zh-cn_image_0000002838591011.png)
  
  
 []()[]()
 #### 会话交互
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/64FzRoDvTXGc4t8Ekxuqkw/zh-cn_image_0000002792863262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/CfusDVOuQWqn7YBhd7nGcQ/zh-cn_image_0000002838711027.png)
  
 
  
 
-- 发送消息：在输入框需求描述，按Enter或点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jkKuLIRNRMKctcOnr1h6GA/zh-cn_image_0000002821743165.png)按钮发送后，等待回复。
+- 发送消息：在输入框需求描述，按Enter或点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/yKYnTzdiRSKLIUJswif37A/zh-cn_image_0000002838591007.png)按钮发送后，等待回复。
 
-- 停止生成：内容生成过程中，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Y8U-rrofQ7upyuPy4atPgw/zh-cn_image_0000002821823181.png)按钮，即可停止生成。
+- 停止生成：内容生成过程中，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/QlEZamq3Si6Ko2dFew7JQA/zh-cn_image_0000002838711041.png)按钮，即可停止生成。
 
 - 查看历史输入对话：输入框为空时，通过键盘上/下方向键可浏览已发送的会话，包括附件和文件引用。
 
@@ -133,15 +133,15 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
  
 
 - 方式一：在输入框中输入@符号，在弹出的项目文件搜索列表中选择所需文件，所选文件以标签形式显示在输入框上方（如@index.d.ts），问答时将自动读取所选文件内容。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/MSWhbnIzSQikVb0VRr-68w/zh-cn_image_0000002821823179.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/5MJ_Ro4XSfiNg4nEn2m0hQ/zh-cn_image_0000002838591015.png)
  
 
 - 方式二：点击输入框中＋按钮，可以添加文件或图片（格式包括PNG、JPG、GIF、WEBP），问答时将自动读取附件内容。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/wz9AdtX-QRCfVZx2acXzbQ/zh-cn_image_0000002793023218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/PHgjiRINTTCKqFG_rGj9TA/zh-cn_image_0000002810591116.png)
  
 
 - 方式三：在编辑器选中代码后右键，选择DevEco Code > Quick Chat（鸿蒙电脑版DevEco Code为Add to DevEco Code），问答时将自动定位和读取所选代码行。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/rP2vqp8iR2qVjVnhJRm8XQ/zh-cn_image_0000002792863266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/CZ8cz-YBQ72IsmEs-yn5_g/zh-cn_image_0000002810431096.png)
  
 
  
@@ -153,7 +153,7 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
 
 点击底部输入框的模型名称下拉框，即可切换模型；在搜索框输入模型名称快速过滤模型；点击Add model配置更多模型，配置模型具体请参考[配置Models](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-models)。鸿蒙电脑版DevEco Code不支持模型搜索功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/fvxvQRGVQJCGxbE_O9SMVQ/zh-cn_image_0000002821743173.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/6B_WlBxGQNC8PY4ncRqu3A/zh-cn_image_0000002838711037.png)
  
  
 []()[]()
@@ -163,7 +163,7 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
  
 鸿蒙电脑版DevEco Code不支持Ask模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/MAys_bf5ROypyMg6xSTKmA/zh-cn_image_0000002825301801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/yf-ewPSLRuejFXYbyEpsfA/zh-cn_image_0000002838590999.png)
  
  
 []()[]()
@@ -172,4 +172,4 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
  
 在底部输入框输入"/"，即可调用斜杠命令，通过键盘上/下键选择不同命令，点击Enter确认和点击Esc退出命令。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/hqYLEpSyQKuYjGGt7VeCdg/zh-cn_image_0000002793023230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/-RxIesR_ROGVxyq18mVP3Q/zh-cn_image_0000002810591104.png)

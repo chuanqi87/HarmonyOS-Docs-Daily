@@ -309,7 +309,7 @@ fn
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/eqQWNj0DThmtLAQBFTMkdw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/0Ydo7oCZSLivr9Qu3B15eg/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -361,7 +361,7 @@ fn
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/XBfKHubPQviqQj4gxFiijA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/GD_t9V1ZT2mcxwVngMDasg/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -458,7 +458,7 @@ fn
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/epfwUEIgQ_mN0mSLhW-39A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/6oouq6RLTXGbOxaF0_9fWA/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -934,7 +934,7 @@ getRootNodeDescriptor(): HvigorNodeDescriptor
   
  
  
-示例：获取构建的所有节点描述对象。
+示例：
 ```ts
 import { hvigor } from '@ohos/hvigor';
 const rootNodeDescriptor = hvigor.getHvigorConfig().getRootNodeDescriptor();
@@ -1093,7 +1093,7 @@ Record<string, any>
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/phKaVYO-Q_GhzO37GLVVtA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/hujUVLatTwuEa8n1h8fF3w/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -1172,7 +1172,7 @@ string
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/IGKxwV7oTfSwcwnoySMzAA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/BDSQjcKWR5Wf0qZFgI7i7g/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -2191,7 +2191,7 @@ hvigor-config.json5配置文件中properties字段的key值对应的value值。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/xoRxGLgqSTqYLWrBmPqZIQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/es0HeuNwTRG5ihF6RFI9Tg/note_3.0-zh-cn.png) 
 
 在模块级hvigorfile.ts中调用该API不生效，请在工程级hvigorfile.ts中调用。
  
@@ -3998,7 +3998,7 @@ dependencies?: (() => string[]) | string[]
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/JgUypPj7SXu22cSpCzc6Xw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/n5uJipX5R0G4QmWx-OH7Hw/note_3.0-zh-cn.png) 
 
 依赖其他模块的任务时，建议将任务注册操作放在[hook-nodesEvaluated](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)中，否则注册时其他模块的任务可能还未被初始化，导致当前任务无法注册。
  
@@ -4095,7 +4095,7 @@ postDependencies?: (() => string[]) | string[]
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/gPrbUU_qQMScX70CGaVBCw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/9_1oUo4oTxqNy0u_z3sblw/note_3.0-zh-cn.png) 
 
 依赖其他模块的任务时，建议将任务注册操作放在[hook-nodesEvaluated](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)中，否则注册时其他模块的任务可能还未被初始化，导致当前任务无法注册。
  

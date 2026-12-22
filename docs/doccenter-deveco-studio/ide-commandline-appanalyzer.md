@@ -59,7 +59,7 @@ uxAnalyze
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/g5nkOXTfQVaxPGuOouC7XA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/C2npWINYQlqSm1ncAgEzwQ/note_3.0-zh-cn.png) 
 
 执行检测命令前需要先构建和安装hap包，构建hap包需要增加-p debugLine=true构建参数，用于关联问题代码行。
  
@@ -364,4 +364,4 @@ appanalyzer uxAnalyze -b com.example.demo -p ./demoProject -s D03 -d 127.0.0.1:5
 
 zip报告可以导入到DevEco Studio中的AppAnalyzer进行查看，具体请参考[导入报告](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-history-reports#section438013151813)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/yFMQh_v2RkCg6xUmX7fZfw/zh-cn_image_0000002793023730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/8ZaHEsVKQYeSqlAy-yi4iw/zh-cn_image_0000002838591871.png)

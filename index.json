@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "documents": {
     "24-hour-battery-usage-event": {
       "title": "24h功耗器件分解统计事件",
@@ -4484,7 +4484,7 @@
     "agc-help-domain-api-errorcode-0000002362050933": {
       "title": "错误码",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-domain-api-errorcode-0000002362050933",
-      "hash": "a587e8d1182615c9343075b5d5b1f3208afd9bd6da3c1a14089a422c41448651"
+      "hash": "9cf26a37a7911f8aa8c960b07f42c0d315b6173747c4045980d8d25a065a8a53"
     },
     "agc-help-domain-api-get-domain-0000002271000701": {
       "title": "查询元服务的域名配置信息",
@@ -5674,7 +5674,7 @@
     "agc-help-publish-api-data-briefversioninfo-0000002271000657": {
       "title": "BriefVersionInfo",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-data-briefversioninfo-0000002271000657",
-      "hash": "af457348767959ce530c81ff3526b60d2ed3be706612551760096fd0499f78e9"
+      "hash": "a34aff928b2ac930825122db43bb423ba4555805c0925e6703334feaf57abf8a"
     },
     "agc-help-publish-api-data-connectret-0000002271160589": {
       "title": "ConnectRet",
@@ -5999,7 +5999,7 @@
     "agc-help-publish-api-on-shelf-cancel-0000002271000637": {
       "title": "撤销审核",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-on-shelf-cancel-0000002271000637",
-      "hash": "ea4ccf34c7cb15016c3b26a98b0479dee4c65a4185f9b92b2814822a7415cd70"
+      "hash": "60dfcfabd6254023a9ec9c0a6502e1a9f5453b0db6a2ec55946965015642eb03"
     },
     "agc-help-publish-api-phased-release-0000002271000625": {
       "title": "更新分阶段发布",
@@ -6034,7 +6034,7 @@
     "agc-help-publish-api-query-brief-info-list-0000002236201254": {
       "title": "查询应用所有版本类型的版本列表",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-query-brief-info-list-0000002236201254",
-      "hash": "21901a0071991256481e3c306fce7b002c549c174ca16dfbc3864a2b2f73837a"
+      "hash": "ec2ff681433e5ec2b5ef9952fda36569ce2c91255ed595ea91baea306bfdb528"
     },
     "agc-help-publish-api-query-compile-status-0000002236041434": {
       "title": "查询软件包编译状态",
@@ -6079,7 +6079,7 @@
     "agc-help-publish-api-update-release-time-0000002271160573": {
       "title": "更新版本上架时间",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-update-release-time-0000002271160573",
-      "hash": "e9529d4afa3574b4a88fdd36f4ebea595af38d514be436d14061cdd817e6d2a8"
+      "hash": "f74a512223e02d34f26e252aff8850e9b8b7f4958273934dddbc2a19fe321b55"
     },
     "agc-help-publish-api-update-user-agreement-0000002294845626": {
       "title": "更新用户协议",
@@ -7334,7 +7334,7 @@
     "agc-pac": {
       "title": "pac.json5隐私清单文件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/agc-pac",
-      "hash": "67758300b0db943a1550d8b7b0f86748365e8411954a0bb68cdda47e413a2b0f"
+      "hash": "0be2ed897ad7e867dc3456a6ae59475dd4d2a2d517b8e0e046146fe38c264d66"
     },
     "agc-publish-api-data-testtaskinfo-0000002648371004": {
       "title": "TestTaskInfo",
@@ -34144,7 +34144,7 @@
     "deep-recording": {
       "title": "性能问题定位：深度录制",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording",
-      "hash": "30b65ce9f4ed1ff0d526bb599eb475cd017dee5539dc9fe34828e5afba5db0b9"
+      "hash": "d5b9a2804480562f536429a9cc54a9c7c12f59f8b0ef5ace0d2f18044346764b"
     },
     "deflate-and-inflate": {
       "title": "压缩与解压",
@@ -34744,7 +34744,7 @@
     "developer-care": {
       "title": "开发者关怀",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/developer-care",
-      "hash": "74bbe7a52e5c193518451eaf1d12961c39030577547df64a5aaf6112e984bad1"
+      "hash": "0bf994ff675d63bf2fd8d07d303f6d5d3f6ed48f6563de61317892338c96d964"
     },
     "developer_information-0000002633581712": {
       "title": "配置开发者信息",
@@ -34934,7 +34934,7 @@
     "device-certificate-kit": {
       "title": "Device Certificate Kit（设备证书服务）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device-certificate-kit",
-      "hash": "9ff0bc427cba7ca375fad4053177ecb36790497d9ccfe3d9bf7a83cbfdda3d43"
+      "hash": "109c324e2ccb2abdc2e7b52c484d11eb5e5d8e3ff8d022d6cf75adfe197ae03e"
     },
     "device-certificate-kit-intro": {
       "title": "Device Certificate Kit简介",
@@ -68389,7 +68389,7 @@
     "ide--code-generation": {
       "title": "代码生成",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide--code-generation",
-      "hash": "e40dbe83b52ea2201a2f788fddaac91dcad890b9772f0b3451a54077ddfd8f73"
+      "hash": "41764a0f6a269cd924764dddaf623f6ea888b91648f68b6830a74a7d953d7128"
     },
     "ide-500-release": {
       "title": "DevEco Studio",
@@ -68429,17 +68429,17 @@
     "ide-add-new-ability": {
       "title": "添加Ability",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-add-new-ability",
-      "hash": "5e3671189a741b8661568ea19b51b43af489682c2065b54ba0f9bbe32973cf5f"
+      "hash": "d7873b6a851c296d0bc4656779a21dd02939db6adb00f9101a3a5216af699acb"
     },
     "ide-add-new-module": {
       "title": "添加和删除模块",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-add-new-module",
-      "hash": "8789e854bed2b5c86ecba1562f0387279bfd74cc8e6ac666bc7395dc8bb96f8d"
+      "hash": "6065ba82f9cc3222ae95d3f6f77f40bc834039ef564fdd73ad4b2927e6a2a170"
     },
     "ide-add-page": {
       "title": "添加Page",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-add-page",
-      "hash": "07f447c95748a56e1fea6db2acfa31d416d2630c625d9ce910da5357798e0deb"
+      "hash": "3920f50ca7681b2ff0876433679206acc3060977335787bb6273e5184c0e02d5"
     },
     "ide-agent": {
       "title": "自定义智能体配置",
@@ -68449,32 +68449,32 @@
     "ide-agent-mcp": {
       "title": "模型上下文协议（MCP）配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-agent-mcp",
-      "hash": "7cf1a437f79a96e133286bced531526638d6b01c51cb834a6f0b0251fc37f94f"
+      "hash": "f9402f5986a62ebf9ccb1f726d1b8a7117fac0104921dd216acf29af1ff1771c"
     },
     "ide-agent-model": {
       "title": "模型（Model）配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-agent-model",
-      "hash": "608ac1883ede290b68d543e770580af354463546d92b6a1ef624247b3d13870f"
+      "hash": "46f7439c0d426fcfa0469f35dcd1b706c9809fcdcae252eea864c535ecc180ef"
     },
     "ide-agent-rules": {
       "title": "规则（Rules）配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-agent-rules",
-      "hash": "feb95fd08004f7444141e7ccbfb423a8dffc5a9b47bac672df1882f5f3f3c72a"
+      "hash": "6db6db4c7bc446279b7118945e222deb5e89e9bfd81b1662c9cc790bdca42a8e"
     },
     "ide-agent-use": {
       "title": "自定义智能体（Agent）配置和调用",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-agent-use",
-      "hash": "d3049f8013d9869de4546d7ea7b20e8edacbe7b4a3bf64b17539a13d1518e601"
+      "hash": "f8c25b8de77da11c4b351a63c75fb34634874e53a65b0884832ce01b9b578b20"
     },
     "ide-ai-profiler": {
       "title": "智慧调优",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ai-profiler",
-      "hash": "14c7c480e55df6b7f28029c74a363ac216435244a957f731aadd1712994402ab"
+      "hash": "13679179bb13aca6c5420e414d77c813b7b42c1038c4c7c5c23640fe7f279f24"
     },
     "ide-analyze-dump": {
       "title": "解析应用minidump/coredump文件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-analyze-dump",
-      "hash": "9d1e78803524b9edbd4e8fa0b174062eea90b4a52f9f729ec2cb60c68ea0b7f3"
+      "hash": "5727661d6b34d955d7f294cd9cdd4f04e85c940cdabd62318cb8d19cfc33e640"
     },
     "ide-animatorresultnotrelease": {
       "title": "AnimatorResultNotRelease",
@@ -68494,7 +68494,7 @@
     "ide-app-analyzer-ag-policy": {
       "title": "上架合规体检",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-ag-policy",
-      "hash": "8f8b4a7ae0e8154836384442d04d3248a5aafc256250f720a5fce7471a7435fe"
+      "hash": "69bba1fd6a116391bec70cd09478d592bd9cc49bb80dd6687b88116acbc5870a"
     },
     "ide-app-analyzer-all-rules": {
       "title": "规则总览",
@@ -68509,12 +68509,12 @@
     "ide-app-analyzer-before-appgallery": {
       "title": "上架前体检",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-before-appgallery",
-      "hash": "a5f8adf7cd149125e7d72e2f62af393d2ec64910d6f4fa377538144ea69fce7c"
+      "hash": "7520efeed6d257d60b538163b6faa28cb656ac72dd60773645be813d683d3b1c"
     },
     "ide-app-analyzer-history-reports": {
       "title": "管理体检报告",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-history-reports",
-      "hash": "869e08b10f77d2addcc1ab1fcc18c7dde0823e1327e29d82efb5594684894bd6"
+      "hash": "c7342ed904c9c2128fb774ccaa0561325b31a4e76b54f7ec306cf395cd301110"
     },
     "ide-app-analyzer-overview": {
       "title": "体检概述",
@@ -68524,7 +68524,7 @@
     "ide-app-analyzer-rules": {
       "title": "规则体检",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-rules",
-      "hash": "88575b2c2b7a935460cc48480d4bdaa83bad0ddadd8de61e9b4fb65a8b2c9e74"
+      "hash": "c299bb6006ec8ef9cf6b560c57cbe3bcce498b9a6932480cd56a53292cd16af2"
     },
     "ide-app-analyzer-rules-overview": {
       "title": "体检规则",
@@ -68534,12 +68534,12 @@
     "ide-app-analyzer-scenes": {
       "title": "场景化体检",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-scenes",
-      "hash": "9d3ac3cb135b037dbbf1ee2aeb891a826dd2ef3f34281c8b4cc4b1492745f08e"
+      "hash": "02d9d23ee454bf13d9f48083cf722fd9c403f990c03697feeb39443f7d019a88"
     },
     "ide-app-analyzer-testing": {
       "title": "导入DevEco Testing的检测报告进行诊断",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-testing",
-      "hash": "90bf5ba7359dd7da5436c487f7bebeba4c9bc44aadca4b8ef5adbe7537ee9adc"
+      "hash": "9d787e15e5453dd6c81339a1704f2bea23341fe954ae284a0f56db25f8c5be1f"
     },
     "ide-app-test": {
       "title": "开发自测试",
@@ -68554,12 +68554,12 @@
     "ide-apply-generated-icon": {
       "title": "生成单层图标",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-apply-generated-icon",
-      "hash": "09bf69f4211743eb8dbe4fd6fb0614f98f4fa740a2dab604d270c269c8db595e"
+      "hash": "37e5efe29bfe27edba797e98ab3db72e23ddc654d87c801ae0a8767b2a2d783a"
     },
     "ide-arkts-memory-leak-analysis": {
       "title": "案例：ArkTS内存泄漏分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arkts-memory-leak-analysis",
-      "hash": "c7714fb652b840a99bd1227bafc2f943096d45086e57964ae36e6ba144478c59"
+      "hash": "d329131ade64cd8a5919f8807a7242bfc2fa0a45b04284da3a3c4b899d0761a5"
     },
     "ide-arktsdoc": {
       "title": "生成ArkTSDoc文档",
@@ -68584,7 +68584,7 @@
     "ide-arktsdoc-generation": {
       "title": "文档生成",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arktsdoc-generation",
-      "hash": "63709556265892ab042d23ac26340d9238010b27f371b8f8b0856b5ef3acd261"
+      "hash": "06804d3fcac8b05853aca0c0f65136343f401d69f91752f5850a3dc8a1b5ea9d"
     },
     "ide-arktsdoc-link": {
       "title": "{@link}",
@@ -68629,17 +68629,17 @@
     "ide-arkui-analysis": {
       "title": "ArkUI分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arkui-analysis",
-      "hash": "df55d2198b087139898b5b5cc712dfe6295994860e933584dba752a8a8652e18"
+      "hash": "83924d74c59d1561e99ac8bff9bc69369c864c0a281907c2ec0b9d86f4567295"
     },
     "ide-arkui-inspector": {
       "title": "布局分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arkui-inspector",
-      "hash": "25942f327c4704d4aecdb8c9d9a413164b8aef6b931870c21d81816a08b339f4"
+      "hash": "a876ac70cb386a54c9f85c97cb7b73ea3ff891ad80fd8dff1ba22d0ec9ea7673"
     },
     "ide-arkui-state": {
       "title": "查看ArkUI状态变量",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arkui-state",
-      "hash": "be8194394dd6e4c8f7ecffde4b2aa26c77b5835bc430e16b5a852850170c4cda"
+      "hash": "f59a250ac37d6ac681efaf53a2a975779fb94db470d9f1229ac92184a9544b14"
     },
     "ide-arkwebresponse-api-not-paired": {
       "title": "ArkWebResponse API Not Paired",
@@ -68649,7 +68649,7 @@
     "ide-asan": {
       "title": "使用ASan检测内存错误",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-asan",
-      "hash": "ce879a4d73546d14b383aac5fa82e1c3a2ae627a689ef51f5a9d2b8f3a3aec2e"
+      "hash": "b5e5a3e7ea6283645d7eb8f09db2e24bcfc789ed046baa74aa57138d81d612f2"
     },
     "ide-audio-interrupt-check": {
       "title": "@correctness/audio-interrupt-check",
@@ -68724,7 +68724,7 @@
     "ide-build-obfuscation": {
       "title": "混淆加固",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-obfuscation",
-      "hash": "76abe1fb04312d65a61b5fa19cbdb36b5494480d17f2e718e01f91e87d0ace9a"
+      "hash": "54e9d8f39be307779182cf2d6548dd976e5857cab5e19c7accdd544188a0bed8"
     },
     "ide-build-optimize-practices": {
       "title": "实践说明",
@@ -68779,12 +68779,12 @@
     "ide-clang-tidy": {
       "title": "Clang-Tidy代码检查（C/C++）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-clang-tidy",
-      "hash": "898e5f56af5e4660e92f09075855b267b559139fa77a8b3cbd3f4e4709e281fd"
+      "hash": "be7c86ca2d555080db3fb642bb96347ae4bbb4bd7069cf7d305bff6984d1964a"
     },
     "ide-clangd": {
       "title": "代码索引（clangd）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-clangd",
-      "hash": "f874c7791ea92def218a650addf2a06e736477c8308057cdf20e3834720ab5c8"
+      "hash": "43f6d7c4ad7688b7776a72fc616ffa0165119d138e39bbfc5d361fdfea47fab4"
     },
     "ide-cli-test-errorcode": {
       "title": "命令行测试错误码",
@@ -68794,12 +68794,12 @@
     "ide-close-send-usage-statistics": {
       "title": "关闭数据采集",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-close-send-usage-statistics",
-      "hash": "73699a08b91d57b78cd482c8ffde4ce50bdcc9f7ac213ebb586c2daa9f9b5d81"
+      "hash": "c3b9a509bbae50fd7251859772ad39b096147ba34810a01db2fb144be2f8fb7d"
     },
     "ide-code-analyse": {
       "title": "代码分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-analyse",
-      "hash": "052ceaa3e391ac1aff083e414a28cc356742023f39b1340cef4c5ba6ff9de65f"
+      "hash": "335cb77f40d8d72d31f9701a01d29a05e13617bf08c0ed270167a7afd38ede18"
     },
     "ide-code-check": {
       "title": "代码检查",
@@ -68809,12 +68809,12 @@
     "ide-code-completion": {
       "title": "代码生成/补全",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-completion",
-      "hash": "11094cf84cee4cbd7c69619bc4e6d8b18fec71d08a988296a393c8dc5403241b"
+      "hash": "09572bfa19f7f58a1ca88c8ff6f6544908bac870add081829ff19d6ef85cbe6f"
     },
     "ide-code-continuation": {
       "title": "代码续写",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-continuation",
-      "hash": "f11a26e28b4ae8cbcb0e5dd1c44ea77201649c5e307abf5b13d9f637958f29de"
+      "hash": "1a23c0695c70d31676f9e42440992ea05149c6ab1ee11cbc9b0db015a4d77011"
     },
     "ide-code-debugging": {
       "title": "代码调试",
@@ -68829,27 +68829,27 @@
     "ide-code-generation": {
       "title": "知识问答",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-generation",
-      "hash": "92d4220569adcc5a7bf70c85414f3f6fc44e842480c4892e8919bf69e3bea2d6"
+      "hash": "02b2d17d1116cfdfb18f5404779e720bb5dc085cead5995e36b5c808421eadeb"
     },
     "ide-code-linter": {
       "title": "Code Linter代码检查（ArkTS/TS）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter",
-      "hash": "1ab4bf813aee6793928e702a76a3c5d2512322f0eeb2c7c2975b88ce150514e7"
+      "hash": "76be7184a6806b01388adf7327a76bfc4ea41b54d5268f6e44a002eaf06ec2b3"
     },
     "ide-code-modify": {
       "title": "代码修改",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-modify",
-      "hash": "40a090b12f63f4ce66ac0a2ae3abeac39a2f49b09c39bffadeb45c61dc1ccf21"
+      "hash": "d03bcf7c89bbbcd64ad5fba5722a9f46ff0189598975b9b509041dba682e867f"
     },
     "ide-code-refactoring": {
       "title": "代码重构",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-refactoring",
-      "hash": "2cf716b43ca709f40ad3f4c3e33b76e113a63be2bd38f7b867465394e82cd752"
+      "hash": "b9a8a88f3ddc7a9ec123744f19e777b3efdc1c814c21d195e89417b4c21f0e93"
     },
     "ide-code-scanner": {
       "title": "Code Scanner代码检查（跨语言）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-scanner",
-      "hash": "880bd5ae05447e661d7181aa2b91a595d233c7281d3cb2022ae823a05e01a763"
+      "hash": "d29a06cc671b1838aa003c31e5e9cfde5c81d6501ea5b52a1ba61f4004931948"
     },
     "ide-code-scanner-rule": {
       "title": "Code Scanner代码检查规则",
@@ -68874,7 +68874,7 @@
     "ide-codegenie": {
       "title": "工具概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-codegenie",
-      "hash": "89089ef7d3a6d641d17e9102e346082a05dbf0df2cd91fab863c512aca6f0c2c"
+      "hash": "46c5882a8f15ef114be504c37fea43b74d6f174a71949dd0038c1cf0410ab48c"
     },
     "ide-codegenie-code-edit": {
       "title": "编辑区代码生成",
@@ -68884,12 +68884,12 @@
     "ide-codegenie-releasenote": {
       "title": "版本说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-codegenie-releasenote",
-      "hash": "48e7518c79aeae7fbccf91caf485b1028bcf67d8a7d2dbdadd1c4df8f6ba74b3"
+      "hash": "1eb790c6cd376e18e89eb12fd6380e9350f5451237871ca859e53ce638090437"
     },
     "ide-codegenie-service-widget": {
       "title": "万能卡片生成",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-codegenie-service-widget",
-      "hash": "e9a83e928493fc1a2267a998aaf7be93aa8b61b10d415d1e66711bc119b3aaea"
+      "hash": "0fa730864f3f5ca0f3c80f3b9a70fc1d9505c586b469e821f5eb5b884800cbdf"
     },
     "ide-codelinter-compatibility": {
       "title": "兼容性规则@compatibility",
@@ -68924,7 +68924,7 @@
     "ide-command-line-apicompat": {
       "title": "API变更查询工具（api-compat）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-apicompat",
-      "hash": "76c7db5d38e5eb4bf327cbac75adfbb79592e5438195fa43b90325cd218b1430"
+      "hash": "d67b1f23bfe92b51af629655d46f422ea44d4d54206e5bfa4cf3391b1c7204df"
     },
     "ide-command-line-arktsdoc": {
       "title": "ArkTSDoc文档生成工具（arktsdoc）",
@@ -68934,12 +68934,12 @@
     "ide-command-line-building-app": {
       "title": "搭建流水线",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-building-app",
-      "hash": "1a542cd4b62f4d08eb5747aa641d7c0b7afa8fe3ce5e5d6051415b4dea74f26e"
+      "hash": "3603d625b13bafc511a9cb4cff6985b44d5a56f15c20e7fa86a9ae49d8961644"
     },
     "ide-command-line-codelinter": {
       "title": "ArkTS/TS代码检查工具（codelinter）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-codelinter",
-      "hash": "7641a9fc107c5adb3c241c774318661da4bbd6277c249bf8fb25c39c07c23741"
+      "hash": "6f5dd6c9931a24e15085e758554cf1908581735cc7777bd3bd7ac9e283dec064"
     },
     "ide-command-line-codescanner": {
       "title": "跨语言代码检查工具（codescanner）",
@@ -68949,7 +68949,7 @@
     "ide-command-line-hstack": {
       "title": "堆栈解析工具（hstack）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-hstack",
-      "hash": "b28b786f093647eaf70cf1efdd4316e048a400aa41755f015897b775bab79db9"
+      "hash": "c98793d5020057c2bd22f57597a18c2558a4cc4fe1d541a04ddc05cd57780de4"
     },
     "ide-command-line-tools": {
       "title": "命令行工具",
@@ -68959,7 +68959,7 @@
     "ide-commandline-appanalyzer": {
       "title": "应用与元服务体检工具（appanalyzer）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commandline-appanalyzer",
-      "hash": "18a4a0619793c624850b1d266857836575b15b5f2c0546d0e055da706e12aada"
+      "hash": "6e129f6bea4f4e00ee0b18e120d54ab2ba2ea8f559f5d3980d2e29de0eee33af"
     },
     "ide-commandline-emulator": {
       "title": "模拟器工具（Emulator）",
@@ -68969,17 +68969,17 @@
     "ide-commandline-get": {
       "title": "获取Command Line Tools",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commandline-get",
-      "hash": "db454b716d648f2ef42ffe744cde4f3b6dffde18405a703a09acd42b29c75f62"
+      "hash": "f41a43d6942563741ae7e71b1d33df121100d05e3a47f5f56b8eb66b3581e982"
     },
     "ide-commands": {
       "title": "自定义指令（Commands）配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commands",
-      "hash": "349df01ffbed0b6bf99d7e7ccb6094e5ebebbb63de8c627520888a6f688be2c9"
+      "hash": "2af50e7a07480d3b1f9c80b4f1c52298a73631a69add5ec85dd87e403b983267"
     },
     "ide-commemory": {
       "title": "UI组件内存：ComMemory分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commemory",
-      "hash": "d8c513db1ebfb831f70f78e8d6c99e9445feca57fd3721d4242378317eaf7b33"
+      "hash": "8958a0f1fb63f6e6a1964bfe7a40c55b2f500887b361cd2dee4c2cf8c6ada4a3"
     },
     "ide-commoneventsubscribernotrelease": {
       "title": "CommonEventSubscriberNotRelease",
@@ -68994,12 +68994,12 @@
     "ide-compilation-error-analysis": {
       "title": "编译报错智能分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-compilation-error-analysis",
-      "hash": "eff51dec28448be3ddbb2d799ae010d4b27e5365192342426d48f8c6a24b5305"
+      "hash": "3651e156dfddcad61c9dd8897d51f6fdc6ca56aa1442beb703de1d5b88a2e7bd"
     },
     "ide-compile-build": {
       "title": "构建产物说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-compile-build",
-      "hash": "376afdb4867925693255cb85e7cb47f2fc94c9df39d42969b164cb0aea1e35d1"
+      "hash": "d9cff557d6ac777e2440c69bdce2cc0b1cdcd3aaa30c5ecb438d4dc0d1181526"
     },
     "ide-componentcontentnotrelease": {
       "title": "ComponentContentNotRelease",
@@ -69024,7 +69024,7 @@
     "ide-create-new-project": {
       "title": "创建一个新的工程",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-create-new-project",
-      "hash": "800d0950e59c0bc96f645de9ce5e2bf03aad5adc6723640e33476f144c37bf5e"
+      "hash": "3336eba104ecc26490f5f056c15c81045486eac9288d0e51b0b127672e6023e2"
     },
     "ide-creating-har-api9": {
       "title": "开发发布和管理共享包",
@@ -69039,12 +69039,12 @@
     "ide-cross-language-code-editing": {
       "title": "跨语言代码编辑",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-cross-language-code-editing",
-      "hash": "f62bcf654741b299f293f9186c74a54cfc20b3302c0cfa56e69d66aa1d32adbe"
+      "hash": "a0a679bf0ef757a80556534a1488b46fbfd7c0612b50f3d9ee91b6afb8f9b8e2"
     },
     "ide-cross-language-debugging": {
       "title": "跨语言调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-cross-language-debugging",
-      "hash": "6a4df5fe28061e01e4f01ae53dee2745dfd7ce11a1476e0e6b4b0893234943a6"
+      "hash": "8e48ba03f021d61f320199d5270e8ebe2a0394b87172c4259b30e2c8bce016cb"
     },
     "ide-crypto-replacement-check": {
       "title": "@performance/crypto-replacement-check",
@@ -69074,7 +69074,7 @@
     "ide-custom-metadata-rule-validation-config": {
       "title": "自定义元数据规则校验插件配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-custom-metadata-rule-validation-config",
-      "hash": "3eefc92b7a878d455f5ecbfa710c6ef0bcfe2a3ebd13e64f6688c80178add923"
+      "hash": "6ed6265efe9777b946b4de53eadcd52727c8833932635214374d84d0c99c9f8b"
     },
     "ide-custom-node-memory-leak-check": {
       "title": "@performance/custom-node-memory-leak-check",
@@ -69104,12 +69104,12 @@
     "ide-customized-multi-targets-and-products-guides": {
       "title": "能力说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-customized-multi-targets-and-products-guides",
-      "hash": "a5fba53e9d84167c282fd2669c6cdeb5c7f96608200ead2b55df4396390e306d"
+      "hash": "5ce9bf4fcf7933e766c679e11ae5d6cd7fd1e30baba412ec8ba7577be6f31c08"
     },
     "ide-customized-multi-targets-and-products-sample": {
       "title": "实践说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-customized-multi-targets-and-products-sample",
-      "hash": "7d8b0ce2ea03ad7f1969000dc414c8ebd71f5d8eee679c415065fa9396ce1d35"
+      "hash": "097b482eedfc78b23402ec2019aef526888dbc4610e9b30c70a0d4e5f32db261"
     },
     "ide-dark-color-mode-check": {
       "title": "@performance/dark-color-mode-check",
@@ -69119,7 +69119,7 @@
     "ide-database-inspector": {
       "title": "数据库调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-database-inspector",
-      "hash": "6752afbd6c5f677ed59507413d22a9b5ed4e254dd2311afa27f3032f7e946ff8"
+      "hash": "6ceced431141c257012e864144883f3120ac460d9475a2fc7aef1a9728d55984"
     },
     "ide-datashare-query-unrelease-check": {
       "title": "@performance/datashare-query-unrelease-check",
@@ -69144,52 +69144,52 @@
     "ide-debug-arkts-attach": {
       "title": "attach启动调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-attach",
-      "hash": "304fc651231de535bb02c238722eef3552c4944b9abb7a199a954f86294660aa"
+      "hash": "c09d00ba83c62d8a2a557debc94c78f274c678d6fd1067257f3c623b50b80750"
     },
     "ide-debug-arkts-attach-to-process": {
       "title": "等待调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-attach-to-process",
-      "hash": "83698b5d54a4ca22a8432f6d5d1c46ab0c9bb4c02bb4ccb3e4f98977dc25e222"
+      "hash": "ac101e4043c7485e8603083380a72ac9a1ce571d46e00db4c0f0f3e54ee3de87"
     },
     "ide-debug-arkts-breakpoint": {
       "title": "使用断点",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-breakpoint",
-      "hash": "9fa279e42e4536c079493aa13479be3dc887a2cea6cf3477a131182c9e01f695"
+      "hash": "1ca56e46dd73d977105234dcc4f0f9c68d4a65fdd3ba3c7e3869537668e6bb4b"
     },
     "ide-debug-arkts-debug": {
       "title": "debug启动调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-debug",
-      "hash": "60e6cd2e9cac70a6b72344261454210bfbef6a4ba3d6964c558a51f9c803104e"
+      "hash": "25e8642634e04872edf35beb223bea5af1f1189b4b1a9f181fb5ac87a2f32666"
     },
     "ide-debug-arkts-debugger": {
       "title": "使用调试器",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-debugger",
-      "hash": "0ec8fd7e73959f48e74000acacdaa8c596672754700552b32e8cdee5ae568512"
+      "hash": "dfa91dbea6d6cad16dec6df9c87f57d3578a94fc663bb940345dfcd6fb703f3f"
     },
     "ide-debug-arkts-evaluate-log": {
       "title": "打印表达式",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-evaluate-log",
-      "hash": "80389820ae9e9c4a41b7556ba745fec6b647711fb9b0b9712506be80973a373c"
+      "hash": "b34f8aa4b5cd2faa446a1bba4bf8d67ced99bffd81c49dbde81b5e2f2fcc1469"
     },
     "ide-debug-arkts-extension": {
       "title": "extension调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-extension",
-      "hash": "22996012c552846f01e34caf8eb391fc2c383ed8055ec2187ecd6b9c3ef57e71"
+      "hash": "81c54e0ebac22f0205f70bff8c68464ff6dd9310eb246ca74025a9d9ca6d3b08"
     },
     "ide-debug-arkts-reverse": {
       "title": "反向调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-reverse",
-      "hash": "7e4bb117c8854d42dd19eea93ea4065d8007fd2d2023d139f17a875ff1ba6a15"
+      "hash": "34e21dd265ee58b508d5b72da47a0ef2693e93f7f36c085a9ed19625120fbc9f"
     },
     "ide-debug-arkts-smart-step-into": {
       "title": "智能步入",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-smart-step-into",
-      "hash": "c0715cd5666365de938326acc624de0140b82ea90ac352eb1592663e06abf3ee"
+      "hash": "8af4264ce57c7ead9298c301c8438cffb2e2f766f2f62e5809a4ca37349c1105"
     },
     "ide-debug-arkts-variables": {
       "title": "检查变量",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-arkts-variables",
-      "hash": "ba235f3eb407eabf5bde4ab45a66471a47f36c7af951e28b62cbb0e8083bf631"
+      "hash": "d92ee33bae8bf355b723dee04bea5bb20227524ad24a9ed709d8e11745bf11e8"
     },
     "ide-debug-arkts-worker-taskpool": {
       "title": "调试场景说明",
@@ -69199,12 +69199,12 @@
     "ide-debug-async-stack-traces": {
       "title": "查看异步函数堆栈",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-async-stack-traces",
-      "hash": "7aa87d0b51162434e0836732a51b0eab09b0b036ad1224211360622e4b29d365"
+      "hash": "432fabb6e8131abc6d6ac359293f2c510608fd3706a230c4f41c933e35d9447b"
     },
     "ide-debug-device": {
       "title": "调试概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-device",
-      "hash": "ba2a63ad675acf418c14d83055967c364bb79e3352a6c8b3681d404d1ec3cc80"
+      "hash": "98e7b4c683197b16caf5aa06d508ccfbdd9a86afe9862a31b552fdcdfcf2858a"
     },
     "ide-debug-errorcode": {
       "title": "调试错误码",
@@ -69214,7 +69214,7 @@
     "ide-debug-errorcode-00401": {
       "title": "运行配置错误码",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-errorcode-00401",
-      "hash": "5644899b4a0e99bbb2f6264eaa64a23d9fa4c38f360623134cb3846855fd38cd"
+      "hash": "89c53d75617f68f8144eac1a2b620c2b756829bc9697bba381c93cb444bf1962"
     },
     "ide-debug-errorcode-00402": {
       "title": "热重载和增量调试错误码",
@@ -69234,7 +69234,7 @@
     "ide-debug-multi-process": {
       "title": "多进程调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-multi-process",
-      "hash": "dd12cedb8d0ea0667d19de4d5c92b2c234249f3fabbc17e59be97216b6a94117"
+      "hash": "c92b9f1badea68482276e30e4ef8cce0629b8202e06c0ff3a0063891f901b2ad"
     },
     "ide-debug-native": {
       "title": "Native代码调试",
@@ -69244,57 +69244,57 @@
     "ide-debug-native-breakpoint": {
       "title": "使用断点",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-breakpoint",
-      "hash": "dc6663888a5d7f3db9beff3b1f2d2e193bbb571f3884a18646a07b6773668d31"
+      "hash": "51ef8c087a9f6b51ffbfa0a810dd8b0270011bf2ba7490d58326d9eea04f2ffa"
     },
     "ide-debug-native-child-process": {
       "title": "调试Native子进程",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-child-process",
-      "hash": "9bc5fdd6cc465e8bae1d32bfc31df00543509a1b170409f66ff02576b3c96965"
+      "hash": "3b0295ef01b3e0a99b36fe0795c64951f5dc43eb1963060627478b30cf2dffac"
     },
     "ide-debug-native-disassembly": {
       "title": "汇编调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-disassembly",
-      "hash": "b6ad395e2f4b98adc2c0aef71412849fca7930ed841f98fffa22d065fe7f3e2d"
+      "hash": "5d9fd159e29d0cca3d30bf073062a8cc99359aaf689574245608e91487d620fc"
     },
     "ide-debug-native-enable": {
       "title": "启动调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-enable",
-      "hash": "439fe7fa1ca6eb4ecf1fc1d2cfe96adcc1c203b164402f97164d7c95e7146967"
+      "hash": "bfd2cee73b4c88ead50fc0f2882dec0b2d53e29693fb9e9624e453f2a9a939b6"
     },
     "ide-debug-native-execution-point": {
       "title": "设置执行点",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-execution-point",
-      "hash": "2db683d92d8b43ce510e006a9448ca928153ac077ab52c66031b382600a1e1bf"
+      "hash": "6386a60d5a09f1f885092d4beeff9210e9ccd795228c654c4df999c89b0fa56e"
     },
     "ide-debug-native-lldb": {
       "title": "使用LLDB调试命令",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-lldb",
-      "hash": "56fa8a5a3ddd261a1a9b97116e460021276ee788fa0767d24d6b3295e3f81ddb"
+      "hash": "bf50a95d6373d69e8a8b8d28a28a3ac2c6ababfb3b8a8900a8bb8a50a47c3be2"
     },
     "ide-debug-native-memory-view": {
       "title": "查看内存信息",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-memory-view",
-      "hash": "8464db6979986c8ea27500694c7457e53aaedd171f44a2bc4aa7a39904ffe8c9"
+      "hash": "cd8cbcf5a4b130e84c549b0559f493bfd2d8340fde33b8066a3e47af1f7d028a"
     },
     "ide-debug-native-parallel-stacks": {
       "title": "堆栈可视化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-parallel-stacks",
-      "hash": "1567ce8dd36b9127d884f9887d7bb21df0f3445b1e43fe7a4115162028374783"
+      "hash": "8bbcc9e274824e6ccfb5dd3a663e166a1139f02578a1954b16f99c6131bc1cad"
     },
     "ide-debug-native-reverse": {
       "title": "反向调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-reverse",
-      "hash": "61fb0d38d212c27cfe40eb352807908884af3b2a2b1f8b3dc8e528fbe34fe87c"
+      "hash": "79ed23c2942958adaddc4cf1691a8336cfca6765400f11f0d1e4f45c9a77d8bf"
     },
     "ide-debug-native-so": {
       "title": "so信息可视化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-so",
-      "hash": "a1963f075873306dacc4397541cef13c6ef81a184d670ff935a5604078e43c3d"
+      "hash": "91ca109e875328285e72db9f6415be29779716c3f63552f0b4eb057f67f64366"
     },
     "ide-debug-native-variables": {
       "title": "检查变量",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-native-variables",
-      "hash": "dd4f8537e97a91c4d2b26e5cff1566dc8c61105be3e2d9ec47902c552190bdb2"
+      "hash": "226a5b5cb8a1b680b7c29bd6144664507082a553d7cae020d96ee032d83230e6"
     },
     "ide-deprecate-api-check": {
       "title": "@compatibility/deprecate-api-check",
@@ -69304,17 +69304,17 @@
     "ide-deveco-cli-developtask": {
       "title": "常用开发任务",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-cli-developtask",
-      "hash": "cfbbd0d7d3ad9cef7891499fbed44862b8a943d69d86eb9aa836dd8140cda0a8"
+      "hash": "3ae67b654c9faffd309b411883f3937d542d5a8f1f5cb734a60ffe738d15ab9c"
     },
     "ide-deveco-cli-faq": {
       "title": "DevEco CLI常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-cli-faq",
-      "hash": "fea7fc68d9d08e029c6c14dcd4eca81a44c16807b3c2d46a25e47901555f9f6e"
+      "hash": "9f982aefd56e38a416e4e154655bb1ef48c0e8ea34bb79454515ad4f673d42a6"
     },
     "ide-deveco-cli-install": {
       "title": "快速入门",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-cli-install",
-      "hash": "9daa837047290967a69c95a344a0bc832de9a300cb3b1f81621df64dbce88e4b"
+      "hash": "461ff9dab2b3040694f84a37531c40da949807f583231952f332c3414ad8a4fb"
     },
     "ide-deveco-cli-options": {
       "title": "命令",
@@ -69324,7 +69324,7 @@
     "ide-deveco-cli-overview": {
       "title": "工具概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-cli-overview",
-      "hash": "40b917f7952ce55560c7111be664e5ae3bff3957bae0bde9931c443c361fe516"
+      "hash": "69deff05e78c41c087378fa1495a009d34f57d332e1a90e4747228e94761283f"
     },
     "ide-deveco-cli-releasenote": {
       "title": "版本说明",
@@ -69334,7 +69334,7 @@
     "ide-deveco-code-agent": {
       "title": "Agent模式",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-agent",
-      "hash": "45f976172cc5b1212af786a951d642e6f9ba201e08646afa4539fdf67cc8e9f5"
+      "hash": "65af6447554e4ceeaee511a94d0d002cbaca7eec5d9656d9c60536f894a54174"
     },
     "ide-deveco-code-common-configure": {
       "title": "常用配置",
@@ -69349,7 +69349,7 @@
     "ide-deveco-code-hmos-faq": {
       "title": "鸿蒙电脑版DevEco Code常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-hmos-faq",
-      "hash": "37f711b1af1df06aa2f51df2d8ce025afea1a1f67ffdd478962527cb251ef20f"
+      "hash": "6e0e3dfbe6c1014bc93bc66f58c05a14f60d97b0e450a0874a510e5b2c82f086"
     },
     "ide-deveco-code-install": {
       "title": "快速入门",
@@ -69359,12 +69359,12 @@
     "ide-deveco-code-memory": {
       "title": "记忆",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-memory",
-      "hash": "11fa305ff228b758c09ea80422c225040ea3223ffbcfee97d0c5e2956e013041"
+      "hash": "0a2dbd2ec283059a3275464ae05f98dd30562f0939a8fe70869a49cdfd7661a1"
     },
     "ide-deveco-code-model": {
       "title": "配置Models",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-model",
-      "hash": "f46bb819558599b777538fe7c8bc58b487fa99c59ec64a02e3f4870805b499ed"
+      "hash": "c307871ecf99ad0ecfb825ed461db8b86978592f2ee42a87ef10e54c730ab395"
     },
     "ide-deveco-code-options": {
       "title": "斜杠命令",
@@ -69374,7 +69374,7 @@
     "ide-deveco-code-overview": {
       "title": "工具概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-overview",
-      "hash": "2162f6e0f14dff40b425d1ddb4dcd622507f5d03c6d2431d2b8bb088ff73dfbf"
+      "hash": "09632eccdc43c0f2d28f74f8dad9926c98be710e5c060a6e10c4068d0f1280fb"
     },
     "ide-deveco-code-plugin": {
       "title": "DevEco Code Plugin",
@@ -69384,7 +69384,7 @@
     "ide-deveco-code-plugin-ask": {
       "title": "智能问答",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-ask",
-      "hash": "4826444c114a01aa02bf07203a0b3581f92383d58f1a5aa775ff2941f6d772a1"
+      "hash": "6123f1a3c68321c32a847ca0e1a621467d3b9e0564f123f317fb956ec51c8cf5"
     },
     "ide-deveco-code-plugin-faq": {
       "title": "DevEco Code Plugin常见问题",
@@ -69394,12 +69394,12 @@
     "ide-deveco-code-plugin-faq1": {
       "title": "CodeGenie数据迁移至DevEco Code常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-faq1",
-      "hash": "9b8257bd320128fa7c269cb5db63abf5f13860c37d97e96629f2b98caf135e1d"
+      "hash": "7761a4fa824da2497fd8bc24946313bdc372e0a57795e20938f9d319b848b31f"
     },
     "ide-deveco-code-plugin-generate-code": {
       "title": "自然语言生成代码",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-generate-code",
-      "hash": "15513b36f369aac24ac0a175eb38e80a75cc088f707b5a76e02fb90aca148b86"
+      "hash": "334f6d02f19fe4dfc34b39345b7df6f19f3697d6c6f4315c2e90efd8f361a425"
     },
     "ide-deveco-code-plugin-guide": {
       "title": "操作指南",
@@ -69409,12 +69409,12 @@
     "ide-deveco-code-plugin-install": {
       "title": "快速入门",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-install",
-      "hash": "e1258e7dfe055728a2c15b263ab229eeb317ae4d88f5c958ad7a55a31db8eb29"
+      "hash": "4be2469034f18a55392a7ab2d2c04f9dcc22c60440da6d653a181cbafe07dd7e"
     },
     "ide-deveco-code-plugin-models": {
       "title": "配置Models",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-models",
-      "hash": "bee13823aad86c8d8503cb135b18146ba39f2e6172a11ef2338ac3ef5d98755d"
+      "hash": "18542365882b0eb606e44fe7cbe3efbb6c57e0747b3e9b3237efe61eba1e6b04"
     },
     "ide-deveco-code-plugin-options": {
       "title": "斜杠命令",
@@ -69429,17 +69429,17 @@
     "ide-deveco-code-plugin-skill": {
       "title": "配置Skill",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-skill",
-      "hash": "7b4f962b0f3ed6b8f4a9b8808ddf7ecd5cd95dd70cc48684027639e033ad6922"
+      "hash": "5fcfde1b600ffa24074a0b73b958268891461a7547551eb88f924bbf83b649a5"
     },
     "ide-deveco-code-plugin-smart-fix": {
       "title": "修复编译报错",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-smart-fix",
-      "hash": "78844254a2742e78a00100fc1197122904b202272d087203b40f36118be4b8c8"
+      "hash": "ef98397a0e25c9e91b5d0738a5a460a0a57b4a0fc331c1fd78149b2590009768"
     },
     "ide-deveco-code-plugin-ux": {
       "title": "UX设计稿生成代码",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-ux",
-      "hash": "2622f7588d9f94e4744916ed0cf5d6b0548dd9a3b946acd3872c2ef9186c0765"
+      "hash": "76dce2eb201d787564bf07911fbc5fc3690f412c0fb27c0576aac2017abc0b2a"
     },
     "ide-deveco-code-releasenote": {
       "title": "版本说明",
@@ -69454,7 +69454,7 @@
     "ide-developer-mode": {
       "title": "开发者选项",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-developer-mode",
-      "hash": "946d7d1f3a8f18b7a8f534ccb4b2db8ae8612aebfe2d4d5037136370f4e5b36c"
+      "hash": "cff415aaa8e33d2f2049ae0c6620a78a134b657e6b08d3cce0cfddfdebbb93f8"
     },
     "ide-developer-options": {
       "title": "开发者模式",
@@ -69464,7 +69464,7 @@
     "ide-device-file-explorer": {
       "title": "访问设备文件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-device-file-explorer",
-      "hash": "7b4aea7a08c913f5b3ab4c97ad5ec8a35b8bc18bfc45d9a0abbfbfbfbd9f2c0b"
+      "hash": "28840bd2adcd2e4e6640498d4fbd51802e3dd172671d9693d4281916c8ae9737"
     },
     "ide-displayclasslistenernotoff": {
       "title": "DisplayClassListenerNotOff",
@@ -69489,12 +69489,12 @@
     "ide-edit-area-code-generation": {
       "title": "编辑区对话",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-edit-area-code-generation",
-      "hash": "0472430dd01a70c2f9c4011f2157415f78fa10776e03c0eab92ff24aae51f152"
+      "hash": "401e6df3775047f575c7fde9a0b83bc2bc647c8ea910e93318860a1f7628601d"
     },
     "ide-editor-overview": {
       "title": "代码阅读",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-editor-overview",
-      "hash": "6f1341b33c3240934a6609c21c9725147d4c5185f0c3c67dd4a4662066513b29"
+      "hash": "1cd5f0ca2117c91f3e9eb91c83c845c9d1cdc202f8fa7033f3cc0d26068c0fc7"
     },
     "ide-eglimage-api-not-paired": {
       "title": "EGLImage API Not Paired",
@@ -69509,7 +69509,7 @@
     "ide-emulator-access-network": {
       "title": "模拟器访问网络",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-access-network",
-      "hash": "0867d66818d72969c5940f78557a029e8cbc71559b91a9c040c95a9efb8943ae"
+      "hash": "dac75e3925885a4811f671045a80d01a52f7883dc95afbcbb34c264c7130e540"
     },
     "ide-emulator-command-line": {
       "title": "通过命令行使用模拟器",
@@ -69524,12 +69524,12 @@
     "ide-emulator-create": {
       "title": "创建模拟器",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-create",
-      "hash": "dde1ed6eec3b71d930e4592cad711ea85e8464947d2fd7701769dcc350ffd9c9"
+      "hash": "91f337ea3158b6e62ab3c047326daad3c79aefba070c3f655ca8a5042e89bec2"
     },
     "ide-emulator-customize-screen-configuration": {
       "title": "自定义屏幕配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-customize-screen-configuration",
-      "hash": "877b93e1cb0190dd88a5db9edb4de9550bc06c47bd2bb6be61ffa98f312f948f"
+      "hash": "eee9aaf2bbdf50cb714b37e98b474161648e58a64fbaf7b0c222e6b8948179ca"
     },
     "ide-emulator-devicetype": {
       "title": "设备支持类型",
@@ -69539,12 +69539,12 @@
     "ide-emulator-faqs": {
       "title": "模拟器错误码",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-faqs",
-      "hash": "0c4bd65233b06be7c81f2c2585afec2caabc6b9f17bf8c88f8a436e215d44436"
+      "hash": "a1d0d93da98bd8ff81f29b9a0ef6b02e212ca9e3ee093a55cca27630ecc8b3f6"
     },
     "ide-emulator-install-upload": {
       "title": "安装应用程序包和上传文件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-install-upload",
-      "hash": "3c7172fc1794da1e155af9a4be2f30829109da9bdb4d7fdd8549cd865b4d5ec5"
+      "hash": "fcbf82082587753c244977b7b5760e8e0d84811ab0617ccba5161d833e0bf57f"
     },
     "ide-emulator-management": {
       "title": "管理模拟器",
@@ -69559,17 +69559,17 @@
     "ide-emulator-more-features": {
       "title": "更多的扩展能力",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-more-features",
-      "hash": "77269534b1724e0135205651141bad33840ba4befad808c3a83132ed9396a8cc"
+      "hash": "ad8f0f37be341d3d7669a25a52469045abf5e1a4946bc826102e82629494adf3"
     },
     "ide-emulator-move-and-zoom": {
       "title": "移动和缩放模拟器",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-move-and-zoom",
-      "hash": "dca8fb8f2ccded867361f80339a15d941b1df78adb5fb57b600bef1ce2014f26"
+      "hash": "dd57b08d0ca43be70ca34a4e762f7e2334a910cc266babdcce56607f34b7f9e4"
     },
     "ide-emulator-no-network": {
       "title": "离线部署模拟器",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-no-network",
-      "hash": "66a5023dda3588b46a4b1a08662771c215748236d55da90a88828043dad43004"
+      "hash": "c00c5d6018dad4ca84f678b30497dc9d3a1d0fc57d32e6c1977f436d56056d31"
     },
     "ide-emulator-overview": {
       "title": "概述",
@@ -69589,12 +69589,12 @@
     "ide-emulator-start-and-close": {
       "title": "启动和关闭模拟器",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-start-and-close",
-      "hash": "b9f89d22ce83b5b473ef3f7ebe23e3f884a89a0ed6ece2e0b6d5322d392b1996"
+      "hash": "ef8b4fec0d73abe1351b29665e812d432f575b4781ec14f7cef5d021ac961e8b"
     },
     "ide-emulator-toolbar": {
       "title": "使用工具栏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-toolbar",
-      "hash": "0a3f2f902cf4fad787ee895b254198b8355818b423bd8f55614a85760a331551"
+      "hash": "2d9c0be35d7ad1cf864c814c2700ef412e6b97d213bcfd9010e1ec75f3965534"
     },
     "ide-emulator-use": {
       "title": "使用模拟器",
@@ -69609,12 +69609,12 @@
     "ide-environment-config": {
       "title": "配置代理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-environment-config",
-      "hash": "8417054fb9a6c16e2d5b46ce5d83130d2b0c5c5cbedc583de9314bd7281275cd"
+      "hash": "943d72d12f117043c2b5f5ce1ac8d5033f68fb5be75211e8968de7156d86b4d5"
     },
     "ide-environment-variable": {
       "title": "Terminal环境变量说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-environment-variable",
-      "hash": "744cd32749ec4329e8e5a38aa4ca9293adf29b2847edaacf11d2df34db91ff7c"
+      "hash": "d6bdc7e95da44c2dfb010f7b1ed1bb740b510ed51ca8b807139ef3cb858fab37"
     },
     "ide-eventhublistenernotoff": {
       "title": "EventHubListenerNotOff",
@@ -69624,12 +69624,12 @@
     "ide-exception-stack-parsing-principle": {
       "title": "异常堆栈解析原理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle",
-      "hash": "8fe1addfd9d8effad2bc6a1d9a4a781988f50437cb894019245ebc411ee1f215"
+      "hash": "e8412c9a83afbee295addb108c5f674f7a9f60c5556fcb7e0ae528371aa4c9ef"
     },
     "ide-explain-code": {
       "title": "代码智能解读",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-explain-code",
-      "hash": "29d55d697f91e182b3f06febcf84e13d9dd9ed5a912682cd962497caf2ca757c"
+      "hash": "ba8674d8094aef223116505ebf4e441e558b22ab585a55805c251d519635d988"
     },
     "ide-fault-analysis": {
       "title": "故障分析",
@@ -69639,27 +69639,27 @@
     "ide-fault-log": {
       "title": "FaultLog",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-fault-log",
-      "hash": "c8d098f1aa7b408e76135479b87dfe2f8746174d8b56379104f037de7b915e68"
+      "hash": "2f75c6fa7c9cec12cdb2a09bdf8fff681cf7f32ef9842e76a97b9d80b3d32a4e"
     },
     "ide-faultlog-appfreeze": {
       "title": "查看AppFreeze（应用冻屏）日志",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-faultlog-appfreeze",
-      "hash": "69a6db9ec68075a28e0075d69e1344ebf2b59a9a005ec6a54995ba5117b228c3"
+      "hash": "73f1dd8d8731f3e5f5968388daa781d5d04f35a2109776300a77c89a3e0fc7be"
     },
     "ide-faultlog-appkilled": {
       "title": "查看App Killed（应用终止）日志",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-faultlog-appkilled",
-      "hash": "6b86a91dcedc984728e97fa3fb68f98d9c0001f8b8948fcc7d8a2dfc79373fc6"
+      "hash": "422473112e3b9eaf044e5c993e5c9078f58ee5977384cf8f33713a8a9b63d598"
     },
     "ide-faultlog-cppcrash": {
       "title": "查看Cpp Crash（进程崩溃）日志",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-faultlog-cppcrash",
-      "hash": "9f98a78102321f17d0738454186a064c1aa0ef85e679cd2a4a0e6f8adf237ca2"
+      "hash": "39db95c3b7c28b1c1bbe0af8f3a71f7c29f41ba02b878098b03226cdd8592a8d"
     },
     "ide-feature-ask": {
       "title": "特性问答",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-feature-ask",
-      "hash": "e96ef6e5498b9abfc00d383a4adaf3a0570484d12599dfef49d6d0553e9176e0"
+      "hash": "0fe767591785e711ad8651435a8c5332ae41f53b6bca92e9a77c1594da0feb76"
     },
     "ide-file-naming-convention": {
       "title": "@hw-stylistic/file-naming-convention",
@@ -69684,7 +69684,7 @@
     "ide-frame-case": {
       "title": "案例：使用Frame模板分析应用卡顿问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-frame-case",
-      "hash": "ef4d7efd880c20e43421f1afb32d76f9580b652d94507acfeebf45e5be5b5083"
+      "hash": "2b1cf679bf814f385e7bb99f45bb72ebb5bb3ef86e5af048354ade1beae7e3eb"
     },
     "ide-gif-hardware-decoding-check": {
       "title": "@performance/gif-hardware-decoding-check",
@@ -69699,22 +69699,22 @@
     "ide-graphics-profiler": {
       "title": "GPU帧捕获工具：Graphics Profiler抓帧入口",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-graphics-profiler",
-      "hash": "2a4380352e54d9714cbbf6cadde331020d360dadcf8744ae2dceee019d0978e6"
+      "hash": "d5337fbb9034ac12b35f282f76d0fa97578ecd131b487efc4dbe97ce341ee4ef"
     },
     "ide-har": {
       "title": "开发静态共享包",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-har",
-      "hash": "fcc2e595fbe20875f79b8cb0fb56c196151c5591be7200b6c114ea9fbef841b7"
+      "hash": "417c41f4db0737643323de6b5860754837f7c8c236e7bb84411771712bf950b4"
     },
     "ide-har-import": {
       "title": "引用及管理共享包",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-har-import",
-      "hash": "ff8f09976cdc08c8dda3dfe4f94416d73d8ebb243615dd8e7ed35ce3835aad87"
+      "hash": "c8638ef76ad306469308cfaa71033dabcf0611977793641cc66d24726ef70886"
     },
     "ide-har-publish": {
       "title": "发布共享包",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-har-publish",
-      "hash": "793df8541a25757fd8ecb85c3ec633914e13de86a58328053a7f11f9989725f6"
+      "hash": "8ea203affd40466e6bc1891f2f68966c848664947b5a6a0741c8f6495eadfef7"
     },
     "ide-harmonyos-act": {
       "title": "智能执行",
@@ -69784,7 +69784,7 @@
     "ide-hmos-asan": {
       "title": "使用ASan检测内存错误",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-asan",
-      "hash": "9228ec3e730c4d95f13e1a98cef6cf67677d07f90c4204bdd75381df56b44596"
+      "hash": "21f01591a528a10e04763a77feacfb0cc894b1433956d350e90d1bd68d3fe0f9"
     },
     "ide-hmos-attach-arkts-debug": {
       "title": "attach启动调试",
@@ -70409,7 +70409,7 @@
     "ide-hmos-hvigor-api": {
       "title": "基础构建能力",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-api",
-      "hash": "679ed32ea4eb73b6741c93f0d0e2e8ddcb0c0757a9ceebee343c8e73c1bdaded"
+      "hash": "b357d261f7dc3f9f6c6d34ca9292b8251f6de016370d65e7c5dd9f3b54fed55a"
     },
     "ide-hmos-hvigor-apis": {
       "title": "扩展构建API",
@@ -70424,7 +70424,7 @@
     "ide-hmos-hvigor-build-har": {
       "title": "构建HAR",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-build-har",
-      "hash": "5079864d9ee1b1d68f27e2fa48705227ae50456434f7b97b9f7d6c83dada794e"
+      "hash": "876b96d795b2d4ab1c726170a05b79f55fb36ae7a96a0cef2f45e3b76c13202f"
     },
     "ide-hmos-hvigor-build-profile": {
       "title": "模块级build-profile.json5文件",
@@ -70529,7 +70529,7 @@
     "ide-hmos-hvigor-errorcode-00303-1": {
       "title": "配置错误码",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-errorcode-00303-1",
-      "hash": "21fda298a9c81b050b8edfad6ccb3bcffddd05ceec5d33afe57fbde793b7b2a6"
+      "hash": "604e37b8435533741fff46fe17220c3d22dcb71c0d974b03b0b6babfda8b0acd"
     },
     "ide-hmos-hvigor-errorcode-00304": {
       "title": "资源缺失错误码",
@@ -70654,7 +70654,7 @@
     "ide-hmos-hwasan": {
       "title": "使用HWASan检测内存错误",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hwasan",
-      "hash": "cd93c681dfb325901df7f775acc872574ae9fb728e34b8e62e8d16ae4256f17a"
+      "hash": "f1149f1a82b4981e7d2c92f9c56cb254b6e366a7b7b0157ff063d34e583cb065"
     },
     "ide-hmos-indent": {
       "title": "@hw-stylistic/indent",
@@ -70799,7 +70799,7 @@
     "ide-hmos-multi-thread-check": {
       "title": "方舟运行时检测",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-multi-thread-check",
-      "hash": "33472dc14bf5f29e9d8509d030670a0cc68424b21482fbf3e9d0652d212f0f70"
+      "hash": "2a1dd72fb51d7e6a19a4f484557ac8ec839412cf5b1cc95694ac65a36dd3c17a"
     },
     "ide-hmos-naming-convention": {
       "title": "@typescript-eslint/naming-convention",
@@ -71174,7 +71174,7 @@
     "ide-hmos-oh-package-json5": {
       "title": "oh-package.json5",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-oh-package-json5",
-      "hash": "6fa45ee5216c64e2a224117ad8a54e379f2486f3e69550b98f882f08329c2b52"
+      "hash": "0c735fb240ae83d8d81c47ed9846eebf9efea71a9546e77169fbc0997dbca8f1"
     },
     "ide-hmos-ohpm--version": {
       "title": "ohpm --version",
@@ -71379,7 +71379,7 @@
     "ide-hmos-ohpmrc": {
       "title": "ohpmrc",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-ohpmrc",
-      "hash": "b69ec318521d44bf5b8570cbd73bfe4e32549e0d6b4e0b27d1920af2fa8297d0"
+      "hash": "5fef5b2c00e4e61995ed0bb798663827c4647bbf4abd2e04bdfd784c4693f197"
     },
     "ide-hmos-one-var-declaration-per-line": {
       "title": "@hw-stylistic/one-var-declaration-per-line",
@@ -71619,7 +71619,7 @@
     "ide-hmos-run-debug-configurations": {
       "title": "自定义运行/调试配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-run-debug-configurations",
-      "hash": "b32b9b6050081cb88cac7f6fbccd03256da7d1b84afa2da2c74b6dd37a598629"
+      "hash": "63d375e5a3114962961c164bb08fe99993aa5db44d372f616c260b0ea0a1a7c0"
     },
     "ide-hmos-run-device": {
       "title": "使用本地真机运行应用",
@@ -71769,7 +71769,7 @@
     "ide-hmos-tsan": {
       "title": "使用TSan检测线程错误",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-tsan",
-      "hash": "44376e040798c5f36972d4065d4ef35d3c045759570e99e9747b58b4b33895aa"
+      "hash": "098d9e0f17377036b816c71ad4e9b3643aac0f4fea17172f31a071751d965110"
     },
     "ide-hmos-type-annotation-spacing": {
       "title": "@typescript-eslint/type-annotation-spacing",
@@ -71794,7 +71794,7 @@
     "ide-hmos-ubsan": {
       "title": "使用UBSan检测未定义行为",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-ubsan",
-      "hash": "5a4ec30038bd11d6240378c0456f882db91b684b843094c012ce3aa66bf118d4"
+      "hash": "7dcdc0aaf470f3150ba9d510cd39241bf987448322620dd31e1582ef08a13777"
     },
     "ide-hmos-unbound-method": {
       "title": "@typescript-eslint/unbound-method",
@@ -71829,7 +71829,7 @@
     "ide-hot-reload": {
       "title": "Hot Reload",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hot-reload",
-      "hash": "55f9be14710cfcb1ffde9865e3c7b17b4a6be58a5d9fe55e60171f6850164bbd"
+      "hash": "1063de6dde6714c1a15d4d83436cf97c0ddfcc5b6872225610d2abbe1783d243"
     },
     "ide-hp-arkts-no-use-any-export-current": {
       "title": "@performance/hp-arkts-no-use-any-export-current",
@@ -71899,7 +71899,7 @@
     "ide-hsp": {
       "title": "开发动态共享包",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hsp",
-      "hash": "39dda5d9b1f5caf807dc5f056b20e69a22751069b59f06ed2f48768bd502efe2"
+      "hash": "94a12ad6e0072c0289be6990704356cd25bc39fb29f3ce32913807c5e102e325"
     },
     "ide-hvigor": {
       "title": "概述",
@@ -71909,7 +71909,7 @@
     "ide-hvigor-api": {
       "title": "基础构建能力",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-api",
-      "hash": "37ead7ed7b3249aad8d6f32ebe54ead109654306a6a01c8fd1a76a480a01faa7"
+      "hash": "b949a6cc923b01e3dc3ba1600979eda37475a6e17342e133a6edeca4cc99c0a8"
     },
     "ide-hvigor-apis": {
       "title": "扩展构建API",
@@ -71919,12 +71919,12 @@
     "ide-hvigor-build-analyzer": {
       "title": "分析构建过程",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-analyzer",
-      "hash": "b6ca44f6290c6d548ccd7bc93132542b39e4ef9c21e41f58b0a85a0f6d3a1a8b"
+      "hash": "5e479726ebb482ccc3b6fb29549dd9b1a6efef19acfb22d326ed9feeb34492f3"
     },
     "ide-hvigor-build-har": {
       "title": "构建HAR",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-har",
-      "hash": "de49d0b0526361259219e59550f372d8ddabd6afca3788599263b4dff5f35702"
+      "hash": "793f52f1f5d413565ba4798119ff401aeb992af961fb6207f2a71833e1f59bbc"
     },
     "ide-hvigor-build-profile": {
       "title": "模块级build-profile.json5文件",
@@ -71949,12 +71949,12 @@
     "ide-hvigor-compilation-options-customizing-guide": {
       "title": "能力说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-compilation-options-customizing-guide",
-      "hash": "5155e3180909eb55cc29987e639ad0316428dfbfd5ed9579941a81b66af2ef33"
+      "hash": "daa33cce4680f08fab7339d3ea65c38d9fbc60977296dfe2e302b1e25aca3564"
     },
     "ide-hvigor-compilation-options-customizing-sample": {
       "title": "实践说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-compilation-options-customizing-sample",
-      "hash": "31909c7b37147d4740de50a5e4ed84bf235f3def33ae4ae23cd5f0551a485ab5"
+      "hash": "d84f3e3d063014e22896fd2798c9d8c23e05327df0ef48826828179281869f95"
     },
     "ide-hvigor-config-ohos": {
       "title": "动态修改编译配置",
@@ -71989,7 +71989,7 @@
     "ide-hvigor-cpp": {
       "title": "配置CPP",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp",
-      "hash": "6482eb31675a595d6800d76d60b3aa040144b112d010c2a587a8ef0deb6e51dd"
+      "hash": "e8caf869e29e68a62793a738d45677388aa5ba0e3f7c48829012bf3d3c745457"
     },
     "ide-hvigor-daemon": {
       "title": "守护进程",
@@ -72004,7 +72004,7 @@
     "ide-hvigor-dependencies": {
       "title": "添加依赖项",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-dependencies",
-      "hash": "dae5b3c9bb9c44f5ec25515e11be449095af0099c964ba85bbd1f4875b849f16"
+      "hash": "cbc648d143c0774b7ae6ca40e82321bd6173e2d395dfe61ef289865b070e2257"
     },
     "ide-hvigor-errorcode": {
       "title": "编译构建错误码",
@@ -72019,7 +72019,7 @@
     "ide-hvigor-errorcode-00302": {
       "title": "脚本错误码",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-errorcode-00302",
-      "hash": "c235703d3f9643eed278d27c4703e1fe092c3e42a70813b429e8558bc1e83ec8"
+      "hash": "ee481d730f5c78edaa066893b6108cbeae2bc42cddee038bd64fab77b94bd4c7"
     },
     "ide-hvigor-errorcode-00303-1": {
       "title": "配置错误码",
@@ -72064,7 +72064,7 @@
     "ide-hvigor-experimental-properties": {
       "title": "实验特性",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-experimental-properties",
-      "hash": "d2f0b9e5a4e9b5a7043b88c09d3e4216ee7cec62167fedfb3befac3b882c11e4"
+      "hash": "501973bd6a44ff2fc62fbb2d06d88d5c7ac8bf23ffb9556beaa10a4db65dabad"
     },
     "ide-hvigor-faq": {
       "title": "构建报错排查",
@@ -72074,7 +72074,7 @@
     "ide-hvigor-faqs": {
       "title": "编译构建常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-faqs",
-      "hash": "e7b7173b39de1facd077e94cd3dd4f32999be9dfcc83df83a0a7d244f705396c"
+      "hash": "81a6d2ad27bb281842d8751c37484eed94c65c263dac2e2aeeba197394a5e4d0"
     },
     "ide-hvigor-get-build-profile-para": {
       "title": "获取自定义编译参数",
@@ -72084,12 +72084,12 @@
     "ide-hvigor-get-build-profile-para-guide": {
       "title": "能力说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-get-build-profile-para-guide",
-      "hash": "7983f83a673ff9cd0879b47bb6fdfeaa6eeb6dcd4308b7603a453f2176b4a82e"
+      "hash": "6162407bac106e25e113663fa51f64062a1d0cb99286184588bc15e918ca29c6"
     },
     "ide-hvigor-get-build-profile-para-sample": {
       "title": "实践说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-get-build-profile-para-sample",
-      "hash": "bee248e88d71accfaf99c0802ebe8a03dc46083ca3e2820926579717c3a02090"
+      "hash": "007702692e498616660e71c262e0c7ae5aed136447a0d48cf131ef58aa1382a3"
     },
     "ide-hvigor-improve-performance": {
       "title": "并行构建",
@@ -72104,7 +72104,7 @@
     "ide-hvigor-life-cycle": {
       "title": "构建系统生命周期",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle",
-      "hash": "bbc241e9aeb9dc756284dfff7c53816126c19fe36c0f3b086b624e153e6bb13f"
+      "hash": "f5af8102407c7ee1b1e56e8c1aaf78c9f0eed8872226b0637b94fa7473db6e66"
     },
     "ide-hvigor-log": {
       "title": "使用日志记录",
@@ -72124,17 +72124,17 @@
     "ide-hvigor-path": {
       "title": "自定义.hvigor目录路径",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-path",
-      "hash": "72182d81f69eb45cff4a4c09f896cc368060d61ba9a2f477747f2a6a8bc4443f"
+      "hash": "db4addd2011ec89d9086392f04954776d625b2fb113c0a7e0ea0020e9892b76d"
     },
     "ide-hvigor-plugin": {
       "title": "开发Hvigor插件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-plugin",
-      "hash": "d404304bf5e74e4db4982cbd86f3f65adcc2e3bdbdec07de40bcb6297873312c"
+      "hash": "68781ab8d75be95d76e3c0531b5bf18a902a80c75489619c14da6eecb8731695"
     },
     "ide-hvigor-releasenote": {
       "title": "版本说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-releasenote",
-      "hash": "9ad2a0deac56e21fdc72cbef592fd055a0bb86bc8306c093af8985748037cff5"
+      "hash": "bca916ea39e821d40d46388b2acc15c07836331f6bcf40daa47964466fbf16e9"
     },
     "ide-hvigor-set-options": {
       "title": "hvigor-config.json5文件",
@@ -72144,17 +72144,17 @@
     "ide-hvigor-so": {
       "title": "预构建库快速链接",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-so",
-      "hash": "b7ae8253bfbc84580b5311d2748e1a8f775b15b71c3fc98b6d5762404e07418c"
+      "hash": "9264c487fc96f66a179fe7af92a8baa5139f3652f8394202db1a21f0bee0b947"
     },
     "ide-hvigor-task": {
       "title": "开发Hvigor任务",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-task",
-      "hash": "062a96291de38caabc438430d512e064ee2bfb045f9f7f9fd0acf835fea9012d"
+      "hash": "fc71613c3d5f16eb8df38454dd737746a2b77e7e29f475c1b8baec0531800338"
     },
     "ide-hvigor-task-process": {
       "title": "构建任务说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-task-process",
-      "hash": "3e1d55ba72e2c7bf8071b2de3bf7a6a2222e7a4a88a9f7df0b9c41f73b431ebe"
+      "hash": "a24aece5ddb58905d875ca1bbc54384e4c2d5cde5b129177eca8dc9c7cd4c672"
     },
     "ide-hvigor-verification-rule": {
       "title": "HAP唯一性校验逻辑",
@@ -72169,7 +72169,7 @@
     "ide-hwasan": {
       "title": "使用HWASan检测内存错误",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hwasan",
-      "hash": "84b37b026fcf25d37f3886f758e87c64c7e146d6ca0b0ff9736dacad05311b8f"
+      "hash": "ec7ec5ab5e672de9a037e880dcb936aec52cfc547c0d34f266ae509963f8fbe8"
     },
     "ide-image-interpolation-check": {
       "title": "@correctness/image-interpolation-check",
@@ -72194,17 +72194,17 @@
     "ide-import-module": {
       "title": "导入和引用模块",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-import-module",
-      "hash": "adcd705cddade9edfb6701aa2dc570ac78dbc90f757b28c1c032054c10009f7c"
+      "hash": "633c70bd735ac778fcf8d4c61554d6dace5f1d378956fb4f0b78c684dcd6cfa2"
     },
     "ide-import-so": {
       "title": "批量导入和批量移除so库",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-import-so",
-      "hash": "db6cd794ac55be28056f1f36c948ee5eaef9848a34763e9bffbc52008629d2e4"
+      "hash": "5ddf6af49c2caa5286f92b9c7ac326e00b0f402c685170ac1eb5e0ba386804e4"
     },
     "ide-incremental-debugging": {
       "title": "增量调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-incremental-debugging",
-      "hash": "7dbdc7be0b36a683d21ddafaaa81709898aea083ed3bc291a4e1a274f1a90bb2"
+      "hash": "6367de7836df0c8627de2149ac6293ac168a0048f5441000b8ea66b43ef1e9c2"
     },
     "ide-init-list-component": {
       "title": "@performance/init-list-component",
@@ -72229,12 +72229,12 @@
     "ide-insight-intent": {
       "title": "创建意图框架",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-intent",
-      "hash": "286174a5bb06c8ca58c7ff62a6c7364dda595cbb43e6f4f0d98c535c72f014b8"
+      "hash": "c8497dacd17c6bfcbdd9bb25e5e6958c21f7a395d424cd97ab59713c2511e158"
     },
     "ide-insight-intent2": {
       "title": "意图装饰器生成和小艺智能体创建",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-intent2",
-      "hash": "e46d43121980b766dbaf789ed462cc174be5179ebce4189380911b8d4c99cd37"
+      "hash": "2053733919e9d33f62ae3397fa75e93000cd180867af16250174c694d9a78d89"
     },
     "ide-insight-session-allocations": {
       "title": "基础内存：Allocation分析",
@@ -72244,32 +72244,32 @@
     "ide-insight-session-allocations-data-filtering": {
       "title": "内存分析数据筛选",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations-data-filtering",
-      "hash": "7706523d9a496d6408122d50d634fd9a18a0ced9092b89c717c6bad082479a12"
+      "hash": "1d0b78254ed41ab4785eeabccfa9568cb0022bc5466f66c69b436d9a1d18e69b"
     },
     "ide-insight-session-allocations-memory": {
       "title": "内存分析介绍",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations-memory",
-      "hash": "eda7c6d7f21ad686f1575c8b4e5f6f25689cce4d856ff068dccf96e020a18ab3"
+      "hash": "74a2a03c9e5a7e1718410e64143c2e031401b306b383770db936d2661d9cb0fb"
     },
     "ide-insight-session-boot-memory": {
       "title": "启动时内存分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-boot-memory",
-      "hash": "76ce0659e7c1d0b2c179c5ad0a50562ae5545132575b7548f7bf532cb80e74d5"
+      "hash": "5bdccea7eee1448bb213631077a6cfd6250ec248e211fe58b552f74b460d5223"
     },
     "ide-insight-session-cpu": {
       "title": "CPU活动分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-cpu",
-      "hash": "f8b68b964b4ac59d7684bd3a0a80f6b761d07ae61b549cd1f13688bc02617fba"
+      "hash": "5b18d222c4ca3e0e68afb3b783612692788674a29cb9049f1ed5b6357df6ad90"
     },
     "ide-insight-session-frame": {
       "title": "Frame分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-frame",
-      "hash": "cdb0797b0644cb31c8ae821749d284cd2cab2878226af1f7233e1970b332b36f"
+      "hash": "15e16c52680b0751c8ced96447f98e4191f5f3f38b0735d03304d5daac1995c6"
     },
     "ide-insight-session-launch": {
       "title": "Launch模板基本操作",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-launch",
-      "hash": "6c8223b3009a58f2e861dfbe95edc4e3e03ba8600c9cc303a7884d708126e479"
+      "hash": "adb69bfa694107ba239749cbb5f88caf18f5069f9bee2309f2b9a8d7215e0156"
     },
     "ide-insight-session-snapshot": {
       "title": "内存泄漏：Snapshot分析",
@@ -72279,17 +72279,17 @@
     "ide-insight-session-time": {
       "title": "基础耗时：Time分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-time",
-      "hash": "256bfeab34fca2e266d827ec843aabddbf322e40fba36fb91aa046f38797a90c"
+      "hash": "de3849085fb5af64685e9268ba7f1e4471ddeb9b3d8d55e60aa5f981a2565aa7"
     },
     "ide-instrument-test": {
       "title": "仪器测试（Instrument Test）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test",
-      "hash": "6722cd370ac705db70d4a506eff8fe598930c8e418d78c2a7efd2d772622faa2"
+      "hash": "75ee6a6968e5c6555ea3b254ea70e09e56eae76f4bfa81955eee7b5b4e3c3297"
     },
     "ide-instrument-test-errorcode": {
       "title": "仪器测试错误码",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test-errorcode",
-      "hash": "568d33297a924ad04063a77136bbeb1906ec90236c20df6efbae42aaf959b065"
+      "hash": "1dcdac2eef3027f7d6d8bb6ae13ffab133af0cf2ab24e17f8ca3ef0bf9385858"
     },
     "ide-intelligent-assisted-programming": {
       "title": "使用AI智能辅助编程（不推荐）",
@@ -72339,7 +72339,7 @@
     "ide-kit-assistant": {
       "title": "快速插入场景化代码片段",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-kit-assistant",
-      "hash": "c55e4c95337a4c94699a5e21f5d5b3378badcc3d9593d6b6522d796f6995e340"
+      "hash": "23df4966287df79ab73e34bcbf15e1f83a4e8ac21be08cf6297c57502aae290f"
     },
     "ide-lag-and-frame-loss": {
       "title": "卡顿丢帧分析",
@@ -72359,22 +72359,22 @@
     "ide-lldb-client-alive": {
       "title": "Native调试启动加速",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-lldb-client-alive",
-      "hash": "971d3f99c056bafd099050add2c1c4fc6e86ae79ef5583f80496f8672ebccb2e"
+      "hash": "e9b9d84f91ee0024e6175c80f202fdbb0199b8e68e7bcdd9ef585e3e86237c3c"
     },
     "ide-load-unload-modules": {
       "title": "卸载和加载模块",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-load-unload-modules",
-      "hash": "37c3cefceade1db80ba5e2332582da4cc6c62180ef053e04d4da44e4f59e71b0"
+      "hash": "1d2a1c34ee991376c5911f7fa07719b3be94c2167ffb08846e19d2bad1abb975"
     },
     "ide-local-test": {
       "title": "本地测试（Local Test）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-local-test",
-      "hash": "8b55e0078c64c9806cbd253050502c165688ec36917a022764bb43be8f58ca8d"
+      "hash": "3335c53af76f9cc6ed1ccf0a47569aefb95826edb4c0331a798c6f39705166ef"
     },
     "ide-local-test-errorcode": {
       "title": "本地测试错误码",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-local-test-errorcode",
-      "hash": "a0e6e451b1acb2cf8ac0360e981c2bba6ca4b68bb61ce28deb8a14acdb00b453"
+      "hash": "01c6694d884790adfee9dcd77346a90f157d0e8b3629ed50f13f1d00e7ad466f"
     },
     "ide-log-and-fault-analysis": {
       "title": "日志与故障分析",
@@ -72384,7 +72384,7 @@
     "ide-log-postback": {
       "title": "日志收集和诊断数据",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-log-postback",
-      "hash": "610b113880cc4b5140c3e9e1a0900ee19fa3f100d3e86c08923b1f416cbcbafd"
+      "hash": "6eb1cfb2a8e85627789ee70f45a5db44fe4474659911d810da269acf04719754"
     },
     "ide-lottie-animation-destroy-check": {
       "title": "@performance/lottie-animation-destroy-check",
@@ -72399,7 +72399,7 @@
     "ide-memory": {
       "title": "记忆（Memory）配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-memory",
-      "hash": "cb0b44e9fd6ee33d34e43002905ea9da7fdd1afad187b99df39841787a769e90"
+      "hash": "e0089e2fe97930cd25bc1f3352de0c7de8a22ad88b7a542200f13cacef84a89e"
     },
     "ide-memorymap-api-not-paired": {
       "title": "MemoryMap API Not Paired",
@@ -72409,12 +72409,12 @@
     "ide-mix-language-sync-practice": {
       "title": "性能优化：混合语言工程Sync优化实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-mix-language-sync-practice",
-      "hash": "b4bf8e84a45997393f701a81360d9592ede9e130215918f310e09e056de839ea"
+      "hash": "9855f70a9dc187639f3baa70b81d0f2fdde68ab3064cbd246fd57b82ead2bcfe"
     },
     "ide-mock-location": {
       "title": "位置模拟",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-mock-location",
-      "hash": "7d24151fee038d5026949da2096238aa9cb6a39ed1a2eb43641d345f44c0cdf2"
+      "hash": "333a84bba0f0c2c5b0bb19d432616bfad0895abc731381cb47a6e40fa3e6b1fd"
     },
     "ide-module-management": {
       "title": "模块管理",
@@ -72434,17 +72434,17 @@
     "ide-multi-hap-hsp-practice": {
       "title": "性能/内存优化：多HAP/HSP工程编译优化实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-multi-hap-hsp-practice",
-      "hash": "d25f72b20f041d78e3642b2f3ecf96a227ef244ff517c528a30412176fcf28e0"
+      "hash": "ce475bbd8b54929204b709c19e9208c4f5dacb0aa4fcc87f32a17599d5d58f0f"
     },
     "ide-multi-product-target-practice": {
       "title": "性能/内存优化：多目标编译优化实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-multi-product-target-practice",
-      "hash": "bd4e87549b1a2addff3c28e84ea26fe5a6f2acc7d8ca69ec84c39e501d1cb27b"
+      "hash": "cf16cdddc364c55e05fa02ac0b205c962048ab1a6b8a1a95152790fb61a91b7d"
     },
     "ide-multi-thread-check": {
       "title": "方舟运行时检测",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-multi-thread-check",
-      "hash": "f74d2495bec9d1698a81d65b0b9f4ed6d1ef63934ffe7fb4101658e115b3dada"
+      "hash": "ee26560a6a0faefe4bfde097358aca84707de5c42aeeacbf757948580bc49c58"
     },
     "ide-multimedia-use-stride-in-image-receiver": {
       "title": "@correctness/multimedia-use-stride-in-image-receiver",
@@ -72474,7 +72474,7 @@
     "ide-native-allocation-case": {
       "title": "案例：Native内存泄漏分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-native-allocation-case",
-      "hash": "0bc8251ae632460dabd3c4f562505e01083e835fa2b69c04d76de98abffe6e85"
+      "hash": "93fa55962c8a69290c3014cac21406e43ca86e49c4852c46e054c3e5212a0df7"
     },
     "ide-nativeobjectreference-api-not-paired": {
       "title": "NativeObjectReference API Not Paired",
@@ -72509,7 +72509,7 @@
     "ide-new-ui": {
       "title": "使用新UI",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-new-ui",
-      "hash": "046a61ac05db3aa9125819da7e2e08f33a59905bba4f855cf52f6ebf1427e5d3"
+      "hash": "0744628dd31ab3d804aa1d57e5069ddfe3850f418c78df5db8c6995774aba087"
     },
     "ide-newarray-api-not-paired": {
       "title": "NewArray API Not Paired",
@@ -72519,7 +72519,7 @@
     "ide-no-network": {
       "title": "离线环境配置指导",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-no-network",
-      "hash": "18cdca74abd87f4c7744e711a72977ad02dcfe0e6545b8dd59df093cd47b2640"
+      "hash": "f5b7a7366b411a4ab41b85896113f7bc5ff89ec85610a1104debb1b947ecb492"
     },
     "ide-no-unsafe-3des": {
       "title": "@security/no-unsafe-3des",
@@ -72549,7 +72549,7 @@
     "ide-ocal-knowledge": {
       "title": "本地知识库配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ocal-knowledge",
-      "hash": "6da762775806f75ded9b16a6ed6aff337315dfdb03b235059a5d1e97d92eaf14"
+      "hash": "1b9a64be81f8122d13d621010e206933f83f3d8e8a37726d8d2062029d453410"
     },
     "ide-oh-package-json5": {
       "title": "oh-package.json5",
@@ -72559,7 +72559,7 @@
     "ide-ohpm--version": {
       "title": "ohpm --version",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm--version",
-      "hash": "31ee7a69c058aa9c0a110b58d983a25c526f69d30aa7f5c2c964a486364926b9"
+      "hash": "c949111520942a2d47e2c9aaa159d47e49c8df5a1c94f7e0b5a597e235e770b7"
     },
     "ide-ohpm-appendix": {
       "title": "附录",
@@ -72569,7 +72569,7 @@
     "ide-ohpm-cache": {
       "title": "ohpm cache clean",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-cache",
-      "hash": "f5fa4b88767f818d85ecf3f2e16a9685c4232823c61dddb2c7ce1c1615899b80"
+      "hash": "ea2c5e32101c561b5ac55343e7ad0648491d53f46d4d8344313ac5a202e3d7e9"
     },
     "ide-ohpm-cache-errorcode": {
       "title": "ohpm cache clean错误码",
@@ -72579,7 +72579,7 @@
     "ide-ohpm-certification": {
       "title": "认证管理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-certification",
-      "hash": "65899631801b0cf4bc633232a72af1526cf989dd0525fe0fc0792716252fdc2e"
+      "hash": "adbdea6e117e9ba88df0b72610a3eb915fb170c656b4a4222b82b14610371838"
     },
     "ide-ohpm-clean": {
       "title": "ohpm clean",
@@ -72614,7 +72614,7 @@
     "ide-ohpm-convert": {
       "title": "ohpm convert",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-convert",
-      "hash": "6d2037446d027f862d21496c1cc4ac8131157d3767281996bd4b925eb889fe33"
+      "hash": "a8a83c5e43d6fc6a06ec98ea37015fe00a32375c8003a8f9053dc3dc345244fc"
     },
     "ide-ohpm-convert-errorcode": {
       "title": "ohpm convert错误码",
@@ -72639,17 +72639,17 @@
     "ide-ohpm-deploy-multiple-instances": {
       "title": "多实例部署",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-deploy-multiple-instances",
-      "hash": "2245b7ac8304dfa7764b2da3d3d5ef32e8d494b6ee3adfc39f3895c2e2fcf0b5"
+      "hash": "e71e36ac39d2d679aa1e8819e99fc95ca525c5fd9160137054b223e3c847e654"
     },
     "ide-ohpm-deploy-single-instance": {
       "title": "单点部署",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-deploy-single-instance",
-      "hash": "2ea71d6cbf014a68d2f7442a55e8cc2866df707bec73bbeec35ce6ab6b5588ce"
+      "hash": "fad64c7e1f0af612d26924622b1146cb9b1e4bbb6865213e7e88063721376de6"
     },
     "ide-ohpm-depot-management": {
       "title": "仓库管理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-depot-management",
-      "hash": "fdd051058fcdacda72537c2dca1cd2de85a5ae11465c09f4d962b77087160b8d"
+      "hash": "f50cb21ca3dbef21e63643d7003faec26cfa21052157ea9f86c36acabbf1c8fe"
     },
     "ide-ohpm-dist-tags": {
       "title": "ohpm dist-tags",
@@ -72679,7 +72679,7 @@
     "ide-ohpm-help": {
       "title": "ohpm help",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-help",
-      "hash": "80994101ec95b0d28e5f4c7a740da502af94f735a2d0c6d68eb2cf3c6780e31d"
+      "hash": "775fe6d06c7ff62299d11b394729c4ce20de7880c32e599dc5b6452e1df438b0"
     },
     "ide-ohpm-info": {
       "title": "ohpm info",
@@ -72699,7 +72699,7 @@
     "ide-ohpm-install": {
       "title": "ohpm install",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-install",
-      "hash": "d2f861baa78448e2ef4db319e0b40516911610e8c282d22d1cbf9a842d3727f5"
+      "hash": "2bb50f086abf3442fa6e23c33c8af2c932f6d0d9958ff53d31bef377a744d40e"
     },
     "ide-ohpm-install-errorcode": {
       "title": "ohpm install错误码",
@@ -72709,7 +72709,7 @@
     "ide-ohpm-list": {
       "title": "ohpm list",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-list",
-      "hash": "a9edb436ab41138fb12ea63835a698cc5e3d2bd155d0e61830255f179c09798d"
+      "hash": "70155b0fc4bb1eb4e3e9f25961b2bb76afa2f50e486905ab093dfa49e0e0c778"
     },
     "ide-ohpm-list-errorcode": {
       "title": "ohpm list错误码",
@@ -72719,7 +72719,7 @@
     "ide-ohpm-organization": {
       "title": "组织管理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-organization",
-      "hash": "05bac6ce7571ebf9fe15c3b562cfe302170c541fab47ed4b67db30e086e74eb8"
+      "hash": "12a423383eeb9f8ecf33c53445cf1421ffe2d418e8c3d1f2948a3d580ff8285f"
     },
     "ide-ohpm-ping": {
       "title": "ohpm ping",
@@ -72739,7 +72739,7 @@
     "ide-ohpm-publish": {
       "title": "ohpm publish",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-publish",
-      "hash": "35f399655a43259faf09c67a8ab91388364e838e1a1bec364657eaac0f5b74a5"
+      "hash": "9de2ecaece129988bb01e8d0a6d9a27e419ed62a039eb2a19ab48aae2ec47dbf"
     },
     "ide-ohpm-publish-errorcode": {
       "title": "ohpm publish错误码",
@@ -72754,7 +72754,7 @@
     "ide-ohpm-repo--version": {
       "title": "ohpm-repo --version",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo--version",
-      "hash": "c78b95f435c21d3e5232c3698ea7c4fd13a1968747dc93d9cbe53227975d100d"
+      "hash": "00ad1816e52054fa6ccdce19c2a5bf3cbd6cae71a46ac0664dc80b16fe568e62"
     },
     "ide-ohpm-repo-batch-download": {
       "title": "ohpm-repo batch_download",
@@ -72769,7 +72769,7 @@
     "ide-ohpm-repo-check_storage": {
       "title": "ohpm-repo check_storage",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-check_storage",
-      "hash": "4423c825484187148e35af9e46c7604f8172f7cd5660321e4d4652837f55e865"
+      "hash": "efdcce7227a9fbd96cb65ca1cc9384ae7021c081dc8f7b479b1de020144c7675"
     },
     "ide-ohpm-repo-command": {
       "title": "相关命令",
@@ -72789,27 +72789,27 @@
     "ide-ohpm-repo-configuration-guide": {
       "title": "安全配置指南",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration-guide",
-      "hash": "2d7f588b487f8619a038783d0093d6ff615482a857cef2703303908ed441446c"
+      "hash": "97f58f16873a4ec83a7b038696cd19c14baea06ceb6c9aa324742f5aef903710"
     },
     "ide-ohpm-repo-data-backup": {
       "title": "数据备份",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-data-backup",
-      "hash": "30531977275052c56c75da787c4c69bdc79e755e76de3ab9ed78d2631111a009"
+      "hash": "c2d5ab7f497bfb5b0a246bae46295c5cae45b62b455cdafd6363ae210a5b098a"
     },
     "ide-ohpm-repo-data-migration": {
       "title": "数据迁移",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-data-migration",
-      "hash": "e13d75c9e99666ba81ad9cc95a38e3af45dbb5720aa378c9ee83493ccce82d87"
+      "hash": "ae0ca613a3c40b3345da8b3e5b93e672538875581bfaab1c6e14d26df0bb73f4"
     },
     "ide-ohpm-repo-deploy": {
       "title": "ohpm-repo deploy",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-deploy",
-      "hash": "fd17e65a7e9e63e35949efb9409714720f5b357c4a500115c1b73c893879a61f"
+      "hash": "795d94e212931d1e5d9af8492d93735db1b493bdae97c223626ef14e962fad62"
     },
     "ide-ohpm-repo-encrypt_password": {
       "title": "ohpm-repo encrypt_password",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-encrypt_password",
-      "hash": "d3281ab8471788d295cabffb35840155ab8444d19346b1c317002c452d128c05"
+      "hash": "e03e22d018ea8ee6dcc585ff3500a7f4b5ecc1b1f1be731ffc1671882b685793"
     },
     "ide-ohpm-repo-export-metadata": {
       "title": "导出OpenHarmony三方库中心仓元数据至ohpm-repo",
@@ -72829,17 +72829,17 @@
     "ide-ohpm-repo-export-userinfo": {
       "title": "ohpm-repo export_userinfo",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-export-userinfo",
-      "hash": "d01b748715a22a283d2bffe829156f276ed172fdce5d83ceec6230bb73108fe0"
+      "hash": "10e50adab744c01ae77cbf365d00163bc846382c4f96f7aa70a1b5189e659c9d"
     },
     "ide-ohpm-repo-faq": {
       "title": "常见问题FAQ",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-faq",
-      "hash": "4afa821f8f6bc4eef12f8de647a0aad934015756af967f8fd8fdc7d24d1f3333"
+      "hash": "fa3cf6cd43e4d3badd6fad04ff3b2a2d5d8a07c97cd52ea3861343729084fe8f"
     },
     "ide-ohpm-repo-help": {
       "title": "ohpm-repo help",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-help",
-      "hash": "d74437178621e5a4134a5fb3319aa3814a530ebed115a8897b3959b0793fdc20"
+      "hash": "f730a4e7b92d82c8e73e8919ad9493669447179f970b34b932d55b5ea43108f9"
     },
     "ide-ohpm-repo-import-pkgpermission": {
       "title": "ohpm-repo import_pkgPermission",
@@ -72854,22 +72854,22 @@
     "ide-ohpm-repo-install": {
       "title": "ohpm-repo install",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-install",
-      "hash": "f876a22e7810e578c8b4f8fe5d10d21e71954f4c255d07c7a494db94fb60d761"
+      "hash": "3a72ab2e346b05698397c498e3743a5d5213dac156ccf73ca2bae1cc04dbee71"
     },
     "ide-ohpm-repo-log": {
       "title": "日志",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-log",
-      "hash": "393643bf2e6f58a02d689784f17d3d7934d08f20c459ad7ca2fb4758b5873bdf"
+      "hash": "4c6cd8b9fde458550072da608ea6a74b937925ffc67c57c8100e09f6c3b5d8eb"
     },
     "ide-ohpm-repo-mirror_storage": {
       "title": "ohpm-repo mirror_storage",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-mirror_storage",
-      "hash": "90f8bab65743bc5875dc20b532caad503474e7263ce79386015c25e5ed7ddeb8"
+      "hash": "5e22cf02c0f72ad5678d9b18c26978dd82499ba964cfb5611be64a6f831c9480"
     },
     "ide-ohpm-repo-operation-log": {
       "title": "操作日志",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-operation-log",
-      "hash": "c4319c47782a1e901fdc1b8edb7b647fefb45cf5fbec58d07b11a0e08348e8b6"
+      "hash": "836e0c852e1ecf4ba61145b4b6d1c0d625c8fe8390af94a2d9e1084de6616f16"
     },
     "ide-ohpm-repo-overview": {
       "title": "概述",
@@ -72879,7 +72879,7 @@
     "ide-ohpm-repo-pack": {
       "title": "ohpm-repo pack",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-pack",
-      "hash": "f5bcba838af1552afbdf8b1bc5aaeb6eac9b3294f1772dd6a038aa240afcebd1"
+      "hash": "e4674fab327a7dad82f00f1da64e58fd34aeeca1086a339f1b73f1a087474b08"
     },
     "ide-ohpm-repo-plugin-configuration": {
       "title": "自定义存储插件配置",
@@ -72889,7 +72889,7 @@
     "ide-ohpm-repo-quickstart": {
       "title": "快速开始",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-quickstart",
-      "hash": "e41a16f29fd2980ead13f0bcc1508a240ab47759221315b52f23c3cfc06b2ff1"
+      "hash": "102e2009701bbb73ceb5f31b1dd8227ddcfdacb20ef27560a1284575b92a4f11"
     },
     "ide-ohpm-repo-releasenote": {
       "title": "版本说明",
@@ -72899,27 +72899,27 @@
     "ide-ohpm-repo-remove_instance": {
       "title": "ohpm-repo remove_instance",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-remove_instance",
-      "hash": "b12a1704ac7c4ad30f327956099c2d1e2d8c06b1668972b6e1d0c1a2a4ecc799"
+      "hash": "3db56a0aeab2dda55223df33f300a3bdf1ba16434b5be021b47b7e13cdabcbc0"
     },
     "ide-ohpm-repo-restart": {
       "title": "ohpm-repo restart",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-restart",
-      "hash": "70aebf4127495a8393150ae5c5ecbb85f53d2407bf2ba1003021c83bda7d6d1b"
+      "hash": "98254d3b1eeed674cf24509ffd838b35e7890f3e993a5efe980834a40777bcc2"
     },
     "ide-ohpm-repo-restore": {
       "title": "ohpm-repo restore",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-restore",
-      "hash": "9416405fd3ab05a0478dd0446967e2f128bfa8583b4499a62b61c8ced46da063"
+      "hash": "a44c256ce415cadb273a3786b24877f5d7497d24be52af1f16dc502c1edf6bc0"
     },
     "ide-ohpm-repo-start": {
       "title": "ohpm-repo start",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-start",
-      "hash": "f4009d67c3c103694642dfd76cd9f4c355f498c39d47cbfaa4b7f58b6728aa37"
+      "hash": "bf5d5363a7d905034a465e7a8b0b197ffcf38819f04f7c24e5ea0bee6a16e196"
     },
     "ide-ohpm-repo-stop": {
       "title": "ohpm-repo stop",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-stop",
-      "hash": "3cad0f2aad346f0ffa276737556fecb336a84e8fa27505bd9c8c35ff65e45770"
+      "hash": "2a0ce5a22353950067d58b60195d030212c471d13297f0df4c0156804c007c22"
     },
     "ide-ohpm-repo-storageplugin": {
       "title": "自定义存储插件",
@@ -72939,7 +72939,7 @@
     "ide-ohpm-root": {
       "title": "ohpm root",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-root",
-      "hash": "503d63e795a337b37aef3cabfd1d671b88f4af049539eb67d771d5ca12c038cd"
+      "hash": "697ac4e246b5baf56e9d3622297363b15e7be810154323a2e2f0fbe6caba559e"
     },
     "ide-ohpm-root-errorcode": {
       "title": "ohpm root错误码",
@@ -72949,7 +72949,7 @@
     "ide-ohpm-run": {
       "title": "ohpm run",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-run",
-      "hash": "e1b65f5fe8633178e0489580a5b659e53190a4ec6a4eadf499994a26d0a51225"
+      "hash": "45fdef08fe2bf09768c1153919f25519a6bb4538896fd6771520463aeccc5aa6"
     },
     "ide-ohpm-run-errorcode": {
       "title": "ohpm run错误码",
@@ -72964,7 +72964,7 @@
     "ide-ohpm-system-settings": {
       "title": "系统设置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-system-settings",
-      "hash": "1b49ec25c7328f15f9f6255a0262f7f3827ce4cbc80761d7f289d6948dc0b907"
+      "hash": "702af7ae20b82db0804bdfd5d22a910f6640ac355b66607c6dff3edbea3f082a"
     },
     "ide-ohpm-uninstall": {
       "title": "ohpm uninstall",
@@ -72979,7 +72979,7 @@
     "ide-ohpm-unpublish": {
       "title": "ohpm unpublish",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-unpublish",
-      "hash": "4412c9e92766af962ae344154083ecc3c94545f880c09ce754ef9b19ea69b61e"
+      "hash": "ae41eb29e1cbb64a22a2ce56252dd74b857c8488fc78a78a82186bc14014cde5"
     },
     "ide-ohpm-unpublish-errorcode": {
       "title": "ohpm unpublish错误码",
@@ -72999,12 +72999,12 @@
     "ide-ohpm-user-management": {
       "title": "用户管理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-user-management",
-      "hash": "a9c728d6fa83c121fb795034cb4cc4fb93f98852ceb4b7435d4bd4eeadf0ffbc"
+      "hash": "2cc8a81944fb722b88d593daa9575f3a06156f04d1936dd2ba48c651c0094f27"
     },
     "ide-ohpm-version": {
       "title": "ohpm version",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-version",
-      "hash": "3296e6f5b4cc5bf3588fed2644ee4b1262c96475cc8bf180cff3623af7db85d3"
+      "hash": "4b011c93acf185c61294a43252990694eefcddd355c402849f6000535d91f662"
     },
     "ide-ohpm-version-errorcode": {
       "title": "ohpm version错误码",
@@ -73019,7 +73019,7 @@
     "ide-ohpm-web-front-page": {
       "title": "前台页面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-web-front-page",
-      "hash": "b9eede8b30e1ee1cfc6a11197b08281038062dd3baad055d750c3de3391a9d99"
+      "hash": "92cfe51e5f7a238a48998d93eac21a968da264448fa6a4c0bdf91bbea853fcc6"
     },
     "ide-ohpm-web-introduction": {
       "title": "页面功能介绍",
@@ -73029,12 +73029,12 @@
     "ide-ohpm-web-user-center": {
       "title": "个人中心主页",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-web-user-center",
-      "hash": "d4a8a9b11a18d3fdb6cfd9e671e55a28f97b12ceb364223b03c2961795614b2b"
+      "hash": "52525e3dc703786569d991e89ca517950eef15bd58f2bb8560b07075045fa501"
     },
     "ide-ohpmrc": {
       "title": "ohpmrc",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc",
-      "hash": "565bc50d06143f3c703a297d3373f2d0163ef64e8193e19addf11cb23d857a2d"
+      "hash": "537fc5ab50fed937094a4605f2176d4d9b565a029646df62fd0ee3d580213912"
     },
     "ide-one-multi-breakpoint-check": {
       "title": "@cross-device-app-dev/one-multi-breakpoint-check",
@@ -73049,7 +73049,7 @@
     "ide-operation-and-services": {
       "title": "运维分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-operation-and-services",
-      "hash": "dcd8024b3aa3c16084fe9aa9ff4ec076fadcbf66516227dc4c9b9b7ef652bfed"
+      "hash": "3536dae039ffa287f5c4e4455ac3bcfde725c5f28159c9777f0be0efa1ead491"
     },
     "ide-overview-releasenote": {
       "title": "DevEco Studio（Windows/macOS版）",
@@ -73099,17 +73099,17 @@
     "ide-package-permission-management": {
       "title": "包权限管理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-package-permission-management",
-      "hash": "2a66deeb218f1921e7299a83363f866cf6042f3206f058ffe9568d7370b90093"
+      "hash": "ff7a0e551b3de151f90593b27b77d4d80126a12784be0b9d02e4056e36ac7f6c"
     },
     "ide-page-generation": {
       "title": "页面生成",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-page-generation",
-      "hash": "f3e4495b140db3a87fa15c4219a72fe1921ac908fabcdc143b6fc5e109c287b1"
+      "hash": "fde5f55af7fee1039b758532c597061770612651fa420a8fa171d9e790bb58ba"
     },
     "ide-parallel-concurrency-analysis": {
       "title": "并行并发：Concurrency分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-parallel-concurrency-analysis",
-      "hash": "7067e3dd0793fae90181a3ae82b8ee0a5b90ed10a984ec48328cf4198e559cb0"
+      "hash": "8fbc54d1006fa0ead2665c015b413bf1c100f41740790a898726d2050c54b8f6"
     },
     "ide-paste-board-for-user-grant-check": {
       "title": "@correctness/paste-board-for-user-grant-check",
@@ -73119,17 +73119,17 @@
     "ide-peak-background-cpu-usage-0420": {
       "title": "后台CPU占用峰值",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-peak-background-cpu-usage-0420",
-      "hash": "49824482ec8b915d54718b26f80cbd0b36d7f312f72593112b83cb9e9bea1df0"
+      "hash": "6d94d4d2f6c16c94e5cf8b6284269e697be24d7f9d250a4271ecbb00da4b3130"
     },
     "ide-peak-dynamic-memory-usage-0417": {
       "title": "动态内存峰值占用",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-peak-dynamic-memory-usage-0417",
-      "hash": "72af0c60f3719f0102766cef73d9846c0fa3691047dee474a7c1b490da68b7c5"
+      "hash": "7a2f3a94c69afaccb5b149ee0e407bfa16d7da8611b12b57ed87ffc8429ec034"
     },
     "ide-peak-foreground-memory-usage-0418": {
       "title": "前台场景内存峰值占用",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-peak-foreground-memory-usage-0418",
-      "hash": "27bc40e8ec19ca1a7dc7e553d0734bf2c54cf316bbe458951fde808200773b66"
+      "hash": "ca68f7f140f4ed2809e4f53ea21029e52c91217a3f7b3113a9ab741e4953f276"
     },
     "ide-performance": {
       "title": "性能规则@performance",
@@ -73154,7 +73154,7 @@
     "ide-plugin-task-practice": {
       "title": "性能优化：自定义插件和任务优化实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-plugin-task-practice",
-      "hash": "bf7a7d1bd6b7a5a1a17e8bc2684f90620ff6f5f845e799fff32001a7b02aff4e"
+      "hash": "92971ebdf1b508689ccdd1fccb20d002c9ef7df5196a56e2019571cbb1ae14ae"
     },
     "ide-previewer": {
       "title": "预览规则@previewer",
@@ -73169,17 +73169,17 @@
     "ide-previewer-api-list": {
       "title": "支持使用预览器的API清单",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-api-list",
-      "hash": "ce43da2a3d1ca0e3d18e2fc03ed26fec97be24e4fe2717e97762774b0f999bcc"
+      "hash": "8ffcf6de78fc35c00e53fd4c02d6a00eb2e800a0c8fc122ad0a76b43a2262427"
     },
     "ide-previewer-arkts-js": {
       "title": "查看ArkTS/JS预览效果",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-arkts-js",
-      "hash": "ac2f2dceca48284f1e1d04ab63bad72eb2c43fe442eddf954ca45636af8cfee9"
+      "hash": "64ca35de7232a117adff0f8a540faa63fae46652bb3122e20d6f031dac6babc2"
     },
     "ide-previewer-arkui": {
       "title": "查看ArkUI预览效果",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-arkui",
-      "hash": "d4e13e5702f402d7cddc683246c55fdc73995e15dbc05329aba60d1ad8b63d5a"
+      "hash": "c962b1eb8b92bfde0094a3110d89844499ba2ef6b883b8d1a8b6a4b41b2a81b5"
     },
     "ide-previewer-debug": {
       "title": "使用预览器调试应用",
@@ -73189,12 +73189,12 @@
     "ide-previewer-faqs": {
       "title": "界面预览常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-faqs",
-      "hash": "df3e71188910e2d2104322caa50342013c068a9320f6deaaf1e413ae33c352eb"
+      "hash": "39ee3277ccbe2a97644e5bfc095f21de5d42ecc623d6aa6e9d2a2af35a1a366c"
     },
     "ide-previewer-inspector": {
       "title": "Inspector双向预览",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-inspector",
-      "hash": "b270943131409e08cbad21a02766b2db6039ad14d20e32beec05bddaa7facbb6"
+      "hash": "a4c7aaf7a3ca549a6879174e9455ab06ea5818b1423c42216e01b0ac6ca1bfae"
     },
     "ide-previewer-mock": {
       "title": "预览数据模拟",
@@ -73204,7 +73204,7 @@
     "ide-previewer-multi-profile": {
       "title": "查看多端设备预览效果",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-multi-profile",
-      "hash": "5b2e6b78bdb7ff579d9a82b7d234a92cd9bd74d8e7076a1569d30b3fc3eb847b"
+      "hash": "ec1c3d99be57a435b4b54d8399c2f90d713e50c19a2f0416488dae7398b51e9f"
     },
     "ide-previewer-overview": {
       "title": "概述",
@@ -73219,7 +73219,7 @@
     "ide-previewer-profile-manager": {
       "title": "Profile Manager",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-profile-manager",
-      "hash": "ed54f69407b04394737c19ba0a04e23d1b5ff5042f9d8ce2dc511e91c760f08d"
+      "hash": "a57d3271d63655ec021f17b8fe8c9546133738337d930a7c9110ba03c240dcdf"
     },
     "ide-profiler": {
       "title": "DevEco Profiler调优工具简介",
@@ -73234,17 +73234,17 @@
     "ide-profiler-arkweb": {
       "title": "加载丢帧：ArkWeb分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-arkweb",
-      "hash": "668749a824ccff6e4fdcf6f49de0e70ac8483d9c30e356f99917dfaa2ccbb7de"
+      "hash": "d8147c25b60919d4951c38d71bd5a83736450972a7fb98d7820507c2ff6a3715"
     },
     "ide-profiler-data": {
       "title": "数据区",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-data",
-      "hash": "d22060ca761a8cec50c2b2155e4d600305971791b78f5989a21b5876d8d0eddc"
+      "hash": "644011775c0624486d7f714e151382632f4c41b0455ebb14773c92bc6e80a72b"
     },
     "ide-profiler-energy": {
       "title": "能耗诊断：Energy分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-energy",
-      "hash": "6549dfe0396d85786898944e63db6fc7a80148ab32027efb66f80454fc40b50b"
+      "hash": "8db548f5b6a9939f59261315bfb3b90b7442070205968c6045d4778d8c29d856"
     },
     "ide-profiler-errorcode": {
       "title": "错误码",
@@ -73254,22 +73254,22 @@
     "ide-profiler-faq": {
       "title": "优化应用性能常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-faq",
-      "hash": "097a1fcfcd2cefc5df883a35b5ad2c8d0ca2ed8362220e8c715069506b7aa8c4"
+      "hash": "d3db71f4abeafcd47be0c2a02080bcf7c537d36e395f09685c9842d31ad47743"
     },
     "ide-profiler-filesystem": {
       "title": "IO耗时：FileSystem分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-filesystem",
-      "hash": "0da0244ba00eab54cfc3e0943d181fe657627ea591855282966e87116f8571c1"
+      "hash": "147c42eb2098c42340c0affb1b878cf86bc853197cd6e307253dd1ba195cf630"
     },
     "ide-profiler-glossary": {
       "title": "DevEco Profiler术语",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-glossary",
-      "hash": "fac2ae7836e6ff099a88998aea4674f47d565a4b25e5be9e5b43c75dcda36ae4"
+      "hash": "8bb13445a6adad89a5722cc8d1d362b2888976b8001b99aba9cb712dc4f0dc83"
     },
     "ide-profiler-gpu": {
       "title": "GPU活动分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-gpu",
-      "hash": "0b5ae80eafaadd22e8cef673b7a0dba104b09c10e52daf9d91b8b2cff7d4b90b"
+      "hash": "394d518bc07e31e3ff60e0b3366267a6af0f65f908cee6bc13c73e6e6bc45701"
     },
     "ide-profiler-introduction": {
       "title": "使用Profiler进行性能调优",
@@ -73279,27 +73279,27 @@
     "ide-profiler-launch-case": {
       "title": "案例：应用冷启动首帧完成时延问题分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-launch-case",
-      "hash": "012270c4f0e1e9088132b4332488a85515cd7643c0306eada06b151c020a276d"
+      "hash": "93581603d1aff4a523482a8f0e98db1f7f4533c6af217f01e57969b28b86ba0a"
     },
     "ide-profiler-layout": {
       "title": "界面布局",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-layout",
-      "hash": "2afdd9416222fbe88a413f5b52a3bec71dd0c24a5aa2c788a2685343dd1ee0e0"
+      "hash": "384ca8c668f0df484c5ed36e6b183980c08d83206a00f38fd2e88604c3b73390"
     },
     "ide-profiler-network": {
       "title": "网络诊断：Network分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-network",
-      "hash": "82a66f22a3cd9c4a1b80cddbbea63ee9d56b844b8289885df713cdb8fb646191"
+      "hash": "47e5d68de308f4ba55b93c7d87de500976915a06341e80cdd9232ddfe9943cda"
     },
     "ide-profiler-process": {
       "title": "性能优化过程简介",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-process",
-      "hash": "798e9868513a6367e27a2d3089d5bf1978cd292741b42d767bab5516c625b9ae"
+      "hash": "0eb3515bccb56eeba289cbd63a07d31a386d6460ef8e4ffa5206072491ad7c4c"
     },
     "ide-profiler-session": {
       "title": "会话区",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-session",
-      "hash": "d8039b376b4e802bc8065bfbee7c0a1479d5fd3cb58c9fcfa8a100ec40f732e5"
+      "hash": "c03b0c0919975ce6f94c6d66cc334cfee34bb8a1b4dad5e2a09b2bf900a713d0"
     },
     "ide-project": {
       "title": "工程创建",
@@ -73309,32 +73309,32 @@
     "ide-project-ask": {
       "title": "工程问答",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-project-ask",
-      "hash": "24ca5b9da1cd2605e77e1961f32176b92a31674f2107710d377afd655142e5c6"
+      "hash": "bf011e65edce2a40d6a4f62b95d9ec2cec015ce2464fe7c3196429729db09235"
     },
     "ide-project-overview": {
       "title": "工程介绍",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-project-overview",
-      "hash": "43f88de52a81000d0025a14e82d1aae06f77331977489e51554efb58f2a0bd1a"
+      "hash": "5a565f2a8cdddabbfb34dd699de66db7fe6539ede81f9593096a8d5d529de9a5"
     },
     "ide-project-structure": {
       "title": "工程目录结构介绍",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-project-structure",
-      "hash": "ab13df0201c4e23d3378bd920c252f8905abc33fbacc5117e4ad876537dfe002"
+      "hash": "390b3b8922fd204deefea4e58e9a00a6e958a698710d7b4229076d1c1ecef437"
     },
     "ide-prompts": {
       "title": "自定义提示词库（Prompts）配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-prompts",
-      "hash": "76b04234044b8d8611cf630a3f3aa154a5145d81592bdcc97223c9ee9efe0d56"
+      "hash": "cca565c8ba35eb43bd654c8762f5ad8665e9b2bb18a929d587b36f326c0e6490"
     },
     "ide-publish-app": {
       "title": "发布应用",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app",
-      "hash": "a7b431a5c0b083599fd1acf9a07d4434a52d160280a17ffcdf0e8651bdd5d3fa"
+      "hash": "2cf3b51f9634bad16efbc963d8c292e04778c627ba38cb40383ef88c2221de87"
     },
     "ide-quick-completion-for-boot": {
       "title": "启动加载完成快",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-quick-completion-for-boot",
-      "hash": "d61437aff9b590c5432747300d96f075d8eafdae8933e6166ed0426cae4c0e30"
+      "hash": "2e90d249c68d9ed2f2361d4e8a444c581e4c0c6e7d8d0230571adb42bc889c53"
     },
     "ide-quick-completion-for-click-0404": {
       "title": "点击操作完成快",
@@ -73344,12 +73344,12 @@
     "ide-quick-response-for-click-0403": {
       "title": "点击操作响应快",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-quick-response-for-click-0403",
-      "hash": "47282389e9ebafed86d0efdd3d614af5b0e20928a18527e64905a1068d73e43e"
+      "hash": "440ad18071930b9081a80db22e1458b1a5f0b2a96282698a3e6c7432ba0299cc"
     },
     "ide-quick-response-for-swipe-0405": {
       "title": "滑动操作响应快",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-quick-response-for-swipe-0405",
-      "hash": "475538c143b1d21b520801c531100e657a4d6240dd6334c6d31f4f387c038332"
+      "hash": "1229f8a0753d47a608c545f3eef7b91c2a187c07d091406ca8d672d057f66daa"
     },
     "ide-quotes-stylistic": {
       "title": "@hw-stylistic/quotes",
@@ -73359,7 +73359,7 @@
     "ide-realtime-check": {
       "title": "代码实时检查及快速修复",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-realtime-check",
-      "hash": "31dde15fb556d6812bd6b43d460e9c466618ca3e5db0cad30c6d1ff3e98681bd"
+      "hash": "2fb26b9d82b3a414555dae51efb8a97545607bfb2c7e3e3e847e69a9d0c62ff5"
     },
     "ide-reasonable-audio-use-check": {
       "title": "@performance/reasonable-audio-use-check",
@@ -73394,22 +73394,22 @@
     "ide-release-app-stack-analysis": {
       "title": "堆栈轨迹分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-release-app-stack-analysis",
-      "hash": "74eb555828fdd170123d877e65a5680e957d9b40a58c7d5989bceb608000ec4c"
+      "hash": "844e11a1afc62656b21d0802973734ffebcaf8222b8c9a7a40e1acafee074e7b"
     },
     "ide-release-check-report": {
       "title": "导入上架检测报告进行诊断",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-release-check-report",
-      "hash": "3c4596cb96ac0f2f49b7ce18a4eada4e5aa1b6aab432ee10910cdd965dbbb747"
+      "hash": "b8df26e17c862d5b0388be762636995ac107fe6a1ccd89430a7b1962a320e018"
     },
     "ide-remote-compile-practice": {
       "title": "内存优化：远程编译实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-remote-compile-practice",
-      "hash": "e7bd92ea9aa42549675629cbd1a1e80168ea1b89cd02a32a2c48fa9740a5e8df"
+      "hash": "bce929b052693017657ee893f5e1a78032c71ce0924a964434440abbaea47c6a"
     },
     "ide-render-node-limit-0430": {
       "title": "节点数超过500过多",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-render-node-limit-0430",
-      "hash": "5ae247993e0c329ca9bb387bfa28c4389d8373390cb79299a642bb2fbeb2bd6c"
+      "hash": "cfba8418e1c13fc1d56b12bd6a16b0a05931f56b62a96db6c8810716e2febf40"
     },
     "ide-request-user-authorization-second-time-check": {
       "title": "@correctness/request-user-authorization-second-time-check",
@@ -73434,12 +73434,12 @@
     "ide-run-debug-configurations": {
       "title": "自定义运行/调试配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-debug-configurations",
-      "hash": "b370c2814714b5fa6481b5713de88646b3c7bcdfb0e31d5f3b7aae29528fc385"
+      "hash": "87988cb7cf7cb3aa494d79bdfb414aeed9566cac525f30f8d092d9073e5946fb"
     },
     "ide-run-device": {
       "title": "使用本地真机运行应用",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-device",
-      "hash": "99f15784863cf2793c0b83eabcf934280ebd907daa1627a5ee3dcb41f1d3b7f7"
+      "hash": "010c770cdbe1ed67fc6b1059c81ccdb1d96cb49574931d78848facd68e23a790"
     },
     "ide-run-emulator": {
       "title": "使用模拟器运行应用",
@@ -73449,22 +73449,22 @@
     "ide-run-simulator": {
       "title": "使用仿真器运行轻量级智能穿戴应用",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-simulator",
-      "hash": "f286cda33a97d64b135e58d021ece063730f7a4df9f5fbda2a4fedd4ec72f7f1"
+      "hash": "102cf70a4813febc804ef91066ad7ccbc06666e36e95802cffa6aab7a95ce39f"
     },
     "ide-screen-mirroring": {
       "title": "设备投屏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-screen-mirroring",
-      "hash": "a163b1c84ec43caabe63a5883bd78b71414affe4d09e2daa0ad0b287b5283846"
+      "hash": "6c7c089b2d61a05eca7577bc3e71b0f5edf26a0399bd4e8ee1f95e8252036e3f"
     },
     "ide-screen-recording": {
       "title": "录屏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-screen-recording",
-      "hash": "ff6bf6470940879f917b35d8dacd3efecbcbf189b74f84c55286aac59cccd98b"
+      "hash": "46f86bce0c4adf46e8de1b1aa2748387b7b00526dd993a60c61e71763e35f4ea"
     },
     "ide-screenshot": {
       "title": "截屏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-screenshot",
-      "hash": "02756ba52e992e78ec79c0459007f00331500df4cec5e5b2ac33186418f56fd1"
+      "hash": "3f1c918d6cf46121574f048912b78fd435bb48777be3efe4e4d986d263cef63d"
     },
     "ide-security": {
       "title": "安全规则@security",
@@ -73479,7 +73479,7 @@
     "ide-service-widget": {
       "title": "创建服务卡片",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-service-widget",
-      "hash": "9f2da776a1726ceeed728b4e4a4feb9f83873f7595a27ef3224003b7b58dfdfe"
+      "hash": "f5a861ade30272635671ec4d206455a2d8e7dc0a54332f638818bf9b2aa48fe1"
     },
     "ide-setintervalnotrelease": {
       "title": "SetIntervalNotRelease",
@@ -73489,12 +73489,12 @@
     "ide-setup-hilog": {
       "title": "日志分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-setup-hilog",
-      "hash": "7612ae305abd2d948ab982c90304e76891f2fbc3ed8c6486aadd2937e56dcc57"
+      "hash": "f007e084c47af9964855c8507aedba801220df6e248efa9b1f4e6243718a1924"
     },
     "ide-shortcut-key": {
       "title": "快捷键",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-shortcut-key",
-      "hash": "d649271ea6dfdfca3d1c1e84632f718e29152020d8ef253af4cb209e60d6ddf7"
+      "hash": "905a5db01551b4e12555032b4fcc85732ffd1befc8750cb7055d1aded1e24a9f"
     },
     "ide-signing": {
       "title": "配置调试签名",
@@ -73504,47 +73504,47 @@
     "ide-signing-auto": {
       "title": "自动签名",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto",
-      "hash": "3425abfe4a1d80f55da243198c53294b39c3b141e216c5e32d104bcf58081e91"
+      "hash": "a194186acfd424c27117d482fcbe162e7630fd1cb91edd968da4d8a838db9a63"
     },
     "ide-signing-manual": {
       "title": "手动签名",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual",
-      "hash": "2b30225a944d444217adbbb730638fa47c1995fc7babd6db969aeed863b835b0"
+      "hash": "bbe999ca70fe6f33498cb6b781a481214902547e3c0b3e383a1a7fff518cdb25"
     },
     "ide-skills": {
       "title": "技能（Skills）配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-skills",
-      "hash": "1e3e9a26a7a0a98f45e146b47a18b66f422a62c1f54998f14e36e69afde7ea63"
+      "hash": "2cd179e1cd4e99845320352f673bb94a972243f07a38faef5732fc2494250088"
     },
     "ide-smart-step-into": {
       "title": "智能步入",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-smart-step-into",
-      "hash": "e2de1a203f5092369389df5d788bce076e699a235539829f5b5d389dd6e3dbca"
+      "hash": "be6ce8475d192d147a72ab73f9728a74becca90909044cb1e861aff7eccc7fa6"
     },
     "ide-smooth-for-swipe-0413": {
       "title": "滑动过程流畅",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-smooth-for-swipe-0413",
-      "hash": "8d65a61f7710fd05a33cc8d6a953efa95567a7fd94fcd7b4e180149dd0205d21"
+      "hash": "52e995f98921d3ee8eec87f55008c7f3bb6264848eaebff606115aaf597be307"
     },
     "ide-smooth-for-transition-0414": {
       "title": "转场操作流畅",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-smooth-for-transition-0414",
-      "hash": "77c72af85dfbb76930f5b078b78c84a223de2228def361003152c1fb3b071951"
+      "hash": "b01f161fc49c5076365a04ee29b0a15034d95b894ef535bbc4d8201e78cae305"
     },
     "ide-snapshot-basic-operations": {
       "title": "Snapshot模板基本操作",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations",
-      "hash": "628883a37822a0f3f8bff9f8871beffcc0a1e20e1d06ac2ceee8e944141430d3"
+      "hash": "c5226e416a8f034516e98304017c248b64aea9769c65008f5f8586769c233b99"
     },
     "ide-software-install": {
       "title": "下载与安装DevEco Studio",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-software-install",
-      "hash": "6af5f0d28a87dca0ccf7acf09d4e4a21438f42256b811d92d9c533b841b496c8"
+      "hash": "44ce11178e7106e368776580cbf63714f17c4dc388b934113bdba449d0a84100"
     },
     "ide-source-code-debugging": {
       "title": "三方库源码调试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-source-code-debugging",
-      "hash": "7b2274eeb608fc5a122c7016f6d26b0489c7da9d775e0ecdb704e896566fe854"
+      "hash": "ced2381dee4feba947adcb4878867cce07db1154901b2611a03a299631e5c608"
     },
     "ide-space-before-function-paren-stylistic": {
       "title": "@hw-stylistic/space-before-function-paren",
@@ -73579,7 +73579,7 @@
     "ide-string-editor": {
       "title": "string资源可视化编辑",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-string-editor",
-      "hash": "1481ae5db733b7cd44270ed9bf7a7f3d99df09f37bcb0bc820ccfa1d2bae5298"
+      "hash": "2df13d26531b40e5171ea0462a144261aafd0168256f89a3f71e4851c5bcbb59"
     },
     "ide-suggest-use-socket-in-async-thread": {
       "title": "@performance/suggest-use-socket-in-async-thread",
@@ -73594,12 +73594,12 @@
     "ide-task-visualization": {
       "title": "任务可视化与执行",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-task-visualization",
-      "hash": "077609fb868c14a18b4b7017e98117e5ef3dd00e5f31069bd800875ad8f283e0"
+      "hash": "da56f9b84fae5badf1a4720aaba63a8d3d9e1aa28054e6ea6a2b959f6bc8795a"
     },
     "ide-template": {
       "title": "工程模板介绍",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-template",
-      "hash": "5eea4caeac3c6e2f578a613ab085c746a0b39a1f1b9ce35f92a944fe688b5d35"
+      "hash": "593efcc569e0325edfc9800a1cdb0f9082d1b1cae7f7c8b95a32a48146e177b8"
     },
     "ide-test": {
       "title": "测试框架",
@@ -73624,12 +73624,12 @@
     "ide-tools-overview": {
       "title": "工具概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-tools-overview",
-      "hash": "a71c7b6a8c29e8e764d027067c9a80122acca6c7dda636ae8bf8bd3f466b75ff"
+      "hash": "49a777ee4f19d006b376e92bc2e99fd1137b38c0fefce2f4a4cc2dba0997420d"
     },
     "ide-tsan": {
       "title": "使用TSan检测线程错误",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-tsan",
-      "hash": "1cd54f3f369191e87b3ad3a71d4d59fec4989fc18513ff781bc66750a469da76"
+      "hash": "c74f4a9e6ccdfce72b8c96d67352672ac12b94790c66b8615e60a8dc8c51c22e"
     },
     "ide-typed-array-check": {
       "title": "@performance/typed-array-check",
@@ -73644,17 +73644,17 @@
     "ide-ubsan": {
       "title": "使用UBSan检测未定义行为",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ubsan",
-      "hash": "b50a0143dd9cc24a5d28b40bc8de6e558615dfd0e3b28bc54203b2678f68eb7d"
+      "hash": "026e6312704570a431dfde153a91c909736b9933693ece8825f44025924dfbe5"
     },
     "ide-ui-generator": {
       "title": "应用UI生成",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ui-generator",
-      "hash": "81108f4e0ce5530f78d86e2f6109257a0654443323dedaefc83c4163ad0d85a0"
+      "hash": "784abb1e09c728a5eb063e93d8eb922440973fe7a2077e70e8d3e9a1a42fc416"
     },
     "ide-ui-test": {
       "title": "黑盒覆盖率测试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ui-test",
-      "hash": "ceb2abd7b7bd72d48f109545744dda7a53a7b5c7db1e74ce79ed4833eaadeab0"
+      "hash": "0f4824b1bc7c9c05f6810fbd2a73bc4a1c1f6459e4bb0711ec2e44c254c74b51"
     },
     "ide-uiextensionproxylistenernotoff": {
       "title": "UIExtensionProxyListenerNotOff",
@@ -73669,17 +73669,17 @@
     "ide-upgrade-101_to_2xx": {
       "title": "1.0.1升级至2.X.X/5.X.X版本",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-upgrade-101_to_2xx",
-      "hash": "98157e3148b6832df6259e8f22c6bf18f2488e80ae9a9c3411fe98db617c1ee7"
+      "hash": "497c513e209fed975cee6d2f9b23d92fa79bbec1ed44f756cecff7c3bd88f8a1"
     },
     "ide-upgrade-110_to_2xx": {
       "title": "1.1.0升级至2.X.X/5.X.X版本",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-upgrade-110_to_2xx",
-      "hash": "4cff8d9e58210af5a1784c0dabd81dbf3629cb9c03fe8c3297963e12d7fa2d2a"
+      "hash": "264fde3a21c4c240991f75de5bee4f1f177c929f6c8c30880b4c760d21dcf47e"
     },
     "ide-upgrade-2xx_to_2xx": {
       "title": "2.X.X/5.X.X升级至更高版本",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-upgrade-2xx_to_2xx",
-      "hash": "6fd9f80af4dd1d8d2b110fe1e4668fbe000d55aa65dcff453f1caa6f0daa7a90"
+      "hash": "b78de9893dce34b32f3f54fcf1b7c5a14ce1301a1d2e3f64d7c4308111b1477b"
     },
     "ide-userguide": {
       "title": "开发环境搭建",
@@ -73689,12 +73689,12 @@
     "ide-userguide-faq": {
       "title": "常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-userguide-faq",
-      "hash": "82ed8cf9919eb920dc303923ee2b4a75d8e3ea382cbb75537a46aa1f08236520"
+      "hash": "bc68b8d8ae4887798e353564bd27e3af9025fdfdb99dbb0ea0389624192bf482"
     },
     "ide-ut-generation": {
       "title": "单元测试用例生成",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ut-generation",
-      "hash": "0c22565f87816196474d874d4aac68006aa345f11b39b9be51d994711a62d85a"
+      "hash": "b55d431b8802754c2f3048d42e72494048148f7c91ac30bb5b70f27b4b459957"
     },
     "ide-v1-nested-object-property-change-format-check": {
       "title": "@correctness/v1-nested-object-property-change-format-check",
@@ -95264,7 +95264,7 @@
     "realtime-monitor": {
       "title": "性能问题定界：实时监控",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/realtime-monitor",
-      "hash": "68c22b7704d5e2429bb7ba030bfd67e10ad502c4bddd70480293d9437aa468f5"
+      "hash": "8d9ac420d3940fb68f40277df665b01fb5257447512878572a02f6f2b5270875"
     },
     "receivertmchannelmessagenotify-csharp-minigame-0000002392723673": {
       "title": "ReceiveRtmChannelMessageNotify",

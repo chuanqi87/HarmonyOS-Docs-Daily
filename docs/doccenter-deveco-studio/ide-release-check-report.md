@@ -21,23 +21,23 @@
 
 
 - 点击菜单栏Tools > AppAnalyzer，打开AppAnalyzer页面，点击底部History打开历史报告页面，点击右上角的Import > Release Check Report。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/SmxICmYBToadNrJZaEpwmw/zh-cn_image_0000002793022900.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/cjYZGHyyTKWYROLVXwFqNQ/zh-cn_image_0000002838711751.png)
  
 
 - 确认需要导入的上架检测报告，点击Import。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Zv-CEw8tR3ij0NsBzRufhA/zh-cn_image_0000002821822839.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/bghRWns0TeaQyqafAMJ5oA/zh-cn_image_0000002810431822.png)
  
 
 - 根据界面提示，确保即将导入的上架报告满足相关要求。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/6t3-OCU4TpKi1MRpEgCbeA/zh-cn_image_0000002821822845.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/j4tmjI7KTx2zMeUOr-Izrg/zh-cn_image_0000002810591822.png)
  
 选择是否授权AppAnalyzer获取应用上架驳回问题关联的hiperf数据，用于诊断问题的可能故障原因。在AppAnalyzer首页，点击底部Settings也支持进行堆栈授权。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/-l8Fc1xIRlqW3hI54MlmyA/zh-cn_image_0000002821822849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/CUlXjD6UTdKH7X_9Gb-3aA/zh-cn_image_0000002810431820.png)
  
 
 - 诊断完成后，会提示生成的体检报告的数量，请在当前的历史报告页面中查看对应的报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/uX8heT3mToSZVwMR0GC8fg/zh-cn_image_0000002792862932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ece6vla1RZOX6iBq7D5s4w/zh-cn_image_0000002838711753.png)
  
 
 - 查看体检报告。
@@ -51,4 +51,4 @@
  
 如果在体检中遇到问题，可点击报告右上角的User Feedback向我们反馈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/OQ1fi_qdRz2T7V_hlHAlfQ/zh-cn_image_0000002821742837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Uj9TfGdoS2eGk6dqVTwNAA/zh-cn_image_0000002810591824.png)

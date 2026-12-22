@@ -55,7 +55,7 @@ https://connect-api.cloud.huawei.com/api/publish/v2/on-shelf-time
 []()[]()
 #### [h2]Header
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/X6RLteEARVubz2GCBba50A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/vbmSS6BRTIaFcHlnWtqw3g/note_3.0-zh-cn.png) 
 
 本接口支持使用Service Account方式和API客户端方式，二者区别请参见[获取服务端授权](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-obtain-server-auth-0000002271134661)。
  
@@ -108,7 +108,7 @@ M
    | 
 String
    | 
-客户端ID，获取方法参考[创建API客户端](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-obtain-server-auth-0000002271134661#section103mcpsimp)。
+客户端ID，获取方法参考[创建API客户端](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-obtain-server-auth-0000002271134661#section1679462873111)。
   
  
  | 
@@ -213,7 +213,7 @@ Integer
 取值范围：
  
 
-- 1：全网（支持全网及[releasePhase](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-app-submit-0000002271160585#ZH-CN_TOPIC_0000002793373777__li150910519461)为3的分阶段发布）
+- 1：全网（支持全网及[releasePhase](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-app-submit-0000002271160585#ZH-CN_TOPIC_0000002789794864__p8509145154614)为3的分阶段发布）
 
 - 7：企业非公开发布
 

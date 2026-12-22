@@ -21,7 +21,7 @@ DevEco CLI支持在Windows、macOS、Linux和鸿蒙电脑上运行。
 - 安装[DevEco Studio](https://link.gitcode.com/?target=https://developer.huawei.com/consumer/cn/download/&from=https://gitcode.com/openharmony-sig/deveco-cli&lang=zh&theme=white) 6.0.0及以上版本，或者安装[Command Line Tools](https://link.gitcode.com/?target=https://developer.huawei.com/consumer/cn/download/&from=https://gitcode.com/openharmony-sig/deveco-cli&lang=zh&theme=white) 26.0.0及以上版本。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/NADZzKqgR1GBVI8HDavDDw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/FVZXOaqDQouMXR-j1XtrzQ/note_3.0-zh-cn.png) 
 
 
 - 在macOS环境中，DevEco Studio需使用默认的安装路径，安装在~/Applications或/Applications目录下。
@@ -170,7 +170,7 @@ devecocli update
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/F7JvWsYrRT25cU99nDuo7Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/HxJClxsTQtaLgOJqbRfRRg/note_3.0-zh-cn.png) 
 
 
 - 鸿蒙电脑版DevEco CLI仅支持通过npm install -g @deveco/deveco-cli命令安装尝鲜版。
@@ -187,10 +187,10 @@ devecocli update
 
 
 - 初始化。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/irleWctlRDi0kB2e7JfDfw/zh-cn_image_0000002821743485.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/zikpCnU8S1uAwfdQR7eGgA/zh-cn_image_0000002810431830.png)
  
 
  
 
 - 创建一个HarmonyOS应用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/B6-sUFmjQQi9ewItMxfiqw/zh-cn_image_0000002792863576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Vna3zyrrRZ2bH8cIrrLHmw/zh-cn_image_0000002838711759.png)

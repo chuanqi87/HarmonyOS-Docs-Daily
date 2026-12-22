@@ -13,9 +13,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio�
 []()[]()
 #### [h2]界面设置
 
-DevEco Studio支持界面配置Build Mode配置选项，点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/DFH8csxiT6KHJBnsTPJ5vw/zh-cn_image_0000002821743503.png)图标选择构建模式：
+DevEco Studio支持界面配置Build Mode配置选项，点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Hg724h8ETU6tERE5qMQ0pQ/zh-cn_image_0000002838592153.png)图标选择构建模式：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/klnX1gPsSjusSvZwNe7kUA/zh-cn_image_0000002821823511.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/76SleWeBQ2q1zFWX2Pe6Gw/zh-cn_image_0000002810432240.png)
  
 内置三个选项：<Default>，debug，release。
  
@@ -29,7 +29,7 @@ DevEco Studio支持界面配置Build Mode配置选项，点击右上角![image](
 - release：构建APP/HAP/HSP/HAR包，均使用release构建模式，buildOption中的debuggable默认为false。此时的构建产物会去掉大量的调试信息，只包含应用程序必要的代码和数据，以减小程序的体积，并且会对编译的字节码进行优化，提高程序的运行速度。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/S4h-5EsqTH62D6rMmTbFyQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/UI4_uJjfT9eWj8W-AWgNJg/note_3.0-zh-cn.png) 
 
 
 - DevEco Studio界面设置或命令行中指定的buildMode构建模式，只代表当前选择的buildMode的名称，最终编译产物是否是Debug应用取决于buildOption配置中的debuggable字段，构建模式使用的具体buildOption配置信息，请参见[模块级buildOption](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section1010733210421)。
@@ -373,4 +373,4 @@ buildOption
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/IcNrs6ViSt6wvs8KqV4srA/zh-cn_image_0000002821823507.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RpOJAIUbTy-PuwM5p-oRrg/zh-cn_image_0000002838592151.png)

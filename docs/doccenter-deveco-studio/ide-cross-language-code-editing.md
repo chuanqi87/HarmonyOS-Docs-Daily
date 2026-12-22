@@ -13,7 +13,7 @@ DevEco Studio提供跨语言代码编辑功能。当开发者需要使用NAPI封
 - 检查当前C++的entry > src > main > cpp路径下，是否已包含napi_init.cpp文件。如不存在该文件，请在头文件（头文件支持类型：.hpp，.hxx，.hh，.h）中，将光标放置在任意函数名/类名处（当前支持bool，int，string，void，float，double，std::array，std::vector等参数类型），单击右键选择Generate > NAPI，生成胶水代码框架文件napi_init.cpp。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/3jy1wM8AQ-m4jVcn2M0iCA/zh-cn_image_0000002792862914.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/6iKr3zt9R1SG7qKCjePFmw/zh-cn_image_0000002838591059.png)
  
 
 
@@ -21,7 +21,7 @@ DevEco Studio提供跨语言代码编辑功能。当开发者需要使用NAPI封
 - 若工程中已存在或创建完成napi_init.cpp文件，请在头文件中需要被调用的函数/类名处，单击右键选择Generate > NAPI，将在napi_init.cpp文件napi_property_descriptor字段中分别注册对应的函数/类的信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/xoBS7JynTHGJ4H_OEfyZGg/zh-cn_image_0000002821742821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/EldPCYKYTf2At8JgxjzPfQ/zh-cn_image_0000002838711075.png)
  
 
 
@@ -29,7 +29,7 @@ DevEco Studio提供跨语言代码编辑功能。当开发者需要使用NAPI封
 - 在napi_init.cpp文件中TODO位置，补充相应的功能实现代码。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/yfaU8MSEShSfCnFOtasmBQ/zh-cn_image_0000002821822827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/29iYpsbyRbSqpRCqop70lQ/zh-cn_image_0000002810431148.png)
  
 
 
@@ -43,4 +43,4 @@ DevEco Studio提供跨语言代码编辑功能。当开发者需要使用NAPI封
  
 将光标悬浮在未定义的函数名处，在悬浮窗中点击Generate native implementation，或点击页面上出现的红色灯泡图标，选择Generate native implementation，生成函数定义。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Lbil7Ao8Squh2eJ1bo7lQw/zh-cn_image_0000002792862912.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Qwm7fErqTT6JO-RM8Zz4EA/zh-cn_image_0000002810591146.gif)

@@ -159,7 +159,7 @@ ArkTS
 - 选择模块（如entry模块）下的任意文件，单击右键 > New > Service Widget，[按需选择卡片](#section6353219163116)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/JxkRJwc5SFGNs1MBFUdEuA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/lx9mwFhSQZ6iv_wwXLGeHA/note_3.0-zh-cn.png) 
 
 
 - API 11 Stage模型及以上，创建元服务工程或在元服务工程中创建模块时，不再默认创建卡片和EntryCard。
@@ -173,7 +173,7 @@ ArkTS
 - 在Choose a Template for Your Service Widget界面中，选择卡片模板，单击Next。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/KAEO503uRhGaSUd8YyXlUg/zh-cn_image_0000002821742473.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3kjW4tNUQ0yJOt6tKyE4mA/zh-cn_image_0000002810592104.png)
  
 
 
@@ -199,7 +199,7 @@ ArkTS
 - Module name：卡片所属的模块。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/W4edS2lQS5Cp74UdByLwPw/zh-cn_image_0000002821822467.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/-AwW6pEaQJyx3TW37UTI0Q/zh-cn_image_0000002838592021.png)
  
 
 
@@ -215,6 +215,6 @@ ArkTS
 
 在开发卡片过程中，支持对卡片进行实时预览。卡片通过ArkTS文件进行布局设计，在开发过程中，可以对布局文件进行实时预览，只要在布局文件中保存了修改的源代码，在预览器中就可以实时查看布局效果。在Phone和Tablet卡片的预览效果中，每个尺寸的卡片提供3种场景的预览效果，分别为极窄（Minimum）、默认（Default）、极宽(Maximum)，开发者应确保三种尺寸的显示效果均正常，以便适应不同屏幕尺寸的设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/AzqWxCcWT4eQ28kOwzHyvQ/zh-cn_image_0000002793022532.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/7f_6eSU0SsWisHKAZg3xYw/zh-cn_image_0000002810432108.png)
  
 关于预览器的使用详细说明请参考[界面预览](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-01)。

@@ -10,7 +10,7 @@ DevEco Studio提供Hot Reload（热重载）能力，支持开发者在真机或
  
 热重载和热重启均不支持C++文件和资源文件的修改，针对该问题，从DevEco Studio 6.1.1 Beta1版本开始，提供基于热重启的增强能力——[Apply Changes](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-incremental-debugging)。[开启Apply Changes开关后](#section1724105718289)，并且设备版本在API 24及以上，DevEco Studio在增量调试C++代码及资源文件时，会自动切换至Apply Changes。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/uYHMCGxmT3K3Mq1qVB1ACQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/eeDr3B7ISDSq8wIF_RihHQ/note_3.0-zh-cn.png) 
 
 Hot Reload不支持卡片，不建议在hotReload模式下执行与卡片相关的操作。
  
@@ -539,7 +539,7 @@ Lambda函数
 - Enable Apply Changes：开启Apply Changes。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/geNZOOu3Tiy395eQrJRQsQ/zh-cn_image_0000002792862724.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/_N8L5hRTQ56oDS2FS1j95w/zh-cn_image_0000002838591613.png)
  
  
 []()[]()
@@ -548,10 +548,10 @@ Lambda函数
 
 - 连接真机设备或模拟器。
 
-- 在下拉菜单中，将运行/调试配置切换为Hot Reload的配置![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/XU0Q-YU9TP2OpcwQU_609Q/zh-cn_image_0000002821822635.png)。
+- 在下拉菜单中，将运行/调试配置切换为Hot Reload的配置![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Cah7bb3uQ5WK_V_yZ3s1bg/zh-cn_image_0000002810431702.png)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/KN0LdI8HRjK9HIPYCAvIHQ/zh-cn_image_0000002821742633.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/JD8BQVg1T0Gka1QoNiG3Tw/zh-cn_image_0000002838591609.png)
  
 
 
@@ -562,14 +562,14 @@ Lambda函数
 
 
 
-- 方式一：点击Hot Reload![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/40lylX6oTe-u8sdgNMRNjg/zh-cn_image_0000002793022694.png)按钮：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Q7G1g65vSIuAePf4CxfSVw/zh-cn_image_0000002821822633.png)
+- 方式一：点击Hot Reload![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Sc0obV-nRfyd-qmxqd6oxw/zh-cn_image_0000002838711625.png)按钮：
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ipZOnHfDT7Kfvbqj-H0OTA/zh-cn_image_0000002838591617.png)
  
 
 - 方式二：通过快捷键方式触发Hot Reload：需要先在菜单栏点击File > Settings（macOS为DevEco Studio > Preferences/Settings），选择Tools > Actions on Save，勾选Perform hot reload，点击OK完成设置。修改代码后通过快捷键Ctrl + S即可触发Hot Reload。
 方式二不支持Apply Changes，如需使用Apply Changes功能，请使用方式一。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zXUULvOEREq-GVe58xXJaA/zh-cn_image_0000002792862728.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/A4QATQfXRZKreu-M6iEp1A/zh-cn_image_0000002810591696.png)
  
 
  

@@ -12,14 +12,14 @@ Windows/macOS版
  
 点击报错信息后方Quick Fix，DevEco Code将自动引用构建报错信息，自动修复代码源文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/oTBzuHiSQ7OGjBG_qvg_HA/zh-cn_image_0000002792863110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/K4mX-zsGTYW8irteMVe00w/zh-cn_image_0000002810431762.png)
  
 如需关闭编译报错智能分析和自动修复，进入File > Settings（macOS为DevEco Studio > Preferences/Settings） > AI> General页面，取消勾选Enable AI auto-fix for build errors。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/y1mbxEpUQLS2JNsKgJJn2Q/zh-cn_image_0000002821823021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/JX4yOUUYQVqitBS4lnsYXw/zh-cn_image_0000002838591677.png)
  
 鸿蒙电脑版
  
 选中需要分析的报错日志，鼠标右键选择Add to DevEco Code后，直接点击发，或鼠标右键选择Add to DevEco Code，并在对话框中补充需求描述后，点击发送，DevEco Code将分析构建报错信息，修复代码源文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Yjj0-y5eSqizJpkidlxfhg/zh-cn_image_0000002793023070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nSjJEwE4QjyFmeJQCdACUQ/zh-cn_image_0000002838711693.png)

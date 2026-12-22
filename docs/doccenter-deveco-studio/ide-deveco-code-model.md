@@ -4,7 +4,7 @@
 # 配置Models
  
 
-DevEco Code当前内置GLM-5.1和GLM-5.3模型，单账号默认每分钟50次请求，登录后即可使用，无需额外配置。如需使用第三方模型，可以通过如下方式配置。
+DevEco Code登录后可使用内置模型，无需额外配置。如需使用第三方模型，可以通过如下方式配置。
  
 在DevEco Code对话框输入/models进入模型切换界面。
  
@@ -13,7 +13,7 @@ DevEco Code当前内置GLM-5.1和GLM-5.3模型，单账号默认每分钟50次�
 
 在DevEco Code对话框输入/connect进入，选择提供商（如ZhipuAI、Alibaba）、输入API Key、选择模型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/2yNl4DcYRFeZO_S85Qz6gQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/qXA9y25JQ8CAJz22Bsl6PA/note_3.0-zh-cn.png) 
 
 多模态模型（仅支持Qwen系列）支持图片输入。
  

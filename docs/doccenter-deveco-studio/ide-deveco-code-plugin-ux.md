@@ -56,9 +56,9 @@ Pixso MCP支持多种配置方式，具体可参考[Pixso MCP开发者文档](ht
  
 
 - 
-在对话框中输入Pixso设计稿链接和生成代码需求描述后，按Enter键或者点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/QA1eaZgHTkCJa0AJVQZ69g/zh-cn_image_0000002793022654.png)发送。例如：
+在对话框中输入Pixso设计稿链接和生成代码需求描述后，按Enter键或者点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ae-79VyCREq1HiKAsni1QA/zh-cn_image_0000002810591398.png)发送。例如：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/W9mYRL-MTYSeS2rr3vLKZQ/zh-cn_image_0000002821742597.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Th6UZgoMQhu-6UPSCoLJow/zh-cn_image_0000002838591317.png)
  
 
 - 等待Agent自动完成设计稿解析、工程理解、方案设计、页面实现等流程。

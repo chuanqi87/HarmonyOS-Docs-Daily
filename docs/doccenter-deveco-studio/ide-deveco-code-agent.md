@@ -31,7 +31,7 @@ DevEco Code支持四种Agent模式，分别为Build模式、Plan模式、Goal模
      []()[]()     
 #### [h2]实现流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/SlMJxu9eRYmn_sjhCRR1Tw/zh-cn_image_0000002821823921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/YGHVmKwpQkOKDsvmro1zXQ/zh-cn_image_0000002838592219.png)
     
     
      []()[]()     
@@ -61,7 +61,7 @@ DevEco Code支持四种Agent模式，分别为Build模式、Plan模式、Goal模
      []()[]()     
 #### [h2]实现流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/1fgWSIe4RaSX9Fk4kEyzQQ/zh-cn_image_0000002793023976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/hf9aSIAXQqi_Vi5fUQWsIQ/zh-cn_image_0000002810432306.png)
      
 Plan + Build模式实现流程分为三大阶段：
      
@@ -103,7 +103,7 @@ Plan + Build模式实现流程分为三大阶段：
      []()[]()     
 #### [h2]实现流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/_nMt_67cQYO2xWzqMzxQUA/zh-cn_image_0000002792864016.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/W_feCqYOSw-7Z_udHfKJHg/zh-cn_image_0000002838712235.png)
      
 Goal模式实现流程分为两大阶段：
      
@@ -135,7 +135,7 @@ Goal模式实现流程分为两大阶段：
      []()[]()     
 #### [h2]实现流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/E5Uv3NRFQ3SsA8UIAGHyFw/zh-cn_image_0000002821743919.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Te0FN-icRtaI1daLmkKq3g/zh-cn_image_0000002810592302.png)
      
 Ask模式实现流程分为两大阶段：
      

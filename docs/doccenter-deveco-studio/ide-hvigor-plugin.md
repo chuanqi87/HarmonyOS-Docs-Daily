@@ -28,7 +28,7 @@
 具体到应用场景上，开发插件可以根据不同的构建需求调整编译产物属性，从而实现灵活的构建管理。
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/PqFC8d7sTNGbS7Mm-vaKug/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/n1sY0MRvTdq8AgRmpdsUpw/note_3.0-zh-cn.png) 
 
 建议使用DevEco Studio内置的Node.js，如需另行安装，推荐使用DevEco Studio配套的Node.js版本，具体配套关系请参考[DevEco Studio兼容性配套关系](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/ide-overview-releasenote)。
  
@@ -39,7 +39,7 @@
 
 开发Hvigor插件，就是在编译构建的过程中插入开发者需要的自定义任务，将这些自定义任务抽象后封装成可复用的部分，通过输出插件的形式，实现编译构建个性化逻辑的复用和共享分发。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Hn7CWrm_Ts-GaI9tTqHbiA/zh-cn_image_0000002808269308.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/EYsVgHS6R7qg3bUrYbq-LA/zh-cn_image_0000002838710933.png)
  
 如上图所示，Hvigor插件的工作原理：
  
@@ -121,7 +121,7 @@ hvigor-config.json5中配置插件依赖，或安装离线包
  
 若开发者需要创建新的构建脚本，推荐将这些脚本统一放在工程或模块的scripts目录下，以便与应用代码进行隔离，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/HpOrZa-HRBC7WNobONw8eA/zh-cn_image_0000002821822881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/F2CP9kUXQkmwmJC0rCtwpg/zh-cn_image_0000002810591002.png)
  
 以工程级hvigorfile.ts脚本为例，开发步骤如下。
  
@@ -178,7 +178,7 @@ export default {
 
 执行Hvigor命令时，在Hvigor生命周期配置阶段执行插件中的apply方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/RqjEDYvWRGOM8_CJXFoAgA/zh-cn_image_0000002821742873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/o4ypyfKeSsqdgNEt7kfkNg/zh-cn_image_0000002810591006.png)
  
 
 
@@ -237,7 +237,7 @@ tsc --init
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/s8LI3P-KTMKACtVOs-yKGA/zh-cn_image_0000002792862968.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/H3JdKuZEQje90Pfy4rC3yw/zh-cn_image_0000002838710935.png)
  
 
 
@@ -280,7 +280,7 @@ registry=https://repo.huaweicloud.com/repository/npm/
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/NCij5VVaQJmPtipBEY-Fyg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/L_HaqH4-SkqcJMrlxlsJEg/note_3.0-zh-cn.png) 
 
 如果依赖配置在dependencies中，会导致使用插件时编译报错。
  
@@ -377,7 +377,7 @@ tsc
  
 如果编译时报以下错误，请检查初始化项目时是否[删除了verbatimModuleSyntax](#li88369101451)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/47LLJaZHTpiueGurQFBCLA/zh-cn_image_0000002821742869.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/fVsDFSfUQMW2cFnyPtT4qQ/zh-cn_image_0000002838590923.png)
  
 
 

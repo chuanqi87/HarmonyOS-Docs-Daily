@@ -8,7 +8,7 @@
  
 DevEco Studio提供了基础的工程模板资源，不同模板支持的设备类型、API Version可能不同，在创建新工程前，请提前了解各模板的相关信息，具体请参考[工程模板介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-template)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/iz9KxB6TTP-81B_qwIvckw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/5FIpVb_aRrmbm2WGQjzKGA/note_3.0-zh-cn.png) 
 
 在运行DevEco Studio工程时，建议每一个运行窗口有2GB以上的可用内存空间。
  
@@ -34,7 +34,7 @@ DevEco Studio提供了基础的工程模板资源，不同模板支持的设备�
 - 根据工程创建向导，选择创建Application或[Atomic Service](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-service-create-project)。再选择需要的Ability工程模板，然后单击Next。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/IUIS8DOjRLmkjEkUd4FKIA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/o9ScEhh_SiumOKQbURnDOw/note_3.0-zh-cn.png) 
 
 
 - 从API 11版本开始支持Atomic Service元服务工程开发。
@@ -46,7 +46,7 @@ DevEco Studio提供了基础的工程模板资源，不同模板支持的设备�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ekNgaccATm2SKEiDg17CeQ/zh-cn_image_0000002793023088.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/fjrTbXHeQZy0x3_iETW8QQ/zh-cn_image_0000002838712131.png)
  
 
 
@@ -70,7 +70,7 @@ DevEco Studio提供了基础的工程模板资源，不同模板支持的设备�
 - C++ Standard：C++标准库。从DevEco Studio 6.0.1 Beta1开始，支持选择不同版本，取值包括：Toolchain Default、C++11、C++14。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/OyaeL0PrSw2hNcyc9HVivw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/hbXXCxoXQEGTGZ4TkJrvUQ/note_3.0-zh-cn.png) 
 
 Bundle name（应用包名）要求：
  
@@ -94,7 +94,7 @@ Compatible SDK填写说明：
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Mf2fmmJjRsCHDC78sas70A/zh-cn_image_0000002821925209.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/7xI3qiR3TUyjzjxtJAb70w/zh-cn_image_0000002838592113.png)
  
 
 
@@ -178,12 +178,12 @@ API 26.0.0之前版本：
 - 单击Sync Now进行同步。在Sync Check弹窗中点击Yes，同意将module.json5/config.json文件中的phone切换为OpenHarmony支持的default类型，并删除在OpenHarmony不适用的其他设备类型，同步成功无其他报错则工程创建完成。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/eLhcE4Y0S3eZAOO-86ZVwA/zh-cn_image_0000002792863128.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/5tjJqo4GQFKqHwEZGDqeZQ/zh-cn_image_0000002810432202.png)
  
 
 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/P30x0yaaRPmYo6D7pG_2Mw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/LFgnPu09QuOn0K6EBdU-Ow/note_3.0-zh-cn.png) 
 
 若选择Native C++模板创建OpenHarmony应用，且应用需要在RK开发板上运行，则需在对应Native模块的build-profile.json5文件buildOption/externalNativeOptions字段下，新增abiFilters字段并赋值为"armeabi-v7a"。

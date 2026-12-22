@@ -133,7 +133,7 @@ consumerFiles
  
 从DevEco Studio NEXT Developer Beta3（5.0.3.600）版本开始，开启混淆后，混淆规则配置文件obfuscation-rules.txt中默认开启推荐的混淆规则，包含-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation、-enable-export-obfuscation四项混淆项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Edusd4vZTdWvtcWJGCt6Cw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/AlTMnSS5QauIQzAHMjzt8g/note_3.0-zh-cn.png) 
 
 使用[release模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-compilation-options-customizing-guide#section192461528194916)编译发布时，建议开启混淆，需要正确配置混淆规则，否则可能会有[运行时问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-questions)。
  
@@ -176,7 +176,7 @@ consumerFiles
 - 打开模块目录内的obfuscation-rules.txt文件配置混淆规则，具体请参考[混淆选项](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-rule-options)，对于不需要混淆的内容，请配置[保留选项](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options)。
 当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation#混淆规则合并策略)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/fqGSZmIKRkaKk__sYM9Ntw/zh-cn_image_0000002793023750.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/yOiTgCbESquiCcqJ8JvD6w/zh-cn_image_0000002810592176.png)
  
 
  
@@ -216,7 +216,7 @@ consumerFiles
 - 打开模块目录内的consumer-rules.txt文件配置保留选项。
 当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation#混淆规则合并策略)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/EwWmBKaKR6SrFbdf47STHw/zh-cn_image_0000002821743719.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/f4BZJzKoQk6TFnlUN5V2_A/zh-cn_image_0000002810592192.png)
  
 
  
@@ -238,7 +238,7 @@ consumerFiles
 - 点击菜单栏Tools > ObfuscationHelper。
 
 - 在模块目录上点击鼠标右键，在弹出的菜单中选择ObfuscationHelper。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/MM_ofBY1SJuTXx5xyXUIPQ/zh-cn_image_0000002792863796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/0-ft4FMqTYipnlR0vLEytg/zh-cn_image_0000002810432176.png)
  
 
  
@@ -248,19 +248,19 @@ consumerFiles
 - 如果模块之前被扫描过，并且生成了排查白名单，则会生成相应的历史记录。选择对应的历史记录，在本次扫描完成后，会自动关联历史的排查记录，历史已经排查过的白名单字段无需再重复排查。
 从DevEco Studio 6.0.0 Beta1开始支持关联历史记录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/CPxuefrxTYKNn37DM8g9jw/zh-cn_image_0000002792863812.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/8Uo60uEITFqJtKNos6Rp-Q/zh-cn_image_0000002838712119.png)
  
 
  
 
 - 根据涉及的混淆场景，选择一个或多个扫描任务，点击开始扫描。关于扫描任务的介绍请参考[扫描任务](#section18125192133818)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/nxOc8H68QRCAYP0bnYZPDQ/zh-cn_image_0000002793023744.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/_UATI8lDRPaZLr7DUoNMDw/zh-cn_image_0000002838592069.png)
  
 
  
 
 - 等待扫描成功后，进入[推荐白名单](#section3989185975217)和[待排查白名单](#section42331014105310)配置页面。在扫描的过程中，也可以点击停止扫描按钮，结束扫描。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/tACDlAj7QwmF0sA9QM4H9g/zh-cn_image_0000002821743699.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/clbucycwRsav6B5HtaPyOA/zh-cn_image_0000002810592154.png)
  
 
  
@@ -292,13 +292,13 @@ consumerFiles
  
 
 - 关键代码：点击关键代码，可以跳转到代码所在的文件和代码行。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/OjcjCu2ESTesj9L-hj0WSQ/zh-cn_image_0000002821743689.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/2GgcotPcQN6iD-N1RWzm4g/zh-cn_image_0000002838592093.png)
  
 
  
 
 - 白名单字段：点击白名单字段，可以跳转到字段所在的文件和代码行。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Hzk7QB2SSnCh22hdooOZNw/zh-cn_image_0000002793023764.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/hf7D4TpfQmWl7St6nrtn9g/zh-cn_image_0000002810592150.png)
  
 
  
@@ -306,7 +306,7 @@ consumerFiles
  
 
 - 如果需要将白名单文件生成到工程中，可以点击生成推荐白名单按钮，ObfuscationHelper会在对应模块下生成推荐白名单文件Hm-recommend-keep-list.txt/Hm-recommend-consumer-keep-list.txt，并提示对应的文件路径。同时在工程根目录下生成对应的白名单Excel表格obfuscation-helper-xxx.xlsx。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/IpzVTm7ATNC1TYgX1CrYXA/zh-cn_image_0000002821743713.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QWhehKBWTU-1glvE4PJl7w/zh-cn_image_0000002838712125.png)
  
 
 - 点击OK，会关闭提示框，停留在推荐白名单场景。
@@ -318,7 +318,7 @@ consumerFiles
  
 如以下模块下生成推荐白名单文件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/UG4iZtNcT02kfqSEwz2Arg/zh-cn_image_0000002793023762.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/BAN_Bm0CSW6NvssO1z6HEQ/zh-cn_image_0000002810432162.png)
  
 
  
@@ -330,7 +330,7 @@ consumerFiles
 - 将合并后的文件Hm-merge-recommend-keep-list.txt配置在entry模块build-profile.json5的files字段下。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UZapCe2mQL6ajd__ToR10Q/zh-cn_image_0000002821743691.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/eRrzJjnRSwal7tqDJtDmWw/zh-cn_image_0000002838712095.png)
  
 
  
@@ -354,17 +354,17 @@ consumerFiles
  
 
 - 关键代码：点击关键代码，可以跳转到代码所在的文件和代码行。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/b2zSDrcaR8ilgAvAxfpZvw/zh-cn_image_0000002793023738.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/5onsLKc7SDaRa5lq7r2PHA/zh-cn_image_0000002838592087.png)
  
 
 - 白名单字段：点击白名单字段，可以跳转到字段所在的文件和代码行。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/uPQYJV0TRT28nfRDpE8Eyg/zh-cn_image_0000002821743697.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/mNc4r4YTRJ2_rzntwYpm1Q/zh-cn_image_0000002838712093.png)
  
 
  
 
 - 如果需要将白名单文件生成到工程中，可以点击生成推荐白名单按钮，ObfuscationHelper会在对应模块下生成Hm-recommend-keep-list.txt文件，并提示对应的文件路径。同时在工程根目录下生成对应的白名单Excel表格obfuscation-helper-xxx.xlsx。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/WLMHQ_OCQvepOZABwlNDjA/zh-cn_image_0000002792863790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/shXSc47URLGm0JqdS1mOgQ/zh-cn_image_0000002838592097.png)
  
 
 - 点击OK，会关闭提示框，停留在推荐白名单场景。
@@ -374,11 +374,11 @@ consumerFiles
  
 如以下模块下生成推荐白名单文件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Nr9V5KN3TXu1PdF7osZDhA/zh-cn_image_0000002793023758.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/nwRO3RH3TUGVcEggAGnuMA/zh-cn_image_0000002810432174.png)
  
 
 - 在模块下的build-profile.json5中，将模块下生成的推荐白名单文件Hm-recommend-keep-list.txt加入到混淆配置files或consumerFiles字段下。关于字段的介绍请参考[字段说明](#section88021016154414)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/CWYLc8JDQGm9CcgNjk3GVQ/zh-cn_image_0000002792863810.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/5JUqa_vxR8WaCsDqlaY5gQ/zh-cn_image_0000002838712121.png)
  
 
  
@@ -402,7 +402,7 @@ consumerFiles
  
 选中一个扫描任务，在页面下方会显示待排查的代码。点击关键代码，可以跳转到代码所在的文件和代码行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Z20lMzOUS1OGcNt2EOMlYA/zh-cn_image_0000002793023774.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/8dfti4yYRAaS0vE75QX2Pw/zh-cn_image_0000002810432186.png)
  
 
  
@@ -416,19 +416,19 @@ consumerFiles
  
 被标记为已排查的排查项，后续再次扫描该模块和场景时，如果关联本次的排查记录，将不再需要重复排查。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/_tiYiT1cTh6xUBn-4GCxow/zh-cn_image_0000002821743715.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/oAERFxzjRDyn9PWHgcj6OA/zh-cn_image_0000002810592190.png)
  
 
  
 
 - 排查完成后，点击生成排查白名单按钮，ObfuscationHelper会在对应模块下生成排查白名单文件Hm-manual-keep-list.txt/Hm-manual-consumer-keep-list.txt，并提示对应的文件路径。同时在工程根目录下生成对应的白名单Excel表格obfuscation-helper-xxx.xlsx。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/h0l6tu-7QIWC9f91Xe-5Sw/zh-cn_image_0000002792863814.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/f5ioEFGzQPm9K9xjgToMLQ/zh-cn_image_0000002810432188.png)
  
 如果勾选合并白名单文件，点击OK，会在工程根目录下生成合并后的白名单文件Hm-merge-manual-keep-list.txt，该文件会合并entry模块的Hm-manual-keep-list.txt和所有模块的Hm-manual-consumer-keep-list.txt。
  
 如以下模块下生成排查白名单文件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/pBw3H34YQIKX_r7hd3WFOw/zh-cn_image_0000002821823691.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/0nDxtGbQRoCxcQlZcOk61g/zh-cn_image_0000002810592148.png)
  
 
  
@@ -440,7 +440,7 @@ consumerFiles
 - 将合并后的文件Hm-merge-manual-keep-list.txt配置在entry模块build-profile.json5的files字段下。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/OqZXdHQMQo25GliZNRW9kg/zh-cn_image_0000002821823725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/0t-T_vLBS9uVfidzhnC7Xg/zh-cn_image_0000002810592184.png)
  
 
  
@@ -456,23 +456,23 @@ consumerFiles
  
 选中一个扫描任务，在页面下方会按照“关键代码 --> 代码所在文件: 代码行”的结构，显示待排查的代码。点击关键代码，可以跳转到代码所在的文件和代码行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/NODdZGVTS2qr4VGhc1IGNw/zh-cn_image_0000002792863792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/DrjM6kXuTFCAVWbFiOTfWg/zh-cn_image_0000002810592178.png)
  
 
 - 跳转到关键代码后，根据具体场景识别是否需要配置白名单字段，排查方式请参考[扫描任务](#section18125192133818)。如果存在需要配置的字段，在上方的输入框中，输入保留选项和对应的白名单字段。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/5ILPNzihS3OU8-AHgXLD_Q/zh-cn_image_0000002821743709.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/SL5YX28OSdyG7nMyhpyw1g/zh-cn_image_0000002838712101.png)
  
 
 - 排查完成后，点击生成排查白名单按钮，ObfuscationHelper会在对应模块下生成Hm-manual-keep-list.txt文件，并提示对应的文件路径。同时在工程根目录下生成对应的白名单Excel表格obfuscation-helper-xxx.xlsx。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/j0GGXd06RYiTiwlIQpa9nA/zh-cn_image_0000002821823709.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/gRgE6DkiSZu_XZW66cDq2w/zh-cn_image_0000002838592085.png)
  
 如以下模块下生成排查白名单文件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/lXK28FxpR4GU5zYX18U6yA/zh-cn_image_0000002821743695.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0x6P7A9NRUurFvMYtshNog/zh-cn_image_0000002838712085.png)
  
 
 - 在模块下的build-profile.json5中，将模块下生成的排查白名单文件Hm-manual-keep-list.txt加入到混淆配置files或consumerFiles字段下。关于字段的介绍请参考[字段说明](#section88021016154414)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/qbOcbQbeROmklIjug8azXw/zh-cn_image_0000002793023776.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XEa2MlqkQUuNEJAYIybEAw/zh-cn_image_0000002838592089.png)
  
 
  
@@ -486,14 +486,14 @@ consumerFiles
  
 在ObfuscationHelper的首页，点击底部的历史记录按钮，可查看所有的历史记录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/pDfwHRsET3yVfg3jrYikpQ/zh-cn_image_0000002792863782.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/tWUFLSGoT2ace7ybdq_K6A/zh-cn_image_0000002838592073.png)
  
 
  
 
 - 保存路径是历史记录的缓存文件，鼠标悬停在保存路径上，可以查看白名单文件和Excel表格保存的路径。
 
-- 点击查看详情图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Ly7oeM8yQguziZewaHWZMQ/zh-cn_image_0000002821823705.png)，可以跳转到对应的白名单场景配置页面。
+- 点击查看详情图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Gcyl2GfjSkSEB4Cu4kRuYg/zh-cn_image_0000002810432170.png)，可以跳转到对应的白名单场景配置页面。
 
 - 点击删除图标，可以删除指定的历史记录，以及对应的缓存文件和Excel表格，但是不会删除白名单文件。
 
@@ -920,4 +920,4 @@ MyClass1.add()    // add加入keep-property-name
  
 仅当hap->hsp->har，同时hap->har时，该har会被扫描，其中->表示依赖关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/VpTozO_ARuOZESip3OCSCA/zh-cn_image_0000002821823687.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/FnnzN1IvTL2iKzdGtxvDFw/zh-cn_image_0000002838592099.png)

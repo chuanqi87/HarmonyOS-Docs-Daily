@@ -13,7 +13,7 @@
 ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/WGeC35ITQuiQVMElMRU1xQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/lYLBv41hSqeIQjGdbKJ2vA/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -157,4 +157,4 @@ ohpm unpublish demo@1.0.0 -f
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/BxJmm__yTNGIoR585OIqvA/zh-cn_image_0000002793023772.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/PYmPtT0qSVGAUR95spBpag/zh-cn_image_0000002838591821.png)

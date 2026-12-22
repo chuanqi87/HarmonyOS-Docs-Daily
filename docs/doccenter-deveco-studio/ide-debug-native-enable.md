@@ -8,7 +8,7 @@ Native代码调试依赖LLDB调试器，请参考[LLDB高性能调试器](https:
  
 在启动调试前，点击Run > Edit Configurations打开调试配置界面，在Debugger页签选择Debug type为Dual (ArkTS/JS + Native) 、Native 或Detect Automatically，设置调试代码类型为C/C++。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/hzAczcnXSwWRHkQKGrA9Cg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/mzXNZShmS7SvGNq2vjWjzw/note_3.0-zh-cn.png) 
 
 
 - Detect Automatically类型会根据当前工程是否为Native工程判断是否启动Native调试。
@@ -20,7 +20,7 @@ Native代码调试依赖LLDB调试器，请参考[LLDB高性能调试器](https:
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/kvUMJv_cRPuUBxwDO2b4Dw/zh-cn_image_0000002821823335.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/aZjZhBW5SFa8Vw6Oc0jvJA/zh-cn_image_0000002810592146.png)
  
 Debugger页签中还支持自定义以下配置：
  

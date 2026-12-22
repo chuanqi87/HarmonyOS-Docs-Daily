@@ -37,7 +37,7 @@ Integer
  
  说明： 
 
-state字段的取值请参考AppInfo中的[releaseState](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-data-appinfo-0000002236041454#ZH-CN_TOPIC_0000002748528523__zh-cn_topic_0000002093216050_zh-cn_topic_0000001057964443_p38168214)参数。
+state字段的取值请参考[AppInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-data-appinfo-0000002236041454)中的releaseState参数。
  
 
   

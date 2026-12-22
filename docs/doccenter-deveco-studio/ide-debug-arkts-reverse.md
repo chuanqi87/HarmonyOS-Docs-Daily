@@ -8,8 +8,8 @@
  
 程序中断时，在调用栈窗口右键单击，选择Restart Frame，可以回退到上一个调用栈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/U_M-vVmwQ0abbcgmYlimsg/zh-cn_image_0000002793023780.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/EgR5O-QtT7-nXpjvcmZUEw/zh-cn_image_0000002810432280.png)
  
 反向调试功能默认开启，从26.0.1版本开始，可在调试配置中选择关闭该功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/BlRMWM_IRb6UXrjdD9-NQw/zh-cn_image_0000002821743725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/___1sHOzSeGzZ-RW-1FpLw/zh-cn_image_0000002838712209.png)

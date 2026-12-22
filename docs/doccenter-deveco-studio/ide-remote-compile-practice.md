@@ -17,7 +17,7 @@
  
 整个过程中，实际编译工作由服务端承担，本地仅负责发起构建和接收结果，无需保留完整的编译中间产物，从而有效释放本地内存资源。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Vnc9vLRYT32jj-0jC2zcow/zh-cn_image_0000002821742799.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/TptwN5RERqK4-pZZg8Hh0Q/zh-cn_image_0000002838591511.png)
  
  
 []()[]()
@@ -89,7 +89,7 @@ read only = no
 
 - 下载[示例代码](#section12699149191818)中的remote-plugin.ts，并将代码中的configPath、filePath、oldFilePath替换为实际的路径。
 remote-plugin.ts负责创建、读写构建信息文件（即config.json文件的trigger_file参数对应的文件，本文是trigger.json）和轮询监控构建状态。构建信息文件中会记录构建命令、构建状态等信息，开发者也可以记录其他信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/wBGvLnyHTqqZKpBi72JVsA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/AZ1bV-mvT6SxdWzpGIqN9Q/note_3.0-zh-cn.png) 
 
 此示例使用process.argv解析构建参数生成构建命令，需要开发者[将本地守护进程关闭](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-daemon#section16318421606)，才能正确读取到参数；或可以直接将构建命令写在插件中调用即可，获取构建命令的方式不限，可根据实际情况处理。
  
@@ -240,7 +240,7 @@ main()                       # 程序入口，启动监控循环
 
 启动rsync服务和Python脚本后，在本地启动构建，即可自动转移到远端服务器进行构建。查看日志信息如下说明远程编译启动成功。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/wuOSFBwrQc6udpriwqEHiQ/zh-cn_image_0000002792862896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/K-o5E3w4STOBXxmhy5s9ZQ/zh-cn_image_0000002810431600.png)
  
  
 []()[]()

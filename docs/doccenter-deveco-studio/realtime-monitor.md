@@ -46,7 +46,7 @@
 - Other Processes：其他进程的内存占用。在5.1 Release版本之前，cached缓存空间（内存会被系统自动回收）占用的内存被计入Other Processes内存中。
 
 - Free：未使用的内存。在5.1 Release版本及以后，cached缓存空间占用的内存被计入Free内存中。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/azpDQk1JQia0NJolON3x6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/5fIRFfEiTCqmjfiB19qA9Q/note_3.0-zh-cn.png) 
 
 当前应用内存展示的是应用的PSS值，如需了解内存详细信息请参考[内存分析介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations-memory)。此处的PSS值比hidumper略大，原因是hidumper计算过程中会执行取整操作，计算值偏小。
  
@@ -76,7 +76,7 @@
 - Network Traffic泳道：左侧区域内仪表盘展示了当前设备网络上行瞬时速率和下行瞬时速率，仪表盘右边展示了时间窗内上行总流量和下行总流量。右侧泳道柱状图则展示了时间窗内网络流量消耗的实时情况。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Zh9BgEOIR76iik9n8Gr8VA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/0VcNiNXzSIWWuW_U4VYttw/note_3.0-zh-cn.png) 
 
 FPS、GPU、Temperature、*Device Current泳道显示的是所使用设备的实时信息，而非当前调优应用/元服务的信息。
  
@@ -89,17 +89,17 @@ FPS、GPU、Temperature、*Device Current泳道显示的是所使用设备的实
  
 
 - 启停控制
-点击会话区“Realtime Monitor”页签上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/J_UPWgGiTtOEvGOnPE0oJQ/zh-cn_image_0000002792863820.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/FJegw_VhQsCLGT-8M7kJiA/zh-cn_image_0000002792863818.png)按钮或工具控制栏上的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/VkhgBsi-SOmlRbNcauc2Kg/zh-cn_image_0000002821743723.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/9Yne2U8uSuCsxWOrjb0vCw/zh-cn_image_0000002793023778.png)来即时控制实时监控界面的录制状态。
+点击会话区“Realtime Monitor”页签上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Nr2Ra5BCT6amsEe-yrF98g/zh-cn_image_0000002838591943.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NOjs-jQlRa29jHJci-0KDw/zh-cn_image_0000002810432026.png)按钮或工具控制栏上的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/md0YnqkfSBm5Uq7gefLw9w/zh-cn_image_0000002810432028.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/n0U7-qrSRXejos8cSmxP9w/zh-cn_image_0000002838711953.png)来即时控制实时监控界面的录制状态。
  
 
 - 泳道筛选
-点击工具控制栏上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/0jHP1yLnRde9mQIqufiCYw/zh-cn_image_0000002792863816.png)按钮，可以选择泳道进行筛选。筛选无需录制的泳道，可以降低数据采集本身的开销，但同时会造成数据分析维度的减少。
+点击工具控制栏上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/gTa0LtSYSQ66_-RD9Q4i3g/zh-cn_image_0000002838591941.png)按钮，可以选择泳道进行筛选。筛选无需录制的泳道，可以降低数据采集本身的开销，但同时会造成数据分析维度的减少。
  
 
 - 详细数据展示
 将鼠标悬浮于所关心的泳道数据上时，界面上会出现当前时间点的时间标线以及含有当前时间点上泳道详细数据的Tooltips。更进一步，当您将鼠标悬浮于时间轴上时，实时监控页面内的所有泳道均会以Tooltips展示出该时刻的数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/82pr1sxgSyWbZS4t_GBBxg/zh-cn_image_0000002821823729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/K44uYuRKQDSzRX2uHAHyMw/zh-cn_image_0000002810432022.png)
  
 
  
@@ -125,4 +125,4 @@ FPS、GPU、Temperature、*Device Current泳道显示的是所使用设备的实
 - 在DevEco Profiler界面左上角选择调优设备、应用、进程。如果您的应用不止有一个主进程（还存在Extension或者Render进程），那么需要手动选择一个想要监控的进程。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/g3-F9RyTSh-zSqP5xe4__Q/zh-cn_image_0000002821743721.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/AB_kDP_RSxmiJ6IGHlWcHg/zh-cn_image_0000002838591939.png)
