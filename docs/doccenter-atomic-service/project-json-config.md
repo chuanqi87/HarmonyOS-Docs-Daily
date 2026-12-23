@@ -6,7 +6,7 @@
 
 通过项目配置文件可以配置编译行为，方便开发者使用编译工具。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/mE58229kQe-8bmFEUP-YTg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/L0p7_rCwR_y7e1B1nSF7yw/caution_3.0-zh-cn.png) 
  
 当开发者使用hvigor插件参数或者命令行参数控制编译行为与项目配置文件相冲突时，将会按照参数优先级覆写。
   
@@ -18,7 +18,7 @@
  
 
 - 
-[]()[]()可以在项目根目录下新建ascf.config.json和ascf.private.config.json文件对项目进行配置。
+[]()[]()可以在项目根目录ascf/ascf_src文件夹下新建ascf.config.json和ascf.private.config.json文件对项目进行配置。
   
 
 - 
@@ -122,6 +122,12 @@
 依赖关系：ASCF Toolkit版本≥1.0.17
   
  
+ | obfuscator  | boolean | Object  | 
+参考webpack-obfuscator混淆配置。selfDefending、debugProtection、disableConsoleOutput属性建议关闭，会造成代码无法运行。
+ 
+依赖关系：ASCF Toolkit版本≥1.0.19
+  
+ 
  | [experimental](#experimental)  | Object  | 
 实验性功能配置。
  
@@ -194,7 +200,7 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/cGHSeNioQGeyjJcbtvrLrA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/wy8DdhcdQbyfjnM7005Lbg/note_3.0-zh-cn.png) 
  
 为了确保运行正常，packOptions.ignore字段对app.json中配置的页面以及使用到的组件不生效。
   
@@ -222,7 +228,7 @@
 
 实验性特性。可以通过配置实验性特性，允许开发者开启和尝试实验性功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/j2ME2dvFREKB_i67VGoneg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/B1zyxDNqS5WGUiFastwXwA/caution_3.0-zh-cn.png) 
  
 ASCF Toolkit可能会对实验性功能做一些调整，并在更新日志中对这些变动进行详细的说明。因此，如果你使用了实验性特性，请留意 ASCF Toolkit 版本的更新日志。
   

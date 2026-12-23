@@ -10,10 +10,10 @@
 #### 面向公共开发者
 
  
-官方提供了智能客服、在线工单、论坛反馈等多种支持方式，开发者可根据实际场景获取帮助。
+官方提供了AI助手、在线工单、论坛反馈等多种支持方式，开发者可根据实际场景获取帮助。
  
 
-- [智能客服](https://developer.huawei.com/consumer/cn/customerService/#/bot-dev-top/faq-top/faq-talk-top)：24小时在线服务、自助式智慧应答，海量知识库，即问即答，更高效的解答开发者在注册认证、应用上下架、开放能力接入等工作过程中遇到的问题。
+- [AI助手](https://developer.huawei.com/consumer/cn/customerService/#/bot-dev-top/faq-top/faq-talk-top)：24小时在线服务、自助式智慧应答，海量知识库，即问即答，更高效的解答开发者在注册认证、应用上下架、开放能力接入等工作过程中遇到的问题。
 
 - [在线工单](https://developer.huawei.com/consumer/cn/support/feedback/#/)：通过联盟首页-“支持”-“技术支持”-“在线提单”进入工单系统，1-2个工作日内可获得客服回复。
 
@@ -27,7 +27,7 @@
 
 您可以登录华为[IssueReporter平台](https://issuereporter.developer.huawei.com/my-created)（华为面向HarmonyOS合作伙伴提供的统一问题跟踪处理平台）反馈Bug、建议和需求。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/a8xVJjlrSMGqeCTaTTt7sA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/8uSumjtlQx637sjZ2gKS0A/note_3.0-zh-cn.png) 
 
 在[IssueReporter平台](https://issuereporter.developer.huawei.com/my-created)反馈问题，需要申请相应的权限，详细操作方法请联系HarmonyOS开发者技术支持。
  
@@ -39,7 +39,7 @@
 
 阅读文档过程中，对于文档内容问题或者意见，可通过官网“意见反馈”按钮直接反馈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/b_GKLhfoTnqE4zZxfz79Ng/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/LD7MGna8TyaKVVZi6UGQxQ/notice_3.0-zh-cn.png) 
 
 官网“意见反馈”渠道为单向匿名反馈，官方文档团队定期处理开发者反馈的相关问题，针对有效问题闭环修复后更新官网。
  

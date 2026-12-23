@@ -321,7 +321,7 @@ Animation.matrix(number a, number b, number c, number d, number tx, number ty): 
  
 各参数在matrix3d的4×4变化矩阵中的位置如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/FK5uXX86T4yXRGEJYfCmzQ/zh-cn_image_0000002807143294.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/shWtGxrjQtyVoWl0AGYSeA/zh-cn_image_0000002811165694.png)
   
 
 
@@ -383,7 +383,7 @@ Animation.matrix3d(number a1, number b1, number c1, number d1, number a2, number
  
 各参数在matrix3d的4×4变化矩阵中的位置如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/AH9Nuk75QU6K28W5ccBROw/zh-cn_image_0000002807303228.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/PE8_DUewTQavY5xUZ0WwVg/zh-cn_image_0000002839125611.png)
   
 
 

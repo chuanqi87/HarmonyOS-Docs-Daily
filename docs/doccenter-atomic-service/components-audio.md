@@ -123,4 +123,4 @@ Page({
  
 效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/7aq-1G8KQcSDkvQMKnk1CQ/zh-cn_image_0000002835422955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/LOxzHJwPSwCeaJrwNWjfPA/zh-cn_image_0000002839205625.png)

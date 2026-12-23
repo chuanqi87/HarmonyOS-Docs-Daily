@@ -492,7 +492,7 @@ has.authorize(Object object)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/HiVZisiOQauBAZ728p791w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/nXc96Rj4Tnqt-P6CIwHpkA/caution_3.0-zh-cn.png) 
  
 在申请权限时，需要在项目的配置文件中，逐个声明需要的权限，否则将无法获取授权。配置方式请参见[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
   
@@ -2317,7 +2317,7 @@ has.getPhoneNumber({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/_fPruzhMRLunCYUjdYt5yw/zh-cn_image_0000002835582937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/1PJLk4MvSnaiiTCN1_N8iA/zh-cn_image_0000002811005722.png)
  
   
 []()[]()
@@ -2377,7 +2377,7 @@ has.getAvatarInfo({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/xYj6dKa6RJumNWcOzlyKMg/zh-cn_image_0000002807143292.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/B7THCVoVSrKyJ0JoWnBIEw/zh-cn_image_0000002811165692.png)
  
   
 []()[]()
@@ -2445,7 +2445,7 @@ has.getInvoiceTitle({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/oxM0FhQKTCWL_MUakzUvgw/zh-cn_image_0000002807303226.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/oaLU8wzFQwWY9WjB0lN8hQ/zh-cn_image_0000002839125609.png)
  
   
 []()[]()
@@ -2517,7 +2517,7 @@ has.getDeliveryAddress({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/VmgFpEjYTDKv1lfqqHgEfg/zh-cn_image_0000002835422957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/2SAcAux4TZWpa41Ffg2tUA/zh-cn_image_0000002839205627.png)
  
   
 []()[]()
@@ -2576,7 +2576,7 @@ has.getServiceSubscription({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/2675gA1dQ2yMeIWVc1uaqA/zh-cn_image_0000002835582939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/xhimBXcyTZi8D8UTx3nbzg/zh-cn_image_0000002811005724.png)
  
   
 []()[]()

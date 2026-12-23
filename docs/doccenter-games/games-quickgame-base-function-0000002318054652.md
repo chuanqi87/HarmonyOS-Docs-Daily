@@ -20,3 +20,6 @@
  
  
 - [独立分包](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-independent-subpackage-0000002351933645)
+ 
+ 
+- [启动优化](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-start-optimization-0000002791206156)

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "documents": {
     "24-hour-battery-usage-event": {
       "title": "24h功耗器件分解统计事件",
@@ -3919,7 +3919,7 @@
     "agc-help-clouddebug-appscenarios-0000002289629817": {
       "title": "典型应用场景",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-testing/agc-help-clouddebug-appscenarios-0000002289629817",
-      "hash": "0f20058c325d6434233dfc872725fd88b18544d824f531ef52cab9eaf5baee93"
+      "hash": "138a7e652ad2dc0ac71153deb260ddbce11c0a251d8b939392a1c93349050a88"
     },
     "agc-help-clouddebug-capturescreen-0000002254916522": {
       "title": "调试截屏",
@@ -8049,7 +8049,7 @@
     "apis-animation": {
       "title": "动画",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-animation",
-      "hash": "ccbcfc73fb5023c44b67e036dee70f0f65b6c7fcdb52dae83b1ae284cb176124"
+      "hash": "08e7ad54a2a074f4b9140de474e51014bf0cc2bedd7a76826c5af6a9fa193219"
     },
     "apis-app-event": {
       "title": "应用级事件",
@@ -8189,7 +8189,7 @@
     "apis-canvas-rendering-context-2d": {
       "title": "CanvasRenderingContext2D",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-canvas-rendering-context-2d",
-      "hash": "920f44bd57784e4591572a7c1faef0e36a943a72fafff84a757f06b294e8dc9f"
+      "hash": "55e3effb25166adbfd47522823cc81bef554423abb8b65913e9240731b41d36d"
     },
     "apis-clipboard": {
       "title": "剪贴板",
@@ -8389,7 +8389,7 @@
     "apis-offscreen-canvas-rendering-context-2d": {
       "title": "OffscreenCanvasRenderingContext2D",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-offscreen-canvas-rendering-context-2d",
-      "hash": "9189bd4ec98f5479ddbded321a9db96dc0e0ee8844d6c334192c77bf3ed33263"
+      "hash": "28ec8c5d0225784c386fe6ceb28758572cb100d6d3bd653d90adad8d34d20657"
     },
     "apis-open-apis": {
       "title": "开放接口",
@@ -15289,7 +15289,7 @@
     "ascf-nativebridge": {
       "title": "框架间通信",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-nativebridge",
-      "hash": "94128029380290e6e2c45b3cc81e379565bf2ee4b0cac6df49a0058a393b834f"
+      "hash": "fa919cd38d43b32b512caa92373ffca98f14ae45543f06f52e168abfb42eac9f"
     },
     "ascf-overview": {
       "title": "ASCF框架概述",
@@ -15314,7 +15314,7 @@
     "ascf-referer": {
       "title": "防盗链能力",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-referer",
-      "hash": "74b05953a660dc59fad27bb6be7e2dbedbecd13e35e74196683c43dfaa14dd07"
+      "hash": "15c51cd479fe2f7606b2482aadc0eab05822eb61c9c50b4337c892645606ed87"
     },
     "ason-parsing-generation": {
       "title": "ASON解析与生成",
@@ -16309,7 +16309,7 @@
     "atomic-service-support": {
       "title": "获取支持与帮助",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-service-support",
-      "hash": "4a562cfa5d8ebb8c66a585f1bcfaa2e5bafb5369743ce1dbc789a2f8563547b1"
+      "hash": "80b57b29b9a84c3677713a0036d52d2f6981669a8b58cf68f90e6c4e56cd9436"
     },
     "atomic-service-update": {
       "title": "元服务更新",
@@ -18814,7 +18814,7 @@
     "bpta-pc-guide": {
       "title": "电脑应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-pc-guide",
-      "hash": "8bcdc1ffbd58e074752c4b6d1abe952aef99437f88ac1421b0e5c578527821e0"
+      "hash": "367dd235df1a4d09cfd538ef890100d7e38207dc146167bf0670db06a50d9c59"
     },
     "bpta-perceived-smoothness": {
       "title": "感知流畅优化",
@@ -31864,7 +31864,7 @@
     "components-audio": {
       "title": "audio",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-audio",
-      "hash": "e27bb394a395223f9db71a43fb899f569d653c80b37456044a8fa45621b6516e"
+      "hash": "76f98ce37afd27dd4774a42f20fd817288dd9f0142751bebf4bd38b902e52f6f"
     },
     "components-based-on-uniform-data-structure": {
       "title": "基于标准化数据结构的控件 (ArkTS)",
@@ -32089,7 +32089,7 @@
     "components-web-view": {
       "title": "web-view",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-web-view",
-      "hash": "6a1e58645e45fe8e4916b288a4ea4e70b35f10834acce2b515e6e501c4b4ce75"
+      "hash": "5b02e6eb0abbfb091d46932073d44b3edd21602adca7dab87a8af51c23a35c0f"
     },
     "compress": {
       "title": "压缩与解压",
@@ -63449,7 +63449,7 @@
     "games-quickgame-base-function-0000002318054652": {
       "title": "基础能力",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-base-function-0000002318054652",
-      "hash": "324556cafdca4fd39d1711f24d201844fa7af59542508c91de28810e11b8441b"
+      "hash": "431ee8d1582b6696608db8fcca429b2eb28ee2564d88e1bc8a116deffa8918f6"
     },
     "games-quickgame-certificate-fingerprint-0000002541510397": {
       "title": "生成并配置证书指纹",
@@ -63891,6 +63891,11 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-social-interaction-0000002784987083",
       "hash": "dbdd9b3cb9cc57486bc7bff25401cb1e491afa8e945b5d8bc58190d07858fe44"
     },
+    "games-quickgame-start-optimization-0000002791206156": {
+      "title": "启动优化",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-start-optimization-0000002791206156",
+      "hash": "2294a89ff029eb6ae686dc1e9c01c2c0f138cd3b3f4f0e849558b9c814f1a3b6"
+    },
     "games-quickgame-subpackage-0000002317894828": {
       "title": "分包加载",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-subpackage-0000002317894828",
@@ -63909,7 +63914,7 @@
     "games-quickgame-tool-debug-0000002351933789": {
       "title": "调试与分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-debug-0000002351933789",
-      "hash": "39f60b0ae51d5f9e770a2f5c051db00db65a2db993a63d292ffea8edee645006"
+      "hash": "003dc6a3f1ced04d38b980548960f9ee6bffb7212f4f90471f44a8206d1d5459"
     },
     "games-quickgame-tool-debug-quickgame-0000002544859545": {
       "title": "快游戏调试",
@@ -63930,6 +63935,11 @@
       "title": "生成睫毛图",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-icon-generation-0000002624643579",
       "hash": "39e82b4d7048d25dbc0ec052132337d31110fc0bf6e3f630084ca5fb776c4a6f"
+    },
+    "games-quickgame-tool-image-adjustment-0000002798589416": {
+      "title": "画面调试",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-image-adjustment-0000002798589416",
+      "hash": "1af75eda2388f9e18936991fee5371dc11e5d0282d45df61bec9611c6a419de9"
     },
     "games-quickgame-tool-introduction-0000002317894812": {
       "title": "简介",
@@ -65854,7 +65864,7 @@
     "hdc-standard-and-custom-app-0000002795470487": {
       "title": "管理标准版应用和定制版应用",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-standard-and-custom-app-0000002795470487",
-      "hash": "247789e446772103f23815f24c89d0389e62dd0107688c6dc288dc51417c762d"
+      "hash": "63a56a68b9dd6d55271273cb50958081cf8da2dc811f149e2b9b60714e21bf52"
     },
     "hdc-task-budget-0000002727595514": {
       "title": "管理任务预算",
@@ -90699,7 +90709,7 @@
     "os-new-feature-611": {
       "title": "OS新增和增强特性",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/os-new-feature-611",
-      "hash": "3af3e68964af81f1fe9346a616eb714ad3dd2debe24ec4a984ef7cd4e52e1ccf"
+      "hash": "272d059598ce7b43589b212fa60d3b05ec3f4eff632cd72de0a65138a2325cef"
     },
     "os-platform": {
       "title": "OS平台能力",
@@ -94159,7 +94169,7 @@
     "project-json-config": {
       "title": "项目json配置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/project-json-config",
-      "hash": "1496e7197b20106ab4134146ae202f559b271aa90f6b5438e7efc1f621457fdc"
+      "hash": "bf7cb7744ec21255a070a496c5e6306ba2aaab05a9f34cba81ee2627088bbaa5"
     },
     "project-management-faq": {
       "title": "常见问题",
@@ -95404,17 +95414,17 @@
     "release-note-ascf-runtime": {
       "title": "ASCF运行时",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/release-note-ascf-runtime",
-      "hash": "798271d83065e685ff26d0c49478362b0eb1dbe4b14b2bd089e8b7a208e58be3"
+      "hash": "3927f7c61b239214de307b755593581b5df51f4e31d4077a5c55462a0c0b71ed"
     },
     "release-note-ascf-toolkit": {
       "title": "ASCF Toolkit（CLI工具）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/release-note-ascf-toolkit",
-      "hash": "3c32b3c7ce63ea55d53527689c46cd219dc90a09643d5a68d8338ebc81bbfdc3"
+      "hash": "345ad1468f74006131b30f27326f478942c2b53c69e2c5456a06bded27105c68"
     },
     "release-note-ascf-vscode": {
       "title": "ASCF 开发助手（VSCode）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/release-note-ascf-vscode",
-      "hash": "9317ab66e1201214d329c10a750579e1224efcea8485294710e40485ff979ef2"
+      "hash": "60645ad86c8bf182b0a586d70ad1e10b7c7e439cad253c353a6ea0259ec28e69"
     },
     "remote-communication-api": {
       "title": "Remote Communication Kit（远场通信服务）",
@@ -99024,7 +99034,7 @@
     "storage-usage-file-lifecycle": {
       "title": "存储空间使用与文件生命周期管理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/storage-usage-file-lifecycle",
-      "hash": "6675de622bab1c404e152764edef9a5de9f9d69f3208750655df6f112141061f"
+      "hash": "6969c0751cda5223be83256646a992ad4ad53efba5b30530f4bfdfe0445885ff"
     },
     "store-api": {
       "title": "AppGallery Kit（应用市场服务）",
