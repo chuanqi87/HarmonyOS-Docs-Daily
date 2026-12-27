@@ -26,7 +26,7 @@
   
  格式示例：[clouddevelopproxy.debugToken=xxx]，其中“xxx”为调试凭据。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/P5JmsTiHThu_RNO1TqV5zQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/yXzFPuuFSEaVBJHfJAo1_g/note_3.0-zh-cn.png) 
  
 如日志中查找不到调试凭据，请排查：
   
@@ -42,7 +42,7 @@
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8iodqsQPTBifoPLwlWQMDg/zh-cn_image_0000002838484779.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/5C98DIRMRX-uCmrHlX0A7g/zh-cn_image_0000002815578978.png)
   
 
   

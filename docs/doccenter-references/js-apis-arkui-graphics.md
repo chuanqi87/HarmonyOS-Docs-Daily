@@ -6,7 +6,7 @@
     
 自定义节点（RenderNode）相关的图形属性定义，提供几何变换（缩放、旋转、平移）、颜色与长度的统一表示、形状定义、图形遮罩与裁剪、模糊效果等能力，适用于需要在自定义节点上进行精细化图形绘制与视觉效果处理的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/rFANllKGQh2cclgNewOYRA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/bK_Vc0UaQPyoA6YEr8nC3w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -562,7 +562,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/AkKFSAA_SkKSvOBrWxfNNA/zh-cn_image_0000002838485445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Bo7Lf5ADSziuNY6ty7ioyA/zh-cn_image_0000002843779407.png)
     
     
      []()[]()     
@@ -972,7 +972,7 @@ struct SizeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/_7IA65sfSDKRy6GcmnnIEw/zh-cn_image_0000002810365518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/fz_Tfd-4T2Gd3-Fg55Gu1g/zh-cn_image_0000002815739616.png)
     
     
      []()[]()     
@@ -1430,7 +1430,7 @@ struct ColorMetricsSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/GmfLUmJDRrqt3KK_vsdftQ/zh-cn_image_0000002838525417.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/fMQCxuEqRle-BAqaarVv3Q/zh-cn_image_0000002815579646.png)
     
     
      []()[]()     
@@ -1799,7 +1799,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/0YOgCuU3Tr6cOnqUdxMQTw/zh-cn_image_0000002810525514.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XT17rWuNRC2G7ynr8ABRcQ/zh-cn_image_0000002843859389.png)
     
     
      []()[]()     
@@ -1874,7 +1874,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/dkdEflx4T8uPx71nL7o7Pw/zh-cn_image_0000002838485447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/4BfOg26JSpOv1n1qCcGYOw/zh-cn_image_0000002843779409.png)
     
     
      []()[]()     
@@ -1945,7 +1945,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/JVmAmSuVQTuoRYb9xWYtkg/zh-cn_image_0000002810365520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/cgfZpLtKQq-bxhcrsJt1Bw/zh-cn_image_0000002815739618.png)
     
     
      []()[]()     
@@ -2011,7 +2011,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/19y3rHtTRy2IZ4G_br649A/zh-cn_image_0000002838525419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/zVWzdQPoTgGQoDblmvsK7w/zh-cn_image_0000002815579648.png)
     
     
      []()[]()     
@@ -2083,7 +2083,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/66BsjpeATyKa9xofMApiYQ/zh-cn_image_0000002810525516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ZA8UJ72ASp2oRKOh1xRwOA/zh-cn_image_0000002843859391.png)
     
     
      []()[]()     
@@ -2184,7 +2184,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Q9jjPMbJTFquve_Pl6IhHQ/zh-cn_image_0000002838485449.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/zSFfhconTIyxKiOlSaMNYQ/zh-cn_image_0000002843779411.gif)
     
     
      []()[]()     
@@ -2575,7 +2575,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/P4B1FrkYRYOtFDy2siBXDQ/zh-cn_image_0000002810365522.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/idL1YDymSAq_r--FaaxdUg/zh-cn_image_0000002815739620.png)
     
     
      []()[]()     
@@ -2665,7 +2665,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/8K-8SGJ9Th6aeRXo5KhBow/zh-cn_image_0000002838525421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/vPiobh9rTDeiTLL1juoxVw/zh-cn_image_0000002815579650.png)
     
     
      []()[]()     
@@ -2755,7 +2755,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/bs8Nma62TCq-zdudsI7LFg/zh-cn_image_0000002810525518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/X1ECSzoHS8mjV5WP_IIx5g/zh-cn_image_0000002843859393.png)
     
     
      []()[]()     
@@ -2841,7 +2841,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ItVIoeFdSRehPgz_DkSUnw/zh-cn_image_0000002838485451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/e908fjlhSnSYzWZsAQhreQ/zh-cn_image_0000002843779413.png)
     
     
      []()[]()     

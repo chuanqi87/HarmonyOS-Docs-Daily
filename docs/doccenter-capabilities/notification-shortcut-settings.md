@@ -13,11 +13,11 @@
      
 “设置 > 通知和状态栏 > XX应用”页面
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/PFkAuSpiTUC-ynowRy768g/zh-cn_image_0000002838524955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Fr1paeSVQdGmk0PhAFLRzA/zh-cn_image_0000002815579184.png)
      
 通知中心页面
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Br2e_knARmS21NuBr4Bvbg/zh-cn_image_0000002810525052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/iXITTbdUT1abUVGNWfRHAg/zh-cn_image_0000002843858927.png)
     
     
      []()[]()     

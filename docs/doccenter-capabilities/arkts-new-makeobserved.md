@@ -8,7 +8,7 @@
     
 makeObserved可以在@Trace无法标记的情况下使用。在阅读本文档前，建议提前阅读：[@Trace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/w_3n8SriTGSOsD7A9oaVRQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/wG4qsp2ASfKBDkzVx1QN4Q/note_3.0-zh-cn.png)      
       
 从API version 12开始，开发者可以使用UIUtils中的makeObserved接口将普通不可观察数据变为可观察数据。
      
@@ -142,7 +142,7 @@ struct Page1 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/WXCKZJYNTf2fOeene7_AFA/zh-cn_image_0000002810363230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/zMmGVOaPQVWpcl9TPZZcNA/zh-cn_image_0000002815737332.png)
       
      
     
@@ -199,7 +199,7 @@ struct Page2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/-tdIedHgRTKbFY9AefPYhQ/zh-cn_image_0000002838523129.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/1lmO7SbYSTa6An_c9pUtDw/zh-cn_image_0000002815577362.gif)
     
     
      []()[]()     
@@ -343,7 +343,7 @@ struct Page3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EVt1TLVmTcaWi_7PrklaZg/zh-cn_image_0000002810523224.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/6kWSON6yTM-zo_qhv0OAnw/zh-cn_image_0000002843857105.gif)
      
 需要注意：数据的构建和处理可以在子线程中完成，但有观察能力的数据不能传给子线程，只有在主线程里才可以操作可观察的数据。所以上述例子中只是将this.send的属性name传给子线程操作。
     
@@ -519,7 +519,7 @@ struct Page4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ghVGx9HiS7C_Is_lTmVPAw/zh-cn_image_0000002838483159.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/sytzjNGpTVC_IlbA4ESbCg/zh-cn_image_0000002843777123.gif)
      
 collections.Map
      
@@ -589,7 +589,7 @@ struct Page5 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/_HxCfbQNSeWCvF0gA0axQQ/zh-cn_image_0000002810363232.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/5QXAHEldTviPpoQADPtrXQ/zh-cn_image_0000002815737334.gif)
      
 collections.Set
      
@@ -657,7 +657,7 @@ struct Page6 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/N_fOrvbkQwigt-dn5QBWwQ/zh-cn_image_0000002838523131.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/3JrJDfYrQjyIxXRRxHI6tA/zh-cn_image_0000002815577364.gif)
     
     
      []()[]()     
@@ -712,7 +712,7 @@ struct Page7 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qsZGg3euS--PdJFaJM6M4g/zh-cn_image_0000002810523226.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/n7m3pLwjTLeBmeYZebF-oQ/zh-cn_image_0000002843857107.gif)
     
     
      []()[]()     
@@ -802,7 +802,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/QyVh9Bl4RT2qsvvAhvpJOg/zh-cn_image_0000002838483161.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aAux9S8oRHS5qUDtdTLHug/zh-cn_image_0000002843777125.gif)
     
     
      []()[]()     
@@ -843,7 +843,7 @@ struct Page9 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/BzfQXc3KQ6ipVDXsRIQTng/zh-cn_image_0000002810363234.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/VjuKuj_5T1OwuEZHJZWWHQ/zh-cn_image_0000002815737336.gif)
     
     
      []()[]()     
@@ -902,4 +902,4 @@ struct Page10 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/hdxz9XgwT3CI9G0EPuVl6w/zh-cn_image_0000002838523133.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/hw5mqXieS1iykLNnulf3rw/zh-cn_image_0000002815577366.gif)

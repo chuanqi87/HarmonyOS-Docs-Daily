@@ -37,13 +37,13 @@
 - 
 加载内存镜像
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/iYCoryZbR2-aCPUG4rUU1w/zh-cn_image_0000002838484621.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/GaB0XpMPSaC9RtZes79F_g/zh-cn_image_0000002815578820.gif)
   
 
 - 
 未加载内存镜像
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Z7JoVgkcTyS8NcarR9fX6g/zh-cn_image_0000002810364694.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ygkik6n0So6AYO03YPShbQ/zh-cn_image_0000002843858563.gif)
   
 
  

@@ -136,7 +136,7 @@ Q：在HAR包中是否可以创建AbilityStage，该AbilityStage的生命周期�
  
 A：不能。AbilityStage与HAP包一一对应。具体关系可见下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/oHkOL-APT_GNg8fQid1H3g/zh-cn_image_0000002803284281.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/mEIoWDfmT2iRts8vcteJNw/zh-cn_image_0000002803284281.png)
  
 Q：HAR转HSP后，编译报错，该怎么排查？
  
@@ -224,7 +224,7 @@ Q：调试报错“Error message:cannot find record '&XXX/src/main/ets/YYY&x.y.z
  
 A：在使用DevEco Studio推包到设备进行调试时，如果遇到jscrash报错，FaultLog中显示“Error message: cannot find record '&XXX/src/main/ets/YYY&x.y.z'，请检查请求路径 'ZZZ.abc'”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/OzTQZqfrTn6sk9o7D-cknQ/zh-cn_image_0000002773924892.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/kjmHt1wQSA-zbhKRArbU3w/zh-cn_image_0000002773924892.png)
  
 问题原因及解决措施如下：
  
@@ -258,7 +258,7 @@ A：在使用DevEco Studio推包到设备进行调试时，如果遇到jscrash�
  
 
 - 在工程根目录下新增plugin.ts文件。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/UUFhH0UKTJO2mHeG2XZJ6A/zh-cn_image_0000002803284691.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/caQFRGTLQlmUWO7gfJNgbA/zh-cn_image_0000002803284691.png)
  
 plugin.ts文件内容：
  
@@ -403,7 +403,7 @@ export function updateHarAbcVersionPlugin(): HvigorPlugin {
  
 
 - 在工程级hvigorfile.ts文件中增加两个插件，并执行Sync。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ZzgrR5VFRpecOI3GG-0Q8A/zh-cn_image_0000002773925252.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/w93h_XlqQrqswQrv_M6bfQ/zh-cn_image_0000002773925252.png)
  
 hvigorfile.ts文件内容：
  
@@ -423,5 +423,3 @@ export default {
 ```shell
 hvigorw --stop-daemon
 ```
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/i3Xui2T3SoaV_NY0nIPuUw/zh-cn_image_0000002803245341.png)

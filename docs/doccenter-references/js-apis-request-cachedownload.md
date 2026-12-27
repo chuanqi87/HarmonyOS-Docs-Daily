@@ -20,7 +20,7 @@ cacheDownload组件使用HTTP和HTTPS协议进行数据下载，并将数据资�
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/A_2R_CbQTZ6XwsB92IBgSQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/OUWvF6tQQuW_AmAa9jNeNw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 18开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -545,7 +545,7 @@ try {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/3-DjgJ3eRPG3AFd1jByNig/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/t-CsIpaPRViNSRFIAlylag/note_3.0-zh-cn.png)       
        
 ​>
        
@@ -613,7 +613,7 @@ try {
      
 getDownloadInfo(url: string): DownloadInfo | undefined
      
-基于url获取预下载的下载信息。信息存储在内存中的下载信息列表，当应用程序退出时清除。需先调用[setDownloadInfoListSize](#cachedownloadsetdownloadinfolistsize20)设置列表大小（大于0）后，预下载信息才会被存储到列表中，否则列表默认大小为0，不存储任何下载信息，getDownloadInfo将返回undefined。
+基于url获取预下载的下载信息。信息存储在内存中的下载信息列表，当应用程序退出时清除。需先调用[setDownloadInfoListSize()](#cachedownloadsetdownloadinfolistsize20)设置列表大小（大于0）后，预下载信息才会被存储到列表中，否则列表默认大小为0，不存储任何下载信息，getDownloadInfo将返回undefined。
      
       
 -        

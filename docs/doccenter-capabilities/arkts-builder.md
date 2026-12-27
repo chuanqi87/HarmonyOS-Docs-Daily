@@ -22,7 +22,7 @@ ArkUI提供轻量的UI元素复用机制[@Builder](https://developer.huawei.com/
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3BRTv-SVTy67d8NUNbLp5A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/JPucKiHXSMiYhAr7icr7AQ/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。
       
@@ -352,7 +352,7 @@ struct PrivateBuilder {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/RQnPScAxRxO__phXTV_9ww/zh-cn_image_0000002838522991.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/gCCIHuyKRT-dARlKw6Coww/zh-cn_image_0000002815577224.gif)
     
     
      []()[]()     
@@ -450,7 +450,7 @@ struct ParentDemo {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/YnM1gtVQRzy54wxpWef5AQ/zh-cn_image_0000002810523086.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/6j_rYQAFT1aCwlQtI9ahhg/zh-cn_image_0000002843856967.gif)
     
     
      []()[]()     
@@ -510,7 +510,7 @@ struct ParentSample {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/n3hSy5MKSC6Avo9cHZ3XOA/zh-cn_image_0000002838483021.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/rKxwTP5RS9yxZ5CsVHXcZQ/zh-cn_image_0000002843776985.gif)
     
     
      []()[]()     
@@ -577,7 +577,7 @@ struct customBuilderDemo {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/WCKakTOhSfqNsJEBbJg7GA/zh-cn_image_0000002810363094.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/HtoUSGSGQnOCFVmRPcJarQ/zh-cn_image_0000002815737196.gif)
     
     
      []()[]()     
@@ -723,7 +723,7 @@ struct ParentExample {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/WRY4WguPR8KV_UB5B_y6Rw/zh-cn_image_0000002838522993.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/zHTTU-ZVReSDTOwTv4ejCQ/zh-cn_image_0000002815577226.gif)
     
     
      []()[]()     
@@ -825,7 +825,7 @@ struct ParentPage {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/YkTIRUK3SUePPj4gbWqHYw/zh-cn_image_0000002810523088.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/52Cg4bANT6GywddD9wO6zQ/zh-cn_image_0000002843856969.gif)
      
 当通过引用传递方式向@Builder传递参数时，若参数为[@Local](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-local)装饰的对象，对该对象进行整体赋值会触发@Builder中UI刷新。
      
@@ -915,7 +915,7 @@ struct ParentLocalPage {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/weiZqDQYToKy5HkS_JgvZw/zh-cn_image_0000002838483023.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/j9CZ5pgTQ5aSHyxDb3QKFw/zh-cn_image_0000002843776987.gif)
     
     
      []()[]()     
@@ -1021,7 +1021,7 @@ struct ReusableChildTwoPage {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/aeMqrEkBSDGnL6zGB5uAzA/zh-cn_image_0000002810363096.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/nhWe8wJ-RVqwxGgzF91TqA/zh-cn_image_0000002815737198.gif)
     
     
      []()[]()     
@@ -1145,7 +1145,7 @@ struct Single {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/VEI95pEZQ-ySWe1ydg-lrQ/zh-cn_image_0000002838522995.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/YIDGuQ0WQUWg3rA9Xx0rQQ/zh-cn_image_0000002815577228.gif)
     
     
      []()[]()     
@@ -1677,7 +1677,7 @@ struct BackGround2 {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Ve2MaATgTWGlpp06YxROGg/zh-cn_image_0000002810523090.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Zz98e4ufQ16V07luAQ0WaA/zh-cn_image_0000002843856971.gif)
     
     
      []()[]()     
@@ -1785,7 +1785,7 @@ struct MakeBindingTest2 {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/4-XEq8ZdQk-V4LdCwbydUg/zh-cn_image_0000002838483025.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/LdhSdR7QRuym90UXhmYAYQ/zh-cn_image_0000002843776989.gif)
     
     
      []()[]()     
@@ -1952,7 +1952,7 @@ struct ParentMod2 {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/97pwVRB3ReCoh89k6-fQ4w/zh-cn_image_0000002810363098.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/9pxyeWFrSN-hUp9ePtrY3w/zh-cn_image_0000002815737200.gif)
     
     
      []()[]()     
@@ -2034,4 +2034,4 @@ struct Child2 {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CpwsSqdnQem4H53KSDVA9Q/zh-cn_image_0000002838522997.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/2a4UcpLdTxCNpGSTLVl58Q/zh-cn_image_0000002815577230.gif)

@@ -15,7 +15,7 @@
 
 卡片模板设计通过固定区、辅助区、扩展区的三分区布局，实现实时活动信息的高效展示和交互逻辑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/xuPXB06JQq67K87wxst8uA/zh-cn_image_0000002810524966.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/V9ROStlcSBS4At1yAYLQyg/zh-cn_image_0000002843858841.png)
  
   
 []()[]()

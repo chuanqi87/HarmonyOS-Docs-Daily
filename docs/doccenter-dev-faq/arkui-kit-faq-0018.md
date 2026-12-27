@@ -66,7 +66,3 @@ export struct ScrollPage {
   }
 }
 ```
- 
-效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/KKDvJnmFR5eIaSZlI34G4A/zh-cn_image_0000002797357197.png)

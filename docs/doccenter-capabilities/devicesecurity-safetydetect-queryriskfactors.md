@@ -37,7 +37,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/cSdxhFLCSVG4DIGl6Zwa8Q/zh-cn_image_0000002838484163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/95iSau4cT22XRmwEy9TF-Q/zh-cn_image_0000002815578362.png)
      
 流程说明：
      
@@ -47,7 +47,7 @@
        
 开发者应用在调用[queryRiskFactors](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-safetydetectenhanced-api#safetydetectqueryriskfactors)接口时，需传入随机生成的nonce值。返回的检测结果中将包含该nonce值，开发者可通过校验此值确认响应与请求的对应关系，并防范重放攻击。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/YVF1w2GLRNiUGS3O3fyoWA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/LmX4d6H_TE6h8VVrQn-5IQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -93,7 +93,7 @@ Device Security Kit在收到请求后，会触发风控因子数据的采集，�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/uiFDH8JNSoanoyKXzxPwPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/xKA3pCZzQo2h_PmE8OpvYw/note_3.0-zh-cn.png)       
        
 请确保已打开“[安全检测服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)”开关并[申请Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-profile-0000002270709473)。
       
@@ -113,7 +113,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 -        
 通过调用[queryRiskFactors](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-safetydetectenhanced-api#safetydetectqueryriskfactors)接口，获取风控因子检测结果。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/I4yJrPcHQ5KSb8k4S49s_g/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/SpWzWJT_RaCl7aw9e3gpVQ/caution_3.0-zh-cn.png)         
          
 由于queryRiskFactors接口涉及多项数据采集及网络请求等耗时操作，请勿在UI线程中调用，以免阻塞UI响应。
         
@@ -147,7 +147,7 @@ try {
 -        
 在开发者应用服务器中验证检测结果。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/z8lrYEtlQY6iQixw-3K_sw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/s_V4OaVLQfimJk2iGBU_Aw/caution_3.0-zh-cn.png)         
          
 为确保风控因子查询结果的完整性、防止因子数据被篡改，请严格执行下述步骤。
         

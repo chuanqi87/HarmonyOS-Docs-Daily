@@ -13,7 +13,7 @@ ArkUI的弹出框节点默认直接挂载在根节点上，会根据层级从小
      
 目前[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-uicontext-custom-dialog)、[CustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-custom-dialog)、[AlertDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-fixes-style-dialog#警告弹窗-alertdialog)、[ActionSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-fixes-style-dialog#列表选择弹出框-actionsheet)、[showDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-fixes-style-dialog#对话框-showdialog)支持通过levelOrder参数来管理弹出框的层级。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/NWp04suZT--UZ9IYOZ8Hng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/oKpIbDQ7Q8GrCUjcasZw8g/note_3.0-zh-cn.png)       
        
 弹出框层级管理不支持子窗场景，即当showInSubWindow设置为true时，levelOrder参数设置无效。不支持动态刷新弹出框的显示顺序。
       
@@ -23,7 +23,7 @@ ArkUI的弹出框节点默认直接挂载在根节点上，会根据层级从小
      []()[]()     
 #### 创建不同层级的弹出框
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/CWOyNGlJRT-M5iw6X9-stA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/tI6QWkqTS1WXIjc4v_vDaQ/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -167,4 +167,4 @@ export struct DialogBoxLayer {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Mv8f8tg2Sj2nQBEFePeBUQ/zh-cn_image_0000002838483553.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/aHrBLxRpQfm9FIYQmzHXiw/zh-cn_image_0000002815577756.gif)

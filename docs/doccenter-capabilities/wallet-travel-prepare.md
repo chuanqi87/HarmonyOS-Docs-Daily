@@ -13,33 +13,33 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，点击“开发与服务”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-HD97jOBSh-EOFfcWG6BSQ/zh-cn_image_0000002810525192.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/IfMMPx0NTX2tThJKpIRY3A/zh-cn_image_0000002843859067.png)
   
 
 - 
 选择对应项目。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/AbF3KvygTlSLzW3l3VYNeA/zh-cn_image_0000002838485125.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Qi64gw-FTvaoxwFWCIGO9g/zh-cn_image_0000002843779087.png)
   
 
 - 
 选择“钱包服务”，点击“申请服务”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/9XG4mQSLQcuyhc3zxgLirQ/zh-cn_image_0000002838485127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/0qYqqsH1TMya8sE16QY8RA/zh-cn_image_0000002843779089.png)
   
 
 - 
 点击“点击申请”，并选择新版本。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/TAISpt0hTYa4pzHltdX7Vg/zh-cn_image_0000002810365200.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/VxUgJi4iR2Ss5k7BwVALPA/zh-cn_image_0000002815739298.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/w6aCL5pNQFayx6QBp89MrQ/zh-cn_image_0000002838485137.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/TYbEGOkATcWZbzG-8cMdAQ/zh-cn_image_0000002843779099.png)
   
 
 - 
 配置Wallet Kit服务参数：服务类型选择票，服务子类型选择出行凭证，服务项目按需选择，并指定服务号、开发者服务公钥及开发者云侧服务地址前缀后，点击“下一步”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3yIyyIFRSqCIvwn-kGY1vQ/zh-cn_image_0000002810365210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/VgnOUa74SH6NeZ5vcBWTNQ/zh-cn_image_0000002815739308.png)
    
 
 
@@ -67,13 +67,13 @@
 - 
 配置NFC&二维码参数：可展码通行，但不涉及NFC，默认在用户华为账号登录的所有设备可见，不支持动态二维码，推荐配置如下。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/t_nK2lDOQ--70mkhywUtrg/zh-cn_image_0000002810365232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/paHBnEzQRTeLrrD1a2bNfA/zh-cn_image_0000002815739330.png)
   
 
 - 
 配置添加预览信息：按要求上传卡面底图。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/CafCgjTBS26KlCfm2dWCdQ/zh-cn_image_0000002838525131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/ea8dK4NuRPW9ysXqpejCZg/zh-cn_image_0000002815579360.png)
   
 
 - 
@@ -81,23 +81,23 @@
   
 基本信息配置：可指定背景色、字体颜色、LOGO等，并输入样例信息查看实际出行凭证的效果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/MnCAZpFIQPyj4SKXmKE-tQ/zh-cn_image_0000002810525228.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Ji-w81H0SaWEbvAc5ioSmA/zh-cn_image_0000002843859103.png)
   
 主要信息配置：支持自定义标签及内容，最多支持4个栏位。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/s_S5NSo0TJ61O1jVIuw32w/zh-cn_image_0000002838485161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/r4XG41hjQxyopNYzD4yY1Q/zh-cn_image_0000002843779123.png)
   
 次要信息配置：支持自定义标签及内容，最多支持4个栏位。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/PD5rRnI8TGGBeCjnIK_whQ/zh-cn_image_0000002810365234.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/7FadEnGcSbqTC1FNNGvbvw/zh-cn_image_0000002815739332.png)
   
 补充信息区配置：该区域不展示标签，仅展示内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/oVgnAMarTui89lIk1gFq1w/zh-cn_image_0000002838525133.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/M_KfvF8iQU2kEquQuEFwWg/zh-cn_image_0000002815579362.png)
   
 功能区配置：支持卡片信息和删除功能。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/8P7GTHNNRIuNMYtTo6kKmw/zh-cn_image_0000002810525230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/JTbe9n2yRFuNPFhzVzCZzg/zh-cn_image_0000002843859105.png)
    
 
 
@@ -111,7 +111,7 @@
   
 运营区配置：可以按需配置服务菜单（最多支持5个），按需配置是否提供使用记录查看链接以及华为服务号入口，右边可以查看配置的预览效果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/-9C2u6mxQqGwXgtl747dqw/zh-cn_image_0000002838485163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/X0aVn6wKT_yWx0N5Vtep8g/zh-cn_image_0000002843779125.png)
    
 
 
@@ -127,10 +127,10 @@
   
 官方App/元服务跳转配置：按需配置官方App/元服务跳转，如果选择是，需要按需配置跳转链接，右边可以查看配置的预览效果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/KqTnAfETSeaII95H4N__eA/zh-cn_image_0000002810365236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/-L2gzebbRp-CHRsj1weRdg/zh-cn_image_0000002815739334.png)
   
 
 - 
 提交前进行信息核对及预览，确认无误后，点击“提交”完成出行凭证Wallet Kit服务接入配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/N4FSG9bsQbuQvVn0TO1Euw/zh-cn_image_0000002838485141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Cr8k-VEQQ12kL493WIgBvA/zh-cn_image_0000002843779103.png)

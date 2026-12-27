@@ -6,7 +6,7 @@
     
 HSP（Harmony Shared Package）是动态共享包，包含代码、C++库、资源和配置文件，通过HSP可以实现代码和资源的共享。HSP不支持独立发布上架，而是跟随宿主应用的APP包一起发布，与宿主应用同进程，具有相同的包名和生命周期。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/IlQ4WhDDQ3uxnQNpUjhylg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/vg1mJ8xhRCay9GE5v4qMCg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -33,7 +33,7 @@ HSP（Harmony Shared Package）是动态共享包，包含代码、C++库、资�
       
       
 -        
-HSP在运行时[按需加载](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-modular-design#section28312051291)，有助于提升应用性能。
+HSP在运行时[按需加载](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-modular-design#按需加载模块)，有助于提升应用性能。
       
       
 -        
@@ -55,7 +55,7 @@ HSP在运行时[按需加载](https://developer.huawei.com/consumer/cn/doc/docce
 - HSP可以依赖其他HAR或HSP，也可以被HAP或者HSP依赖集成，但不支持循环依赖，也不支持依赖传递。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/aHeOqmwcQ5S-yOzm24vy3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/KgdvNYVHRu-Rl88UUIjGUQ/note_3.0-zh-cn.png)       
        
 循环依赖：例如有三个HSP，HSP-A、HSP-B和HSP-C，循环依赖指HSP-A依赖HSP-B，HSP-B依赖HSP-C，HSP-C又依赖HSP-A。
        

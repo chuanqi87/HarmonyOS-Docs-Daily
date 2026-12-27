@@ -13,7 +13,7 @@ ArkUI的弹出框控制器在绑定弹出框后，可提供对弹出框的操作
      
 目前[openCustomDialogWithController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialogwithcontroller18)和[presentCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#presentcustomdialog18)支持通过controller参数来绑定弹出框进行操作，[getDialogController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-api#getdialogcontroller18)支持获取自定义组件所在的弹出框的控制器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/aDca3sWvSf2S_NwyYhrbqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/kaboO123QXCwJut9I82oaQ/note_3.0-zh-cn.png)       
        
 一个弹出框控制器只能绑定一个弹出框，且操作只对该弹出框生效。
        
@@ -25,7 +25,7 @@ ArkUI的弹出框控制器在绑定弹出框后，可提供对弹出框的操作
      []()[]()     
 #### 创建自定义内容为ComponentContent的弹出框控制器
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/0fivCofXR0a1byiCB9a05A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/dFcGBaSKTe-FCUJ3ij99HA/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -114,7 +114,7 @@ this.getUIContext().getPromptAction().openCustomDialogWithController(
      []()[]()     
 #### 创建自定义内容为CustomBuilder的弹出框控制器
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/fL0HMQnDRliHqd0OWiE6ZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/eA2ZYCJHRziVqauX9GMMiQ/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -163,7 +163,7 @@ this.getUIContext().getPromptAction().presentCustomDialog(() => {
      []()[]()     
 #### 创建自定义内容为CustomBuilderWithId的弹出框控制器
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/mOasyTVURqm_LAis3UQFDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Y9EDDZPSSjOYDLE5FAsnvw/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -218,7 +218,7 @@ this.getUIContext().getPromptAction().presentCustomDialog((dialogId: number) => 
      []()[]()     
 #### 在CustomDialogController内容区直接获取弹出框控制器
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EU5AU_LkRfSA7B9maMT3ZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vtxEW7m7StKZNOnzgzS6zg/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -275,7 +275,7 @@ customDialogController.open();
      
 在自定义弹出框场景中，从API version 20 开始，可以通过控制器调用[getState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction#getstate20)接口获取弹出框状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/njaWRZ46S0axvuiH5Ka95A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Gd0CVovCT82ltpJNA3Q1dw/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -537,4 +537,4 @@ export struct DialogController {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/UlAcT93tSNiSsXe3eibIKw/zh-cn_image_0000002810363626.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/lyhgA8ZdRtyK6RQeKu6BNA/zh-cn_image_0000002843857499.gif)

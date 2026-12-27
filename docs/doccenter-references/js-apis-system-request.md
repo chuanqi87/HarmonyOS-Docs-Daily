@@ -6,7 +6,7 @@
 
 system.request部件主要给应用提供上传下载文件的基础能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/xQJMTlNuQNicjmOvO0ChvQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/UB2GVJz3QJ-Qxhnvdu-DPg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -37,9 +37,9 @@ upload(options: UploadRequestOptions): void
  
 系统能力：SystemCapability.MiscServices.Upload
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/P-iN6Nh4QAW67OGT1pxmJA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/uowyhUYbQTiJT_zTHaebZw/note_3.0-zh-cn.png) 
  
-从API version 3开始支持，从API version 9开始废弃。建议使用[request.uploadFile](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request#requestuploadfile9)替代。
+从API version 3开始支持，从API version 9开始废弃。建议使用[request.uploadFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request#requestuploadfile9)替代。
   
 
  
@@ -96,7 +96,7 @@ try {
 
 系统能力：SystemCapability.MiscServices.Upload
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/e-em8CCbRNmIGyr0WHrwTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/oFZc4nusQ-apP3GhxzQ8SQ/note_3.0-zh-cn.png) 
  
 从API version 3开始支持，从API version 9开始废弃。建议使用[UploadConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request#uploadconfig)替代。
   
@@ -233,7 +233,7 @@ try {
 
 系统能力：SystemCapability.MiscServices.Download
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4B9SurccR_W3fwOOy-wAtA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/-yW1ka5fTOCTAeTNjiKhHA/note_3.0-zh-cn.png) 
  
 从API version 3开始支持，从API version 9开始废弃。建议使用[UploadConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request#uploadconfig)替代。
   

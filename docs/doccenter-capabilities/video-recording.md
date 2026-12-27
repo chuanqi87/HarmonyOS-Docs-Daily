@@ -12,7 +12,7 @@
     
 图1 录制状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JcqDUdYfTtqiBIUEcFAYTA/zh-cn_image_0000002810524520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/QM_tLe0hSvqC1vnFEMyG5w/zh-cn_image_0000002815738622.png)
     
 状态的详细说明请参考[AVRecorderState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-t#avrecorderstate9)。
     
@@ -31,7 +31,7 @@
 - 当需要保存图片或视频文件至图库时，请优先使用[安全控件保存媒体资源](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-savebutton)。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/yBMnoFj6S9CQH1pJ1GEi8w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/SY_7xCfFQ9y2iXBmgmOT6A/note_3.0-zh-cn.png)       
        
 仅应用需要克隆、备份或同步用户公共目录的图片、视频类文件时，可申请ohos.permission.READ_IMAGEVIDEO、ohos.permission.WRITE_IMAGEVIDEO权限来读写图片、视频文件，申请方式请参考[申请受控权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)，通过AGC审核后才能使用。为避免应用的上架申请被驳回，开发者应优先使用Picker/控件等替代方案，仅少量符合[特殊场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionread_imagevideo)的应用被允许申请受限权限。
       
@@ -41,7 +41,7 @@
      []()[]()     
 #### 开发步骤及注意事项
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/n_z-EW5uQ6mszHhcsqbiJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/kg7VbQEeRKCWZAwqAoMAgA/note_3.0-zh-cn.png)       
        
 AVRecorder只负责视频数据的处理，需要与视频数据采集模块配合才能完成视频录制。视频数据采集模块需要通过Surface将视频数据传递给AVRecorder进行数据处理。当前主流的数据采集模块为相机模块，详细实现请参考[相机-录像](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-recording)。
        
@@ -88,7 +88,7 @@ this.avRecorder?.on('error', (error: BusinessError) => {
 -        
 配置视频录制参数，调用[prepare](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#prepare9-1)接口，此时进入prepared状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/wZ0xDgl-SkCWsNq6hpM8NA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/F9TWvh0sQL-h7X64h-m5vQ/note_3.0-zh-cn.png)         
          
 配置参数需要注意：
          

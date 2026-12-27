@@ -15,17 +15,17 @@ typedef struct OH_NN_QuantParam {...} OH_NN_QuantParam
  
 在量化的场景中，32位浮点型数据根据以下公式量化为定点数据：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/pE9SZmCWSuKwI90AzDeQpA/zh-cn_image_0000002838526967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/31HDr50eQRWQOZYVZ352Cg/zh-cn_image_0000002815581198.png)
  
 其中s和z是量化参数，在OH_NN_QuantParam中通过scale和zeroPoint保存，r是浮点数，q是量化后的结果，q_min是量化后下界，q_max是量化后的上界，计算方式如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/IBUsp_SVQ26LxYbKtzSx1w/zh-cn_image_0000002810527064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ErUrfK8STFO60-axweW_fg/zh-cn_image_0000002843860939.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Rh0EFlI8T-2BogDs1r6znQ/zh-cn_image_0000002838486997.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/usbPrXLTQWC9HKqdBSDqrw/zh-cn_image_0000002843780961.png)
  
 clamp函数定义如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/MZYmygIRQ8CNkUxFE8uidQ/zh-cn_image_0000002810367070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Nwx_-s9rRsC50MlT3STTNw/zh-cn_image_0000002815741170.png)
  
 起始版本： 9
  

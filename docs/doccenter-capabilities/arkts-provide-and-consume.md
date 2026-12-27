@@ -10,7 +10,7 @@
     
 @Provide/@Consume是跨组件层级的双向同步。在阅读@Provide和@Consume文档前，建议开发者对UI范式基本语法和自定义组件有基本的了解。建议提前阅读：[基本语法概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-basic-syntax-overview)，[声明式UI描述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-declarative-ui-description)，[创建自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components)。常见问题请参考[状态管理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/h35QhgnTSnquelmjfJWK1A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/4yNhQruoTW6fCZVtj8e8Mg/note_3.0-zh-cn.png)      
       
 从API version 9开始，这两个装饰器支持在ArkTS卡片中使用。
       
@@ -122,7 +122,7 @@ API version 11及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 图1 @Provide初始化规则图示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8NIr_eMWScCfl0KLiq2pkA/zh-cn_image_0000002810523128.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/lvlSjRPTTyG8Krt_GQnWWQ/zh-cn_image_0000002843857009.png)
      
       
                
@@ -170,7 +170,7 @@ API version 20之前，@Consume装饰的变量不支持本地设置默认值，�
      
 图2 @Consume初始化规则图示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/5uvortjESEOeLkUQTSetTg/zh-cn_image_0000002838483063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Peu6yfZZRbKRSTbmO4RfyA/zh-cn_image_0000002843777027.png)
     
     
      []()[]()     
@@ -242,7 +242,7 @@ API version 20之前，@Consume装饰的变量不支持本地设置默认值，�
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/W8gQwnsiT6u4LKwBAapEdA/zh-cn_image_0000002810363136.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ZXRFUkbZSzSh0D2d7AEF1A/zh-cn_image_0000002815737238.png)
     
     
      []()[]()     
@@ -323,7 +323,7 @@ struct Parent {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/WXuYPCHBSgCeqNKGkOMOqg/zh-cn_image_0000002838523035.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/0XE2U_bqSLSuVbahlUKZkg/zh-cn_image_0000002815577268.png)
       
       
 -        
@@ -404,7 +404,7 @@ struct Parent {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/R9wf6QnITXq1V1z4QIHvtQ/zh-cn_image_0000002810523130.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/rTYjtBn3Qyu4DIrvu6ts3g/zh-cn_image_0000002843857011.png)
       
       
 -        
@@ -490,7 +490,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/axa52fs6SHC-tTBb6HWglQ/zh-cn_image_0000002838483065.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/pm2mfH3tT6WNcmrJvFwgLw/zh-cn_image_0000002843777029.png)
       
       
 -        
@@ -527,7 +527,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/LlVVAr1dT7OC7Zj838PwKg/zh-cn_image_0000002810363138.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/bX0A4gEjSn6V03dme_Skcg/zh-cn_image_0000002815737240.png)
       
      
     
@@ -597,7 +597,7 @@ struct ToDo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/XrKKFDzGR3uH0csWGcUwYA/zh-cn_image_0000002838523037.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/7DXZ_MUhQVSRUsl-rqc2WA/zh-cn_image_0000002815577270.gif)
     
     
      []()[]()     
@@ -671,13 +671,13 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/BLarXL8KQSGxv8tOC61C0w/zh-cn_image_0000002810523132.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/CpmYzX0fRVeVnsyFgHNH2g/zh-cn_image_0000002843857013.gif)
     
     
      []()[]()     
 #### [h2]装饰Map类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/4aILvX56Qoy20nVB4ilm6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/WXRjhYdGRRWJo481FfF8cA/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Provide，@Consume支持Map类型。
       
@@ -761,13 +761,13 @@ struct MapSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/3Rs4puBtQw2enkOYT6KfHw/zh-cn_image_0000002838483067.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/bps7lLVgTgCP9eNE5HDIAw/zh-cn_image_0000002843777031.gif)
     
     
      []()[]()     
 #### [h2]装饰Set类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zxjx1VG6S4GiUi5rl5hrzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/LjMSMcf1QwyxIC1IIx8Raw/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Provide，@Consume支持Set类型。
       
@@ -842,7 +842,7 @@ struct SetSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/N7so667iRBCNIBtYpeizmg/zh-cn_image_0000002810363140.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/XQ0afoKtS_SDq6RLtyuHcw/zh-cn_image_0000002815737242.gif)
     
     
      []()[]()     
@@ -912,7 +912,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/eL8cNKmjQUGhPPN86-WQQw/zh-cn_image_0000002838523039.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/TZeSdmKwRvW5TfXkjEFPlA/zh-cn_image_0000002815577272.gif)
     
     
      []()[]()     
@@ -968,7 +968,7 @@ struct Ancestors {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/FcfkSshdR1C7_kNeqiMGFg/zh-cn_image_0000002810523134.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/tmFJMkb8Q7mjZ4PKpLfoLw/zh-cn_image_0000002843857015.gif)
     
     
      []()[]()     
@@ -976,7 +976,7 @@ struct Ancestors {
      
 allowOverride：@Provide重写选项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/TQsBhTAVQnS0CVQcxdg_hw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/OlOMZ1KFQjSaL9fey2cGdw/note_3.0-zh-cn.png)       
        
 从API version 11开始使用。
       
@@ -1062,7 +1062,7 @@ struct GrandParent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/8hl4rRVmQ_KNBWK-tKfk9Q/zh-cn_image_0000002838483069.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/9BeeJhW5R2O2jIv2DqxwpQ/zh-cn_image_0000002843777033.gif)
      
 在上面的示例中：
      
@@ -1082,7 +1082,7 @@ struct GrandParent {
      []()[]()     
 #### [h2]@Consume装饰的变量支持设置默认值
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/RNSdoCzoSdCP6rRHrt78Hg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Yluce1siTXyxLiF5yA17kw/note_3.0-zh-cn.png)       
        
 从API version 20开始，@Consume装饰的变量支持设置默认值。
       
@@ -1192,7 +1192,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/pe5rsGw1ThatUMdUbqwywA/zh-cn_image_0000002810363142.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/QGDRCfKmRWmQ5lCAFH247Q/zh-cn_image_0000002815737244.gif)
      
 在上面的示例中：
      
@@ -1210,7 +1210,7 @@ struct Child {
      []()[]()     
 #### [h2]@Consume在跨BuilderNode场景下和@Provide建立双向同步
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ZNukXqKQTJ6kuxhShOdsNA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/MRyHe15KSmmVHFkjTOAysA/note_3.0-zh-cn.png)       
        
 从API version 20开始，支持跨BuilderNode配对@Provide/@Consume。
       
@@ -1394,7 +1394,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/kM99idzsTHSBPe4qndZotg/zh-cn_image_0000002838523041.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Y89oUm0qQIWtOHj4yQi5cA/zh-cn_image_0000002815577274.gif)
     
     
      []()[]()     
@@ -1537,4 +1537,4 @@ struct CustomWidgetChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/2Pk2-6QyR-mOe8cP1tSiMQ/zh-cn_image_0000002810523136.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/G9Pu9R-2RuW_apjLOyTlOA/zh-cn_image_0000002843857017.gif)

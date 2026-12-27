@@ -311,14 +311,14 @@ HMS_FAST_ERR_SCHEDULING_OPTIMIZATION_NO_MEMORY = 1027700008
  
  | FAST_EXPORT void [HMS_FAST_RectPartition_DestroyConfig](#hms_fast_rectpartition_destroyconfig) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) *config)  | 销毁矩形划分求解器的不透明配置。 
  
- | FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_RectPartition_SetAlgo](#hms_fast_rectpartition_setalgo) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) *config, const char *name)  | 设置矩形划分求解器使用的算法。目前仅支持扫描线算法“SweepLineAlgo”，输出数量尽可能少（不保证最优性）的不相交矩形集合，复杂度为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zS0G5hEOQcm-oSY31Nl6rQ/zh-cn_image_0000002810366688.png)。 
+ | FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_RectPartition_SetAlgo](#hms_fast_rectpartition_setalgo) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) *config, const char *name)  | 设置矩形划分求解器使用的算法。目前仅支持扫描线算法“SweepLineAlgo”，输出数量尽可能少（不保证最优性）的不相交矩形集合，复杂度为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/P7hQHvYHQf-kt1OK1hqjTw/zh-cn_image_0000002815740788.png)。 
  
  | FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_RectPartition_Solve](#hms_fast_rectpartition_solve) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) *config, size_t size, const [FAST_Rect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit--fast-rect) *origin, [FAST_Rect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit--fast-rect) *result, size_t *resultSize)  | 
 在指定不透明配置下解决矩形划分问题。函数接收若干个彼此不相交的矩形作为输入，计算出覆盖相同区域的矩形划分方案，并使输出的矩形数量尽可能少。
  
 说明：
  
-1. 输入须保证矩形两两不相交（即任意两个矩形满足：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Yav66xbbTnaJh1kJ-2Ykdw/zh-cn_image_0000002838526587.png) 或 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/WQCYIuADQPu8jAoezP2USA/zh-cn_image_0000002810526684.png)或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/q-TqN2aNTKOrdPeqXqkZ8A/zh-cn_image_0000002838486617.png)或 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/mGeISAggSaKFZSZmhHTOYA/zh-cn_image_0000002810366690.png)），否则函数返回FAST_ERROR_CODE_ILLEGAL_INPUT。
+1. 输入须保证矩形两两不相交（即任意两个矩形满足：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/j5JIcVe8T_WPV_mlSQijuA/zh-cn_image_0000002815580818.png) 或 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/_M6uwuOlQOS_YeEn8Ae6lg/zh-cn_image_0000002843860559.png)或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/uMbT8AMBS3usfMIH6kHA7w/zh-cn_image_0000002843780579.png)或 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/EjffJhlGT2G2fR6iHcM6rw/zh-cn_image_0000002815740790.png)），否则函数返回FAST_ERROR_CODE_ILLEGAL_INPUT。
  
 2. 函数能保证输出矩形的数量小于等于输入矩形的数量。
   
@@ -631,7 +631,7 @@ typedef struct FAST_Poly FAST_Poly
  
 描述
  
-定义稀疏格式多项式的数据结构。多项式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/TRUiOyTcTbqsOECCLmKIMA/zh-cn_image_0000002838526589.png)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
+定义稀疏格式多项式的数据结构。多项式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/FfUbnG_cQpKCWwONHFf7Zg/zh-cn_image_0000002815580820.png)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
  
 起始版本： 26.0.0
  
@@ -1184,7 +1184,7 @@ const uint32_t FAST_MAX_FFT_LOG2N = 16;
  
 描述
  
-FFT支持的最大点数N对应的以2为底的对数值。即FAST_MAX_FFT_LOG2N=![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/7OOij4nxSe6o8bHjfOJ84w/zh-cn_image_0000002810526686.png)，其中N为FFT支持的最大点数，例如该值为16时，最大点数为65536。
+FFT支持的最大点数N对应的以2为底的对数值。即FAST_MAX_FFT_LOG2N=![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/r4layyvITsuUAwSTmvVKEQ/zh-cn_image_0000002843860561.png)，其中N为FFT支持的最大点数，例如该值为16时，最大点数为65536。
  
 起始版本：26.0.0
  
@@ -1526,7 +1526,7 @@ FAST_EXPORT FAST_ErrorCode HMS_FAST_RectPartition_SetAlgo (FAST_RectPartitionCon
   
  | config  | 待设置的矩形划分求解器的不透明配置[FAST_RectPartitionConfig](#fast_rectpartitionconfig)。 
  
- | name  | 矩形求解器使用的算法名称。目前仅支持扫描线算法“SweepLineAlgo”，输出数量尽可能少（不保证最优性）的不相交矩形集合，复杂度为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VXRsa4JHTXKtJH1falcBBA/zh-cn_image_0000002810366688.png)。 
+ | name  | 矩形求解器使用的算法名称。目前仅支持扫描线算法“SweepLineAlgo”，输出数量尽可能少（不保证最优性）的不相交矩形集合，复杂度为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/iyt2y6OwRLSvQcrBz04LUw/zh-cn_image_0000002815740788.png)。 
   
  
  

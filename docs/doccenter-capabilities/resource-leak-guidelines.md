@@ -37,7 +37,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/09KBb5NdQmmr-2i81-GYZw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/DxV8GQWiS5-TvKUqGNW-Ug/note_3.0-zh-cn.png) 
  
 
 - 
@@ -53,7 +53,7 @@ totalHeap：当前虚拟机的堆总大小，单位：KB。可通过[hidebug.get
   
 
 - 
-当应用上报JS_ERROR/CPP_CRASH故障，Error message包含“OutOfMemory”时，可参考[内存泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#section728319329442)辅助定位。
+当应用上报JS_ERROR/CPP_CRASH故障，Error message包含“OutOfMemory”时，可参考[ArkTS内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-fault-mode)辅助定位。
   
 
 - 
@@ -85,7 +85,7 @@ totalHeap：当前虚拟机的堆总大小，单位：KB。可通过[hidebug.get
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/X3SbUdrHQ1GiFtrn4W0IUQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/3MTxBeXwTxax9EATNKRgBg/note_3.0-zh-cn.png) 
  
 内存泄漏基线会随着应用和系统版本迭代变更，如果开发者希望主动构造内存泄漏场景以验证[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)订阅效果，推荐开发者注入对应内存至整机RAM的1/3。
   
@@ -95,7 +95,7 @@ totalHeap：当前虚拟机的堆总大小，单位：KB。可通过[hidebug.get
  
 从HarmonyOS 6.1.0开始，应用资源申请过快或前台泄漏导致整机资源不足，比如单应用快速申请（RSS、DMA（ION）、GPU内存）超过阈值，导致整机出现低内存，系统会对应用进行管控，同步通过[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)通知应用并提供部分基础的RESOURCE_OVERLIMIT维测信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/2HVf4uxtSWOpqmJQlUPUtw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/8uFejNPJTLe2nb-LfXHBMw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -161,7 +161,7 @@ memleak-kernel-[module]-0-[timestamp].txt
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/HSGLjoB3RhqdjOjakECS7w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/A0E9FS6nRH6ZilqJzSe1Mg/caution_3.0-zh-cn.png) 
  
 
 - 
@@ -181,7 +181,7 @@ js泄漏的维测日志 memleak-js-[process_name]-[pid]-[tid]-[timestamp].rawhea
   
 DevEco Studio的profiler模块提供[Allocation](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations-memory)（获取native调用栈profiler）和 [Snapshot](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arkts-memory-leak-analysis) （获取JS层heapdump）两种采集方式：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/k3Ta7sR8TWuHd57LfoLMsA/zh-cn_image_0000002838524281.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/su9fDoy_R2mt1mJwCYfU3A/zh-cn_image_0000002843778273.png)
   
 
 - 
@@ -261,7 +261,7 @@ Dir Type Top 10:
 1 /system/app/PhoneClone/PhoneClone.hap
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/j5-T7VqhRI2ytzLLDvnSuA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/QYOhiTdsQLyWkAISONFpmg/note_3.0-zh-cn.png) 
   
 若top句柄为unknown，说明维测没有权限获取泄漏进程的句柄。
   
@@ -299,7 +299,7 @@ ASHMEM（共享内存），当TOP 1的句柄类型为ASHMEM时，抓取整机ASH
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/w2UZVhdUSSaT848UHU1FgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5PB44DE0Qma78rUvMzeijw/note_3.0-zh-cn.png) 
   
 开发者可通过提供的API接口设置ASHMEM内存：
   
@@ -485,7 +485,7 @@ num 3968 bt [/system/lib64/libfdleak_tracker.so+0x1fb58] [/system/lib/ld-musl-aa
 num 3968 bt [/system/lib64/libfdleak_tracker.so+0x1fb58] [/system/lib/ld-musl-aarch64.so.1+0x1d3154] [/system/lib64/platformsdk/libipc_core.z.so+0x4ac64] [/system/lib64/platformsdk/libbackup_kit_inner.z.so+0x532b0] [/system/lib64/platformsdk/libbackup_kit_inner.z.so+0x4f8fc] [/system/lib64/platformsdk/libipc_core.z.so+0x38420] [/system/lib64/platformsdk/libipc_core.z.so+0x4e99c] [/system/lib64/platformsdk/libipc_core.z.so+0x4eb34] [/system/lib64/platformsdk/libipc_core.z.so+0x4edc8]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/jUGk2GbcR2qld2asOY-Wyw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/M4XVsLWzRE6Tx3VFwZJRBQ/caution_3.0-zh-cn.png) 
  
 
 - 
@@ -629,7 +629,7 @@ Tid:1527, Name:xxx
 - 
 分析[线程泄漏日志](#线程泄漏日志规格)中展示的top10线程，将占比最多的线程名作为本次故障的故障特征。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/_E511OsUQ9aHTuYsP_vRWA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/cHWcD6gHRM-YIKYhPEnWXg/caution_3.0-zh-cn.png) 
  
 系统已对同名线程进行了聚类，但是部分特殊场景下，线程名间可能会存在差异，如“IPC_11_13795”、“IPC_12_13796”，如果开发者希望进一步增强聚类效果，可以将全量线程中的相似进程名作为同一个故障特征，如“IPC_xx_xxx”，以提高聚类准确性。
   
@@ -674,7 +674,7 @@ API14后，需要将日志文件后缀名修改为.rawheap后，将其导入DevE
 ]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Lj3wrCPlR4-yUiII1xDlOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7HFL46GJQ_CJKiLufnVyEg/note_3.0-zh-cn.png) 
  
 此关闭方式仅影响系统侧的主动采集，不影响开发者通过hiappevent订阅JS内存泄漏日志，包括应用灰度等订阅方式。
   
@@ -788,7 +788,7 @@ API14后，需要将日志文件后缀名修改为.rawheap后，将其导入DevE
  
  | TotalPSS  | 进程PSS使用量的总和，单位：KB。 
  
- | AvcMem  | 进程通过Avcodec_service创建编解码实例创建的内存，由Avcodec_service上报给hiview进行统计，单位：KB。 
+ | AvcMem  | 进程通过Avcodec_service创建编解码实例申请的内存，由Avcodec_service上报给hiview进行统计，单位：KB。 
  
  | MediaMem  | 进程通过Media_service接口创建的内存，由Media_service上报给hiview进行统计，单位：KB。 
  
@@ -939,7 +939,7 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 ......
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/4G8XpzQkQ1eJ_V2RfP4j0A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/331VxoyeRFaZp-YBaPYD5g/note_3.0-zh-cn.png) 
  
 “LOGGER_MEMCHECK_SAMPLE_NMD_INFO”与“LOGGER_MEMCHECK_DETIAL_INFO”均为进程jemalloc快照，区别在于：
   
@@ -965,9 +965,9 @@ LOGGER_MEMCHECK_DETIAL_INFO：单次维测仅采样1次，内容包含进程jema
 - 
 检测到泄漏后抓取15min内的进程内存trace，可将日志如下图通过Open File加载到DevEco Studio进行解析。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/XHOvn14yR_aEjUdup7Khpg/zh-cn_image_0000002810524380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/dLKdzJfrRza54q6n0SYMLA/zh-cn_image_0000002815738482.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Ay79rLbASyW3jJpze8R0Hw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2Ga665k4TKKFM7sWpDkRAg/caution_3.0-zh-cn.png) 
  
 系统自动抓的调用栈（memleak-native-[process_name]-[pid]-[timestamp].txt）无法直接在DevEco Studio打开，需要修改后缀名为.nas。
   
@@ -979,9 +979,9 @@ All Heap： 选择后展示抓取15分钟内的内存情况，记录了hook mall
   
 点击Call Trees可以查看抓取进程的调用栈，筛选“Created & Existing”，根据没有释放的内存占比排序，展开可查看详细进程调用信息，优先排查内存占用较高的堆栈。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/BbhJV2kxSG-tSwM283dp8A/zh-cn_image_0000002838484313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/TxWTjzEkQq-qkmM2PN3l0g/zh-cn_image_0000002815578512.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/PVinIb8ITuO5kkeOavm6lQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/68_9Bua9TeajfjHYHpB3dw/note_3.0-zh-cn.png) 
  
 
 - 部分栈单看Existing可能感觉泄漏不大或者和检测到的内存峰值相差很多，但是栈里只是抓取的是15分钟内的堆栈信息和内存申请，很多进程泄漏是以几十甚至几百小时为单位的，长时间的泄漏达到上报时的泄漏大小。
@@ -995,7 +995,7 @@ All Anonymous VM： 选择后记录了当前hook mmap系统调用的堆栈信息
   
 同样选择“Created & Existing”，表示在hook抓取内存申请未释放的。长度越长代表在剩余内存中占用越多，优先排查。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/yUZsLiX_RuaKFDqFcBp0Jg/zh-cn_image_0000002810364386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/GE9RbEY4SrCtPnMnNRbfOA/zh-cn_image_0000002843858255.png)
   
 
  
@@ -1025,7 +1025,7 @@ All Anonymous VM： 选择后记录了当前hook mmap系统调用的堆栈信息
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/XNKofXyUReeK5Oga6P1x2g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Xce-Z0kpSN-I5AbHnVAWSg/note_3.0-zh-cn.png) 
   
 
 - 
@@ -1096,7 +1096,7 @@ Size        Rss         Pss        Clean       Dirty         Clean       Dirty  
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/OkuWJoeTRYuynjjz2HhCYQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/JjadV5NJTsixCbe5yGmq-w/caution_3.0-zh-cn.png) 
   
 对于nolog版本，默认不开启抓栈，因此推荐开发者根据smaps信息对PSS内存占用的类型进行初步聚类。
   
@@ -1283,7 +1283,7 @@ process1      65141   268 274432      430936       42829      allocator_host  65
   
  
  
-开发者可以参考[DMA内存基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section170311436201)初步定位DMA内存泄漏问题。
+开发者可以参考[DMA内存基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#dma内存基础日志分析方法)初步定位DMA内存泄漏问题。
  
 
 - 
@@ -1337,7 +1337,7 @@ process1”表示上下文ctx_1是由进程“process1”创建的，这个进�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/zI5fKKjuRuukHOFChzOI2A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/cqjaDY-9S9uFolPuDO5SXg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -1415,9 +1415,9 @@ process1    65141    252        4493312       430934     42829        allocator_
   
 
 - 
-根据“leak_type”和“buf_name”对buffer进行分类，提取出“size_bytes”之和占比最高buffer的“buf_name”作为本次故障的故障特征。分析细节可参考[DMA泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#section5493141412410)。
+根据“leak_type”和“buf_name”对buffer进行分类，提取出“size_bytes”之和占比最高buffer的“buf_name”作为本次故障的故障特征。分析细节可参考[DMA内存基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#dma内存基础日志分析方法)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/kkIUTYewSN-YB9GWII53ZA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/uSv0x_2iTPaWqtvwoD0ZWQ/note_3.0-zh-cn.png) 
   
 如果“leak_type”为NULL，可能存在多种类型的buffer，可以直接通过“buf_name”进行区分。
   
@@ -1461,7 +1461,7 @@ C: host default memory (Total memory: 1789351)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/GkGHysVNQKKAY4SRkOPvuA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/yfLzwS2mQ2W0P0en4KIF8g/caution_3.0-zh-cn.png) 
  
 不同的芯片平台中，GPU表现形式会存在差异：
   
@@ -1505,7 +1505,7 @@ LOGGER_MEMCHECK_GERNAL_INFO
  RssMemory: 8350500
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/__bGq_BBQRymicYhlna6Uw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/kXLXMSfOSAuUD4GNqKSTYg/note_3.0-zh-cn.png) 
  
 “RssMemory”是应用触发RSS内核管控后日志中展示的RSS总内存大小。同理，“GpuMemory”、“IonMemory”、“AshmemMemory”为各内核管控日志中展示的内存大小。
   
@@ -1531,7 +1531,7 @@ RSS内核管控日志内容如下：
  
  | Rss  | 应用申请内存块的物理内存大小，单位：KB。 
  
- | Swap  | 应用申请后暂不使用，被换到SWAP分区的的物理内存大小，单位：KB。 
+ | Swap  | 应用申请后暂不使用，被换到SWAP分区的物理内存大小，单位：KB。 
  
  | Name  | 应用申请的内存标签。 
   
@@ -1556,7 +1556,7 @@ LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
 ......
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/vDzm0kAyRrKQGlfKtsbqqg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ZhJWqgucTIqNJDSvhX20tg/note_3.0-zh-cn.png) 
  
 开发者可以根据"Rss"列的内存之和计算出进程的RSS内存总占用。
   
@@ -1643,7 +1643,7 @@ Thread_CI:9
 ......
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/myBZvUiXRTSMRuoVanR-Kw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/CRg3ROzNRdi5EZLHOpUisw/note_3.0-zh-cn.png) 
  
 
 - 

@@ -9,7 +9,7 @@
  
  
  
-- [UIAbility生命周期与启动问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0001)
+- [UIAbility启动退出问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0001)
  
  
 - [应用图标名称显示异常问题排查与解决](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0002)

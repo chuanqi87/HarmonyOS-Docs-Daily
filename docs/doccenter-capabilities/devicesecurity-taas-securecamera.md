@@ -44,7 +44,7 @@ private getSecureCameraDevice(cameraManager: camera.CameraManager): camera.Camer
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/HqhXFxJQQhW5qZzsoFD8GQ/zh-cn_image_0000002810364236.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/RORZqJB3QR2Id9gMiOvSuQ/zh-cn_image_0000002843858105.jpg)
     
     
      []()[]()     
@@ -106,7 +106,7 @@ import { cert } from '@kit.DeviceCertificateKit';
 -        
 创建证明密钥和初始化证明会话。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/SBsDlE3tSsuuLpf8f4cenQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DtPGe-f3RCOpN5bY6rLI0A/note_3.0-zh-cn.png)         
          
           
 -            

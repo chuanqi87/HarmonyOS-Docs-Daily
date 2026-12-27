@@ -7,12 +7,6 @@
  
  
  
-- [图片抠图](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/image_segmentation-0000002282720108)
- 
- 
-- [图片人脸位置识别](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/face_detection-0000002328775849)
- 
- 
 - [视频剪辑-添加画中画](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/video_edit_pip_window-0000002395437788)
  
  

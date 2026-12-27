@@ -9,7 +9,7 @@
 []()[]()
 #### 系统架构
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/0JzwJ0e8RJiNH-1OzHfHxQ/zh-cn_image_0000002838525115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ER0xqs9RSPibqRvIbw8Vvg/zh-cn_image_0000002815579344.png)
   
 
 
@@ -37,13 +37,13 @@
 []()[]()
 #### [h2]活动/景点门票开通
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/GotMR-_USOeK8VA7jwjT9w/zh-cn_image_0000002838525135.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/VGOZFs03Qh6vff04GOpnUA/zh-cn_image_0000002815579364.png)
  
   
 []()[]()
 #### [h2]活动/景点门票展示
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/i7FDfeBcTRyLG6BTQQnbuQ/zh-cn_image_0000002810525232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/jRmO42leTXOJXL0kA0nSSQ/zh-cn_image_0000002843859107.png)
  
   
 []()[]()

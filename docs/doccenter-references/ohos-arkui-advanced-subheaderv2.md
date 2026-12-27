@@ -8,7 +8,7 @@
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制子标题的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/qpK0YLWxQ1mCarn8fquvxQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/6KmZCoI9QlOoW-Fco6AO-g/note_3.0-zh-cn.png)      
       
        
 -         
@@ -638,7 +638,7 @@ type SubHeaderV2OperationItemType = ResourceStr | SymbolGlyphModifier
           
 "no-hide-descendants"：当前子标题尾部操作项及其所有子组件不可被无障碍辅助服务所识别。
           
-默认值：“yes”。
+默认值：“auto”。
           
 装饰器类型：@Trace
           
@@ -885,7 +885,7 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/UExNaMIDR_27Y4PvtRjxUw/zh-cn_image_0000002838526167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/n_29fQj1TgqOwX_Rtz-s8Q/zh-cn_image_0000002815580398.png)
     
     
      []()[]()     
@@ -939,7 +939,7 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/i1gCYN79TgWmifzalYvkzA/zh-cn_image_0000002810526264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/IE4QKNzKQCy3UGgmCFH_Bg/zh-cn_image_0000002843860139.png)
     
     
      []()[]()     
@@ -1019,7 +1019,7 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/BmRynOW6QmiF8k2SAFVU-w/zh-cn_image_0000002838486197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/px5YCJG2QNiHtdf6hT0GUw/zh-cn_image_0000002843780159.png)
     
     
      []()[]()     
@@ -1065,7 +1065,7 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/3JyD9xEiTe-aWhoaBVcLhw/zh-cn_image_0000002810366270.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/86eIOiLVSiK9HjceUA4cVA/zh-cn_image_0000002815740370.gif)
     
     
      []()[]()     
@@ -1153,7 +1153,7 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/b--IylNnT1aQihKo2rsYQw/zh-cn_image_0000002838526169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3uCnzib4SI6Ywil413Weig/zh-cn_image_0000002815580400.png)
     
     
      []()[]()     
@@ -1213,7 +1213,7 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/6KM5uPGzSGi5MRqk739WAw/zh-cn_image_0000002810526266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/H5oy7S_ATa2fiIvia3dvXg/zh-cn_image_0000002843860141.png)
     
     
      []()[]()     
@@ -1266,7 +1266,7 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/f0JjP7ONQ4uQZCxdsPbbWQ/zh-cn_image_0000002838486201.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/zmbkpVCmSQ-_WPvJXo6GhA/zh-cn_image_0000002843780163.png)
     
     
      []()[]()     
@@ -1368,7 +1368,7 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/6hxExNG0SGmtsZflaJjOWQ/zh-cn_image_0000002810366272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/pHVvxE7YR1KFPpceHsOpDg/zh-cn_image_0000002815740372.png)
     
     
      []()[]()     
@@ -1432,7 +1432,7 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/HMgUe3PVSM-9IlzFECrs9w/zh-cn_image_0000002838526171.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/mQWKvjvRRdGQQjdCNNEi8Q/zh-cn_image_0000002815580402.png)
     
     
      []()[]()     
@@ -1486,4 +1486,4 @@ struct SubHeaderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/jm-x5vM8Q4-npsKS4D4q4w/zh-cn_image_0000002810366274.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/KcKnkHNOSZyi4OIIX3DdKQ/zh-cn_image_0000002815740374.png)

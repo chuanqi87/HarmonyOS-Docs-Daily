@@ -43,7 +43,7 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateDate
+#### [h2]OH_JSVM_CreateDate()
 
 创建一个表示给定毫秒数的Date对象。
  
@@ -103,7 +103,7 @@ JSVM CreateDate success:Mon Jul 7 10:42:34 2025
  
   
 []()[]()
-#### [h2]OH_JSVM_GetDateValue
+#### [h2]OH_JSVM_GetDateValue()
 
 获取给定JavaScript Date的时间值的Double基础类型值。
  
@@ -153,7 +153,7 @@ JSVM GetDateValue success:Mon Jul 7 10:47:08 2025
  
   
 []()[]()
-#### [h2]OH_JSVM_IsDate
+#### [h2]OH_JSVM_IsDate()
 
 判断一个JavaScript对象是否为Date类型对象。
  

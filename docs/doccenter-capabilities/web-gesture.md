@@ -59,7 +59,7 @@ ArkUI提供了[手势绑定](https://developer.huawei.com/consumer/cn/doc/doccen
 - 使用三指捏合，Web组件本身会进行缩放。这是因为ArkWeb接收到ArkUI识别出的[PinchGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-gesture-events-single-gesture#捏合手势pinchgesture)，执行绑定的回调函数。同时，ArkWeb支持scale方法，能够调整Web组件的缩放比例。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/AcMjQnjgRDGxX7L45g5bYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/h50i3RuRT6-ZVuuhMuKEQw/note_3.0-zh-cn.png)       
        
 该示例仅用于说明ArkUI手势和ArkWeb手势的区别，不建议使用此方法进行Web组件的缩放。
       
@@ -104,7 +104,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/FlJ-RYF8TkWlhYid3fCchA/zh-cn_image_0000002810524000.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/GnaeB-sBQA-nUVape2xklQ/zh-cn_image_0000002815738102.gif)
     
     
      []()[]()     
@@ -183,7 +183,7 @@ struct Index {
     
     
      []()[]()     
-#### [h2]为什么Web组件加载后网页无法交互？
+#### [h2]Web组件加载后网页无法交互的原因
      
 网页可能基于其他平台的User-Agent进行判断。为解决此问题，可以使用[setCustomUserAgent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setcustomuseragent10)在Web组件中设置自定义User-Agent，例如：
      
@@ -215,7 +215,7 @@ struct Index {
      
 Web组件扩展了viewport meta标签，新增了max-fling-speed-x和max-fling-speed-y两个属性，用于控制页面的抛滑速度，开发者可根据实际需求调整属性值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/C9Cla7b0Tf6Z56UQJNybVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/QEOgIqeQQZmk-86p5qSVUg/note_3.0-zh-cn.png)       
        
 max-fling-speed-x表示限制横向的抛滑速度，max-fling-speed-y表示限制纵向的抛滑速度，单位为vp/s。
       

@@ -61,7 +61,7 @@ This function is prohibited by enterprise management policies.
      
 处理步骤
      
-请使用[getDisallowedPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionsgetdisallowedpolicydeprecated)接口检查该系统功能是否被禁用，并使用[setDisallowedPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionssetdisallowedpolicydeprecated)接口解除禁用状态。
+请使用[getDisallowedPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionsgetdisallowedpolicy24)接口检查该系统功能是否被禁用，并使用[setDisallowedPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionssetdisallowedpolicy24)接口解除禁用状态。
     
     
      []()[]()     

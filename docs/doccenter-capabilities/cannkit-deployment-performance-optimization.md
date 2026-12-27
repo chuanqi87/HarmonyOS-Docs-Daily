@@ -1,4 +1,4 @@
-[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-deployment-erformance-optimization)
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-deployment-performance-optimization)
 
 []()[]()  
 # 部署性能优化

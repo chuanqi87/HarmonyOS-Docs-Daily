@@ -47,7 +47,7 @@
  
  | [int OH_Http_Request(Http_Request *request, Http_ResponseCallback callback, Http_EventsHandler handler)](#oh_http_request)  | 发起HTTP请求。 
  
- | [void OH_Http_Destroy(struct Http_Request **request)](#oh_http_destroy)  | 销毁HTTP请求。 
+ | [void OH_Http_Destroy(struct Http_Request **request)](#oh_http_destroy)  | 中断HTTP请求。 
   
  
  
@@ -67,7 +67,7 @@ Http_Headers *OH_Http_CreateHeaders(void)
  
 创建HTTP请求或者响应的头。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/fi_lg3urQH6beYmWnW5tHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/m_P32H-1SGC63pWAu8hnkQ/note_3.0-zh-cn.png) 
  
 建议在本次HTTP请求结束后，及时调用[OH_Http_DestroyHeaders()](#oh_http_destroyheaders)销毁HTTP请求或者响应的头，执行资源清理等操作。
   
@@ -301,7 +301,7 @@ int OH_Http_Request(Http_Request *request, Http_ResponseCallback callback, Http_
  
 发起HTTP请求。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/BgyGHforSemEkWN_mxhroQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/pFcMM44wTLuiXd2-sPR-Zg/note_3.0-zh-cn.png) 
  
 建议在本次HTTP请求收到响应并处理完毕后，及时调用[OH_Http_Destroy()](#oh_http_destroy)中断HTTP请求。
   

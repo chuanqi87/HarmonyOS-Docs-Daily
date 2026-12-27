@@ -6,7 +6,7 @@
 
 进度条，用于显示内容加载或操作处理进度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/OaddJcNzQza-VCRX8UV6AA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/kvQDxlK0SoKa33MXA3ARsQ/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -251,4 +251,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/t2BDTAAgRUaZQhSer8EiTA/zh-cn_image_0000002838526453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/h7oy-f7kQdKu1EUyN4Tnbg/zh-cn_image_0000002815580684.png)

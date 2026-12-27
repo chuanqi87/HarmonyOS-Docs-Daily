@@ -27,7 +27,7 @@
      
 下图以RSA密钥材料内存结构为例，其他算法格式见样例下方表格。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/qRAh6QCNSUuYsjOwthN1_g/zh-cn_image_0000002810524260.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/YK6nGMlXQy-LMgOqsEaoSg/zh-cn_image_0000002815738362.png)
      
 其中，密钥算法的值取自枚举类[HuksKeyAlg](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#hukskeyalg)。
      
@@ -268,7 +268,7 @@ let eccP256PubKey = new Uint8Array([
      
 以RSA私钥材料为例：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/DguOF_BiQxKKpBtpYvbYgg/zh-cn_image_0000002838484193.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/oYOCBcsJQ6axCp9FP20lbQ/zh-cn_image_0000002815578392.png)
      
 ```ts
 let rsa2048PrivateKeyMaterial = new Uint8Array([

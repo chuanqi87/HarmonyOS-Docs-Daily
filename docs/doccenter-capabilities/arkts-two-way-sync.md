@@ -109,4 +109,4 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Ddcij34xSE6xH29-43P2Bg/zh-cn_image_0000002838523135.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ngaXK5RTQ0WEm-hToIzoxA/zh-cn_image_0000002815577368.gif)

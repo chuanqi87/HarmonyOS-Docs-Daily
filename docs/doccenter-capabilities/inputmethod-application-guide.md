@@ -12,7 +12,7 @@ onCreate()
       
 服务被首次创建时触发该回调，开发者可以在此进行一些初始化的操作，例如注册公共事件监听等。
       
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/dwou_tdRQICq33sws5fPWg/note_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/u-EoO6IzSXKdi2uBSyaWgA/note_3.0-zh-cn.png)        
         
 如果服务已创建，再次启动该InputMethodExtensionAbility不会触发onCreate()回调。
        
@@ -91,7 +91,7 @@ export default class ServiceExtAbility extends InputMethodExtensionAbility {
 -        
 KeyboardController.ets文件。KeyboardController中除创建输入法窗口，设置输入法事件监听，实现文本插入、删除之外，还可以使用Panel对象的[getSystemPanelCurrentInsets](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodengine#getsystempanelcurrentinsets21)获取输入法键盘与系统面板的偏移区域，输入法系统面板在不同设备上存在差异，当设备有系统面板时，输入法软键盘相对系统面板的偏移区域如图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Hs2G4o86T9euMSYE-DJFOQ/zh-cn_image_0000002838524049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/nGqtTM3qRM2-nRJgqxCPYQ/zh-cn_image_0000002843778041.png)
        
 ```TypeScript
 // 定义输入法的两个子类型
@@ -988,7 +988,7 @@ main_pages.json文件。对应ets/InputMethodExtensionAbility/pages/路径下键
      
 为了降低InputMethodExtensionAbility能力被三方应用滥用的风险，现通过基础访问模式的功能约束对输入法应用进行安全管控。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/tCVlmEC1QuaGOfPaa6dH6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/1Du2egkTSvG_pNtJYEHPhA/note_3.0-zh-cn.png)       
        
 严格遵从基础访问模式的功能约束。在此模式下，开发者应仅提供基础打字功能，不应提供任何形式与网络交互相关的功能。系统会逐步增加基础访问模式的安全管控能力，包括但不限于：以独立进程和沙箱的方式运行Extension进程；禁止Extension进程创建子进程；进程间通信与网络访问等。因此未遵从此约定可能会导致功能异常。
       
@@ -998,4 +998,4 @@ main_pages.json文件。对应ets/InputMethodExtensionAbility/pages/路径下键
      []()[]()     
 #### 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/-yN_0YBiS-2jhzFkw0Wq9Q/zh-cn_image_0000002810524148.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/8zbApNUyQ_OxOeZbwKtoTw/zh-cn_image_0000002815738250.png)

@@ -20,7 +20,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/_vZA-J91SGyx1Ft2l_a1Xw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/JwGIhhstS0KcJx6JAxSKaQ/note_3.0-zh-cn.png)      
       
 页面生命周期及其相关内容参考[页面路由](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-routing#生命周期)。
      
@@ -28,7 +28,7 @@
     
 自定义组件生命周期流程如下图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hkL0KJfBQhuPH6yUDEjsCw/zh-cn_image_0000002810363052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/3Hx55kOVRoyMuFAzhmVZlg/zh-cn_image_0000002815737154.png)
     
 根据上面的流程图，接下来从自定义组件的初始创建、重新渲染和删除来详细说明。
     
@@ -171,7 +171,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/k9cqe_yXQ06QDCsWiZCIBw/zh-cn_image_0000002838522951.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/c-QmHlEyTeCXs2kG_xgpPw/zh-cn_image_0000002815577184.gif)
      
 以上示例中，Index页面包含两个自定义组件，一个是Parent，一个是Child，Parent及其子组件Child分别声明了各自的自定义组件生命周期函数（aboutToAppear / onDidBuild / aboutToDisappear）。
      
@@ -233,4 +233,4 @@ Child onDidBuild
      
 当showChild为默认值true时，该示例的生命周期流程图如下所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/EIucSDqHQWGSH0v8woqK8w/zh-cn_image_0000002810523046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Evg89-b5S4S_ttzvcKujew/zh-cn_image_0000002843856927.png)

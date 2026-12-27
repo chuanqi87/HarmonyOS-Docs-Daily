@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bAphs4AkQVWSQUavDXMnlg/zh-cn_image_0000002810364248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/LKKm-m-SQaKL1KCibC1pew/zh-cn_image_0000002843858117.png)
      
 流程说明：
      
@@ -61,7 +61,7 @@ Device Security Kit调用回调函数通知应用。
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/twFtCq8WSau2kr5bOiA_EQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/CbyCrlreQsKdtINawJfSKA/note_3.0-zh-cn.png)       
        
         
 -          

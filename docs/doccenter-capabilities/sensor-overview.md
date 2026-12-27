@@ -79,7 +79,7 @@ Z轴：垂直于屏幕，从屏幕向外指向用户的方向。
      
 图1 传感器
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/EyIsmwoCStqlXGnLw49i5A/zh-cn_image_0000002810524358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/04buQAHTRQK-5RiWdNnGxA/zh-cn_image_0000002815738460.png)
      
       
 -        

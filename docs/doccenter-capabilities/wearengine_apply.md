@@ -4,31 +4,31 @@
 # 申请接入Wear Engine服务
    
     
-申请Wear Engine服务前，请先参考[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)（开发者需实名认证为个人开发者或者企业开发者，认证前，请先了解二者的[权益区别](https://developer.huawei.com/consumer/cn/doc/start/dbiae-0000001336403980)），确认开发环境并完成创建项目、创建HarmonyOS应用等基本准备工作，再继续进行以下开发活动。
+申请Wear Engine服务前，请先参考[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)（开发者需实名认证为个人开发者或者企业开发者，认证前，请先了解二者的[权益区别](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-verification-introduction-0000002752607793)），确认开发环境并完成创建项目、创建HarmonyOS应用等基本准备工作，再继续进行以下开发活动。
     
      
 -       
-登录[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“开发者管理 > ID、证书和Profile > APP ID > 开放能力管理”页面，在应用列表下选择需要申请的应用。
+登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入开发者管理 > ID、证书和Profile > APP ID > 开放能力管理”页面，在应用列表下选择需要申请的应用。
      
      
 -       
-点击“Wear Engine”对应的“管理”。
+点击“开放能力申请”，搜索Wear Engine并点击“管理”。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Opy3vxrATCWs4Alkd4dzNg/zh-cn_image_0000002810364370.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/IzL-u_2BQ46cztSfkzOEtQ/zh-cn_image_0000002843858239.png)
      
      
 -       
 点击“申请Wear Engine服务”，同意协议后，进入权限申请页面。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/xQt3ltrxRo-Mlk10dpb63w/zh-cn_image_0000002838524267.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/tmOalYBGQci68KsIuS9HQw/zh-cn_image_0000002843778259.png)
      
      
 -       
 点击“HarmonyOS应用”并选择产品后，勾选必需申请的权限（个人开发者当前只可申请设备基础信息、消息通知两个基本的权限）。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/_n9uZzCnSZCknfqpWlFEZA/zh-cn_image_0000002810524366.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/qIt4PwArSxOf3jc2yHu2kw/zh-cn_image_0000002815738468.png)
       
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/9KNyq9doTQWUWB0cqOKE9Q/note_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/dZYHNNtqR-Kvvd6Lnj4MPA/note_3.0-zh-cn.png)        
         
          
 -           
@@ -152,7 +152,7 @@
 - 如果应用内提供了修改授权的功能，请提供修改授权的界面截图及界面操作路径的文字描述。可选。
       
       
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/sbhR_l3HRaG-AOsx_5Szuw/note_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/3fHu7Ai6QXSZLg6GF5W1yw/note_3.0-zh-cn.png)        
         
          
 -           

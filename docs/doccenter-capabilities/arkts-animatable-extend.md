@@ -16,7 +16,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/7jpAtFz6TtuyABBnkIjz2A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/bdioWUYcQbWNmGQ3PN6KyA/note_3.0-zh-cn.png)      
       
 该装饰器从API version 10开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
       
@@ -99,7 +99,7 @@ struct AnimatablePropertyText {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/nKn_vHCDTMChDJJk7NcQWQ/zh-cn_image_0000002838483043.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MxZPnoLRQyWMwcnLGssWzg/zh-cn_image_0000002843777007.gif)
      
 以下示例实现折线的动画效果。
      
@@ -224,4 +224,4 @@ struct  AnimatablePropertyExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/gWrbsW7wTUWe2ktwVjzm8g/zh-cn_image_0000002810363116.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Eh0cwvjkSvmJ1Vfu5Yk1SQ/zh-cn_image_0000002815737218.gif)

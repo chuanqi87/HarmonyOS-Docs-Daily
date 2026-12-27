@@ -141,4 +141,4 @@ struct SmartGestureControllerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ffLMUNnBTmecEMiev0Z2JQ/zh-cn_image_0000002810525460.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/KW71ETU0QUqNDYsgupoWcA/zh-cn_image_0000002843859335.png)

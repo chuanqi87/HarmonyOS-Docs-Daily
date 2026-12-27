@@ -185,7 +185,7 @@
  
 以下将通过2个示例，对比展示如何为无默认文本的按钮配置accessibilityText，补充核心无障碍朗读信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/OmeQAhMWQ6Cc4bSAfSZHCQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/I8zuL_lFTbWc_CFJHkBKxw/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -241,7 +241,7 @@ export struct AccessibilityTextCase02 {
  
 以下给出2个示例，对比介绍在Button组件中，如何设置无障碍提醒。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ZWhlOzTVSZudBF_UXwX1Gw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/4dyFOa3fT3yIFCQXfIJARg/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -293,7 +293,7 @@ export struct AccessibilityDescriptionCase02 {
  
 以下给出2个示例，对比介绍如何自定义组件的无障碍角色类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/iLm67VulTWarR5r_fCTe-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/o4svYIwDS5CP5lQMgiciBA/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -358,7 +358,7 @@ export struct AccessibilityRoleCase02 {
  
 以下给出2个示例，介绍accessibilityChecked不同值的播报。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/3L-Q8N1RQVKFH0dsluGmmg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/NhY4BEKYSeeRLbOmiK9umQ/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -412,7 +412,7 @@ export struct AccessibilityCheckedCase02 {
  
 以下给出2个示例，介绍accessibilitySelected不同值的播报。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/lyfa8gooR0afip6S9-qJxw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/GfqVtg3TQSadWZO9UA7H8A/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -486,7 +486,7 @@ export struct AccessibilitySelectedCase02 {
  
 以下给出两个示例，对比介绍在Column组件中使用无障碍分组的作用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/V1nF8-AITgGWP3Aor51Y9A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/8VqFvCL_SsqhnOBChFOqOg/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -547,7 +547,7 @@ export struct AccessibilityGroupCase02 {
  
 本示例以Text组件为例，为其设置Text.accessibilityLevel('yes')后，该组件可被屏幕朗读功能识别。若未配置该属性，“文本1”对应的Text组件无法被单独聚焦。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/3hRxh0FWQ5-wlEN72_4Eaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/U6cOwYXZSPacqstQ1_Kb7g/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -577,7 +577,7 @@ export struct AccessibilityLevelCase01 {
  
 本示例以Column组件下的Text('文本1')模拟系统无法识别的自绘制组件，为Column设置accessibilityVirtualNode后，Text('文本2')会在Text('文本1')的位置进行无障碍节点占位，屏幕朗读即可聚焦到Text('文本2')并进行播报。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/HIqHG7taQVmMrepJpPunKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/98ssgsN1TUSA-LkCLuL2nw/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -612,7 +612,7 @@ struct VirtualNodeExample {
  
 以下给出2个示例，对比介绍如何改变焦点遍历顺序。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/TU7AvQK8Ta6GPy9L_6CJlA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/BWXcoGONSvyP4x1BmmCIcw/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -662,7 +662,7 @@ export struct AccessibilityNextFocusIdCase02 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/q3jO3JBdQQG6vwI0KZRgYA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/e_y5Z8_sSgOHO1DxMWhK3A/note_3.0-zh-cn.png) 
  
 
 - 避免焦点移动陷入死循环。例如为A配置accessibilityNextFocusId为B、为B配置该属性为A后，焦点移动顺序会变为A→B→A→B…，最终陷入死循环，适配无障碍功能时需避免此类情况。
@@ -688,7 +688,7 @@ export struct AccessibilityNextFocusIdCase02 {
  
 以下给出2个示例，对比介绍如何通过配置accessibilityScrollTriggerable属性设置无障碍模式下的滚动触发状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/TfXEYl_pRUmoJHCc6Nl85A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/kPaL3VIzR82eIFl11hc2pQ/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -761,7 +761,7 @@ export struct AccessibilityScrollTriggerableCase02 {
  
 以下给出2个示例，对比介绍如何通过配置accessibilityFocusDrawLevel属性提升无障碍焦点绿色边框绘制的Z序。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/dnobKfZCQx2PUsPqOskpBQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/t0moM5RfQWCIgkl54cRNwA/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -816,7 +816,7 @@ export struct AccessibilityFocusDrawLevelCase02 {
  
 以下给出2个示例，分别介绍如何通过配置accessibilityCustomActions属性设置无障碍焦点自定义操作及自定义，以及如何配置和实现支持单指上下扫动调整。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/QqD4YVIMTC-dqrA1ARa7MQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/rIRkEhYaQemrLoKN6QUfsQ/note_3.0-zh-cn.png) 
  
 该示例运行，需在设备上提前[开启屏幕朗读](#屏幕朗读操作指导)，否则无效果。
   
@@ -827,19 +827,19 @@ export struct AccessibilityFocusDrawLevelCase02 {
 ```TypeScript
 @Entry
 @Component
-export struct MailItem {
+export struct AccessibilityCustomsActionsCase01 {
   @State private mailTitle: string = '重要通知';
-  @State private mailContent: string = '这是一封重要的邮件内容';
+  @State private mailContent: string = '这是一份重要的邮件内容';
   @State private isRead: boolean = false;
 
   build() {
     Column() {
-    Text(this.mailTitle)
-      .fontSize(18)
-      .fontWeight(FontWeight.Bold)
-    Text(this.mailContent)
-      .fontSize(14)
-      .margin({ top: 8 })
+      Text(this.mailTitle)
+        .fontSize(18)
+        .fontWeight(FontWeight.Bold)
+      Text(this.mailContent)
+        .fontSize(14)
+        .margin({ top: 8 })
     }
     .padding(16)
     .backgroundColor(this.isRead ? Color.Gray : Color.White)
@@ -868,45 +868,45 @@ export struct MailItem {
 ```TypeScript
 @Entry
 @Component
-export struct MailItem {
-    @State private value: number = 70;
-    private gradientColor: LinearGradient = new LinearGradient([
-        { color: '#87BDF9', offset: 0.5 },
-        { color: '#3662F0', offset: 1.0 }
-    ])
+export struct AccessibilityCustomsActionsCase02 {
+  @State private value: number = 70;
+  private gradientColor: LinearGradient = new LinearGradient([
+    { color: '#87BDF9', offset: 0.5 },
+    { color: '#3662F0', offset: 1.0 }
+  ])
 
-    build() {
-        Column({ space: 15 }) {
-            Text('Linear: ')
-                .fontSize(9)
-                .fontColor(0XCCCCCC)
-                .width('90%')
-            Progress({
-                value: this.value,
-                total: 100,
-                type: ProgressType.Linear
-            })
-            .width(100)
-            .style({ strokeWidth: 20 })
-            .color(this.gradientColor)
-            .accessibilityCustomActions([
-                {
-                    name: 'IncreaseValue',
-                    onAction: () => {
-                        this.value += 10;
-                        // 其他业务能力实现
-                    }
-                },
-                {
-                    name: 'DecreaseValue',
-                    onAction: () => {
-                        this.value -= 10;
-                        // 其他业务能力实现
-                    }
-                }
-            ])
-        }
+  build() {
+    Column({ space: 15 }) {
+      Text('Linear: ')
+        .fontSize(9)
+        .fontColor(0XCCCCCC)
+        .width('90%')
+      Progress({
+        value: this.value,
+        total: 100,
+        type: ProgressType.Linear
+      })
+        .width(100)
+        .style({ strokeWidth: 20 })
+        .color(this.gradientColor)
+        .accessibilityCustomActions([
+          {
+            name: 'IncreaseValue',
+            onAction: () => {
+              this.value += 10;
+              // 其他业务能力实现
+            }
+          },
+          {
+            name: 'DecreaseValue',
+            onAction: () => {
+              this.value -= 10;
+              // 其他业务能力实现
+            }
+          }
+        ])
     }
+  }
 }
 ```
  

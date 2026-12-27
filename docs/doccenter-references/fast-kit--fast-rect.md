@@ -29,13 +29,13 @@
 
  | 名称  | 描述 
   
- | int32_t [left](#left)  | 横坐标左边界（![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/H4HpwGaISgWN1P8niEcAJQ/zh-cn_image_0000002838486619.png)）。 
+ | int32_t [left](#left)  | 横坐标左边界（![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/agdvj9xgQkmB-F96D1nG6w/zh-cn_image_0000002843780581.png)）。 
  
- | int32_t [top](#top)  | 纵坐标上边界（![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/4z7P-UL6Rhe86AhFH8KJBA/zh-cn_image_0000002810366692.png)）。 
+ | int32_t [top](#top)  | 纵坐标上边界（![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/GRkhMB-PQh6dYBdtZMdX1w/zh-cn_image_0000002815740792.png)）。 
  
- | int32_t [right](#right)  | 横坐标右边界（![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ma9dQPcTRJunneD41jQ-PA/zh-cn_image_0000002838486619.png)）。 
+ | int32_t [right](#right)  | 横坐标右边界（![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/GqACqlH-T1yRj45t6cfnZQ/zh-cn_image_0000002843780581.png)）。 
  
- | int32_t [bottom](#bottom)  | 纵坐标下边界（![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/fqTLdTdYTJWRlPxvH6jtrw/zh-cn_image_0000002810366692.png)）。 
+ | int32_t [bottom](#bottom)  | 纵坐标下边界（![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/B0dvV_9IRBChHcFG27mSFA/zh-cn_image_0000002815740792.png)）。 
   
  
  

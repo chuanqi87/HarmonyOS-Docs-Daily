@@ -6,7 +6,7 @@
     
 为组件绑定弹出式菜单，支持长按、点击或鼠标右键来触发菜单的弹出，菜单项以垂直列表形式显示。菜单控制适用于需要提供快捷操作选项、设置选项或上下文相关操作的场景，为用户提供便捷的操作入口，提升应用交互体验。支持自定义菜单内容和样式，灵活适配不同业务需求。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/-hdozhCBQsagAaqwC9qGGg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/V5_dSIMoSZy79z64ngQjLw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -65,7 +65,7 @@ bindMenu(content: Array<MenuElement> | CustomBuilder, options?: MenuOptions): T
      
 给组件绑定菜单，点击后弹出菜单。弹出的菜单项支持图标+文本排列以及自定义组件两种功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CIXNifyqTmS3xzjhNeWQ3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/xrAA-il1RQqDxLGU6M5JMQ/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口仅当content的入参类型为Array<MenuElement>时支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -105,7 +105,7 @@ bindMenu(isShow: boolean, content: Array<MenuElement> | CustomBuilder, options?:
      
 给组件绑定菜单，菜单的显隐通过控制绑定的isShow触发。弹出的菜单项支持图标+文本排列以及自定义组件两种功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/AaBBePBwS5WsPNPOW_Ft4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/x23Mxwj1QWyjxQCk5lB2Mw/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口仅当content的入参类型为Array<MenuElement>时支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -155,7 +155,7 @@ bindContextMenu(content: CustomBuilder, responseType: ResponseType, options?: Co
      
 给组件绑定菜单，控制菜单显隐的触发方式为长按或右键点击，弹出的菜单项需自定义。若需通过代码逻辑控制菜单显隐，请使用[bindContextMenu12+](#bindcontextmenu12)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/3wfW5XXfSLqxG-ztb9iArg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/gTOJllKfQtyCBBOZWd-j2w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -209,7 +209,7 @@ bindContextMenu(isShown: boolean, content: CustomBuilder, options?: ContextMenuO
      
 菜单弹出位置仅由[placement](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-appendix-enums#placement8)设置决定，与点击位置无关。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ShuNnMrwQ7WpmnUHwLQFkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/eETCScIDQEGW8Qf1GCHD2g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -267,7 +267,7 @@ bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | undefined, o
      
 给组件绑定菜单，控制菜单显隐的触发方式为长按或右键点击，弹出的菜单需自定义样式和内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/uGt0Mig1QIu-BJDNQ6surw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/J-SWH_IxT0OI1nsu4qoBqA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -317,7 +317,7 @@ bindContextMenuByResponseType(content: CustomBuilder | Array<MenuElement>, respo
      
 给组件绑定菜单，控制菜单显隐的触发方式为长按或右键点击。支持自定义或固定样式的菜单项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/q-5T177gTb-0YCC_pKG21w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/vDXPDCHvQ7eIGcpHMrTCIA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -371,7 +371,7 @@ bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | Array<MenuEl
      
 给组件绑定菜单，控制菜单显隐的触发方式为长按或右键点击。支持自定义或固定样式的菜单项，当为自定义菜单项时开发者可以根据触发方式实现差异化内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/8TgoxpubQLuLPY-GPxRBUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/jYlBDP2FTAa25n9DqB7L6g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -427,7 +427,7 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
      
 菜单弹出位置仅由[placement](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-appendix-enums#placement8)设置决定，与点击位置无关。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/-R8_saJfTIqCtCBJRWK9Sw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/hezd8iCqS568WbPKPdpmTQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -860,7 +860,7 @@ bindContextMenu从API version 10开始支持该属性；bindMenu从API version 1
           
 仅当用户启用系统触感反馈且在工程的[module.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中配置requestPermissions字段开启ohos.permission.VIBRATE振动权限时，方可生效。配置如下：
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZdIsJHLySpaRzVoBGVXubw/zh-cn_image_0000002810525628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/QAFPluHuSbSre9U6ObrgAQ/zh-cn_image_0000002843859503.png)
           
 元服务API： 从API version 18开始，该接口支持在元服务中使用。
                  
@@ -1563,7 +1563,7 @@ struct MenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/EyV-OwMeTl-aHJZ-WuZ_og/zh-cn_image_0000002838485561.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/zw2KpZNOSgyk3I5R1-z_pQ/zh-cn_image_0000002843779523.gif)
     
     
      []()[]()     
@@ -1616,7 +1616,7 @@ struct MenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/6cf0Tx93Qx-VyFiEmpkwdA/zh-cn_image_0000002810365634.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/WHcniyNAS0Spv0JkmuEqOw/zh-cn_image_0000002815739732.gif)
     
     
      []()[]()     
@@ -1655,7 +1655,7 @@ struct ContextMenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/XxkCCT8wRr2SsFKSZrLCoQ/zh-cn_image_0000002838525533.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Bja8HwOKT32Q-pTMu1OWlQ/zh-cn_image_0000002815579762.gif)
     
     
      []()[]()     
@@ -1700,7 +1700,7 @@ struct DirectiveMenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/99BtglgTSsio9CTGFalfvA/zh-cn_image_0000002810525630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/eWfcpN-AT_SqVRlh-wlKfA/zh-cn_image_0000002843859505.png)
     
     
      []()[]()     
@@ -1746,7 +1746,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/JTOxXnfFRJewkpUnzh1NKQ/zh-cn_image_0000002838485563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/6pM8x1QAQ5KSLd6DyvXBPQ/zh-cn_image_0000002843779525.png)
     
     
      []()[]()     
@@ -1800,7 +1800,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Hi1c8xHURgmF-LWT9e4j6g/zh-cn_image_0000002810365636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/HT0C8WUsSmG9M8St_1RkFA/zh-cn_image_0000002815739734.png)
     
     
      []()[]()     
@@ -1862,7 +1862,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/hXmLTxwwTByXPlZI_XPk_g/zh-cn_image_0000002810365636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_hrdpS9CSHOcD9c5MlFrxw/zh-cn_image_0000002815739734.png)
     
     
      []()[]()     
@@ -1924,7 +1924,7 @@ struct MenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/lZEJIQduR2CWxTGV-CukQA/zh-cn_image_0000002838525535.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Njf5-751SnS1ywczCr-RNQ/zh-cn_image_0000002815579764.gif)
     
     
      []()[]()     
@@ -1965,7 +1965,7 @@ struct MenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2Lz9jQxLR1Ok0LddeOwQFA/zh-cn_image_0000002810525632.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/puD4-vWZSn-1jZVAPTyjlw/zh-cn_image_0000002843859507.png)
     
     
      []()[]()     
@@ -2020,7 +2020,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/EZTm7O7zQ0O4lHImZf7D9Q/zh-cn_image_0000002838485565.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/uWhQ3VkVQZyGxweo8iMt9g/zh-cn_image_0000002843779527.gif)
     
     
      []()[]()     
@@ -2073,7 +2073,7 @@ struct MenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/RzzgehKkQDyjPvXWYl-f0Q/zh-cn_image_0000002810365638.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/YNMd4Q4sRlmo7BPrd2SezA/zh-cn_image_0000002815739736.png)
     
     
      []()[]()     
@@ -2127,7 +2127,7 @@ struct MenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/6afqVhfpSGiClARMy5HFgQ/zh-cn_image_0000002838525537.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/WARGd2XiSm2ojk-kjIGAgw/zh-cn_image_0000002815579766.png)
     
     
      []()[]()     
@@ -2188,7 +2188,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9P64QgGyRzaYZL11sVd9Gg/zh-cn_image_0000002810525634.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Y9ilyF4bQZWvuzNMz5dW4Q/zh-cn_image_0000002843859509.gif)
     
     
      []()[]()     
@@ -2237,7 +2237,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/cDXF0qM1QDCdhl0-KvxnAg/zh-cn_image_0000002838485567.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Zi7go9-zQMGntjQ9DC_ggA/zh-cn_image_0000002843779529.jpg)
     
     
      []()[]()     
@@ -2315,7 +2315,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/IBV449ygT1KI80SoAttZ7A/zh-cn_image_0000002810365640.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/FZiZoI3eTEG7aMepkZrunA/zh-cn_image_0000002815739738.gif)
     
     
      []()[]()     
@@ -2365,7 +2365,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/_ybeo90iSTaPFINXb6oSJA/zh-cn_image_0000002838525539.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/omkZsifkSZq9XEkeRIpaew/zh-cn_image_0000002815579768.jpg)
     
     
      []()[]()     
@@ -2413,7 +2413,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/sKzpHSevQW65JsxU-CwqNQ/zh-cn_image_0000002810525636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/sGblYCIpQo6at3Qb72EZvA/zh-cn_image_0000002843859511.png)
     
     
      []()[]()     
@@ -2463,7 +2463,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/w50YH_Z8ROa6xkkPAKKjnQ/zh-cn_image_0000002838485569.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/nDryooFYRMatYeRumndRGg/zh-cn_image_0000002843779531.gif)
     
     
      []()[]()     
@@ -2516,7 +2516,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/qoe8CZ7QT8ivuywHau5-qg/zh-cn_image_0000002810365642.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/gr2id1sWRpeDe75KN-81bg/zh-cn_image_0000002815739740.gif)
     
     
      []()[]()     
@@ -2584,7 +2584,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/hf8ffbfWTNy_rbKsPaYK8g/zh-cn_image_0000002838525541.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/mJunP-FkSY6RspK0eA_Iwg/zh-cn_image_0000002815579770.gif)
     
     
      []()[]()     
@@ -2659,7 +2659,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/uYLe7yzbR8C-Z985seTB2Q/zh-cn_image_0000002810525638.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/bUcMXtOwT-63Kqtri1lWeg/zh-cn_image_0000002843859513.gif)
     
     
      []()[]()     
@@ -2717,7 +2717,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/GwUsJXEhRqmy6bu-XDV4eQ/zh-cn_image_0000002838485571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/L5Qc8wYtRnSU6aomlqVeuA/zh-cn_image_0000002843779533.png)
     
     
      []()[]()     
@@ -2768,7 +2768,7 @@ struct Alone {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/cu1a3A3GQ1Cirg_vbHMVbg/zh-cn_image_0000002810365644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1zntJ0IGTQqda9_olzgaTg/zh-cn_image_0000002815739742.png)
     
     
      []()[]()     
@@ -2814,11 +2814,11 @@ struct Index {
      
 未设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/X_rAQcR5SgqsXb6IEf967g/zh-cn_image_0000002838525543.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/t1AUk7IcQT6f47VhbcDawA/zh-cn_image_0000002815579772.gif)
      
 设置系统材质后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/GdUECK01R8GgK7Z4GWn4ng/zh-cn_image_0000002810525640.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/t2qxPqbrQWWJLlc1N3brjQ/zh-cn_image_0000002843859515.gif)
     
     
      []()[]()     
@@ -2873,4 +2873,4 @@ struct ContextMenuGridStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/EEaITAazRjiqbs11eKZRCg/zh-cn_image_0000002838485573.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/uRhXWdJyTziH8b5GlLSTEA/zh-cn_image_0000002843779535.png)

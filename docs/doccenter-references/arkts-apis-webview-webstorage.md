@@ -67,7 +67,7 @@ webview.WebStorage.getOrigins((error, origins) => {
 webview.WebStorage.deleteOrigin('https://example.com');
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/5s6A7_9bQfOkmDz3bVDpmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/iS25_pjDQyGpqylcD2eGig/note_3.0-zh-cn.png)       
        
         
 -          
@@ -139,7 +139,7 @@ static deleteOrigin(origin: string): void
                       
           | 17100011          | Invalid origin.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
@@ -294,7 +294,7 @@ static getOrigins(callback: AsyncCallback<Array<WebStorageOrigin>>): void
                       
           | 17100012          | Invalid web storage origin.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
@@ -369,7 +369,7 @@ static getOrigins(): Promise<Array<WebStorageOrigin>>
                       
           | 17100012          | Invalid web storage origin.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
@@ -460,7 +460,7 @@ number是long型整数，范围为[-2147483648, 2147483647]。
                       
           | 17100011          | Invalid origin.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
@@ -554,7 +554,7 @@ Promise实例，用于获取指定源的存储配额。
                       
           | 17100011          | Invalid origin.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
@@ -640,7 +640,7 @@ static getOriginUsage(origin: string, callback: AsyncCallback<number>): void
                       
           | 17100011          | Invalid origin.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
@@ -734,7 +734,7 @@ Promise实例，用于获取指定源的存储量。
                       
           | 17100011          | Invalid origin.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      

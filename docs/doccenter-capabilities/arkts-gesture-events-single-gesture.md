@@ -116,7 +116,7 @@ export struct Tap {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/tAPX90a1S3W8_3wOotnZRA/zh-cn_image_0000002838523589.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/V9bStNlqSAW4iWcEDQgMBw/zh-cn_image_0000002843777581.gif)
     
     
      []()[]()     
@@ -169,7 +169,7 @@ export struct LongPress {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/EzkY-V5oSz2S54LM96Tbmg/zh-cn_image_0000002810523688.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/59gvoOnBSiqTEYjXnim6_A/zh-cn_image_0000002815737792.gif)
     
     
      []()[]()     
@@ -278,9 +278,9 @@ export struct VolumeControlDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cdivGs6cSfCOgFL02KtTHQ/zh-cn_image_0000002838483621.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/o3iBfsTIScO_lSjqGJBdTA/zh-cn_image_0000002815577822.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/zsqxza7-TFGNgjFs18IUMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/MJGL9O88QCeOXBwifovwcA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -364,7 +364,7 @@ export struct Pinch {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/G2e2bYvaSm6Y2YMBsoBTng/zh-cn_image_0000002810363694.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/-2kON_fLTEOrtUuBHI7mGQ/zh-cn_image_0000002843857565.gif)
     
     
      []()[]()     
@@ -431,7 +431,7 @@ export struct Rotation {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/WGxfppYcSvWlPhp5UjXqRA/zh-cn_image_0000002838523591.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/LSNjYsAYTCqQqKmYpqhwiQ/zh-cn_image_0000002843777583.gif)
     
     
      []()[]()     
@@ -490,8 +490,8 @@ export struct Swipe {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/58XcnN5fSo-IbYu-sK7nbg/zh-cn_image_0000002810523690.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/w6q9blWnT4qfNnHBibp-cA/zh-cn_image_0000002815737794.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/xzxd6R3JQxak7i0bhP7zsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/DzNHvnF-Q1WiHOa8BN_gUQ/note_3.0-zh-cn.png)       
        
 当SwipeGesture和PanGesture同时绑定时，若二者是以默认方式或者互斥方式进行绑定时，会发生竞争。SwipeGesture的触发条件为滑动速度达到100vp/s，PanGesture的触发条件为滑动距离达到5vp，先达到触发条件的手势触发。可以通过修改SwipeGesture和PanGesture的参数以达到不同的效果。

@@ -4,7 +4,7 @@
 # textarea
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/rU2wMSiRTdShn0RuRV9AUg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/xM_N4uy3SVWcbfycgKb4yQ/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -165,4 +165,4 @@ change(e){
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/5kpSNt8fSTOaF5oqs4mCNQ/zh-cn_image_0000002838486273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/RfndHzguQXWf72Ruxg0Q9Q/zh-cn_image_0000002843780235.png)

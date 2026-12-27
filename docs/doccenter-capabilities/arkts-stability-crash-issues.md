@@ -28,7 +28,7 @@ Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005c5f09a280
      
 应用通过[OH_NativeXComponent_RegisterCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-interface-xcomponent-h#oh_nativexcomponent_registercallback)接口注册的[OH_NativeXComponent_Callback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent-callback)回调函数对象以裸指针形式保存在XComponentPattern对象中。这些回调的生命周期由应用控制。如果应用提前销毁了OH_NativeXComponent_Callback回调函数对象，将导致裸指针指向非法内存，引发Use-After-Free问题。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/8z88BzCzQraQwU6_fUnxGA/zh-cn_image_0000002838523823.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Hot4oGQBTBq97XbL0NmKKA/zh-cn_image_0000002843777813.png)
      
 解决措施
      
@@ -74,13 +74,13 @@ OH_NativeXComponent使用裸指针管理。应用侧持有其裸指针。如果�
      
 应用闪退并生成如下jscrash崩溃栈：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/A5tXmo0tRFuqWpGhVk6lbg/zh-cn_image_0000002810523922.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/8pw79p3NQzOzuJ5kKAna7g/zh-cn_image_0000002815738024.png)
      
 可能原因
      
 报错发生在@Consume初始化阶段，原因是@Consume初始化时仅通过key匹配对应的@Provide变量。如果未找到对应的@Provide，就会出现报错（missing @Provide）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/t5lL4zE2S2CsmHLpUZ9dyQ/zh-cn_image_0000002838483855.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/CnYeIneOQGeFU6haOJHVpQ/zh-cn_image_0000002815578054.png)
      
 解决措施
      
@@ -98,17 +98,17 @@ OH_NativeXComponent使用裸指针管理。应用侧持有其裸指针。如果�
      
 应用闪退并生成如下jscrash崩溃栈：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/e4ywiIFQRCyTIoolcqhn6A/zh-cn_image_0000002810363928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Me8BfTLUSu2O5DC_-VYN3g/zh-cn_image_0000002843857797.png)
      
 从API version 23开始，添加对@Link数据源错误的校验，运行时错误变为编译期报错：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/QqtNH2QtTLSCnVFtQ-EmIw/zh-cn_image_0000002838523825.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/x_ekNHslRmGPGP6LsXhE8Q/zh-cn_image_0000002843777815.png)
      
 可能原因
      
 报错发生在@Link初始化阶段，原因是@Link初始化时会注册到父组件并调用父组件的addSubscriber方法。如果此时数据源的类型与@Link不完全一致，或者使用常量初始化@Link，会导致该方法无法调用，从而引发“is not callable”错误。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/1MuvBQUCQnax3sq8WH-7Ww/zh-cn_image_0000002810523924.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/fZM0im-0Ql69wB_sdPlJSA/zh-cn_image_0000002815738026.png)
      
 解决措施
      
@@ -126,13 +126,13 @@ OH_NativeXComponent使用裸指针管理。应用侧持有其裸指针。如果�
      
 应用闪退并生成如下jscrash崩溃栈：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Xxg7QpmvRoSHfb0RpfRBmg/zh-cn_image_0000002838483857.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/_MP60WZbSCi-9irS5A3UEw/zh-cn_image_0000002815578056.png)
      
 可能原因
      
 报错发生在@Provide初始化阶段，原因是@Provide重写需要声明allowOverride。声明后，别名和属性名都可以被覆盖。如果未声明且存在重复的别名或属性名，将导致错误（duplicate @Provide property with name xxxxx）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/PQwPD_NvSfeBvTczL0tzYQ/zh-cn_image_0000002810363930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/GHcSAWluTWSTtiDtJZ_ZJA/zh-cn_image_0000002843857799.png)
      
 解决措施
      

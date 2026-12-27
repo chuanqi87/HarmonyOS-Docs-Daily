@@ -443,12 +443,22 @@ runApp(appPath: string, argv: string[]): Promise<DataAppHandle>
  
 错误码：
  
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-confidentialspace)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-confidentialspace)。
   
 
 
  | 错误码ID  | 错误信息 
   
+ | 801  | 
+Capability not supported. Possible causes:
+ 
+1. The hardware does not support the capability.
+ 
+2. The chip does not support the capability.
+ 
+3. A dependent service feature is not supported.
+  
+ 
  | 1028700001  | Invalid argument. 
  
  | 1028700002  | Signature file does not exist. 

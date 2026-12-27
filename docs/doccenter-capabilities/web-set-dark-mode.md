@@ -64,7 +64,7 @@ div {
        
 图1 color-scheme效果图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/a7W0qmGaQ5mqQvhweCLMRA/zh-cn_image_0000002810363992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/w2X2ZfsPSYaUYhKJZGaK1A/zh-cn_image_0000002843857861.png)
       
       
 -        
@@ -102,7 +102,7 @@ color-scheme可声明网页配色方案，切换网页元素的默认样式。�
        
 图2 prefers-color-scheme效果图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/oW0ynnNmQ8qmP7OE1ve3fg/zh-cn_image_0000002838523889.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/wwA65q6bSLWglEUarY1UmA/zh-cn_image_0000002843777879.png)
       
      
     
@@ -118,7 +118,7 @@ color-scheme可声明网页配色方案，切换网页元素的默认样式。�
      
 在强制深色模式下，高亮度色值将被转换为适合低光环境的色值，低亮度色值则保持不变。具体色值转换算法沿用Chromium内核标准，随Chromium内核的更新迭代。色值转换只针对不支持深色配色方案的元素。如果网页全局声明支持深色配色方案，则整个网页的色值均不会被Web转换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/WaWlUCkbRbK-_3Z-YgSZgw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/KffkQdukSy-xy5Ue65VKVg/note_3.0-zh-cn.png)       
        
 若在@media(prefers-color-scheme: dark)中定义了元素的深色样式但未通过color-scheme声明支持深色配色方案，Web会在该深色样式的色值基础上进行转换，如表1所示。
       
@@ -190,7 +190,7 @@ darkModePage.html页面在深色模式关闭、深色模式开启及强制深色
      
 图3 Web深色模式和强制深色模式效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/2sJzQazITT-fWPsv7wpgRQ/zh-cn_image_0000002810523988.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/6CKlvJP0QiKD-nHY7M_QKw/zh-cn_image_0000002815738090.png)
     
     
      []()[]()     

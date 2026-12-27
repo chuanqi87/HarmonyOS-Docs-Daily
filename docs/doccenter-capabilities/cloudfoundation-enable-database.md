@@ -14,14 +14,14 @@
 - 
 点击左上角切换至项目控制台，在项目列表中点击需要开通云数据库的项目。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7ukjZaTnRwymcH4W3pXCHw/zh-cn_image_0000002810364814.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Qu4kdBpoQKuOQ49ENL34zw/zh-cn_image_0000002843858683.png)
   
 
 - 
 左侧导航栏选择“开放能力配置 > 云数据库”，进入云数据库页面，点击“立即开通”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/BAIg1fzBS4SPNS-2jIS1Ng/zh-cn_image_0000002838524711.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nMM4eex7SjWH-ELdCNI9YA/zh-cn_image_0000002843778703.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/8jjopSoYR4mKQPDsMfOBDA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/g6W7jQeaQhmRzTaUVVrs4A/note_3.0-zh-cn.png) 
  
 如果开发者此时未设置数据处理位置，系统会自动弹出提示框提示开发者进行设置，具体请参见[设置数据处理位置](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-data-location-0000002277923065#section154810363471)。

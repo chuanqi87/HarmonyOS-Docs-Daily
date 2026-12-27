@@ -92,7 +92,7 @@ struct updaterDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/u4JCgpIhRXCmh91RyQjnHQ/zh-cn_image_0000002838483725.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/M37RZHJ8T8ODHZ462DMy2A/zh-cn_image_0000002815577924.gif)
     
     
      []()[]()     
@@ -138,4 +138,4 @@ struct updaterDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/3ynsLUYrRwGqoZXKR4oW7Q/zh-cn_image_0000002810363798.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/4lgVOITLTyuMKNkRmXOeEA/zh-cn_image_0000002843857667.gif)

@@ -4,7 +4,7 @@
 # MultiWindowEntryInAPP (应用内多窗)
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/zswGj0ybSgixQfmLlC9qMg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ukrx9FTUS0ediQkxqCGVYQ/note_3.0-zh-cn.png) 
  
 依赖全景多窗特性，只有当前设备及屏幕状态支持全景多窗，才支持设置此功能。目前支持全景多窗的设备形态有：
   
@@ -37,7 +37,7 @@ MultiWindowEntryInAPP组件承载单应用多窗口并行逻辑的实现，应�
 []()[]()
 #### 导入模块
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1aqCpnGfQz2IleiOP2RSoA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/acqofzE2TfGtYRV_VEDR0Q/note_3.0-zh-cn.png) 
  
 
 - MultiWindowEntryInAPPAttribute是用于配置MultiWindowEntryInAPP组件属性的关键接口。6.0.1(21)及之前版本，导入MultiWindowEntryInAPP组件后需要开发者手动导入MultiWindowEntryInAPPAttribute，否则会编译报错。从6.0.2(22)版本开始，编译工具链识别到导入MultiWindowEntryInAPP组件后，会自动导入MultiWindowEntryInAPPAttribute，无需开发者手动导入。
@@ -233,7 +233,7 @@ MultiWindowEntryInAPP组件标题文本参数。
 
 支持大部分[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/WfXnYIuJRgOowJM0la28QA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/zLwlPb5tTBW3EQNT2m_mSw/note_3.0-zh-cn.png) 
  
 width、height、size属性暂不支持百分比。
   
@@ -247,7 +247,7 @@ width、height、size属性暂不支持百分比。
 
 支持大部分[通用事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-events)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/QYEXVVVdRcC6muNtGigUZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/FmmmB3zyTjuhgVED1_HgWA/note_3.0-zh-cn.png) 
  
 该组件暂不支持onClick事件，如要监听点击请使用onTouch事件。
   
@@ -298,4 +298,4 @@ struct MultiWindowEntryInAPPTest {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/slfWMpgxToSwxtRHYxrmvg/zh-cn_image_0000002838526575.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/eYGbP9w_QMSzJEYPPLj5MQ/zh-cn_image_0000002815580806.jpg)

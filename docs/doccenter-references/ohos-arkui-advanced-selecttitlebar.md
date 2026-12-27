@@ -6,7 +6,7 @@
 
 下拉菜单标题栏包含一个下拉菜单，可用于页面之间的切换；可用于一级页面、二级及其以上界面（配置返回键）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/HwbDyICsSyOJmocekWMR4g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/XAWJyKGjTg6yKZ0ffbZiXw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -87,7 +87,7 @@ SelectTitleBar({selected: number, options: Array<SelectOption>, menuItems?: Arra
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/pSHDXr_aQ6CgXelnE82qMw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/V-DyusyTTiyFT-KADi_6kg/note_3.0-zh-cn.png) 
  
 入参对象不可为undefined，即SelectTitleBar(undefined)。
   
@@ -298,7 +298,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EGYcaFsqRg69aL5zF8y90g/zh-cn_image_0000002838486191.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/LIQVdAycTFuG75B3uVKetw/zh-cn_image_0000002843780153.png)
  
   
 []()[]()
@@ -431,7 +431,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/pAUxbR0sR0mJSsbzI0nL6Q/zh-cn_image_0000002810366264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ZN9RO4CsRx2TMIN3yPJPJA/zh-cn_image_0000002815740364.png)
  
   
 []()[]()
@@ -570,4 +570,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/WSCXjtz5RhmpeimXoh2PwQ/zh-cn_image_0000002838526163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/4CIYeQbyQhOGAUdEmhFB0A/zh-cn_image_0000002815580394.png)

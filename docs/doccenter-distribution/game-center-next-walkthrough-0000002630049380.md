@@ -8,22 +8,8 @@
  
 []()[]()
 #### 展示场景
- 
 
-
- | 
-详情页——攻略
-   | 
-圈子——攻略站
-   |    
- 
- | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/U2NGmfmCSWKUiPSjd8jI7w/zh-cn_image_0000002630405756.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/w_A8DgfeS7KhbCeX3fyJrg/zh-cn_image_0000002660645009.png)
-   |    
-  
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/QTS3ggpKT8WORTQAgY2C6w/zh-cn_image_0000002791319872.png)
  
  
 []()[]()
@@ -39,7 +25,7 @@
 []()[]()
 #### 在玩页面搭建流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/RX_OZ3g8S2qRUWZ5s2V11Q/zh-cn_image_0000002630245848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/y7LMbPaETauxv-QvMQqMlg/zh-cn_image_0000002630245848.png)
   
 
 
@@ -118,14 +104,14 @@
 #### [h2]新建内容场景
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/anz4KFs7TleHzqm1CZBa9w/zh-cn_image_0000002738027504.png)，在筛选列表中选择应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/QanyJ14-ROq82OYn2f4rWg/zh-cn_image_0000002738027504.png)，在筛选列表中选择应用。
 
 - 选择“推广运营 > 内容运营 > 在玩服务管理 > 内容场景管理”，点击“创建内容场景”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/rw1EQX70Qa2YQEP3b5KEmg/zh-cn_image_0000002767707085.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/NCedI2eqTL66SDrz0JxkQg/zh-cn_image_0000002767707085.png)
  
 
 - 在“ 创建内容场景”弹窗中填写“场景名称”，点击“确定”完成创建。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ZHTPih5VRQuetFztQ9YkYQ/zh-cn_image_0000002630405758.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/CVKD9_aeTVGx0AMo26phyg/zh-cn_image_0000002630405758.png)
  
 
  
@@ -136,18 +122,18 @@
 创建好内容场景后，您可在该内容场景下添加、删除子内容。
  
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/h-DqSQ7CRK6v7RHBRhqOfw/zh-cn_image_0000002767547125.png)，在筛选列表中选择需要编辑子内容的应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/gXToLgguS-Ku0nWsFWPdEA/zh-cn_image_0000002767547125.png)，在筛选列表中选择需要编辑子内容的应用。
 
 - 选择“推广运营 > 内容运营 > 在玩服务管理 > 内容场景管理”，在内容场景列表“操作”列点击“编辑子内容”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/1vb-8FvDT8KOSsHtooMPjA/zh-cn_image_0000002660645011.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/lpZNULQOTbWalXcfFYShng/zh-cn_image_0000002660645011.png)
  
 
 - 在“编辑子内容”页面可通过“查询添加”和“导入”两种方式添加子内容。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/8JI_Ys5YRuGl6PFFGC11gg/zh-cn_image_0000002630245850.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Vn_52STwTQaK0XTjzQDIYg/zh-cn_image_0000002630245850.png)
  
 
 - 查询添加
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/cNGcM2-pQGS5ys_tLtiqCQ/zh-cn_image_0000002660525083.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ylHEx-mNRXuHXHGgwyximw/zh-cn_image_0000002660525083.png)
  
 支持通过内容发布时间、内容ID等条件查询子内容，点击列表“操作”列“添加”添加单条子内容或勾选多条后点击“批量添加”。
  
@@ -172,14 +158,14 @@
 #### [h2]新建在玩页面
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/BPiICWdEQqKtAeUQeoV3Jg/zh-cn_image_0000002738187856.png)，在筛选列表中选择需要新建在玩页面的应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ntQ3GGN_TqmOrMHZhGvFmg/zh-cn_image_0000002738187856.png)，在筛选列表中选择需要新建在玩页面的应用。
 
 - 选择“推广运营 > 内容运营 > 在玩服务管理 > 页面样式管理”，点击“创建在玩服务页面”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/iHN2jbK9R7qCVOL11ID4dQ/zh-cn_image_0000002767547435.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/a8mrdoGlQkCbSFqi5j1bfQ/zh-cn_image_0000002767547435.png)
  
 
 - 在“页面样式管理”详情页按照提示填写信息，完成后点击“提交审核”或者“保存草稿”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/hcNDooHJTmWNVNG94eJOlw/zh-cn_image_0000002660645013.png) 
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/ehJVFnEbQUqfv4C0WUzasg/zh-cn_image_0000002660645013.png) 
 
 
  | 
@@ -229,7 +215,7 @@
  
 头图示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/EqJkBwSSShmVZXbMO6k_nw/zh-cn_image_0000002630245852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/1CymvtHLTyaRpcasI4vRjg/zh-cn_image_0000002630245852.png)
  
 头图蒙层如何处理？
  
@@ -237,7 +223,7 @@
 - 取头图主色为C1(H1,S1,B1)
 
 - 根据C1的色相(H1)，来判断使用的颜色C
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0JXk_h8NSjuP9DpExtmbSw/zh-cn_image_0000002660525085.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/TX2kWU3VQo-phAZpjSJoSw/zh-cn_image_0000002660525085.png)
  
 
 - 根据颜色C做渐变蒙层
@@ -254,10 +240,10 @@
 您可对不处于审核状态的已创建在玩页面进行编辑，更新已填写内容。
  
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/JBBxN2TeTSWTumAKx6cKpA/zh-cn_image_0000002767547791.png)，在筛选列表中选择需要编辑在玩页面的应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/YPG6yHCsSuyEVMYaazQIzw/zh-cn_image_0000002767547791.png)，在筛选列表中选择需要编辑在玩页面的应用。
 
-- 选择“推广运营 > 内容运营 > 页面样式管理”，在页面列表“操作”列点击“编辑”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/-rwGyZkLTVKxkdo_Fo7uig/zh-cn_image_0000002738188320.png)
+- 选择“推广运营 > 内容运营 > 在玩服务管理 > 页面样式管理”，在页面列表“操作”列点击“编辑”。
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/yLjqY3JDSp6hBybhSKWkgA/zh-cn_image_0000002738188320.png)
  
 
  
@@ -267,13 +253,13 @@
 
 
 - 草稿
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RAJhLnqmSE-P8PFbvcjJGQ/zh-cn_image_0000002660645015.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/enJkBzEdQ0-4UHyOF4D7Fw/zh-cn_image_0000002660645015.png)
  
 创建页面编辑后点击“保存草稿”，页面为“草稿”状态，可再次进行编辑。
  
 
 - 审核中
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/PZprd9ueSzms4wzrupe88Q/zh-cn_image_0000002630245854.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/J9R8J3S-QHGfh_W_-c7qjA/zh-cn_image_0000002630245854.png)
  
 页面“提交审核”后为“审核中”状态，如需修改内容可点击“撤回”后再重新编辑。
  
@@ -281,25 +267,25 @@
  
 
 - 审核通过
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/lJ5F3HbdRXaayqCp9f56WA/zh-cn_image_0000002660525087.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/kY_7O1BJQuKtR-DAIMU2iw/zh-cn_image_0000002660525087.png)
  
 审核通过，页面将会直接在客户端展示上线。
  
 
 - 审核未通过
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/A5jK9MzAQ-e9KAjH8o0JHQ/zh-cn_image_0000002630405764.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/PtzwkYqkQNaZ_h_yact5QA/zh-cn_image_0000002630405764.png)
  
 若审核未通过，您需重新编辑内容后再提交。
  
 
 - 更新
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/0_d85LQETzq-S0fLC2wCPg/zh-cn_image_0000002660645017.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/pYIfglRwSp2AixZW7WKLHg/zh-cn_image_0000002660645017.png)
  
 已有审核通过上线的页面情况下可再次新建草稿在玩页面，提交审核通过后替换当前已上线在玩页面。
  
 
 - 已下线
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PVaYlvTERxC0MqZCtzJYig/zh-cn_image_0000002630245856.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/5qjVZYNMR2mD7RUyKiOcGw/zh-cn_image_0000002630245856.png)
  
 已上线的页面如果发现问题，运营会进行下架操作，您可以根据下线意见修改后重新提交。
  
@@ -316,16 +302,16 @@
 #### [h2]配置URL地址
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/UrPzllFySdq1p6NjhtuIKw/zh-cn_image_0000002738188564.png)，在筛选列表中选择需要配置URL地址的应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/WZlxLL2kQYKf8tD2ot8oOQ/zh-cn_image_0000002738188564.png)，在筛选列表中选择需要配置URL地址的应用。
 
 - 选择“推广运营 > 内容运营 > 在玩服务管理 > 战绩资产接入”，选择“url地址配置 > 数据拉取”。在“url地址配置”按照提示填写信息，填写完成后点击“下一步”到测试期。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/QYRAPJe4QY2OUfgBe5LD3g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/DDDKZnnBTWqdyqw_VTX-MA/note_3.0-zh-cn.png) 
 
 填写的URL地址要求以https://开头的有效的URL，不可以携带端口号，且不可以包含“..”、“@”等特殊字符。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/tsaN7trzSvW23xpbnl2_dA/zh-cn_image_0000002738028892.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/AdSd6vVIQh2lTZlbgVlhVg/zh-cn_image_0000002738028892.png)
   
 
 
@@ -381,23 +367,23 @@
  
 
 - 点击“新增账号”，在弹出的提示框内输入用于测试的华为账号的手机号或邮箱，点击“确认”添加测试账号。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/tZKHg9TgQ_GEjV5NIUVgBg/zh-cn_image_0000002767548551.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/L5EiNQBoRE6IdGS0w5cizg/zh-cn_image_0000002767548551.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/OS0vDQKSQ5Or0Qp6m40YCQ/zh-cn_image_0000002767708459.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/4HTl8cQrTKKi7jaNpjd4hQ/zh-cn_image_0000002767708459.png)
  
 
 - 点击“提交测试”，提交用于测试的华为账号。点击提交测试账号后，至多等待15分钟，可以在登录测试账号的华为手机上检查您的游戏上线战绩页面后的效果。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/zQR4ZjL-SSKIBSef2D_Vuw/zh-cn_image_0000002660645019.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/MSjabQXHQDSqhat_jW8oJw/zh-cn_image_0000002660645019.png)
  
 
 - 在游戏中心客户端验证页面效果没有问题后，在HarmonyOS 开发者中心“战绩资产接入 > url地址配置 > 数据拉取”页面中点击“已验证OK，正式上线”将当前战绩资产页面提交上线。如果出现问题需要进行调整，请点击“返回”回到配置期重新填写URL地址信息。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/QvgnkHakRw2Hgv0XUiomHQ/zh-cn_image_0000002630245858.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/5MqF570YSIOuo7PAvKA7uA/zh-cn_image_0000002630245858.png)
  
 
 - 正式上线后，您可以前往游戏中心客户端“在玩tab > 头部卡片”进行查看。如需重新配置相关地址，请在HarmonyOS 开发者中心“战绩资产接入 > url地址配置 > 数据拉取”页面中点击“一键返回”，返回配置期重新配置。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Re4snAJkT0qZSaqy-YvAAw/zh-cn_image_0000002660525091.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/eyEix89BSQiBgbS4AvJprg/zh-cn_image_0000002660525091.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ncdW0SE8TCmWgjfDiOZlYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/qJXk2RGBRaCJScYS310W0Q/note_3.0-zh-cn.png) 
 
 如果对战绩资产页面接入有疑问，请先咨询华为平台运营人员。
  
@@ -410,10 +396,10 @@
 #### [h2]上传游戏资源
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/vcYpff8qS8au9jvTSnus1g/zh-cn_image_0000002767708801.png)，在筛选列表中选择应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/9FxgI8tkQgy-rWjcaE9ukw/zh-cn_image_0000002767708801.png)，在筛选列表中选择应用。
 
 - 选择“推广运营 > 内容运营 > 在玩服务管理 > 战绩资产接入”，选择“游戏资源管理”。点击“上传资源”，在窗口内选择需要上传的资源。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/AaavE0QeQYeHXmvg2lViqA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/k3s-xHgPS56u5r1f3FY6Sg/note_3.0-zh-cn.png) 
 
 
 - 可批量上传多个文件，上传的资源名称重复时会对已有资源进行更新。
@@ -423,11 +409,11 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/oiRZAEA8SW-6aGPF6cNDuQ/zh-cn_image_0000002767708957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/WPG7eI0PT72EVUQeSKVnhg/zh-cn_image_0000002767708957.png)
  
 
 - 资源上传完成后，您可以在游戏资源管理页面查看资源信息和机审结果，以及对资源进行更换、删除操作。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/pp5bGk2fRnuOCAxXtqIMlw/zh-cn_image_0000002660645021.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/bDW3BELDTIy1-1kG5g-Hbw/zh-cn_image_0000002660645021.png)
  
 
  
@@ -443,4 +429,4 @@
 
 在玩编辑页面点击“前往创建”会打开魔方创意页面，魔方创意指导手册请参见[在玩服务魔方创意](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-creatives-ideas-0000001429732169)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/xkKFX6B0TcmubU1GjmEZSw/zh-cn_image_0000002630245860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/n6YuaanGRraJBpct-VL8Sg/zh-cn_image_0000002630245860.png)

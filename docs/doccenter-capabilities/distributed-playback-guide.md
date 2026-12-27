@@ -53,7 +53,7 @@ PC/2in1设备不支持发现PC/2in1设备。
 - 
 [AVCastController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avcastcontroller)：投播控制器，用于投播场景下，完成播放控制、远端播放状态监听等操作。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/4tsEgtOfTsO0t6JvuEevLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/PzVZjZbLSuqM2rt9Cb6V1A/note_3.0-zh-cn.png) 
  
 AVCastController由系统获取并返回，在设备连接成功后获取，在设备断开后不能继续使用，否则会抛出异常。
   
@@ -132,7 +132,7 @@ struct Index {
 - 
 设置媒体资源信息，注册基础播控回调，接入系统播控中心的基础播控。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/HLnO5hMBTGet_kRm7n_F4A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/8C25FNBrQ-e9YNzjk6l8QQ/note_3.0-zh-cn.png) 
   
 
 - 
@@ -194,7 +194,7 @@ struct Index {
 - 
 在需要投播的播放界面创建投播组件AVCastPicker。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/h2L3V3bqTjem1Z9XppXV2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/psNPHiKvTS2Dqud4IosMVw/note_3.0-zh-cn.png) 
   
 
 - 
@@ -249,7 +249,7 @@ export struct AVCastPickerComponent {
 - 
 注册AVSession投播控制回调。用于感知投播设备连接。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/fWE-s2qoTCOeKNv3elhn9w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/__HVUA4RT1ikkzFjCSUXVA/note_3.0-zh-cn.png) 
   
 下面代码展示设备连接成功后的相应的处理
   
@@ -329,7 +329,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 - 
 使用AVCastController进行资源播放。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/a-XWQJJ3QYiqxxH34A5MCA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Zf9X1zabSdSl121Ip2rtVA/note_3.0-zh-cn.png) 
   
 下面代码示例中的url仅作示意使用，开发者需根据实际情况，确认资源有效性并设置：
   
@@ -385,7 +385,7 @@ playItem() {
 - 
 使用AVCastController，监听控制命令和进行播放控制。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/MCoG9AKWQxuJCRyXuIyKcQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ZMG5vNsbT0SbbQO9D8p-_Q/note_3.0-zh-cn.png) 
   
 
 - 应用可以通过如下监听与控制指令，实现从应用内控制投播设备，及响应来自对端设备或者系统播控中心的控制。
@@ -465,7 +465,7 @@ controlListener() {
 - 
 申请投播长时任务，避免应用在投播时进入后台时被系统冻结，导致无法持续投播。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0StDra-mSQ22765lzk6STg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/yJyxE0V3S62goVhVznqgiw/note_3.0-zh-cn.png) 
   
 在申请长时任务时，需要在module.json5文件中：
   
@@ -716,7 +716,7 @@ export class GetLicense {
 
 系统投播功能支持用户将手机上的音视频无缝流转到其他设备（如PC/2in1设备、TV设备）上继续播放，实现跨终端自由切换。为简化开发流程，系统提供了标准化的音视频投播解决方案，开发者仅需配置资源信息、监听投播状态并实现播放控制（如播放、暂停等），即可快速集成该功能。
  
-具体可参考[音频投播](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast#section122641843162812) 与[视频投播](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast#section122641843162812)。
+具体可参考[音频投播](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast) 与[视频投播](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-vdeocast)。
  
   
 []()[]()

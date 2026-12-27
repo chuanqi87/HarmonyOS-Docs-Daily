@@ -35,6 +35,6 @@
 - 
 选择开发者的应用，点击实况窗-调测设备管理，根据[Push Token](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-get-token)添加调测设备后即可进行接入调测。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/wciA37MlQoOBcfftt3Bfjw/zh-cn_image_0000002838524855.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/2B0z85yUQXi6G-xuMN1o0g/zh-cn_image_0000002815579084.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/UdrGjBWbRnSdgEklDwiCdw/zh-cn_image_0000002810524952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/q3ZjgbJyToi6F3HyQhP-xw/zh-cn_image_0000002843858827.png)

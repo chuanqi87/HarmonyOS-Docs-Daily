@@ -23,7 +23,7 @@
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择“证书、APP ID和Profile”。
 
 - 在左侧导航栏选择“证书、APP ID和Profile > 证书”，进入“证书”页面，点击“新增证书”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/bCZZzWRYRCqQTXajhZJ3Zw/zh-cn_image_0000002628554532.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/GCic9aC4TUKEsm1Atrmuqw/zh-cn_image_0000002628554532.png)
  
 
 - 在弹出的“新增证书”窗口选择证书类型，填写要申请的证书信息，点击“提交”。
@@ -35,7 +35,7 @@
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)，选择“证书、APP ID和Profile”。
 
 - 在左侧导航栏选择“证书、APP ID和Profile > Profile”，进入“Profile”页面，点击右上角“添加”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/oJdY_2rOSMmihX8JE3AHMQ/zh-cn_image_0000002658913851.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_hQ_o3mxSiWWvi17w0cLkQ/zh-cn_image_0000002658913851.png)
  
 
 - 在“添加Profile”页面，选择证书，根据证书类型选择Profile类型，填写应用名称、Profile名称等必填信息。
@@ -55,17 +55,17 @@
  
 
 - 本地通过HDC命令即可安装的应用需要申请调试证书和调试Profile，登录HarmonyOS 开发者中心申请证书时，弹窗界面证书类型选择“调试证书”，如下：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/zBAHlXreTxWr4183zp0Cfg/zh-cn_image_0000002658793911.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ew8zjxo7RCuuvtDle9Y70Q/zh-cn_image_0000002658793911.png)
  
 
 - 调试证书除了登录HarmonyOS 开发者中心手动申请，也可以通过DevEco Studio自动签名方式从HarmonyOS 开发者中心申请。详细操作可参考[自动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto)。申请成功也可登录HarmonyOS 开发者中心查看，证书名称以“auto_debug”开头：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/r8IrIuFeTmG52LkXAbY4qw/zh-cn_image_0000002628394642.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/sDQrPYY7SqezgzK_5gKjLA/zh-cn_image_0000002628394642.png)
  
 
 - [申请调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)时，对应的证书类型选择“调试”。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/SPoGow2FSdGdi87bAUBjvQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/D5emGDaiQ5-ugZAcUU5CJA/caution_3.0-zh-cn.png) 
 
 每个账号最多可申请3个调试证书。
  
@@ -78,13 +78,13 @@
 []()[]()适用场景：上架应用市场。包括正式上架，非公开发布，公开测试，邀请测试等。
 
 - HarmonyOS应用上架应用市场必须申请发布证书和发布Profile，登录HarmonyOS 开发者中心申请证书时，弹窗界面证书类型选择“发布证书”，如下：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/BgLDrEwJRQieiO-0HwX-kA/zh-cn_image_0000002628554534.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/juR28yfPQi6DOHV_QBGlZg/zh-cn_image_0000002628554534.png)
  
 
 - [申请发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-release-profile-0000002248341090)时，对应的证书类型选择“发布”；[申请指定设备发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-internaltest-profile-0000002283260129)时，对应的证书类型也选择“发布”。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/nSvA49NzTMmSB2TuB-tAvQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/eZQECgqnSSOLfLa-NQoVQA/caution_3.0-zh-cn.png) 
 
 每个账号最多可申请3个发布证书。
  
@@ -98,14 +98,14 @@
 []()[]()适用场景：[发布In-house应用](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-inhouse-0000002281532696)。适用于在企业内部网络环境中分发专属应用给内部员工的场景，In-house应用不适合在任何公开渠道发布。
 
 - In-house应用打包需要申请In-house发布证书，登录HarmonyOS 开发者中心申请证书时，弹窗界面证书类型选择“In-house发布证书”，如下：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/NPXzPVC9ThyCgjyq3d09iw/zh-cn_image_0000002658913853.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/mIcSdzUDR-SZvXwIXx83fw/zh-cn_image_0000002658913853.png)
  
 
 - [申请In-house发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-inhouse-profile-0000002283340021)时，对应的证书类型选择“In-house发布”；[申请指定设备发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-internaltest-profile-0000002283260129)时，对应的证书类型也选择“In-house发布”。
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/09vDg-hVS4OmfZ1ZFnXtcQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/lZ05rPHUQuCvVDt269cZ4A/caution_3.0-zh-cn.png) 
 
 In-house受限开放。使用In-house发布前，需要分别完成账号和应用权限申请，详情参考发布In-house应用[准备工作。](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-inhouse-0000002281532696#section6267104872410)
  
@@ -118,14 +118,14 @@ In-house受限开放。使用In-house发布前，需要分别完成账号和应�
 []()[]()适用场景：涉及二进制程序，需使用华为颁发的二进制证书签名，才能在PC上正常运行。
 
 - 二进制程序需使用华为颁发的二进制证书签名，登录HarmonyOS 开发者中心申请证书时，弹窗界面证书类型选择“二进制证书”，如下：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/VE7EfvAiSq-Xry2iVvD3lg/zh-cn_image_0000002658793913.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rwfdkyDeQ2u5BsXoU3Pd8A/zh-cn_image_0000002658793913.png)
  
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3a5YqjVsTmi-NUSMeusZ7w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/XJtVdKF0SguqkS3PjAj8KQ/caution_3.0-zh-cn.png) 
 
-二进制证书目前为受限开放，如需体验可[申请开通权限](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-binary-cert-0000002408063605#section149371737114211)。
+二进制证书目前为受限开放，如需体验可[申请开通权限](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-binary-cert-0000002408063605)。
  
 二进制证书仅支持企业开发者使用，且每个账号最多可申请3个二进制证书。
  
@@ -136,14 +136,14 @@ In-house受限开放。使用In-house发布前，需要分别完成账号和应�
 []()[]()适用场景：发布企业MDM应用。
 
 - 发布企业MDM应用时，需要使用企业MDM应用发布证书和企业MDM应用发布Profile手动签名后，才能编译构建正式发布包。登录HarmonyOS 开发者中心申请证书时，弹窗界面证书类型选择“企业MDM应用发布证书”，如下：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/kkdxwiNIQbuJxHJyZrcWsQ/zh-cn_image_0000002628394644.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/OAeAoSDsTLKGMldlXD9DjQ/zh-cn_image_0000002628394644.png)
  
 
 - [申请企业MDM应用发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-enterprise-mdm-profile-0000002248341094)时，对应的证书类型选择“企业MDM应用发布”。
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/t2HwcaXlS-mkUM7hMSuTnA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/v9KmfHeeQvCmSdSKejlRlQ/caution_3.0-zh-cn.png) 
 
 企业MDM应用发布证书受限开放，需要满足[申请开通条件。](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-enterprise-mdm-cert-0000002283256801#section55531120183018)
  

@@ -10,7 +10,7 @@
     
 @Provider和@Consumer提供了跨组件层级数据双向同步的能力。在阅读本文档前，建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)。常见问题请参考[组件内状态变量常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq-inner-component)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/DlwwYTf8TNqXsCc3rQtvZA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/SwZrMv6vRqSfq1thP16bXg/note_3.0-zh-cn.png)      
       
 @Provider和@Consumer装饰器从API version 12开始支持。
       
@@ -29,7 +29,7 @@
      
 @Consumer，即数据消费方，可以通过绑定同样的key获取其最近父节点的@Provider的数据，当查找不到@Provider的数据时，使用本地默认值。图示如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/X5RP8_VjSQu51wE2nMaWUw/zh-cn_image_0000002838523085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/NKbCBzWaRs6yId1a-aWYGg/zh-cn_image_0000002815577318.png)
      
 @Provider和@Consumer装饰的数据类型需要一致。
      
@@ -121,7 +121,7 @@
      
 @Provider和@Consumer接受可选参数aliasName，没有配置参数时，使用属性名作为默认的aliasName。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/o7KmAeeWTL-f-fXXzNIazA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/nmcFNIQkRHG9Edxeh-8Rmg/note_3.0-zh-cn.png)       
        
 aliasName是用于@Provider和@Consumer进行匹配的唯一指定key。
       
@@ -264,7 +264,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/EHfjyn3fQ7WAuGy_us9aCg/zh-cn_image_0000002810523180.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/WKEMsZIgQTy1uJPy3goR7Q/zh-cn_image_0000002843857061.gif)
      
 未建立双向绑定
      
@@ -325,7 +325,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/_WbFx0plSve-s6WDKycJ1A/zh-cn_image_0000002838483115.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/cyOxmVFQT3yV38vyNA77yQ/zh-cn_image_0000002843777079.gif)
     
     
      []()[]()     
@@ -412,7 +412,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/EGFzgPt2S6S_Z1DqUoq_9g/zh-cn_image_0000002810363188.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/wCRwmU2sTpGFjFTFvGMExQ/zh-cn_image_0000002815737290.gif)
     
     
      []()[]()     
@@ -502,7 +502,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/bl6RBcFnTK6Zd65FZGvHsw/zh-cn_image_0000002838523087.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/qJwqHoreRFy-9G4rYG6fhQ/zh-cn_image_0000002815577320.gif)
     
     
      []()[]()     
@@ -618,7 +618,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/got7MjMmRW----N0ad3-OQ/zh-cn_image_0000002810523182.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/xTHX1s4qTTaTmOZdG6wTXw/zh-cn_image_0000002843857063.gif)
     
     
      []()[]()     
@@ -720,7 +720,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/rRJTLjKFTWy9mEP8MBh0ag/zh-cn_image_0000002838483117.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/n-svjIrbRH60NmIaTSniDQ/zh-cn_image_0000002843777081.gif)
     
     
      []()[]()     
@@ -770,7 +770,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/jxK6IgTlRWq8fCRDL1EIsA/zh-cn_image_0000002810363190.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/9Au_B3eSTJC0ND_BNt5F8Q/zh-cn_image_0000002815737292.gif)
     
     
      []()[]()     
@@ -850,7 +850,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/FOpsU7SuSm2V3JFuelld4w/zh-cn_image_0000002838523089.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/m6mNkuj-Sr60w-dLhL7mIg/zh-cn_image_0000002815577322.gif)
     
     
      []()[]()     
@@ -903,7 +903,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/GGoo46AIQ7CHJU8kjMVJ6w/zh-cn_image_0000002810523184.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/cYHq37dSRkGfXFLd9ivEqg/zh-cn_image_0000002843857065.png)
      
 上面的例子中：
      
@@ -981,7 +981,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/50aDkkIbSz-JMAIDFdaMXg/zh-cn_image_0000002838483119.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/SZAx19PPQ_-1Bwl8vUUK_Q/zh-cn_image_0000002843777083.gif)
      
 上面的例子中：
      
@@ -997,7 +997,7 @@ struct Child {
      []()[]()     
 #### [h2]@Consumer在跨BuilderNode场景下和@Provider建立双向同步过程
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8cSaoUpLTrOWux35eP4I_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/krojY4B7T-GE-o0QcClVtQ/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
       
@@ -1152,7 +1152,7 @@ struct TestRemove {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KpNacZy9RJyJwQsCzYkiMw/zh-cn_image_0000002810363192.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/jedOyO9gQPewCfk6KVQPtg/zh-cn_image_0000002815737294.gif)
      
 上面的例子中：
      

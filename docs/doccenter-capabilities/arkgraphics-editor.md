@@ -81,7 +81,7 @@ ArkGraphics Editor插件支持的主要功能如下：
 - 
 点击Plugins窗口的顶部设置按钮，选择Install Plugin from Disk...。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/64ACsa2BTJqK0hHLNQm2AQ/zh-cn_image_0000002838524565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/MnoPhqP7RkGYOKAcmJHouw/zh-cn_image_0000002843778557.png)
   
 
 - 
@@ -97,7 +97,7 @@ ArkGraphics Editor插件支持的主要功能如下：
   
 插件主要用来预览，当开发者需要进行3D编辑开发时，可点击“Open Ark Graphics Editor”打开3D编辑器对3D模型进行编辑。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/aMPOoRuQTMmkflO1l4y5bQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/__liBCOJRK2lMByITpIOfw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -121,7 +121,7 @@ Visual Studio 2022 Community已安装使用C++ 进行桌面开发的选项。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/QRWdgdxiTE-5j8miKnlgrw/zh-cn_image_0000002810524664.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/SEaeGoJjRY2HwcuL5N66lg/zh-cn_image_0000002815738766.png)
   
 
  
@@ -133,25 +133,25 @@ Visual Studio 2022 Community已安装使用C++ 进行桌面开发的选项。
 - 
 创建一个新工程或在已有工程下，右键工程名，选择New，选择Ark Graphics Editor Project。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/mGgQY_yER-6Q4jchzCYMyw/zh-cn_image_0000002838484597.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vXc72VsDSySfT4eTtLGwkw/zh-cn_image_0000002815578796.png)
   
 
 - 
 输入3D资源工程名。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/rKrnVl2jSDCfbwSblcSjyA/zh-cn_image_0000002810364670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/NfVPQAKPR4y1ValpESd5UA/zh-cn_image_0000002843858539.png)
   
 
 - 
 双击default.scene，可显示创建的3D场景资源。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/sVgJaDE0SSmCXwQTyjl6ew/zh-cn_image_0000002838524567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/FCOtekPMQVqJnUmZIBoUrw/zh-cn_image_0000002843778559.png)
   
 
 - 
 点击右下角Editor，可打开编辑器编辑3D资源，编辑保存后，可显示编辑后的资源。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/XVUA9LH7RBmdcO9-PWZXZg/zh-cn_image_0000002810524666.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/oJcbbGMaRNKLaRnCJit0-A/zh-cn_image_0000002815738768.png)
   
 
 - 
@@ -237,6 +237,6 @@ struct Index {
 - 
 完成以上操作后，可在真机运行工程，观察3D资源加载效果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/XqYzlU3HRHG2O_LhJ5XqaA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/NPV4Qm2cQ3mG-NQcE3jjwQ/note_3.0-zh-cn.png) 
   
 编辑器生成的3D资源文件，目前只支持在HarmonyOS 6.0.0及以上版本的设备上加载呈现。

@@ -6,7 +6,7 @@
     
 点击日期弹出日历选择器弹窗，可在弹窗内选择日期。适用于需要在应用中进行日期选择的场景，如日程管理、预订系统、表单填写等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/kS2kb2TrR8iyAYOQqnQFIw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/0IL8eW09T5ydXw1HMTk8Ug/note_3.0-zh-cn.png)      
       
        
 -         
@@ -279,7 +279,7 @@ static show(options?: CalendarDialogOptions): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/9Rc7n6uSRSu-FKkvfK5eMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/hkrWxxBmScq4Q8SubPtPeg/note_3.0-zh-cn.png)       
        
 在应用窗口缩小过程中，弹窗的宽度会被不断压缩，当缩小到一定程度时会导致其内容无法完整显示，保证CalendarPickerDialog内容能够完整显示的最小窗口宽度为386vp。
       
@@ -345,7 +345,7 @@ struct CalendarPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/zkpUax6bRVWqGYRZpwRHUw/zh-cn_image_0000002838526059.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/bEiWinFKRrScNzVCngwOGQ/zh-cn_image_0000002815580288.gif)
     
     
      []()[]()     
@@ -403,7 +403,7 @@ struct CalendarPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/B41ayhvvTZOSM-5hRd1nLA/zh-cn_image_0000002810526156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/3zppa47nTQysYRe_UqhX5w/zh-cn_image_0000002843860031.png)
     
     
      []()[]()     
@@ -455,7 +455,7 @@ struct CalendarPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/QFVKcBtOSHW2xHnEqKS8jw/zh-cn_image_0000002838486089.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/-1I40L0rRSaqw3Y6d_ShbQ/zh-cn_image_0000002843780051.gif)
     
     
      []()[]()     
@@ -491,7 +491,7 @@ struct CalendarPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/gvwy2j1LQ_KgH6svI_25lQ/zh-cn_image_0000002810366162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/yDecNj5YTVWVTysOVEhlyw/zh-cn_image_0000002815740260.png)
     
     
      []()[]()     
@@ -526,7 +526,7 @@ struct CalendarPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/NZzcPjdJQJy7SgbsQZJBbw/zh-cn_image_0000002838526061.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/jHi3EKPWSHWlvgoyu09-6A/zh-cn_image_0000002815580290.gif)
     
     
      []()[]()     
@@ -560,7 +560,7 @@ struct CalendarPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/je6zgHYOT2yYULBOrApGPA/zh-cn_image_0000002810526158.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Iv0Ffjr9QAKzYtQWXS4rfQ/zh-cn_image_0000002843860033.gif)
     
     
      []()[]()     
@@ -601,7 +601,7 @@ struct CalendarPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/KouYEf3tS1yUL-KjkDlyLg/zh-cn_image_0000002838486091.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/F55HJS6YQeC_FgraQmezHg/zh-cn_image_0000002843780053.png)
     
     
      []()[]()     
@@ -643,7 +643,7 @@ struct CalendarPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/m6NIvA_ISYaUUlB3n7YgdQ/zh-cn_image_0000002810366164.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/pHyY3im8T5aOTPg3kuc_LA/zh-cn_image_0000002815740262.png)
     
     
      []()[]()     
@@ -683,4 +683,4 @@ struct CalendarPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/wQfM9_1tTrSz848G0B4xbw/zh-cn_image_0000002838526063.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/qPAcVzeVSkaOte4j16hcuw/zh-cn_image_0000002815580292.gif)

@@ -4,7 +4,7 @@
 # search
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/MREAgxuwS-2C6_F25WbGkw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/a676MhIgQc6E27HfXEatdg/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -138,4 +138,4 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/PqoZiyTeSJSpeczV9ACgUw/zh-cn_image_0000002838526241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/xp9A--JfQNyB2TIDxA-3JA/zh-cn_image_0000002815580472.png)

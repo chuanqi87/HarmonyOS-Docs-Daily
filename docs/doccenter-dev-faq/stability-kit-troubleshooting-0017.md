@@ -118,7 +118,7 @@ HeapRegionAllocator::AllocateAlignedRegion: allocate 256KB heap region failed
 
 - nolog版本可订阅js_heap快照，参考[nolog版本订阅js_heap快照](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events-arkts#nolog版本订阅js_heap快照)。
 
-- 命令行可启用JsLeakWatcher进行泄漏检测，参考[JsLeakWatcher](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-js-leak-watcher#section18970171812512)。
+- 命令行可启用JsLeakWatcher进行泄漏检测，参考[JsLeakWatcher](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-js-leak-watcher)。
 
  
  

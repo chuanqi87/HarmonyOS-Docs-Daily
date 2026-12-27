@@ -21,7 +21,7 @@ A：可以通过以下方式安装：
 注：从API version 22开始，支持安装APP包，即第2步打包APP即可。
  
 
-- 通过[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/?ha_source=sousuo&ha_sourceId=89000251)安装：连接真机后，选择实用工具，点击开始投屏，点击右侧安装应用即可选择HAP包进行安装。
+- 通过DevEco Testing安装：连接真机后，选择实用工具，点击开始投屏，点击右侧安装应用即可选择HAP包进行安装。
 
 - 通过应用市场能力安装：[指定设备发布](https://developer.huawei.com/consumer/cn/doc/app/agc-help-internal-test-0000002270709477)将应用发布上传至您的服务器或者第三方云上，团队参与测试的人员可以将应用下载到授权的设备上测试。
 

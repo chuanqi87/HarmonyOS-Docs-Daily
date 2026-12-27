@@ -8,7 +8,7 @@
  
 该能力常用于图片分享中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/wVgwFYPPQ5OEHgNSw75K7w/zh-cn_image_0000002810364520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9nYiSagqQcGc7o6SrCf8bw/zh-cn_image_0000002843858389.png)
   
 []()[]()
 #### 规格说明

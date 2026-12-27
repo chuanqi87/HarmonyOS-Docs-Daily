@@ -43,7 +43,7 @@ Navigation组件结构较为复杂，包含几个关键概念：
      
 图1 Navigation总体架构图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/GVgX_kPzSrWrc-Zx8_eWcQ/zh-cn_image_0000002810363318.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/zVQjzP7tQXyhT629IKkzXg/zh-cn_image_0000002843857191.png)
      
 此外Navigation提供两种布局模式：单栏模式、分栏模式，不同模式下的结构如下。
      
@@ -55,9 +55,9 @@ Navigation组件结构较为复杂，包含几个关键概念：
        
 图2 单栏布局示意图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/1sf06bW-QtOfYHQrpgyJlg/zh-cn_image_0000002838523217.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/wj0YAXxeQOieCrA4cqA6jw/zh-cn_image_0000002843777209.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/TqvgK4-eTSi0IAEjRcKj3Q/zh-cn_image_0000002810523314.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/IIlJUJObTz28wm3_yWiyrw/zh-cn_image_0000002815737420.jpg)
       
       
 -        
@@ -67,9 +67,9 @@ Navigation组件结构较为复杂，包含几个关键概念：
        
 图3 分栏布局示意图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/FpzMlg2uSTu7OI9jAJBWlg/zh-cn_image_0000002838483247.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/d4cZDp6cTCinSXxqirDQAA/zh-cn_image_0000002815577450.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/dWT_9hpZS5--csEIwA9OTA/zh-cn_image_0000002810363320.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/UcCiugpRRzCuQaC6UQkMKQ/zh-cn_image_0000002843857193.jpg)
       
      
     
@@ -211,7 +211,7 @@ NavPathStack也支持开发者继承并复写相关路由操作方法。NavPathS
      
 标题栏在界面顶部，用于呈现界面名称和操作入口，Navigation组件通过[title](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#title)属性设置标题内容，通过[titleMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#titlemode)属性设置标题栏模式。NavDestination同样支持[title](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#title)属性用于设置标题内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Bss_t3UsTyOjCd6nAqGrKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/2fEH1WdzSXOdJ_4KeZ7bvw/note_3.0-zh-cn.png)       
        
 Navigation未设置[title](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#title)、[titleMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#titlemode)、[menus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#menus)等与标题、菜单栏相关的属性时，即使将[hideBackButton](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#hidebackbutton)设置为false，返回按钮也不会展示。
       
@@ -225,7 +225,7 @@ Mini模式：
        
 图4 Mini模式标题栏
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/bZt1ly54ROawq_olaWcHYg/zh-cn_image_0000002838523219.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/eCt_f_EqTUOZbkH9pmZ7pQ/zh-cn_image_0000002843777211.jpg)
        
 ```TypeScript
 Navigation() {
@@ -242,7 +242,7 @@ Full模式：
        
 图5 Full模式标题栏
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/QXNd6OiaTraG5IZ14rFyPw/zh-cn_image_0000002810523316.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/viAvGW-ZR-CsbL0hE10A_g/zh-cn_image_0000002815737422.jpg)
        
 ```TypeScript
 Navigation() {
@@ -261,7 +261,7 @@ Navigation() {
      
 图6 设置了3个图标的菜单栏
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/sFuhz-KGSj-NATsfHn1p7g/zh-cn_image_0000002838483249.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/pL2BbcaTQ-GQMpNVPBeRwA/zh-cn_image_0000002815577452.jpg)
      
 ```TypeScript
 let menuItem: NavigationMenuItem  = {
@@ -293,7 +293,7 @@ let menuItem: NavigationMenuItem  = {
      
 图7 设置了4个图标的菜单栏
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/DidqSLjMRLy_0_rNBGK9Fw/zh-cn_image_0000002810363322.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rwkRSIb7RXyT3x_6JC4ypw/zh-cn_image_0000002843857195.jpg)
      
 竖屏状态下菜单栏，最多支持显示3个图标，当图标超过3个时，多余的图标会被放入自动生成的更多图标。
      
@@ -319,7 +319,7 @@ let menuItem: NavigationMenuItem  = {
      
 图8 工具栏
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/i-iTdkTxTeG4sQR3f7Z-KA/zh-cn_image_0000002838523221.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/NVEzVSt5R-uaB99Ad7GumA/zh-cn_image_0000002843777213.jpg)
      
 ```TypeScript
 let toolTmp: ToolbarItem = {

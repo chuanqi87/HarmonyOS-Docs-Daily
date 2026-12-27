@@ -15,13 +15,13 @@
      
 接入熄屏导航能力的应用可在设备熄屏后，在设备熄屏界面实时展示行进路线、运动轨迹、里程及耗时等核心信息。应用可自定义显示的数据项，当前支持12种数据选项供灵活配置。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/5yfcDtBwQ5SfQyhCDpWwZg/zh-cn_image_0000002838484309.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/CYP4tpKXSIiLUi3Ybdg6Mw/zh-cn_image_0000002815578508.png)
     
     
      []()[]()     
 #### [h2]开发流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7UqBYrpzQJmNozCcEqzw_w/zh-cn_image_0000002810364382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/C_lQem78R0mq8fDNC1uj7Q/zh-cn_image_0000002843858251.png)
      
 流程说明：
      
@@ -291,7 +291,7 @@ try {
 -        
 调用[updateAodViewData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/aodnavigation-aodnavimanager#aodnavimanagerupdateaodviewdata)更新熄屏导航界面视图数据。
        
-当应用休眠策略为保活时，在设备从亮屏切换至熄屏且应用收到AOD_NAVI_ENTER回调后，应用需定时调用此方法以更新熄屏导航视图数据。请注意，定时刷新的频率不得高于1秒/次。
+当应用休眠策略为保活时，在设备从亮屏切换至熄屏且应用收到AOD_NAVI_ENTER回调后，应用需定时调用此方法以更新熄屏导航视图数据。请注意，定时刷新的频率不得高于1次/秒。
        
 ```typescript
 const aodViewData: aodNaviManager.AodViewData = {

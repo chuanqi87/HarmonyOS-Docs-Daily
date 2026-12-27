@@ -35,7 +35,7 @@ LLM由开发者自行选择，问答支持的语言受选择的LLM影响。
      []()[]()     
 #### 接口说明
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/4Zt0vmrpTJSmDAvso2zrrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/hxoGtIHDRICnOx6L3TIB3A/note_3.0-zh-cn.png)       
        
 接口需在页面或自定义组件生命周期内调用。
       
@@ -434,4 +434,4 @@ hilog.info(0, TAG, 'after streamRun, before responseInStream');
      []()[]()     
 #### 流式问答调用流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/doK7ivckQ_-tVdcQ4fD6Qw/zh-cn_image_0000002810524080.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/0kh4phYeRT6gQ_JpMKnipg/zh-cn_image_0000002815738182.png)

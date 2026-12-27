@@ -691,7 +691,7 @@ ArkWeb_BlanklessInfo OH_NativeArkWeb_GetBlanklessInfoWithKey(const char* webTag,
      
 获取页面首屏加载预测信息（详细说明见[ArkWeb_BlanklessInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-web-arkweb-blanklessinfo)），并开始本次加载过渡帧生成，应用根据此信息确定是否需要启用无白屏加载。必须与[OH_NativeArkWeb_SetBlanklessLoadingWithKey](#oh_nativearkweb_setblanklessloadingwithkey)接口配套使用，并且必须在触发加载页面的接口之前调用。需在WebViewController与Web组件绑定后才能使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/F5wu7qGvTF-efvBovdZIUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/R9JKyU4iRPC2T4k0KD4W-A/note_3.0-zh-cn.png)       
        
         
 - 持久缓存容量：默认大小为30MB（约30页），可以通过接口[OH_NativeArkWeb_SetBlanklessLoadingCacheCapacity](#oh_nativearkweb_setblanklessloadingcachecapacity)设置缓存容量，具体见该接口说明。超过容量时根据LRU（Least Recently Used，淘汰不常用缓存的策略）机制更新缓存。自动清理超过7天的持久缓存数据，缓存清除后第三次加载页面开始有优化效果。
@@ -755,7 +755,7 @@ ArkWeb_BlanklessErrorCode OH_NativeArkWeb_SetBlanklessLoadingWithKey(const char*
      
 根据页面首屏加载预测信息动态决定是否启用无白屏加载时使用，例如当相似度预测值较高时启用无白屏加载优化，当相似度较低时不启用以避免资源浪费。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7Lahku9BQumPS4KUqvsT4g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/puXDROdaS7iqwthaW9GcaA/note_3.0-zh-cn.png)       
        
         
 - 需在触发页面加载的接口之后调用。其他约束同[OH_NativeArkWeb_GetBlanklessInfoWithKey](#oh_nativearkweb_getblanklessinfowithkey)。
@@ -819,7 +819,7 @@ void OH_NativeArkWeb_ClearBlanklessLoadingCache(const char* key[], uint32_t size
      
 在小程序或Web应用场景中，当页面加载时内容变化显著，可能会出现一次明显的跳变。若对此跳变有所顾虑，可使用该接口清除页面缓存。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ZAB6x2YrTlu8OoxVPec0rw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/kvpBk36ySzKOPyBIXAhIKg/note_3.0-zh-cn.png)       
        
         
 - 清除之后的页面，需在第三次加载页面时才会产生优化效果。
@@ -993,7 +993,7 @@ void OH_NativeArkWeb_LazyInitializeWebEngineInCookieManager(bool lazy)
      
 设置是否延后初始化ArkWeb内核，不调用该方法时，默认不延后初始化ArkWeb内核。典型使用场景：应用启动时暂不需要使用Web功能，希望延迟内核初始化以节省启动资源；应用只需要使用CookieManager而暂时不需要Web组件渲染等。该接口为全局静态方法，须在使用ArkWeb组件和初始化ArkWeb内核前调用，否则该设置无效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/W9dXVKMUTgy1i-KIR2IeaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/P7_DNfeNR0mBO2oIvlPUGA/note_3.0-zh-cn.png)       
        
         
 - 该接口为全局静态方法，须在使用ArkWeb组件和初始化ArkWeb内核前调用，否则该设置无效。
@@ -1043,7 +1043,7 @@ void OH_ArkWebCookieManager_FetchCookieAsync(const char* url, bool incognito, bo
         
           | bool includeHttpOnly          | 标记为HTTP-Only属性的cookies是否包含在cookieValue。true表示包含，false表示不包含。        
         
-          | bool includePartitionedCookies          | 标记为Partitioned属性的cookies是否包含在cookieValue。true表示包含，false表示不包含。        
+          | bool includePartitionedCookies          | cookieValue中是否包含第一方partitioned cookies。true表示包含，false表示不包含。        
         
           | [OH_ArkWeb_OnCookieFetchCallback](#oh_arkweb_oncookiefetchcallback) callback          | 获取cookies完成后执行该回调。        
              
@@ -1075,7 +1075,7 @@ ArkWeb_ErrorCode OH_ArkWebCookieManager_FetchCookieSync(const char* url, bool in
         
           | bool includeHttpOnly          | 标记为HTTP-Only属性的cookies是否包含在cookieValue。true表示包含，false表示不包含。        
         
-          | bool includePartitionedCookies          | 标记为Partitioned属性的cookies是否包含在cookieValue。true表示包含，false表示不包含。        
+          | bool includePartitionedCookies          | cookieValue中是否包含第一方partitioned cookies。true表示包含，false表示不包含。        
         
           | char** cookieValue          | 获取与URL对应的cookies。函数将为cookieValue分配内存，开发者必须通过[OH_ArkWeb_ReleaseString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkweb_releasestring)释放该字符串。        
              
@@ -1087,7 +1087,7 @@ ArkWeb_ErrorCode OH_ArkWebCookieManager_FetchCookieSync(const char* url, bool in
                
           | 类型          | 说明        
                       
-          | [ArkWeb_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-error-code-h#arkweb_errorcode) errorCode          |           
+          | [ArkWeb_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-error-code-h#arkweb_errorcode)          |           
 返回值错误码。
           
 [ARKWEB_SUCCESS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-error-code-h#arkweb_errorcode) 获取cookies成功。

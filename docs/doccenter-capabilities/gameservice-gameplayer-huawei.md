@@ -45,7 +45,7 @@
      
 请参考[APP核准（APP备案）指引](https://developer.huawei.com/consumer/cn/doc/App/50130)完成游戏备案。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/QWs8L0udQqO5nKHAMchlDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-DNiRJLjSMelWF3iuj8AbA/note_3.0-zh-cn.png)       
        
 HarmonyOS 4及以下游戏与HarmonyOS 5.0及以上游戏要求分别申请备案。
       
@@ -75,7 +75,7 @@ HarmonyOS 4及以下游戏与HarmonyOS 5.0及以上游戏要求分别申请备�
      
 AppGallery Connect会自动生成证书对应的公钥信息，并计算出对应的SHA256指纹。配置签名证书指纹的具体操作请参见[配置公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/xxcUJUjORICLCjG86s7WoQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/c-5pwGh-Ty-DEiqU6NE0kQ/note_3.0-zh-cn.png)       
        
 请在调试阶段添加调试证书对应的指纹，在发布阶段添加发布证书对应的指纹。
       
@@ -91,7 +91,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 -        
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的游戏，获取“应用”下的APP ID和Client ID。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8z-HfRWsQBmrpLi1RvmTQw/zh-cn_image_0000002838484789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/0jwGmBf0TMizDD9EsTURog/zh-cn_image_0000002815578988.png)
       
       
 -        
@@ -148,19 +148,19 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 -        
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的游戏，左侧菜单选择“构建 > 游戏服务”，在右侧点击“新增配置”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/5lhcEg0kSBaJUvOQ3cg80w/zh-cn_image_0000002810364862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/cSQxcxU7Q7Gr1-k1YkKt2A/zh-cn_image_0000002843858731.png)
       
       
 -        
 在弹出的“新增配置信息”窗口中选择HAP游戏和APK游戏，完成后点击“下一步”。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/EHwZlgQeRZyUsMskNiu_2w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/CtDNyXBeTBOx6APzg4diJw/note_3.0-zh-cn.png)         
          
 请正确配置HAP游戏与APK游戏的映射关系。若开发者配置错误类型的游戏，将有提示框提示重新选择游戏。
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Tarr40xQTnaGfCI58McW-w/zh-cn_image_0000002838524759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/8_kviRN_Sqe85v-rUzYoWQ/zh-cn_image_0000002843778751.png)
        
         
                    
@@ -180,7 +180,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 -        
 在弹出的窗口中继续填写信息，完成后点击“下一步”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/vpmsDTXeSv-THXwztKlUSw/zh-cn_image_0000002810524858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/oL14aaScTbqk8HKN99AJUw/zh-cn_image_0000002815738960.png)
        
         
                    
@@ -206,7 +206,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/981421dMQNqH__X2S1Mfig/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/qtQtwWCtTSykt2Q-tvT-tw/note_3.0-zh-cn.png)         
          
 玩家标识严格区分大小写，例如gamePlayerId=xxx和gamePlayerId=XXX表示两个不同的玩家。
         
@@ -216,7 +216,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 -        
 （可选）填写开发者服务器的回调地址，回调地址要求支持HTTPS协议，且具有合法商用证书，完成后点击“确定”提交APP ID映射关系的审批申请。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/AEW52kTfS2SOCwIesqmwdA/zh-cn_image_0000002838484791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/x1vGlEOlS42YGYIxl6FhQQ/zh-cn_image_0000002815578990.png)
        
 若用户注销华为账号，华为游戏服务器向开发者服务器发送事件通知，通知游戏自行清理账号数据。
       
@@ -224,17 +224,17 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 -        
 若出现异常情况，将在如下提示框以红字提醒。建议点击“取消”并重新配置映射关系，若忽略异常情况点击“确定”继续提交申请，可能会造成映射关系审批不通过。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ibzHGGyyRhqbObusTgaaCQ/zh-cn_image_0000002810364864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/rXzziHM8S2y_ZDBGmef7fA/zh-cn_image_0000002843858733.png)
       
       
 -        
 提交申请后，华为工作人员完成审核需要1-3个工作日，请耐心等待。APP ID映射关系生效后如需重新配置，请先提交映射关系的删除申请。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/JcQcaz8-QCijI-nqj_Idpg/zh-cn_image_0000002838524761.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/wlhLH2avSbOBW0w4I8LP3A/zh-cn_image_0000002843778753.png)
        
 配置/删除APP ID映射关系的审核结果将通过互动中心或邮件进行通知。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/hWNTm6I-QK-lk5tNfEcGVw/zh-cn_image_0000002810524860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Wz0xKhOXQTCwY7-GFn4xAg/zh-cn_image_0000002815738962.png)
       
      
     
@@ -242,7 +242,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/dQwolo9hSZmMUF4ed9e9ig/zh-cn_image_0000002838484793.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/OGxbsfDUSAGxywpuPiCi0Q/zh-cn_image_0000002815578992.png)
      
       
 -        
@@ -260,7 +260,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 -        
 游戏调用[unionLogin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerunionlogin)接口。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/oxjYH8jkTampGSu-N_vYlA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/4HcTapXdTLyE3kEfcgxh3w/note_3.0-zh-cn.png)         
          
 建议使用session缓存登录状态，玩家下次登录进入游戏无需再调用[unionLogin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerunionlogin)接口，但仍需调用[verifyLocalPlayer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerverifylocalplayer)接口。
         
@@ -284,7 +284,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
        
         
 - 游戏调用[createLoginWithHuaweiIDRequest()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#createloginwithhuaweiidrequest)接口，获取用于服务器校验的Authorization Code。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/2M1hA_uGThOzB2iH7C0ecA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/560daeuDT3Gien4KD4nC5Q/note_3.0-zh-cn.png)           
            
 Authorization Code只有5分钟有效期，且仅能使用一次，不可复用。
           
@@ -308,7 +308,7 @@ Authorization Code只有5分钟有效期，且仅能使用一次，不可复用�
 -        
 若玩家在游戏内创建角色，建议游戏调用[savePlayerRole()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayersaveplayerrole)上报角色信息。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/mLn0O9oUTCmTJ9Sl9EjJIA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Mjiiw6e7QCWQiR4OOM4QSA/note_3.0-zh-cn.png)         
          
 若游戏无区服角色，或限制为1个区服角色，此时，建议游戏允许玩家直接进入游戏，而无需玩家点击“进入游戏”或者选择区服角色才能进入游戏。
         
@@ -348,7 +348,7 @@ Authorization Code只有5分钟有效期，且仅能使用一次，不可复用�
      
 接入华为账号登录的接口调用流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/k-Kf6vLBT4ye7QXw4s5Psg/zh-cn_image_0000002810364866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/TAIQT17AQ_-WYKLFKXup6A/zh-cn_image_0000002843858735.png)
     
     
      []()[]()     
@@ -369,7 +369,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
      
 调用[init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerinit-1)接口初始化Game Service Kit。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/QnfpxqfSTJaIutvcGv3vMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/NIG7IggkQFKZiA3euFlA4A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -400,7 +400,7 @@ onWindowStageCreate(windowStage: window.WindowStage) {
      
 初始化后，游戏弹出华为游戏服务与隐私的声明窗口，用户同意签署，则继续往下执行。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/KeNuUTKQT_ShA9Y_HTEr9w/zh-cn_image_0000002838524763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/3-eSJPTNTLa3qu_1arHaxw/zh-cn_image_0000002843778755.png)
      
 若当前华为账号同意过华为游戏服务与隐私的声明，后续使用该华为账号登录的游戏将不再弹出该窗口。
     
@@ -453,7 +453,7 @@ private onPlayerChangedEventCallback(result: gamePlayer.PlayerChangedResult) {
      
 调用[unionLogin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerunionlogin)接口，向玩家展示联合登录面板。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/HDlwtJdHQ5uWKwASJ7iykQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/FSz90c4PSLenf9linWgO7A/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -490,11 +490,11 @@ try {
      
 联合登录面板为官方统一样式，不支持开发者自定义联合登录面板样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/sHGCiMp2TF-vziDr2nVmcQ/zh-cn_image_0000002838524757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/7Vi4lwWwSAGL13--pzE7hg/zh-cn_image_0000002843778749.png)
      
 用户完成登录流程后，游戏顶部弹出欢迎横幅，并向游戏返回accountName（选择华为账号登录返回值为hw_account）、accountIdentifier（选择华为账号登录返回值为hw_account）、gamePlayerId等信息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/HQ8Sn0fYSVyqU0Dacce04A/zh-cn_image_0000002810524862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/bkk85FygR2qtUagAF_jE8w/zh-cn_image_0000002815738964.png)
      
 游戏获取到的gamePlayerId（HarmonyOS 5.0及以上系统）与openId/playerId（HarmonyOS 4及以下系统）数值相等。开发者可以根据gamePlayerId实现HarmonyOS 5.0及以上游戏和HarmonyOS 4及以下游戏的账号资产互通。
      
@@ -506,7 +506,7 @@ try {
      
 由于[unionLogin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerunionlogin)接口返回的gamePlayerId存在被篡改的风险，建议在开发者服务端核验玩家信息，即从开发者服务器获取gamePlayerId与[unionLogin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerunionlogin)接口返回的gamePlayerId做比对，确保玩家信息一致性。若无服务器，无需校验一致性。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/WO61KyGlQFavJY9rBfTcYQ/zh-cn_image_0000002838484795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/5RIuUvpcT1a9Ln7pHF1TxQ/zh-cn_image_0000002815578994.png)
      
       
 -        
@@ -523,7 +523,7 @@ loginRequest.state = util.generateRandomUUID();
        
 调用[AuthenticationController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#authenticationcontroller)对象的[executeRequest()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#executerequest)方法执行认证请求，并在Callback中处理认证结果，获取到Authorization Code。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/PI7cwm-bT9-FJ_GGXmW-tQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/VuYZoN8IRFKNoJkOFI-PUg/note_3.0-zh-cn.png)         
          
 Authorization Code有效时间为5分钟，且仅能使用一次，不可复用。
         
@@ -602,7 +602,7 @@ export enum ErrorCode {
 -        
 携带Authorization Code，请求[获取用户级凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-user-token)接口，获取Access Token。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/9TFGB1B4R4uMoy8bljAOkQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/lXehez8qTLuo0XQDiytRXw/note_3.0-zh-cn.png)         
          
 由于Access Token的有效期仅为60分钟，当Access Token失效或者即将失效时（可通过[NSP_STATUS错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-token-info#错误码)判断），可以使用Refresh Token（有效期180天）通过[获取用户级凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-user-token)向华为账号服务器请求获取新的Access Token。
         
@@ -626,7 +626,7 @@ export enum ErrorCode {
      
 调用[verifyLocalPlayer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerverifylocalplayer)接口对用户设备登录华为账号的实名认证和未成年人防沉迷进行合规校验，校验通过后，玩家进入游戏。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/6y3ni1otQbW6kVyCSWm77w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/P7yedYP5Remo2K8_yjYVZg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -676,7 +676,7 @@ try {
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/AOuQdLhdR62iZYKXCt2R2Q/zh-cn_image_0000002810364868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/QShQXY8gSuOj7WDz7jWhuQ/zh-cn_image_0000002843858737.png)
     
     
      []()[]()     
@@ -688,7 +688,7 @@ try {
      
 调用[savePlayerRole()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayersaveplayerrole)接口，将角色信息上报至华为游戏服务器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/uIDBLImGTGalOHCODNNNRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/BSAViL0GTx-fZCLig4H9Lg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -754,4 +754,4 @@ try {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/j5_kmBtHSQa8A0ODJBnh8g/zh-cn_image_0000002838524765.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ZMyx86bdTW-zfP9F3Cb5RA/zh-cn_image_0000002843778757.png)

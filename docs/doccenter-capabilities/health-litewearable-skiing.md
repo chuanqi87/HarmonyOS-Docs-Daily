@@ -127,10 +127,6 @@
                    
             | 字段列表            | 描述            | 类型            | 可选/必选          
                             
-            | 字段列表            | 描述            | 类型            | 可选/必选          
-          
-            | --------            | --------            | --------            | --------          
-          
             | exerciseHeartRate            | 运动心率统计。            | [ExerciseHeartRateSummary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthfields-lite#exerciseheartratesummary)            | O          
           
             | heartRateZone            | 心率区间统计。            | [HeartRateZonesSummary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthfields-lite#heartratezonessummary)            | M          

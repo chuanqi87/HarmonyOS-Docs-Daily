@@ -4,7 +4,7 @@
 # Interfaces (其他)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/cJ_TZCzYQMSt7IM843gq_g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/L7cbdDH4Rd28L0_UZp2goA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -100,7 +100,7 @@ decorEnabled属性设置为true时，窗口的标题内容。标题显示区域�
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
           | statusBarColor          | string          | 否          | 是          |           
-状态栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为系统配置的颜色。
+状态栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为'#66000000'。
           
 系统能力： SystemCapability.WindowManager.WindowManager.Core
                  
@@ -118,7 +118,7 @@ decorEnabled属性设置为true时，窗口的标题内容。标题显示区域�
                  
         
           | navigationBarColor          | string          | 否          | 是          |           
-三键导航栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为系统配置的颜色。
+三键导航栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为'#66000000'。
           
 HarmonyOS各设备不支持此能力。
           
@@ -221,7 +221,7 @@ HarmonyOS各设备不支持此能力。
      
 窗口矩形区域。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/hHv-TiiKRZSN95MAT7hM6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/fF3yL3c1QC-lkhvkLatKEw/note_3.0-zh-cn.png)       
        
 与[RectInVP](#rectinvp23)相比，Rect使用像素（px）作为单位，适用于需要精确控制像素的场景；RectInVP使用虚拟像素作为单位，能够自动适配不同屏幕密度，更推荐在大多数UI场景中使用。
       
@@ -299,11 +299,11 @@ HarmonyOS各设备不支持此能力。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/_R73e7psREGX8HATt-AFgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/IBjRdE6TT7SEueo-aqOCPQ/note_3.0-zh-cn.png)       
        
 示意图展示了leftRect、topRect、rightRect、bottomRect的含义。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/XusXJENkTD21346ctRntNA/zh-cn_image_0000002810525526.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/pX1aHz-5QIq-NArn_R8egg/zh-cn_image_0000002843859401.png)
       
      
     
@@ -725,7 +725,7 @@ HarmonyOS各设备不支持此能力。
      
 系统能力： SystemCapability.Window.SessionManager
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/IR6EeDIeRqyrUfIA8j9gfw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/_UWLfybaT7mnru4TGbHMIw/note_3.0-zh-cn.png)       
        
 针对maxWidth、maxHeight、minWidth、minHeight属性：
        

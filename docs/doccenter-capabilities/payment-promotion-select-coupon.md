@@ -17,7 +17,7 @@
      
 选券场景效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/LJOY7U0SQBaitX7P81e2xg/zh-cn_image_0000002810525086.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/3wiPaAooQPaBIrxypS0DAQ/zh-cn_image_0000002843858961.png)
     
     
      []()[]()     
@@ -39,7 +39,7 @@
      
 关于选券场景的业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ODiIve55SwSU-zT7LYwWTg/zh-cn_image_0000002838485019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/tJG2d8iIT-GrwnDxtTYqwQ/zh-cn_image_0000002843778981.png)
      
       
 -        

@@ -64,7 +64,7 @@
 
 
 - 在文档中查找错误码，对应进行处理，参考：[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/WnVjHeEuTdaYbSLa9pdrfA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/e_HM1IriQV-MyFpfbA5VnA/note_3.0-zh-cn.png) 
 
 在HarmonyOS 开发者中心上面，添加公钥指纹（HarmonyOS API 9及以上）后，指纹有一定时间的缓存，不会立刻生效，建议配置完成后等半小时再尝试。
  
@@ -78,7 +78,7 @@
 Ext_AuthManagement: client auth fail,error: {"code":1001502003,"message":"Invalid input parameter value.parameter invalid"}
 ```
  
-如果client_id配置正确但仍报错1001502003，需检查应用签名证书的指纹是否与HarmonyOS 开发者中心平台中client_id所绑定的证书指纹一致。当前Account Kit不支持自动签名，需要手动签名，参考[配置应用签名证书指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-sign-fingerprints)。若使用自动签名，需勾选[关联注册应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing#section20943184413328)，可以自动从HarmonyOS 开发者中心获取证书和APPID；未勾选会随机生成APPID，与真实的APPID不一致导致报错。需要重新申请profile，其中包含设备信息。
+如果client_id配置正确但仍报错1001502003，需检查应用签名证书的指纹是否与HarmonyOS 开发者中心平台中client_id所绑定的证书指纹一致。当前Account Kit不支持自动签名，需要手动签名，参考[配置应用签名证书指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-sign-fingerprints)。若使用自动签名，需勾选[关联注册应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto#section6333421192714)，可以自动从HarmonyOS 开发者中心获取证书和APPID；未勾选会随机生成APPID，与真实的APPID不一致导致报错。需要重新申请profile，其中包含设备信息。
  
 
 - 如果调用运动健康服务接口没有回调，或者出现报错如下，说明健康服务未进行初始化，调用其他接口前，需要先调用init方法初始化：healthStore.init(this.context)；具体可参考：[运动健康数据服务](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore)。

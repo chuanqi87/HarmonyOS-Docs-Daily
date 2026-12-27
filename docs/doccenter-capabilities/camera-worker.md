@@ -263,8 +263,8 @@ struct Index {
      
 不使用Worker：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/BkOnXKf6RYqcc6zf3LLj4g/zh-cn_image_0000002838484423.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/oH2v3cvRRZavUcXvDsV8vw/zh-cn_image_0000002815578622.png)
      
 使用Worker：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/fRUY6HU-TE-7z3tkmpr2fQ/zh-cn_image_0000002810364496.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/spcgGhsxQdyTz00Z-lLlEA/zh-cn_image_0000002843858365.png)

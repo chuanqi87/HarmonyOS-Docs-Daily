@@ -6,7 +6,7 @@
     
 滚动组件通用接口目前只支持[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)和[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)组件，提供滚动条样式、边缘滑动效果、嵌套滚动、摩擦系数控制、内容裁剪等通用属性，以及滚动开始、停止、到达边界等事件回调。开发者可通过这些接口统一管理各类滚动组件的行为，适用于列表展示、网格布局、瀑布流排列和页面滚动等场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/CONfC7InRUCbIXyXGdRQFg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/i4Qtuy8CQgW0mBLjYem_-Q/note_3.0-zh-cn.png)      
       
 本模块从API version 8开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -229,7 +229,7 @@ scrollBarHeight(height: LengthMetrics | undefined): T
      
 未设置该接口时，滚动条滑轨高度默认自适应滚动组件高度，儿童智能表的默认高度为37vp。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/7QnCMZx-TLGtY-dmAPXZOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/dyKHj4xxT_mZI67_YbSDnQ/note_3.0-zh-cn.png)       
        
 应确保scrollBarHeight与[scrollBarMargin](#scrollbarmargin20)的设定值之和不超过滚动组件高度，否则滚动条可能无法正常显示。
       
@@ -441,7 +441,7 @@ flingSpeedLimit(speedLimit: number): T
      
 限制跟手滑动结束后，惯性动效开始时的最大初始速度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ChffOQlBQIWhU1doAntTPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/wJcIfjMXRbCc3abpuxN1dw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -505,7 +505,7 @@ fadingEdge(enabled: Optional<boolean>, options?: FadingEdgeOptions): T
      
 设置是否开启边缘渐隐效果及设置边缘渐隐长度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Ijw03VK0QH-v1NUAeAl6QA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/bLjet50aQIO9MJkkkH2DVw/note_3.0-zh-cn.png)       
        
 fadingEdge是通过设置[overlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-overlay#overlay)属性和[blendMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#blendmode11)属性（参数值为BlendMode.SRC_OVER，BlendApplyType.OFFSCREEN）实现的。当fadingEdge生效时，会覆盖原组件的.overlay()属性和.blendMode()属性，并将导致当前组件和其子组件需要截屏的接口无法截取到正确的画面。需要截屏的接口有：[blur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#blur)、[linearGradientBlur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#lineargradientblur12)、[brightness](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#brightness)、[visualEffect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-filter-effect#visualeffect)、[grayscale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#grayscale)、[saturate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#saturate)、[contrast](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#contrast)、[invert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#invert)、[sepia](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#sepia)、[hueRotate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#huerotate)、[colorBlend](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#colorblend)、[lightUpEffect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#lightupeffect12)、[pixelStretchEffect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#pixelstretcheffect12)、[blendMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#blendmode11)、[backgroundBrightness](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundbrightness12)。
        
@@ -1079,7 +1079,7 @@ onWillScroll(handler: Optional<OnWillScrollCallback>): T
      
 回调当前帧将要滚动的偏移量、当前滚动状态及滚动操作来源，其中回调的偏移量为计算得到的将要滚动的偏移量值，并非最终实际滚动偏移。可以通过该回调返回值指定滚动组件将要滚动的偏移。[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)组件的[onWillScroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#onwillscroll12)接口的参数类型是[ScrollOnWillScrollCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrollonwillscrollcallback12)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/f323ZaLpTSmQdcw1WkIieQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/xhp7LmIsShiHFPPViosSjA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1127,7 +1127,7 @@ onDidScroll(handler: OnScrollCallback): T
      
 滚动组件滑动时触发，返回当前帧滑动的偏移量和当前滑动状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Cf_j782QRnC3_QzL1YQapw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/oNeiM9uCR56DBC2vlTCCGg/note_3.0-zh-cn.png)       
        
 从API version 14开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1169,7 +1169,7 @@ onScroll(event: (scrollOffset: number, scrollState: ScrollState) => void): T
      
 滚动组件滑动时触发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Y6GiFpImRyejMa40Ys48Xg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Ha0qKQ3VQheCFl_tURNHgw/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 12开始废弃。[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)和[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)组件的onScroll事件在布局之后触发，建议使用[onDidScroll](#ondidscroll12)替代；[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)组件的onScroll事件在布局之前触发，建议使用[onWillScroll](#onwillscroll12)替代。
       
@@ -1323,7 +1323,7 @@ onWillStartFling(handler: VoidCallback): T
      
 滚动组件将要开始惯性动效时触发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/FDIRTVUET2GwaMAvYvfxoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/4orNKRCzRnexIRln7vRnDw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1593,7 +1593,7 @@ true表示双指滑动可以进入编辑模式并进行多选，只有List/Grid�
      
 下图是组件配置了边距属性后的示意图，可理解每种枚举对应的裁剪区域。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/U_lSZFKHQa6D33U8zCrQuw/zh-cn_image_0000002838485683.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/MDFxTUCiS56VrbAWAmQbBw/zh-cn_image_0000002843779645.png)
      
       
                
@@ -1777,7 +1777,7 @@ type OnGetPreviewBadgeCallback = () => boolean | number
      
 维护List组件或ListItemGroup组件的子组件在主轴方向的大小信息，仅支持一对一绑定到List组件或ListItemGroup组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/IFOo_UQ2R0Sgsib0zJrfSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/dA2Sk5v1Su2Mo9fkbuzUDA/note_3.0-zh-cn.png)       
        
         
 - 提供的主轴方向大小信息必须与子组件实际在主轴方向的大小一致，子组件在主轴方向大小变化或者增删子组件时都必须通过ChildrenMainSize对象方法通知List组件或ListItemGroup组件。
@@ -1983,7 +1983,7 @@ Array中各个数值单位：vp
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/WFD2OKgDSMKvrgB6jo5IsQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/XhpYeP_ZRw276U_xD6jmXg/note_3.0-zh-cn.png)       
        
         
 - 如果仅使用start参数，表示删除索引值start及之后的子组件的大小信息。
@@ -2259,7 +2259,7 @@ type OnVisibleIndexesChangeCallback = (start: number, end: number) => void
      
 懒加载布局容器[LazyColumnLayout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazycolumnlayout)、[LazyVGridLayout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazyvgridlayout)、[LazyVWaterFlowLayout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazyvwaterflowlayout)所显示的子组件索引发生变化时的回调类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/NdjDgeSuTR6wCOeIR0ZEnw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/QdLYzNiERnWEFpt16rao2w/note_3.0-zh-cn.png)       
        
         
 - 当懒加载布局容器没有子组件时，start和end都返回-1。
@@ -2370,7 +2370,7 @@ struct ListExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/7LJdsH-wQjSZv5CKQsHM3Q/zh-cn_image_0000002838525593.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vd8wlhyoSQqLWGD6eHPT1Q/zh-cn_image_0000002815579822.gif)
     
     
      []()[]()     
@@ -2417,7 +2417,7 @@ struct ListExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/qU82BLQvQGa-TyqTCMhYdw/zh-cn_image_0000002838485625.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qBbNwxXGSNiHy-KacI9PdQ/zh-cn_image_0000002843779587.gif)
     
     
      []()[]()     
@@ -2480,7 +2480,7 @@ struct ScrollExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/znFzjG_ERauYQmjz6I-1DQ/zh-cn_image_0000002810365756.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/l7JcDV9tT5-2ilLnhaeHUA/zh-cn_image_0000002815739854.gif)
     
     
      []()[]()     
@@ -2539,4 +2539,4 @@ struct ListExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/OYHHsLNwQyq4QyHak_BO0w/zh-cn_image_0000002838525655.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/MBo7jWTES-CTRz7XfFlLUg/zh-cn_image_0000002815579884.gif)

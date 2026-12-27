@@ -37,15 +37,15 @@ NDK接口仅支持Record级别的延迟复制粘贴。
      
 本方案可以在粘贴前查询数据type信息，应用可以据此决定是否向剪贴板请求数据，因此建议使用本方案实现延迟复制功能。
      
-从API version 21开始，应用退出不仅可以调用延迟复制接口[OH_Pasteboard_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_setdata)主动提交所有复制数据，还可以使用同步延迟数据接口[OH_Pasteboard_SyncDelayedDataAsync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)通知剪贴板获取全量数据。
+从API version 21开始，应用退出不仅可以调用延迟复制接口[OH_Pasteboard_SetData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_setdata)主动提交所有复制数据，还可以使用同步延迟数据接口[OH_Pasteboard_SyncDelayedDataAsync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)通知剪贴板获取全量数据。
      
       
 -        
-当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH_Pasteboard_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_setdata)接口主动提交所有复制数据或调用[OH_Pasteboard_SyncDelayedDataAsync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
+当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH_Pasteboard_SetData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_setdata)接口主动提交所有复制数据或调用[OH_Pasteboard_SyncDelayedDataAsync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
       
       
 -        
-调用[OH_Pasteboard_SyncDelayedDataAsync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)接口会延长退出过程，建议应用在复制数据时直接设置数据到剪贴板，而不是调用延迟复制接口[OH_UdmfRecordProvider_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)和同步延迟数据接口[OH_Pasteboard_SyncDelayedDataAsync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)。
+调用[OH_Pasteboard_SyncDelayedDataAsync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)接口会延长退出过程，建议应用在复制数据时直接设置数据到剪贴板，而不是调用延迟复制接口[OH_UdmfRecordProvider_SetData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)和同步延迟数据接口[OH_Pasteboard_SyncDelayedDataAsync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)。
       
       
 -        
@@ -75,7 +75,7 @@ NDK接口仅支持Record级别的延迟复制粘贴。
         
           | OH_UdmfRecord** OH_UdmfData_GetRecords(OH_UdmfData* pThis, unsigned int* count)          | 获取OH_UdmfData中全部的数据记录。        
         
-          | void OH_Pasteboard_SyncDelayedDataAsync(OH_Pasteboard* pasteboard, void (*callback)(int errorCode))          | 通知剪贴板从应用同步所有延迟数据。 当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH_Pasteboard_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_setdata)接口主动提交所有复制数据或调用[OH_Pasteboard_SyncDelayedDataAsync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。        
+          | void OH_Pasteboard_SyncDelayedDataAsync(OH_Pasteboard* pasteboard, void (*callback)(int errorCode))          | 通知剪贴板从应用同步所有延迟数据。 当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH_Pasteboard_SetData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_setdata)接口主动提交所有复制数据或调用[OH_Pasteboard_SyncDelayedDataAsync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_syncdelayeddataasync)接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。        
              
      
     
@@ -147,7 +147,7 @@ void ProviderFinalizeCallback(void* context)
       
       
 -        
-定义OH_Pasteboard_SyncDelayedDataAsync的回调函数。
+定义OH_Pasteboard_SyncDelayedDataAsync()的回调函数。
        
 ```
 // 3. 定义应用退出时调用延迟同步接口触发的回调函数。

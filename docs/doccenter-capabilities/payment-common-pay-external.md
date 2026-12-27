@@ -15,7 +15,7 @@
      
 通用收银台纯外部支付页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/H88HAC9bQjmTOJ9Ju6hDtg/zh-cn_image_0000002838485011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/xvXddwkHTUyoA9otqmZKHQ/zh-cn_image_0000002843778973.png)
     
     
      []()[]()     
@@ -45,7 +45,7 @@
      
 纯外部支付模式下，收银台仅支持第三方平台支付，用户无法使用华为支付。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/XMKnkobERSe1R5a6X6FASw/zh-cn_image_0000002810365084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/wTaAoqKZToKECbm0r-0J9A/zh-cn_image_0000002815739182.png)
      
       
 -        

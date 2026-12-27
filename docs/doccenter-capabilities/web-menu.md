@@ -115,7 +115,7 @@ struct WebComponent {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/5BxJA6XyS8CREEFbgGjNkg/zh-cn_image_0000002810524020.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/kyYQ1MxwQjSOCLWH8egErQ/zh-cn_image_0000002815738122.gif)
     
     
      []()[]()     
@@ -269,7 +269,7 @@ struct WebComponent {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/uu51AVcXRMeDXagwypjJqA/zh-cn_image_0000002838483953.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KrrxF7BoSCi7f1Rna1zNPw/zh-cn_image_0000002815578152.gif)
     
     
      []()[]()     
@@ -389,7 +389,7 @@ struct WebComponent {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Lf1NgtZ8SmSEmxHnj5sqkw/zh-cn_image_0000002810364026.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/vhP4XNkVRpuhMYFiKSCvLA/zh-cn_image_0000002843857895.gif)
      
 自API version 20起，支持绑定长按超链接菜单。可以为图片和链接绑定不同的自定义菜单。
      
@@ -589,7 +589,7 @@ html示例
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/TPl26cGUT8Cqm1d1KTDZmA/zh-cn_image_0000002838523923.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TyCigCZgR8uUIhQStvxd6A/zh-cn_image_0000002843777913.gif)
     
     
      []()[]()     
@@ -751,7 +751,7 @@ struct WebComponent {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/rBd2wucFTfioFCrNDG1oNw/zh-cn_image_0000002810524022.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ADfGsobFT1ySmauHKMvPXw/zh-cn_image_0000002815738124.gif)
     
     
      []()[]()     
@@ -853,7 +853,7 @@ struct WebComponent {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/MLjer7-vRVKN5nQjpmoVQw/zh-cn_image_0000002838483955.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/M7ymhgSESx2lQaTUwsdztQ/zh-cn_image_0000002815578154.gif)
     
     
      []()[]()     
@@ -910,7 +910,7 @@ struct WebComponent {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/EhJF9vhLRiC7ZibmmyJpyA/zh-cn_image_0000002810364028.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/_wJKUWzoSSG8j35p6mQCeg/zh-cn_image_0000002843857897.gif)
     
     
      []()[]()     
@@ -1065,4 +1065,4 @@ struct WebComponent {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/JUDe871XQbuqB62OWSd2Lw/zh-cn_image_0000002838523925.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/8iDI6T82Q2G507tx0WePoA/zh-cn_image_0000002843777915.gif)

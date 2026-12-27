@@ -27,7 +27,7 @@
 - 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击“应用管理”，选择目标应用，在“基础信息”页“OAuth 2.0客户端ID（凭据）”栏获取目标应用的Client ID。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/P30CH5ikQr6Cl-LFHMPF4Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/PAuk8vhST-SO1-MLlQxMaw/note_3.0-zh-cn.png) 
   
 
 - 
@@ -41,7 +41,7 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/FDaq5lwwQNC9hQW_ddps2g/zh-cn_image_0000002838524801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/2Dzk1DXrRmqSW9SnC0PN8A/zh-cn_image_0000002843778791.png)
   
 
 - 

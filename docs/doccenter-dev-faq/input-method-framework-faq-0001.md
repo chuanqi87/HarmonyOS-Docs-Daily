@@ -4,9 +4,7 @@
 # 悬浮键盘位置尺寸修改防抖
  
 
-Q：同时调用moveTo()和resize()接口来实现悬浮键盘缩放时，键盘会出现抖动现象，如何解决？问题现象如图：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/IoqFMo_iSfSqHwLVVEYALA/zh-cn_image_0000002772679752.png)
+Q：同时调用moveTo()和resize()接口来实现悬浮键盘缩放时，键盘会出现抖动现象，如何解决？
  
 A：moveTo()方法用于移动输入法面板的位置，而resize()方法用于调整面板的大小。这两种操作都会导致系统的UI层进行重新计算和绘制，特别是在移动和缩放操作快速执行时，可能会导致视觉上的抖动效果。同时修改悬浮面板的位置和尺寸建议用adjustPanelRect()方法。
  
@@ -394,9 +392,3 @@ struct Index {
   }
 }
 ```
- 
-
- 
-示例效果如图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/JChjwRlXTtiKdjhZVym_AA/zh-cn_image_0000002802119581.png)

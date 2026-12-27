@@ -19,7 +19,7 @@
  
 2.在左侧导航栏选择“ID、证书和Profile > APPID”，进入“APPID”页面，点击“创建”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/hLPjCoEcQjyjTtyMpdidow/zh-cn_image_0000002838482869.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/atI_RNA9RRqHybxCpyIH1Q/zh-cn_image_0000002843776833.png)
  
   
 []()[]()
@@ -35,7 +35,7 @@
  
 3.在左侧导航栏选择“ID、证书和Profile > 证书”，进入“证书”页面，点击“新增证书”，证书类型必须选择DeveloperID证书：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/3PjMiPOzSnCea4GzNXaoyQ/zh-cn_image_0000002810362942.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rIozIIl5T7OXmNQ_K9pLGQ/zh-cn_image_0000002815737044.png)
  
 证书申请成功后，“证书”页面展示证书名称等信息。点击“下载”，将生成的证书保存至本地，供后续调试签名使用。
  
@@ -45,7 +45,7 @@
  
 2.在左侧导航栏选择“ID、证书和Profile > Profile”，进入“Profile”页面，点击“添加”，Profile类型必须选择Developer ID。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/cua5N6sPR2aGugWkBrgKVw/zh-cn_image_0000002838522841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/puvc8EniSUq6V0gnJE-aEw/zh-cn_image_0000002815577074.png)
  
 Profile创建成功后，“Profile”页面展示Profile名称等信息。点击“下载”，将创建的Profile保存至本地，供后续调试签名使用。
  
@@ -55,7 +55,7 @@ Profile创建成功后，“Profile”页面展示Profile名称等信息。点�
 
 本地安装应用需要配置签名后才能安装，打开应用工程的签名配置，将之前步骤中申请的和签名相关的文件在签名配置中按照下图进行配置：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/qiQMEwCiR1ynmURtwoM7SA/zh-cn_image_0000002810522936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/HIad3rBHTYaDNOoJmva0fw/zh-cn_image_0000002843856817.png)
  
   
 []()[]()
@@ -91,13 +91,13 @@ Profile创建成功后，“Profile”页面展示Profile名称等信息。点�
 - 
 选择工程目录，通过DevEco Studio菜单栏的构建(Build) > 编译 Hap(s)/App(s) > 编译 APP(s)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/qhQonADlR_Sw6heLU03_Ew/zh-cn_image_0000002838482871.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/nPJRKSeeSe6UuplFt8qp6Q/zh-cn_image_0000002843776835.png)
   
 
 - 
 编译完成后，会在工程目录中生成对应的APP安装包产物。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/w-efp6D2STGm_W3pq2Gefw/zh-cn_image_0000002810362944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/xzkDXmldRMCxwxdtl3lCrA/zh-cn_image_0000002815737046.png)
   
 
  
@@ -113,6 +113,6 @@ Profile创建成功后，“Profile”页面展示Profile名称等信息。点�
  
 2、用户需授权安装来源 — 首次安装非应用市场来源的应用时，用户需在设置 > 隐私和安全 > 高级，打开允许来自非应用市场的应用开关。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/KXyLKRaUS1yLWmDEGgQ2dA/zh-cn_image_0000002838522843.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/1Pd5fKV9T_eQ9uy3ykNgSA/zh-cn_image_0000002815577076.png)
  
 除上述约束外，开发者可自由决定分发方式、分发范围和目标受众。

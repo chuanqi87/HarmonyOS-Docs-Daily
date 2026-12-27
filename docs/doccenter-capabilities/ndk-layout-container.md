@@ -98,7 +98,7 @@ inline std::shared_ptr<ArkUIFlexNode> CreateFlexWrapExample()
      
 此时，CreateFlexContainer()已将Flex组件的换行行为设置为ARKUI_FLEX_WRAP_WRAP，因此当子组件总宽度超过容器宽度时，布局会自动换行；而第三个子组件调用SetAlignSelf()后，会按照自身的交叉轴对齐规则摆放，而不是使用容器设置的ARKUI_ITEM_ALIGNMENT_CENTER。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Dh61YEXDS62J-8StsrRucg/zh-cn_image_0000002810523828.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/8Uqv9tWmTP2k5BNm9G488A/zh-cn_image_0000002815737930.jpg)
      
 如果要将布局方向改为纵向，则可将direction改为ARKUI_FLEX_DIRECTION_COLUMN。此时代码结构保持不变，主轴和交叉轴上的摆放逻辑也保持一致。
     
@@ -157,7 +157,7 @@ inline std::shared_ptr<ArkUIRowNode> CreateFlexGrowExample()
      
 示例中三个子组件的flexGrow值分别为1、2、1，因此在容器存在剩余空间时，中间子组件会占据更多宽度。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2KerxUNPR4u1ZgvugNooQQ/zh-cn_image_0000002838483761.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9zpa5gryRqSRfwXmkL8FGA/zh-cn_image_0000002815577960.jpg)
     
     
      []()[]()     
@@ -195,7 +195,7 @@ inline std::shared_ptr<ArkUIRowNode> CreateLayoutWeightExample()
      
 示例中三个子组件的layoutWeight值分别为1、2、1，因此中间子组件会分得更多主轴空间。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/RD-jDq-uTbe_zI9UW2G5rQ/zh-cn_image_0000002810363834.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/d6_4uFFaRNq1J3KYD8EQKw/zh-cn_image_0000002843857703.jpg)
     
     
      []()[]()     
@@ -236,4 +236,4 @@ inline std::shared_ptr<ArkUIRowNode> CreateDisplayPriorityExample()
      
 示例先设置了较窄的Row容器宽度，再分别设置3、2、1三个优先级。当空间不足时，优先级最低的第三个子组件会先隐藏。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/AuJLOZwXRda6nJgRcAAxlw/zh-cn_image_0000002838523731.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/8Ljx2KB3R5CiGe3cXUoofw/zh-cn_image_0000002843777721.jpg)

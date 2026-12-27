@@ -20,7 +20,7 @@ Shape组件的两种使用方式：
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/3rm9_5bdTsqiKeRorY_5qw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/BbwqbjyvRXSub8gYw7abIg/note_3.0-zh-cn.png)      
       
 该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -109,7 +109,7 @@ Shape()
      
 用于描述Viewport的绘制属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Qy7x1OPjQPurReSfzzPpBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/45sKcGB-Rs-bSl1zHYv9HA/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -233,7 +233,7 @@ mesh(value: Array<any>, column: number, row: number)
      
 坐标数组按行优先顺序存储。原始图像被均匀分割后，每个网格区域根据顶点的新坐标进行变换，最终形成扭曲效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/QFHBqAW-R4ahFVc-KAfGhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/7a0RcKC6RM2xSp9JSqDnrA/note_3.0-zh-cn.png)       
        
 mesh只对shape传入pixelMap时生效，且效果作用于传入的pixelMap。与[绘制模块](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing)的[drawPixelMapMesh12+](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#drawpixelmapmesh12)效果一致，建议使用drawPixelMapMesh。
       
@@ -440,7 +440,7 @@ struct ShapeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/WkSnYQsWTieqwIW6yWDJtg/zh-cn_image_0000002838486051.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/FuqdPxuOSlK9XM3IjIVd-w/zh-cn_image_0000002843780013.png)
     
     
      []()[]()     
@@ -485,7 +485,7 @@ struct ShapeTypeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/4RRL8zeKSW6yiGtIMb6f0g/zh-cn_image_0000002810366124.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/VRXwn8LNS4KTrZiwgWAqOQ/zh-cn_image_0000002815740222.png)
     
     
      []()[]()     
@@ -531,7 +531,7 @@ struct ShapeModifierDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/JdOk-837QMCTwGsXKgECXA/zh-cn_image_0000002838526023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pBn1g7gHSLO4ctoP0GunfQ/zh-cn_image_0000002815580252.png)
     
     
      []()[]()     
@@ -577,4 +577,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9ZVShTo-Rpek_j_dsDwADA/zh-cn_image_0000002810526120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/K3kmPkmnRS2xcbZFkRM1VQ/zh-cn_image_0000002843859995.png)

@@ -137,7 +137,7 @@ struct CanvasPanGesture {
  
 实现效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/RHhJut8xTQKVuMbD5rjoew/zh-cn_image_0000002658926415.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/9HUr92QJSpCZH4XycA2YJw/zh-cn_image_0000002658926415.png)
  
 
  
@@ -240,7 +240,7 @@ struct CanvasCancelDraw {
  
 实现效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Xz_z4S4OQpW1fBxZU4m9Xg/zh-cn_image_0000002628407212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Ff1OUp7QSIeQSdQAJefACw/zh-cn_image_0000002628407212.png)
  
 
 - 场景三：擦除部分绘制内容。
@@ -310,7 +310,7 @@ struct CanvasEraseDraw {
  
 实现效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/clXwIUpcRVK9zFIbqdxi7Q/zh-cn_image_0000002658806469.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/cKekcAtnRrSNKxuY2J0jsQ/zh-cn_image_0000002658806469.png)
  
 
  
@@ -328,5 +328,3 @@ A：可以参考官网示例：
  
 
 - [实现Canvas的橡皮擦效果](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1542)。
-
-- [刮刮乐抽奖效果](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/scratch_effect-0000002320935777)。

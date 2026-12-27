@@ -6,7 +6,7 @@
     
 本模块提供广告操作能力，包括请求广告、展示广告。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/V5SiJCwGTn-aLT-vs6MMUg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ULuW9bmLTEiPOJHhNOJXrQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -65,7 +65,7 @@ Parameter error. Possible causes:
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/V9apOBh-Qiqvnawzt6OYXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/xzPPf4XETC-roQglkIKjhQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -114,7 +114,7 @@ getAdRequestBody(adParams: AdRequestParams[], adOptions: AdOptions): Promise<str
           | adParams          | [AdRequestParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-advertising#adrequestparams)[]          | 是          |           
 广告请求参数。
           
-说明： 该接口体的adId参数可以为空。
+说明： 该接口的adId参数可以为空。
                  
         
           | adOptions          | [AdOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-advertising#adoptions)          | 是          | 广告配置参数。        
@@ -127,7 +127,7 @@ getAdRequestBody(adParams: AdRequestParams[], adOptions: AdOptions): Promise<str
                
           | 类型          | 说明        
                       
-          | Promise<string>          | Promise对象，返回字符类型的广告数据。        
+          | Promise<string>          | Promise对象，返回字符串类型的广告数据。        
              
      
      
@@ -225,7 +225,7 @@ Parameter error. Possible causes:
      
 示例：
      
-其中context的获取方式参见[各类context的获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#context的获取方式)。
+其中context的获取方式参见[各类Context的获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#context的获取方式)。
      
 ```typescript
 import { common } from '@kit.AbilityKit';
@@ -488,7 +488,7 @@ constructor(context: common.Context)
      
 示例：
      
-其中context的获取方式参见[各类context的获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#context的获取方式)。
+其中context的获取方式参见[各类Context的获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#context的获取方式)。
      
 ```typescript
 import { common } from '@kit.AbilityKit';
@@ -558,7 +558,7 @@ Capability not supported.
      
 示例：
      
-其中context的获取方式参见[各类context的获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#context的获取方式)。
+其中context的获取方式参见[各类Context的获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#context的获取方式)。
      
 ```typescript
 import { common } from '@kit.AbilityKit';
@@ -645,7 +645,7 @@ Capability not supported.
      
 示例：
      
-其中context的获取方式参见[各类context的获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#context的获取方式)。
+其中context的获取方式参见[各类Context的获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#context的获取方式)。
      
 ```typescript
 import { common } from '@kit.AbilityKit';
@@ -1154,9 +1154,9 @@ A：16+/18+，成人受众。
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | customData          | string          | 否          | 是          | 媒体自定义数据。用于服务端通知媒体服务器某位用户因为与激励视频广告互动而应予以奖励，从而规避欺骗的行为（不填则不会通知）。        
+          | customData          | string          | 否          | 是          | 媒体自定义数据。用于服务端通知媒体服务器某位用户因为与激励广告互动而应予以奖励，从而规避欺骗的行为（不填则不会通知）。        
         
-          | userId          | string          | 否          | 是          | 媒体自定义用户id。用于服务端通知媒体服务器某位用户因为与激励视频广告互动而应予以奖励，从而规避欺骗的行为（不填则不会通知）。        
+          | userId          | string          | 否          | 是          | 媒体自定义用户id。用于服务端通知媒体服务器某位用户因为与激励广告互动而应予以奖励，从而规避欺骗的行为（不填则不会通知）。        
         
           | useMobileDataReminder          | boolean          | 否          | 是          |           
 使用移动数据播放视频或下载应用时是否弹框通知用户。

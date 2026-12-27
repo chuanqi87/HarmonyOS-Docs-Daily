@@ -11,7 +11,7 @@
      
 本章节将向您介绍如何开启和展示“我的位置”功能，“我的位置”指的是进入地图后点击“我的位置”显示当前位置点的功能。效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/nGLeACGxRBu1xkGbuCfnyw/zh-cn_image_0000002810364994.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/l91jCvqZRTOA_mSZGvLBkA/zh-cn_image_0000002815739092.jpg)
     
     
      []()[]()     
@@ -205,9 +205,9 @@ struct MapLocationDemo {
 -        
 检查“我的位置”功能是否成功启用。
        
-“我的位置”按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/gAQDMIQZTMSD_KLOsCWXuA/zh-cn_image_0000002838524893.png)默认显示在地图的右下角。点击“我的位置”按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7xp8H8KjTgSs6Vm7L5A_Kg/zh-cn_image_0000002810524990.png)，将会在屏幕中心显示当前定位，以蓝色圆点的形式呈现，效果如下图所示，效果根据获取到的用户位置会有变化。
+“我的位置”按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/ZJfJGpjsQs6PE0jOypTn0g/zh-cn_image_0000002815579122.png)默认显示在地图的右下角。点击“我的位置”按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/KUvJerxvRgiznrY1FxeNzg/zh-cn_image_0000002843858865.png)，将会在屏幕中心显示当前定位，以蓝色圆点的形式呈现，效果如下图所示，效果根据获取到的用户位置会有变化。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Fs-ic7jzSOKKmNDv-ozpzg/zh-cn_image_0000002838484923.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2mE3YcC4SoWBpC_BdT8JGw/zh-cn_image_0000002843778885.jpg)
       
       
 -        
@@ -272,7 +272,7 @@ let style: mapCommon.MyLocationStyle = {
 await this.mapController.setMyLocationStyle(style);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/G8Ycnc9lRj2zd1QlS4Bolw/zh-cn_image_0000002810364996.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/xp8IZtLTSuGVE8eUiG9H2w/zh-cn_image_0000002815739094.jpg)
     
     
      []()[]()     
@@ -285,4 +285,4 @@ await this.mapController.setMyLocationStyle(style);
 this.mapController?.changeMyLocationLayerOrder(true);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/T93XBSubQO2mFnKXAlkuHQ/zh-cn_image_0000002838524895.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/savaajyuTAO8BANGj4F0Ig/zh-cn_image_0000002815579124.jpg)

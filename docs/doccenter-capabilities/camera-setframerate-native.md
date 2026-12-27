@@ -21,7 +21,7 @@
  
 流程图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/h9bCxWWJRB2UBUaTzb6o1w/zh-cn_image_0000002810364512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/81LhlSJfQwSGQbGbfUMRGw/zh-cn_image_0000002843858381.png)
  
 与普通的[预览](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-camera-preview)流程相比，动态调整预览帧率的注意点如图上标识：
  
@@ -111,7 +111,7 @@ Camera_ErrorCode CreateCaptureSession(Camera_Manager *cameraManager, Camera_Capt
 - 
 调用[OH_PreviewOutput_GetSupportedFrameRates](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-preview-output-h#oh_previewoutput_getsupportedframerates)，查询当前previewOutput支持的帧率范围。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/LaAL7pnrRhWhgqXmZDPT_g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/hcp3sJq1Q9Gm9RSc2F20ag/note_3.0-zh-cn.png) 
   
 需要在Session调用[OH_CaptureSession_CommitConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-capture-session-h#oh_capturesession_commitconfig)完成配流之后调用。
   
@@ -138,7 +138,7 @@ Camera_ErrorCode PreviewOutputGetSupportedFrameRates(Camera_PreviewOutput* previ
 - 
 根据实际开发需求，调用[OH_PreviewOutput_SetFrameRate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-preview-output-h#oh_previewoutput_setframerate)接口对帧率进行动态调整。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/MWjtfUH0RBSPUS6HIS2KBw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/DQUsRpI9RDSz_wKIN22XbQ/note_3.0-zh-cn.png) 
   
 调用时机：
   

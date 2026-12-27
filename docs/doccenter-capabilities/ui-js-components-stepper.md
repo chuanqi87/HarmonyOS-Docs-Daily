@@ -42,7 +42,7 @@ text{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/kYvqQS46Rm2aS06koW__LQ/zh-cn_image_0000002810363866.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/J6TOsbhtQFWRem9p5ctilg/zh-cn_image_0000002843857735.gif)
     
     
      []()[]()     
@@ -82,7 +82,7 @@ text{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/A41g_BTXTf-XYvdJS3OaEg/zh-cn_image_0000002838523763.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/hEKFQpBzQwatlrU5jW0LLQ/zh-cn_image_0000002843777753.gif)
      
 通过设置label属性，自定义stepper-item的提示按钮。
      
@@ -143,7 +143,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/6XoRLUr5SJCulshvt3ICBQ/zh-cn_image_0000002810523862.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/JcHr4TsoRAedMitMplqbQQ/zh-cn_image_0000002815737964.gif)
     
     
      []()[]()     
@@ -189,7 +189,7 @@ text{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/QCVmwhASQ8OwYzWoVj9soQ/zh-cn_image_0000002838483795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Vi2EumBMSZGE0abHCCW_Fg/zh-cn_image_0000002815577994.png)
     
     
      []()[]()     
@@ -298,4 +298,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/kUj0mLKHRuyTiC4guM-UHA/zh-cn_image_0000002810363868.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/S64_cpzeQCyjvHDfYDNZPA/zh-cn_image_0000002843857737.gif)

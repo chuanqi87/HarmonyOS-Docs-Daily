@@ -357,7 +357,7 @@ export default {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/2OV7kBTjQFqY_spVXZXgFg/zh-cn_image_0000002810363854.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/e7tXD8k_QaSjej4kOx682A/zh-cn_image_0000002843857723.gif)
     
     
      []()[]()     
@@ -385,7 +385,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/___Rk_i0TACc6m9ee2odqA/zh-cn_image_0000002838523751.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/n6z4NTq4T6S5U4WWSIzhbg/zh-cn_image_0000002843777741.png)
      
 自定义parent组件：
      
@@ -443,4 +443,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/NiUIOOFqQBi6wgpDYv_6oQ/zh-cn_image_0000002810523850.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/D4qfsRdnSX-GrspNpNx0EA/zh-cn_image_0000002815737952.gif)

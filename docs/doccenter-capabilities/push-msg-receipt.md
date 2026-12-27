@@ -25,25 +25,25 @@
 -        
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”，在项目列表中选择对应的项目，左侧导航栏选择“项目设置”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zfDbu445SS2YFwwuKNZciQ/zh-cn_image_0000002838485055.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/NFd3QJArQp-11BUzpY6pbw/zh-cn_image_0000002843779017.png)
       
       
 -        
 在项目列表中找到您的项目，通过“增长 > 推送服务 > 配置”导航到“配置”页签。在该页面可以选择配置项目级回执或者应用级回执，需要注意的是项目级回执消息接收URL地址，对该项目下所有应用生效。如果您同时配置了项目级回执和应用级回执地址，则优先获取应用级回执地址信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/-XDBqI1MT1O5dIFN3EqFtg/zh-cn_image_0000002810365128.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/YAFZejApTVarHLvlViKzSA/zh-cn_image_0000002815739226.png)
       
       
 -        
 这里以应用级回执举例，选择需要配置回执的应用，点击“开通”应用回执状态。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/wv82cmQZQia9j_KUacKsRA/zh-cn_image_0000002838525027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/_5QJtEzpQMeviVqG7ZzopQ/zh-cn_image_0000002815579256.png)
       
       
 -        
 进入回执参数配置，可以选择已有回执或者新建回执。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/vC5HUk6TSE61i9dFFKuPvA/zh-cn_image_0000002810525124.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/grEyIWq1TvulK0eo4o7dxA/zh-cn_image_0000002843858999.png)
       
      
     
@@ -53,7 +53,7 @@
      
 点击“新建回执”后，需要配置如下参数：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/mcglSk84SJCtLC3_9wUwgg/zh-cn_image_0000002838485057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/RfsIQYoTSCWkKUluU0dJ1A/zh-cn_image_0000002843779019.png)
      
       
 -        
@@ -65,17 +65,17 @@
 -          
 商用CA提示：
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/GP1vlY_AR1W2NFOCatpxYQ/zh-cn_image_0000002810365130.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/cUFZdSapTiOm98jFzv1-gg/zh-cn_image_0000002815739228.png)
         
         
 -          
 自签CA提示：
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Ae8tJ3AOQhKXj7x8EzBWjg/zh-cn_image_0000002838525029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/mOsEi3FxTumfoP78QI-kfA/zh-cn_image_0000002815579258.png)
         
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/a85BMXyTRierN7tL17XfUg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4yjdksTURQGXyKPQXe_-0Q/note_3.0-zh-cn.png)         
          
 证书过期将导致您无法接收消息回执，请及时更换回执服务器证书。
         
@@ -130,7 +130,7 @@ try {
 -        
 配置回执支持版本
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/pR1xmJIaRDS1ksYpgQPpaA/zh-cn_image_0000002810525126.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/YH2n7KujRgKY43bympyLIg/zh-cn_image_0000002843859001.png)
        
 V1回执不支持场景化消息发送，请使用V2回执。
       
@@ -138,7 +138,7 @@ V1回执不支持场景化消息发送，请使用V2回执。
 -        
 “测试回执”可以对回执地址进行功能测试，点击“提交”完成回执的创建。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Yyu8fJDPSKi1rEPSM9eGaw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/rbQsJ0yoQ0atBF_bDeRYLA/note_3.0-zh-cn.png)         
          
           
 -            
@@ -156,7 +156,7 @@ V1回执不支持场景化消息发送，请使用V2回执。
        
 消息到达回执：
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/t4r-IaLHRmWqATpyea-2Tg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/mNRyEBw9Sti137BHilQIIg/note_3.0-zh-cn.png)         
          
 除卡片刷新场景外的其他场景化消息均支持消息到达回执。
         
@@ -218,7 +218,7 @@ V1回执不支持场景化消息发送，请使用V2回执。
      []()[]()     
 #### 回执状态码
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/aziYmxKPR3-WZ67eCee4Xg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/D2dfKvrxRgepO0sNbi6hxA/note_3.0-zh-cn.png)       
        
 通过回执状态码定位问题之前，请优先检查[消息推送接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-struct)URL（https://push-api.cloud.huawei.com/v3/[projectId]/messages:send）是否正确：
        
@@ -346,6 +346,6 @@ V1回执不支持场景化消息发送，请使用V2回执。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/HOnGsw4pROK5kMUJ0Gpt-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/oWyGJ4PVQK2J_PAoPr8KbA/note_3.0-zh-cn.png)       
        
 您需要对上述状态中的2、5、6、10做过滤处理，减少对这些用户的无效推送。

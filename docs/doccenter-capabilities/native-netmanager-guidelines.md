@@ -292,13 +292,13 @@ struct Index {
 -        
 配置CMakeLists.txt，本模块需要用到的共享库是libnet_connection.so，在工程自动生成的CMakeLists.txt中的target_link_libraries中添加此共享库。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rlgL2OFyRcymi0FDyzFcJw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/enlFiz-cQjqVRIWLAz0_4w/caution_3.0-zh-cn.png)         
          
 如图所示，在add_library中的entry是工程自动生成的modname。若要做修改，需和步骤3中.nm_modname保持一致。
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/W0O1BcM4Sr2nnO7cj4Z_BQ/zh-cn_image_0000002838484223.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/dsroEus_QtGHO9BGRFIghA/zh-cn_image_0000002815578422.png)
       
      
      
@@ -322,16 +322,16 @@ struct Index {
 - 点击codeNumber时获取的是接口返回的响应状态码。
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-oRmZ5CvT_69YAxFC1GC4g/zh-cn_image_0000002810364296.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ttYxvNZPSIiQ_GBkNynqMQ/zh-cn_image_0000002843858165.png)
       
       
 -        
 点击GetDefaultNet按钮，控制台会打印日志。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/OitFEDjtT2GCpt6qYVDOdQ/zh-cn_image_0000002838524193.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/ENc7SahmQ7SFZedT24UY4w/zh-cn_image_0000002843778185.png)
       
       
 -        
 点击codeNumber按钮，控制台会打印相应的响应状态码。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/AtxyHkpFRJOpbQGg1eKY4g/zh-cn_image_0000002810524292.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/zzmrsOLzTfiJGgNOyDX-RQ/zh-cn_image_0000002815738394.png)

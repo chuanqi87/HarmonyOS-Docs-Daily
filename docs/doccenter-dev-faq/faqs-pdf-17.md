@@ -58,4 +58,4 @@ pdfService和PdfView区别参考：[pdfService与PdfView能力比较](https://de
 
 - PDF添加水印和背景时，水印始终在背景的上面，与添加顺序无关。水印和背景的isOnTop配置，用来控制是否遮盖文字，isOnTop设置为true显示在文字上面遮盖文字，设置为false显示在文字下面不遮盖文字，与水印和背景层级关系无关。
 
-- PDF添加水印您可以参考：[PDF文档添加水印](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark#section7418171112138)。
+- PDF添加水印您可以参考：[PDF文档添加水印](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark#pdf文档添加水印)。

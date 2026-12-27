@@ -29,7 +29,7 @@
      
 双路方案调用流程图建议如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/NhXFL0SpQl-Hw0wWKUFHdQ/zh-cn_image_0000002810364492.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/rCffx86mSr6h0I7EyMDCqg/zh-cn_image_0000002843858361.png)
     
     
      []()[]()     
@@ -98,7 +98,7 @@ let pixelMapFormatToSizeMap = new Map<image.PixelMapFormat, number>([
 -        
 注册监听处理预览流每帧图像数据：通过ImageReceiver组件中imageArrival事件监听获取底层返回的图像数据，详细的API说明请参考[ImageReceiver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagereceiver)。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/uXfUzzj0T7y-SbiCheZI_Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/c4fWbxn1Q6mI6_Y84j_YMA/note_3.0-zh-cn.png)         
          
           
 - 在通过[createPixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-f#imagecreatepixelmap8)接口创建[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)实例时，设置的Size、srcPixelFormat等属性必须和相机预览输出流previewProfile中配置的Size、Format属性保持一致，ImageReceiver图片像素格式请参考[PixelMapFormat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-e#pixelmapformat7)，相机预览输出流previewProfile输出格式请参考[CameraFormat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#cameraformat)。
@@ -137,7 +137,7 @@ onImageArrival(receiver: image.ImageReceiver): void {
        
 通过[image.Component](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-i#component9)解析图片buffer数据参考。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/owEOw-93S4GPhpEZUUvmBg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/a0exSzp2SXS1CXKn0jt8iw/caution_3.0-zh-cn.png)         
          
 需要确认图像的宽width是否与行距rowStride一致，如果不一致可参考以下方式处理：
         

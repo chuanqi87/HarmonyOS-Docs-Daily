@@ -4,7 +4,7 @@
 # Interface (WindowStage)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/eve4-kv8Q8yftTuNYbsiSg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/aSm0260dTlyQyXz45VXj_w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -193,6 +193,12 @@ getMainWindowSync(): Window
      
 调用该接口前，建议先通过[loadContent](#loadcontent9)方法或者[setUIContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setuicontent9-1)方法完成页面加载。
      
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Apmb4ZVkRdGQRYFpFdyEsA/note_3.0-zh-cn.png)       
+       
+抛出1300002错误码时，表示主窗口未创建或已销毁（窗口状态异常），应停止使用该主窗口。
+      
+     
+     
 模型约束： 此接口仅可在Stage模型下使用。
      
 系统能力： SystemCapability.WindowManager.WindowManager.Core
@@ -323,7 +329,7 @@ export default class EntryAbility extends UIAbility {
         windowClass = data;
         console.info(`Succeeded in creating the subwindow. Data: ${JSON.stringify(data)}`);
         if (!windowClass) {
-          console.info('Failed to create the subwindow. Cause: windowClass is null');
+          console.error('Failed to create the subwindow. Cause: windowClass is null');
         }
         else {
           windowClass.resize(500, 1000);
@@ -1432,7 +1438,7 @@ on(eventType: 'windowStageLifecycleEvent', callback: Callback<WindowStageLifecyc
      
 开启WindowStage生命周期变化的监听。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/d82ne_ETQmSY-U74W1e3Xg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PmjXqfx4R_mRcPkeuEoGTA/note_3.0-zh-cn.png)       
        
 [on('windowStageEvent')](#onwindowstageevent9)与本接口的区别：
        
@@ -2409,7 +2415,7 @@ setImageForRecent(imageResource: number | image.PixelMap, value: ImageFit): Prom
      
 设置应用在多任务中和Dock栏悬停时显示的图片，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/-4vJpzFjQriuGE8iww34zg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/yDqMdijlTJityDP2c1Lg5Q/note_3.0-zh-cn.png)       
        
 调用该接口前，建议先通过[loadContent](#loadcontent9)方法或者[setUIContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setuicontent9-1)方法完成页面加载。如果应用窗口未完成页面加载就直接调用该接口，功能将不会生效。此时多任务中只显示应用启动页。该接口不支持应用在后台状态时调用，否则返回错误码1300002。
       

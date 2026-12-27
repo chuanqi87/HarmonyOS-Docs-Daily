@@ -6,7 +6,7 @@
 
 本模块提供与机械体设备交互的能力，包括设备连接状态监听、跟踪控制和跟踪状态监听功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/TbIvsHEXQMWqs2hixAUs6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/BqfGY2iURxOLS0PmzVDhaQ/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -561,6 +561,10 @@ console.info(`isSupported: ${isSupported}`);
  | 名称  | 值  | 说明 
   
  | GIMBAL_DEVICE  | 0  | 便携式云台设备。 
+ 
+ | DESKTOP_GIMBAL_DEVICE  | 1  | 桌面云台。 
+ 
+ | WHEELED_BASE_DEVICE  | 2  | 轮式底座。 
   
  
  

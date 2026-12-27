@@ -156,7 +156,7 @@ struct WindowRefGridLayout {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KiWrWHMYT-aUeLlp61kiNA/zh-cn_image_0000002838483307.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/FNovcmcISnG16EuUagpoyg/zh-cn_image_0000002815577510.gif)
       
      
     
@@ -199,11 +199,11 @@ struct GridColumnsWithDefaults {
        
 API version 20之前布局显示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/2nyC9grXRwGz6nyfq2u3DA/zh-cn_image_0000002810363380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9DFsERTKTM6KwLhB4xyDSg/zh-cn_image_0000002843857253.png)
        
 API version 20及以后布局显示（以sm设备为例，默认栅格列数为4）：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/bnOmjNhBQq2CfQOkzr2AEg/zh-cn_image_0000002838523279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Hw1qVP_eSxmcy4aCbmgH3A/zh-cn_image_0000002843777271.png)
       
      
      
@@ -279,7 +279,7 @@ struct FixedEightColumnGrid {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/UK0hfdRnSg206ZaLk46NUg/zh-cn_image_0000002810523376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/BcWJdZwnRjy-om1eZPFQoA/zh-cn_image_0000002815737482.png)
       
       
 -        
@@ -316,11 +316,11 @@ struct GridRowColumnOptionLayout {
        
 API version 20之前布局显示（xs设备未配置栅格列数，取默认列数12）：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/PX-8F_o_Tgeq2R5uij557g/zh-cn_image_0000002838483309.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/-doIdquGQAe8JGoDWdIWAA/zh-cn_image_0000002815577512.gif)
        
 API version 20及以后布局显示（xs设备继承sm设备栅格列数）：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/EiEQH2IcQUWxs2i1e4xxEw/zh-cn_image_0000002810363382.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Hws4Cm_DRn2CNUezcj-3ZQ/zh-cn_image_0000002843857255.gif)
        
 仅部分设置sm、md的栅格列数，未配置的xs、lg、xl、xxl设备根据栅格列数补全（见[GridRowColumnOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow#gridrowcolumnoption)）：API版本20之前，lg、xl、xxl设备取相邻较小断点md的栅格列数补全，xs设备因无相邻较小断点，以默认栅格列数12补全；从API版本20开始，lg、xl、xxl设备仍取相邻较小断点md的栅格列数补全，xs设备取相邻较大断点sm的栅格列数补全。
       
@@ -340,7 +340,7 @@ API version 20及以后布局显示（xs设备继承sm设备栅格列数）：
 GridRow({ direction: GridRowDirection.Row }) { /* ... */ }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/lptRAV57QUWc535ohbPKCg/zh-cn_image_0000002838523281.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/gQeFGEpJTAeJDi485YzfnA/zh-cn_image_0000002843777273.png)
       
       
 -        
@@ -350,7 +350,7 @@ GridRow({ direction: GridRowDirection.Row }) { /* ... */ }
 GridRow({ direction: GridRowDirection.RowReverse }) { /* ... */ }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/Xi_1Wa6vS_WeIi4JNNK13w/zh-cn_image_0000002810523378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MuTHi4gWRm6RZHa0ixQw7w/zh-cn_image_0000002815737484.png)
       
      
     
@@ -368,7 +368,7 @@ GridRow中通过[gutter](https://developer.huawei.com/consumer/cn/doc/doccenter-
 GridRow({ gutter: 10 }) { /* ... */ }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/H4qy1BpCSi2ajN97BpoB_Q/zh-cn_image_0000002838483311.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8DJyzrNfR6-F5mQh_GPr3g/zh-cn_image_0000002815577514.png)
       
       
 -        
@@ -378,7 +378,7 @@ GridRow({ gutter: 10 }) { /* ... */ }
 GridRow({ gutter: { x: 20, y: 50 } }) { /* ... */ }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/l-qup2lCQayCPHZr0udv8Q/zh-cn_image_0000002810363384.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/quoXzu9VRvmqw3ScOdsLKw/zh-cn_image_0000002843857257.png)
       
      
     
@@ -472,7 +472,7 @@ struct SpanNumberExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/RvRm08qXS0i_IaUf-d1AOQ/zh-cn_image_0000002838523283.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/r5_3pTvDSyCJObEyMvETaQ/zh-cn_image_0000002843777275.png)
       
       
 -        
@@ -518,7 +518,7 @@ struct SpanColumnOptionExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/jwrJi0HSR_Sjp_WJVQ2ogw/zh-cn_image_0000002810523380.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/HblxVt1UTyio_Txwneo_Ow/zh-cn_image_0000002815737486.gif)
       
      
     
@@ -559,7 +559,7 @@ struct OffsetNumberExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-Gxcyz-nRsSTW3JvfVHd2A/zh-cn_image_0000002838483313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/0g6G8Hs1S0C6fsTgcQ0t5A/zh-cn_image_0000002815577516.png)
        
 在lg及以上尺寸的设备上，栅格分成12列，每一个子组件占1列，偏移2列，每个子组件及间距共占3列，1行放4个子组件。
       
@@ -608,7 +608,7 @@ struct OffsetColumnOptionExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/OhEc9Gx0RyqlD97Vz1FJxA/zh-cn_image_0000002810363386.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/lcrA4RTJS5eBLjE0eGgCEQ/zh-cn_image_0000002843857259.gif)
       
      
     
@@ -652,7 +652,7 @@ GridRow({ columns: 12 }) {
 }.border({ width: 1, color: 'rgb(39,135,217)' }).height('200vp')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Y45mALAaQyWuZY3DsiWx-g/zh-cn_image_0000002838523285.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/-q8FneziSNqLgXlLoiwBgw/zh-cn_image_0000002843777277.png)
       
       
 -        
@@ -702,7 +702,7 @@ struct OrderColumnOptionExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/TGwTqjEkRpqrFf1cTV1wxA/zh-cn_image_0000002810523382.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/EDNUYtqZSBGuH77LPCp0bQ/zh-cn_image_0000002815737488.gif)
       
      
     
@@ -751,6 +751,6 @@ struct GridRowExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/2Nn17KXpSzO9cmp2uvN6tQ/zh-cn_image_0000002838483315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/RpJTkoB9REOTgJzs88XUBQ/zh-cn_image_0000002815577518.png)
      
 综上所述，栅格组件提供了丰富的自定义能力，功能非常灵活和强大。只需要明确栅格在不同断点下的[columns](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow#gridrowoptions对象说明)、[margin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#margin)、[gutter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow#gridrowoptions对象说明)及[span](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridcol#gridcoloptions对象说明)等参数，即可确定最终布局，无需关心具体的设备类型及设备状态（如横竖屏）等。

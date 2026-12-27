@@ -25,7 +25,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/7_3QLV_4R86HxPERHqD77A/zh-cn_image_0000002838524141.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/x3b0q5J4SNeMjblPYGAnyg/zh-cn_image_0000002843778133.jpg)
     
     
      []()[]()     
@@ -49,7 +49,7 @@
      
 如图表示开通人脸认证时对应的UI界面示例，当密码认证通过后，则会拉起系统人脸认证界面进行人脸信息绑定。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/2rW3uMEwS5Ohx4au9zgP0A/zh-cn_image_0000002810524240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/hqMClShlTIOFb1GpKeU98g/zh-cn_image_0000002815738342.png)
     
     
      []()[]()     

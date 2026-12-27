@@ -55,7 +55,7 @@ docPickerSelectThenCopy2Sandbox() {
 ```
  
 
-- 通过filePreview.[canPreview](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/preview-arkts#canpreview)判断文件是否可以预览，通过filePreview.[openPreview](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/api/preview-arkts#openpreview)打开预览窗口。
+- 通过filePreview.[canPreview](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/preview-arkts#canpreview)判断文件是否可以预览，通过filePreview.[openPreview](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/preview-arkts#openpreview)打开预览窗口。
 ```ts
 // 根据文件的uri判断文件是否可以预览
 // 当前接口仅针对文件是否存在以及文件格式是否为支持的文件类型进行检验，后续openPreview进行文件查看时需要调用方保证文件可以被转授权

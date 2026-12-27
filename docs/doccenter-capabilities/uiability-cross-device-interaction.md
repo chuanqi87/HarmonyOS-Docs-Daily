@@ -59,7 +59,7 @@ Call调用示意图如下所示。
      
 图1 Call调用示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/0szHx43sRvaW67rVLM6feQ/zh-cn_image_0000002838482883.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/8nOBeENKTTqNQWjt2-jUUg/zh-cn_image_0000002843776847.png)
      
       
 -        

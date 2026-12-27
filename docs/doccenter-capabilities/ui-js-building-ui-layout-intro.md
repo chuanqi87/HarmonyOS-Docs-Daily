@@ -38,8 +38,8 @@
  
 图1 页面布局分解
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/YwHX_13LSgWBaHOuH_ZtdQ/zh-cn_image_0000002810363856.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/KvA8P3OJQ-OOPUhr_7j2GA/zh-cn_image_0000002843857725.png)
  
 图2 留言区布局分解
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/U448XDaaT0mBPGrO4-_4TA/zh-cn_image_0000002838523753.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/8-DRuLf_Sdq2mMQpJLMahA/zh-cn_image_0000002843777743.png)

@@ -6,7 +6,7 @@
 
 支持单击、双击和多次点击事件的识别，适用于为组件绑定点击交互、区分不同点击次数并触发对应业务逻辑的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/xQjqgdAmQFSUuuK0nE-YHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/QJkVq9SxR4K9J4SBFdCkMQ/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -41,7 +41,7 @@ TapGesture(value?: TapGestureParameters)
 []()[]()
 #### TapGestureParameters12+对象说明
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/bKNye7TpS4u5LuO7HhgnqA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/6EGgKYlmTc2KpYoGC9dN7A/note_3.0-zh-cn.png) 
  
  为规范匿名对象的定义，API 12版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -109,7 +109,7 @@ TapGesture(value?: TapGestureParameters)
 []()[]()
 #### 事件
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/l7gceXCaQAy-D3Evo2a98g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/lvzYxncuQkeG2sDMhbunmg/note_3.0-zh-cn.png) 
  
  组件通过手势事件绑定不同GestureType的手势对象，各手势对象在响应手势操作的事件回调中提供手势相关信息。下面通过TapGesture手势对象的[onAction](#onaction)事件响应点击事件，获取事件相关信息。其余手势对象的事件定义见各个手势对象章节。 若需绑定多种手势，请使用[GestureGroup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-combined-gestures)。
   
@@ -305,7 +305,7 @@ struct TapGestureExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/v5vOem2TRYa8ASXkQphwDw/zh-cn_image_0000002838525565.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/7tHSI85BRS-ZgNJERHt6Xg/zh-cn_image_0000002815579794.gif)
  
   
 []()[]()
@@ -348,7 +348,7 @@ struct TapGestureExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/UehvAPdhS8ehdytfoQwEtQ/zh-cn_image_0000002810525662.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/q4IxHgZdSCSdx48WUYz6qQ/zh-cn_image_0000002843859537.png)
  
   
 []()[]()
@@ -389,4 +389,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/BdjhZv-iTj-zLU33otA1jA/zh-cn_image_0000002810365534.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ZxLfzi_USVWBAIoTlXAVYQ/zh-cn_image_0000002815739632.gif)

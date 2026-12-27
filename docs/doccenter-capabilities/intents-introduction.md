@@ -10,7 +10,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
  
 系统入口、意图框架、鸿蒙生态的关系如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wq1ginFcQAGLBlllW6MDZg/zh-cn_image_0000002810525302.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/6njctCk4SxWESc6oPyymIQ/zh-cn_image_0000002843859177.png)
   
 []()[]()
 #### Intents Kit优势
@@ -47,7 +47,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 
 HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用和意图共享：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/JhvkX8djQm-qlwD182xalw/zh-cn_image_0000002838485235.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/V4IoZwKOTZuJrHWC-imjng/zh-cn_image_0000002843779197.png)
   
 
 

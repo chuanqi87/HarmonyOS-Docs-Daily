@@ -22,7 +22,7 @@ Video组件：封装了视频播放的基础能力，需要设置数据源及基
     
 图1 播放状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Y-g7Eg6yR3WoyJbBwLhzYA/zh-cn_image_0000002810364524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/W0vuvrrjTEeIMUyF9cLBSQ/zh-cn_image_0000002843858393.png)
     
 状态的详细说明请参考[AVPlayerState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-t#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统较多的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源释放。
     
@@ -269,7 +269,7 @@ this.avPlayer.on('timeUpdate', (time: number) => {
 -        
 设置资源：设置属性url，AVPlayer进入initialized状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/1sudWcw8SsGgkfuSoAqYTQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/72-MsSrNTN-FRo-iJmJMBw/note_3.0-zh-cn.png)         
          
 下面代码示例中的url仅作示意使用，开发者需根据实际情况，确认资源有效性并设置：
          

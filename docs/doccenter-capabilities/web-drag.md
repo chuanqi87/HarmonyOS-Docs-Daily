@@ -228,11 +228,11 @@ H5示例:
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/e1iV05dSQ2G-pn0cruE7LA/zh-cn_image_0000002810364008.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/NtprJfrTRFyzQ8xuFzI3TA/zh-cn_image_0000002843857877.gif)
      
 日志打印：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/l_Rm3XvlQWCa_wq3yQd6_A/zh-cn_image_0000002838523905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/-1h08WUsQ0K0QedPfocVlg/zh-cn_image_0000002843777895.png)
     
     
      []()[]()     
@@ -344,7 +344,7 @@ H5示例1:
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/k5ctz8r9T0yeKvjK6iSh0A/zh-cn_image_0000002810524004.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/eLOnRO7mSoGHXSUSeYVJOQ/zh-cn_image_0000002815738106.gif)
      
 html示例2:
      
@@ -381,7 +381,7 @@ html示例2:
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/srVnv7YuQDqQKHN4dtX1wg/zh-cn_image_0000002838483937.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/J2rk-6asTPibfk_wRcswRQ/zh-cn_image_0000002815578136.gif)
      
 ArkTS示例:
      

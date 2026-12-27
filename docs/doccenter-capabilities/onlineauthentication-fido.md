@@ -61,7 +61,7 @@ FIDO服务会将匿名化的指纹ID和面容ID等个人信息返回至应用，
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/7kfuSZKlQ5SziuP5j4Civg/zh-cn_image_0000002810364260.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ZeMNDNh6RoeauJuGmU7qDQ/zh-cn_image_0000002843858129.png)
      
 注册流程说明：
      

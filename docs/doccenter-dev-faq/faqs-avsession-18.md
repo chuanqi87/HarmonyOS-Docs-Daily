@@ -11,7 +11,7 @@
  
 可以参见如下现象演示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/PKDdLNSFR-qqcjK84ObLMQ/zh-cn_image_0000002658912001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/UpWrjGf8Tnmi_vcn7tPkmg/zh-cn_image_0000002658912001.png)
  
  
 []()[]()
@@ -70,7 +70,7 @@ import { avSession } from '@kit.AVSessionKit';
 
 根据视频播放的情况，采集当前视频的播放状态（state）、播放位置（position）、当前媒体播放时长（duration）等信息，并通过setAVPlaybackState同步给播控中心。
  
-参考如下代码示例，相关完整的介绍参见[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-vdeocast#section537628143614)：
+参考如下代码示例，相关完整的介绍参见[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-vdeocast#播控中心控制应用播放)：
  
 ```ts
 public setAvSessionPlayState(playbackState: avSession.AVPlaybackState) {

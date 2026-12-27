@@ -4,7 +4,7 @@
 # Enums
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ps1PLdSLTfqCOnyMyBY5Ug/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/1HbvORnJRC6qFA0lR8igmA/note_3.0-zh-cn.png) 
  
 该组件从API version 8开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -15,7 +15,7 @@
 
 ConsoleMessage的信息级别。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/8R2EwJAhSkWxZ42xaDnszw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/5rMfoFtwRT2CuH2eSLszcQ/note_3.0-zh-cn.png) 
  
 
 - 在HTML5侧，调用console.log或console.info对应ConsoleMessage的信息级别都为MessageLevel.Info。
@@ -115,7 +115,7 @@ ConsoleMessage的日志来源。
  
  系统能力： SystemCapability.Web.Webview.Core
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/_yd2D3ZmSyCyDP6EGzMgQQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/93tPxsgpT-2q39YIqAOkNQ/note_3.0-zh-cn.png) 
  
 从API version 9开始支持，从API version 21开始废弃。建议使用[WebHitTestType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#webhittesttype)替代。
   
@@ -385,7 +385,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 MIDI SYSEX资源。
  
 目前仅支持权限事件上报，MIDI设备的使用还未支持。
-   | 暂不支持申请使用MIDI(Musical Instrument Digital Interface)设备相关权限。 
+   | 暂不支持申请使用MIDI（Musical Instrument Digital Interface）设备相关权限。 
  
  | VIDEO_CAPTURE10+  | TYPE_VIDEO_CAPTURE  | 视频捕获资源，例如相机。  | 相机权限：ohos.permission.CAMERA。 
  
@@ -690,8 +690,6 @@ MIDI SYSEX资源。
 应用中Web音频类型，用于控制Web音频的音频流类型和行为，帮助开发者根据应用场景优化音频体验，如支持网页游戏声音与系统音乐同时播放。
  
 系统能力： SystemCapability.Web.Webview.Core
- 
-参数：
   
 
 

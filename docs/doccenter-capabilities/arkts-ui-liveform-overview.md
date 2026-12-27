@@ -19,7 +19,7 @@
  
 图1 趣味交互类型互动卡片样例
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/h34yRZmVT-6Y-A4yoShO6Q/zh-cn_image_0000002810364116.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/V7rFk6IWTCq4SAu0e1OWiw/zh-cn_image_0000002843857985.gif)
  
   
 []()[]()

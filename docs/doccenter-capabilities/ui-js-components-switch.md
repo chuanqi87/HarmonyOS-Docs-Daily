@@ -26,7 +26,7 @@ switch为开关选择器，切换开启或关闭状态。具体用法请参考[s
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/qCuvshHgSMaHZdMP55nizw/zh-cn_image_0000002810523888.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/a9aBoJ3TQyaPTBBXYQ4DLw/zh-cn_image_0000002815737990.png)
     
     
      []()[]()     
@@ -76,9 +76,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CG6UYJjSS8C59K0ALHdwRg/zh-cn_image_0000002838483821.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/_Brx6wT2SECUGjFouDdDXw/zh-cn_image_0000002815578020.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/vOvVBFEVR7SuIbQPWE1B0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/68DvZ8QqRoWQVYqH63rf5g/note_3.0-zh-cn.png)       
        
 当showtext属性值设置为true时，texton和textoff设置的文本才会生效。
       
@@ -189,4 +189,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ORARtg2cQH-f_VQbaMfVXQ/zh-cn_image_0000002810363894.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/6fBvVxKyQCSEQJHyGGJDsQ/zh-cn_image_0000002843857763.gif)

@@ -6,7 +6,7 @@
     
 指旋转表冠时触发的事件，事件的分发依赖于应用焦点，开发者可以通过[焦点事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-focus-event)自定义事件处理。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7KyMY0FYS6u4Mcs1-eE1vA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/NE-d_sTCToG7YGcm_nsVoQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -43,7 +43,7 @@ onDigitalCrown(handler: Optional<Callback<CrownEvent>>): T
      
 组件获焦以后旋转表冠时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/GoVv2PfhTHOe96x5COhGvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/_9M93slmRaWnS3zO2IVAgg/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -154,4 +154,4 @@ struct CityList {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/hSmpMcD-TJ-VW05wFFEk1g/zh-cn_image_0000002838523585.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/f6fOcTR4QJK489676uEfxg/zh-cn_image_0000002843777577.gif)

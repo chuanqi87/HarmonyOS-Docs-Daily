@@ -13,7 +13,7 @@
      
 5.0.3(15)开始，支持折线绘制纹理功能；26.0.0开始，支持折线添加文字。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ttFNoODoTvm7EKFpVLf_qw/zh-cn_image_0000002810365016.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/SZfY50YwRoO6_ov0XT2NhQ/zh-cn_image_0000002815739114.jpg)
     
     
      []()[]()     
@@ -121,7 +121,7 @@ struct MapPolylineDemo {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/UpNt6sHgTWG7Y7AoZ_XUtg/zh-cn_image_0000002838524915.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Q7JwBonyQS-xaPF2PD_rgA/zh-cn_image_0000002815579144.jpg)
       
      
     
@@ -159,7 +159,7 @@ let colors = [0xffffff00, 0xff000000];
 this.mapPolyline.setColors(colors);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/m2rhuacjQtWfqSedUV1Pmg/zh-cn_image_0000002810525012.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/M-LbmrogQSOxItnoWbC7vA/zh-cn_image_0000002843858887.jpg)
     
     
      []()[]()     
@@ -194,7 +194,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 this.mapPolyline.setGradient(true);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ksfmSr6zS2GJmc-XSlWNlA/zh-cn_image_0000002838484945.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/BIXerXUgROSOUI5kyAicpA/zh-cn_image_0000002843778907.jpg)
     
     
      []()[]()     
@@ -225,7 +225,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 await this.mapPolyline.setCustomTexture('icon/naviline_arrow.png');
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/oS7eB5ysTnSzEFxpzEo9DA/zh-cn_image_0000002810365018.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/r5a5CKXXRrulSBO_Sf7TUw/zh-cn_image_0000002815739116.jpg)
     
     
      []()[]()     
@@ -264,7 +264,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 let mapPolyline = await this.mapController.addPolyline(polylineOption);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/M8-AfIi8TDWV0GXy8OX_Qw/zh-cn_image_0000002838524917.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/2Tubh-mBS5WKKyqZ-7AgFg/zh-cn_image_0000002815579146.jpg)
     
     
      []()[]()     
@@ -290,4 +290,4 @@ this.mapPolyline.addLineText(textLine);
 this.mapPolyline.removeLineText();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/uECNkawZRdet1DXBm3h4TQ/zh-cn_image_0000002810525014.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/LLa70yuITJW4P1Ps4LjcUw/zh-cn_image_0000002843858889.png)

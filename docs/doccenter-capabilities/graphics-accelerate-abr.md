@@ -9,7 +9,7 @@
      
 基于相机运动感知策略的ABR主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/soqGkaNrQSyguHdzyCRqsg/zh-cn_image_0000002810364678.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/fQxuteJbQGGp7-qG8Y0D5A/zh-cn_image_0000002843858547.png)
      
       
 -        

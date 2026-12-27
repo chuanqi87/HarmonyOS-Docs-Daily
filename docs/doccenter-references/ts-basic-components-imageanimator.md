@@ -6,7 +6,7 @@
     
 提供帧动画组件来实现逐帧播放图片的能力，可以配置需要播放的图片列表，每张图片可以配置时长。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Tn7cHoV4RKCTQMgK6d2ZMQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/me1xX8kaQceG-6-NHLR6dA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -207,7 +207,7 @@ preDecode(value: number)
      
 设置预解码的图片数量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/KP_bEz7ITL-f_nWj0rvI5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/sVL5wCSATgalzyC5AhfO_Q/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。当前无可替代接口。
       
@@ -646,7 +646,7 @@ struct ImageAnimatorExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/AQx_ci7jQ7C2ow5LFuNBxg/zh-cn_image_0000002838485899.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BBJmlL-dRLOHjD_CtVmN_A/zh-cn_image_0000002843779861.gif)
     
     
      []()[]()     
@@ -748,7 +748,7 @@ struct ImageAnimatorExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/jzsEW_bLS0uXIBF78SJJXg/zh-cn_image_0000002810365972.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/EOuMm6N5Te2eG2uEjndcxw/zh-cn_image_0000002815740070.gif)
     
     
      []()[]()     
@@ -853,4 +853,4 @@ struct ImageAnimatorAutoPauseTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/0tzUaxqCTMmlDiz_w3tB7A/zh-cn_image_0000002838525871.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Kbxe3855TMKw36u7GunIrA/zh-cn_image_0000002815580100.gif)

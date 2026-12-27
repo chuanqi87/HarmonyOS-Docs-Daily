@@ -6,7 +6,7 @@
     
 ArkWeb的网络协议栈错误列表，错误码直接映射Chromium错误码[net_error_list.h](https://chromium.googlesource.com/chromium/src.git/+/refs/heads/main/net/base/net_error_list.h)，可在网络请求异常时基于标准化错误码快速定位问题、统一错误处理，提升排查效率。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/NHHmp0lATYOjEtB_fcRRTg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/oD92MC7ERAWG2SgEi5C8Vg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -205,9 +205,9 @@ ArkWeb的网络协议栈错误列表
         
           | ERR_SSL_SERVER_CERT_BAD_FORMAT          | -167          | SSL服务器提供了一个无法解码的证书。这不是证书错误代码，因为没有X509Certificate对象可用。此错误是致命的。        
         
-          | ERR_CT_STH_PARSING_FAILED          | -168          | Certificate Transparency: 解析signed tree head失败。        
+          | ERR_CT_STH_PARSING_FAILED          | -168          | 证书透明度：收到的已签名树头解析失败。        
         
-          | ERR_CT_STH_INCOMPLETE          | -169          | Certificate Transparency: 解析signed tree head成功，但是缺少了一些信息。        
+          | ERR_CT_STH_INCOMPLETE          | -169          | 证书透明度：收到的已签名树头可以成功解析为JSON，但缺少某些字段。        
         
           | ERR_UNABLE_TO_REUSE_CONNECTION_FOR_PROXY_AUTH          | -170          | 在使用AuthController生成凭据之前，尝试重新使用连接发送代理身份验证凭据失败。调用方应使用新连接重新使用控制器。        
         
@@ -241,9 +241,9 @@ ArkWeb的网络协议栈错误列表
         
           | ERR_CERT_DATE_INVALID          | -201          | 证书已过期。这可能意味着：1.攻击者正在出示一个旧证书，他们已设法获得该证书的私钥。2.服务器配置错误，没有提供有效的证书。3.设备的时钟错了。        
         
-          | ERR_CERT_AUTHORITY_INVALID          | -202          | 未信任的证书签发机构。这可能意味着：1.攻击者已将真实的证书替换为包含其公钥并由其同伙签名的证书。2.服务器操作员拥有来自本端不知道但应该信任的CA的合法证书。3.服务器提供了一个自签名证书，无法抵御主动攻击者。        
+          | ERR_CERT_AUTHORITY_INVALID          | -202          | 未信任的证书签发机构。这可能意味着：1.攻击者已将真实的证书替换为包含其公钥并由其同伙签名的证书。2.服务器操作员拥有来自本端不知道但应该信任的CA的合法证书。3.服务器提供了一个自签名证书，无法抵御主动攻击者（但可以挫败被动攻击者）。        
         
-          | ERR_CERT_CONTAINS_ERRORS          | -203          | 证书中包含错误。        
+          | ERR_CERT_CONTAINS_ERRORS          | -203          | 服务器返回的证书包含错误。此错误无法恢复。MSDN对此错误的描述如下：“SSL证书包含错误。”注意：目前尚不清楚这与ERR_CERT_INVALID有何不同。为了保持一致性，从现在开始，请使用ERR_CERT_INVALID代码代替此代码。        
         
           | ERR_CERT_NO_REVOCATION_MECHANISM          | -204          | 证书无吊销机制，实际上，此证书不能被吊销。        
         

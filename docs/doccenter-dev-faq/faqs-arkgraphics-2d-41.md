@@ -35,7 +35,7 @@
 - 方案二：使用[图片编解码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-decoding)获取图片的像素数据信息，将获取的像素数据创建新的PixelMap实例应用到画布上进行绘制，最后使用[getPixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#getpixelmap)获取绘制后的图片，并将绘制后图片写进指定文件中。
 注：OffscreenCanvas默认单位是vp，而PixelMap宽高是px，在创建OffscreenCanvas的时候将OffscreenCanvas宽高按vp和px比例缩放转换单位，即可避免绘制后的图片内存变大。
  
-完整示例可参考[官方文档](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark#section580010194206)及[示例demo](https://gitee.com/harmonyos_samples/watermark/tree/master)。
+完整示例可参考[官方文档](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark)及[示例demo](https://gitee.com/harmonyos_samples/watermark/tree/master)。
  
 
  

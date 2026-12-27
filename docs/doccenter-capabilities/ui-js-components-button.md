@@ -30,7 +30,7 @@ button是按钮组件，其类型包括胶囊按钮、圆形按钮、文本按�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/RM_EA6i_R4GAN8sx36B6HQ/zh-cn_image_0000002838523775.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/oLeyhL7nRxu0Zp8FPPMXjw/zh-cn_image_0000002843777765.png)
     
     
      []()[]()     
@@ -72,9 +72,9 @@ button是按钮组件，其类型包括胶囊按钮、圆形按钮、文本按�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/suJHs5NuQni0r8sJa7mDfQ/zh-cn_image_0000002810363592.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ueG95ETbTp-1zlra6yb8OA/zh-cn_image_0000002843857465.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/o3ylMqd5RV2NhE4EzMeC0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/9lRLWEPSSHye9DgzpLIAWQ/note_3.0-zh-cn.png)       
        
         
 - button组件使用的icon图标如果来自云端路径，需要添加网络访问权限 ohos.permission.INTERNET。
@@ -171,9 +171,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Xh23IHiRSPulGUqI2Q2Ziw/zh-cn_image_0000002810523874.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/lWvwD2XPQziruQ9gqKqing/zh-cn_image_0000002815737976.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/UDfQdsWRRraCLsmlW5KVKg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/8rOVg4u0SbyLXlmzDqzZPA/note_3.0-zh-cn.png)       
        
 setProgress方法只支持button的类型为download。
       
@@ -282,4 +282,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ct33Z8R0TiCku9cVjNiasg/zh-cn_image_0000002838483807.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Ckw8-VTLQvSqUpVDMlmokQ/zh-cn_image_0000002815578006.gif)

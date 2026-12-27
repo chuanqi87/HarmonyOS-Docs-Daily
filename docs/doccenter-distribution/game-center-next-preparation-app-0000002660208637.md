@@ -11,7 +11,7 @@
 
 请登录[网络游戏防沉迷实名认证系统](https://wlc.nppa.gov.cn/fcm_company/index.html#/login?redirect=/)，实名认证游戏并关联渠道商为“华为软件技术有限公司”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/hMQHrPDAST-Gsyms03hq0Q/zh-cn_image_0000002660267727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/K3lwTmcGQAOftgvnBukr9w/zh-cn_image_0000002660267727.png)
  
  
 []()[]()
@@ -58,7 +58,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/tu-cpq2MTeOlwFp0DHzMpw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/z-nxGn7aT2WAxe_2bJijSQ/note_3.0-zh-cn.png) 
 
 若您选择的分类和华为应用市场管理规则不一致，华为运营人员可能会予以修改并邮件通知您。若您修改应用分类时发现应用的二、三级分类被锁定，请联系华为运营人员协助处理。应用分类详情请参见[华为应用市场应用分类示例](https://developer.huawei.com/consumer/cn/doc/50103)。
  
@@ -67,7 +67,7 @@
 []()[]()
 #### [h2]准备游戏资质
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/uJGzCoFQTIaoBe_o8sUewQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ynGW7LsMQ9GVWnwrrjzfNw/note_3.0-zh-cn.png) 
 
 关于版权和版号的详细上传说明，请参考[版权资质审核要求](https://developer.huawei.com/consumer/cn/doc/80301#section13192864208)。
  
@@ -89,12 +89,12 @@
 
 - 《应用版权证书》或《代理证书》
 
-- [《管控能力声明》](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261105204205.66405058491365603306267769535817:50001231000000:2800:396FE3BC78E7660606B0BD7312329B822988A1136BDA92CC8F535BC1D22D7BE0.docx?needInitFileName=true)
+- [《管控能力声明》](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261223102605.09413001821361738122840226687342:50001231000000:2800:8D50980D49816C1455573AAF63C96107CFF46B01D327F0BEFFD38A2CAFF322A8.docx?needInitFileName=true)
 
  
  说明： 
 
-为培育积极健康、向上向善的网络文化氛围，给用户提供清朗的游戏环境，要求您对游戏内生成的敏感内容进行有效管控并提供[管控能力声明](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261105204205.39800423062650365256778248077562:50001231000000:2800:0DC797F2AEC19AE11F03088525C56E3927C9685190F43E12719980001E79FDC7.docx?needInitFileName=true)，请认真填写并盖章。
+为培育积极健康、向上向善的网络文化氛围，给用户提供清朗的游戏环境，要求您对游戏内生成的敏感内容进行有效管控并提供[管控能力声明](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261223102605.99981284889726413196779778131078:50001231000000:2800:BAC7B8CC066CF62541E771814AA60897F8A10AE861DA8E1BAD1A22291C989AC9.docx?needInitFileName=true)，请认真填写并盖章。
  
 
   

@@ -21,7 +21,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_ePRFKQ0SlSLgOIlWjThrA/zh-cn_image_0000002810364258.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/N2GWCvzoRfajRIQaLa_viw/zh-cn_image_0000002843858127.png)
      
 流程说明：
      

@@ -29,7 +29,7 @@
  
 首先需要了解BLE蓝牙的业务流程，确定上述故障场景可能发生的阶段：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/uxNmZsphQAGrjeS1ysZO7w/zh-cn_image_0000002772519404.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/JcERPpkgQlSBR7IkeenymQ/zh-cn_image_0000002772519404.png)
  
 
 - 由上图可知，蓝牙无法连接设备主要发生在广播/扫描阶段和连接阶段，连接后断开问题主要发生在业务交互和蓝牙断开阶段。
@@ -39,25 +39,25 @@
  
 蓝牙连接阶段流程图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/w2LqNhg7QIuer0ROC-XqUg/zh-cn_image_0000002801759197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/LvlBf2wAT3mDgOTPgcui_w/zh-cn_image_0000002801759197.png)
  
 业务交互与连接维护阶段流程图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qAqqEq7eRQebEpWp97hWXg/zh-cn_image_0000002801759199.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/jtFqEHSnT2mmU9wJ71xDbg/zh-cn_image_0000002801759199.png)
  
 业务交互与连接维护阶段时序逻辑：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bcRtu8BBQTaXACOYCK5AmQ/zh-cn_image_0000002801761049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/0k9qX-kpRDaTFv_qkopjSQ/zh-cn_image_0000002809716002.png)
  
 蓝牙断连流程图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/F5TPXjNQS7mQdbXD-SIMiA/zh-cn_image_0000002772359448.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/tkyngfpdQfaXATugn_7-6A/zh-cn_image_0000002772359448.png)
  
 蓝牙无法连接设备问题分析流程（连接阶段）：
  
 基于蓝牙连接阶段流程图，给出蓝牙连接阶段排查流程：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/G7XEbpO6Rr-Q111hMfCutA/zh-cn_image_0000002772521454.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/f-KRnUUcTdqbnx_Dtaw9LQ/zh-cn_image_0000002772521454.png)
  
 
 - 首先根据Hilog日志和HCI日志排查是否正常连接（若连接失败，后续的服务发现和鉴权环节将无法正常进行），此时建连失败主要由未接收到广播包、信道强干扰导致。
@@ -75,7 +75,7 @@
  
 由蓝牙断连流程图可知，蓝牙断开时必然会输出对应的断连Hilog日志，且该日志中会写明连接错误码reason code，因此定界流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/YaZObnpYTA-NdQXkLqrRpg/zh-cn_image_0000002772521770.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/I2xjsqS5QH-kZubFBj5wCA/zh-cn_image_0000002772521770.png)
  
 
 - 根据断连日志中打印的reason code，结合下方的reason code对照表，预分析结论。
@@ -948,7 +948,7 @@ GATT发现服务（发现service下属的characteristic）
 ```
  
 
-- 日志中显示断连原因编码reason 0x13，查看连接错误码得知，该问题由对端设备断开导致，确认为对端问题，具体断连原因通过Hilog日志无法定位，需要进一步分析HCI日志中的交互信息，发现断连HCI日志显示，当前全信道干扰达-110dBm，属于严重干扰：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/I-oylNCPRFykewPlwD_fKw/zh-cn_image_0000002772363028.png)
+- 日志中显示断连原因编码reason 0x13，查看连接错误码得知，该问题由对端设备断开导致，确认为对端问题，具体断连原因通过Hilog日志无法定位，需要进一步分析HCI日志中的交互信息，发现断连HCI日志显示，当前全信道干扰达-110dBm，属于严重干扰：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/oYLviRNWTrKv1F_pw0VQaQ/zh-cn_image_0000002772363028.png)
 
 - 过高的干扰强度使BLE物理层解调成功率急剧下降，导致HCI指令和数据帧大量丢失，这也是断连HCI日志前5秒没有任何其他HCI日志的原因，对端不断重传未被确认的数据包，超过重传次数后，协议栈会判定链路异常并断开。
 
@@ -957,7 +957,7 @@ GATT发现服务（发现service下属的characteristic）
  
 
 - 查看Hilog日志和HCI日志，蓝牙正常连接。 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/C27s5RLNQDaMpJ17J9_REg/zh-cn_image_0000002801602883.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/3G35PrpkS3yxXgtNSrD_Qg/zh-cn_image_0000002801602883.png)
  
 
 - Hilog日志中搜索发现服务关键字，发现服务启动10秒后显示超时，查看HCI日志，发现服务流程持续近20秒，耗时过长且远超应用层10秒的阈值，进一步分析本端发包迅速，接收对端数据包越耗时1秒，时间较长：
@@ -969,7 +969,7 @@ GATT发现服务（发现service下属的characteristic）
     198l:~WorkerThread:65 WorkerThread enter destruction
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Ane4123QQy6qEPsUHPJWFg/zh-cn_image_0000002801602885.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/VUYGvrPeSIuEyj_ZCxjy8A/zh-cn_image_0000002801602885.png)
  
 
  
@@ -1091,4 +1091,4 @@ bleConnect(deviceId: string): void {
 
 依据[ProfileConnectionState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-constant#profileconnectionstate)在对应的状态下执行相应的业务逻辑。
  
-完整性案例参考官方示例[低功耗设备蓝牙扫描与连接](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-bluetooth-low-energy#section512717851815)，依据真实设备可查看on('BLEConnectionStateChange')具体状态变化。
+完整性案例参考官方示例[低功耗设备蓝牙扫描与连接](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-bluetooth-low-energy)，依据真实设备可查看on('BLEConnectionStateChange')具体状态变化。

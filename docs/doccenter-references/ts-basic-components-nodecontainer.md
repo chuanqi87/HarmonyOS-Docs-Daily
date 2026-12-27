@@ -6,7 +6,7 @@
 
 基础组件，用于挂载自定义节点（如[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)或[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode)中获取的根节点FrameNode），并通过[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)动态控制节点的上树和下树，适用于需要在组件树中动态插入、移除自定义节点以实现UI按需加载与节点复用的场景，可提升页面渲染效率并降低节点创建开销。组件不支持尾随添加子节点，接受一个[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)实例，需与NodeController组合使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/bF68H7cCSB6A0-_dxyfMtA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/a_lAdCz0T0u2v1GUhah3IQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -149,4 +149,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/TnI7NBipTaOB0NNpKPGtsQ/zh-cn_image_0000002810366204.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/cZfN74hgS6mQvdHj3LEEbQ/zh-cn_image_0000002815740302.jpg)

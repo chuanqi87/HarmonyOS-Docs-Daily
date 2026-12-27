@@ -16,7 +16,7 @@
 使用 JSVM-API 接口进行数组（array）相关开发时，涉及的基本概念主要包括数组的创建、访问、修改、遍历以及与数组相关的操作。这些概念对于理解在 JSVM 模块中与 JavaScript 数组交互非常重要。以下是一些关键概念：
  
 
-- 数组的创建：若在 JSVM 模块中需要创建新的 JavaScript 数组时，可以使用提供的 OH_JSVM_CreateArray 接口创建数组，并将该数组传递给 JavaScript 层。
+- 数组的创建：若在 JSVM 模块中需要创建新的 JavaScript 数组时，可以使用提供的 OH_JSVM_CreateArray() 接口创建数组，并将该数组传递给 JavaScript 层。
 
 - 数组相关操作：在 JSVM 模块中通过对应的接口获取 JavaScript 数组的长度、检索指定索引处的元素、设置指定索引的元素值，从而实现 JSVM 模块与 JavaScript 数组的交互。
 
@@ -73,7 +73,7 @@ JSVM-API 接口开发流程参考[使用 JSVM-API 实现 JS 与 C/C++ 语言交�
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateArray
+#### [h2]OH_JSVM_CreateArray()
 
 创建一个新的 JavaScript 数组对象。
  
@@ -132,7 +132,7 @@ JSVM CreateArray success
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateArrayWithLength
+#### [h2]OH_JSVM_CreateArrayWithLength()
 
 创建一个指定长度的 JavaScript 数组对象。
  
@@ -198,7 +198,7 @@ JSVM CreateArrayWithLength success
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateTypedarray
+#### [h2]OH_JSVM_CreateTypedarray()
 
 在现有的 ArrayBuffer 上创建一个 JavaScript TypedArray 对象，TypedArray 对象在底层数据缓冲区上提供类似数组的视图，其中每个元素都具有相同的底层二进制标量数据类型。
  
@@ -308,7 +308,7 @@ JSVM CreateTypedArray success
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateDataview
+#### [h2]OH_JSVM_CreateDataview()
 
 在现有的 ArrayBuffer 上创建一个 JavaScript DataView 对象，DataView 对象在底层数据缓冲区上提供类似数组的视图。
  
@@ -419,14 +419,14 @@ const char *SRC_CALL_NATIVE = R"JS(
 预计的输出结果：
  
 ```txt
-JSVM CreateDataView success, returnLength: 12
+JSVM CreateDataView success, returnLength: 4
 JSVM CreateDataView success, isArraybuffer: 1
-JSVM CreateDataView success, returnOffset: 4
+JSVM CreateDataView success, returnOffset: 12
 ```
  
   
 []()[]()
-#### [h2]OH_JSVM_GetArrayLength
+#### [h2]OH_JSVM_GetArrayLength()
 
 返回 Array 对象的长度。
  
@@ -436,8 +436,8 @@ cpp 部分代码：
 #include "napi/native_api.h"
 #include "ark_runtime/jsvm.h"
 #include "hilog/log.h"
-// ...
 
+// ...
 
 // OH_JSVM_GetArrayLength的样例方法
 static JSVM_Value GetArrayLength(JSVM_Env env, JSVM_CallbackInfo info)
@@ -451,7 +451,7 @@ static JSVM_Value GetArrayLength(JSVM_Env env, JSVM_CallbackInfo info)
     bool isArray = false;
     OH_JSVM_IsArray(env, args[0], &isArray);
     if (!isArray) {
-        OH_LOG_INFO(LOG_APP, "JSVM Argument must be an array");
+        OH_LOG_ERROR(LOG_APP, "JSVM Argument must be an array");
         return nullptr;
     }
     JSVM_Status status = OH_JSVM_GetArrayLength(env, args[0], &length);
@@ -486,7 +486,7 @@ JSVM length: 6
  
   
 []()[]()
-#### [h2]OH_JSVM_GetTypedarrayInfo
+#### [h2]OH_JSVM_GetTypedarrayInfo()
 
 获取 TypedArray（类型化数组）对象的信息。
  
@@ -615,7 +615,7 @@ JSVM GetTypedArrayInfo success, byteOffset: 0
  
   
 []()[]()
-#### [h2]OH_JSVM_GetDataviewInfo
+#### [h2]OH_JSVM_GetDataviewInfo()
 
 获取 DataView 对象的信息。
  
@@ -719,7 +719,7 @@ JSVM GetDataViewInfo success, byteOffset: 0
  
   
 []()[]()
-#### [h2]OH_JSVM_IsArray
+#### [h2]OH_JSVM_IsArray()
 
 判断一个 JavaScript 对象是否为 Array 类型对象。
  
@@ -773,7 +773,7 @@ JSVM IsArray success, IsArray: 1
  
   
 []()[]()
-#### [h2]OH_JSVM_SetElement
+#### [h2]OH_JSVM_SetElement()
 
 在给定对象的指定索引处设置元素。
  
@@ -826,7 +826,7 @@ JSVM SetElement success
  
   
 []()[]()
-#### [h2]OH_JSVM_GetElement
+#### [h2]OH_JSVM_GetElement()
 
 获取给定对象指定索引处的元素。
  
@@ -883,9 +883,9 @@ JSVM GetElement success
  
   
 []()[]()
-#### [h2]OH_JSVM_HasElement
+#### [h2]OH_JSVM_HasElement()
 
-若给定对象的指定索引处拥有属性，获取元素。
+判断传入的对象在指定索引位置是否存在元素。
  
 cpp 部分代码：
  
@@ -944,7 +944,7 @@ JSVM hasElement: 0
  
   
 []()[]()
-#### [h2]OH_JSVM_DeleteElement
+#### [h2]OH_JSVM_DeleteElement()
 
 尝试删除给定对象的指定索引处的元素。
  
@@ -1004,7 +1004,7 @@ JSVM DeleteElement: 1
  
   
 []()[]()
-#### [h2]OH_JSVM_IsDataview
+#### [h2]OH_JSVM_IsDataview()
 
 判断一个 JavaScript 对象是否为 DataView 类型对象。
  
@@ -1060,7 +1060,7 @@ JSVM IsDataView: 1
  
   
 []()[]()
-#### [h2]OH_JSVM_IsTypedarray
+#### [h2]OH_JSVM_IsTypedarray()
 
 判断一个 JavaScript 对象是否为 TypedArray 类型对象。
  

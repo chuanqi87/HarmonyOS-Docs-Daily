@@ -8,7 +8,7 @@
     
 @ObservedV2和@Trace提供了对嵌套类对象属性变化直接观测的能力，是状态管理V2中相对核心的能力之一。在阅读本文档前，建议提前阅读：[状态管理概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview)来了解状态管理V2整体的能力架构。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/JbK89H-7QeKJ4g0--6a37g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/7Y62BVL7RY2_SlibWiZORg/note_3.0-zh-cn.png)      
       
 @ObservedV2与@Trace装饰器从API version 12开始支持。
       
@@ -87,7 +87,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/D7vkmgoeRv6RPXLVhicMhw/zh-cn_image_0000002838523091.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/hGcZKSPxRy-CHPh63Ej_hQ/zh-cn_image_0000002815577324.png)
      
 在上述代码中，点击Text组件增加age的值时，不会触发UI刷新。原因在于现有的状态管理框架无法观测到嵌套类中属性age的值变化。V1版本的解决方案是使用[@ObjectLink装饰器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-observed-and-objectlink)与自定义组件来实现观测。
      
@@ -148,7 +148,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/lGPDjUo2QOWd3dZPhwJD2Q/zh-cn_image_0000002810523186.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/LrjcGpjeQO-TZn9O-ku8lA/zh-cn_image_0000002843857067.gif)
      
 通过这种方式虽然能够实现对嵌套类中属性变化的观测，但是当嵌套层级较深时，代码将会变得十分复杂，易用性差。因此推出类装饰器@ObservedV2与成员变量装饰器@Trace，增强对嵌套类中属性变化的观测能力。
     
@@ -216,7 +216,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/6K4-aITBTGS3JDeY23Ea3Q/zh-cn_image_0000002838483121.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/UJmh_omKQCagIQd1Cwg8TQ/zh-cn_image_0000002843777085.gif)
      
       
 - 在继承类中使用@Trace装饰的属性具有被观测变化的能力。
@@ -251,7 +251,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Hf1iY0oaQ_6OQlrrgWMZ8Q/zh-cn_image_0000002810363194.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/DO05oXn1SQed4YnwCk3LSg/zh-cn_image_0000002815737296.gif)
      
       
 - 类中使用@Trace装饰的静态属性具有被观测变化的能力。
@@ -281,7 +281,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/NZvh_9bVRnO4o_4BVp5QAQ/zh-cn_image_0000002838523093.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/PAtHKGa2SzSUTI9SpuEA7Q/zh-cn_image_0000002815577326.gif)
      
       
 -        
@@ -347,7 +347,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/thTRXVTySBm89s33EZp2vQ/zh-cn_image_0000002810523188.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/xJ57kp5CQF2kLCoHK0D34Q/zh-cn_image_0000002843857069.gif)
      
       
 - @ObservedV2仅能装饰class，无法装饰自定义组件。
@@ -455,7 +455,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/uZo6p1TCRDGrHxepRRp0wA/zh-cn_image_0000002838483123.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/OqabGthZTuWAs_IAx6ob1Q/zh-cn_image_0000002843777087.gif)
      
       
 - 继承自@ObservedV2的类无法和@State等V1的装饰器混用，运行时报错。
@@ -602,7 +602,7 @@ struct Page {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/798MSPRyQuq_l9O0NfloIQ/zh-cn_image_0000002810363196.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Hds6x0DrTAasdqQMExw4_A/zh-cn_image_0000002815737298.gif)
     
     
      []()[]()     
@@ -612,7 +612,7 @@ struct Page {
      
 以下例子中，声明class GrandFather、Father、Uncle、Son、Cousin，继承关系如下图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/_KNk2pfZSLazTg6agCNFFA/zh-cn_image_0000002838523095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/rirWk6QNRIOzBBW31sSPtw/zh-cn_image_0000002815577328.png)
      
 创建类Son和类Cousin的实例，点击Button('change Son age')和Button('change Cousin age')可以触发UI的刷新。
      
@@ -700,7 +700,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/bTRwM2ylRdiI9Xkdo0cNwA/zh-cn_image_0000002810523190.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ow3XT24WReya72Ru-J-iVw/zh-cn_image_0000002843857071.gif)
      
 在继承场景中，不建议在子类中重复声明与父类同名的@Trace属性，否则可能导致非预期的依赖收集。详情请参考[延迟加载场景下父子类同名@Trace属性导致非预期的依赖收集](#延迟加载场景下父子类同名trace属性导致非预期的依赖收集)。
     
@@ -836,7 +836,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/k_b9iTvXQTSs14tqYpa0rA/zh-cn_image_0000002838483125.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/xNuKDyAqQhy0gcw5Wr0VQw/zh-cn_image_0000002843777089.gif)
     
     
      []()[]()     
@@ -919,7 +919,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/gyvUyOI-RdCKddZMD9JL3A/zh-cn_image_0000002810363198.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/3NkGGNGjQGmS6KxksudsOA/zh-cn_image_0000002815737300.gif)
     
     
      []()[]()     
@@ -993,7 +993,7 @@ struct MapSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/SYDOrU9QTF2Mc-wkbSflXA/zh-cn_image_0000002838523097.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/7BmNHPtzRBK-VFY4NNAbfQ/zh-cn_image_0000002815577330.gif)
     
     
      []()[]()     
@@ -1058,7 +1058,7 @@ struct SetSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/o5CPjFTJS6eV_cvdH_UsSw/zh-cn_image_0000002810523192.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/S0s4RDt0SVmD8kZ-Bsd58Q/zh-cn_image_0000002843857073.gif)
     
     
      []()[]()     
@@ -1119,7 +1119,7 @@ struct DateSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/MabTt8jZSZGu9GwHmeIFiQ/zh-cn_image_0000002838483127.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Y5J2SrmCQd-Hu57LMdIHag/zh-cn_image_0000002843777091.gif)
     
     
      []()[]()     
@@ -1326,7 +1326,7 @@ struct SerializationAndDeserialization {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/2iB07pqUReSpmLTUloLh1Q/zh-cn_image_0000002810363200.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/HN1bXsatQfmZPq-SeoQ9vQ/zh-cn_image_0000002815737302.gif)
     
     
      []()[]()     
@@ -1473,7 +1473,7 @@ struct Detail {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/a198E-PnTCGNt5mL56mOOQ/zh-cn_image_0000002838523099.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/tNcrP199T9u01H7glPGohQ/zh-cn_image_0000002815577332.gif)
     
     
      []()[]()     
@@ -1561,4 +1561,4 @@ export class Child extends Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/PjrDJFrYQiuDIvK8ntOdjA/zh-cn_image_0000002810523194.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/k9DmZ1J3QcCCWymjOw5odg/zh-cn_image_0000002843857075.gif)

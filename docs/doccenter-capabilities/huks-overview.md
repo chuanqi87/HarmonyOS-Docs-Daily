@@ -25,7 +25,7 @@ HUKS服务层：实现密钥会话管理及存储管理。
 - 
 HUKS核心层：承载HUKS的核心功能，包括密钥的密码学运算、明文密钥的加解密、密钥访问控制等。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/AK-br8gGREikFqo3_D-eLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/3tf1xGagRPK4WAzMzFN5xQ/note_3.0-zh-cn.png) 
  
 对于具备安全环境（如[TEE](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-concepts#可信执行环境tee)）的系统、设备，HUKS核心层必须运行在安全环境内。
   
@@ -33,7 +33,7 @@ HUKS核心层：承载HUKS的核心功能，包括密钥的密码学运算、明
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/QHlkNlKXReKrSmr0bKvwKw/zh-cn_image_0000002838524161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Tqe5BUp-RnCgwHl1xSNVyQ/zh-cn_image_0000002843778153.png)
  
   
 []()[]()

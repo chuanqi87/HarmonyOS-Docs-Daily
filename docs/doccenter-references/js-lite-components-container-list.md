@@ -6,7 +6,7 @@
 
 列表包含一系列相同宽度的列表项。适合连续、多行呈现同类数据，例如图片和文本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/njg0tkSzTIeGCYv6GGbLIA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/XyraW30AR2CmZOjyIvCGLA/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -237,4 +237,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/zbkSUIV3R3yQTLmJJYABFQ/zh-cn_image_0000002838526447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/kDaZCXI_RQGlfOhchJGxcw/zh-cn_image_0000002815580678.png)

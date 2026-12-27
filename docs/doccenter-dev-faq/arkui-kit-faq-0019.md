@@ -231,15 +231,15 @@ struct ChatBubbleStretchDemo {
  
 正常大小
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Kf3gTLUpRZaRNH0wrR0-dA/zh-cn_image_0000002827728547.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/VDPFkJSEToiRTkwtFSVF8Q/zh-cn_image_0000002827728547.png)
  
 左右拉伸操作
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/SNoDAYlNT8yagTKSArs3eA/zh-cn_image_0000002827768491.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/uB-BGJS3ReeODqe9i5Qb7g/zh-cn_image_0000002827768491.png)
  
 支持多行上下左右拉伸
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/qtQjVUVeT8CwcYrN6yRISA/zh-cn_image_0000002799208628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Uy4CveOyT_-_rRqXQwEKsg/zh-cn_image_0000002799208628.png)
  
 上述示例实现的是图片拉伸中间，四周保持不变。还有另一种拉伸方式，实现图片拉伸四周，中间保持不变，示例如下。
  
@@ -314,10 +314,6 @@ struct DrawingLatticeResizeDemo {
  
 Q：使用Image组件时，若对图片进行尺寸放大（尤其是等比例放大），应如何解决由此导致的图片模糊和边缘锯齿问题？
  
-效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/XVCe-SOXRj6IIJrKgCIOOA/zh-cn_image_0000002799368580.png)
- 
 A：要缓解图片放大时的锯齿问题，可将Image组件的interpolation属性设置为ImageInterpolation.High，以启用高质量的插值算法。
  
 代码如下：
@@ -345,10 +341,6 @@ struct ImageScalingDemo {
   }
 }
 ```
- 
-效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/da1Ro_wyS0KD0b3jHuavRg/zh-cn_image_0000002827768495.png)
  
 Q：如何实现图片自适应不失真？
  

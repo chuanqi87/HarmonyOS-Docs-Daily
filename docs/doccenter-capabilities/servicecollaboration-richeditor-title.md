@@ -94,25 +94,25 @@ struct Index {
 - 在富文本区域右键。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RcAYK2kUTGmJ_JOPZCCnEQ/zh-cn_image_0000002810524306.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2Wr3Pb7gTUKeqxtXGH_pGQ/zh-cn_image_0000002815738408.png)
  
 
 - 选择想要使用的能力。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/V_fT-FCEQ3OJpbVFIFCL1g/zh-cn_image_0000002838484239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/93eTQvLQTZOXPh-722sXJQ/zh-cn_image_0000002815578438.png)
  
 
 - 等待对端设备拍照回传。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_3-WUG9OSVOfWp9aIueQKQ/zh-cn_image_0000002810364312.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/VyPUYYcsSBK6WcxrzxQ1Zw/zh-cn_image_0000002843858181.png)
  
 
 - 图片回传后，在光标后面已嵌入一张图片。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/6HYNBkBdRvuIDUW8QTfMyQ/zh-cn_image_0000002838524209.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/tDYmC6K5RGSg1wWEJnyjpw/zh-cn_image_0000002843778201.png)
  
   
 []()[]()

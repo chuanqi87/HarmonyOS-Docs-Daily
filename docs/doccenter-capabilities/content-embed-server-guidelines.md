@@ -29,7 +29,7 @@ OE服务端应用使用OE Extension框架[content_embed_extension.h](https://dev
                
           | 接口名称          | 功能描述        
                       
-          | [OH_ContentEmbed_Extension_GetExtensionInstance()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_getextensioninstance)          | 从ExtensionAbility基类实例中获取对应的[OE Extension](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe-extension)实例。        
+          | [OH_ContentEmbed_Extension_GetExtensionInstance()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_getextensioninstance)          | 从ExtensionAbility基类实例中获取对应的[OE Extension](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe-extensionoe扩展)实例。        
         
           | [OH_ContentEmbed_Extension_GetContentEmbedContext()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_getcontentembedcontext)          | 从OE Extension实例中获取其对应的OE Extension上下文对象。        
         
@@ -39,11 +39,11 @@ OE服务端应用使用OE Extension框架[content_embed_extension.h](https://dev
         
           | [OH_ContentEmbed_Extension_RegisterOnDestroyFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerondestroyfunc)          | 注册OE Extension实例销毁时的生命周期函数。        
         
-          | [OH_ContentEmbed_Extension_RegisterOnObjectAttachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectattachfunc)          | 注册[客户端OE对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#客户端oe对象)连接时的回调函数。        
+          | [OH_ContentEmbed_Extension_RegisterOnObjectAttachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectattachfunc)          | 注册[客户端OE对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#client-oe-object客户端oe对象)连接时的回调函数。        
         
           | [OH_ContentEmbed_Extension_RegisterOnObjectDetachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectdetachfunc)          | 注册客户端OE对象断开连接时的回调函数。        
         
-          | [OH_ContentEmbed_Extension_RegisterOnWriteToDataStreamFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronwritetodatastreamfunc)          | 注册[服务端OE对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#服务端oe对象)写入[OE文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe文档)数据流时的回调函数。        
+          | [OH_ContentEmbed_Extension_RegisterOnWriteToDataStreamFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronwritetodatastreamfunc)          | 注册[服务端OE对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#server-oe-object服务端oe对象)写入[OE文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe-documentoe文档)数据流时的回调函数。        
         
           | [OH_ContentEmbed_Extension_RegisterOnGetSnapshotFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongetsnapshotfunc)          | 注册客户端OE对象请求获取OE文档快照时的回调函数。        
         

@@ -31,7 +31,7 @@
      
 区域解码通过设置解码参数cropRegion，指定需要解码的矩形区域。解码器仅解码该区域的数据。参数详情请参考[Image_Region](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-nativemodule-image-region)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/pLhAF-boSkWmk-d12NX35Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/FSSqAwpyT-OQ40yv8cJlOg/note_3.0-zh-cn.png)       
        
 Native C版本区域解码需使用OH_DecodingOptions_SetCropRegion接口，而非SetDesiredRegion。SetDesiredRegion接口不生效。
       
@@ -56,7 +56,7 @@ napi_value DecodeRegion(napi_env env, napi_callback_info info)
     OH_DecodingOptions *ops = nullptr;
     OH_DecodingOptions_Create(&ops);
     
-    // 设置裁剪区域参数，使用SetCropRegion实现区域解码。
+    // 设置裁剪区域参数，使用OH_DecodingOptions_SetCropRegion实现区域解码。
     Image_Region region = {
         .x = 0,
         .y = 0,

@@ -197,7 +197,7 @@ const TAG = 'IndexPage';
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4sBC29TFTQWdarIj_OEXXA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/36s2hf7qSBGjeXYye6Gd0g/note_3.0-zh-cn.png)         
          
           
 -            
@@ -251,7 +251,7 @@ const TAG = 'IndexPage';
 -        
 调整窗口位置：使用moveWindowTo()系列接口可以调整窗口的位置。目前提供了多个移动接口，用于不同坐标系场景下的窗口位置调整。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/OlYr7Ik3SA-mi37uCUd4Xg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Cj4cHp0UQBmvkPyy9o7TJQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -286,7 +286,7 @@ const TAG = 'IndexPage';
                        | 移动窗口位置，调用生效后返回。          
           
             |             
-[moveWindowToGlobal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#movewindowtoglobal15)传入参数x、y
+[moveWindowToGlobal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#movewindowtoglobal13)传入参数x、y
             
 [moveWindowToGlobal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#movewindowtoglobal15)传入参数x、y、moveConfiguration
                        | 目标屏幕左上顶点            | 基于屏幕坐标移动窗口位置，调用生效后返回。          
@@ -309,7 +309,7 @@ const TAG = 'IndexPage';
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/x3P1jReZQF2B5zuEnazKlA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/7FNJJTJRRqWJRAKysmeT2Q/note_3.0-zh-cn.png)         
          
           
 -            
@@ -403,7 +403,7 @@ const TAG = 'Sample_AdjustLayout';
 -        
 可使用[startMoving()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#startmoving14)或带offset参数的[startMoving()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#startmoving15)开启窗口拖拽移动，成功调用此接口后，窗口将跟随鼠标或触摸点移动。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ateQfur6RLifQBTSzizILA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/eGDR26FESX2-zjn0SMI8yA/note_3.0-zh-cn.png)         
          
           
 -            
@@ -568,7 +568,7 @@ struct SubWindowPage {
 -        
 可通过[enableDrag()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#enabledrag20)使能/禁止拖拽窗口。使能后，将允许通过鼠标操作或触摸对窗口进行拖拽缩放操作。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/JZds7AQoT7Cuv9M-HG_LSQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/mxmNxnjgTNaYz5poqvyjKA/note_3.0-zh-cn.png)         
          
 拖拽缩放时，窗口尺寸受到[WindowLimits](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-i#windowlimits11)的限制。
         

@@ -98,4 +98,4 @@ paragraph.paint(canvas, 0, 100);
      []()[]()     
 #### 效果展示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Wah0rSHfRwuImDzTwbpGAg/zh-cn_image_0000002810524624.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/9DDBzjoNQaSFXd1zSvKhEQ/zh-cn_image_0000002815738726.png)

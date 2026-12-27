@@ -64,55 +64,55 @@
           | [typedef void (*OH_ContentEmbed_Extension_OnCreateFunc)(ContentEmbed_ExtensionInstanceHandle instance, AbilityBase_Want *want)](#oh_contentembed_extension_oncreatefunc)          | OH_ContentEmbed_Extension_OnCreateFunc          |           
 OE Extension实例创建时的生命周期函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnCreateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeroncreatefunc)注册到OE Extension实例。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnCreateFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeroncreatefunc)注册到OE Extension实例。
                  
         
           | [typedef void (*OH_ContentEmbed_Extension_OnDestroyFunc)(ContentEmbed_ExtensionInstanceHandle instance)](#oh_contentembed_extension_ondestroyfunc)          | OH_ContentEmbed_Extension_OnDestroyFunc          |           
 OE Extension实例销毁时的生命周期函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnDestroyFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerondestroyfunc)注册到OE Extension实例。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnDestroyFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerondestroyfunc)注册到OE Extension实例。
                  
         
           | [typedef void (*OH_ContentEmbed_Extension_OnObjectAttachFunc)(ContentEmbed_ExtensionInstanceHandle instance, ContentEmbed_ObjectHandle object)](#oh_contentembed_extension_onobjectattachfunc)          | OH_ContentEmbed_Extension_OnObjectAttachFunc          |           
 当客户端OE对象连接到OE Extension实例时触发此回调函数，用于执行服务端OE对象关联后的初始化操作。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnObjectAttachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectattachfunc)注册到OE Extension实例。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnObjectAttachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectattachfunc)注册到OE Extension实例。
                  
         
           | [typedef void (*OH_ContentEmbed_Extension_OnObjectDetachFunc)(ContentEmbed_ExtensionInstanceHandle instance, ContentEmbed_ObjectHandle object)](#oh_contentembed_extension_onobjectdetachfunc)          | OH_ContentEmbed_Extension_OnObjectDetachFunc          |           
 当客户端OE对象从OE Extension实例断开连接时触发此回调函数，用于执行服务端OE对象断开连接后的清理操作。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnObjectDetachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectdetachfunc)注册到OE Extension实例。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnObjectDetachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectdetachfunc)注册到OE Extension实例。
                  
         
           | [typedef void (*OH_ContentEmbed_Extension_OnWriteToDataStreamFunc)(ContentEmbed_ObjectHandle object)](#oh_contentembed_extension_onwritetodatastreamfunc)          | OH_ContentEmbed_Extension_OnWriteToDataStreamFunc          |           
 当服务端OE对象写入OE文档数据流时的回调函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnWriteToDataStreamFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronwritetodatastreamfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnWriteToDataStreamFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronwritetodatastreamfunc)注册到服务端OE对象。
                  
         
           | [typedef void (*OH_ContentEmbed_Extension_OnGetSnapshotFunc)(ContentEmbed_ObjectHandle object)](#oh_contentembed_extension_ongetsnapshotfunc)          | OH_ContentEmbed_Extension_OnGetSnapshotFunc          |           
 当客户端OE对象请求获取OE文档快照时的回调函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetSnapshotFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongetsnapshotfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetSnapshotFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongetsnapshotfunc)注册到服务端OE对象。
                  
         
           | [typedef void (*OH_ContentEmbed_Extension_OnDoEditFunc)(ContentEmbed_ObjectHandle object)](#oh_contentembed_extension_ondoeditfunc)          | OH_ContentEmbed_Extension_OnDoEditFunc          |           
 当客户端OE对象请求编辑OE文档时的回调函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnDoEditFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerondoeditfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnDoEditFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerondoeditfunc)注册到服务端OE对象。
                  
         
           | [typedef void (*OH_ContentEmbed_Extension_OnGetEditStatusFunc)(ContentEmbed_ObjectHandle object, bool *isEditing, bool *isModified)](#oh_contentembed_extension_ongeteditstatusfunc)          | OH_ContentEmbed_Extension_OnGetEditStatusFunc          |           
 当客户端OE对象请求OE文档编辑状态时的回调函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetEditStatusFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongeteditstatusfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetEditStatusFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongeteditstatusfunc)注册到服务端OE对象。
                  
         
           | [typedef void (*OH_ContentEmbed_Extension_OnGetCapabilityFunc)(ContentEmbed_ObjectHandle object, uint32_t *bitmask)](#oh_contentembed_extension_ongetcapabilityfunc)          | OH_ContentEmbed_Extension_OnGetCapabilityFunc          |           
 当客户端OE对象查询OE Extension实例支持能力时的回调函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetCapabilityFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongetcapabilityfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetCapabilityFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongetcapabilityfunc)注册到服务端OE对象。
                  
         
           | [ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnCreateFunc(ContentEmbed_ExtensionInstanceHandle instance, OH_ContentEmbed_Extension_OnCreateFunc onCreateFunc)](#oh_contentembed_extension_registeroncreatefunc)          | -          | 注册OE Extension实例创建时的生命周期函数。        
@@ -122,7 +122,7 @@ OE Extension实例销毁时的生命周期函数类型。
           | [ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnObjectAttachFunc(ContentEmbed_ExtensionInstanceHandle instance, OH_ContentEmbed_Extension_OnObjectAttachFunc onObjectAttachFunc)](#oh_contentembed_extension_registeronobjectattachfunc)          | -          |           
 注册客户端OE对象连接时的回调函数。
           
-可以通过调用[OH_ContentEmbed_Extension_UnRegisterOnObjectAttachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_unregisteronobjectattachfunc)取消注册。
+可以通过调用[OH_ContentEmbed_Extension_UnRegisterOnObjectAttachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_unregisteronobjectattachfunc)取消注册。
                  
         
           | [ContentEmbed_ErrorCode OH_ContentEmbed_Extension_UnRegisterOnObjectAttachFunc(ContentEmbed_ExtensionInstanceHandle instance)](#oh_contentembed_extension_unregisteronobjectattachfunc)          | -          | 取消注册客户端OE对象连接时的回调函数。        
@@ -130,7 +130,7 @@ OE Extension实例销毁时的生命周期函数类型。
           | [ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnObjectDetachFunc(ContentEmbed_ExtensionInstanceHandle instance, OH_ContentEmbed_Extension_OnObjectDetachFunc onObjectDetachFunc)](#oh_contentembed_extension_registeronobjectdetachfunc)          | -          |           
 注册客户端OE对象断开连接时的回调函数。
           
-可以通过调用[OH_ContentEmbed_Extension_UnRegisterOnObjectDetachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_unregisteronobjectdetachfunc)取消注册。
+可以通过调用[OH_ContentEmbed_Extension_UnRegisterOnObjectDetachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_unregisteronobjectdetachfunc)取消注册。
                  
         
           | [ContentEmbed_ErrorCode OH_ContentEmbed_Extension_UnRegisterOnObjectDetachFunc(ContentEmbed_ExtensionInstanceHandle instance)](#oh_contentembed_extension_unregisteronobjectdetachfunc)          | -          | 取消注册客户端OE对象断开连接时的回调函数。        
@@ -325,7 +325,7 @@ typedef void (*OH_ContentEmbed_Extension_OnCreateFunc)(ContentEmbed_ExtensionIns
      
 OE Extension实例创建时的生命周期函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnCreateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeroncreatefunc)注册到OE Extension实例。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnCreateFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeroncreatefunc)注册到OE Extension实例。
      
 起始版本： 24
      
@@ -353,7 +353,7 @@ typedef void (*OH_ContentEmbed_Extension_OnDestroyFunc)(ContentEmbed_ExtensionIn
      
 OE Extension实例销毁时的生命周期函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnDestroyFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerondestroyfunc)注册到OE Extension实例。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnDestroyFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerondestroyfunc)注册到OE Extension实例。
      
 起始版本： 24
      
@@ -379,7 +379,7 @@ typedef void (*OH_ContentEmbed_Extension_OnObjectAttachFunc)(ContentEmbed_Extens
      
 当客户端OE对象连接到OE Extension实例时触发此回调函数，用于执行服务端OE对象关联后的初始化操作。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnObjectAttachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectattachfunc)注册到OE Extension实例。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnObjectAttachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectattachfunc)注册到OE Extension实例。
      
 起始版本： 24
      
@@ -407,7 +407,7 @@ typedef void (*OH_ContentEmbed_Extension_OnObjectDetachFunc)(ContentEmbed_Extens
      
 当客户端OE对象从OE Extension实例断开连接时触发此回调函数，用于执行服务端OE对象断开连接后的清理操作。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnObjectDetachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectdetachfunc)注册到OE Extension实例。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnObjectDetachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronobjectdetachfunc)注册到OE Extension实例。
      
 起始版本： 24
      
@@ -435,7 +435,7 @@ typedef void (*OH_ContentEmbed_Extension_OnWriteToDataStreamFunc)(ContentEmbed_O
      
 当服务端OE对象写入OE文档数据流时的回调函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnWriteToDataStreamFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronwritetodatastreamfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnWriteToDataStreamFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registeronwritetodatastreamfunc)注册到服务端OE对象。
      
 起始版本： 24
      
@@ -461,7 +461,7 @@ typedef void (*OH_ContentEmbed_Extension_OnGetSnapshotFunc)(ContentEmbed_ObjectH
      
 当客户端OE对象请求获取OE文档快照时的回调函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetSnapshotFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongetsnapshotfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetSnapshotFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongetsnapshotfunc)注册到服务端OE对象。
      
 起始版本： 24
      
@@ -487,7 +487,7 @@ typedef void (*OH_ContentEmbed_Extension_OnDoEditFunc)(ContentEmbed_ObjectHandle
      
 当客户端OE对象请求编辑OE文档时的回调函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnDoEditFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerondoeditfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnDoEditFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerondoeditfunc)注册到服务端OE对象。
      
 起始版本： 24
      
@@ -513,7 +513,7 @@ typedef void (*OH_ContentEmbed_Extension_OnGetEditStatusFunc)(ContentEmbed_Objec
      
 当客户端OE对象请求OE文档编辑状态时的回调函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetEditStatusFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongeteditstatusfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetEditStatusFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongeteditstatusfunc)注册到服务端OE对象。
      
 起始版本： 24
      
@@ -543,7 +543,7 @@ typedef void (*OH_ContentEmbed_Extension_OnGetCapabilityFunc)(ContentEmbed_Objec
      
 当客户端OE对象查询OE Extension实例支持能力时的回调函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetCapabilityFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongetcapabilityfunc)注册到服务端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Extension_RegisterOnGetCapabilityFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_registerongetcapabilityfunc)注册到服务端OE对象。
      
 起始版本： 24
      
@@ -581,7 +581,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnCreateFunc(ContentEmb
                       
           | [ContentEmbed_ExtensionInstanceHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensioninstance8h) instance          | 指向OE Extension实例对象的指针。        
         
-          | [OH_ContentEmbed_Extension_OnCreateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_oncreatefunc) onCreateFunc          | 要注册的[OH_ContentEmbed_Extension_OnCreateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_oncreatefunc)生命周期函数。        
+          | [OH_ContentEmbed_Extension_OnCreateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_oncreatefunc) onCreateFunc          | 要注册的[OH_ContentEmbed_Extension_OnCreateFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_oncreatefunc)生命周期函数。        
              
      
      
@@ -627,7 +627,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnDestroyFunc(ContentEm
                       
           | [ContentEmbed_ExtensionInstanceHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensioninstance8h) instance          | 指向OE Extension实例对象的指针。        
         
-          | [OH_ContentEmbed_Extension_OnDestroyFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ondestroyfunc) onDestroyFunc          | 要注册的[OH_ContentEmbed_Extension_OnDestroyFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ondestroyfunc)生命周期函数。        
+          | [OH_ContentEmbed_Extension_OnDestroyFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ondestroyfunc) onDestroyFunc          | 要注册的[OH_ContentEmbed_Extension_OnDestroyFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ondestroyfunc)生命周期函数。        
              
      
      
@@ -663,7 +663,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnObjectAttachFunc(Cont
      
 注册客户端OE对象连接时的回调函数。
      
-可以通过调用[OH_ContentEmbed_Extension_UnRegisterOnObjectAttachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_unregisteronobjectattachfunc)取消注册。
+可以通过调用[OH_ContentEmbed_Extension_UnRegisterOnObjectAttachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_unregisteronobjectattachfunc)取消注册。
      
 起始版本： 24
      
@@ -675,7 +675,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnObjectAttachFunc(Cont
                       
           | [ContentEmbed_ExtensionInstanceHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensioninstance8h) instance          | 指向OE Extension实例对象的指针。        
         
-          | [OH_ContentEmbed_Extension_OnObjectAttachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onobjectattachfunc) onObjectAttachFunc          | 要注册的[OH_ContentEmbed_Extension_OnObjectAttachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onobjectattachfunc)回调函数。        
+          | [OH_ContentEmbed_Extension_OnObjectAttachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onobjectattachfunc) onObjectAttachFunc          | 要注册的[OH_ContentEmbed_Extension_OnObjectAttachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onobjectattachfunc)回调函数。        
              
      
      
@@ -755,7 +755,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnObjectDetachFunc(Cont
      
 注册客户端OE对象断开连接时的回调函数。
      
-可以通过调用[OH_ContentEmbed_Extension_UnRegisterOnObjectDetachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_unregisteronobjectdetachfunc)取消注册。
+可以通过调用[OH_ContentEmbed_Extension_UnRegisterOnObjectDetachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_unregisteronobjectdetachfunc)取消注册。
      
 起始版本： 24
      
@@ -767,7 +767,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnObjectDetachFunc(Cont
                       
           | [ContentEmbed_ExtensionInstanceHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensioninstance8h) instance          | 指向OE Extension实例对象的指针。        
         
-          | [OH_ContentEmbed_Extension_OnObjectDetachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onobjectdetachfunc) onObjectDetachFunc          | 要注册的[OH_ContentEmbed_Extension_OnObjectDetachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onobjectdetachfunc)回调函数。        
+          | [OH_ContentEmbed_Extension_OnObjectDetachFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onobjectdetachfunc) onObjectDetachFunc          | 要注册的[OH_ContentEmbed_Extension_OnObjectDetachFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onobjectdetachfunc)回调函数。        
              
      
      
@@ -857,7 +857,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnWriteToDataStreamFunc
                       
           | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h) object          | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h)实例。        
         
-          | [OH_ContentEmbed_Extension_OnWriteToDataStreamFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onwritetodatastreamfunc) onWriteToDataStreamFunc          | 要注册的[OH_ContentEmbed_Extension_OnWriteToDataStreamFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onwritetodatastreamfunc)回调函数。        
+          | [OH_ContentEmbed_Extension_OnWriteToDataStreamFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onwritetodatastreamfunc) onWriteToDataStreamFunc          | 要注册的[OH_ContentEmbed_Extension_OnWriteToDataStreamFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_onwritetodatastreamfunc)回调函数。        
              
      
      
@@ -903,7 +903,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnGetSnapshotFunc(Conte
                       
           | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h) object          | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h)实例。        
         
-          | [OH_ContentEmbed_Extension_OnGetSnapshotFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongetsnapshotfunc) onGetSnapshotFunc          | 要注册的[OH_ContentEmbed_Extension_OnGetSnapshotFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongetsnapshotfunc)回调函数。        
+          | [OH_ContentEmbed_Extension_OnGetSnapshotFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongetsnapshotfunc) onGetSnapshotFunc          | 要注册的[OH_ContentEmbed_Extension_OnGetSnapshotFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongetsnapshotfunc)回调函数。        
              
      
      
@@ -949,7 +949,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnDoEditFunc(ContentEmb
                       
           | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h) object          | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h)实例。        
         
-          | [OH_ContentEmbed_Extension_OnDoEditFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ondoeditfunc) onDoEditFunc          | 要注册的[OH_ContentEmbed_Extension_OnDoEditFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ondoeditfunc)回调函数。        
+          | [OH_ContentEmbed_Extension_OnDoEditFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ondoeditfunc) onDoEditFunc          | 要注册的[OH_ContentEmbed_Extension_OnDoEditFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ondoeditfunc)回调函数。        
              
      
      
@@ -995,7 +995,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnGetEditStatusFunc(Con
                       
           | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h) object          | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h)实例。        
         
-          | [OH_ContentEmbed_Extension_OnGetEditStatusFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongeteditstatusfunc) onGetEditStatusFunc          | 要注册的[OH_ContentEmbed_Extension_OnGetEditStatusFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongeteditstatusfunc)回调函数。        
+          | [OH_ContentEmbed_Extension_OnGetEditStatusFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongeteditstatusfunc) onGetEditStatusFunc          | 要注册的[OH_ContentEmbed_Extension_OnGetEditStatusFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongeteditstatusfunc)回调函数。        
              
      
      
@@ -1041,7 +1041,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Extension_RegisterOnGetCapabilityFunc(Con
                       
           | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h) object          | [ContentEmbed_ObjectHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-object8h)实例。        
         
-          | [OH_ContentEmbed_Extension_OnGetCapabilityFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongetcapabilityfunc) onGetCapabilityFunc          | 要注册的[OH_ContentEmbed_Extension_OnGetCapabilityFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongetcapabilityfunc)回调函数。        
+          | [OH_ContentEmbed_Extension_OnGetCapabilityFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongetcapabilityfunc) onGetCapabilityFunc          | 要注册的[OH_ContentEmbed_Extension_OnGetCapabilityFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-extension-h#oh_contentembed_extension_ongetcapabilityfunc)回调函数。        
              
      
      

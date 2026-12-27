@@ -9,11 +9,11 @@
 
 在手机设备中，分享框通过模态弹窗方式被拉起，效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/nIqmLl-gSYCqZQjXsV4ytg/zh-cn_image_0000002810365176.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/rxpoBEHzT4iGLFdTwJylmw/zh-cn_image_0000002815739274.png)
  
 在2in1设备上分享框通过Popup形式展示，效果如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/MFQDGvzdSyqprU51IvtFAQ/zh-cn_image_0000002838525075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/_6PDQ23qQVG7V2BPlwnTHA/zh-cn_image_0000002815579304.png)
  
 
 - 
@@ -29,7 +29,7 @@
 []()[]()
 #### 业务流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/O8ZKa8nLQH2-Zr-cXuA62w/zh-cn_image_0000002810525172.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/vjXSiEATTRq2EmSxmRMMqA/zh-cn_image_0000002843859047.png)
  
 流程说明：
  

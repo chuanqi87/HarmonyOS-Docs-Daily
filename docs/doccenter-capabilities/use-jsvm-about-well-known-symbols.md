@@ -7,7 +7,7 @@
      []()[]()     
 #### 简介
      
-从API版本18开始，支持通过[OH_JSVM_GetSymbolToStringTag](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_getsymboltostringtag)等接口直接获取对应的11个JavaScript内建符号（Well-known symbols）。
+从API版本18开始，支持通过[OH_JSVM_GetSymbolToStringTag()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_getsymboltostringtag)等接口直接获取对应的11个JavaScript内建符号（Well-known symbols）。
     
     
      []()[]()     
@@ -55,7 +55,7 @@
     
     
      []()[]()     
-#### [h2]使用接口获取Well-known symbols（以OH_JSVM_GetSymbolToStringTag为例）
+#### [h2]使用接口获取Well-known symbols（以OH_JSVM_GetSymbolToStringTag()为例）
      
 cpp部分代码：
      

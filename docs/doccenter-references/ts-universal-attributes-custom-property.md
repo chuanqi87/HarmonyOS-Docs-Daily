@@ -6,7 +6,7 @@
     
 当开发者希望在组件上设置自定义的属性时，可以使用自定义属性设置功能。这些自定义属性可以在组件对应的FrameNode上获取，从而便于根据自定义属性管理组件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/mGGz71sARE-kiHfQGZ-shg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/BQnS9V03Q7utj78hb5GFsw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -211,4 +211,4 @@ struct CustomLayout {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/094cye8EQW-Wjacqm_BjBQ/zh-cn_image_0000002810365664.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/yz5GIq05TUCIzC9pLb8xQA/zh-cn_image_0000002815739762.png)

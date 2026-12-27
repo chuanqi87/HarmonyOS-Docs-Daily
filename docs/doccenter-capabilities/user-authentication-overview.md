@@ -19,7 +19,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
      []()[]()     
 #### [h2]单设备场景（口令认证、指纹认证、人脸认证）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/_rD4SNdAQLeUYf76_zAJnA/zh-cn_image_0000002810524266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/RHEQ2RN_ROWxKI0xmXVENQ/zh-cn_image_0000002815738368.png)
     
     
      []()[]()     
@@ -45,11 +45,11 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
      
 伴随设备无感认证，伴随设备需具有持续跟踪用户能力。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/84AQfH4DQ02FEhFk38D0Qw/zh-cn_image_0000002838484199.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/v7AeefDITpeOsWYfhrNp5g/zh-cn_image_0000002815578398.png)
      
 伴随设备代理认证，伴随设备需具备独立认证用户身份的能力。如在多屏协同场景中，PC/2in1设备作为伴随设备，用户可通过PC/2in1设备完成本地人脸或指纹认证，当前该能力仅开放给系统应用。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/71hE7hOcSaqOFAXtbOysUA/zh-cn_image_0000002810364272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/aW6SrX9iQeu5T_aHc9rr8g/zh-cn_image_0000002843858141.png)
     
     
      []()[]()     
@@ -89,7 +89,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 -        
 归一化认证接口提供多种身份认证能力
        
-提供系统级身份认证能力：锁屏口令认证、人脸认证、指纹认证、伴随设备认证，核心认证逻辑下沉TEE（Trust Execution Environment，可信执行环境）中。其中伴随设备认证的方式，从API版本26.0.0开始支持。
+提供系统级身份认证能力：锁屏口令认证、人脸认证、指纹认证、伴随设备认证，核心认证逻辑下沉TEE（Trusted Execution Environment，可信执行环境）中。其中伴随设备认证的方式，从API版本26.0.0开始支持。
        
 屏蔽不同认证因子的差异，调用锁屏口令、人脸、指纹、伴随设备认证的接口归一。
        
@@ -141,7 +141,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
      
 统一用户认证框架架构如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/JOJnbdQXSNCqdI-942yIHw/zh-cn_image_0000002838524169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/3nh6uZPASw-m8URkVtLYXA/zh-cn_image_0000002843778161.png)
      
 用户认证框架主要包括四个部分：
      
@@ -329,7 +329,7 @@ ACL≥1，ASL≥2
      
 伴随设备是一种协同认证能力，提供基于用户所持有的伴随设备对用户进行身份认证的功能。
      
-伴随设备认证是系统支持的一种用户认证执行器，按照统一用户认证定义的资源注册接口，将伴随设备认证相关资源信息注册到统一用户认证框架，并根据框架调完成可信设备的注册、删除和认证。
+伴随设备认证是系统支持的一种用户认证执行器，按照统一用户认证定义的资源注册接口，将伴随设备认证相关资源信息注册到统一用户认证框架，并根据框架调度完成可信设备的注册、删除和认证。
      
 主设备添加伴随设备过程中，主设备和伴随设备会交换各自的认证相关信息，该凭据主要用于保护认证阶段主设备与伴随设备之间交互信息的安全性。因此，主设备侧和伴随设备侧都需要在可信执行环境内保存和使用该凭据信息。
      

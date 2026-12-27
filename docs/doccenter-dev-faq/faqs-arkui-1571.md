@@ -11,14 +11,14 @@
  
 左图为初始状态，右图为错乱的场景：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZsoMzaeiT7WhqDIEbF78uA/zh-cn_image_0000002658849129.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/QnYNRgpLRMOS84HTjEdSYw/zh-cn_image_0000002628609864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/k5wNadYGSEy3ZO4GGz5cTw/zh-cn_image_0000002658849129.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hXVqWxXGSC6pt2hIQ_MipQ/zh-cn_image_0000002628609864.png)
  
  
 []()[]()
 #### 背景知识
 
 
-- [软键盘避让机制](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-keyboard-layout-adapt#section08221814182316)：默认情况下，系统针对输入框位置，执行安全避让策略，保证输入框不会被软键盘遮挡，包含多种避让模式。
+- [软键盘避让机制](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-keyboard-layout-adapt#软键盘避让机制)：默认情况下，系统针对输入框位置，执行安全避让策略，保证输入框不会被软键盘遮挡，包含多种避让模式。
 
 - [KeyboardAvoidMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-e#keyboardavoidmode11)：配置键盘弹出时页面的避让模式。
 
@@ -39,7 +39,7 @@
  
 效果如下：顶部自定义组件未被顶出屏幕，底部TextArea和其他组件被键盘顶起，List组件高度被压缩。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/4fgV8Y0zQOOjF5_UzG_4iw/zh-cn_image_0000002628769762.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/e3Kq5WWYQsaz0Qnv9u8bxA/zh-cn_image_0000002628769762.png)
  
 
 - 场景二：键盘弹出时控制组件是否避让。
@@ -53,13 +53,13 @@ expandSafeArea意为扩大安全区域，type为SafeAreaType.KEYBOARD时，扩�
  
 右图中，List设置了键盘避让，此时最下方的TextInput组件输入时，该输入组件被键盘遮挡。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/WSIkk5OYT02uKzUuzMgyow/zh-cn_image_0000002658969079.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/9h_v0gywRu-3NeCCjvg_yA/zh-cn_image_0000002658849131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/UhDQVMKdT3G-X31LKkkxqw/zh-cn_image_0000002658969079.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/c2pR61ANTnWuscrk_06vWQ/zh-cn_image_0000002658849131.png)
  
 
 - 场景三：通过监听键盘高度或安全区域高度变化，自定义处理UI布局。
 []()[]()自定义处理UI布局时，注意容器组件的高度是否为固定高度，推荐使用layoutWeight属性自适应容器或组件高度。当页面释放时，注意关闭键盘事件监听。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/jrOmDXYjSUKocq7-mgPcsA/zh-cn_image_0000002628609868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/qnAWXteNQJK_z4f6w_8APg/zh-cn_image_0000002628609868.png)
  
 
  

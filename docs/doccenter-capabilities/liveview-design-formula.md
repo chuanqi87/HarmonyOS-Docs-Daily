@@ -6,7 +6,7 @@
 
 应用发送的实况窗需遵循实况窗设计规范，不符合设计规范的方案将不被予以开通正式权限。同时若应用实况窗上线后出现违反实况窗设计规范的行为，将被视为[违规](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-introduction#违规处罚)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/O14SvWE_Seu_p9w1d8pdkA/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/UqYkOB1tS8ajO27vm9gHNw/notice_3.0-zh-cn.png) 
  
 
 - 
@@ -75,7 +75,7 @@
 
 应用在设计实况窗场景节点时，需满足以下要求，如有其他未列举的节点，应用可根据自身实际情况增加，优先参照场景节点设计模板示例进行设计。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/vp49u4O7QyuCe2Mu7Uv2zQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/8aWjvwMJSXeyn6fgM2QnCg/notice_3.0-zh-cn.png) 
  
 
 - 重要更新节点建议采用强提醒，即在更新实况窗时设置提醒方式为铃声、振动（云更新mute参数字段和端更新isMute参数字段），同时可在状态栏的胶囊动态效果上增加提醒（胶囊的remind参数字段，仅云更新实况支持）。
@@ -94,31 +94,31 @@
  | 场景节点  | 节点设计模板  | 节点约束  | 主要特殊场景考虑 
   
  | 待支付  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/F06sV_zxQWC1aMJC-DR0LQ/zh-cn_image_0000002838484857.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/bdAbrCdVQOu3MLxviLpaXA/zh-cn_image_0000002815579056.png)
    | 待支付状态展示不超过5分钟  | 用户成功取消订单，需立即结束实况窗。 
  
  | 商家待接单  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/mBOGgOTGRx-I-HBGpM10Sg/zh-cn_image_0000002810364930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/vKeXW_wkR9y1RHfbs14U1Q/zh-cn_image_0000002843858799.png)
    | N/A  | 商家取消订单场景下，需让用户及时注意到订单信息变化。 
  
  | 商家已接单  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ro79fbB0REm8BxDyQrngNw/zh-cn_image_0000002838524829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/DwL8wl0JTJK2Z2oWJlh60g/zh-cn_image_0000002843778819.png)
    | 提醒方式：设置铃声/振动、抢占胶囊位置动态  | N/A 
  
  | 骑手取货中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/GRuaxccwQ7m5HxJRbyBBpg/zh-cn_image_0000002810524926.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/R88BC_kHSm-9FBUb7NzvKw/zh-cn_image_0000002815739028.png)
    | N/A  | N/A 
  
  | 骑手已到店  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/vdMIpj_JS7KXkKxsKYaZRw/zh-cn_image_0000002838484859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/rroKSgRsSv6WOjc71Bs7CQ/zh-cn_image_0000002815579058.png)
    | N/A  | N/A 
  
  | 骑手送货中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/l8anhMEoR2-PjBK95u8vgA/zh-cn_image_0000002810364932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/peobNwHmQzaZEcLB1au_3Q/zh-cn_image_0000002843858801.png)
    | N/A  | N/A 
  
  | 已送达/待取餐  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/eQve_l7BRV-XHRqpTXb-ug/zh-cn_image_0000002838524831.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/x4otqZSlRUS6Xxad11OXwg/zh-cn_image_0000002843778821.png)
    | 
 ● 提醒方式：设置铃声/振动、胶囊自动展开为悬浮卡片动态
  
@@ -140,7 +140,7 @@
  | 场景节点  | 节点设计模板  | 节点约束  | 主要特殊场景考虑 
   
  | 叫车  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/8NWnL0y4QAe2M7W8uCKQPg/zh-cn_image_0000002810524928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/dNwC2QaVRHWoP-jvrmOocg/zh-cn_image_0000002815739030.png)
    | N/A  | 
 ● 用户成功取消订单，需立即结束实况窗。
  
@@ -148,31 +148,31 @@
   
  
  | 排队  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/cK38x0tXT1mngWUJojI4bA/zh-cn_image_0000002838484861.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/HRijz9RBS3yCClEYY1j4Eg/zh-cn_image_0000002815579060.png)
    | N/A  | N/A 
  
  | 司机正在完成上一单  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/oo-yxb4ETFqAkfFes1izIQ/zh-cn_image_0000002810364934.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/7QV9JO4cSyadctuaVWI75A/zh-cn_image_0000002843858803.png)
    | N/A  | N/A 
  
  | 司机本单接驾中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2cPFyCi6SASouT81AG7BXQ/zh-cn_image_0000002838524833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/vws-yyAQQ02Ti25_fVqKPg/zh-cn_image_0000002843778823.png)
    | 提醒方式：设置铃声/振动、抢占胶囊位置动态  | 司机取消或车辆改派，需更新实况窗，并设置铃声/振动、胶囊自动展开为悬浮卡片动态，确保用户及时关注。 
  
  | 即将到达上车点  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/zxd2Xvq5QAW4kE-Z09A9ig/zh-cn_image_0000002810524930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/1t66P30kR8ONSbHxNEIl5g/zh-cn_image_0000002815739032.png)
    | N/A  | N/A 
  
  | 司机已到达  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/fiFXIDeJSEi5VDDrzK99ow/zh-cn_image_0000002838484863.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/5Un03I1yTlaW4bxOQW_ilA/zh-cn_image_0000002815579062.png)
    | 提醒方式：设置铃声/振动、胶囊自动展开为悬浮卡片动态  | N/A 
  
  | 开始前往目的地  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/D-txNBFyRxKbQmgD7QJERQ/zh-cn_image_0000002810364936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/fAmZXhEeSQi-7t9P41apJg/zh-cn_image_0000002843858805.png)
    | N/A  | N/A 
  
  | 行程结束  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/znO4zFQsQsScD3nB99i1GA/zh-cn_image_0000002838524835.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/fJQl0oK2Q-idJcHzlmGeZg/zh-cn_image_0000002843778825.png)
    | 
 ● 提醒方式：设置铃声/振动、抢占胶囊位置动态
  
@@ -192,15 +192,15 @@
  | 场景节点  | 节点设计模板  | 节点约束  | 主要特殊场景考虑 
   
  | 下单成功  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/RYT-PWbvQrud32Nc2OqA4w/zh-cn_image_0000002810524932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/SIWGdCayQxG-kskeJVSsQA/zh-cn_image_0000002815739034.png)
    | N/A  | 用户成功取消订单，需立即结束实况窗。 
  
  | 餐品制作中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/4nubIdXAT7yEp7DG3RaC5g/zh-cn_image_0000002838484865.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Vyg5XGi_TFainReChVYlNQ/zh-cn_image_0000002815579064.png)
    | N/A  | N/A 
  
  | 餐品制作完成  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/CwEiiTryToaLZBb0gC0VAg/zh-cn_image_0000002810364938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/1Aydy3n7Q3eJGnl96ct9NQ/zh-cn_image_0000002843858807.png)
    | 
 ● 提醒方式：设置铃声/振动、胶囊自动展开为悬浮卡片动态
  
@@ -222,19 +222,19 @@
  | 场景节点  | 节点设计模板  | 节点约束  | 主要特殊场景考虑 
   
  | 排队中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7Ip3AanPTiatM_Y8ztGaGw/zh-cn_image_0000002838524837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/pm1jMMF0TrKV4TQURYCxdw/zh-cn_image_0000002843778827.png)
    | N/A  | 用户成功取消排队，需立即结束实况窗。 
  
  | 即将到号  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/IyJi4Q-oTguR-m2dlQZPdw/zh-cn_image_0000002810524934.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/NuZcsJRxTgSL2sEYmo97hw/zh-cn_image_0000002815739036.png)
    | 提醒方式：设置铃声/振动、胶囊自动展开为悬浮卡片动态  | N/A 
  
  | 已到号  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/PH0eq1iwQ36Ajsz5jYpG5w/zh-cn_image_0000002838484867.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/nQPIV0KQQ26wARhnEP5C-w/zh-cn_image_0000002815579066.png)
    | 提醒方式：设置铃声/振动、抢占胶囊位置动态  | N/A 
  
  | 已过号  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/VAFInXylQkWDVBHlkuh6sg/zh-cn_image_0000002810364940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/2BF7bYQtQyW2U-mCZXf5lw/zh-cn_image_0000002843858809.png)
    | 消失机制：已过号状态展示5分钟  | N/A 
   
  
@@ -248,7 +248,7 @@
  | 场景节点  | 节点设计模板  | 节点约束  | 主要特殊场景考虑 
   
  | 排队中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/cXbjDa8cSySaEqOWfoTDjQ/zh-cn_image_0000002838524839.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-TDiQKV3QNaeJxPYeWX_Ig/zh-cn_image_0000002843778829.png)
    | N/A  | 
 ● 用户成功取消排队，需立即结束实况窗。
  
@@ -256,11 +256,11 @@
   
  
  | 已到号  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/94Q2v4ZxTX6HMTTu8KPgug/zh-cn_image_0000002810524936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/qhwt4Te4TlasZkB77X772A/zh-cn_image_0000002815739038.png)
    | 提醒方式：设置铃声/振动、胶囊自动展开为悬浮卡片动态  | N/A 
  
  | 已过号  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/nz1ZN4TAQHuozCuZH2XIGg/zh-cn_image_0000002838484869.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/oQkRAAj2RBOIIpR0tGWuOg/zh-cn_image_0000002815579068.png)
    | 消失机制：已过号状态展示5分钟  | N/A 
   
  
@@ -276,7 +276,7 @@
  | 场景节点  | 节点设计模板  | 主要特殊场景考虑 
   
  | 计时中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/if5TSNs1QrOwpXinFf2jRQ/zh-cn_image_0000002810364942.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ClMGcxHoRa63dwola0efXg/zh-cn_image_0000002843858811.png)
    | 
 ● 卡片辅助区需明确展示当前处于计时中状态，不得使用可能导致用户混淆当前状态的内容。
  
@@ -284,7 +284,7 @@
   
  
  | 暂停  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/U99lNScyTYaT6d_nqpPfWw/zh-cn_image_0000002838524841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/9E3Fa9i0TzCC1PsoEpFqFA/zh-cn_image_0000002843778831.png)
    | 卡片辅助区需明确展示当前处于暂停状态，不得使用可能导致用户混淆当前状态的内容。 
   
  
@@ -300,7 +300,7 @@
  | 场景节点  | 节点设计模板  | 节点约束  | 主要特殊场景考虑 
   
  | 未值机  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/sD-KmI8ZQsCM-mVHJ0-G3A/zh-cn_image_0000002810524938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/d-XXsX42Rie34TtaRTU9sQ/zh-cn_image_0000002815739040.png)
    | 如不支持在线值机选座，需提示用户现场值机  | 
 ● 用户退改签场景，需结束当前实况窗，按照用户后续新的航班行程重新创建实况窗。
  
@@ -308,35 +308,35 @@
   
  
  | 已值机  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/6OsQmx3HRbewaMI672DICw/zh-cn_image_0000002838484871.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/YQIIGb5KQu2XnTpM-GEvtA/zh-cn_image_0000002815579070.png)
    | N/A  | 座位号变更，需及时更新实况窗，展示变更后的座位号信息。 
  
  | 开始登机  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/FjcGGC0hR16Fucy8yMmffQ/zh-cn_image_0000002810364944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/q0DF9mTYS-eJTZm2YAmXog/zh-cn_image_0000002843858813.png)
    | 提醒方式：设置铃声/振动、胶囊自动展开为悬浮卡片动态  | N/A 
  
  | 催促登机  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/QgL_Of02R7Ce6H3dxbb5aA/zh-cn_image_0000002838524843.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/JK6OqrWgSLKFedff24S0YQ/zh-cn_image_0000002843778833.png)
    | 如用户已登机，则无需出现该节点  | N/A 
  
  | 已登机  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nzxKamUDTEOvXBJDvZRFCQ/zh-cn_image_0000002810524940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/CawPYx1URmqxd_KsCXYVUA/zh-cn_image_0000002815739042.png)
    | N/A  | N/A 
  
  | 已起飞  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/rNWyRiWgTqKSXETMSmkRAQ/zh-cn_image_0000002838484873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/JWOKJm61S4Cpt58Owj-1sw/zh-cn_image_0000002815579072.png)
    | N/A  | N/A 
  
  | 已抵达  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/fb4n6rBrRQKHwqQ867tGgw/zh-cn_image_0000002810364946.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/H4yCLvdtSnOjFJ_wMMKIxg/zh-cn_image_0000002843858815.png)
    | 消失机制：无行李场景，立即消失；有行李场景，展示30-60分钟  | N/A 
  
  | 延误  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/_p2ye8ySSgWFH4m-w9hbAA/zh-cn_image_0000002838524845.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/mFnk488RQEaCLeue-xdPFQ/zh-cn_image_0000002843778835.png)
    | 提醒方式：设置铃声/振动、胶囊自动展开为悬浮卡片动态  | 延误场景，需更新扩展区标签，展示延误提示及预估晚点时间。 
  
  | 取消  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/FghvrrnZR7ar5w0Oki-QNQ/zh-cn_image_0000002810524942.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-rranb8ER1OsUZaBAHe0bg/zh-cn_image_0000002815739044.png)
    | 
 ● 提醒方式：设置铃声/振动、胶囊自动展开为悬浮卡片动态
  
@@ -344,7 +344,7 @@
    | 航班取消、航班中转、航班返航、航班备降、航班失联、航班失事等场景，建议应用在规划实况窗时，同步考虑并提交上述特殊场景方案。 
  
  | 登机口变更  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ZAVv-MBIQ26bVLelS0epgQ/zh-cn_image_0000002838484875.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/C6FsCD8SQeeaJC9R1o7qEA/zh-cn_image_0000002815579074.png)
    | 提醒方式：设置铃声、振动，胶囊自动展开为悬浮卡片动态  | 登机口变更，需及时更新实况窗，并设置消息提醒，展示变更后的登机口信息。 
   
  
@@ -360,7 +360,7 @@
  | 场景节点  | 节点设计模板  | 节点约束  | 主要特殊场景考虑 
   
  | 计划出发  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Q2TXdQ7FTzyesDW9GvwPcg/zh-cn_image_0000002810364948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/vWsYlyMxSAC8HRtZ57taiA/zh-cn_image_0000002843858817.png)
    | N/A  | 
 ● 高铁晚点，需更新消息，展示延误提示，展示预估出发时间。
  
@@ -386,17 +386,17 @@
  | 场景节点  | 节点设计模板  | 节点约束  | 主要特殊场景考虑 
   
  | 待支付  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/iuxQJ5FyQe-ODGzjh7c-pw/zh-cn_image_0000002838524847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/54pwV79PRtivTRIgGqor-w/zh-cn_image_0000002843778837.png)
    | N/A  | 
 用户临时暂停租赁场景，需让用户及时感知租赁状态变化。
   
  
  | 租赁中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/U7P9ADqARn-MTBOYEWcf1Q/zh-cn_image_0000002810524944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/nyX26CNAR2eCO34eMJrTTg/zh-cn_image_0000002815739046.png)
    | N/A  | N/A 
  
  | 租赁异常  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/jn3t8ztaSYKLKty82KlTGg/zh-cn_image_0000002838484877.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/rPplmY-FR5yw3mCFBXxjow/zh-cn_image_0000002815579076.png)
    | 提醒方式：设置铃声/振动、胶囊自动展开为悬浮卡片动态  | 
 用户租赁物品故障或因其他原因导致无法正常租赁，需及时告知用户。
   
@@ -412,13 +412,13 @@
  | 场景节点  | 节点设计模板  | 主要特殊场景考虑 
   
  | 运动中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/-6LbnPi6RXmLmgTRlki5Dg/zh-cn_image_0000002810364950.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/tgRLrXnBT2mqZSPr5WRzww/zh-cn_image_0000002843858819.png)
    | 
 运动中断或暂停时，需及时告知用户。
   
  
  | 运动暂停  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/Eqeyb-QfQue5J4uuoDLy_g/zh-cn_image_0000002838524849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/LaG8RYd9Sn6REXCcCjmwzw/zh-cn_image_0000002843778839.png)
    | 
 运动出现异常状态时，需及时告知用户。
   
@@ -434,7 +434,7 @@
  | 场景节点  | 节点设计模板  | 主要特殊场景考虑 
   
  | 导航中  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/61znmaB1Rt-NHiexTpW4_A/zh-cn_image_0000002810524946.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/X5K0BotEQ3an__qISHe-aA/zh-cn_image_0000002815739048.png)
    | 变更路线后，需及时告知用户最新的导航路线。 
   
  
@@ -569,3 +569,28 @@
 ● 全部成交/部分成交时
  
  ● 废单时
+  
+  
+ 
+ 
+  
+[]()[]()
+#### [h2]课程提醒场景
+ 
+
+
+ | 场景节点  | 节点设计模板  | 节点约束  | 主要特殊场景考虑 
+  
+ | 课程即将开始  | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/A1OZsH-pQPC5He3C8Z5VnQ/zh-cn_image_0000002815579078.png)
+   | 课程开始最多提前30分钟创建卡片；需要用户主动在应用内点击订阅开关  | 
+● 上课地点发生变化时，需要及时告知用户
+ 
+ ● 课程开始后，需要及时结束实况窗
+ 
+ ● 建议[通过Push Kit创建实况窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-update-liveview)
+  
+ 
+ | 课程进行中  | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/0BWWgW1zTYuSsJevGoPNoQ/zh-cn_image_0000002843858821.png)
+   | 课程开始后五分钟内，卡片自动关闭  | N/A

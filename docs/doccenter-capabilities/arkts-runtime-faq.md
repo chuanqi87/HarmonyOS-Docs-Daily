@@ -23,7 +23,7 @@ console.info('res = ' + res);
      
 规避方案：暂无。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/FyOY-YAZRRKirwybuYrVGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/DNq_oIR4RcqSjRdSXqpm5g/note_3.0-zh-cn.png)       
        
 正则匹配\b（单词边界）遇到某些ASCII编码之外的字符时，会将其当成ASCII字符来处理，从而将不是单词边界匹配识别成单词边界。
       
@@ -292,7 +292,7 @@ import { errorManager } from '@kit.AbilityKit';
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/bJ2oUi4nRcmirboAFxdcQQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/rkPyf1tpRnqR-Znb3ZL0Mg/caution_3.0-zh-cn.png)       
        
 注意必须在Async函数内部，外部无法捕获Async函数内部的异常，外部只能通过errorManager.on()监听。
       
@@ -308,7 +308,7 @@ import { errorManager } from '@kit.AbilityKit';
      
 然后点击DevEco Studio下方HiLog选项卡，输入过滤条件“Throw error:”，即可查看到Async函数内产生的异常信息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/bU9xNIMRRXGlNaBu_Shi0A/zh-cn_image_0000002810523030.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/D2F1iS5_TtK-eBrMZQ3EPw/zh-cn_image_0000002843856911.png)
     
     
      []()[]()     
@@ -468,7 +468,7 @@ let res = arr3.map(x => x).flat();
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/VhgpQ3BGSvqlz71FS4vXzQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/A_B3aFTdQZON1NE2pY-8jg/note_3.0-zh-cn.png)       
        
 上述demo中部分语法，如 "3 in px", "delete px[2]", "Reflect.deleteProperty"，在ets文件中不可用。
       

@@ -6,7 +6,7 @@
     
 将属性直接设置给组件，无需标记为状态变量即可直接触发UI更新。适用于需要在不定义状态变量的情况下动态更新组件属性的场景，如动态修改组件构造参数、避免为一次性属性更新定义状态变量等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/NMBXuL2ZTSqst-T8XXCWvw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/QKP3s_AsTE6pSVCvc4xsoA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -186,7 +186,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/d1yICFZrQGu7r8npBOG_Pg/zh-cn_image_0000002838525427.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ICHLeOkPQeCcmfaQEFuvVA/zh-cn_image_0000002815579656.gif)
     
     
      []()[]()     
@@ -247,7 +247,7 @@ struct UpdaterDemo2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/E7yV5KcvRL6YtMeVqo6EOw/zh-cn_image_0000002810525524.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/sGJEgcviSuSTsEGaQQk3wA/zh-cn_image_0000002843859399.gif)
     
     
      []()[]()     
@@ -302,7 +302,7 @@ struct AttributeDemo3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/12H9KdMdQq2tbYBKfFoafg/zh-cn_image_0000002838485457.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/t9kXBMrPRS2_ARkMbSZkHg/zh-cn_image_0000002843779419.gif)
     
     
      []()[]()     
@@ -375,4 +375,4 @@ struct UpdaterDemo4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Fe9ZNF4XTKGMEXX-ThbS_w/zh-cn_image_0000002810365530.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/FR_5X4YvTmOcIIor-0PoAQ/zh-cn_image_0000002815739628.gif)

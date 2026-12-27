@@ -57,7 +57,7 @@
      
 AppGallery Connect会自动生成证书对应的公钥信息，并计算出对应的SHA256指纹。配置签名证书指纹的具体操作请参见[配置公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/EiIxxkOpTUaG6XNaK6yJxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/gAq3gyYhT0WvW7mpC8-GeA/note_3.0-zh-cn.png)       
        
 请在调试阶段添加调试证书对应的指纹，在发布阶段添加发布证书对应的指纹。
       
@@ -73,7 +73,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 -        
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的游戏，获取“应用”下的APP ID和Client ID。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/q-SaRf8pSuO4YYABkawhrg/zh-cn_image_0000002838484789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0tGWcYSlQsmayOOGff5rRA/zh-cn_image_0000002815578988.png)
       
       
 -        
@@ -130,19 +130,19 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 -        
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的游戏，左侧菜单选择“构建 > 游戏服务”，在右侧点击“新增配置”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/iAJNv58AQraXsMyA3V7bUg/zh-cn_image_0000002810364862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Tb03ZpFuSqivIadl0GQR9A/zh-cn_image_0000002843858731.png)
       
       
 -        
 在弹出的“新增配置信息”窗口中选择HAP游戏和APK游戏，完成后点击“下一步”。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/1nWL7qS4TCS_zkqNqtvjIA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/14vAYMG3S9SFbFHBL0iuUw/note_3.0-zh-cn.png)         
          
 请正确配置HAP游戏与APK游戏的映射关系。若开发者配置错误类型的游戏，将有提示框提示重新选择游戏。
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/U3H-fCStQmqHDqrj1Nhs7g/zh-cn_image_0000002838524759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/slBj0hg4SyqpNv4nm19qIQ/zh-cn_image_0000002843778751.png)
        
         
                    
@@ -158,19 +158,19 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 -        
 在弹出的窗口中继续填写信息，完成后点击“下一步”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/_Schm6T9QHadYesgT2Id7w/zh-cn_image_0000002810524858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/KSxL-6p8T5eTJYFahW3WVg/zh-cn_image_0000002815738960.png)
       
       
 -        
 （可选）填写开发者服务器的回调地址，完成后点击“确定”提交APP ID映射关系的审批申请。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/55wrKts_QFic8HJ8WAW8-Q/zh-cn_image_0000002838484791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bHuBi5-5SaGgkHFcO1iEIQ/zh-cn_image_0000002815578990.png)
       
       
 -        
 若出现异常情况（例如在架状态不符合要求），将在提示框以红字提醒，建议点击“取消”并重新配置映射关系。若忽略异常情况点击“确定”继续提交申请，可能会造成映射关系审批不通过。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/POHX9TkMRYGzrPcj0KXvBw/zh-cn_image_0000002810364864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/zbIsokcwT56VNdcT4pzCUg/zh-cn_image_0000002843858733.png)
       
       
 -        
@@ -178,11 +178,11 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
        
 APP ID映射关系生效后如需重新配置，请先提交映射关系的删除申请。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/0PmnIS9URC2zBUPkDggNhQ/zh-cn_image_0000002838524761.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/yQ75-l7xQ6KilEru4y0XWw/zh-cn_image_0000002843778753.png)
        
 配置/删除APP ID映射关系的审核结果将通过互动中心或邮件进行通知。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Eww0GRSmTeWJyW2cR8FCEQ/zh-cn_image_0000002810524860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/QfHnietsQBiFN48u1jH0sg/zh-cn_image_0000002815738962.png)
       
      
     
@@ -190,7 +190,7 @@ APP ID映射关系生效后如需重新配置，请先提交映射关系的删�
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Frc9aLgLS1KdFjQmFX1iVg/zh-cn_image_0000002838524767.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/3ybyNOX3SWmVnfOSHAsOqQ/zh-cn_image_0000002843778759.png)
      
       
 -        
@@ -261,7 +261,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
      
 调用[init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerinit-1)接口初始化Game Service Kit。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/06AMTBfTRx-AcohxrZCROQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/lc69nd6DR8aYRiMo_JLYxA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -292,7 +292,7 @@ onWindowStageCreate(windowStage: window.WindowStage) {
      
 初始化后，游戏弹出华为游戏服务与隐私的声明窗口，用户同意签署，则继续往下执行。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/-SYX2GWQQHGwWFUvfDchkg/zh-cn_image_0000002838524763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/E1HvJdpuR9a7wzEPjYlGUA/zh-cn_image_0000002843778755.png)
      
 若当前华为账号同意过华为游戏服务与隐私的声明，后续使用该华为账号登录的游戏将不再弹出该窗口。
     
@@ -302,7 +302,7 @@ onWindowStageCreate(windowStage: window.WindowStage) {
      
 调用[unionLogin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerunionlogin)接口登录游戏。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/6bH1MrwoTTu8DmTOpj51AQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/HaQHn0BSR-ecxMz7wtHBZA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -339,7 +339,7 @@ try {
      
 用户完成登录流程后，游戏顶部弹出欢迎横幅，并向游戏返回accountName（华为账号登录返回值为hw_account）、gamePlayerId等信息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ramZBNzlQDS-8a3GQUTUkg/zh-cn_image_0000002810524862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/nC8TURXITv6VDZEvd1pvUA/zh-cn_image_0000002815738964.png)
     
     
      []()[]()     
@@ -347,7 +347,7 @@ try {
      
 调用[verifyLocalPlayer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerverifylocalplayer)接口对用户设备登录华为账号的实名认证和未成年人防沉迷进行合规校验，校验通过后，玩家进入游戏。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/1zx0AgbtThq1w1hszYC3cA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RMiVmNU1Qy2akgCO2vd4Yw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -397,4 +397,4 @@ try {
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/rdBfHkSnTVGCqzrxJGJW5A/zh-cn_image_0000002810364868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/8_L5WhfUSSG-eYjFn8-4Nw/zh-cn_image_0000002843858737.png)

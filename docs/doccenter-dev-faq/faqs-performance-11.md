@@ -39,7 +39,7 @@ noise：-80为干扰环境，到-60以上就是强干扰。
  
 具体如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hyyBYUIeS2iqixnjYaoAyw/zh-cn_image_0000002658794363.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lzUB3lZCQyyTv2374t1iuA/zh-cn_image_0000002658794363.png)
  
 
 - [Launch分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-launch-overview)是DevEco Profiler工具提供的冷启动场景性能分析能力，可以拆解应用冷启动过程，抓取不同阶段的耗时数据，帮助开发者快速分析启动过程的耗时瓶颈，识别出导致启动缓慢的原因。
@@ -154,49 +154,49 @@ First Frame - Render Phase
  
 在DevEco Profiler工具的分析结果中输入navDestinationName关键字找到进入引导页和进入主页时的Trace信息，分析该过程线程的运行状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/i-4BGjbOSMynQx_earVW2Q/zh-cn_image_0000002628554998.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/sJlT8Ym3Riuc7RCOd3HWAQ/zh-cn_image_0000002628554998.png)
  
 如该过程应用大部分时间处于休眠态（Sleeping），并且问题场景引导页停留时长相对固定（比如15s），则推测属于应用业务逻辑异常场景下设计相关问题（比如启动过程需要访问服务器获取数据，等待一段时间未有返回结果则停止等待，进入主页），需要排查应用业务逻辑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/sC2S8OfvRdezp93u9XsULQ/zh-cn_image_0000002628395098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/naemrnnxTo6nr26epwx06g/zh-cn_image_0000002628395098.png)
  
 
  
 
 - 如未搜到日志关键字，按以下图示步骤借助DevEco Profiler Launch分析抓取应用冷启动过程的耗时数据，查看Launch泳道中从Process Creating到First Frame - Render Phase过程耗时集中在哪一部分。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/oQyBunGDRGCL71llSQ61AQ/zh-cn_image_0000002658914317.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ExxUCMK8RtemycRucOAiWQ/zh-cn_image_0000002658914317.png)
  
 
 - 如下图所示，如果耗时主要集中在应用进入前台阶段（UI Ability OnForeground），达到了1.2s。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/5ulG2-DBQZCS8OcFZ6VE-A/zh-cn_image_0000002658794365.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/W0WwZLKoTNquNEOyjwGx8Q/zh-cn_image_0000002658794365.png)
  
 找到应用进程泳道，将应用进入前台阶段（UI Ability OnForeground）阶段框选起来查看该阶段应用线程的运行状态。如发现大多数时间都处于Running状态，可知应用在此处执行耗时操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/GMs1OFdCSDCpAPAII9Ioig/zh-cn_image_0000002628555000.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/co2YrLFBRKGjY_0kEYawAQ/zh-cn_image_0000002628555000.png)
  
 然后找到ArkTS Callstack泳道并点击，可以看到应用在该阶段的调用栈，查看调用栈中的函数名以及耗时占比情况可得到该部分耗时是由于Manager管理类在初始化间接调用了SDK.so的初始化方法，SDK初始化时间较长导致。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/OilGFP_oTom9RtwsRGq1TA/zh-cn_image_0000002628395100.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/ljBk5BmGTMuIP3I80bvsKQ/zh-cn_image_0000002628395100.png)
  
 
 - 如果耗时主要集中在UIAbility启动阶段（UI Ability Launching），如下图所示该阶段达到1.3s。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/FmOFflfaQuqd20n72gkpuw/zh-cn_image_0000002658914319.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/4lGvLr7EQmawjqijM1O70A/zh-cn_image_0000002658914319.png)
  
 找到应用主线程泳道，将UIAbility启动阶段框起来查看该阶段线程的运行状态和Trace信息，Trace信息从上到下显示表示上面Trace打点对应的函数直接或间接调用了下面Trace打点对应的函数，因此分析耗时原因主要分析下面的Trace打点。如发现大多数时间处于Running状态，耗时主要集中在H:SourceTextModule::Evaluate部分，则应用在启动过程时加载import的模块时耗时较多，导致应用启动慢。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/KKE8AUpGTq6V2u1vWSNUXQ/zh-cn_image_0000002658794367.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/FH-y1MpcTQag5-WqIOgEeg/zh-cn_image_0000002658794367.png)
  
 
 - 如果整体耗时与用户体验上差距较大，如下图所示，Process Creating到First Frame - Render Phase总耗时385ms，但用户体验加载时长达到3秒，该情况下应用可能长时间停留在启动页，一段时间后才跳转到主页，或者页面组件创建加载耗时较多，显示较慢。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ukaH8cXrTCCOlBfO5YhVcg/zh-cn_image_0000002628555002.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/TcjzOMPZTumQZ_Cz3ynvrg/zh-cn_image_0000002628555002.png)
  
 场景一：RN应用启动耗时：可点击主线程泳道，在Slice List中过滤组件创建的Trace关键字，在下图中可看到有RNSurface组件创建，可知该应用属于RN应用。RN应用中RNOH_JS线程负责构造节点树并提交到应用主线程完成渲染，可排查RNOH_JS线程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/JYHOgIoEQeOIsbFkGaG_Bw/zh-cn_image_0000002628395102.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/lp-BBqv2R2Kx5Gztarux5Q/zh-cn_image_0000002628395102.png)
  
 查看RNOH_JS线程Trace信息，可看到耗时主要集中在loadBundle部分（加载包含应用程序代码的JS文件，支持应用启动、更新等功能）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nByDAV9nS5KQSVYcvalOlw/zh-cn_image_0000002658914321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/pcFvoNPrTIiIoW4KsNvwaA/zh-cn_image_0000002658914321.png)
  
 场景二：初始Web页面加载耗时：根据下表中对应关键字找到Trace点，计算Web加载各阶段耗时。
   
@@ -250,13 +250,13 @@ H:RenderFrameImpl::didStopLoading到之后第一个SkiaOutputSurfaceImplOnGpu::S
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/CSeVVMLATDCsAiC3hxzuOQ/zh-cn_image_0000002658794369.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/LYgj4j1OTkKxaS77Q5BEwA/zh-cn_image_0000002658794369.png)
  
 
  
 使用DevTools工具抓取页面加载过程，在“性能”选项卡下选择“主要”，可以看到有时长246ms的长任务耗时警告，整体耗时主要是在执行脚本，时间为500ms。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/0px23oe5Q2i_0H9GjVVVbA/zh-cn_image_0000002628555004.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/w8Eeo8EMThK3VSGG9AYERQ/zh-cn_image_0000002628555004.png)
  
 
  
@@ -291,7 +291,7 @@ H:RenderFrameImpl::didStopLoading到之后第一个SkiaOutputSurfaceImplOnGpu::S
 #### 修改建议
 
 
-- 参考[ASan使能](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection#section17956115264213)和[配置HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-hwasan-detection#section10791454125320)将相关功能关闭。
+- 参考[ASan使能](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection#asan使能)和[配置HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-hwasan-detection#配置hwasan)将相关功能关闭。
 
 - 优化应用业务逻辑，修复业务逻辑异常问题或减少异常场景下超时等待的时间。
 

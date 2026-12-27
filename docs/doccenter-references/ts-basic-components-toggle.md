@@ -6,7 +6,7 @@
     
 组件提供勾选框样式、状态按钮样式和开关样式，适用于需要快速切换状态或进行单选确认的场景，能够有效提升交互体验与界面的直观性。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/C8wqqCUZQaysN614pDBySw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/eVN_8oJ6TVWcZijpFoC3-A/note_3.0-zh-cn.png)      
       
        
 -         
@@ -61,7 +61,7 @@ Toggle(options: ToggleOptions)
      
 Toggle组件的配置信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/X42JQyYdQ9OJxNbpLtrtag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/1YmpP3cHTueWEDZlqaS-dQ/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -113,7 +113,7 @@ true：打开；false：关闭。
      
 Toggle的样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/NEjKRXY5SziauIeSty37FA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/rt8pwhziRwmd5NQALL_58Q/note_3.0-zh-cn.png)       
        
 Toggle的样式继承对应组件样式的默认值，且不支持设置。例如，如果ToggleType为Button，则该组件样式继承[ButtonType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button#buttontype枚举说明)的默认值。由于Button.type从API version 18开始，默认类型从胶囊型变更为圆角矩形，胶囊型按钮不支持设置[borderRadius](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#borderradius)，此时使用Toggle组件设置borderRadius也不生效。
       
@@ -197,7 +197,7 @@ selectedColor(value: ResourceColor)
      
 设置组件在打开状态下的背景颜色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/RciqX69kSf2UUzR9iVdisw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/mb6yHGs8RYaZ1Sofq3Uedg/note_3.0-zh-cn.png)       
        
 设置systemMaterial系统材质时对背景色的影响，请参考组件开篇说明。
       
@@ -269,7 +269,7 @@ switchStyle(value: SwitchStyle)
      
 设置Switch类型的样式。仅当type为ToggleType.Switch生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/AcB-ozjVTyyZY8gHqJwjwg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/KgcnRnFbRouuJwBJ__kq4w/note_3.0-zh-cn.png)       
        
 与systemMaterial系统材质同时设置时，请参考组件开篇说明及通用系统材质属性文档。
       
@@ -325,7 +325,7 @@ modifier：内容修改器，开发者需要自定义class实现ContentModifier�
      
 Switch类型的样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/KnK5TBZISVWoRyjHqdavDw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/JdX82aQgTyS9BjLFv1K6Dw/note_3.0-zh-cn.png)       
        
 与systemMaterial系统材质同时设置时，请参考组件开篇说明及通用系统材质属性文档。
       
@@ -523,7 +523,7 @@ struct ToggleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/TgqMx0f-TJGIXtmpYvQ8_g/zh-cn_image_0000002838525697.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Tg-iLBxeTJilgQCRT_e8vQ/zh-cn_image_0000002815579926.gif)
     
     
      []()[]()     
@@ -567,7 +567,7 @@ struct ToggleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/240dBQl9S52gdbw8v0OuNQ/zh-cn_image_0000002810525794.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/3vlQ6VFRQ4ujnFBUTi8jpg/zh-cn_image_0000002843859669.gif)
     
     
      []()[]()     
@@ -629,7 +629,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/IOJFi--TR4-pO0yRHnJJXg/zh-cn_image_0000002838485727.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/hLzeRxR_TDWKjYQVKQcvtA/zh-cn_image_0000002843779689.gif)
     
     
      []()[]()     
@@ -641,7 +641,7 @@ struct Index {
      
 从API版本26.0.0开始，新增systemMaterial属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/i-xCVzXjQzaDxBlIu_-eEw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/6agXv5PFRB6x2HDKIJhIfg/note_3.0-zh-cn.png)       
        
 系统材质的实际显示效果与设备的算力档位相关，相同的代码在不同算力档位的设备上显示效果存在差异，低算力设备上会显示简化后的材质效果。算力档位由系统根据设备硬件能力自动划分和管理，应用无需感知，也无需进行额外设置，系统会根据当前设备的算力档位自动适配材质的显示效果。
       
@@ -668,8 +668,8 @@ struct ToggleMaterialTest {
      
 未设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8K7BmyZOQkGDav-Dme9maA/zh-cn_image_0000002810365800.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7j7PfBcVQ7e-ZjRsPfwegA/zh-cn_image_0000002815739898.gif)
      
 设置系统材质后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/nCUSuLjjRZ2Xxc08mD2Fqg/zh-cn_image_0000002838525699.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/hYRsX-x3QGOKwly6AIzmFQ/zh-cn_image_0000002815579928.gif)

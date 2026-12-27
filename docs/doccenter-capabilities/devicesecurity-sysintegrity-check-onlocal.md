@@ -11,7 +11,7 @@
      
 应用可以根据检测结果评估如何进行业务操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/-ZiY_NIHS8WSlm9VUiYraQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/U8JtdBSeQEuCMnbgLWX_rw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -37,7 +37,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/asMinGT3StSde6pKD2b2Vw/zh-cn_image_0000002810524230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/K9EKdIujS4uOL9LoCOcPNA/zh-cn_image_0000002815738332.png)
      
 流程说明：
      
@@ -59,7 +59,7 @@ Device Security Kit收到请求后，采集系统完整性检测数据，检测�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/p5tvpK90RVyhu3RCPWJi8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/J1tm_2N4Rl2BKi9VEae8-Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -93,7 +93,7 @@ Device Security Kit收到请求后，采集系统完整性检测数据，检测�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/qmR2nB7EQU2jaQ-IWhOT8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/8H2cxKz5Sw6bLwmPOTxbfA/note_3.0-zh-cn.png)       
        
 请确保已打开“[安全检测服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)”开关并[申请Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-profile-0000002270709473)。
       

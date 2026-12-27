@@ -213,7 +213,7 @@ LightWeightMap支持增、删、改、查操作，常用API如下：
         
           | 访问元素          | getIndexOfKey(key: K)          | 获取map中指定key的index。        
         
-          | 访问元素          | getIndexOfValue(value: V)          | 获取map中指定value出现的第一个的index。        
+          | 访问元素          | getIndexOfValue(value: V)          | 获取map中指定value元素第一次出现的index。        
         
           | 访问元素          | keys()          | 返回一个迭代器对象，包含map中的所有key值。        
         
@@ -305,7 +305,7 @@ PlainArray支持增、删、改、查操作。常用API如下：
         
           | 访问元素          | getIndexOfKey(key: number)          | 获取PlainArray中指定key的index。        
         
-          | 访问元素          | getIndexOfValue(value: T)          | 获取PlainArray中指定value出现的第一个的index。        
+          | 访问元素          | getIndexOfValue(value: T)          | 获取PlainArray中指定value元素第一次出现的index。        
         
           | 访问元素          | getKeyAt(index: number)          | 获取指定index对应的key值。        
         

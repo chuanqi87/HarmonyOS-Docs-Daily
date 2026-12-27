@@ -8,7 +8,7 @@ AudioStreamManager是音频系统中的音频流管理模块。本模块提供�
     
 在使用AudioStreamManager的接口之前，需先通过[getStreamManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiomanager#getstreammanager9)获取AudioStreamManager实例。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/CrUJydtJRvWmnNdWCQO9vw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/7Z9NIJh0Td6zosLfM_d5Dg/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -33,7 +33,7 @@ getCurrentAudioRendererInfoArray(callback: AsyncCallback<AudioRendererChangeInfo
      
 获取当前音频渲染器的信息。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Y5e9xeFZQzSiQBPu59-GOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/r9uGwxLFQw6UQph0rx-bqg/note_3.0-zh-cn.png)       
        
 该接口返回的音频渲染器信息，可能包含系统内部音频播放流，如蜂窝通话、超声波等。
       
@@ -73,7 +73,7 @@ getCurrentAudioRendererInfoArray(): Promise<AudioRendererChangeInfoArray>
      
 获取当前音频渲染器的信息。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7F6stbLtQNWGPDvJVLDZOQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ZQua2a6ISeWnkI7Pt_JCbQ/note_3.0-zh-cn.png)       
        
 该接口返回的音频渲染器信息，可能包含系统内部音频播放流，如蜂窝通话、超声波等。
       
@@ -111,7 +111,7 @@ getCurrentAudioRendererInfoArraySync(): AudioRendererChangeInfoArray
      
 获取当前音频渲染器的信息。同步返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/KPYwEQPBQJSv9LtyHd3aDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/AdEmeUJHRwGNKBz1NCu4dQ/note_3.0-zh-cn.png)       
        
 该接口返回的音频渲染器信息，可能包含系统内部音频播放流，如蜂窝通话、超声波等。
       
@@ -151,7 +151,7 @@ getCurrentAudioCapturerInfoArray(callback: AsyncCallback<AudioCapturerChangeInfo
      
 获取当前音频采集器的信息。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/SFy3It4xQCyGd8OsYLDu3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/74FHqu9DQUC94omq1k6KGw/note_3.0-zh-cn.png)       
        
 该接口返回的音频采集器信息，可能包含系统内部音频录制流，如语音唤醒、蜂窝通话等。
       
@@ -179,7 +179,10 @@ audioStreamManager.getCurrentAudioCapturerInfoArray((err: BusinessError, audioCa
     console.error(`Failed to obtain current audio capturer info array. Code: ${err.code}, message: ${err.message}`);
     return;
   }
-  console.info(`Succeeded in obtaining current audio capturer info array, audioCapturerChangeInfoArray: ${JSON.stringify(audioCapturerChangeInfoArray)}.`);
+  console.info(`Succeeded in obtaining current audio capturer info array, count: ${audioCapturerChangeInfoArray.length}.`);
+  for (let i = 0; i < audioCapturerChangeInfoArray.length; i++) {
+    console.info(`streamId for ${i} is: ${audioCapturerChangeInfoArray[i].streamId}`);
+  }
 });
 ```
     
@@ -191,7 +194,7 @@ getCurrentAudioCapturerInfoArray(): Promise<AudioCapturerChangeInfoArray>
      
 获取当前音频采集器的信息。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JuOJWcuZQ7e5Lh6NEKYovw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/KiREsyJLSc67_DQtCyi_Cw/note_3.0-zh-cn.png)       
        
 该接口返回的音频采集器信息，可能包含系统内部音频录制流，如语音唤醒、蜂窝通话等。
       
@@ -229,7 +232,7 @@ getCurrentAudioCapturerInfoArraySync(): AudioCapturerChangeInfoArray
      
 获取当前音频采集器的信息。同步返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/UsRT2ETWRxmnruKPt2Gevg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/AsiMtOjvSDKJH0-RAPZ-GA/note_3.0-zh-cn.png)       
        
 该接口返回的音频采集器信息，可能包含系统内部音频录制流，如语音唤醒、蜂窝通话等。
       
@@ -269,7 +272,7 @@ on(type: 'audioRendererChange', callback: Callback<AudioRendererChangeInfoArray>
      
 监听音频渲染器更改事件（当音频播放流状态变化或设备变化时触发）。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/0mY4RjfXTvSAeAzpnw-SAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/tKxlfTTRQwqb1ZAwnmiGUw/note_3.0-zh-cn.png)       
        
 该接口返回的音频渲染器信息，可能包含系统内部音频播放流，如蜂窝通话、超声波等。
       
@@ -319,7 +322,7 @@ off(type: 'audioRendererChange', callback?: Callback<AudioRendererChangeInfoArra
      
 取消监听音频渲染器更改事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/XNPTfzUoRmaro6Sv4oPyAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Ll-MdCITSl2sQDtQHkqgzQ/note_3.0-zh-cn.png)       
        
 该接口返回的音频渲染器信息，可能包含系统内部音频播放流，如蜂窝通话、超声波等。
       
@@ -373,7 +376,7 @@ on(type: 'audioCapturerChange', callback: Callback<AudioCapturerChangeInfoArray>
      
 监听音频采集器更改事件（当音频录制流状态变化或设备变化时触发）。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/-cORm9HGQ1GU62Jt2u3yPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/7acbArAHSXeBBbwsPAnzaA/note_3.0-zh-cn.png)       
        
 该接口返回的音频采集器信息，可能包含系统内部音频录制流，如语音唤醒、蜂窝通话等。
       
@@ -423,7 +426,7 @@ off(type: 'audioCapturerChange', callback?: Callback<AudioCapturerChangeInfoArra
      
 取消监听音频采集器更改事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/M2O-FqqZSxSKqLls_t9i7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/d_RsK5fqRAu8MUjyvYqMaw/note_3.0-zh-cn.png)       
        
 该接口返回的音频采集器信息，可能包含系统内部音频录制流，如语音唤醒、蜂窝通话等。
       
@@ -477,7 +480,7 @@ isActive(volumeType: AudioVolumeType, callback: AsyncCallback<boolean>): void
      
 获取指定音频流活跃状态。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/8a-ZFGkcQEu8X7La3eDRww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/F5SoAfb0TYeHq7olfwbvcA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[isStreamActive](#isstreamactive20)替代。注意替代接口与原接口入参存在差异，例如[StreamUsage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#streamusage)中提供了STREAM_USAGE_MUSIC、STREAM_USAGE_MOVIE、STREAM_USAGE_AUDIOBOOK、STREAM_USAGE_GAME等更细分的类型，而[AudioVolumeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#audiovolumetype)中这些类型统一归入MEDIA类型。具体映射关系请参考[音量控制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-right-streamusage-for-playback#音量控制)中常见的播放流类型与音量类型的对应关系，迁移时根据实际业务场景选择对应的StreamUsage值。
       
@@ -519,7 +522,7 @@ isActive(volumeType: AudioVolumeType): Promise<boolean>
      
 获取指定音频流是否为活跃状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/mH7AapBfQv2YoQQUYns_8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/jzNQP-HpTQGnUdSC4LtYfw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[isStreamActive](#isstreamactive20)替代。注意替代接口与原接口入参存在差异，例如[StreamUsage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#streamusage)中提供了STREAM_USAGE_MUSIC、STREAM_USAGE_MOVIE、STREAM_USAGE_AUDIOBOOK、STREAM_USAGE_GAME等更细分的类型，而[AudioVolumeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#audiovolumetype)中这些类型统一归入MEDIA类型。具体映射关系请参考[音量控制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-right-streamusage-for-playback#音量控制)中常见的播放流类型与音量类型的对应关系，迁移时根据实际业务场景选择对应的StreamUsage值。
       
@@ -567,7 +570,7 @@ isActiveSync(volumeType: AudioVolumeType): boolean
      
 获取指定音频流是否为活跃状态。同步返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/iwyOBAzrR6CIt6Z8qHeXRQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/gZWqs67EQgSzTkdcl_BItw/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[isStreamActive](#isstreamactive20)替代。注意替代接口与原接口入参存在差异，例如[StreamUsage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#streamusage)中提供了STREAM_USAGE_MUSIC、STREAM_USAGE_MOVIE、STREAM_USAGE_AUDIOBOOK、STREAM_USAGE_GAME等更细分的类型，而[AudioVolumeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#audiovolumetype)中这些类型统一归入MEDIA类型。具体映射关系请参考[音量控制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-right-streamusage-for-playback#音量控制)中常见的播放流类型与音量类型的对应关系，迁移时根据实际业务场景选择对应的StreamUsage值。
       

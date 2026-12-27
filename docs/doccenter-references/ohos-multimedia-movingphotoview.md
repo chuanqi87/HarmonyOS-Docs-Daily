@@ -6,7 +6,7 @@
     
 用于播放动态照片文件并控制其播放状态的组件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/cFmJMu8URcaEpHDX--mggg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/2m40LV8KRuaKQnNdgOkI7Q/note_3.0-zh-cn.png)      
       
 该组件从API version 12开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
       
@@ -17,7 +17,7 @@
      []()[]()     
 #### 导入模块
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/UzMgnpiMQ6mydfOKrWbyng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/e1r4PqqUS-uyhM7v4AI2Eg/note_3.0-zh-cn.png)       
        
         
 - MovingPhotoViewAttribute是用于配置MovingPhotoView组件属性的关键接口。API version 21及之前版本，导入MovingPhotoView组件后需要开发者手动导入MovingPhotoViewAttribute，否则会编译报错。从API version 22开始，编译工具链识别到导入MovingPhotoView组件后，会自动导入MovingPhotoViewAttribute，无需开发者手动导入。
@@ -43,7 +43,7 @@ import { MovingPhotoView, MovingPhotoViewController } from '@kit.MediaLibraryKit
      []()[]()     
 #### MovingPhotoView
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/2aPSj4nrTa2hri1Rzj3uHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/BjmBK09PRISPBWMfV-4_Cg/note_3.0-zh-cn.png)       
        
         
 - 当前不支持动态属性设置。
@@ -661,7 +661,7 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/9oJ5ReTzTJa1OihtnjcACw/zh-cn_image_0000002838526899.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/cylM7vnvRIeGQGOWcAXv8Q/zh-cn_image_0000002815581130.gif)
     
     
      []()[]()     
@@ -759,7 +759,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/v3D9wClITHqNZnUVHxYsDg/zh-cn_image_0000002810526996.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/va7YBctRR-OBgcOWYCEs-A/zh-cn_image_0000002843860871.gif)
     
     
      []()[]()     
@@ -917,4 +917,4 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/cxXgLjerSsi-K_NbNX2pAA/zh-cn_image_0000002838486929.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/WbnceejdQRKjcLNv2epLBA/zh-cn_image_0000002843780893.gif)

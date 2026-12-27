@@ -13,7 +13,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/bGZ694kTRTGAT0P0QqoCCQ/zh-cn_image_0000002810525166.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Y80LPUrVRKut9q8chF76Ng/zh-cn_image_0000002843859041.png)
      
 流程说明：
      
@@ -53,7 +53,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/-w0D57_2T8KzdCG-TZHJXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/UszfDFCHTWSAcvxzVSTtAw/note_3.0-zh-cn.png)       
        
 目前仅支持查询[INCLUSIVE_DURATION_TYPE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#timestrategytype)类型的策略运行数据。
       

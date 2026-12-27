@@ -6,7 +6,7 @@
     
 SelectionContainer组件用于为多个文本节点提供跨节点文本选中、复制及菜单扩展能力，支持统一配置选中文本的手柄颜色和高亮颜色，支持灵活的文本拼接策略，支持自定义选择菜单和扩展菜单选项。适用于需要跨多个Text组件实现文本连续选中、统一复制、样式自定义及菜单扩展的场景，解决了多Text组件场景下文本选择体验割裂的问题，提升了用户在复杂文本布局中的交互体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/TewdsLk0QSW8lHlwIUZcuw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/nCqqSZzmQJWybsY27HSt9A/note_3.0-zh-cn.png)      
       
        
 - 本组件中选中文本相关回调返回的文本内容，按照[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件的从上到下显示顺序进行拼接。
@@ -63,7 +63,7 @@ SelectionContainer(value?: SelectionContainerOptions)
      
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Huv_uUqvRqKG_7kkBC2qFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/N2afKHULSy-FmjjGr867fA/note_3.0-zh-cn.png)       
        
         
 - 不支持[隐私遮罩](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-obscured)。
@@ -81,7 +81,7 @@ copyOption(value: Optional<CopyOptions>)
      
 设置组件的复制粘贴配置项。未通过该接口设置时，默认为CopyOptions.InApp。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/1PT-DUzmTe2-r2KpfCo7Xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/qxDiTiPCTDe2LM1NFZSzPw/note_3.0-zh-cn.png)       
        
 Text子组件已显式设置[copyOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#copyoption9)时，优先使用Text子组件的配置；未设置时，使用SelectionContainer的配置。
       
@@ -111,7 +111,7 @@ caretColor(color: Optional<ResourceColor>)
      
 设置选中文本手柄颜色。未通过该接口设置时，默认手柄颜色为'#007DFF'（蓝色）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/NTIoFbUpQSyleUcsqE3GLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FWpN36QrQa6bCEqhbWkooQ/note_3.0-zh-cn.png)       
        
         
 - 该属性在SelectionContainer容器上用于控制各子组件Text选中文本手柄颜色。
@@ -145,7 +145,7 @@ selectedBackgroundColor(color: Optional<ResourceColor>)
      
 设置文本选中高亮颜色。未通过该接口设置时，默认文本选中高亮颜色为'#007DFF'（蓝色），如果未设置不透明度或设置为完全不透明，默认使用20%不透明度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/x04rARcfR_uoNHyZwxxXVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/lvDFzejoS4Wk8nCZP15CBQ/note_3.0-zh-cn.png)       
        
         
 - 该属性在SelectionContainer容器上用于控制各子组件Text选中区域的高亮颜色。
@@ -217,7 +217,7 @@ textJoinStyle(style: Optional<SelectionContainerTextJoinStyle>)
      
 设置SelectionContainer内聚合文本的拼接方式。未通过该接口设置时，默认为SelectionContainerTextJoinStyle.NEWLINE，表示不同文本节点之间使用换行符\n拼接。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/I4PEUaTPTaOfs3HW-AAXiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/77bUnO7pRX2fnGFmoC7SdA/note_3.0-zh-cn.png)       
        
         
 - 该配置会影响[onWillCopy](#onwillcopy)、[onCopy](#oncopy)、[bindSelectionMenu](#bindselectionmenu)相关回调中返回的文本内容。
@@ -251,7 +251,7 @@ bindSelectionMenu(spanType: Optional<TextSpanType>, content: Optional<CustomBuil
      
 设置自定义选择菜单。未通过该接口设置时，默认spanType为TextSpanType.TEXT，responseType为TextResponseType.LONG_PRESS。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/hi4oI9gORPepbiuG4xAQmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/b-feeOzoQM6jv2V0utN_lg/note_3.0-zh-cn.png)       
        
         
 - bindSelectionMenu的长按响应时长为600ms，[bindContextMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-menu#bindcontextmenu8)的长按响应时长为800ms，当两者同时绑定且触发方式均为长按时，优先响应bindSelectionMenu。
@@ -295,7 +295,7 @@ editMenuOptions(editMenu: Optional<SelectionContainerEditMenuOptions>)
      
 设置选中文本后的编辑菜单选项，包括菜单文本、图标和回调等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Cbz26BwqTemZsXqjLqs5dA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/0UBiAZVEQb6aDE9SoaHbjQ/note_3.0-zh-cn.png)       
        
         
 - 当同时为当前场景设置了[bindSelectionMenu](#bindselectionmenu)和editMenuOptions时，优先使用bindSelectionMenu，editMenuOptions不生效。bindSelectionMenu用于完全自定义菜单风格和触发条件，由开发者定义所有菜单项；editMenuOptions用于在系统默认菜单基础上添加扩展项，触发条件不变。建议根据自定义程度需求选择。
@@ -327,7 +327,7 @@ editMenuOptions(editMenu: Optional<SelectionContainerEditMenuOptions>)
      
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-events)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/9t-Rj2mRTseE5ir7llEW3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/2L1ZeKnwRaaeAEy2kVNplg/note_3.0-zh-cn.png)       
        
 不支持[拖拽事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop)。
       
@@ -341,7 +341,7 @@ onTextSelectionChange(callback: Optional<Callback<Array<string>>>)
      
 SelectionContainer中选中文本发生变化时触发该回调。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/UhB_alDCTfORyzY4uIWiQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/TVQa-hUoTTik-ESQIWoYQQ/note_3.0-zh-cn.png)       
        
         
 - 回调参数数组中各项顺序与Text组件视觉顺序一致。
@@ -377,7 +377,7 @@ onWillCopy(callback: Optional<Callback<string, boolean>>)
      
 在进行复制操作前，触发该回调。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/mBdMiD52SqS7agzwd7WnRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/BfQgAr_iRfyx99xCyAzweQ/note_3.0-zh-cn.png)       
        
         
 - 回调参数为按Text组件视觉顺序拼接后的选中文本，拼接方式由[textJoinStyle](#textjoinstyle)配置决定。
@@ -411,7 +411,7 @@ onCopy(callback: Optional<Callback<string>>)
      
 长按文本内部区域弹出选择菜单后，点击选择菜单的复制按钮，触发该回调。仅支持复制文本。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/VgbVztNWQUeFK7biY5YjTQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ZG0ZO7fTRauZ7A8PMCZP7w/note_3.0-zh-cn.png)       
        
         
 - 回调参数为按Text组件视觉顺序拼接后的选中文本，拼接方式由[textJoinStyle](#textjoinstyle)配置决定。
@@ -679,7 +679,7 @@ struct SelectionContainerExample1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/t-r0e-GDR6W5dPR8Br5GXQ/zh-cn_image_0000002838525835.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/oq7FG8FCSwOixUeh_uelEw/zh-cn_image_0000002815580064.png)
     
     
      []()[]()     
@@ -780,7 +780,7 @@ struct SelectionContainerExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/W4XTRIm-QVW1qSLqCT331Q/zh-cn_image_0000002810525932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/VXyXDMJ1SRe_adYbDHfZjQ/zh-cn_image_0000002843859807.png)
     
     
      []()[]()     
@@ -925,7 +925,7 @@ struct SelectionContainerExample3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LIlpVOscQ0e_4zEb1OEnWQ/zh-cn_image_0000002838485865.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/UhLesbhYQVqeRKClmLFfJw/zh-cn_image_0000002843779827.png)
     
     
      []()[]()     
@@ -984,4 +984,4 @@ struct SelectionContainerControllerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/MesPcOIWQdm-5SaX80GjQg/zh-cn_image_0000002810365938.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/bFjsDE2xQqqsbvFk89zl0A/zh-cn_image_0000002815740036.gif)

@@ -10,13 +10,13 @@
 -       
 ​半模态：​开发者可以利用此模态页面实现多形态效果。支持不同宽度设备显示不同样式的半模态页面。允许用户通过侧滑，点击蒙层，点击关闭按钮，下拉关闭半模态页面。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/tD3WfsLDRKSaOMf1o1KM6w/zh-cn_image_0000002838523537.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/422EDMuTSYOH--8BTcBl-g/zh-cn_image_0000002843777529.gif)
      
      
 -       
 全模态：​开发者可以利用此模态页面实现全屏的模态弹窗效果。默认需要侧滑才能关闭。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Onr9sybnR0iWDFJEQSZQ1w/zh-cn_image_0000002810523634.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/iIliyQUpQmCuqvNEmVLHnA/zh-cn_image_0000002815737740.gif)
      
     
     

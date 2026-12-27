@@ -4,6 +4,12 @@
 # 分阶段发布（仅支持应用市场）
  
 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/myeTThXMT6Kxd0EVSZJybA/caution_3.0-zh-cn.png) 
+
+本文档所述功能即将下线，当前页面仅作历史存档。新功能请参考[《分阶段发布（7天内自动更新）》](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-maintain-phased-release-7day-0000002279615726)。
+ 
+
+ 
 在当前上架版本为全网发布时，您可以采用分阶段发布的方式进行应用升级。采用分阶段发布，您可以先向一定比例的用户发布更新的版本，然后再逐步提升用户比例，最终实现全网发布。通过小范围的版本更新，您可以快速获取用户对新版本的反馈意见，降低全网发布后版本出现问题的风险。
  
 []()[]()
@@ -29,32 +35,32 @@
 
 
 - 选择“应用上架 > 版本信息”，在页面右上角点击“升级”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/LE_IwIRMRLGllMLIjLVZvA/zh-cn_image_0000002764174682.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/RVbSLdKASyuCBIZldmHyfQ/zh-cn_image_0000002806678152.png)
  
 
 - 左侧导航栏新增“新版本-准备提交”页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/S0kuSlA2QWCpHf5yMS9DhA/zh-cn_image_0000002764014760.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/7AaNNm_uSW2sM--6-FSNIA/zh-cn_image_0000002806518216.png)
  
 
 
 
 - 如需修改应用信息，点击左侧导航栏“应用信息”或者右侧“应用信息”进行编辑，完成后点击“下一步”，将再次跳转至“新版本-准备提交”页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/tw6jqPrqTW-jm_pqr-ECRQ/zh-cn_image_0000002764174690.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/3QGtB8DITN6Nd65iWnV7pQ/zh-cn_image_0000002806678156.png)
  
 
 
 
 - 在“软件版本”区域点击“去选择”，在弹出的窗口中上传或者选取软件包。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pUODoFJQTLCjAMSsWo955g/zh-cn_image_0000002764014764.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Zprw6hQ9Qf6odHV45tIYyg/zh-cn_image_0000002834837907.png)
  
 
 - 如需更新软件包，您可以点击“上传新版本”，上传本地软件包。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/n2M7WsXqTCm74whRk6GuWQ/zh-cn_image_0000002764174692.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/-szZCscNTByEx9ZkIKIVNA/zh-cn_image_0000002834837915.png)
  
 
 - 若无需更新软件包，您可以直接在软件包列表中选择，点击“确认选取”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Kru1Qv9XTCWX5kWf1Xrtaw/zh-cn_image_0000002764014766.png)
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qL3ZbpRDR4WaBLh97NP5eA/caution_3.0-zh-cn.png) 
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/AfgslfKOQJOa-k0iDJcf_g/zh-cn_image_0000002834837909.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ENCF4h7USjyHkz9Q-lw4Lg/caution_3.0-zh-cn.png) 
 
 请确保您上传的软件包versionCode不低于当前在架版本的versionCode，否则将无法选择使用，您可点击“上传”重新提交正确的软件包。
  
@@ -67,7 +73,7 @@
 
 
 - 在“发布类型”区域下设置相关参数。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/vvLL20sJQfS5NtDLvCDl5A/zh-cn_image_0000002764174696.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/rGreb5pbSs6LGMIXTpMOpQ/zh-cn_image_0000002806518240.png)
   
 
 
@@ -113,7 +119,7 @@
 
 
 - 完善其他相关信息后，点击“提交审核”，确认版本号无误后点击“确认”。提交成功后，应用版本状态更新为“正在审核”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/zaSQhQOEQfmsSxYb0pmeAQ/zh-cn_image_0000002764014768.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/mqsDCAl6QCaJhNhW2b2wKA/zh-cn_image_0000002834877883.png)
  
 
  
@@ -131,7 +137,7 @@
 - “版本信息”页面的“发布类型”区域显示“分阶段发布中”状态。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/5RZc3twOSe6VpKIK06OCnw/zh-cn_image_0000002764174698.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/m9JVxOXpRZKOSrhfBXtdnw/zh-cn_image_0000002806518214.png)
  
 在分阶段发布生效期间：
  
@@ -143,7 +149,7 @@
 - “版本信息”页面的“发布类型”区域显示“分阶段发布中”状态。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/xHySGR1YRtmLkL_yP7Y8qA/zh-cn_image_0000002764014772.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ShfrA-k_QW-RRWt7fmclvw/zh-cn_image_0000002834877897.png)
  
  
 []()[]()
@@ -155,11 +161,11 @@
 - 在“版本信息”页面右上角，点击“暂停分阶段发布”。
 
 - 认真阅读弹出的提示框内容后，点击“确认”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/L3CwVl_kQ3Gw5_Sio_ePkQ/zh-cn_image_0000002764174700.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/a-mP-cxZRHGPNxaEbjTc5g/zh-cn_image_0000002806678158.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/t2yySZuISVGefOuoULmZ0Q/zh-cn_image_0000002793413313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Tu804JbZRSCDATOgY0Wn4w/zh-cn_image_0000002806678160.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/LQdXx1o4Tc6_qdSLGMU1UA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/vGml7Z1SS9OHQW4zzta8ag/note_3.0-zh-cn.png) 
 
 
 - 暂停分阶段发布的申请无需人工审核。
@@ -181,7 +187,7 @@
 - 在“版本信息”页面右上角，点击“恢复分阶段发布”。
 
 - 在弹出的对话框中修改参数后，点击“确认”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/wRosCCJ4SkWEdm3pVpL5Iw/zh-cn_image_0000002793493531.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/hUEda0t9TIqatLr-GPvjjw/zh-cn_image_0000002834877881.png)
   
 
 
@@ -227,7 +233,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/zTnBXYEvQhWzxGBs6gqqfg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/pot4qZ1bTVyMD5B0pz4HUw/note_3.0-zh-cn.png) 
 
 
 - 恢复分阶段发布的申请无需人工审核。
@@ -265,7 +271,7 @@
 - 在“版本信息”页面右上角，点击“更新分阶段发布”。
 
 - 在弹出的对话框中修改参数后，点击“确认”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/fVA90DZ8Tqefg1HlWZP2-Q/zh-cn_image_0000002793413315.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ARFTJJRoT9CJYOdRYFkHGw/zh-cn_image_0000002834877899.png)
   
 
 
@@ -317,7 +323,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/IhZ3okm7S3iiIQoABsinjw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/98Hbt-z7QXi-4ldk7U8XpQ/note_3.0-zh-cn.png) 
 
 
 - 更新分阶段发布的申请无需人工审核。
@@ -339,9 +345,9 @@
 - 在“版本信息”页面右上角点击“取消分阶段发布”。
 
 - 认真阅读弹出的提示框内容后，点击“确认”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/qrz-tXJ_SrGtLWTdBxgO_w/zh-cn_image_0000002793493533.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Di8Yj9DQQ0ajdIoXYEF2gQ/zh-cn_image_0000002806678172.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/AMYDlLLCS5OkCOOqspBDRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Q44LaqntT8mOxm59iwj6dQ/note_3.0-zh-cn.png) 
 
 
 - 取消分阶段发布的申请无需人工审核。
@@ -359,7 +365,7 @@
 
 您可以在“发布类型”区域下查看“分阶段发布历史记录”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/x_rB8x3iQfOnu4a0BUazbQ/zh-cn_image_0000002793413319.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/qAHxDmoCTA6Z36otq8Jlzg/zh-cn_image_0000002806678176.png)
  
  
 []()[]()
@@ -377,7 +383,7 @@
 
 点击“恢复分阶段发布”或“更新分阶段发布”，“发布类型”选择“全网发布”，即可将分阶段发布版本转为全网版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/8bv3sD1qTzqCCj6nCgppcg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/i3FHfwLoTQqVUjH68qQhiQ/note_3.0-zh-cn.png) 
 
 分阶段发布版本转为全网版本后，账号持有者、管理员和应用管理员会收到邮件和短信通知，海外开发者仅收到邮件通知。
  
@@ -389,9 +395,9 @@
 
 在分阶段发布版本页面中，您可以点击右上角的“升级”，进行分阶段版本的升级，请勿点击全网版本进行升级。“发布类型”区域下的信息填写与[提交分阶段发布申请](#section1252218167912)时一致。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/UNnzjqCUSz-uMu0Zh5gNhQ/zh-cn_image_0000002793493537.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/KVqIIUqhQtuqP7UlRjT8Cw/zh-cn_image_0000002806678154.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/PLi1Q97rTVOmIbMLea_bQQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/45AvBeGBSKymNouWwNzYmQ/caution_3.0-zh-cn.png) 
 
 
 - 一个应用只能有一个在架的分阶段发布版本。

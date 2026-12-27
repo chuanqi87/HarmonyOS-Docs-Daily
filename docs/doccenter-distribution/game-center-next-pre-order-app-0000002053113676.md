@@ -6,7 +6,7 @@
 
 游戏预约指在游戏首发前进行宣传，配合游戏论坛、资讯的持续更新曝光，保证首发前的游戏热度，为正式首发凝聚力量。当用户对游戏感兴趣时会选择预约游戏，在游戏首发后，华为游戏中心会给已预约的用户发送通知，这些用户会有较高概率转化成游戏玩家，因此我们强烈推荐您使用游戏预约。游戏预约流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/WWVHikTPRDyuODNwyH-7YA/zh-cn_image_0000002707599746.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/SrcVKA3FT0iUtaBxaNglUg/zh-cn_image_0000002707599746.png)
  
 []()[]()
 #### 前提条件
@@ -80,16 +80,16 @@
 #### 配置应用基本信息
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/oxk-mnkTRfWfmylSbM8TaQ/zh-cn_image_0000002763337631.png)。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/hvCpR148TKmaG1ew8n304g/zh-cn_image_0000002763337631.png)。
 
 - 在筛选列表中点击需要申请预约的游戏，选择“分发 > 更多服务 > 预约申请”，进入预约申请界面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/w0FYm9GIS-SSHoSlfoGmiA/zh-cn_image_0000002738547526.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/7oZFfTciT6mlDqwKNbgdWw/zh-cn_image_0000002738547526.png)
  
 
 - 若“填写应用信息”卡片内显示“未完成填写”，请点击“前往填写”，优先完成[配置应用信息](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-game-0000002364930906)，否则无法提交预约申请。若卡片内显示“已完成填写”，可直接[提交预约申请](#section5204152220572)；如需修改，请点击“前往更新”重新[配置应用信息](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-game-0000002364930906)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/L6b76pYlSkm125KpePXS_w/zh-cn_image_0000002091678381.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/LccVRs87Q9eSXeVGlMxbKA/zh-cn_image_0000002091678381.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/OM1juRsKQ5S3aJoumudGzA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/PM1nMcMtTVidVai7MbwswQ/caution_3.0-zh-cn.png) 
 
 如果应用信息有修改，请撤回申请后[更新预约申请](#section37910253138)并重新提交审核，审核通过才可以生效。
  
@@ -102,10 +102,10 @@
 #### 提交预约申请
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/QW6y6LxUQU-QB56_cNcS4A/zh-cn_image_0000002738024234.png)。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/LHJH13-SRVuISpxZWKFtNA/zh-cn_image_0000002738024234.png)。
 
 - 在筛选列表中点击需要申请预约的游戏，选择“分发 > 更多服务 > 预约申请”，在“提交预约申请”卡片点击“填写”，按照提示填写信息。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/KCDooTprSbaQ8M2seHK8dA/zh-cn_image_0000002738080586.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/cUV5wBV9QHq5P1Zcn9pvNw/zh-cn_image_0000002738080586.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/DX98XP8JRka0p28WsO91bA/zh-cn_image_0000002823722571.png)
  
 
  
@@ -113,13 +113,13 @@
 []()[]()
 #### [h2]预约上线信息
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/dLHtjEXLQ3Cgzkn9Ki5rNw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/U5HxOVIwRs63tGa3D9tZOw/note_3.0-zh-cn.png) 
 
 当预计上线时间有调整时，请及时更新，避免造成用户误解。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/0CwhMHgOTlG6n4Q9V9XdzA/zh-cn_image_0000002091917301.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/-VpcWFUjTeSg4dcBz1Q3Xw/zh-cn_image_0000002091917301.png)
   
 
 
@@ -153,7 +153,7 @@
 []()[]()
 #### [h2]介绍及素材信息
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/eyAHFrYkSGqb0Kx4iajdtQ/zh-cn_image_0000002055758552.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/2YBxux9WQHWRbsVukVtO9A/zh-cn_image_0000002055758552.png)
   
 
 
@@ -187,13 +187,13 @@
 []()[]()
 #### [h2]版本、隐私和权限信息
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KuF1CyizQjSN_NQpyOP2_A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/zN-CJODQSZWstaaau_BzIQ/note_3.0-zh-cn.png) 
 
 请在预约期按照实际情况提前完善版本、权限和隐私信息，以便用户在预约前查阅。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/TG_-MXkITZyeS5yBnGyT-w/zh-cn_image_0000002055600372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/3ltmsBsWRbCMG1SxC3ixFw/zh-cn_image_0000002055600372.png)
   
 
 
@@ -237,7 +237,7 @@
 []()[]()
 #### [h2]审核补充信息
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/optMSQsjRUqYFxCb75a__Q/zh-cn_image_0000002091799201.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ycawLtgAQy6Q1l5eGG60EQ/zh-cn_image_0000002091799201.png)
   
 
 
@@ -273,9 +273,9 @@
 
 填写完成后，点击页面底部“提交审核”，提交当前预约申请。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/LOMAVYskSZWGKFxDUzVXCg/zh-cn_image_0000002373557326.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/SDiJmWDMQcm1_BCGZRUw9Q/zh-cn_image_0000002373557326.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/i9MJcYKCT3ybjYTLPcwWHA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Zvr-cQxaQQO6q8N4oClKsA/note_3.0-zh-cn.png) 
 
 填写过程中如需退出当前页面，可点击“保存草稿”，保存当前已填写内容。
  
@@ -287,7 +287,7 @@
 
 您提交审核后，华为工作人员完成审核需要1~3个工作日。您可以前往[互动中心](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50000-1)页面或在“预约申请”页面的“提交预约申请”卡片查看完整的审核结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/qJdjkRMtTx2WhoiDymYtLA/zh-cn_image_0000002373723898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Q-bBvzNATcegoweOOfqQFQ/zh-cn_image_0000002373723898.png)
  
 游戏预约上架后，用户可在华为游戏中心搜索页和精选页查找并预约您的游戏。当预约的游戏正式上线时，系统会给预约用户发放通知，同时会开启“WIFI下对预约用户静默下载”功能，这些用户会有较高概率转化成游戏玩家。
  
@@ -297,11 +297,11 @@
 
 
 - 在提交预约申请卡片内点击“下线”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/YoVfxrarQTi5Zt2TdQFTiQ/zh-cn_image_0000002373591856.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/HppgbLGqQDyEFnH6-Cz85w/zh-cn_image_0000002373591856.png)
  
 
 - 在下线确认弹窗内填写下线理由，最多可输入128个字符。填写完成后点击“确认”，弹出“提交预约下线成功”的提示，提交下线审核。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/QZOYJLBmS4GA-DQg_ikCdg/zh-cn_image_0000002407273137.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/CjDbss1nSwmwrYjp_6JMUw/zh-cn_image_0000002407273137.png)
  
 
  
@@ -311,7 +311,7 @@
 
 如果需要撤回已提交审核的申请，可以在提交预约申请卡片内点击“撤回”并在提示弹窗内点击“确认”，即可撤回当前申请。撤回申请后如需继续之前操作，需要重新提交申请。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/a7lbVAKiRmmBQXlgZP0tpw/zh-cn_image_0000002373759304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/x-6bq6niQY-AQZKtfne4UQ/zh-cn_image_0000002373759304.png)
  
  
 []()[]()
@@ -319,11 +319,11 @@
 
 
 - 点击“预约申请”页面内“提交预约申请”卡片中的“最近更新时间”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/nodXSQ_yQS6f8m09fkMGLA/zh-cn_image_0000002408257857.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/1MMaJrsUSlOu2bwmfnLbrQ/zh-cn_image_0000002408257857.png)
  
 
 - 在“操作记录”页面内可以查看当前预约的操作时间、操作人员、具体操作及意见。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/5o4Qo0p7REO5CghgG1_1pA/zh-cn_image_0000002374499050.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/TnpNM0MvTHWkKI1QqYoSZQ/zh-cn_image_0000002374499050.png)
  
 
  

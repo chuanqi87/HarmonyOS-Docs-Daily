@@ -24,7 +24,7 @@ ArcButton({
      
 其中，[label](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-arcbutton#arcbuttonoptions)设置按钮文字，[position](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-arcbutton#arcbuttonoptions)设置按钮位置，[styleMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-arcbutton#arcbuttonoptions)设置按钮样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/0kE-E3sMR7GBF7DF4SR7hQ/zh-cn_image_0000002838523495.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/yk5Qn_luSiuriaShEdKM4A/zh-cn_image_0000002843777487.png)
     
     
      []()[]()     
@@ -50,7 +50,7 @@ ArcButton({
 })
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/EM6I6SgmQ_W_FTRnVQuxiw/zh-cn_image_0000002810523592.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/vjw396DDRqOAP8jD1-avgQ/zh-cn_image_0000002815737698.png)
       
       
 -        
@@ -69,7 +69,7 @@ ArcButton({
 })
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/QfNHyvBGQdu3qu62Y5y0Og/zh-cn_image_0000002838483525.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/QYnIpHnCSTa3h-eKAAr7Ew/zh-cn_image_0000002815577728.png)
       
      
     
@@ -93,7 +93,7 @@ ArcButton({
 })
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/3opIoaVPRqqri9Q3t194_g/zh-cn_image_0000002810363598.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/pjc1YuLETJigO36wQXCL_g/zh-cn_image_0000002843857471.png)
       
       
 -        
@@ -112,7 +112,7 @@ ArcButton({
 })
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gHaRibm_Q8aT4MrdRKXTCw/zh-cn_image_0000002838523497.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/E_GUoBFHTyOzvOPrpoMJtg/zh-cn_image_0000002843777489.png)
       
       
 -        
@@ -130,7 +130,7 @@ ArcButton({
 })
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Z9nTIQ38TOijNVmRnsB3dw/zh-cn_image_0000002810523594.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/1gLjZ7a-T1CtWbMYDbrUxg/zh-cn_image_0000002815737700.png)
       
      
     
@@ -264,4 +264,4 @@ struct BrightnessPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4fNRiD-7Sie_YX6Z8Bgy9A/zh-cn_image_0000002838483527.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/aC7Jm6H7QfaoMAdVXbzZgw/zh-cn_image_0000002815577730.png)

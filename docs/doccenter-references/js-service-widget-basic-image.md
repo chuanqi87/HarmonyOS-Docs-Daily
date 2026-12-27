@@ -6,7 +6,7 @@
 
 图片组件，用来渲染展示图片。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/-Fx5eoXmSNWjOX-GdevSDg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/sCkq5ckjTf-4ysqNc77uAw/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -87,7 +87,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/sgvGBMQ2ROSj4txy6ae9rA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/RH2OTPWwQ3awH2iTFKnwfA/note_3.0-zh-cn.png) 
  
  使用svg图片资源时：
   
@@ -153,4 +153,4 @@
  
 4*4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/DqI7DtMrQOWY8z56E-cBCg/zh-cn_image_0000002810366574.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/AQbRBdhMRViq86yKrK6Flw/zh-cn_image_0000002815740674.jpg)

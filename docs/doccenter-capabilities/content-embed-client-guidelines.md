@@ -39,13 +39,13 @@ OE客户端应用指嵌入其他文档的应用，通过调用OE框架层[conten
                
           | 接口名称          | 功能描述        
                       
-          | [OH_ContentEmbed_CreateDocumentByFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyfile)          | 通过被嵌入文档路径创建[OE文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe文档)。        
+          | [OH_ContentEmbed_CreateDocumentByFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyfile)          | 通过被嵌入文档路径创建[OE文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe-documentoe文档)。        
         
-          | [OH_ContentEmbed_CreateDocumentByOEid()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyoeid)          | 通过[OEID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oeid)创建OE文档。        
+          | [OH_ContentEmbed_CreateDocumentByOEid()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyoeid)          | 通过[OEID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oeidoe文档标识符)创建OE文档。        
         
-          | [OH_ContentEmbed_LoadDocumentFromFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_loaddocumentfromfile)          | 通过已存在的[OE格式文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe格式文件)加载OE文档。        
+          | [OH_ContentEmbed_LoadDocumentFromFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_loaddocumentfromfile)          | 通过已存在的[OE格式文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe-format-fileoe格式文件)加载OE文档。        
         
-          | [OH_ContentEmbed_CreateExtensionProxy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_createextensionproxy)          | 创建[客户端OE对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#客户端oe对象)。        
+          | [OH_ContentEmbed_CreateExtensionProxy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_createextensionproxy)          | 创建[客户端OE对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#client-oe-object客户端oe对象)。        
         
           | [OH_ContentEmbed_DestroyExtensionProxy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroyextensionproxy)          | 销毁客户端OE对象，释放相关资源。        
         
@@ -55,7 +55,7 @@ OE客户端应用指嵌入其他文档的应用，通过调用OE框架层[conten
         
           | [OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeroneditingfinishedfunc)          | 向客户端OE对象注册OE文档编辑完成时的回调函数。        
         
-          | [OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronextensionstoppedfunc)          | 向客户端OE对象注册[OE Extension](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe-extension)停止时的回调函数。        
+          | [OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronextensionstoppedfunc)          | 向客户端OE对象注册[OE Extension](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe-extensionoe扩展)停止时的回调函数。        
         
           | [OH_ContentEmbed_Proxy_StartWork()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_startwork)          | 客户端通过客户端OE对象与Object Editor服务跨进程通信，启动OE Extension组件，并创建服务端OE对象。        
         
@@ -312,7 +312,7 @@ ContentEmbed_Document* CreateDocumentByFile(const std::string &filePath, bool is
       
       
 -        
-基于[OE格式文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe格式文件)加载OE文档，当OE格式文件为数据流存储时需先落盘至本地再使用此接口。
+基于[OE格式文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe-format-fileoe格式文件)加载OE文档，当OE格式文件为数据流存储时需先落盘至本地再使用此接口。
        
 ```
 static ContentEmbed_Document* LoadDocumentFromFile(const std::string &oeFormatFilePath, ContentEmbed_ErrorCode& errCode)

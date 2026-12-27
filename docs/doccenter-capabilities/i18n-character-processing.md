@@ -29,7 +29,7 @@ import { i18n } from '@kit.LocalizationKit';
      
       
 -        
-字符属性：字符属性用于判断字符类别，如判断字符是否为数字、字母、空格，是否为从右到左语言的字符，是否为表意文字（主要是中文日文韩文）等。使用Unicode类的[isDigit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#isdigit9)等接口可以实现该功能。示例代码如下：
+字符属性：字符属性用于判断字符类别，如判断字符是否为数字、字母、空格，是否为从右到左语言的字符，是否为表意文字（主要是中文日文韩文）等。使用Unicode类的[isDigit()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#isdigit9)等接口可以实现该功能。示例代码如下：
        
 ```TypeScript
 // 判断字符是否是数字
@@ -47,9 +47,9 @@ let unicodeType = i18n.Unicode.getType('a'); // unicodeType = 'U_LOWERCASE_LETTE
       
       
 -        
-音译：是指将采用某个文字系统或字母表表示的文本转换为发音相同的采用另一个文字系统或字母表表示的文本的过程，并不等同于翻译。使用Transliterator类的[transform](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#transform9)接口可以实现音译功能。示例代码如下：
+音译：是指将采用某个文字系统或字母表表示的文本转换为发音相同的采用另一个文字系统或字母表表示的文本的过程，并不等同于翻译。使用Transliterator类的[transform()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#transform9)接口可以实现音译功能。示例代码如下：
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/V_LcDln5SHG5hnykCXbQPw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/2Qg1R0uhTfmIpqZqPf-vSg/note_3.0-zh-cn.png)         
          
 本模块支持中文汉字转拼音，但当中文文本中包含多音字时，可能出现部分多音字无法按照正确的发音转换为拼音的问题。
         
@@ -74,7 +74,7 @@ let ids = i18n.Transliterator.getAvailableIDs(); // ids = ['ASCII-Latin', 'Accen
       
       
 -        
-文本标准化：是指按指定的范式标准化文本。文本标准化的范式包括NFC、NFD、NFKC和NFKD，范式的详细介绍请参考[国际标准](https://www.unicode.org/reports/tr15/#Norm_Forms)。使用Normalizer类的[normalize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#normalize10)接口可以实现文本标准化。示例代码如下：
+文本标准化：是指按指定的范式标准化文本。文本标准化的范式包括NFC、NFD、NFKC和NFKD，范式的详细介绍请参考[国际标准](https://www.unicode.org/reports/tr15/#Norm_Forms)。使用Normalizer类的[normalize()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#normalize10)接口可以实现文本标准化。示例代码如下：
        
 ```TypeScript
 // 按照NFC范式对文本进行标准化处理
@@ -111,7 +111,7 @@ let breakText = iterator.getLineBreakText(); // breakText = 'Apple is my favorit
       
       
 -        
-文件路径镜像处理：是指传入镜像语言时，对文件路径字符串进行本地化处理，实现镜像语言下文件路径的镜像显示效果。使用I18NUtil类的[getUnicodeWrappedFilePath](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#getunicodewrappedfilepath20)接口可以实现文件路径镜像处理。示例代码如下：
+文件路径镜像处理：是指传入镜像语言时，对文件路径字符串进行本地化处理，实现镜像语言下文件路径的镜像显示效果。使用I18NUtil类的[getUnicodeWrappedFilePath()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#getunicodewrappedfilepath20)接口可以实现文件路径镜像处理。示例代码如下：
        
 ```TypeScript
 let mirrorPath = '';

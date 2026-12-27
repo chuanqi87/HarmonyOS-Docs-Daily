@@ -6,7 +6,7 @@
     
 许多应用希望借助卡片的能力，实现和应用在前台时相同的功能。例如音乐卡片，卡片上提供播放、暂停等按钮，点击不同按钮将触发音乐应用的不同功能，进而提高用户的体验。在卡片中使用[postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction#postcardaction-1)接口的call能力，能够将卡片提供方应用指定的UIAbility拉到后台。同时，call能力提供了调用应用指定方法、传递数据的功能，使应用在后台运行时可以通过卡片上的按钮执行不同的功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/7nyaCyH1Tu-237VWQcB13w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Iu-nJkAATY2REf9MI2K3QQ/note_3.0-zh-cn.png)      
       
 本文主要介绍动态卡片的事件开发。对于静态卡片，请参见[FormLink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-formlink)。
      
@@ -97,7 +97,7 @@ struct WidgetEventCallCard {
 在UIAbility中监听call事件，根据监听到的method参数中的方法名称调用对应方法，并通过[rpc.MessageSequence](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#messagesequence9)获取参数。UIAbility中监听的方法与步骤2中调用的方法需保持一致。
        
 ```TypeScript
-//src/main/ets/WidgetEventCallEntryAbility/WidgetEventCallEntryAbility.ets
+//src/main/ets/widgeteventcallentryability/WidgetEventCallEntryAbility.ets
 import { AbilityConstant, UIAbility, Want } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { rpc } from '@kit.IPCKit';

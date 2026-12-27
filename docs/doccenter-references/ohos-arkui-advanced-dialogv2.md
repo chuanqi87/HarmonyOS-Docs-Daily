@@ -8,7 +8,7 @@
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制弹出框的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Ql4t4C9TQBmbAlkhUe0DEA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/TKwvThbuQo-5hO66-O-vHQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -483,7 +483,7 @@ PopoverDialogV2({visible: boolean, $visible?: PopoverDialogV2OnVisibleChange, po
      
 继承自[CustomPopupOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-popup#custompopupoptions8类型说明)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/wAoyVXfxQQ2GxkA3JRiJ0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Kc5rrBmMQmybf1QGcTo5ZQ/note_3.0-zh-cn.png)       
        
 radius默认值为32vp。
       
@@ -578,13 +578,15 @@ type AdvancedDialogV2ButtonAction = () => void
                  
         
           | defaultFocus          | boolean          | 否          | 是          |           
-是否为默认焦点。
+是否为默认焦点。按钮的实际获焦效果与弹窗内所有按钮的defaultFocus设置情况相关：
           
-true：按钮是默认焦点。
+- true：该按钮是默认焦点，弹窗弹出后焦点默认落在该按钮上。
           
-false：按钮不是默认焦点。
+- false：该按钮不是默认焦点。若弹窗内所有按钮的defaultFocus均显式设置为false，则所有按钮均不默认获焦，焦点停留在弹窗根容器上。
           
-默认值：false
+- undefined（未设置）：若弹窗内所有按钮均未设置defaultFocus，或仅有部分按钮设置为false且没有任何按钮设置为true，则默认焦点为显示顺序的第一个按钮，此时按钮上显式设置的false不生效。
+          
+缺省时与取值为undefined表现一致。
           
 元服务API： 从API version 18开始，该接口支持在元服务中使用。
           
@@ -617,11 +619,11 @@ false：按钮不可用。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/6A2DdT2cS1Gk9gP6gRi_Wg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/5r9SAitLQYO9dItW3wF_zg/note_3.0-zh-cn.png)       
        
 buttonStyle和role优先级高于fontColor和background。当buttonStyle和role为默认值时，fontColor和background可生效。
        
-若同时给多个按钮设置defaultFocus，默认焦点为这些按钮中显示顺序的第一个。
+若同时给多个按钮设置defaultFocus为true，默认焦点为这些按钮中显示顺序的第一个按钮。
       
      
     
@@ -706,13 +708,15 @@ AdvancedDialogV2Button的构造函数。
                  
         
           | defaultFocus          | boolean          | 否          | 是          |           
-是否为默认焦点。
+是否为默认焦点。按钮的实际获焦效果与弹窗内所有按钮的defaultFocus设置情况相关：
           
-true：按钮是默认焦点。
+- true：该按钮是默认焦点，弹窗弹出后焦点默认落在该按钮上。
           
-false：按钮不是默认焦点。
+- false：该按钮不是默认焦点。若弹窗内所有按钮的defaultFocus均显式设置为false，则所有按钮均不默认获焦，焦点停留在弹窗根容器上。
           
-默认值：false
+- undefined（未设置）：若弹窗内所有按钮均未设置defaultFocus，或仅有部分按钮设置为false且没有任何按钮设置为true，则默认焦点为显示顺序的第一个按钮，此时按钮上显式设置的false不生效。
+          
+缺省时与取值为undefined表现一致。
           
 元服务API： 从API version 18开始，该接口支持在元服务中使用。
                  
@@ -811,7 +815,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/sy52fnB8S16WRCdVNJPI4w/zh-cn_image_0000002810526224.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Wvg-kDAOS_KrtQY6qPbClA/zh-cn_image_0000002843860099.png)
     
     
      []()[]()     
@@ -883,7 +887,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/SQRFegV7TQuWZtXMw9UdsA/zh-cn_image_0000002810526178.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8DDr9dQgR9uibcaP9Z_YvA/zh-cn_image_0000002843860053.png)
     
     
      []()[]()     
@@ -953,7 +957,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/15rhTE8yQ4Ke9lUFVWI9wQ/zh-cn_image_0000002838486111.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/eFX96oxkT1exYG83Ao94wQ/zh-cn_image_0000002843780073.png)
     
     
      []()[]()     
@@ -1015,7 +1019,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/bJ-pMvr-T6m3L4fCxtirsA/zh-cn_image_0000002810366184.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/YjkH6ssSQZus5wY2FSO4eQ/zh-cn_image_0000002815740282.png)
     
     
      []()[]()     
@@ -1062,7 +1066,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/AudonGOnRi2PnWkSly9pNg/zh-cn_image_0000002838526083.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/23rBL32NTT-hPU_iKXnRGA/zh-cn_image_0000002815580312.gif)
     
     
      []()[]()     
@@ -1123,7 +1127,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/rv9PUNl1RAiqZtGyn3DNmA/zh-cn_image_0000002838486157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/YUDvh_wyTviMhoeUEVjAVw/zh-cn_image_0000002843780119.png)
     
     
      []()[]()     
@@ -1186,7 +1190,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/JjDlFkK_SzG2zP-QOnChAA/zh-cn_image_0000002810366230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WcFvS6mYRbGus181ezeBmg/zh-cn_image_0000002815740330.png)
     
     
      []()[]()     
@@ -1246,4 +1250,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/0bEFkOMrS1ia57UHg8qrnQ/zh-cn_image_0000002838526129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Q6NaeaZaQxKFa73LzS9yPw/zh-cn_image_0000002815580358.png)

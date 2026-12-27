@@ -10,7 +10,7 @@
     
 应用事件来源于应用，是应用开发者自己定义的事件，这类事件信息支持自定义后通过[Write](#hiappeventwrite-1)打点接口进行配置设定，具体字段含义可结合开发者需求展开。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/YVRvZ_AySrGQuYaXIPxZCg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/gtelwbgRRKGTYGz-hfetDg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -77,7 +77,7 @@ addWatcher(watcher: Watcher): AppEventPackageHolder
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/REwhhGLqS_qxxqAyIGiJhQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/50SGn0XeQMm3F3KVjDPE6w/caution_3.0-zh-cn.png)       
        
 addWatcher接口涉及I/O操作。在对性能敏感的业务场景中，开发者应根据实际需要确定该接口是在主线程还是在子线程中调用。
        
@@ -359,7 +359,7 @@ setEventConfig(name: string, config: Record<string, ParamType>): Promise<void>
 - RESOURCE_OVERLIMIT（参数配置详见[资源泄漏事件检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events#自定义规格设置)）
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/2PiHFCM7Rm6fGQl7ODsowA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/84EX7Ej9QbGBIJ3NSi7scQ/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，configEventPolicy已支持本接口所有设置，推荐使用[configEventPolicy](#hiappeventconfigeventpolicy22)。
       
@@ -538,7 +538,7 @@ appEventGroups：回调事件集合。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/_3Wzeb_oQwuccKMnP0BHwg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/OyIR_l5TQrS31Uxlaf6OPw/note_3.0-zh-cn.png)       
        
 不建议在回调函数中执行[removeWatcher](#hiappeventremovewatcher)的操作，watcher一旦被移除，则其原有的订阅回调功能也会随之失效，可能会造成某些事件发生后无订阅回调情况。
       
@@ -588,7 +588,7 @@ appEventGroups：回调事件集合。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/L--YZSrDSDeKo5jLn6s2YA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SpUu3OWxS_eqVdxalx8fpA/note_3.0-zh-cn.png)       
        
 不同类型应用上，系统事件的订阅规格不同，具体规格可参见[HiAppEvent约束与限制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-intro#约束与限制)。
       
@@ -910,7 +910,7 @@ write(info: AppEventInfo, callback: AsyncCallback<void>): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/mny6z6K5RdK98TCxlDBVVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/cwzINzLYST28OvJBY2okOA/note_3.0-zh-cn.png)       
        
 write接口涉及I/O操作，执行时间通常在毫秒级别。因此，开发者应根据实际业务需求，确定该接口是在主线程还是在子线程中调用。
        
@@ -1002,7 +1002,7 @@ write(info: AppEventInfo): Promise<void>
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ylS1hu4iT_6TCXWb_m0oOw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/89z8JR4zRMeK_B28MjjURA/note_3.0-zh-cn.png)       
        
 write接口涉及I/O操作，执行时间通常在毫秒级别。因此，开发者应根据实际业务需求，确定该接口是在主线程还是在子线程中调用。
        
@@ -1652,7 +1652,7 @@ false：达到设置的采样次数时停止采样。
      
 提供CPU高负载事件配置策略的定义。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/WdOjDo88St-gh8OfjUTSag/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1x8XDYLVTVOR26dB-7WauQ/caution_3.0-zh-cn.png)       
        
 该接口被调用后，会将设置值持久化。后续重复调用该接口时，若不设置对应参数，则取上一次系统取用的值。
       
@@ -2931,7 +2931,7 @@ try {
   hiAppEvent.registerExternalLogManager(myLogManager);
   hilog.info(0x0000, 'hiAppEvent', '[App] ExternalLogManager 注册成功');
 } catch (e) {
-  hilog.info(0x0000, 'hiAppEvent', `[App] 注册失败: ${e.code}, ${e.message}`);
+  hilog.error(0x0000, 'hiAppEvent', `[App] 注册失败: ${e.code}, ${e.message}`);
 }
 ```
     

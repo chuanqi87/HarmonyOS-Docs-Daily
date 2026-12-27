@@ -49,7 +49,7 @@
  
 图 1 用户B点击链接跳转到详情页的效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/flZxi5xgS56VcOwW-6sgmA/zh-cn_image_0000002810362982.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/G87oxKasQre7sfkIr7PvhQ/zh-cn_image_0000002815737084.png)
  
 通过系统分享面板，将包含App Linking的链接分享给好友，实现一键直达原内容。详细请参见[社交分享跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/social-sharing-redirection)。
  
@@ -67,7 +67,7 @@
  
 图 2 点击视频应用广告跳转汽车商城应用详情
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/BAw_yYEFTVOCNvMNNthWsA/zh-cn_image_0000002838522881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rP-lLb7lQj21aj3pIs0l2w/zh-cn_image_0000002815577114.png)
  
 通过App Linking实现从广告链接到应用特定页面的精准跳转，提高营销转化率。详细请参见[广告跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ad-redirection)。
  
@@ -87,7 +87,7 @@
  
 图 3 点击聊天界面电话号码拉起系统拨号界面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/_heB6ehxR3WJ-vDLCf45cg/zh-cn_image_0000002810522976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/TNO54pRWTCCZXrIbmYzj3w/zh-cn_image_0000002843856857.png)
  
 通过系统的文本识别能力，识别其中的特殊文本，从而实现从文本到功能的直接跳转。详细请参见[特殊文本识别跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/special-text-recognition-redirection)。
  
@@ -121,7 +121,7 @@
 - [延迟链接](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)：支持应用安装后恢复之前的跳转意图。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/FbiDVwm6RQOPtoQdrwK3Lw/zh-cn_image_0000002838482911.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_A5r33xLTPWuFNh0HUVsiw/zh-cn_image_0000002843776875.png)
  
 基于安全性和用户体验的全面考量，建议优先采用App Linking技术。与Deep Linking相比，App Linking提供了更高的安全性，避免了仿冒风险，并提升了用户在应用间跳转时的整体使用体验。
  

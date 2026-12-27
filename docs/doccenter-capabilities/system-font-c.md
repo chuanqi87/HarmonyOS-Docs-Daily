@@ -141,7 +141,7 @@ if (fontConfigInfo != nullptr) {
        
 以下打印的示例为应用设备系统对应的部分系统字体配置信息情况，不同设备系统配置信息可能不同，此处仅示意。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/GlFAjvXERM2meNsp4sryzQ/zh-cn_image_0000002838524525.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/bNoKUQddQvijudC4r3TqeQ/zh-cn_image_0000002843778517.png)
       
       
 -        
@@ -184,7 +184,7 @@ libnative_drawing.so
 -        
 创建字体集对象，建议优先使用OH_Drawing_CreateSharedFontCollection创建可共享的字体集对象。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0ZVw30gUQxqqPtoT1iqY4A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/4onoltIVSzuQvOY3FxEBBw/note_3.0-zh-cn.png)         
          
 使用OH_Drawing_CreateFontCollection和OH_Drawing_CreateSharedFontCollection均可创建字体集OH_Drawing_FontCollection对象，但前者创建的字体集指针对象只能被一个段落生成器OH_Drawing_TypographyCreate对象使用，无法被多个段落生成器OH_Drawing_TypographyCreate对象共享使用。如需在多个段落生成器OH_Drawing_TypographyCreate对象间共享使用，请使用后者创建可共享的字体集对象。
         
@@ -254,7 +254,7 @@ OH_Drawing_TypographyPaint(typography, cCanvas_, 0, height_ / 2.0);
      
 在一些应用场景中，开发者可能希望只使用自定义字体来确保字体一致性或提供更具个性化的用户体验。此时，开发者可以通过禁用系统字体，确保应用只使用注册的自定义字体，而不依赖于系统字体。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/9u3IN_nGTjyByNDrwK1nPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/IQs7xdVOQmuHh7WBplrp9g/note_3.0-zh-cn.png)       
        
 禁用系统字体后，请确保注册使用自定义字体，否则文本将无法正常显示。
       
@@ -303,7 +303,7 @@ OH_Drawing_DisableFontCollectionSystemFont(fontCollection);
 -        
 创建文本样式对象，使用注册成功的自定义字体。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Oyy1-e78SW-8oMTXlv2R_A/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qZoxWx1_QOS5cszFvPDXaw/caution_3.0-zh-cn.png)         
          
 若不设置字体，文本会默认使用系统字体，而系统字体禁用后若不设置使用自定义字体，文本将无法正常显示。
         

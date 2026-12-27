@@ -17,7 +17,7 @@
 []()[]()
 #### 系统架构
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/kTL_lOqJSzSXi099uRIJiA/zh-cn_image_0000002810525218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/E17bkdEcTe6TAGxdvg2A1g/zh-cn_image_0000002843859093.png)
   
 
 
@@ -51,19 +51,19 @@
 []()[]()
 #### [h2]酒店房卡开通
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/P5MOmlWLSf6ezM5L3BRD-g/zh-cn_image_0000002838485151.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/_amhIzjBRLOND8sbKDOILw/zh-cn_image_0000002843779113.png)
  
   
 []()[]()
 #### [h2]酒店房卡展示
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/X2Yd52DSTx2tV89CmEIndw/zh-cn_image_0000002810365224.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/mnYo6yC8TfqdrqNeSvapJg/zh-cn_image_0000002815739322.png)
  
   
 []()[]()
 #### [h2]酒店房卡更新
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/bP4SW5KPQa2vZialABFggA/zh-cn_image_0000002838525123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/OfYIU7VSSRGyaN9fAiKX8w/zh-cn_image_0000002815579352.png)
  
   
 []()[]()

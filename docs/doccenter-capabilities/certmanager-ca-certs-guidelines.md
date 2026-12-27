@@ -10,13 +10,13 @@
  
 您的应用可以参考[Network Kit配置证书校验](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/http-request#配置证书校验)内容，利用Device Certificate Kit的系统CA证书、用户CA证书，对HTTPS证书链进行校验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/hSLFl9_4SUqWVp1dcqyw9A/zh-cn_image_0000002810364224.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/JDqUcP-xTsuB2m3ym9UTdA/zh-cn_image_0000002843858093.png)
  
 场景2：采用底层或自定义的安全协议进行通信。
  
 如果您的应用需要采用底层或自定义的安全协议与应用服务器进行通信，则您的应用可能需要从Device Certificate Kit读取系统CA证书和用户CA证书对服务器的证书链进行校验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/xz0KBr0lRkOGb3EYctDgrA/zh-cn_image_0000002838524121.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/_CT_1SM6RwinDUA862Gfvw/zh-cn_image_0000002843778113.png)
  
 Device Certificate Kit的CA证书管理功能包含如下能力：
  
@@ -58,7 +58,7 @@ Device Certificate Kit的CA证书管理功能包含如下能力：
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/7DOVDgnnTZqiRZK6IpARrQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Kcqz74ZXQEKVxnySNQThLw/note_3.0-zh-cn.png) 
  
 本开发指导需使用API版本18及以上版本SDK。
   
@@ -118,7 +118,7 @@ import { UIContext } from '@kit.ArkUI';
   
 应用调用openInstallCertificateDialog接口可拉起安装用户CA证书的对话框（certType参数设置为CA_CERT），安装页面需要对设备用户的身份进行认证。该接口只支持安装当前用户级的CA证书。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/FAnrcj70SqK_G_dXp2e1Cw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Y7pzpIiuRRC8VL7AlaFPMQ/note_3.0-zh-cn.png) 
   
 安装并信任用户CA证书，拥有CA证书的攻击者可能会获取到设备用户在访问网站或使用应用时传输的敏感信息。
   

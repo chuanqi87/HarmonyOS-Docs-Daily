@@ -8,7 +8,7 @@
  
 运行应用时提示“appid **** is not in white list, to skip”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/LHSTpeSvS4Gffc7ACzKd6A/zh-cn_image_0000002838484783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/pMcZk842TFyOYr-b5IGKeA/zh-cn_image_0000002815578982.png)
  
 解决措施
  

@@ -6,7 +6,7 @@
     
 本模块作为ArkGraphics 3D基础模块，提供SceneResourceParameters、SceneNodeParameters等通用数据类型。同时提供glTF模型加载，场景元素、资源创建等基础方法。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/cVeOSDlgQ1yC21cf45Mb-Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/FY6u-O0cTzqu3CJCKivnjw/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 12开始支持，后续版本的新增接口，采用上角标标记接口的起始版本。
@@ -1400,7 +1400,7 @@ getNodeByPath(path: string, type?: NodeType): Node | null
                       
           | path          | string          | 是          | 场景节点层次中的路径。每层之间使用'/'符号进行分割。        
         
-          | type          | [NodeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-scene-nodes#nodetype)          | 否          | 预期返回的节点类型。当需要确保返回特定类型的节点时传入此参数，不传入时返回路径上找到的第一个节点（不限制类型）。默认值为空。        
+          | type          | [NodeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-scene-nodes#nodetype)          | 否          | 预期返回的节点类型。当需要确保返回特定类型的节点时传入此参数，不传入时返回路径上找到的第一个节点（不限制类型）。默认值为undefined。        
              
      
      
@@ -1410,7 +1410,7 @@ getNodeByPath(path: string, type?: NodeType): Node | null
                
           | 类型          | 说明        
                       
-          | [Node](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-scene-nodes#node) | null          | 返回请求节点的实例，如果没有找到或者找到的节点类型与传入的参数不相符则返回空。        
+          | [Node](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-scene-nodes#node) | null          | 返回请求节点的实例，如果没有找到或者找到的节点类型与传入的参数不相符则返回null。        
              
      
      

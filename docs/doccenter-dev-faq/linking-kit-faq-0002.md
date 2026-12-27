@@ -9,7 +9,7 @@ Q：应用还未上架，无法在应用商店找到，如何测试AppLinking拉
 A：App Linking应用链接按角色分为三种类型：
  
 
-- 云端开发：[开通App Linking服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-enable-applinking)、[建立域名与应用关联关系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#建立域名与应用关联关系)、[在HarmonyOS 开发者中心为应用创建关联的网址域名](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#在agc为应用创建关联的网址域名)。
+- 云端开发：[开通App Linking服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-enable-applinking)、[建立域名与应用关联关系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#建立域名与应用关联关系)、[在HarmonyOS 开发者中心为应用创建关联的网址域名](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#在harmonyos-开发者中心为应用创建关联的网址域名)。
 
 - 客户端开发：[在module.json5中配置关联的网址域名](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#在modulejson5中配置关联的网址域名)、[处理传入的链接](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#处理传入的链接)、[验证应用被拉起效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#验证应用被拉起效果)。
 

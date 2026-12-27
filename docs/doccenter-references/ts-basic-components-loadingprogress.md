@@ -8,7 +8,7 @@ LoadingProgress是用于显示加载进度条的组件，在数据加载过程�
  
 加载进度条的动效在组件不可见时停止，组件的可见状态基于[onVisibleAreaChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-visible-area-change-event#onvisibleareachange)处理，可见阈值ratios大于0即视为可见状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/4b_hCUJjQiibXVfgMidhSg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/_6fCcl2fRI6t1AFl6TRFIA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -47,7 +47,7 @@ LoadingProgress()
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)外，还支持以下属性：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/y0U29ZB-RPiAt9bLC45FBA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/doJSMeFZQBm7GVCPPmbSYg/note_3.0-zh-cn.png) 
  
 组件应设置合理的宽高，当组件宽高设置过大时加载进度条的动效可能不符合预期效果。
   
@@ -221,7 +221,7 @@ struct LoadingProgressExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/YdsLIEhSTxWDwVJuF_I0Wg/zh-cn_image_0000002838525937.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/VUHkRelgQPaBpCaCLySUIA/zh-cn_image_0000002815580166.gif)
  
   
 []()[]()
@@ -370,4 +370,4 @@ struct LoadingProgressDemoExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/OIO2-PCaS1uysv-Q5eYKqw/zh-cn_image_0000002810526034.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/oEWxyWGgT8qtvr4CcKNbbg/zh-cn_image_0000002843859909.gif)

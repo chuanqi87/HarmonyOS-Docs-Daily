@@ -9,7 +9,7 @@
      []()[]()     
 #### 约束与限制
      
-从5.0.0(12)开始，物体摆放能力支持部分Phone、部分Tablet设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-preparations#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE_FEATURE_TYPE_SLAM](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_featuretype)）。
+从API版本5.0.0(12)开始，物体摆放能力支持部分Phone、部分Tablet设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-preparations#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE_FEATURE_TYPE_SLAM](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_featuretype)）。
     
     
      []()[]()     
@@ -301,7 +301,7 @@ CHECK(HMS_AREngine_ARCamera_GetViewMatrix(arSession, arCamera, viewMat->data(), 
 CHECK(HMS_AREngine_ARCamera_GetProjectionMatrix(arSession, arCamera, {0.1f, 100.f}, projectionMat->data(), 16));
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/v0btR7DxSHemymfZCck-4g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/6CPfGNnHQJWJP0gJU8EUGA/note_3.0-zh-cn.png)         
          
 这里直接获取相机的视图矩阵和相机的投影矩阵，是为了便于渲染。获取相机运动中的位姿变化，还可以调用[HMS_AREngine_ARCamera_GetPose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arcamera_getpose)函数配合[HMS_AREngine_ARPose_GetPoseRaw](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arpose_getposeraw)函数进行获取。详细可参考[获取设备当前位姿](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-c-get-pose#获取设备当前位姿)。
         
@@ -374,7 +374,7 @@ for (int32_t i = 0; i < verticesSize; ++i) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/6J9j0L1gR1WNRb7uC9ZUYQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/krdQ-UJwSb-qGeFDuvZSgw/note_3.0-zh-cn.png)         
          
 调用[HMS_AREngine_ARPlane_GetPolygon](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arplane_getpolygon)函数获取平面的二维顶点坐标数组格式为[x1，z1，x2，z2，...]。这些值均在平面局部坐标系的x-z平面中定义，须先调用[HMS_AREngine_ARPlane_GetCenterPose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arplane_getcenterpose)函数获取从平面的局部坐标系到世界坐标系转换的位姿数据，然后调用[HMS_AREngine_ARPose_GetMatrix](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arpose_getmatrix)函数将位姿数据转换成4X4的矩阵，该矩阵与局部坐标系的坐标点做乘法，可以得到局部坐标系到世界坐标系的转换。
         
@@ -451,7 +451,7 @@ CHECK(HMS_AREngine_ARHitResultList_Create(mArSession, &hitResultList));
 CHECK(HMS_AREngine_ARFrame_HitTest(mArSession, mArFrame, pixeLX, pixeLY, hitResultList));
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/kLJ53aw3St62Si9Jc9VJbg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ddMfp3KMQR2eWG76zwDEYA/note_3.0-zh-cn.png)         
          
 碰撞结果按照交点与设备的距离从近到远进行排序，存放在碰撞结果列表中。
         

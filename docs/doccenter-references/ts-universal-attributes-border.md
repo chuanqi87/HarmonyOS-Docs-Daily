@@ -6,7 +6,7 @@
 
 设置组件边框样式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/TzwQoKbXQtGbrnzq7Da6iA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/fUwT5jXZQounuZBVxWeWYg/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -55,7 +55,7 @@ color、radius缺省时，为了保证[borderColor](#bordercolor)、[borderRadiu
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/fe2QYeEcQHO6fJjJ1Mdfzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/LIfzX49_TxaIVTRRXorR1A/note_3.0-zh-cn.png) 
  
  color、radius缺省时，为了保证[borderColor](#bordercolor)、[borderRadius](#borderradius)生效，需要将[borderColor](#bordercolor)、[borderRadius](#borderradius)设置在[border](#border)后。
   
@@ -147,7 +147,7 @@ borderColor(value: ResourceColor | EdgeColors | LocalizedEdgeColors): T
  
 设置边框的颜色。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/JwyJ2zCHSd6IRpRrVekFiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/VMeCrYJ5TRq7UtYo8dSPuw/note_3.0-zh-cn.png) 
  
 当使用border统一设置边框且color参数缺省时，需将borderColor设置在border之后调用才能生效。
   
@@ -195,7 +195,7 @@ borderRadius(value: Length | BorderRadiuses | LocalizedBorderRadiuses): T
  
 设置边框的圆角半径。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/mVV72bDWSkOcFwo5iiKiOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/YqRyWG-3Rd6rNTuNZln-gQ/note_3.0-zh-cn.png) 
  
 当使用border统一设置边框且radius参数缺省时，需将borderRadius设置在border之后调用才能生效。
   
@@ -245,7 +245,7 @@ borderRadius(value: Length | BorderRadiuses | LocalizedBorderRadiuses, type?: Re
  
 设置边框的圆角半径和绘制圆角的模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/sKCiw3VlRau_Vtk_Nv2yUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3mbR3U35S7CVry12tDKZwA/note_3.0-zh-cn.png) 
  
 当使用border统一设置边框且radius参数缺省时，需将borderRadius设置在border之后调用才能生效。
   
@@ -380,7 +380,7 @@ struct BorderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/ljlb3mVOSI-UCnRJqsitsg/zh-cn_image_0000002810525572.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/6TGgXq91Q16rLRFS0QGYiA/zh-cn_image_0000002843859447.gif)
  
   
 []()[]()
@@ -461,11 +461,11 @@ struct BorderExample {
  
 从左至右（LTR）显示语言示例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ijGhQgRlSq2gXbK3qJuJnA/zh-cn_image_0000002838485505.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ESydt_QsQMqMHOhSrMC1Cw/zh-cn_image_0000002843779467.png)
  
 从右至左（RTL）显示语言示例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Sw65iGAUTNObi5Llk6y_dg/zh-cn_image_0000002810365578.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/JYS5J6UcSTWPxpis_49XGw/zh-cn_image_0000002815739676.png)
  
   
 []()[]()
@@ -548,7 +548,7 @@ struct RenderStrategyExample {
  
 快速绘制模式（RenderStrategy.FAST）通过GPU硬件加速进行实时绘制，适用于普通圆角场景；离屏绘制模式（RenderStrategy.OFFSCREEN）将组件先绘制到离屏缓冲区再合成，适用于包含模糊、滚动等复杂内容的圆角场景，可避免圆角裁剪异常。设置在线绘制模式（上方）以及离屏绘制模式（下方）的示例图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Pj-Prp4WRXaJCcIF2JvGIw/zh-cn_image_0000002838525477.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/5hSHtX0EThGFec_LygisIA/zh-cn_image_0000002815579706.jpg)
  
   
 []()[]()
@@ -584,4 +584,4 @@ struct BorderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ixirqjnfR_mFfPmn1SpCLw/zh-cn_image_0000002810525574.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ExvVbI4pRM-SwnDHdMibtw/zh-cn_image_0000002843859449.png)

@@ -9,7 +9,7 @@
      
 基于OpenGL ES图形API平台，系统送显模式的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/oRB53hF7ReeTXtXguB4snw/zh-cn_image_0000002810364676.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/w2hz-cmwQXq7DTfTKPkRvw/zh-cn_image_0000002843858545.png)
      
       
 -        

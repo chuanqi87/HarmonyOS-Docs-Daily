@@ -6,7 +6,7 @@
     
 弧形索引条是一种弧形的、可按字母顺序排序进行快速定位的组件，可以与容器组件联动，按逻辑结构快速定位至容器显示区域。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/tM72lcbWScaVockNwRXh8w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/GsnSvPqBQjaw6offZlQA4g/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 18开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -19,7 +19,7 @@
      []()[]()     
 #### 导入模块
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/MiTT32zdQKGKQELN2-XZPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3blMD_pXRL6ya8v8RNNK3A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -209,7 +209,7 @@ popupBackground(color: Optional<ColorMetrics>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/ExJD-KqgTH2im_JyLnCCBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/ku-xyh-BTdqFr8QYiS87NA/note_3.0-zh-cn.png)       
        
 当通过popupBackground设置弹窗气泡的背景颜色后，不建议再通过[popupBackgroundBlurStyle](#popupbackgroundblurstyle)设置背景模糊效果。
       
@@ -449,7 +449,7 @@ popupBackgroundBlurStyle(style: Optional<BlurStyle>)
      
 设置提示弹窗的背景模糊材质。未通过该接口设置时，默认为关闭模糊，对应取值为BlurStyle中的NONE。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/eII8qMX3QkiT478losqyzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/0g6LxlXCQ0SXRizjeWq3Aw/note_3.0-zh-cn.png)       
        
 当通过popupBackgroundBlurStyle设置弹窗气泡的背景模糊材质时，不建议再通过[popupBackground](#popupbackground)设置背景色。
       
@@ -650,7 +650,7 @@ struct ArcListAndIndexer {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vxfLXgAYQJ25yMzbfXsKiQ/zh-cn_image_0000002838525927.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/xSDkjaMnQhOd2qJ8_im75g/zh-cn_image_0000002815580156.gif)
     
     
      []()[]()     
@@ -750,4 +750,4 @@ struct ArcListAndIndexer {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/BcOqY6u7QqOFZ4zBoNMAzQ/zh-cn_image_0000002810526024.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/CVl0sLmoTXefhF0RDHFStQ/zh-cn_image_0000002843859899.gif)

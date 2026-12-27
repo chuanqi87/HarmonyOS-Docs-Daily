@@ -6,7 +6,7 @@
     
 光标滑动或手写笔在屏幕上悬浮移动扫过组件时触发，用于监听鼠标或手写笔进入、退出组件以及在组件上方悬浮移动等交互状态，适用于根据悬浮状态更新组件样式、展示位置信息等交互反馈场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Rjqdw8R8QxSfoFzEsQ1ktQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/rsN_nH7uTo2B66E4Cskxfg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -235,11 +235,11 @@ struct HoverEventExample {
      
 未悬浮时的文本内容与背景颜色：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/I9au9hJ6TTuj87bA6s46Bg/zh-cn_image_0000002838525441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/brXBnRdMRJKGV_LM3E3Tyg/zh-cn_image_0000002815579670.png)
      
 手写笔悬浮时改变文本内容与背景颜色：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/zhWj1pOjRHCJl2E5sS76jg/zh-cn_image_0000002810525538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/k4qf5EflQeGDh3Cq6RwsUA/zh-cn_image_0000002843859413.png)
     
     
      []()[]()     
@@ -274,4 +274,4 @@ struct OnHoverMoveEventExample {
      
 手写笔悬浮在Button组件上时，UI不断刷新笔尖的位置信息：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/AaUvQeGaQvyNZxMaJc_ngQ/zh-cn_image_0000002838485471.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/r-DNCy4aSGikjfq8hWm-Wg/zh-cn_image_0000002843779433.png)

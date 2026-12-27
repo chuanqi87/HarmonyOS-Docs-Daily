@@ -6,7 +6,7 @@
     
 本模块提供申请后台任务的接口。当应用退至后台时，开发者可以通过本模块接口为应用申请短时、长时任务，避免应用进程被终止或挂起。开发指导请参考[长时任务开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)、[短时任务开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/transient-task)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/X0VxYa0dQ2GVSParvHV8mA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/y2zjqp6jTkamDaTV5gp5zQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -27,7 +27,7 @@ requestSuspendDelay(reason: string, callback: Callback<void>): DelaySuspendInfo
      
 申请短时任务。适用于应用即将退至后台、需要短暂延迟挂起以便完成关键操作（如保存数据、上传进度等）等场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/ilDzt-udRaClR5lkg3E6Gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/unli5UDTR9KdvrmyXHjjxw/note_3.0-zh-cn.png)       
        
 短时任务的申请和使用过程中的约束与限制请参考[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/transient-task#约束与限制)。
       
@@ -53,7 +53,7 @@ requestSuspendDelay(reason: string, callback: Callback<void>): DelaySuspendInfo
                
           | 类型          | 说明        
                       
-          | [DelaySuspendInfo](#delaysuspendinfo)          | 返回短时任务信息。        
+          | [DelaySuspendInfo](#delaysuspendinfo)          | 返回短时任务信息。包含当前短时任务的任务ID和应用实际申请的短时任务时间。        
              
      
      
@@ -3106,7 +3106,7 @@ export default class EntryAbility extends UIAbility {
      
 checkSpecialScenarioAuth(context: Context): Promise<UserAuthResult>
      
-查询用户是否授权能在后台长时间运行。使用Promise异步回调。
+查询用户是否授权能在后台长时间运行。使用Promise异步回调。仅适用于特殊场景类型[MODE_SPECIAL_SCENARIO_PROCESSING](#backgroundtaskmode21)的长时任务。
      
 模型约束： 此接口仅可在Stage模型下使用。
      
@@ -3553,7 +3553,7 @@ SUBMODE_WORK_OUT_NORMAL_NOTIFICATION
                  
         
           | isMute          | boolean          | 否          | 是          |           
-通知进度达到100时是否静音，true表示静音，false表示非静音（响铃+震动），默认为false。
+通知进度达到100时是否静音，true表示静音，false表示非静音（响铃+振动），默认为false。
           
 说明： 该字段仅在progressValue字段值为100时生效。
                  

@@ -15,7 +15,7 @@
      
 华为支付收银台合单支付展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/DJNj8a5WTjWURRJ66nH3HQ/zh-cn_image_0000002810365078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7V4EkEwpSFykbHRbjwlBFA/zh-cn_image_0000002815739176.png)
     
     
      []()[]()     
@@ -23,7 +23,7 @@
      
 开发者通过接入Payment Kit合单支付，可以将多个子订单合并到同一个主订单里完成支付。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/zQD6omMgRuCXBbR1G5CCEQ/zh-cn_image_0000002838524977.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/7a4Vfb4uTtyOV53F7b14HQ/zh-cn_image_0000002815579206.png)
      
       
 -        

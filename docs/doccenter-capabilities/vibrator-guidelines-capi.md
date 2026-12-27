@@ -53,7 +53,7 @@
 -        
 新建一个Native C++工程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/PoWqhh53Qw-eVjO0Uh9nyw/zh-cn_image_0000002810524362.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/UEusH1k9R3-koKJ0wYEeHw/zh-cn_image_0000002815738464.png)
       
       
 -        

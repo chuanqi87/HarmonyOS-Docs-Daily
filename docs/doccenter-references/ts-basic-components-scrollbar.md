@@ -6,7 +6,7 @@
 
 滚动条组件ScrollBar，用于配合可滚动组件使用，如[ArcList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arclist)、[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)，提供可视化的滚动指示和控制能力，支持自定义滚动条样式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/1C6D-edySEWIMADzrMlEGA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/HHH0872nSgmseaBFk535ow/note_3.0-zh-cn.png) 
  
 
 - 该组件从API version 8开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -77,7 +77,7 @@ enableNestedScroll(enabled: Optional<boolean>)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/-BMKpePfQpmUS7UxYJrtew/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dvgAxDVmT5arzYw4OxB9DQ/note_3.0-zh-cn.png) 
  
 滚动条使能嵌套滚动时，滚动条偏移量会先发送给绑定的内层滚动组件，内层滚动组件再根据设置的嵌套滚动优先级依次传递给外层父滚动组件。
   
@@ -121,7 +121,7 @@ scrollBarColor(color: Optional<ColorMetrics>)
 
 滚动条组件参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Fr6K1JfATgyEIfgQL_GMPA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/-s-WzLGJRMKwvhk8-1XJoQ/note_3.0-zh-cn.png) 
  
 
 - ScrollBar组件用于显示并控制所绑定可滚动组件的滚动位置。设置子组件时，该子组件作为自定义滚动条滑块，并随可滚动组件的滚动位置移动。
@@ -229,7 +229,7 @@ struct ScrollBarExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/INhBPr9cT1uot8HQO95X3Q/zh-cn_image_0000002838525647.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/c2lojlzyRHKJGNxst6f-dA/zh-cn_image_0000002815579876.gif)
  
   
 []()[]()
@@ -278,7 +278,7 @@ struct ScrollBarExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/epu-qvr8RsWeROj8TA3DcA/zh-cn_image_0000002810525744.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/FXlE2AhOTrm-H2zPImwr6g/zh-cn_image_0000002843859619.gif)
  
   
 []()[]()
@@ -352,4 +352,4 @@ struct StickyNestedScroll {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/NPD3HB0nQ4WGQfey6kPlZQ/zh-cn_image_0000002838485677.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/GjQ1VupkTa6uMUgIbCs5wg/zh-cn_image_0000002843779639.gif)

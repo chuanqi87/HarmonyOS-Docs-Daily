@@ -1185,7 +1185,7 @@ class NumberUtils {
  
 错误码：10605152
  
-ArkTS不允许使用标准库函数Function.apply和Function.call，因为这些函数用于显式设置被调用函数的this参数。在ArkTS中，this的语义仅限于传统的OOP风格，函数体中禁止使用this。
+ArkTS不允许使用标准库函数Function.apply()和Function.call()，因为这些函数用于显式设置被调用函数的this参数。在ArkTS中，this的语义仅限于传统的OOP风格，函数体中禁止使用this。
  
 TypeScript
  
@@ -1219,7 +1219,7 @@ let result: number = sumValues(args[0], args[1]);
  
 错误码：10605140
  
-ArkTS禁用标准库函数Function.bind。标准库使用这些函数显式设置被调用函数的this参数。在ArkTS中，this仅限于传统OOP风格，函数体中禁用使用this。
+ArkTS禁用标准库函数Function.bind()。标准库使用该函数显式设置被调用函数的this参数。在ArkTS中，this仅限于传统OOP风格，函数体中禁止使用this。
  
 TypeScript
  
@@ -2558,7 +2558,7 @@ throw new Error();
  
 在ArkTS中，逗号运算符仅适用于for循环语句，用于明确执行顺序。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/oYYIWKWZT3K7p7Hd3Lh5aA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/vDvnV4fkS8iJWv0jofMDbg/caution_3.0-zh-cn.png) 
  
 
 - 这与声明变量和函数参数传递时使用的逗号分隔符不同。
@@ -3634,31 +3634,31 @@ new Logger();
  
 ArkTS不允许使用TypeScript或JavaScript标准库中的某些接口。大部分接口与动态特性有关。ArkTS中禁止使用以下接口：
  
-全局对象的属性和方法：eval
+全局对象的属性和方法：eval()
  
-Object：__proto__、__defineGetter__、__defineSetter__、
+Object：__proto__、__defineGetter__()、__defineSetter__()、
  
-__lookupGetter__、__lookupSetter__、assign、create、
+__lookupGetter__()、__lookupSetter__()、assign()、create()、
  
-defineProperties、defineProperty、freeze、
+defineProperties()、defineProperty()、freeze()、
  
-fromEntries、getOwnPropertyDescriptor、getOwnPropertyDescriptors、
+fromEntries()、getOwnPropertyDescriptor()、getOwnPropertyDescriptors()、
  
-getOwnPropertySymbols、getPrototypeOf、
+getOwnPropertySymbols()、getPrototypeOf()、
  
-hasOwnProperty、is、isExtensible、isFrozen、
+hasOwnProperty()、is()、isExtensible()、isFrozen()、
  
-isPrototypeOf、isSealed、preventExtensions、
+isPrototypeOf()、isSealed()、preventExtensions()、
  
-propertyIsEnumerable、seal、setPrototypeOf
+propertyIsEnumerable()、seal()、setPrototypeOf()
  
-Reflect：apply、construct、defineProperty、deleteProperty、
+Reflect：apply()、construct()、defineProperty()、deleteProperty()、
  
-getOwnPropertyDescriptor、getPrototypeOf、
+getOwnPropertyDescriptor()、getPrototypeOf()、
  
-isExtensible、preventExtensions、
+isExtensible()、preventExtensions()、
  
-setPrototypeOf
+setPrototypeOf()
  
 Proxy：handler.apply()、handler.construct()、
  

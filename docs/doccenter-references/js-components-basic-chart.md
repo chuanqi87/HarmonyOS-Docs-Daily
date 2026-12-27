@@ -4,7 +4,7 @@
 # chart
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/8Pv7WyvGQMSogc9z1dpaSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/RrMSGcW2SOWofW8-dwNxgA/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -470,7 +470,7 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/eyrk6Z7pTWK1kfuAqLMRWA/zh-cn_image_0000002838526229.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/FNkv4D02StmgQSVTdsYYqQ/zh-cn_image_0000002815580460.png)
   
 
 - 
@@ -541,7 +541,7 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_KB3aFEAT9O5FhzRP0EYvg/zh-cn_image_0000002810526326.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/N5_OCGwTSpSiyWJmTsEc0Q/zh-cn_image_0000002843860201.png)
   
 
 - 
@@ -573,7 +573,7 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/6RaQ9WP_QQybILfJHbS-Bw/zh-cn_image_0000002838486259.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Ou_KHnuoTlynSuVUNh3Vrg/zh-cn_image_0000002843780221.png)
   
 
 - 
@@ -652,4 +652,4 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/E8Dj-WEiRh2FEUnePQPMyQ/zh-cn_image_0000002810366332.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/398LX7UVS1yywDuoKhFnVA/zh-cn_image_0000002815740432.gif)

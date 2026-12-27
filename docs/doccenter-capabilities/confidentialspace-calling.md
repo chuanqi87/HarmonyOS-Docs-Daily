@@ -51,7 +51,7 @@
      
 应用在机密空间中运行数据应用（以下简称DA）的业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/_pygz5w-QFKrvL29WmXtKA/zh-cn_image_0000002810524212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/_OTU47k5RC-hMxT7XR_XiA/zh-cn_image_0000002815738314.png)
      
       
 -        
@@ -135,13 +135,13 @@
 -        
 找到机密空间服务，点击右侧“申请”链接。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/IAxopdLfQVCaJ1yLrAMw0g/zh-cn_image_0000002838484145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/uiLPjGbIQb6g1Ea_UgaMgw/zh-cn_image_0000002815578344.png)
       
       
 -        
 参照申请页面中的说明，检测应用是否满足申请条件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/9f1G8YBrRkWmVozCa5dIqQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ucF8BfvSTra6o8hyERBO2Q/note_3.0-zh-cn.png)         
          
           
 - 申请主体仅限完成实名认证的企业开发者账号，请完成[企业开发者实名认证](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-edrna-0000002752527889)。
@@ -153,25 +153,25 @@
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/uRF7RCtISVGZf9BWzjE9Ag/zh-cn_image_0000002810364218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/jE5pXd56SIeiaXCR6A4a2A/zh-cn_image_0000002843858087.png)
       
       
 -        
 选择机密空间的使用场景，参考模板填写“申请原因”，在“举证材料”附件中提交安全报告说明和场景流程说明。填写完成后，点击“提交”按钮。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/1oPIjQoCTXCCW2CubYc4zw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/TuG3y5AQTiGMvz6dv1JBew/note_3.0-zh-cn.png)         
          
 提交申请后，HarmonyOS开发者中心运营将审核相关材料，审核周期为1-3个工作日，请耐心等待。
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/85XDsHvqRqaxpvJ5wmEHig/zh-cn_image_0000002838524115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/osbSizV2S8WndXg_DfLvXg/zh-cn_image_0000002843778107.png)
       
       
 -        
 审核通过后，在“开放能力管理”标签页中勾选机密空间服务并点击“保存”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/t0yoCQDqSBWGLvfRtOykQA/zh-cn_image_0000002810524214.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/06vorvO-TVCfzRzP3LCMkA/zh-cn_image_0000002815738316.png)
       
      
     

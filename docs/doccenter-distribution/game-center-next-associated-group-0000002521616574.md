@@ -29,7 +29,7 @@
 - 创建账号组。
 具体操作请参见[创建账号组](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-account-group-guide-0000002723019802)。其中：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hJntBfWORq6TKNCuamOCWw/zh-cn_image_0000002793360453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/iqLpwooWQFqWM2s9pqjRuw/zh-cn_image_0000002793360453.png)
   
 
 
@@ -115,7 +115,7 @@
 - 创建账号组。
 具体操作请参见[创建账号组](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-account-group-guide-0000002723019802)。其中：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/MijdNHKRQgmIxWyXw0-Iqg/zh-cn_image_0000002764121842.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/6sHCZZyuRRqOsyMTBAbduA/zh-cn_image_0000002764121842.png)
   
 
 
@@ -225,15 +225,15 @@
  
 
 - 使用管理员账号登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“开发者管理”，在左侧导航栏选择“用户与访问 > 关联主体”。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/tj2cj7suRqOv7UXq5MGyIg/zh-cn_image_0000002794525717.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/64QyaZL8RoGlQcyMRikL9g/zh-cn_image_0000002794525717.png)
  
 
 - 在“关联主体”页面选择“游戏激励”页签，查看账号组信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/EUZ5P8ZYT1-siyKY-7BoNA/zh-cn_image_0000002765019020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/xyinsrhfRjW4IT1q7uUR0A/zh-cn_image_0000002765019020.png)
  
 
 - 在“关联主体账号组成员信息”列表中，找到“草稿”状态的开发者账号，点击“编辑”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/jQnaTglnQXiaJD3-PxQBKg/zh-cn_image_0000002794537643.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/PcpDtWbmRCSpC8SegURG7w/zh-cn_image_0000002794537643.png)
  
 不同状态的开发者账号说明如下：
   
@@ -292,10 +292,10 @@
  
  
 
-- 在账号详情页继续编辑账号信息，其中“关联邀请函”请下载[模板.docx](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261105204210.48615812236107848369305746023477:50001231000000:2800:24AF36D63D3234AC860F8B4153B472E4A9BF4422DF39FD676AC27F40AE510BE2.docx?needInitFileName=true)。
+- 在账号详情页继续编辑账号信息，其中“关联邀请函”请下载[模板.docx](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261223102609.62239861171612038012341993683327:50001231000000:2800:00B94B1790CFBCA16052EE4B2FAF7E357D47704815D6BBA480318376941821B0.docx?needInitFileName=true)。
 完成后，点击“提交”，提交账号审核。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/xHbkIgD5THWzQhMNq4BhGA/zh-cn_image_0000002763961926.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/2yp_fDwbSFe-lOWzPMlZPA/zh-cn_image_0000002763961926.png)
  
 开发者联盟的审核周期预计为1-3个工作日，请耐心等待。
  
@@ -318,11 +318,11 @@
 - 使用开发者账号登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，仔细阅读弹窗中的邀请信息。
 若同意加入账号组，点击“加入”，即可成为账号组的成员账号。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/n4HkbG8TSHWkfibOxV6Q9w/zh-cn_image_0000002793440677.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/-XZbNMaET-G3ihQiQijq7A/zh-cn_image_0000002793440677.png)
  
 账号状态变更为“已加入”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ilkcgDEzTQe46GJFPIL1_Q/zh-cn_image_0000002765019232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/pZKgudVmTridaOCzHgmJNg/zh-cn_image_0000002765019232.png)
  
 
  

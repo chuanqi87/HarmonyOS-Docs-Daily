@@ -6,7 +6,7 @@
     
 轴事件是指当鼠标或触控板等带指针输入设备的指针位于组件区域内时，因操作滚轮、触控板双指沿特定方向（轴）滑动或触控板双指捏合时触发的事件。“轴”指二维坐标系中的方向，分为水平（X轴）和垂直（Y轴）。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/IAJ-zTYFTr6qUN1hZ60j0g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/r9t2Li78Qu28RfK10NqJyA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -361,7 +361,7 @@ struct AxisEventExample {
      
 鼠标滚轮滚动时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/M8JlJMFAQuu3btsc9R_jJA/zh-cn_image_0000002838485463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/QiS1Kyt-TEiQKSc3ZZ3MDw/zh-cn_image_0000002843779425.png)
     
     
      []()[]()     
@@ -399,4 +399,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/abljkfHbQV-MQGZb-PYEkw/zh-cn_image_0000002810525530.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/6N3KXZfqSSmvYLbAkpovXA/zh-cn_image_0000002843859405.gif)

@@ -19,7 +19,7 @@
      
 图1 用户首选项运作机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1AGFQshjRFyZ6LqV5CIxJg/zh-cn_image_0000002810363004.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/NIFls48DRL-sD0wytT4EAQ/zh-cn_image_0000002815737106.jpg)
     
     
      []()[]()     
@@ -188,7 +188,7 @@ dataPreferences = preferences.getPreferencesSync(context, options);
        
 针对GSKV存储模式，在写入数据后，数据会实时持久化到文件中。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/aKlCQf9LQuGjosqZ47JbNg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ltVnuBnASRu5BHxnVwfARw/note_3.0-zh-cn.png)         
          
 当对应的键已经存在时，putSync()方法会覆盖其值。可以使用hasSync()方法检查是否存在对应键值对。
         
@@ -312,7 +312,7 @@ dataPreferences.put('startup', 'manual', (err: BusinessError) => {
        
 使用deletePreferences()方法从内存中移除指定文件对应的Preferences实例及其数据。若该Preferences存在对应的持久化文件，则一并删除，包括指定文件及其备份文件、损坏文件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/JPfwf5ONQheyOmgr5S1E_g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/peBQRtuVQ6u5WZbO14kgPA/note_3.0-zh-cn.png)         
          
           
 -            

@@ -21,7 +21,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/RXVYURGIQZGt8yU1dNL1uA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/HUw9i3U6SpCW7kBmkjFbFw/note_3.0-zh-cn.png)       
        
 地址越界事件支持在[应用分身](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)场景下使用 HiAppEvent 进行订阅，从 API version 22 开始支持在[输入法应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/inputmethod-application-guide)场景下使用 HiAppEvent 进行订阅。不支持在元服务场景下使用 HiAppEvent 进行订阅。
       
@@ -143,7 +143,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
         
           | FDSAN          | 从API version 20开始，可以支持订阅由[fdsan](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fdsan)触发的错误类型。        
         
-          | ARKTS_ENVSAN          | 从API版本26.0.0开始，支持订阅[方舟多线程检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ark-runtime-detection#section75786272088)。        
+          | ARKTS_ENVSAN          | 从API版本26.0.0开始，支持订阅[方舟多线程检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ark-runtime-detection)。        
         
           | stack tag-mismatch          | [HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-hwasan-detection)检测堆栈标记不匹配，可能是因为堆栈返回后使用、堆栈范围外使用或出界。        
         

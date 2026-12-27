@@ -6,7 +6,7 @@
 
 AtomicServiceTabs高级组件，对Tabs组件中不需要暴露给用户进行自定义的属性进行简化，限制最多显示5个页签，固定页签的样式、位置和大小。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/TbYpjJO9TJ-7_Lh3uOaIWg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/D7QHHrqWSoqaZXOd__vfOA/note_3.0-zh-cn.png) 
  
 该组件从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -277,7 +277,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/17jc7T_FRQKtuHaQB4rjdg/zh-cn_image_0000002810526196.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/7NfAl6rsSHCd4WSQvdZN5A/zh-cn_image_0000002843860071.png)
  
   
 []()[]()
@@ -351,7 +351,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/8jBAoWOkTGSD4C_l37KpLg/zh-cn_image_0000002838486129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/8Ars-rAmS6i4n0yjtf4hyw/zh-cn_image_0000002843780091.png)
  
   
 []()[]()
@@ -445,4 +445,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/0i5k8YWdSVSMmoNZqOJCrg/zh-cn_image_0000002810366202.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/NAdfHeFMTcmiGGr5tHndPw/zh-cn_image_0000002815740300.gif)

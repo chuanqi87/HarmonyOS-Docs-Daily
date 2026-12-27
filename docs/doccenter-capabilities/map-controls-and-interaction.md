@@ -11,9 +11,9 @@
      
 本章节将向您介绍如何使用地图的控件。
      
-控件是指浮在地图组件上的一系列用于操作地图的组件，例如缩放按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/14AtGi3OQkamOhUP8yMLUw/zh-cn_image_0000002810365002.png)、定位按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MC-Pq9U1R4S0HuRw2fSrpg/zh-cn_image_0000002838524901.png)、比例尺![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/upXSy9RnRP2D8EX0DkAKWg/zh-cn_image_0000002810524998.png)等。
+控件是指浮在地图组件上的一系列用于操作地图的组件，例如缩放按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/BZS4R38rSnudr8KSIeaQJw/zh-cn_image_0000002815739100.png)、定位按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/D-8f9uqLQvOyu70N4mfLRA/zh-cn_image_0000002815579130.png)、比例尺![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/9gG7Vjg0RgW-ODrVoAKGUg/zh-cn_image_0000002843858873.png)等。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/uzSsLHXzSG-t0vpT9LM-1g/zh-cn_image_0000002838484931.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/nfN0znegQO2RPrkNCpt4LA/zh-cn_image_0000002843778893.jpg)
     
     
      []()[]()     
@@ -72,7 +72,7 @@ Map Kit提供了内置的缩放控件，默认情况下是开启的。
 this.mapController.setZoomControlsEnabled(true);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/a5K-BT3wQ1ipRiKKjknkvw/zh-cn_image_0000002810365004.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/2QEw0c6HRXaJSz7McLJLWA/zh-cn_image_0000002815739102.jpg)
     
     
      []()[]()     
@@ -85,7 +85,7 @@ Map Kit提供了内置的比例尺控件，默认情况下是关闭的。
 this.mapController.setScaleControlsEnabled(true);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/BBeLH9m9R9C8yMu80-gTyQ/zh-cn_image_0000002838524903.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Ye1LDc6LQWWXGNJh_wJ4VA/zh-cn_image_0000002815579132.jpg)
      
 调整比例尺位置：
      
@@ -101,7 +101,7 @@ let point: mapCommon.MapPoint = {
 this.mapController.setScalePosition(point);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ZYoeZuLURMifAMs4s1DRJA/zh-cn_image_0000002810525000.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/QgEtJ1vbT-KIHRMJSnEDdg/zh-cn_image_0000002843858875.jpg)
      
 获取当前层级的比例尺大小：
      
@@ -144,7 +144,7 @@ Map Kit提供了内置的指南针控件，默认情况下是开启的，控件�
 this.mapController.setCompassControlsEnabled(true);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/NsNGj6IDSA2ldfvTwfbgYA/zh-cn_image_0000002838484933.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/5SiS0IyVTvePINugmSRbRw/zh-cn_image_0000002843778895.jpg)
      
 调整指南针位置：
      
@@ -160,7 +160,7 @@ let point: mapCommon.MapPoint = {
 this.mapController.setCompassPosition(point);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/RsvhDUElTXaGYGtenDvrxA/zh-cn_image_0000002810365006.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/d1lZ0GMcSBqdX9E_x188Vw/zh-cn_image_0000002815739104.jpg)
     
     
      []()[]()     
@@ -179,7 +179,7 @@ let padding: mapCommon.Padding = {
 this.mapController.setLogoPadding(padding);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/xXsuNY1WRIqmQ3NZIiBECw/zh-cn_image_0000002838524905.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/FHB-zXydSv-6N70BTrojdQ/zh-cn_image_0000002815579134.jpg)
     
     
      []()[]()     
@@ -194,4 +194,4 @@ Map Kit通过方法[setApproveNumberEnabled](https://developer.huawei.com/consum
 this.mapController.setApproveNumberEnabled(true);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/_cVrrgDPT4GRPtGYF8rbPg/zh-cn_image_0000002810525002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/b71IrjGDTPO403p70a5WrQ/zh-cn_image_0000002843858877.png)

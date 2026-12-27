@@ -56,4 +56,4 @@ struct UVFlowLight {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/gHB1zJsAQdWAMlhHvEXN3Q/zh-cn_image_0000002810524188.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/t4kuDmCJSpm9DCbrbGYOPA/zh-cn_image_0000002815738290.jpg)

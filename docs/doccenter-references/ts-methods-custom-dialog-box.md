@@ -6,7 +6,7 @@
     
 通过CustomDialogController类显示自定义弹窗。使用弹窗组件时，优先考虑自定义弹窗，便于弹窗样式与内容的自定义。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/hQt6fr0kTkODi3J77dePrA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/FaouoJJXS5Oe6xLs4igI4Q/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -29,7 +29,7 @@
 dialogController : CustomDialogController | null = new CustomDialogController(CustomDialogControllerOptions)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/jdRbSjqdSqipxIpeV3ptAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/RqLtdUQHTb2yNNQFLxrD3Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -51,7 +51,7 @@ constructor(value: CustomDialogControllerOptions)
      
 自定义弹窗的构造器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/E4_v967hSbS48xdgYR5gDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/TaqOiFbPQ52_w2Ul3G44lA/note_3.0-zh-cn.png)       
        
 自定义弹窗的所有参数，不支持动态刷新，但可以通过设置customStyle为true，并在自定义组件上设置背景色[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)、背景模糊[backgroundBlurStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundblurstyle9)、[尺寸设置](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size)等属性，通过属性绑定的状态变量来实现动态刷新的效果。
        
@@ -83,7 +83,7 @@ open()
      
 显示自定义弹窗内容，允许多次使用，但如果弹窗为SubWindow模式（showInSubWindow为true），则该弹窗不允许再弹出SubWindow模式的弹窗。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/LFqLweqjTZKa4nYD1vtnRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/oXDaL6V9Q2ytkN9cCb4IuQ/note_3.0-zh-cn.png)       
        
 不支持在输入法类型窗口中使用子窗口（showInSubWindow为true）的CustomDialog，详情见输入法框架的约束与限制说明[createPanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodengine#createpanel10-1)。
       
@@ -681,7 +681,7 @@ PC/2in1设备弹窗默认显示在上半屏，在enableHoverMode设置为true时
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/9S5oy7BgSMuSxhxiAxwpGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/8iaNxLQ8TEqZDQRXKjR7Tg/note_3.0-zh-cn.png)       
        
         
 - 按下返回键和ESC键时会让弹窗退出。
@@ -884,7 +884,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/OloQ_niUSp6a_LQhKHPY2Q/zh-cn_image_0000002838486081.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/yF5hALcwQf2WPNB_70i9aA/zh-cn_image_0000002843780043.gif)
     
     
      []()[]()     
@@ -979,7 +979,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/rP5oNCh2R9eSV6AY2oQlnQ/zh-cn_image_0000002810366154.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Cjs3pwMmR-GIzsvItijtRg/zh-cn_image_0000002815740252.jpg)
     
     
      []()[]()     
@@ -1073,7 +1073,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/xDMHibxKTB61XE9ym7vSGQ/zh-cn_image_0000002838526053.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/jJWi0shXT-OMiZFRMe3upA/zh-cn_image_0000002815580282.gif)
     
     
      []()[]()     
@@ -1169,7 +1169,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/dJsi8exhSfe0tiC9m_VsSg/zh-cn_image_0000002810526150.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/wFHWQE6MRy-aF1BJINHORg/zh-cn_image_0000002843860025.gif)
     
     
      []()[]()     
@@ -1338,7 +1338,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/hFNTaM5aRCeEcgt2u86QoA/zh-cn_image_0000002838486083.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/zA2pZPz4T-aYLYEEOb-jgw/zh-cn_image_0000002843780045.gif)
     
     
      []()[]()     
@@ -1445,7 +1445,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/R6vX3y9GS0icqla8z6_ukA/zh-cn_image_0000002810366156.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/-XBJABxsRTO-yXsKoCYEHA/zh-cn_image_0000002815740254.gif)
     
     
      []()[]()     
@@ -1588,7 +1588,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/gfEHEZbVTuCxVV42rSHExg/zh-cn_image_0000002838526055.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/rmMTGcgyQTS2YiG3o-l2Qg/zh-cn_image_0000002815580284.gif)
     
     
      []()[]()     
@@ -1687,7 +1687,7 @@ struct Example3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/IcHuI8b2Sf-88xE8MQuxdg/zh-cn_image_0000002810526152.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ZrzoEG4cR_KWUWT5gA_0eQ/zh-cn_image_0000002843860027.gif)
     
     
      []()[]()     
@@ -1775,7 +1775,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/XI9Nf6E5S-SAIJxhU2Ssqw/zh-cn_image_0000002838486085.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/3wdy_XczReSBrq758hGRpA/zh-cn_image_0000002843780047.gif)
     
     
      []()[]()     
@@ -1839,7 +1839,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/bZIySOhfS6aIArqg54Wn8w/zh-cn_image_0000002810366158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zULEjRN-TFKNQZ2nryrV9w/zh-cn_image_0000002815740256.png)
     
     
      []()[]()     
@@ -1904,7 +1904,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/bsjmVpN9T8CfmU8MiLa12Q/zh-cn_image_0000002838526057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Rpti-ZheSNi84_0-SZy-9g/zh-cn_image_0000002815580286.png)
     
     
      []()[]()     
@@ -1973,7 +1973,7 @@ struct CustomDialogUser {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8Yz-VMNMRFGUgRSgs_5lHQ/zh-cn_image_0000002810526154.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/9leIJg0LRNOEtUaprbXkEQ/zh-cn_image_0000002843860029.gif)
     
     
      []()[]()     
@@ -2039,8 +2039,8 @@ struct CustomDialogUser {
      
 未设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/A6lub5CBTXyDq-gBNAi7RQ/zh-cn_image_0000002838486087.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/gkwRgLQxTp6R6BMlyptjhA/zh-cn_image_0000002843780049.gif)
      
 设置系统材质后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DhndGSkJTbiEJV9kVmm0Fg/zh-cn_image_0000002810366160.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ktjEAA5dTJiJ0p_GKGQDQg/zh-cn_image_0000002815740258.gif)

@@ -142,7 +142,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/XEmrH5L6QaymtNB_XPdNJw/zh-cn_image_0000002810366662.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/M5o2Y8kNRFaQAr_WKV894w/zh-cn_image_0000002815740762.jpg)
  
   
 []()[]()
@@ -227,7 +227,7 @@ struct PressShadowExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/wWq-n-FQS7akh-3c2_IeIg/zh-cn_image_0000002838526561.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/o0F6s_wbT-ijJ8fC5kLUPA/zh-cn_image_0000002815580792.gif)
  
   
 []()[]()
@@ -339,7 +339,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/wEOtRnLuS2KO6tTsCPw3_A/zh-cn_image_0000002810526658.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/DCvECFy8TUG8b1qLQv04_w/zh-cn_image_0000002843860533.gif)
  
   
 []()[]()
@@ -791,7 +791,7 @@ setEffectParams(params: EffectParams): void
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/vqVrTxq3QtKwJmZLu1CH1Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/fRPFmtT_R7O7wuEv-kLrxw/note_3.0-zh-cn.png) 
  
 sourceType的优先级高于options。当同时设置sourceType和options时，options自定义发光参数不会生效。
   

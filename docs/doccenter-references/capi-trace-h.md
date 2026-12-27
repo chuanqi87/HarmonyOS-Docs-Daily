@@ -9,7 +9,7 @@
      
 HiTraceMeter和HiTraceChain模块接口定义，通过这些接口实现性能打点和分布式跟踪功能。支持应用性能分析、跨服务调用链追踪、性能瓶颈定位等场景，能够解决分布式系统中调用链路难以追踪、性能问题难以定位的问题，提升系统可观测性和问题排查效率。性能打点通过在代码关键位置插入标记，记录函数执行时间；分布式跟踪通过HiTraceId实现跨线程、跨进程、跨设备的调用链追踪。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/1QZDExj_S2yUWCfTNTjtEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/CIQMW-FNQDyGPbpUZZbRTA/note_3.0-zh-cn.png)       
        
 调用HiTraceMeter打点接口时，模块将依据[用户态trace格式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hitracemeter-view#用户态trace格式说明)对传入参数格式化、封装，生成单条Trace日志并写入内核。
        
@@ -154,19 +154,19 @@ type为客户端发送[HITRACE_TP_CS](https://developer.huawei.com/consumer/cn/d
           | [void OH_HiTrace_StartTrace(const char *name)](#oh_hitrace_starttrace)          | -          |           
 标记一个同步跟踪耗时任务的开始。
           
-同步跟踪打点接口[OH_HiTrace_StartTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)和[OH_HiTrace_FinishTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtrace)必须配对使用。
+同步跟踪打点接口[OH_HiTrace_StartTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)和[OH_HiTrace_FinishTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtrace)必须配对使用。
           
-[OH_HiTrace_StartTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)和[OH_HiTrace_FinishTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtrace)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
+[OH_HiTrace_StartTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)和[OH_HiTrace_FinishTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtrace)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
           
-从API version 19开始，建议使用[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)接口，以便分级控制跟踪输出。
                  
         
           | [void OH_HiTrace_FinishTrace(void)](#oh_hitrace_finishtrace)          | -          |           
 标记一个同步跟踪耗时任务的结束。
           
-必须和[OH_HiTrace_StartTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)配对使用。跟踪解析时，和其前执行流程中最近的[OH_HiTrace_StartTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)进行匹配。
+必须和[OH_HiTrace_StartTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)配对使用。跟踪解析时，和其前执行流程中最近的[OH_HiTrace_StartTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)进行匹配。
           
-从API version 19开始，建议使用[OH_HiTrace_FinishTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH_HiTrace_FinishTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)接口，以便分级控制跟踪输出。
                  
         
           | [void OH_HiTrace_StartAsyncTrace(const char *name, int32_t taskId)](#oh_hitrace_startasynctrace)          | -          |           
@@ -174,13 +174,13 @@ type为客户端发送[HITRACE_TP_CS](https://developer.huawei.com/consumer/cn/d
           
 用于在异步操作前调用进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。
           
-必须和[OH_HiTrace_FinishAsyncTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctrace)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
+必须和[OH_HiTrace_FinishAsyncTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctrace)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
           
 如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。
           
 如果具有相同name的任务是串行执行的，则taskId可以相同。
           
-从API version 19开始，建议使用[OH_HiTrace_StartAsyncTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctraceex)接口，以便分级控制跟踪输出与跟踪聚类。
+从API version 19开始，建议使用[OH_HiTrace_StartAsyncTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctraceex)接口，以便分级控制跟踪输出与跟踪聚类。
                  
         
           | [void OH_HiTrace_FinishAsyncTrace(const char *name, int32_t taskId)](#oh_hitrace_finishasynctrace)          | -          |           
@@ -188,9 +188,9 @@ type为客户端发送[HITRACE_TP_CS](https://developer.huawei.com/consumer/cn/d
           
 在异步操作完成后如回调函数中调用，进行结束打点。
           
-和[OH_HiTrace_StartAsyncTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctrace)配对使用，参数name和taskId必须与异步跟踪的开始打点接口的对应参数值保持一致。
+和[OH_HiTrace_StartAsyncTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctrace)配对使用，参数name和taskId必须与异步跟踪的开始打点接口的对应参数值保持一致。
           
-从API version 19开始，建议使用[OH_HiTrace_FinishAsyncTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH_HiTrace_FinishAsyncTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctraceex)接口，以便分级控制跟踪输出。
                  
         
           | [void OH_HiTrace_CountTrace(const char *name, int64_t count)](#oh_hitrace_counttrace)          | -          |           
@@ -198,23 +198,23 @@ type为客户端发送[HITRACE_TP_CS](https://developer.huawei.com/consumer/cn/d
           
 多次执行该接口可以跟踪给定整数变量在不同时刻的数值变化。
           
-从API version 19开始，建议使用[OH_HiTrace_CountTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_counttraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH_HiTrace_CountTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_counttraceex)接口，以便分级控制跟踪输出。
                  
         
           | [void OH_HiTrace_StartTraceEx(HiTrace_Output_Level level, const char *name, const char *customArgs)](#oh_hitrace_starttraceex)          | -          |           
 标记一个同步跟踪耗时任务的开始，分级控制跟踪输出。
           
-同步跟踪打点接口[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)和[OH_HiTrace_FinishTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)必须配对使用。
+同步跟踪打点接口[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)和[OH_HiTrace_FinishTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)必须配对使用。
           
-[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)和[OH_HiTrace_FinishTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
+[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)和[OH_HiTrace_FinishTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
                  
         
           | [void OH_HiTrace_FinishTraceEx(HiTrace_Output_Level level)](#oh_hitrace_finishtraceex)          | -          |           
 标记一个同步跟踪耗时任务的结束，分级控制跟踪输出。
           
-必须和[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)配对使用，参数level必须与同步跟踪的开始打点接口[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)的对应参数值一致。
+必须和[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)配对使用，参数level必须与同步跟踪的开始打点接口[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)的对应参数值一致。
           
-跟踪数据解析时，和其前执行流程中最近的[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)进行匹配。
+跟踪数据解析时，和其前执行流程中最近的[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)进行匹配。
                  
         
           | [void OH_HiTrace_StartAsyncTraceEx(HiTrace_Output_Level level, const char *name, int32_t taskId, const char *customCategory, const char *customArgs)](#oh_hitrace_startasynctraceex)          | -          |           
@@ -222,7 +222,7 @@ type为客户端发送[HITRACE_TP_CS](https://developer.huawei.com/consumer/cn/d
           
 用于在异步操作执行前进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。
           
-和[OH_HiTrace_FinishAsyncTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctraceex)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
+和[OH_HiTrace_FinishAsyncTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctraceex)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
           
 如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。
           
@@ -236,7 +236,7 @@ type为客户端发送[HITRACE_TP_CS](https://developer.huawei.com/consumer/cn/d
           
 用于在异步操作完成后进行结束打点，例如在回调函数中调用。
           
-和[OH_HiTrace_StartAsyncTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctraceex)配对使用，参数level、name和taskId必须与异步跟踪开始打点接口的对应参数值保持一致。
+和[OH_HiTrace_StartAsyncTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctraceex)配对使用，参数level、name和taskId必须与异步跟踪开始打点接口的对应参数值保持一致。
                  
         
           | [void OH_HiTrace_CountTraceEx(HiTrace_Output_Level level, const char *name, int64_t count)](#oh_hitrace_counttraceex)          | -          | 标记一个跟踪的整数变量，分级控制跟踪输出。        
@@ -254,7 +254,7 @@ type为客户端发送[HITRACE_TP_CS](https://developer.huawei.com/consumer/cn/d
           | [int32_t OH_HiTrace_UnregisterTraceListener(int32_t index)](#oh_hitrace_unregistertracelistener)          | -          |           
 注销应用trace捕获开关通知回调。
           
-使用[OH_HiTrace_RegisterTraceListener](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_registertracelistener)返回的回调索引，注销该索引关联的回调函数。
+使用[OH_HiTrace_RegisterTraceListener()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_registertracelistener)返回的回调索引，注销该索引关联的回调函数。
                  
              
      
@@ -364,7 +364,7 @@ HiTrace跟踪标志。
           | HITRACE_FLAG_TP_INFO = 1 << 2          |           
 埋点标志。
           
-调试场景下设置该标志，调用信息埋点接口[OH_HiTrace_Tracepoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_tracepoint)时，会打印埋点信息hilog日志；默认不打印埋点信息hilog日志。
+调试场景下设置该标志，调用信息埋点接口[OH_HiTrace_Tracepoint()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_tracepoint)时，会打印埋点信息hilog日志；默认不打印埋点信息hilog日志。
           
 起始版本： 12
                  
@@ -372,7 +372,7 @@ HiTrace跟踪标志。
           | HITRACE_FLAG_NO_BE_INFO = 1 << 3          |           
 无开始结束信息标志。
           
-调试场景下设置该标志，调用开始跟踪接口[OH_HiTrace_BeginChain](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_beginchain)和结束跟踪接口[OH_HiTrace_EndChain](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_endchain)时，分别会打印开始、结束跟踪信息hilog日志；默认不打印开始、结束跟踪信息hilog日志。
+调试场景下设置该标志，调用开始跟踪接口[OH_HiTrace_BeginChain()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_beginchain)和结束跟踪接口[OH_HiTrace_EndChain()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_endchain)时，分别会打印开始、结束跟踪信息hilog日志；默认不打印开始、结束跟踪信息hilog日志。
           
 起始版本： 12
                  
@@ -394,7 +394,7 @@ HiTrace跟踪标志。
           | HITRACE_FLAG_D2D_TP_INFO = 1 << 6          |           
 设备间埋点标志。[HITRACE_FLAG_TP_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_flag)的一个子集，调试场景下使用。
           
-当已设置[HITRACE_FLAG_TP_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_flag)标志时，[HITRACE_FLAG_D2D_TP_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_flag)标志不生效；当未设置[HITRACE_FLAG_TP_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_flag)标志时，设置[HITRACE_FLAG_D2D_TP_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_flag)标志，此时调用信息埋点接口[OH_HiTrace_Tracepoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_tracepoint)，仅当mode参数为设备间通信[HITRACE_CM_DEVICE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_communication_mode)的情况下，会打印埋点信息hilog日志。
+当已设置[HITRACE_FLAG_TP_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_flag)标志时，[HITRACE_FLAG_D2D_TP_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_flag)标志不生效；当未设置[HITRACE_FLAG_TP_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_flag)标志时，设置[HITRACE_FLAG_D2D_TP_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_flag)标志，此时调用信息埋点接口[OH_HiTrace_Tracepoint()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_tracepoint)，仅当mode参数为设备间通信[HITRACE_CM_DEVICE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#hitrace_communication_mode)的情况下，会打印埋点信息hilog日志。
           
 起始版本： 12
                  
@@ -797,7 +797,7 @@ void OH_HiTrace_IdFromBytes(HiTraceId *id, const uint8_t *pIdArray, int len)
      
 根据大端序字节数组创建[HiTraceId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-hitrace-hitraceid)。
      
-和[OH_HiTrace_IdToBytes](#oh_hitrace_idtobytes)成对使用，解析序列化后的大端序字节数据，还原为HiTraceId。
+和[OH_HiTrace_IdToBytes()](#oh_hitrace_idtobytes)成对使用，解析序列化后的大端序字节数据，还原为HiTraceId。
      
 起始版本： 12
      
@@ -1205,11 +1205,11 @@ void OH_HiTrace_StartTrace(const char *name)
      
 标记一个同步跟踪耗时任务的开始。
      
-同步跟踪打点接口[OH_HiTrace_StartTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)和[OH_HiTrace_FinishTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtrace)必须配对使用。
+同步跟踪打点接口[OH_HiTrace_StartTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)和[OH_HiTrace_FinishTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtrace)必须配对使用。
      
-[OH_HiTrace_StartTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)和[OH_HiTrace_FinishTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtrace)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
+[OH_HiTrace_StartTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)和[OH_HiTrace_FinishTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtrace)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
      
-从API version 19开始，建议使用[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)接口，以便分级控制跟踪输出。
      
 起始版本： 10
      
@@ -1239,9 +1239,9 @@ void OH_HiTrace_FinishTrace(void)
      
 标记一个同步跟踪耗时任务的结束。
      
-必须和[OH_HiTrace_StartTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)配对使用。跟踪解析时，和其前执行流程中最近的[OH_HiTrace_StartTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)进行匹配。
+必须和[OH_HiTrace_StartTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)配对使用。跟踪解析时，和其前执行流程中最近的[OH_HiTrace_StartTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttrace)进行匹配。
      
-从API version 19开始，建议使用[OH_HiTrace_FinishTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH_HiTrace_FinishTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)接口，以便分级控制跟踪输出。
      
 起始版本： 10
     
@@ -1259,13 +1259,13 @@ void OH_HiTrace_StartAsyncTrace(const char *name, int32_t taskId)
      
 用于在异步操作前调用进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。
      
-必须和[OH_HiTrace_FinishAsyncTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctrace)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
+必须和[OH_HiTrace_FinishAsyncTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctrace)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
      
 如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。
      
 如果具有相同name的任务是串行执行的，则taskId可以相同。
      
-从API version 19开始，建议使用[OH_HiTrace_StartAsyncTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctraceex)接口，以便分级控制跟踪输出与跟踪聚类。
+从API version 19开始，建议使用[OH_HiTrace_StartAsyncTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctraceex)接口，以便分级控制跟踪输出与跟踪聚类。
      
 起始版本： 10
      
@@ -1299,9 +1299,9 @@ void OH_HiTrace_FinishAsyncTrace(const char *name, int32_t taskId)
      
 在异步操作完成后如回调函数中调用，进行结束打点。
      
-和[OH_HiTrace_StartAsyncTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctrace)配对使用，参数name和taskId必须与异步跟踪的开始打点接口的对应参数值保持一致。
+和[OH_HiTrace_StartAsyncTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctrace)配对使用，参数name和taskId必须与异步跟踪的开始打点接口的对应参数值保持一致。
      
-从API version 19开始，建议使用[OH_HiTrace_FinishAsyncTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctraceex)接口，以便分级控制跟踪输出。
+从API version 19开始，建议使用[OH_HiTrace_FinishAsyncTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctraceex)接口，以便分级控制跟踪输出。
      
 起始版本： 10
      
@@ -1363,9 +1363,9 @@ void OH_HiTrace_StartTraceEx(HiTrace_Output_Level level, const char *name, const
      
 标记一个同步跟踪耗时任务的开始，分级控制跟踪输出。
      
-同步跟踪打点接口[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)和[OH_HiTrace_FinishTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)必须配对使用。
+同步跟踪打点接口[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)和[OH_HiTrace_FinishTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)必须配对使用。
      
-[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)和[OH_HiTrace_FinishTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
+[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)和[OH_HiTrace_FinishTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishtraceex)函数对可以嵌套使用，跟踪解析时使用栈式数据结构进行匹配。
      
 起始版本： 19
      
@@ -1407,9 +1407,9 @@ void OH_HiTrace_FinishTraceEx(HiTrace_Output_Level level)
      
 标记一个同步跟踪耗时任务的结束，分级控制跟踪输出。
      
-必须和[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)配对使用，参数level必须与同步跟踪的开始打点接口[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)的对应参数值一致。
+必须和[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)配对使用，参数level必须与同步跟踪的开始打点接口[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)的对应参数值一致。
      
-跟踪数据解析时，和其前执行流程中最近的[OH_HiTrace_StartTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)进行匹配。
+跟踪数据解析时，和其前执行流程中最近的[OH_HiTrace_StartTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_starttraceex)进行匹配。
      
 起始版本： 19
      
@@ -1437,7 +1437,7 @@ void OH_HiTrace_StartAsyncTraceEx(HiTrace_Output_Level level, const char *name, 
      
 用于在异步操作执行前进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。
      
-和[OH_HiTrace_FinishAsyncTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctraceex)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
+和[OH_HiTrace_FinishAsyncTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_finishasynctraceex)配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
      
 如果有多个相同name的任务需要跟踪或者对同一个任务跟踪多次，并且任务同时被执行，则每次调用的taskId需不相同。
      
@@ -1491,7 +1491,7 @@ void OH_HiTrace_FinishAsyncTraceEx(HiTrace_Output_Level level, const char *name,
      
 用于在异步操作完成后进行结束打点，例如在回调函数中调用。
      
-和[OH_HiTrace_StartAsyncTraceEx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctraceex)配对使用，参数level、name和taskId必须与异步跟踪开始打点接口的对应参数值保持一致。
+和[OH_HiTrace_StartAsyncTraceEx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_startasynctraceex)配对使用，参数level、name和taskId必须与异步跟踪开始打点接口的对应参数值保持一致。
      
 起始版本： 19
      
@@ -1631,7 +1631,7 @@ int32_t OH_HiTrace_UnregisterTraceListener(int32_t index)
      
 注销应用trace捕获开关通知回调。
      
-使用[OH_HiTrace_RegisterTraceListener](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_registertracelistener)返回的回调索引，注销该索引关联的回调函数。
+使用[OH_HiTrace_RegisterTraceListener()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-trace-h#oh_hitrace_registertracelistener)返回的回调索引，注销该索引关联的回调函数。
      
 起始版本： 22
      

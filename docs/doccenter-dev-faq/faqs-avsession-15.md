@@ -22,7 +22,7 @@
 
 - 只有使用了媒体会话服务（AVSession）的音视频应用，才能申请长时任务实现后台播放。对媒体类播放来说，需要申请[AUDIO_PLAYBACK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-resourceschedule-backgroundtaskmanager#backgroundmode)的长时任务。
 
-- 播控中心与应用的交互，详情可参考[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast#section769314507911)。
+- 播控中心与应用的交互，详情可参考[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast#播控中心控制应用播放)。
 
 - 注册播控中心通知回调：当用户在锁屏或者其他界面时希望通过播控中心控制应用的播放状态，比如播放、暂停、下一首等，需要设置监听回调来对播控中心的通知做出对应的调整，只有设置了回调，播控中心侧的按钮才会亮起来，否则按钮将会置灰。
 
@@ -99,4 +99,4 @@
 []()[]()
 #### [h2]场景三
 
-检查音频状态和AVSession状态的实现逻辑，保持一致，可参考[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast#section769314507911)。
+检查音频状态和AVSession状态的实现逻辑，保持一致，可参考[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast#播控中心控制应用播放)。

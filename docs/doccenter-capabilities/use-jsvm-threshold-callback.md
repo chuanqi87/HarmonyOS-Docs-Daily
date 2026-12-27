@@ -10,11 +10,11 @@
 从API版本26.0.0开始，JSVM-API提供了获取原始堆快照和监控堆内存阈值两类堆内存管理能力，包含以下三个关键接口：
  
 
-- OH_JSVM_TakeRawHeapSnapshot：获取当前JS虚拟机（VM）的原始堆快照（二进制格式）并输出到指定流，可用于堆内存分析、内存泄漏定位、调试等场景。
+- OH_JSVM_TakeRawHeapSnapshot()：获取当前JS虚拟机（VM）的原始堆快照（二进制格式）并输出到指定流，可用于堆内存分析、内存泄漏定位、调试等场景。
 
-- OH_JSVM_SetHeapThresholdCallback：为VM注册堆内存阈值回调函数，当堆内存使用量达到指定阈值时自动触发回调。
+- OH_JSVM_SetHeapThresholdCallback()：为VM注册堆内存阈值回调函数，当堆内存使用量达到指定阈值时自动触发回调。
 
-- OH_JSVM_ClearHeapThresholdCallback：移除已注册的堆内存阈值回调函数，释放相关资源。
+- OH_JSVM_ClearHeapThresholdCallback()：移除已注册的堆内存阈值回调函数，释放相关资源。
 
  
 开发者可通过这些接口实现堆内存的全生命周期监控、快照采集与分析，辅助优化内存使用效率、排查内存相关问题。
@@ -27,7 +27,7 @@
 []()[]()
 #### [h2]原始堆快照（Raw Heap Snapshot）
 
-JSVM-API提供了OH_JSVM_TakeRawHeapSnapshot接口，来获取VM的原始堆快照。原始堆快照以JSVM专属的二进制格式存储堆内存的完整状态，其格式是与具体VM实现绑定的，数据布局在不同版本之间不保证稳定。获取堆快照的操作可能短暂地暂停应用运行，频繁调用会生成大量快照文件，需开发者合理管控磁盘占用。
+JSVM-API提供了OH_JSVM_TakeRawHeapSnapshot()接口，来获取VM的原始堆快照。原始堆快照以JSVM专属的二进制格式存储堆内存的完整状态，其格式是与具体VM实现绑定的，数据布局在不同版本之间不保证稳定。获取堆快照的操作可能短暂地暂停应用运行，频繁调用会生成大量快照文件，需开发者合理管控磁盘占用。
  
 此外，快照数据通过自定义的流回调获取时，会在VM运行的线程上同步调用，因此回调函数需避免长时间阻塞操作；若回调返回false，输出流将会被中止，快照生成流程也会立即终止。
  
@@ -35,7 +35,7 @@ JSVM-API提供了OH_JSVM_TakeRawHeapSnapshot接口，来获取VM的原始堆快�
 []()[]()
 #### [h2]堆内存阈值回调
 
-JSVM-API提供了OH_JSVM_SetHeapThresholdCallback接口，为指定的VM注册一个堆内存阈值回调函数。一个VM同一时间仅能注册一个堆内存阈值回调，回调通过“阈值（字节数）+回调函数+用户自定义数据”的组合唯一标识，当不再需要该回调时，必须调用OH_JSVM_ClearHeapThresholdCallback进行注销。
+JSVM-API提供了OH_JSVM_SetHeapThresholdCallback()接口，为指定的VM注册一个堆内存阈值回调函数。一个VM同一时间仅能注册一个堆内存阈值回调，回调通过“阈值（字节数）+回调函数+用户自定义数据”的组合唯一标识，当不再需要该回调时，必须调用OH_JSVM_ClearHeapThresholdCallback()进行注销。
  
 该类接口不保证线程安全，必须在VM运行的线程上调用。当堆内存使用量达到指定阈值时，回调函数会被触发，并在同一线程上被同步调用，且回调执行期间会跳过堆阈值检查。
  
@@ -65,7 +65,7 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
 []()[]()
 #### [h2]具体函数使用示例代码
 
-包括OH_JSVM_TakeRawHeapSnapshot、OH_JSVM_SetHeapThresholdCallback、OH_JSVM_ClearHeapThresholdCallback三个函数的使用示例，涵盖堆快照采集、堆内存阈值回调注册/移除、边界场景（重复注册/移除、无效参数）等核心场景。
+包括OH_JSVM_TakeRawHeapSnapshot()、OH_JSVM_SetHeapThresholdCallback()、OH_JSVM_ClearHeapThresholdCallback()三个函数的使用示例，涵盖堆快照采集、堆内存阈值回调注册/移除、边界场景（重复注册/移除、无效参数）等核心场景。
  
 cpp部分代码
  
@@ -280,7 +280,7 @@ Heap management test: SUCCESS
 #### 注意事项
 
 
-- OH_JSVM_TakeRawHeapSnapshot
+- OH_JSVM_TakeRawHeapSnapshot()
 
 - vm/stream参数为NULL时，返回JSVM_INVALID_ARG；其他场景均返回JSVM_OK；
 
@@ -290,7 +290,7 @@ Heap management test: SUCCESS
 
   
 
-- OH_JSVM_SetHeapThresholdCallback
+- OH_JSVM_SetHeapThresholdCallback()
 
 - 阈值需满足：0 < threshold ≤ heapSizeLimit（heapSizeLimit来自JSVM_HeapStatistics），否则返回JSVM_INVALID_ARG；
 
@@ -304,7 +304,7 @@ Heap management test: SUCCESS
 
   
 
-- OH_JSVM_ClearHeapThresholdCallback
+- OH_JSVM_ClearHeapThresholdCallback()
 
 - vm/callback参数为NULL时，或（阈值+回调+用户数据）与已注册信息不匹配时，返回JSVM_INVALID_ARG；
 

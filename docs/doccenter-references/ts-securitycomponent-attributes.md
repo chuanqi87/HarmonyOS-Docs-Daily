@@ -16,7 +16,7 @@
 - 通过链式调用方式复用安全控件通用属性能力。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/A4olC7OeRAuPeP6Sl-uXkw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/v5zO8uF3RP-OqhSJOlgjyw/note_3.0-zh-cn.png)      
       
 该组件从API version 10开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -1719,7 +1719,7 @@ accessibilityDescription(description: string | Resource): T
      []()[]()     
 #### 示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/b17lBUYyR4mk1r1FkYXwFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/7w4wKjRXTMS2pbVlQ0Un3g/note_3.0-zh-cn.png)       
        
 为避免控件样式不合法导致授权失败，请开发者先了解安全控件样式的[约束与限制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/security-component-overview#约束与限制)。
       
@@ -1781,7 +1781,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/uoVJLj61TSmsFpguvmMtKg/zh-cn_image_0000002810366188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/2Ts1b1tcQmGlVhmfNitimQ/zh-cn_image_0000002815740286.png)
     
     
      []()[]()     
@@ -1860,7 +1860,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/PaarMW2wT6ixnw98_X0gYQ/zh-cn_image_0000002838526087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/RbFy1qafQWqFNsaVuDP4qg/zh-cn_image_0000002815580316.png)
     
     
      []()[]()     
@@ -2203,7 +2203,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/TnWuja-lSES8XTzEiR5ozQ/zh-cn_image_0000002810526184.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ucWTm_05SF-7KXamPQk9GA/zh-cn_image_0000002843860059.jpg)
     
     
      []()[]()     
@@ -2276,7 +2276,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FJCgOBlaRPmWv8Sn_TdfCg/zh-cn_image_0000002838486117.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/c8Zf3bGmTbqdeGeXHSI6JA/zh-cn_image_0000002843780079.gif)
     
     
      []()[]()     

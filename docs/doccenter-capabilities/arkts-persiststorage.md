@@ -138,7 +138,7 @@ struct TestPageOne {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/BuLBPnrBT0aEOu68MlXIyA/zh-cn_image_0000002838483099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/pVPjSX6VTaCr2hWI8iGy0Q/zh-cn_image_0000002843777063.png)
       
      
      
@@ -160,7 +160,7 @@ struct TestPageOne {
        
 图1 persistProp初始化流程
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/CK0p-uImQjWf6sd4emAmTA/zh-cn_image_0000002810363172.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/u0j2CrM-Ra-8x-SSUC7fiA/zh-cn_image_0000002815737274.png)
       
       
 -        
@@ -279,7 +279,7 @@ struct TestCase6 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/MnWJ654rQIWZ1V96kFTM1A/zh-cn_image_0000002838523071.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/HNu8IZZzSwaEqUwrTSG-mg/zh-cn_image_0000002815577304.gif)
     
     
      []()[]()     
@@ -348,7 +348,7 @@ struct PersistedDate {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/bVPMzG2eTCWD8F8arX7Ocg/zh-cn_image_0000002810523166.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/AgcLbVXxTWmHo082wmxwsg/zh-cn_image_0000002843857047.gif)
     
     
      []()[]()     
@@ -406,7 +406,7 @@ struct PersistedMap {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/2RTq51plRqW3x780PI6VSA/zh-cn_image_0000002838483101.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/11I6GlH5RkukcfdV1qFOqA/zh-cn_image_0000002843777065.gif)
     
     
      []()[]()     
@@ -485,4 +485,4 @@ struct PersistedSet {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/3j7-KUOSSL-9GkEskyn9Jw/zh-cn_image_0000002810363174.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/WiI94sgXRZeH_dKwC_zusA/zh-cn_image_0000002815737276.gif)

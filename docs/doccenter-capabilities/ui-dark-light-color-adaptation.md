@@ -29,7 +29,7 @@ resources目录下增加深色模式限定词目录（命名为dark）并新建c
          
 图1 resources目录结构示意
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/W6fRPcE-Tf2U6iZDFSny0Q/zh-cn_image_0000002838483731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/e6ivYOOZR3KWfW4hmdLolw/zh-cn_image_0000002815577930.png)
          
 例如，开发者可在这两个color.json中定义同名配色定义并赋予不同的色值。
          
@@ -198,7 +198,7 @@ onColorModeChange(): void {
      
 应用默认配置为跟随系统切换深浅色模式，如不希望应用跟随系统深浅色模式变化，可主动设置应用的深浅色风格。设置后，应用的深浅色模式固定，不会随系统改变。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/9HcidU5iSDGdzK-t8OnEHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/OecM3PQLTrOprouQOGrlXg/note_3.0-zh-cn.png)       
        
 应用未专门适配深色模式，直接跟随系统切换可能遇到深色模式下的显示异常，也可考虑使用该方法将本应用固定为浅色模式。
       
@@ -236,7 +236,7 @@ onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
 -          
 如果应用工程dark目录下没有任何深色资源，则系统组件在深色模式下仍会保持浅色体验。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/RSxLB5-aSgG8QKMisxLcCQ/zh-cn_image_0000002810363804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/_cjkDHfFS3WLfLcl6iCOEg/zh-cn_image_0000002843857673.png)
         
        
       
@@ -300,7 +300,7 @@ build() {
      
 从API version 20开始，系统提供了一种高性能的深浅色切换流程，开发者可通过新增[metadata](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#metadata标签)配置项开启该能力，从而实现深浅色切换时的开销更小。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/PwTyhLiPT8CeRZ-g2Wo_PQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/cPT0cTNrRJaa0K0-zvwwaQ/note_3.0-zh-cn.png)       
        
 配置此metadata时，必须确保在属性设置中，没有通过函数返回值实现深浅色切换。
        
@@ -328,42 +328,40 @@ build() {
 应用的自定义行为需要正确适配。
        
 开启深浅色切换优化选项后，深浅色切换不会全量重新执行前端代码和属性设置，仅会更新、重绘必要的属性，如果开发者之前在属性设置中通过函数适配深浅色更新将不会生效，这种情况需要开启优化流程前进行正确适配，可参考[深浅色模式的使用建议与注意事项](#深浅色模式的使用建议与注意事项)进行适配。以下是三个典型的适配场景：
-      
-     
-     
-      
--        
+       
+        
+-          
 根据实时读取的深浅色模式返回不同资源值。
-       
+         
 开启深浅色切换优化选项后，可以采用AbilityStage的监听回调[onConfigurationUpdate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage#onconfigurationupdate)或Ability的监听回调[onConfigurationUpdate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-ability#abilityonconfigurationupdate)方式，主动监听系统深浅色模式变化，更新对应文本的文字颜色，示例代码如下：
-       
-```ts
-// EntryAbility.ets
-import { Configuration, UIAbility } from '@kit.AbilityKit';
-
-export default class EntryAbility extends UIAbility {
-
-  onConfigurationUpdate(newConfig: Configuration): void {
-    AppStorage.setOrCreate('colorMode', newConfig.colorMode);
-  }
+         
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/QAa60xguSQS0MD6b8MgL8A/note_3.0-zh-cn.png)           
+           
+使用setColorMode()手动设置深浅色的情况下，将不会收到onConfigurationUpdate()回调。
+          
+         
+         
+```TypeScript
+onConfigurationUpdate(newConfig: Configuration): void {
+  AppStorage.setOrCreate('currentColorMode', newConfig.colorMode);
+  hilog.info(0x0000, 'testTag', 'the newConfig.colorMode is %{public}s', JSON.stringify(AppStorage.get('currentColorMode')) ?? '');
 }
 ```
-       
-```ts
-// Index.ets
+         
+```TypeScript
 import { ConfigurationConstant } from '@kit.AbilityKit';
 
 @Entry
 @Component
 struct MainPage {
-  @StorageLink('colorMode') @Watch('colorModeChange') colorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
-  @State textColor: Resource = $r("app.color.color_light");
+  @StorageLink('currentColorMode') @Watch('colorModeChange') currentColorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
+  @State textColor: Resource = $r('app.color.color_light');
 
   colorModeChange() {
-    if (this.colorMode === ConfigurationConstant.ColorMode.COLOR_MODE_LIGHT) {
-      this.textColor = $r("app.color.color_light")
+    if (this.currentColorMode === ConfigurationConstant.ColorMode.COLOR_MODE_LIGHT) {
+      this.textColor = $r('app.color.color_light')
     } else {
-      this.textColor = $r("app.color.color_night")
+      this.textColor = $r('app.color.color_night')
     }
   }
 
@@ -375,55 +373,60 @@ struct MainPage {
   }
 }
 ```
-      
-      
--        
+        
+        
+-          
 根据判断自定义主题模式返回不同资源值。
-       
+         
 开启深浅色切换优化选项后，需要将Text中文本内容和文本颜色与状态变量进行绑定，在接收到深浅色切换事件后通过状态变量更新实现组件属性的更新，示例代码如下：
-       
-```ts
-// ResourceTheme.ets
+         
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/F5_CS2KnQGC1QMi-3LW97g/note_3.0-zh-cn.png)           
+           
+使用setColorMode()手动设置深浅色的情况下，将不会收到onConfigurationUpdate()回调。
+          
+         
+         
+```TypeScript
 export enum ThemeMode {
   mode1 = 0,
   mode2
 }
 
 export class ResourceTheme {
-  fontColor: ResourceColor = this.getColor();
-  themeMode: ThemeMode = ThemeMode.mode1;
+  public themeMode: ThemeMode = ThemeMode.mode1;
+  public fontColor: ResourceColor = this.getColor();
 
   setThemeMode(mode: ThemeMode) {
     this.themeMode = mode
+    this.fontColor = this.getColor()
   }
   getThemeMode(): ThemeMode {
     return this.themeMode
   }
   getColor(): ResourceColor {
     if (this.themeMode === ThemeMode.mode1) {
-      return $r("app.color.color_light")
+      return $r('app.color.color_light')
     } else {
-      return $r("app.color.color_night")
+      return $r('app.color.color_night')
     }
   }
 }
 ```
-       
-```ts
-// Index.ets
+         
+```TypeScript
 import { ConfigurationConstant } from '@kit.AbilityKit';
 import { ResourceTheme, ThemeMode } from './ResourceTheme';
 
 @Entry
 @Component
 struct MainPage {
-  @StorageLink('colorMode') @Watch('colorModeChange') colorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
+  @StorageLink('currentColorMode') @Watch('colorModeChange') currentColorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
   resourceTheme = new ResourceTheme();
   @State textColor: ResourceColor = this.resourceTheme.getColor();
   @State textContent: string = this.resourceTheme.getThemeMode().toString();
 
   colorModeChange() {
-    if (this.colorMode === ConfigurationConstant.ColorMode.COLOR_MODE_LIGHT) {
+    if (this.currentColorMode === ConfigurationConstant.ColorMode.COLOR_MODE_LIGHT) {
       this.resourceTheme.setThemeMode(ThemeMode.mode1)
     } else {
       this.resourceTheme.setThemeMode(ThemeMode.mode2)
@@ -440,29 +443,34 @@ struct MainPage {
   }
 }
 ```
-      
-      
--        
+        
+        
+-          
 根据读取的成员变量值返回不同资源值。
-       
+         
 开启深浅色切换优化选项后，需要将文本文字颜色属性与状态变量绑定。在深浅色切换时通过回调函数更新状态变量，从而实现仅在下一次深浅色切换时发生属性更新的效果，示例代码如下：
-       
-```ts
-// Index.ets
+         
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/0RKdATSmRxqrGnnwkq3bFA/note_3.0-zh-cn.png)           
+           
+使用setColorMode()手动设置深浅色的情况下，将不会收到onConfigurationUpdate()回调。
+          
+         
+         
+```TypeScript
 import { ConfigurationConstant } from '@kit.AbilityKit';
 
 @Entry
 @Component
 struct MainPage {
   mode: number = 0;
-  @StorageLink('colorMode') @Watch('colorModeChange') colorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
-  @State textColor: Resource = $r("app.color.color_light");
+  @StorageLink('currentColorMode') @Watch('colorModeChange') currentColorMode: ConfigurationConstant.ColorMode = ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET;
+  @State textColor: Resource = $r('app.color.color_light');
 
   colorModeChange() {
     if (this.mode % 2 === 0) {
-      this.textColor = $r("app.color.color_light")
+      this.textColor = $r('app.color.color_light')
     } else {
-      this.textColor = $r("app.color.color_night")
+      this.textColor = $r('app.color.color_night')
     }
   }
 
@@ -478,6 +486,8 @@ struct MainPage {
   }
 }
 ```
+        
+       
       
      
     
@@ -489,7 +499,7 @@ struct MainPage {
      
 这种方式虽然管理上不如资源配置和主题方式精细可控，但适配工作量更低，应用包也不会因为大量的资源配置而膨胀，同时也能够带来一定程度上可以接受的视觉效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ndBA9wWNSoi4I2bBxd-pxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/atNLl7WGQPeORnB97twhSA/note_3.0-zh-cn.png)       
        
         
 - 反色能力需在[优化深浅色模式切换开销](#优化深浅色模式切换开销)使用的前提下使用。
@@ -507,7 +517,7 @@ struct MainPage {
        
 在应用开发时，可能会涉及到多个颜色属性的设置，当该属性不存在深色模式颜色资源的配置时，使用该能力可以快速实现深色模式的适配。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/S5UvrJ6qRf-gHXvZFfb7JQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/XAvEZLyGR4iAZ_3Eu4PE6A/note_3.0-zh-cn.png)         
          
           
 -            
@@ -576,7 +586,7 @@ uint32_t colorInvertFunc(uint32_t color) {
 OH_ArkUI_SetForceDarkConfig(nullptr, true, ArkUI_NodeType::ARKUI_NODE_TEXT, colorInvertFunc); // 仅对文本组件使用自定义反色算法。
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/K8Jbl0_USCSGHlS5I0jE2Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ljXrPm1RSfGXNewWB_7Gvg/note_3.0-zh-cn.png)         
          
           
 -            

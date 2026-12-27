@@ -10,7 +10,7 @@ Car Kit（车服务）为开发者提供一套便捷接入出行服务的能力�
  
 从API版本26.0.1开始，新增车辆控制能力，该能力支持在车载环境中控制氛围灯，以及获取方向盘转角、车辆底盘状态和燃油系统状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/h51b76CpS4WqZ46vU5wE2A/zh-cn_image_0000002810524340.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/e-2qeCnfQ2aRD-ArnE1IZg/zh-cn_image_0000002815738442.png)
   
 []()[]()
 #### 场景介绍
@@ -111,7 +111,7 @@ HiCar将移动设备和HiCar认证车辆连接起来，利用车辆和移动设�
 []()[]()
 #### 实现原理
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/0EpWkE7wRYypO33Ot0iT8Q/zh-cn_image_0000002838484273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PbDLjWkuQLuLTEDg6tn1MA/zh-cn_image_0000002815578472.png)
  
 Car Kit处于HarmonyOS的框架层，作为生态应用和系统应用之间的桥梁。
  

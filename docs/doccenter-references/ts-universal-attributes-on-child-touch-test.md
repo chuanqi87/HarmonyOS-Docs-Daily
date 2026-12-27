@@ -6,7 +6,7 @@
     
 在处理触屏事件时，ArkUI会在触屏事件触发前进行按压点和组件区域的[触摸测试](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-interaction-basic-principles#触摸测试)，收集需要响应触屏事件的组件，再基于触摸测试结果分发相应的触屏事件。在父节点，可以通过onChildTouchTest决定子节点的触摸测试方式，影响子组件的触摸测试，从而影响后续的触屏事件分发。具体影响参考[TouchTestStrategy](#touchteststrategy11枚举说明)枚举说明。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/tbVuSrFQRM-mcTbVJh_lSA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/EDZ49d__T1qocIA4qmlLAA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -31,7 +31,7 @@ onChildTouchTest(event: (value: Array<TouchTestInfo>) => TouchResult): T
      
 当前组件通过设置回调，可自定义触摸测试并控制触摸测试中的子节点行为。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/En6sTWHhQ9mxZVXQNkUrWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/5vxbuG7pRniO7bQ5KNncpQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -292,7 +292,7 @@ struct ListExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/aUoayt-zT-eUaMONubw9ww/zh-cn_image_0000002838485473.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/h76Fg0t3Szm7iw86yAknDw/zh-cn_image_0000002843779435.gif)
     
     
      []()[]()     
@@ -369,7 +369,7 @@ struct ListExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/1zHrIDB3SZW75OomUWloSw/zh-cn_image_0000002810365546.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/UWPp74GnTsq6zgXS_6tCDA/zh-cn_image_0000002815739644.gif)
     
     
      []()[]()     
@@ -441,4 +441,4 @@ struct ListExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/UGRMJg-ZQcmN8zA6YGfUfg/zh-cn_image_0000002838525445.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/9ivRd6gUSOqmcOJdeJb_WQ/zh-cn_image_0000002815579674.gif)

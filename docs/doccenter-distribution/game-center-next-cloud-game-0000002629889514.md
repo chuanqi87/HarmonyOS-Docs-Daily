@@ -14,34 +14,16 @@
  
 []()[]()
 #### 客户端展示效果
- 
 
-
- | 
-游戏中心首页
-   |    
- 
- | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ty_q0oduS32KTbT58cyzhA/zh-cn_image_0000002630405638.png)
-   |    
-  
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/LmXCwl-6RWaCFhIQeBxr4w/zh-cn_image_0000002820174767.png)
  
  
 []()[]()
 #### 个人中心入口
 
 畅游个人中心入口在“ 游戏中心 > 我的 > 常用服务 > 畅游”，玩家可以在此处查看自己的剩余时长信息。
-  
-
-
- | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/7YTHKRpZSy-0kuaI25RnuA/zh-cn_image_0000002660644891.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/LWiJ7911T9qZ6i5h8olqBw/zh-cn_image_0000002630245730.png)
-  
-  
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/AwT8eQ9xS0GIXXEHc5Lvrw/zh-cn_image_0000002820175637.png)
  
  
 []()[]()

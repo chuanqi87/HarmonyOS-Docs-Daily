@@ -6,7 +6,7 @@
     
 应用调用[avSession.createAVSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-f#avsessioncreateavsession10)创建会话。会话创建成功后，应用可获得会话实例，并通过该实例获取会话ID、设置元数据和播放状态等信息。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/PesVaQL_TVWPLPtRiff4_Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/TyeXh-rCTWeOstFOQ_NJEg/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -820,7 +820,7 @@ dispatchSessionEvent(event: string, args: {[key: string]: Object}): Promise<void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/LGvXDfKeSfmBb-4CKvnIUQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/DFm8uaACRQ-6wrFzVeNMjQ/note_3.0-zh-cn.png)       
        
 参数args支持的数据类型有：字符串、数字、布尔值、对象、数组和文件描述符等，详细介绍请参见[@ohos.app.ability.Want (Want)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want)。
       
@@ -885,7 +885,7 @@ dispatchSessionEvent(event: string, args: {[key: string]: Object}, callback: Asy
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/7KDdltl4SjuB2MQA8tpy1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/tUPX8QeoSHKB66p-kd_NrQ/note_3.0-zh-cn.png)       
        
 参数args支持的数据类型有：字符串、数字、布尔值、对象、数组和文件描述符等，详细介绍请参见[@ohos.app.ability.Want (Want)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want)。
       
@@ -991,7 +991,7 @@ let queueItemDescription_1: avSession.AVMediaDescription = {
 let queueItem_1: avSession.AVQueueItem = {
   itemId: 1,
   description: queueItemDescription_1
-} as avSession.AVQueueItem;
+};
 let queueItemDescription_2: avSession.AVMediaDescription = {
   assetId: '002',
   title: 'music_name',
@@ -1003,7 +1003,7 @@ let queueItemDescription_2: avSession.AVMediaDescription = {
 let queueItem_2: avSession.AVQueueItem = {
   itemId: 2,
   description: queueItemDescription_2
-} as avSession.AVQueueItem;
+};
 let queueItemsArray: avSession.AVQueueItem[] = [queueItem_1, queueItem_2];
 currentAVSession.setAVQueueItems(queueItemsArray).then(() => {
   console.info('Succeeded in setting AVQueueItems.');
@@ -1308,7 +1308,7 @@ currentAVSession.setExtras({extras : "This is custom media packet"}, (err: Busin
     return;
   }
   console.info('Succeeded in setting extras.');
-})
+});
 ```
     
     
@@ -1421,7 +1421,7 @@ enableDesktopLyric(enable: boolean): Promise<void>
 if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).enableDesktopLyric(true).then(() => {
     console.info('Succeeded in enabling desktop lyric.');
-  })
+  });
 }
 ```
     
@@ -1533,7 +1533,7 @@ isDesktopLyricVisible(): Promise<boolean>
 if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).isDesktopLyricVisible().then((visible: boolean) => {
     console.info(`isDesktopLyricVisible: ${visible}`);
-  })
+  });
 }
 ```
     
@@ -1578,7 +1578,7 @@ onDesktopLyricVisibilityChanged(callback: Callback<boolean>): void
 ```ts
 if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).onDesktopLyricVisibilityChanged((visible: boolean) => {
-    console.info(`desktop lyric visible state: ${visible}`);
+    console.info(`desktop lyric visible : ${visible}`);
   });
 }
 ```
@@ -1687,7 +1687,7 @@ let state: avSession.DesktopLyricState = {
 };
 currentAVSession.setDesktopLyricState(state).then(() => {
   console.info('Succeeded in setting desktop lyric state.');
-})
+});
 ```
     
     
@@ -1739,7 +1739,7 @@ if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).getDesktopLyricState()
     .then((state: avSession.DesktopLyricState) => {
     console.info(`getDesktopLyricState: ${state.isLocked}`);
-  })
+  });
 }
 ```
     
@@ -1785,7 +1785,7 @@ onDesktopLyricStateChanged(callback: Callback<DesktopLyricState>): void
 if (currentAVSession !== undefined) {
   (currentAVSession as avSession.AVSession).onDesktopLyricStateChanged((state: avSession.DesktopLyricState) => {
     console.info(`desktop lyric isLocked : ${state.isLocked}`);
-  })
+  });
 }
 ```
     
@@ -2125,8 +2125,8 @@ getController(): Promise<AVSessionController>
 示例：
      
 ```ts
-currentAVSession.getController().then((avcontroller: avSession.AVSessionController) => {
-  console.info(`Succeeded in getting controller, sessionid: ${avcontroller.sessionId}`);
+currentAVSession.getController().then((avSessionController: avSession.AVSessionController) => {
+  console.info(`Succeeded in getting controller, sessionId: ${avSessionController.sessionId}`);
 });
 ```
     
@@ -2167,12 +2167,12 @@ getController(callback: AsyncCallback<AVSessionController>): void
 示例：
      
 ```ts
-currentAVSession.getController((err: BusinessError, avcontroller: avSession.AVSessionController) => {
+currentAVSession.getController((err: BusinessError, avSessionController: avSession.AVSessionController) => {
   if (err) {
     console.error(`Failed to get controller, code: ${err.code}, message: ${err.message}`);
     return;
   }
-  console.info(`Succeeded in getting controller, sessionid: ${avcontroller.sessionId}`);
+  console.info(`Succeeded in getting controller, sessionId: ${avSessionController.sessionId}`);
 });
 ```
     
@@ -2216,8 +2216,8 @@ getAVCastController(): Promise<AVCastController>
      
 ```ts
 let avCastController: avSession.AVCastController;
-currentAVSession.getAVCastController().then((avcontroller: avSession.AVCastController) => {
-  avCastController = avcontroller;
+currentAVSession.getAVCastController().then((controller: avSession.AVCastController) => {
+  avCastController = controller;
   console.info('Succeeded in getting AV cast controller.');
 });
 ```
@@ -2262,12 +2262,12 @@ getAVCastController(callback: AsyncCallback<AVCastController>): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 let avCastController: avSession.AVCastController;
-currentAVSession.getAVCastController((err: BusinessError, avcontroller: avSession.AVCastController) => {
+currentAVSession.getAVCastController((err: BusinessError, controller: avSession.AVCastController) => {
   if (err) {
     console.error(`Failed to get AV cast controller, code: ${err.code}, message: ${err.message}`);
     return;
   }
-  avCastController = avcontroller;
+  avCastController = controller;
   console.info('Succeeded in getting AV cast controller.');
 });
 ```
@@ -2313,7 +2313,7 @@ getOutputDevice(): Promise<OutputDeviceInfo>
 ```ts
 currentAVSession.getOutputDevice().then((outputDeviceInfo: avSession.OutputDeviceInfo) => {
   console.info(`Succeeded in getting output device, devices length: ${outputDeviceInfo.devices.length}`);
-})
+});
 ```
     
     
@@ -3565,7 +3565,7 @@ on(type: 'toggleFavorite', callback: (assetId: string) => void): void
      
 ```ts
 currentAVSession.on('toggleFavorite', (assetId: string) => {
-  console.info(`on toggleFavorite mode : ${assetId}`);
+  console.info(`on toggleFavorite, assetId : ${assetId}`);
 });
 ```
     
@@ -5288,7 +5288,7 @@ on(type:'playFromAssetId', callback: (assetId: number) => void): void
      
 设置媒体ID播放监听事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/e27fwjavQQWw8UcWIqKV-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/9VMY2c6ZQNaelLImFRXCrg/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 20开始废弃。建议使用[on('playWithAssetId')](#onplaywithassetid20)设置媒体ID播放监听事件。
       
@@ -5342,7 +5342,7 @@ off(type: 'playFromAssetId', callback?: (assetId: number) => void): void
      
 取消媒体ID播放事件监听。指定callback，可取消对应监听；未指定callback，取消所有事件监听。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ExdkECrKSJ6pcRTAoSE8Fg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/fgxcUsl2RmWsxDn4a4Cv0A/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 20开始废弃。建议使用[off('playWithAssetId')](#offplaywithassetid20)取消媒体ID播放事件监听。
       

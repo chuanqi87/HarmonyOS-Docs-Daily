@@ -6,7 +6,7 @@
     
 ArkWeb是多进程模型，分为应用进程、Web渲染进程、Web GPU进程、Web孵化进程和Foundation进程。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/vk9IdT5vTEeLag4A0ya2Zw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/EQsAnJ3FTkO7fHv1RIh0mA/note_3.0-zh-cn.png)      
       
 Web内核对内存大小的申请无限制约束。
      
@@ -14,7 +14,7 @@ Web内核对内存大小的申请无限制约束。
     
 图1 ArkWeb进程模型图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/14jcHF3tQzKd6N-yxC_SpQ/zh-cn_image_0000002810523986.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/vRNIoGHoQ5mG_R-E7Ad03A/zh-cn_image_0000002815738088.png)
     
      
 -       
@@ -68,7 +68,7 @@ Web渲染进程（应用可指定多Web实例间共享或独立进程）
        
        
 -         
-默认策略：移动设备上共享渲染进程以节省内存，2in1设备上独立渲染进程提升安全与稳定性。
+默认策略：手机上共享渲染进程以节省内存，平板和2in1设备上独立渲染进程提升安全与稳定性。
        
       
      
@@ -84,7 +84,7 @@ Web GPU进程（应用唯一）
 -       
 可通过[setRenderProcessMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setrenderprocessmode12)设置渲染子进程的模式，从而控制渲染过程的单进程或多进程状态。
       
-移动设备默认为单进程渲染，而2in1设备则默认采用多进程渲染。通过调用[getRenderProcessMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#getrenderprocessmode12)可查询当前的渲染子进程模式，其中枚举值0表示单进程模式，枚举值1对应多进程模式。若setRenderProcessMode接口传入的值不在[RenderProcessMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#renderprocessmode12)枚举值范围内，系统将自动采用多进程渲染模式作为默认设置。
+手机默认为单进程渲染，而平板和2in1设备则通常采用多进程渲染。通过调用[getRenderProcessMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#getrenderprocessmode12)可查询当前的渲染子进程模式，其中枚举值0表示单进程模式，枚举值1对应多进程模式。若setRenderProcessMode接口传入的值不在[RenderProcessMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#renderprocessmode12)枚举值范围内，系统将自动采用多进程渲染模式作为默认设置。
       
 ```TypeScript
 import { webview } from '@kit.ArkWeb';
@@ -107,7 +107,7 @@ struct WebComponent {
           try {
             webview.WebviewController.setRenderProcessMode(webview.RenderProcessMode.MULTIPLE);
           } catch (error) {
-            console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as     BusinessError).message}`);
+            console.error(`ErrorCode: ${(error as BusinessError).code}, Message: ${(error as BusinessError).message}`);
           }
         })
       Web({ src: 'www.example.com', controller: this.controller })

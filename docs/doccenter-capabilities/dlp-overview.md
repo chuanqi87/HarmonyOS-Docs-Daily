@@ -33,7 +33,7 @@ DLP管理应用部件：
 []()[]()
 #### 运作流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/L4vcVj-bROq6-1ZFB8pLnQ/zh-cn_image_0000002838484147.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/vyCp18NCQX2kcmiQ7dvz4g/zh-cn_image_0000002815578346.png)
  
 DLP文件生成
  

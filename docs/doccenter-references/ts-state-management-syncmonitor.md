@@ -8,7 +8,7 @@
     
 开发指南参考：[@SyncMonitor装饰器：状态变量修改同步监听](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-syncmonitor)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/P4hHigKXT4CwzRiBBtlomA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/nyeJ9LRUSUeKsCXt9jX6xQ/note_3.0-zh-cn.png)      
       
 从API version 23开始，支持该装饰器。
      
@@ -35,7 +35,7 @@ const SyncMonitor: MonitorDecorator
                
           | 错误码ID          | 错误信息        
                       
-          | 130001          | The path is invalid.        
+          | 130001          | @SyncMonitor failed to initialize, path type not valid, path(s) must be of type string        
              
      
      

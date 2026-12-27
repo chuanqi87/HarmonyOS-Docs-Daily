@@ -6,7 +6,7 @@
     
 订阅是指用户在购买自动续期订阅商品后，可以在一段时间访问App的增值功能或内容，并且会在订阅周期结束后自动续期（自动购买下一期服务）的能力。如果期间用户取消订阅，则订阅在当期结束后将不再自动续期。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/7CFzC7FtQLKbFT0Aemedtg/zh-cn_image_0000002838524803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/703lUUYrTsKb-hzqaCZk9w/zh-cn_image_0000002843778793.png)
     
      []()[]()     
 #### 配置自动续期订阅商品
@@ -123,7 +123,7 @@
      
 具体订阅状态的变化如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_H4EkCqvSuWLpnNCJoWDhQ/zh-cn_image_0000002810524900.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/BtUWfTWxRAWQ76-Kss97kA/zh-cn_image_0000002815739002.png)
     
     
      []()[]()     
@@ -131,7 +131,7 @@
      
 应用可以通过[iap.showManagedSubscriptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapshowmanagedsubscriptions)接口跳转到订阅页或订阅详情页，让用户管理订阅。用户亦可通过"设置">"华为账号">"付款与账单">"订阅"路径进入订阅页管理订阅。包括查看订阅、取消订阅、切换订阅、恢复订阅等。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/WRDRAitWR8uwcNYbmYOg_Q/zh-cn_image_0000002838484833.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/hxSW1wQgQKG4rO3ju1midw/zh-cn_image_0000002810364906.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/_Ldxt2w4QNO5D9dcAWY25A/zh-cn_image_0000002815579032.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/5zcSz8AASfCgQemyont5OA/zh-cn_image_0000002843858775.png)
     
     
      []()[]()     
@@ -141,9 +141,9 @@
      
 在订阅周期结束前24小时，IAP服务器会尝试向用户发起扣款以完成自动续期订阅商品的续期。若扣费失败，IAP服务器会在一定期限内重新尝试扣费，从而恢复订阅。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/nq9jTKMjRryEEHcCjgZNXg/zh-cn_image_0000002838524805.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/0Kv9x-F2RcaSlyfrZzvFzw/zh-cn_image_0000002843778795.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/BV-v-aaXQi2pOoDbBPns1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Be-__ofFRZSq0ZldIwWFMw/note_3.0-zh-cn.png)       
        
 因扣费失败而失效的订阅，系统将进入为期60天的自动扣费重试。
       
@@ -185,7 +185,7 @@
 - 优惠促销无使用次数限制。
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/kP9nOyMbQeuGrLPGuJuXHQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ihj6UZFLRKyymXwddWBg-A/note_3.0-zh-cn.png)         
          
 当前优惠促销涉及[生成优惠签名购买参数](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-server-subscribe-offer-sign)处理，推荐具备服务器的开发者接入使用。
         
@@ -215,7 +215,7 @@
 
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/oVM13rRjSWWvlhh7heuDBg/zh-cn_image_0000002810524902.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/K0cm-Ng-Rl2y3ZLpmwbiRw/zh-cn_image_0000002815739004.png)
       
      
      
@@ -237,7 +237,7 @@
      
 具体配置方法请参见[配置商品信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-config-product)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/_6SYZQAER4SeVbV8VfLx-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/-PEL4AvYRb261ksR5Hdthg/note_3.0-zh-cn.png)       
        
         
 -          

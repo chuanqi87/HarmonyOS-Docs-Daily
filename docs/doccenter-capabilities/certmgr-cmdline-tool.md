@@ -84,10 +84,10 @@ certmgr installUserCA ca_cert.pem
 # 安装成功时，输出证书URI
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/emNekpeETcKNrGiOH08jsA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/uX4pyTIdQq68PMpimL3xSQ/note_3.0-zh-cn.png) 
  
 
-- 使用-g参数安装到所有用户级（GlobalUser）目录时，受设备安全策略管控。设备安全策略可通过installGlobalUserCA_defaultConfig、enableInstallGlobalUserCA_userList和disableInstallGlobalUserCA_userList配置项控制是否允许当前用户安装所有用户级CA证书。
+- 使用-g参数安装到所有用户级（GlobalUser）目录时，受设备安全策略管控。设备安全策略可通过installGlobalUserCA_defaultConfig、enableInstallGlobalUserCA_userList和disableInstallGlobalUserCA_userList配置项控制是否允许当前用户安装所有用户级（GlobalUser）CA证书。
 
 - 安装证书时系统会拉起身份认证界面，认证界面标题会根据设备系统语言进行本地化显示。
 
@@ -226,11 +226,11 @@ certmgr installUserCA ca_cert.pem
  
 可能原因
  
-使用-g参数安装所有用户级CA证书时，当前用户被设备安全策略禁止管理全局用户CA证书。
+使用-g参数安装所有用户级（GlobalUser）CA证书时，当前用户被设备安全策略禁止管理所有用户级（GlobalUser）CA证书。
  
 处理步骤
  
-确认设备安全策略配置是否允许当前用户安装所有用户级CA证书。判定逻辑如下：
+确认设备安全策略配置是否允许当前用户安装所有用户级（GlobalUser）CA证书。判定逻辑如下：
  
 
 - disableInstallGlobalUserCA_userList：用户ID列表，以|分隔（如100|101）。当前用户ID在该列表中则禁止安装。
@@ -246,7 +246,7 @@ certmgr installUserCA ca_cert.pem
 []()[]()
 #### [h2]CM_CMD_ERR_INTERNAL_ERROR
 
-Internal error，报错提示：Install failed: Permission denied
+内部错误，报错提示：Install failed: Permission denied
  
 可能原因
  

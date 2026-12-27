@@ -11,7 +11,7 @@
      
 图1 地点详情
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/XoxotXkCQc-zco-914USMw/zh-cn_image_0000002838524933.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/jv0Rw4XMTDu9blUmLRHjsw/zh-cn_image_0000002815579162.jpg)
     
     
      []()[]()     

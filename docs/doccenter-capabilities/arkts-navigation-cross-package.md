@@ -248,7 +248,7 @@ export struct pageTwoTmp {
     .onBackPressed(() => {
       const popDestinationInfo = this.navPathStack.pop(); // 弹出路由栈的栈顶元素
       // $r('app.string.returnValue')需要替换为开发者所需的字符串资源文件，资源文件中的value值为“返回值”
-      hilog.info(DOMAIN, 'testTag', 'pop', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
+      hilog.info(DOMAIN, 'testTag', 'pop %{public}s %{public}s', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
         JSON.stringify(popDestinationInfo));
       return true;
     })
@@ -269,7 +269,7 @@ export struct pageOneTmp {
     .onBackPressed(() => {
       const popDestinationInfo = this.navPathStack.pop(); // 弹出路由栈的栈顶元素
       // $r('app.string.returnValue')需要替换为开发者所需的字符串资源文件，资源文件中的value值为“返回值”
-      hilog.info(DOMAIN, 'testTag', 'pop', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
+      hilog.info(DOMAIN, 'testTag', 'pop %{public}s %{public}s', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
         JSON.stringify(popDestinationInfo));
       return true;
     })
@@ -402,7 +402,7 @@ export struct ControlPanel {
        
 图1 HSP、HAR编译产物示意图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/O8PHebL4QomCNxMeonzOlQ/zh-cn_image_0000002838523223.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/W6gH3D8tSaO0UfPuPPIIiw/zh-cn_image_0000002843777215.png)
        
 在HAP的oh-package.json5配置文件中配置对HAR与HSP的依赖。
        
@@ -425,4 +425,4 @@ export struct ControlPanel {
        
 图2 Navigation跨包跳转示例
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0yeodz-xS6y8J-Sqd7Mx6Q/zh-cn_image_0000002810523320.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/b76QvKWSRNCBbxJpnd5L0Q/zh-cn_image_0000002815737426.gif)

@@ -13,7 +13,7 @@ HdsTabs组件是根视图容器，一般作为Page页面的根容器使用。Hds
      []()[]()     
 #### 导入模块
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/a6_6r-pmQWG2hNppedATuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/xi1QgFpqSia93BeBYO7qNQ/note_3.0-zh-cn.png)       
        
         
 - HdsTabsAttribute是用于配置HdsTabs组件属性的关键接口。6.0.1(21)及之前版本，导入HdsTabs组件后需要开发者手动导入HdsTabsAttribute，否则会编译报错。从6.0.2(22)版本开始，编译工具链识别到导入HdsTabs组件后，会自动导入HdsTabsAttribute，无需开发者手动导入。
@@ -653,7 +653,7 @@ style：分割线的样式。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/D0aDQeKeTOGr991a5SsYDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/h03v_06pTei61Ko_08iVhQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -701,7 +701,7 @@ barBackgroundStyle(backgroundStyle: Optional<HdsTabsBackgroundStyle>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/KvoxjM2kSyeH2LcFz4isuw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/CJfgCJbYSkGlBgRT73kJow/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1019,7 +1019,7 @@ false：不裁剪miniBarBuilder内容。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/-FA0rDh0S-iIreuSDtUxkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/zkVtGgEtRcuzcc_rMykdVQ/note_3.0-zh-cn.png)       
        
 迷你栏和页签栏处于左右布局场景时：
        
@@ -1829,7 +1829,7 @@ struct Index {
                
           | 常显          | 常隐          | 跟手        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/AfBSNycSQii1F4TQrtxeSw/zh-cn_image_0000002838486599.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/AvSF73tYRZ6widYcD97ywg/zh-cn_image_0000002810366672.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/mxMCLFP3R_6Egp4jjPRx5g/zh-cn_image_0000002838526571.gif)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JMxWiXQIQbu1BFl5Zbqhrg/zh-cn_image_0000002843780561.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/k7kA1vPrQemskGPZyZCV5Q/zh-cn_image_0000002815740772.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ttKCJzWJTjGtvOAja_S_jA/zh-cn_image_0000002815580802.gif)        
              
      
     
@@ -1877,7 +1877,7 @@ struct Index {
      
 效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Y5Y3f_59SiSD2-Py5hL64A/zh-cn_image_0000002810526668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/uqQMK0LmQHO8CwocT7E4WQ/zh-cn_image_0000002843860543.png)
     
     
      []()[]()     
@@ -1928,7 +1928,7 @@ struct Index {
      
 效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/BH9Wb0nlRG2XxvCcxH4vQg/zh-cn_image_0000002838486601.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/fIVBUl8ARI2xJaR6pjiCaA/zh-cn_image_0000002843780563.jpg)
     
     
      []()[]()     
@@ -1976,7 +1976,7 @@ struct Index {
      
 效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/4YZXW24BRm631pdXpyov3Q/zh-cn_image_0000002810366674.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Ks5vUIMaSxqcdtUlbBMlQg/zh-cn_image_0000002815740774.jpg)
     
     
      []()[]()     
@@ -2064,4 +2064,4 @@ struct Index {
      
 效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jGP9DSv5RIuCV32vNHFq3Q/zh-cn_image_0000002838526573.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/pM_eonLnTkqMtkBIzQQXPw/zh-cn_image_0000002815580804.gif)

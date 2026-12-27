@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-troubleshooting-0001)
 
 []()[]()  
-# UIAbility生命周期与启动问题定位
+# UIAbility启动退出问题排查与解决
  
 
 []()[]()
@@ -111,8 +111,6 @@ struct Index {
 
 应用启动后，在页面内容出现前显示黑屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/eIu9tVXuRWSNn30zBScVow/zh-cn_image_0000002797578507.png)
- 
  
 []()[]()
 #### [h2]定位过程
@@ -187,6 +185,115 @@ struct StartDemo {
 }
 ```
  
-效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/PhL60ugTRUCLWIBUUxSl0w/zh-cn_image_0000002768139012.png)
+[]()[]()
+#### 退出应用时的动画效果异常
+
+ 
+[]()[]()
+#### [h2]问题现象
+
+退出应用时，退出动效像闪退一样，而非由大变小的退出动画效果。
+ 
+ 
+[]()[]()
+#### [h2]定位过程
+
+
+- 排查应用的退出方式，直接采用killAllProcesses()方法会导致应用退出时动效异常。
+```ts
+import { UIAbility } from '@kit.AbilityKit';
+
+export default class MyAbility extends UIAbility {
+  onBackground() {
+    let applicationContext = this.context.getApplicationContext();
+    applicationContext.killAllProcesses();
+  }
+}
+```
+ 
+
+- 排查应用是否重写了onBackPress()方法，若应用在onBackPress()方法中采用同步退出方式会造成退出动效异常。
+```ts
+@Entry
+@Component
+struct IndexComponent {
+  @State textColor: Color = Color.Black;
+
+  onBackPress() {
+    new process.ProcessManager().exit(0);
+    return true;
+  }
+
+  build() {
+    Column() {
+      Text('Hello World')
+        .fontColor(this.textColor)
+        .fontSize(30)
+        .margin(30)
+    }.width('100%')
+  }
+}
+```
+ 
+
+ 
+ 
+[]()[]()
+#### 分析结论
+
+
+- killAllProcesses()方法会杀死应用所在的整个进程，立即结束应用的所有活动。这种退出方式无动画过渡，会造成退出时像闪退一样的动效异常。
+
+- 应用重写了onBackPress()方法，但在onBackPress()方法中采用同步退出方式，造成退出时像闪退一样的动效异常。
+
+ 
+ 
+[]()[]()
+#### 修改建议
+
+修改应用退出方式，建议使用terminateSelf()这种退出方式，它用于停止当前Ability自身，提供了动画过渡，用户体验较好。
+ 
+```ts
+import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
+@Entry
+@Component
+struct IndexComponent {
+  @State textColor: Color = Color.Black;
+  private context = this.getUIContext().getHostContext() as common.UIAbilityContext;
+
+  onPageShow() {
+    this.textColor = Color.Blue;
+    console.info('IndexComponent onPageShow');
+  }
+
+  onPageHide() {
+    this.textColor = Color.Transparent;
+    console.info('IndexComponent onPageHide');
+  }
+
+  onBackPress() {
+    this.textColor = Color.Red;
+    console.info('IndexComponent onBackPress');
+    this.context.terminateSelf((err: BusinessError) => {
+      if (err.code) {
+        // 处理业务逻辑错误
+        console.error(`terminateSelf failed, code is ${err.code}, message is ${err.message}`);
+        return;
+      }
+      // 执行正常业务
+      console.info('terminateSelf succeed');
+    });
+  }
+
+  build() {
+    Column() {
+      Text('Hello World')
+        .fontColor(this.textColor)
+        .fontSize(30)
+        .margin(30)
+    }.width('100%')
+  }
+}
+```

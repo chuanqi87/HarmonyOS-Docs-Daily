@@ -32,7 +32,7 @@
  
 图1 算子工程编译示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/B_srBF08T2aHGIw0J1RY0w/zh-cn_image_0000002810525278.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/aP0pZ16WSQCu_SfVgJPNmw/zh-cn_image_0000002843859153.png)
   
 []()[]()
 #### 编译步骤

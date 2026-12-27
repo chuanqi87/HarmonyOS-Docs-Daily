@@ -6,7 +6,7 @@
 
 编辑型标题栏，适用于多选界面或者内容的编辑界面，一般采取左叉右勾的形式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/4oywx3OuRsKLmy7oADaJKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/7ElKD8LXSbebiJxAjFATNg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -171,7 +171,7 @@ backgroundColor: '#00000000'
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/DPIfBA9WQMWnGe23c6UYgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/mHkwW0olR0C0fwfl0NVS5g/note_3.0-zh-cn.png) 
  
 入参对象不可为undefined，即EditableTitleBar(undefined)。
  
@@ -418,7 +418,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/-Ynj2rS4RDeFyoeoORkFjg/zh-cn_image_0000002810526226.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1KkS6jgMSF2cEMT5liRg5w/zh-cn_image_0000002843860101.png)
  
   
 []()[]()
@@ -525,7 +525,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/yAPp3fezR_ad1obXyD8LUA/zh-cn_image_0000002838486159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/PSpf1dH3RTKtE5RpyQDqyg/zh-cn_image_0000002843780121.png)
  
   
 []()[]()
@@ -590,7 +590,7 @@ struct Index1 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/buDDdwVSROeu_2Ihar55IQ/zh-cn_image_0000002810366232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/NaZ1b1_SSEiLPxWYpTc1Mg/zh-cn_image_0000002815740332.png)
  
   
 []()[]()
@@ -624,7 +624,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/lHvUAeg6ShSjl8vWBEG6_A/zh-cn_image_0000002838526131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/qoC6sazFRBW3RbupolHUwQ/zh-cn_image_0000002815580360.png)
  
   
 []()[]()
@@ -675,7 +675,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/rs01KaYfQoWWbq5MwQJEFQ/zh-cn_image_0000002810526228.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/LNi0gEkAT_KKT66qIt-DkQ/zh-cn_image_0000002843860103.png)
  
   
 []()[]()
@@ -746,4 +746,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/4OSIquOlQoyIN8aABnJDfQ/zh-cn_image_0000002838486161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/h4_KvowySAyA_xQf9pXBSQ/zh-cn_image_0000002843780123.png)

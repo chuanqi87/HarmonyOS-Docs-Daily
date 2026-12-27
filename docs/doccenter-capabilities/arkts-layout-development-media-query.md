@@ -228,7 +228,7 @@ screen and (device-type: tv) or (resolution < 2) ：表示包含多个媒体特�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/dKgh5zOSTLOGQ_V9PqMNvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/CxmZhDY9TiS7PsDS-CVaYg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -328,11 +328,11 @@ struct MediaQueryExample {
      
 图1 竖屏
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/3jRvzRKXR8yZx1onZDgn0g/zh-cn_image_0000002810523822.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/6ayxKeNBRdm1P3m_Pst5zg/zh-cn_image_0000002815737924.jpg)
      
 图2 横屏
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/q3DR7ht8Q_y1M-Z0Y9jbnA/zh-cn_image_0000002838483755.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/i9cTPlOuSxG9R3CHYU0yyw/zh-cn_image_0000002815577954.jpg)
      
 示例二使用媒体查询实现屏幕横竖屏切换时Flex组件的不同布局，竖屏时Flex采用垂直方向布局，横屏时采用水平方向布局。
      
@@ -435,8 +435,8 @@ struct ObtainMediaQueryFlex {
      
 图3 竖屏
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/lSqefvDXSQS26U7H03Bj2Q/zh-cn_image_0000002810363828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-8CDpiaUQxG_FBHxQC9i0w/zh-cn_image_0000002843857697.png)
      
 图4 横屏
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Rst-uMD7RieXIyAsg_us1Q/zh-cn_image_0000002838523725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4CzM-XMqTNKyXgxdKVwGAw/zh-cn_image_0000002843777715.png)

@@ -27,7 +27,7 @@
 []()[]()
 #### 效果图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/BS9uv04ZSRWBfTqE745BIQ/zh-cn_image_0000002838485085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/eI2er_WaRBmtULv57jCXvg/zh-cn_image_0000002843779047.png)
  
   
 []()[]()

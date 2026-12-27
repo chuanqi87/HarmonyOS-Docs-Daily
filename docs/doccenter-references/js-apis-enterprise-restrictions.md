@@ -38,7 +38,7 @@
 - 实现精细化的设备功能管控，平衡安全与使用体验。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/bFpMdrXIQQ-Eknsppq1MLA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/oo0xBKLvQv-QW29K9GkDYg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12 开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -63,7 +63,7 @@ setDisallowedPolicy(admin: Want, feature: string, disallow: boolean): void
      
 设置禁用/启用某特性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Ddg7abECTjmw7Rix5sXJMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/dVK7KwMmTLu2poJgJtEj2A/note_3.0-zh-cn.png)       
        
 本接口为设备级禁用策略，影响设备所有用户。如需针对特定用户设置禁用策略，请使用[setDisallowedPolicyForAccount](#restrictionssetdisallowedpolicyforaccountdeprecated)接口。
        
@@ -463,7 +463,7 @@ setDisallowedPolicyForAccount(admin: Want, feature: string, disallow: boolean, a
      
 替代接口： [restrictions.setDisallowedPolicyForAccount](#restrictionssetdisallowedpolicyforaccount)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/EeDdgKFASR6Jd2tLYOWWPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/dJo8woFYSBuHrRiv2YuTAA/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。
       
@@ -675,7 +675,7 @@ addDisallowedListForAccount(admin: Want, feature: string, list: Array<string>, a
      
 为指定用户添加禁止使用某特性的应用名单。指定用户下，添加到名单中的应用不允许使用指定的特性能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/svO6ch4mRKSQ1V_yeNnDvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/I5nrMj-5QtuYJdwHxuWW7g/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -759,7 +759,7 @@ removeDisallowedListForAccount(admin: Want, feature: string, list: Array<string>
      
 为指定用户移除禁止使用某特性的应用名单。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ht4sb5jaTXe-S2I4kue_SQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/y3wTTETfT1ebu-6Ni0QlHA/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -934,7 +934,7 @@ setUserRestriction(admin: Want, settingsItem: string, restricted: boolean): void
      
 替代接口： [restrictions.setUserRestriction](#restrictionssetuserrestriction)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Xh4QlMEaTte__85kgwVU9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/_Bdq-RiPR863fkFKqeOE9g/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。
       
@@ -1110,7 +1110,7 @@ setUserRestrictionForAccount(admin: Want, settingsItem: string, accountId: numbe
      
 替代接口： [restrictions.setUserRestrictionForAccount](#restrictionssetuserrestrictionforaccount)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/kfdifJ38SEabQK_FTPHZXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/JEaeIZOORRaXru-mmBoMLw/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。
       
@@ -1287,7 +1287,7 @@ setDisallowedPolicy(admin: Want, feature: FeatureForDevice, disallow: boolean): 
      
 设置禁用/启用指定设备特性，禁用后相关设备特性无法被使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/zkM3VEZeRQCCG8oAFZbHDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/mLNegzOARTK3bUyPuj8AUw/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。
       
@@ -1447,7 +1447,7 @@ setDisallowedPolicyForAccount(admin: Want, feature: FeatureForAccount, disallow:
      
 起始版本： 26.0.0
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/Zs9sIDvHTT2uqYTaQrXUUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/SaHG5799QiGb6TvYqP2w5g/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。
       
@@ -2282,12 +2282,6 @@ Wi-Fi连接时使用随机MAC能力，设置禁用后，连接Wi-Fi仅能使用�
 起始版本： 26.0.1
                  
              
-     
-     
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/EBtTCiyrTOSJpuzxKDWmYQ/note_3.0-zh-cn.png)       
-       
-"BYOD"列标识对应特性是否支持BYOD（Bring Your Own Device）场景：标记为"√"表示支持，标记为"×"表示不支持。
-      
      
     
     

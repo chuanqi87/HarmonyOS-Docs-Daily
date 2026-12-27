@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/y8kSmX3PThejh8AoIURx4Q/zh-cn_image_0000002810524236.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/T6KZ9TCsTiyq8tzAuyMpKA/zh-cn_image_0000002815738338.jpg)
      
 当不需要密码认证进行关闭数字盾申请时，则无需和Universal Keystore Kit交互，使用随机生成的challenge完成关闭数字盾操作。
     
@@ -43,7 +43,7 @@
      
 如图为需要进行密码认证的方式关闭数字盾服务时对应的TUI界面示例。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/D3-gEyjnRIm4p0KvxAo6UQ/zh-cn_image_0000002838484169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/qRPXGZyzSRG_EqfXn7rKbA/zh-cn_image_0000002815578368.png)
     
     
      []()[]()     

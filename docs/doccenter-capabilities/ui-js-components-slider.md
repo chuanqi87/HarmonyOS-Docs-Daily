@@ -30,7 +30,7 @@ slider为滑动条组件，用来快速调节音量、亮度等。具体用法�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/BCp2xmUBQXmnt799iYYncQ/zh-cn_image_0000002810523884.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ycQRe2NGQ1yJsV132Uc9XQ/zh-cn_image_0000002815737986.gif)
     
     
      []()[]()     
@@ -62,7 +62,7 @@ slider组件通过color、scrollbar-color、background-color样式分别为滑�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/7dx7BsJmQZS6ChquF6ngjQ/zh-cn_image_0000002838483817.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/6rywPT-ZTKSbaCoprSW0vg/zh-cn_image_0000002815578016.gif)
      
 通过添加min、max、value、step、mode属性分别为滑动条设置最小值、最大值、初始值、滑动步长和滑动条样式。
      
@@ -85,9 +85,9 @@ slider组件通过color、scrollbar-color、background-color样式分别为滑�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/_4Yq1N38RkaD-pmxUdrk5w/zh-cn_image_0000002810363890.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rrM2hk9dQu65Z0K-JPxWPw/zh-cn_image_0000002843857759.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/seINmtC-RDqYdRfTEPTwNQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/gFzaF-bQRXCe4iHUnr6rww/note_3.0-zh-cn.png)       
        
 mode属性为滑动条样式，可选值为：
        
@@ -155,7 +155,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/x4TrsN4uQmi5QTS0Ly1MHw/zh-cn_image_0000002838523787.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/CwUyXJl8SNeGrFmwvFTEug/zh-cn_image_0000002843777777.gif)
     
     
      []()[]()     
@@ -212,4 +212,4 @@ export default{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/LscNUVF3QVyOXeZYO91bEQ/zh-cn_image_0000002810523886.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/qoKV74aOQUeETLmtRpqk3w/zh-cn_image_0000002815737988.gif)

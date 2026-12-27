@@ -142,7 +142,7 @@ struct Solution2 {
  
 两种方案的实现效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/FyxUuG97Qaiw32fEKWWPvw/zh-cn_image_0000002802039479.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CTKsS8OoSUuJRqNT5Peagw/zh-cn_image_0000002802039479.png)
  
 若是想要设置导航栏，则需要在SystemBarProperties中给navigationBarColor、navigationBarContentColor赋值。
  
@@ -190,7 +190,7 @@ A：解决措施如下：
 - 监听到颜色切换后，手动使用[setWindowSystemBarProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowsystembarproperties9)设置状态栏字体颜色。
 
  
-关于深色模式适配，请参考[深色模式适配](https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-dark-mode-adaptation#section128661451172714)。
+关于深色模式适配，请参考[深色模式适配](https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-dark-mode-adaptation)。
  
 参考代码如下：
  

@@ -8,7 +8,7 @@ Flex是以弹性方式布局子组件的容器组件，能够高效地排列、�
     
 具体指南请参考[弹性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-flex-layout)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/P1n1RZjCQnOWaTbSBKEj9A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/dqZW1a6TSEugS1oo44Uvyg/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 7开始支持。后续版本如有新增内容将采用上角标单独标记该内容的起始版本。
@@ -324,7 +324,7 @@ struct FlexExample1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8gfZSXRRR5iBNhWPP48flQ/zh-cn_image_0000002810525672.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/SAyiXsc8QaKEdEFAm9vujw/zh-cn_image_0000002843859547.png)
     
     
      []()[]()     
@@ -376,7 +376,7 @@ struct FlexExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Au335jAKQuK9hRk6gsRmMg/zh-cn_image_0000002838485605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/wcvPi7OSQEaV-CY661fXIg/zh-cn_image_0000002843779567.png)
     
     
      []()[]()     
@@ -431,7 +431,7 @@ struct FlexExample3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/TC69en0aQ2ma4oMsVT9dLg/zh-cn_image_0000002810365678.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/U73SE-0-RlaqedbYqOG7-g/zh-cn_image_0000002815739776.png)
     
     
      []()[]()     
@@ -486,7 +486,7 @@ struct FlexExample4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/XdZfdViqT6--d4rXjZTKeg/zh-cn_image_0000002838525577.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/gAHE5nHmThep7SwVEjZW9Q/zh-cn_image_0000002815579806.png)
     
     
      []()[]()     
@@ -553,7 +553,7 @@ struct FlexExample5 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/GYQ_eHCTQ1mwCitX9RKO2Q/zh-cn_image_0000002810525674.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/FYN_aRo9TiWXzIbKxUw51g/zh-cn_image_0000002843859549.png)
     
     
      []()[]()     
@@ -606,7 +606,7 @@ struct FlexExample6 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/TPSwSQm5QxivJGHJHCAH2w/zh-cn_image_0000002838485607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/1zYd9P_1RgmzTdHia9abNQ/zh-cn_image_0000002843779569.png)
     
     
      []()[]()     
@@ -664,4 +664,4 @@ struct FlexExample7 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/pQn7vmk9QreHeSfnJDFQzQ/zh-cn_image_0000002810365680.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/BQsgRV8USXqBn3OzGj7YSg/zh-cn_image_0000002815739778.png)

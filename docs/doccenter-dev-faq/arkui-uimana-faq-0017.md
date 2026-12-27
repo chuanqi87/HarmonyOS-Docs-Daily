@@ -123,10 +123,6 @@ struct GridClick {
 }
 ```
  
-运行效果图如下所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/7KF4cB6vTESzjXJ34iZGZg/zh-cn_image_0000002765935784.png)
- 
 Q：Grid组件无法兼顾高度100%、子组件居中、拖拽事件三者同时存在。具体现象是：设置高度100%后，可以拖拽，但子项无法上下居中；如果想居中，就必须设置rowsTemplate和columnsTemplate，但没有拖拽动画。
  
 A：在EntryAbility设置全局背景色，实现沉浸式效果，示例代码如下：
@@ -288,19 +284,15 @@ struct gridDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/j07SnIo4Q9KTx0HdkRA13g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/o8UpnMYZRmexDn2kCteyuA/note_3.0-zh-cn.png) 
 
 此方法本质上是增加了一个GridItem子组件用于占满高度，保证其他GridItem子组件居中显示，所以针对拖拽时的索引值也要做出调整，上面例子将GridItem子组件添加在首位，所以对应的索引值需要-1。
  
 
  
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/3OEV4zrcQEu-9F4RAySTdg/zh-cn_image_0000002766095730.png)
- 
 Q：在开发过程中，Grid布局是构建页面结构的强大工具。特别是在复杂界面设计中，常需利用Grid布局实现单元格的灵活合并，以确保界面元素的精确对齐和响应式调整，从而提升体验。如何使用Grid单元格实现合并布局？预期效果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/bw3oWL4kTGGeuKH96HwVkQ/zh-cn_image_0000002766095732.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/kKDj2yQJTWWsiPo8PGyrPQ/zh-cn_image_0000002766095732.png)
  
 A：方案一：通过GridItem的行列跨度属性合并单元格。
  
@@ -324,7 +316,7 @@ A：方案一：通过GridItem的行列跨度属性合并单元格。
 - columnEnd：设置当前元素终点列号。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/WPMzQtRoQFWtcFJW9VDXKg/zh-cn_image_0000002766095736.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kq4Bi-JVQ1-gmDE9lKs_ng/zh-cn_image_0000002766095736.png)
  
 分析上图，这是一个五行四列的网格布局，其中编号1、2、3的网格占了整行（合并列），它们的元素起始列号为0，元素终点列号为3，如果设置了rowStart/rowEnd/columnStart/columnEnd，GridItem会占据指定的行数(rowEnd-rowStart+1)或列数(columnEnd-columnStart+1)。
  
@@ -406,7 +398,7 @@ struct GridMerge {
 - columnSpan：指定当前元素的占用列数。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/XjMtnFnMTfyaK3H4pHJYHQ/zh-cn_image_0000002795494297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/kseeGBnuTxGbtmtyV0yaGA/zh-cn_image_0000002795494297.png)
  
 分析上图，为了实现预期效果，可以对网格进行起始位置以及占用列数的设置，如编号1号的网格起始行号为0，起始列号也为0，占用行数为1，占用列数为4；编号9号的网格起始行号为4，起始列号为1，占用行数为1，占用列数为3。其余网格依次推理，更多示例代码详见：[固定行列Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例1固定行列grid)。
  
@@ -542,10 +534,6 @@ struct CustomGridItem {
   }
 }
 ```
- 
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/vKJA_7aWTtaoxrT5UqwkQg/zh-cn_image_0000002795494411.png)
  
 Q：如何实现长按图标后，拖动时手机发出震动；拖动图标时，图标样式可变，并且最终可以被拖到另外一个Grid？
  

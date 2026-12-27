@@ -21,7 +21,7 @@
      
 单版本是指数据在本地是以单个条目为单位的方式保存，当用户修改时，直接在这个条目上进行修改。在数据端端同步后多个设备全局只保留一份数据，多个设备的相同记录（主码相同）会按时间最新保留一条记录，数据不分设备，设备之间修改相同的key会覆盖。端端同步也以此为基础，按照它在本地被写入或更改的顺序将当前最新一次修改逐条同步至远端设备，常用于联系人、天气等应用存储场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/7mvFkF9yTkGh4Qtd9UjgNA/zh-cn_image_0000002810522998.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/PuWvKflHRSWVdWLLXfdprg/zh-cn_image_0000002843856879.jpg)
     
     
      []()[]()     
@@ -31,7 +31,7 @@
      
 底层按照设备的维度管理这些数据，多设备协同数据库支持以设备的维度查询分布式数据，但是不支持修改远端设备同步过来的数据。需要分开查询各设备数据的可以使用设备协同版本数据库。常用于图库缩略图存储场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ONuP5rIXSOme6FqO6yGOig/zh-cn_image_0000002838482933.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/O9siUAPQQzKWH9-Dr5Makw/zh-cn_image_0000002843776897.jpg)
     
     
      []()[]()     
@@ -61,7 +61,7 @@
      []()[]()     
 #### [h2]数据跨设备端端同步机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/aq7Tc5nwTFqpCSnZK3nuWg/zh-cn_image_0000002810363006.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/uVcvomqsRBa9tlOZYw7mEA/zh-cn_image_0000002815737108.jpg)
      
 如图所示，通过put、delete接口触发自动端端同步，将分布式数据通过通信适配层发送给对端设备，实现分布式数据的自动端端同步。
      
@@ -139,9 +139,9 @@
      
 此处以单版本键值型数据库跨设备数据端端同步的开发为例。以下是具体的开发流程和开发步骤。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/HhhqhmbCTdKpfok-Ix-Wgw/zh-cn_image_0000002838522905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/pI_vbmBaTZGyrdd4JYxS6w/zh-cn_image_0000002815577138.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/OtAh8Qm8QBuW6TlomribZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/RPRFG9rKRX6XYU9DP03-8w/note_3.0-zh-cn.png)       
        
 数据只允许向数据安全标签不高于对端设备安全等级的设备同步数据，具体规则可见[跨设备同步访问控制机制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/access-control-by-device-and-data-level#跨设备同步访问控制机制)。
       
@@ -369,7 +369,7 @@ public get = (() => {
        
 选择同一组网环境下的设备以及同步模式（需用户在应用首次启动的弹窗中确认选择同步模式），进行数据端端同步。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EiZPDfNRTDyf7aWtuKWzCw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/b6qP-dECSAiYz5XTNt15mw/note_3.0-zh-cn.png)         
          
 在手动端端同步的方式下，其中的deviceIds通过调用[devManager.getAvailableDeviceListSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributeddevicemanager#getavailabledevicelistsync)方法得到。
         

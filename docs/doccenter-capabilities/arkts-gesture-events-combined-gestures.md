@@ -90,9 +90,9 @@ struct sequenceIdentification {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/OTGfgBGkRLKoAkQ3NZD90g/zh-cn_image_0000002838483623.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/PSsb-lJ9QkCkwzaG91s9AQ/zh-cn_image_0000002815577824.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/J2WRsbmwT3CHUnhb6olC9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/lnzpokA0RtWbjnp1KAPHhA/note_3.0-zh-cn.png)       
        
 拖拽事件是一种典型的顺序识别组合手势事件，由长按手势事件和滑动手势事件组合而成。只有先长按达到长按手势事件预设置的时间后进行滑动才会触发拖拽事件。如果长按事件未达到或者长按后未进行滑动，拖拽事件均识别失败。
       
@@ -139,9 +139,9 @@ struct parallelRecognition {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SaKR0JfrSOis4GABEL16dw/zh-cn_image_0000002810363696.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/vUly0MwKTkKp0HP7b36Ifw/zh-cn_image_0000002843857567.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/t79BO_sSS2qms_O7zGVC0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/WFjSRbcYSaSv9Qs5L3u2wA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -204,9 +204,9 @@ struct MutualExclusion {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/YDG7iwKFSmC3Tb9hyt20Eg/zh-cn_image_0000002838523593.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/gQdoNMJbRYmyX92QdRcsmQ/zh-cn_image_0000002843777585.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/DvfCeLdHTXGDLmcWQuWsyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VM2tKqHsTEqIUQqdgWPxNQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -291,4 +291,4 @@ struct CombinedGestureDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/NNHMVWTLTH6s5ZvOUsaLpA/zh-cn_image_0000002810523692.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/7KjyJnaERVKrUJu2j9PrRA/zh-cn_image_0000002815737796.gif)

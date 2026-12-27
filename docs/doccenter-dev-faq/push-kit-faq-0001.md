@@ -23,7 +23,7 @@ A：在消息推送对接过程中，用于定位的错误码（状态码）主�
 
 - [80200001 认证错误](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-response#section80200001-认证错误)，常见于请求头中Authorization参数鉴权失败，建议排查方向：
 
-- 确认用于申请JWT Token的[服务账号密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-credential-0000002723016406)凭证中project_id、[推送请求接口URL](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-struct)中projectId与应用所属项目ID三者一致。
+- 确认用于申请JWT Token的服务账号密钥凭证中project_id、[推送请求接口URL](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-struct)中projectId与应用所属项目ID三者一致。
 
 - 请确认生成JWT Token的正确性后再推送消息，详情参见[基于服务账号生成鉴权令牌](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-jwt-token)。
 
@@ -42,7 +42,7 @@ A：在消息推送对接过程中，用于定位的错误码（状态码）主�
  
 
 - [80300007 所有Token都是无效的](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-response#section80300007-所有token都是无效的)，请根据响应消息中的提示，按关键词排查问题。例如，下面日志中的关键词为noPushTypeRight，表示没有发送对应push-type场景的权益，需要申请对应场景的权益。其他问题情况可参考[80300007](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-response#section80300007-所有token都是无效的)相关详细解析。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/V30dwx4YR4S5fgBCZ5aG5Q/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/brpQxbpaST-gENakBjqkeA/notice_3.0-zh-cn.png) 
 
 code=80300007,
  

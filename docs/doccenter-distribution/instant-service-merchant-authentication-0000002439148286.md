@@ -33,9 +33,9 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
 
 - 创建服务账号密钥文件。
-[]()[]()需在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上创建并下载推送服务API的服务账号密钥文件。凭证创建入口如下图所示，开发者须拥有该元服务、应用的“管理员”或“开发者”权限，选择“开发者级凭证”，创建“服务账号密钥“凭证。相关创建步骤请参见[API服务操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/start/api-0000001062522591#section3554194116341)。
+[]()[]()需在 HarmonyOS 开发者中心的上创建并下载服务账号密钥文件。凭证创建入口如下图所示，开发者须拥有该元服务、应用的“管理员”、“开发者”或“运营”权限，选择“开发者级凭证”，创建“服务账号密钥“凭证。相关创建步骤请参见[API服务操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/start/api-0000001062522591#section3554194116341)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/v_IkEc4DQNyYMbu-WtJUHg/zh-cn_image_0000002752481227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/bjG952KvSJeVN2G0D84Y7w/zh-cn_image_0000002843948301.png)
  
 申请的服务账号密钥样例文件形式可参考（文件内容已经经过脱敏处理）：
  
@@ -203,6 +203,6 @@ Content-Type: application/json;charset=UTF-8
 appId: 5981*****5845
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/3OfncY54SKSjPIdavSykbw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/6R5GVJKaStqZIb-1E2Ow0w/note_3.0-zh-cn.png) 
 
 Authorization格式：Bearer后面拼接空格，再拼接获取的鉴权信息。

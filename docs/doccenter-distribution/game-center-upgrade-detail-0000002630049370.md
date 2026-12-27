@@ -6,7 +6,7 @@
 
 若您想提升应用的下载转化率和市场曝光度，建议您时常更新在架应用详情。您无需更换软件包，通过升级同版本的方式即可更新应用的基本信息。升级审核通过后，应用详情更新成功。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/BPImVDnGSCaUzrHH5euNtg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/AHq0qvZQQzKQbTtg35xyLQ/caution_3.0-zh-cn.png) 
 
 若您的应用支持中、英等多个语种，更新应用图标/应用介绍截图/应用介绍内容时，请根据您的更新计划，先选择相应的语种，再对相应语种下的应用图标/应用介绍截图/应用介绍内容进行更新，否则会导致更新内容无法在您预期的语言模块下生效。
  
@@ -41,25 +41,25 @@
 - 在左上角的下拉列表中选择待更新的应用，进入应用详情页。
 
 - 在“分发 > 应用上架 > 版本信息”页面的右上角点击“升级”，左侧导航栏新增“新版本 - 准备提交”页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/B185uMFjTbSjra-Qr5jZCQ/zh-cn_image_0000002763976596.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/XG37jBgTQnSn6QjdE6gUTw/zh-cn_image_0000002834837673.png)
  
 
 
 
 - 点击左侧导航栏“应用信息”，更新应用详情，完成后点击“下一步”，系统进入“新版本 - 准备提交”页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/FaX0bE7HRsKw2x6AjkBz4Q/zh-cn_image_0000002793375127.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/70-Zqq4rSteYNP5WUXp1Jg/zh-cn_image_0000002834877655.png)
  
 
 
 
 - 在右侧“软件版本”下点击“去选择”，直接选择当前在架软件包，点击“确认选取”。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/B2W37LwyTBK90L49yn4hIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/JLXp_C3CRt6dUegOEHF38A/note_3.0-zh-cn.png) 
 
 此处务必选择在架软件包，如果选择上传与在架不同的软件包，即使versionCode没有变化也不支持同版本升级，必须[升级应用版本](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-upgrade-version-0000002660208653#section166011045192419)。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Atn1ECCKTQym7DH1eC9ASg/zh-cn_image_0000002793455341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/AAgW6iHISYKQK1Q1MBLLvA/zh-cn_image_0000002834837671.png)
  
 
 
@@ -73,13 +73,13 @@
 - 不加密：用户在客户端安装的软件包为不加密的，应用的启动速率较快。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/MvRV-FR_T2ON8zENGGebHA/zh-cn_image_0000002764136502.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/KsTBNq6ARP-JGHlXYWtkjg/zh-cn_image_0000002834877653.png)
  
 
-- 更新发布国家或地区、可本地化基础信息（应用介绍、一句话简介、新版本特性、素材）、付费情况等其它应用版本信息，具体请参见[发布HarmonyOS游戏](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-game-0000002364930906)。
+- 更新发布国家或地区、可本地化基础信息（应用介绍、一句话简介、新版本特性、素材）、付费情况等其它应用版本信息，具体请参见[发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-0000002271695230)。
 
 - 应用版本信息更新完成后，点击右上角“提交审核”，根据需要选择是否进行智能预检。系统提示当前版本提交软件包versionCode与在架版本versionCode相同，点击“确认提交”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/HHzuO33IRYW_hpDKostixg/zh-cn_image_0000002763976600.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/GsgHk6uwSO2In9mtOI_4SQ/zh-cn_image_0000002834837675.png)
  
 
 - 提交成功后，应用状态更新为“正在等待审核”，版本号不变。审核通过后，应用详情更新成功，用户在华为应用市场将看到最新的应用详情信息。

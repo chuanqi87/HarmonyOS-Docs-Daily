@@ -29,13 +29,23 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/zew9vLc4QXaPsIN2N4DXBQ/zh-cn_image_0000002838484281.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/uUDlLCOhTAa5aGYvHHdISw/zh-cn_image_0000002815578480.png)
      
       
 - 获取SpatialAudioManager： 调用[getSpatialAudioManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-car-service-audio-control#autoaudiogetspatialaudiomanager)()获取到SpatialAudioManager对象。
       
 - 设置座舱空间音频效果： 应用根据需要发起设置座舱空间音频效果的请求。
      
+    
+    
+     []()[]()     
+#### 约束与限制
+    
+    
+     []()[]()     
+#### [h2]权限限制
+     
+需要申请权限[ohos.permission.ACCESS_CAR_AUDIO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissionaccess_car_audio)。
     
     
      []()[]()     

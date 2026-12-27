@@ -58,11 +58,11 @@ struct loadFontSyncCard {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/C0fDPqBoSjaBaz7WurxZug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/b-IQ09c4Tzm7T9A5Nb9tww/note_3.0-zh-cn.png)       
        
         
 -          
-本地字体集可加载多个自定义字体，所有字体合计最大内存限制加载20MB。
+本地字体集可加载多个自定义字体，所有字体合计最大内存为20MB。
         
         
 -          
@@ -76,4 +76,4 @@ struct loadFontSyncCard {
      []()[]()     
 #### [h2]运行结果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/St0zlXWzRzuI_HkPXaFQaA/zh-cn_image_0000002838523993.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/nIZBMT5oTX6_icDXAScwOQ/zh-cn_image_0000002843777983.gif)

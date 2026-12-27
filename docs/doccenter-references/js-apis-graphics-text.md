@@ -28,7 +28,7 @@
 - [Run](#run)：文本排版单元，由TextLine类调用[getGlyphRuns()](#getglyphruns)接口获取。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/4G05eNmBRHSCqS8xAnuDVw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/sc0Wp4rqQfGz79UJOlPnGw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -367,7 +367,7 @@ getFontDescriptorsFromPath(path: string | Resource): Promise<Array<FontDescripto
      
 根据字体文件路径获取字体描述符数组。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/DINVoceJSX-xqoznVlNWzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/0mrkUZlLQiWXdmQTjn2iBg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2623,13 +2623,13 @@ struct Index {
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/j1B55PLhQWGWVPflmsZ5rQ/zh-cn_image_0000002810367038.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/XtgXHLDySTuXIwTobyRtUg/zh-cn_image_0000002815741138.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/uSiw_kRLRxCSx1FCQgPKZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Ys91gs3FRaigvAne2Id1yQ/note_3.0-zh-cn.png)       
        
 示意图展示了后三种对齐方式，前三种对齐方式在文本基线对齐方式上类似，比较位置是文本基线，即绿色线条部分。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5K43vbm-RWOKzL1CgqOB7g/zh-cn_image_0000002838526937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AaEU8LJRSP-fFgx9goonAA/zh-cn_image_0000002815581168.png)
       
      
     
@@ -2877,11 +2877,11 @@ struct Index {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/HcwwRefQSLef8B6TmOcxCw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/WvYkBZ7dT4GKgD6rF2914Q/note_3.0-zh-cn.png)       
        
 示意图展示了点击按钮后layout接口示例代码的运行结果。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/M-kF2FLjRLO3cabw9ygUsg/zh-cn_image_0000002810527034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/DkNczgrETc2Y94gcu43Hig/zh-cn_image_0000002843860909.png)
       
      
     
@@ -4667,7 +4667,7 @@ pushStyle(textStyle: TextStyle): void
      
 更新当前文本块的样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/OG9C-z8nQ1Oe5OZqlgB02g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/HDWOaPJqTWin21PGa-o9Vg/note_3.0-zh-cn.png)       
        
 更新当前文本块的样式，之后添加文字均采用该样式。
       
@@ -4728,7 +4728,7 @@ popStyle(): void
      
 弹出当前文本样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/KvhqouJ8RQK2VAFdx4wiOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/gJ4IBqlhS8qj8Jjfknn9lQ/note_3.0-zh-cn.png)       
        
 必须在调用[pushStyle()](#pushstyle)之后才能调用此方法。调用后，后续添加的文本将使用弹出前的文本样式。如果样式栈为空，将使用[ParagraphStyle](#paragraphstyle)中的textStyle作为默认样式。
       
@@ -5071,19 +5071,19 @@ struct Index {
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/6OILj0XsTZ2liNucy3tHtQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/8GslLwWVQB697K5uZzuzrg/note_3.0-zh-cn.png)       
        
 示意图展示文本行排版参数：width（包含左右空格的文本行宽度）、ascent（上升高度最高点）、descent（下降高度最低点）、leading（行间距）、top（当前行最高点）、baseline（字符基线）、bottom（当前行最低点）、next line top（下一行最高点）。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/93F5Ri1bTP2kCSMpYVP6wg/zh-cn_image_0000002838486967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Xblac0dVRDG0hn-OknXs2w/zh-cn_image_0000002843780931.png)
        
 示意图展示了字符串为" a b "的排版边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/o38IEYR9TAKuzfK0GiFkuw/zh-cn_image_0000002810367040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/XsY66jmDQkWZivB96jbSvQ/zh-cn_image_0000002815741140.png)
        
 示意图展示了字符串为"j"或"E"的排版边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8GUVq8rAQZK7qI5Ah78Zww/zh-cn_image_0000002838526939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/AzUA_2dcS8u5aZbCCHVsbg/zh-cn_image_0000002815581170.png)
       
      
     
@@ -5352,15 +5352,15 @@ getTypographicBounds(): TypographicBounds
      
 获取文本行的排版边界。文本行排版边界与排版字体、排版字号有关，与字符本身无关。例如字符串为" a b "，'a'字符前面有1个空格，'b'字符后面有1个空格，排版边界就包括行首和末尾空格的边界。例如字符串为"j"或"E"，排版边界相同，即与字符本身无关。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/1kWgLih7QO2fLNm1lRI9oA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/LS9Od7SaSFagWGLI5mjapw/note_3.0-zh-cn.png)       
        
 示意图展示了字符串为" a b "的排版边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/T2h3ybQuRMqtkKBWAZsFIg/zh-cn_image_0000002810367040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/0fmGgzUKRDeflkcSvUZBZw/zh-cn_image_0000002815741140.png)
        
 示意图展示了字符串为"j"或"E"的排版边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/XpsRqVXLTG6WnAjKewhSVQ/zh-cn_image_0000002838526939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/wthssO05Q-qvkDr7IR8PLA/zh-cn_image_0000002815581170.png)
       
      
      
@@ -5393,15 +5393,15 @@ getImageBounds(): common2D.Rect
      
 获取文本行的图像边界。文本行图像边界与排版字体、排版字号、字符本身都有关，相当于视觉边界。例如字符串为" a b "，'a'字符前面有1个空格，'b'字符后面有1个空格，用户在界面上只能看到"a b"，图像边界即为不包括带行首和末尾空格的边界。例如字符串为"j"或"E"，视觉边界不同，即与字符本身有关，"j"字符串的视觉边界宽度小于"E"字符串的视觉边界宽度，"j"字符串的视觉边界高度大于"E"字符串的视觉边界高度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/0Ka7S38BQ-WN1vytkt7tCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/U6oVcbhLTUWv7GSkAbYB7A/note_3.0-zh-cn.png)       
        
 示意图展示了字符串为" a b "的图像边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/KPv-tKyhRlKNM4Gne09i1g/zh-cn_image_0000002810527036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/iIsQZDddQcuT0E_jy9nVXQ/zh-cn_image_0000002843860911.png)
        
 示意图展示了字符串为"j"或"E"的图像边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Wywhp1xURMGtQUFYXSQVWg/zh-cn_image_0000002838486969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/-0FFUCUsQ_CyBvlX4UVIug/zh-cn_image_0000002843780933.png)
       
      
      
@@ -6028,15 +6028,15 @@ getImageBounds(): common2D.Rect
      
 获取该排版单元的图像边界，图像边界与排版字体、排版字号、字符本身都有关，相当于视觉边界，例如字符串为" a b "，'a'字符前面有1个空格，'b'字符后面有1个空格，用户在界面上只能看到"a b"，图像边界即为不包括带行首和末尾空格的边界。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fMw4LJzZT5-nrRxNzjAZOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/gBLn9J5bSfWcE6hbwgw5sw/note_3.0-zh-cn.png)       
        
 示意图展示了字符串为" a b "的图像边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/qvaDDF3-QiOkeEc1Jpq2dw/zh-cn_image_0000002810527036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/5Uy-A5swSSikSVJ7dRd_dQ/zh-cn_image_0000002843860911.png)
        
 示意图展示了字符串为"j"或"E"的图像边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Y0P1XQvkS86fxbC960k8iQ/zh-cn_image_0000002838486969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Eg3__V4vQaG3_cdCr2vS3w/zh-cn_image_0000002843780933.png)
       
      
      
@@ -6068,15 +6068,15 @@ getTypographicBounds(): TypographicBounds
      
 获取该排版单元的排版边界，排版边界与排版字体、排版字号有关，与字符本身无关，例如字符串为" a b "，'a'字符前面有1个空格，'b'字符后面有1个空格，排版边界就包括行首和末尾空格的边界。例如字符串为"j"或"E"，排版边界相同，即与字符本身无关。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/nKEnppUUSMe85tY07DrQIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1zqhPI7OTXGS667xc5w1nQ/note_3.0-zh-cn.png)       
        
 示意图展示了字符串为" a b "的排版边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/r5kPagXyQTum2EnQz_EKSA/zh-cn_image_0000002810367040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ojJuhnmUQbKBzm0B_UDp0g/zh-cn_image_0000002815741140.png)
        
 示意图展示了字符串为"j"或"E"的排版边界。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2m-u43L8Q4WL-NZQcqfrOA/zh-cn_image_0000002838526939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/xC4tNZG6T1C9VUI6OeUqrQ/zh-cn_image_0000002815581170.png)
       
      
      
@@ -6284,15 +6284,15 @@ function numberToRGBA(colorNum: number): common2D.Color {
      
 alignment为CENTER，location为200，文本为"12/t345"：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/eSKXuU5JQSCf4dVOGsta7A/zh-cn_image_0000002810367042.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/VDDzWCO2TW6cn-mJkYCCYg/zh-cn_image_0000002815741142.png)
      
 alignment为LEFT，location为100，文本为"abccccccccc/tdef"：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/HVnH3kOXRlGIAnnZ-MdIUg/zh-cn_image_0000002838526941.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/-M6pZeOMTDa_Y3_XW5aACw/zh-cn_image_0000002815581172.png)
      
 alignment为RIGHT，location为100，文本为"aabcdef/tg hi/tjkl/tmno/tp qr"：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/fbR6Ut-PThOewwhVMB5-sw/zh-cn_image_0000002810527038.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/AedVRENET4WTv4Lobvtlnw/zh-cn_image_0000002843860913.png)
     
     
      []()[]()     

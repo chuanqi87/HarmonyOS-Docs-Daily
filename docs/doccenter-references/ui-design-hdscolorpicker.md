@@ -299,4 +299,4 @@ struct ColorPickerExample {
 #### 效果展示
 
 执行上述示例中的代码，进行颜色选择，效果如下：
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/QiCw6TiJRdSRuWufheA0aQ/zh-cn_image_0000002810526672.gif)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/TKWakeRtSNK7h-vrqxw6pw/zh-cn_image_0000002843860547.gif)

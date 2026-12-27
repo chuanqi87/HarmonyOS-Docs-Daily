@@ -4,7 +4,7 @@
 # 创建弧形轮播 (ArcSwiper)（圆形屏幕推荐使用）
    
     
-ArcSwiper是弧形轮播组件，在圆形屏幕场景下使用，提供弧形轮播显示能力。具体用法请参考[ArcSwiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arcswiper)。
+从API版本18开始支持ArcSwiper。ArcSwiper是弧形轮播组件，在圆形屏幕场景下使用，提供弧形轮播显示能力。具体用法请参考[ArcSwiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arcswiper)。
     
 在使用ArcSwiper组件之前，需要在代码中先导入ArcSwiper模块。
     
@@ -54,7 +54,7 @@ ArcSwiper() {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/fJWWs2QjRT6DeEhzaM3gSg/zh-cn_image_0000002810523566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/dKv8zNXfRDKHlSv_4lJ_6w/zh-cn_image_0000002815737672.png)
       
       
 -        
@@ -74,7 +74,7 @@ ArcSwiper() {
 )
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/3bTkzxNiRqSV0HK-B2Rs_w/zh-cn_image_0000002838483499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/DQI3ILRiSheERqdhyHCBcA/zh-cn_image_0000002815577702.png)
       
      
     
@@ -158,7 +158,7 @@ export struct ArcSwiperToggle {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/cd-xN1jMSRWPoMIjT1YKjA/zh-cn_image_0000002810363572.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/B5R5ip65SMGvOvIQReE4ow/zh-cn_image_0000002843857445.gif)
       
       
 -        
@@ -214,7 +214,7 @@ ArcSwiper() {
 .vertical(false)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/j9QnKDGAR3eURjIa7lkB6A/zh-cn_image_0000002810523566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/mlqdV8LgQv6yJy83RuaDTw/zh-cn_image_0000002815737672.png)
       
       
 -        
@@ -229,7 +229,7 @@ ArcSwiper() {
 .vertical(true)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/YgNcuGhySNmXgM57NyGtWQ/zh-cn_image_0000002838523471.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/oSR2BYb9Qki8qLeaZGR61w/zh-cn_image_0000002843777463.png)
       
      
     
@@ -302,7 +302,7 @@ export struct ArcSwiperAction {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Q3Rnskb_Q--jDDL4HscXAQ/zh-cn_image_0000002810523568.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/8w--JiJgSc65TfZR8eQjCg/zh-cn_image_0000002815737674.gif)
     
     
      []()[]()     
@@ -366,4 +366,4 @@ export struct ArcSwiperSideSlip {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/V9aKXs6tQE2-q-7IreVacw/zh-cn_image_0000002838483501.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ksQTE2euTwuKvQ379F4U2g/zh-cn_image_0000002815577704.gif)

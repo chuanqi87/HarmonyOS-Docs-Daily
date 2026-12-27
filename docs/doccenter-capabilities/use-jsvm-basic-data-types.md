@@ -57,7 +57,7 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
  
   
 []()[]()
-#### [h2]OH_JSVM_GetValueUint32
+#### [h2]OH_JSVM_GetValueUint32()
 
 将JavaScript value转为JSVM模块中的uint32_t类型数据。
  
@@ -112,7 +112,7 @@ JSVM GetValueUint32 success: 123
  
   
 []()[]()
-#### [h2]OH_JSVM_GetValueInt32
+#### [h2]OH_JSVM_GetValueInt32()
 
 将JavaScript value转为JSVM模块中的int32_t类型数据。
  
@@ -166,7 +166,7 @@ JSVM GetValueInt32 success: -123
  
   
 []()[]()
-#### [h2]OH_JSVM_GetValueInt64
+#### [h2]OH_JSVM_GetValueInt64()
 
 将JavaScript value转为JSVM模块中的int64_t类型数据。
  
@@ -176,8 +176,8 @@ cpp部分代码：
 #include "napi/native_api.h"
 #include "ark_runtime/jsvm.h"
 #include "hilog/log.h"
-// ...
 
+// ...
 
 // OH_JSVM_GetValueInt64的样例方法
 static JSVM_Value GetValueInt64(JSVM_Env env, JSVM_CallbackInfo info)
@@ -192,7 +192,7 @@ static JSVM_Value GetValueInt64(JSVM_Env env, JSVM_CallbackInfo info)
     if (status != JSVM_OK) {
         OH_LOG_ERROR(LOG_APP, "JSVM GetValueInt64 fail");
     } else {
-        OH_LOG_INFO(LOG_APP, "JSVM GetValueInt64 success: %{public}d", result64);
+        OH_LOG_INFO(LOG_APP, "JSVM GetValueInt64 success: %{public}lld", result64);
     }
     return args[0];
 }
@@ -219,7 +219,7 @@ JSVM GetValueInt64 success: -123
  
   
 []()[]()
-#### [h2]OH_JSVM_GetValueDouble
+#### [h2]OH_JSVM_GetValueDouble()
 
 将JavaScript value转为JSVM模块中的double类型数据。
  
@@ -270,7 +270,7 @@ JSVM GetDouble success: -110.045600
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateInt32
+#### [h2]OH_JSVM_CreateInt32()
 
 根据int32_t数据创建JavaScript number对象。
  
@@ -322,7 +322,7 @@ JSVM CreateInt32 success: -20
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateUint32
+#### [h2]OH_JSVM_CreateUint32()
 
 根据uint32_t数据创建JavaScript number对象。
  
@@ -378,7 +378,7 @@ JSVM CreateUint32 success: 26
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateInt64
+#### [h2]OH_JSVM_CreateInt64()
 
 根据int64_t数据创建JavaScript number对象。如果需要表示JS超大数，建议使用BigInt接口。
  
@@ -388,8 +388,8 @@ cpp部分代码：
 #include "napi/native_api.h"
 #include "ark_runtime/jsvm.h"
 #include "hilog/log.h"
-// ...
 
+// ...
 
 // OH_JSVM_CreateInt64的样例方法
 static JSVM_Value CreateInt64(JSVM_Env env, JSVM_CallbackInfo info)
@@ -405,7 +405,7 @@ static JSVM_Value CreateInt64(JSVM_Env env, JSVM_CallbackInfo info)
     } else {
         int64_t number = 0;
         OH_JSVM_GetValueInt64(env, result, &number);
-        OH_LOG_INFO(LOG_APP, "JSVM CreateInt64 success: %{public}ld", number);
+        OH_LOG_INFO(LOG_APP, "JSVM CreateInt64 success: %{public}lld", number);
     }
     return result;
 }
@@ -432,7 +432,7 @@ JSVM CreateInt64 success: 2147483648
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateDouble
+#### [h2]OH_JSVM_CreateDouble()
 
 根据double数据创建JavaScript number对象。
  

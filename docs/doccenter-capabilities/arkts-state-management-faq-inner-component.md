@@ -108,7 +108,7 @@ struct Index {
      
 开发者可以在[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)中注册箭头函数，以此改变组件中的状态变量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/tS_ZUPZeSw6rZA2CZo8aGQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Q0vlz49_Q5a3Qzr5okBJSg/caution_3.0-zh-cn.png)       
        
 需要在[aboutToDisappear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttodisappear)中将注册的函数置空，以避免箭头函数捕获自定义组件的this实例，导致自定义组件无法被释放，从而造成内存泄漏。
       
@@ -851,7 +851,7 @@ struct Index {
      
 直接操作状态变量，三次触发计算函数，运行[耗时](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-inspector-profiler#trace调试能力)结果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/-wGeka8-T4OtynNsxQQH6w/zh-cn_image_0000002810363262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/kXezVdyHSJSc48tOcAblsg/zh-cn_image_0000002815737364.png)
      
 【正例】
      
@@ -898,7 +898,7 @@ struct Index {
      
 使用临时变量取代状态变量的计算，三次触发计算函数，运行耗时结果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/_fFvB71EQwewPEHvN6nptg/zh-cn_image_0000002838523161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/zs8KBZNCS9uOW-hnHe-JFA/zh-cn_image_0000002815577394.png)
      
 【总结】
      
@@ -1059,7 +1059,7 @@ struct MyComponent {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7_nfGjrbQyCJzRIfFy-IUg/zh-cn_image_0000002810523256.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Ohnq3ClOQN-RiIONprPuUQ/zh-cn_image_0000002843857137.gif)
      
 可以观察到在点击更改message之后，图片“闪烁”了一下，同时输出了组件的onAppear日志，这说明组件进行了重建。这是因为在更改message之后，导致LazyForEach中这一项的key值发生了变化，使得LazyForEach在reloadData的时候将这一项ListItem进行了重建。Text组件仅仅更改显示的内容却发生了重建，而不是更新。而尽管Image组件没有需要重新绘制的内容，但是因为触发LazyForEach的重建，会使得同样位于ListItem下的Image组件重新创建。
      
@@ -1208,7 +1208,7 @@ struct ChildComponent {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/4swrEnANTVSRh3Dt7edQlQ/zh-cn_image_0000002838483191.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/mSDL8YVuToWylaLPyaYkcQ/zh-cn_image_0000002843777155.gif)
      
 可以观察到UI能够正常刷新，图片没有“闪烁”，且没有输出日志信息，说明没有对Text组件和Image组件进行重建。
      
@@ -1276,7 +1276,7 @@ struct Page {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/7F2U2RE3SnKtA_KJjNKvAA/zh-cn_image_0000002810363264.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/WOOAUet-QAaQmFm2nSfVug/zh-cn_image_0000002815737366.gif)
      
 由于ForEach中生成的item是一个常量，因此当点击改变item中的内容时，没有办法观测到UI刷新，尽管日志表明item的值已改变（这体现在打印了“change font size”的日志）。因此，需要使用自定义组件，配合@ObjectLink来实现观测的能力。
      
@@ -1345,7 +1345,7 @@ struct Page {
      
 上述代码的运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/PYp0MkZ-S_Ghk301D0WrdQ/zh-cn_image_0000002838523163.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rxXlILdmTwyrz9kx10MLdQ/zh-cn_image_0000002815577396.gif)
      
 使用@ObjectLink接受传入的item后，使得TextComponent组件内的textStyle变量具有了被观测的能力。在父组件更改styleList中的值时，由于@ObjectLink是引用传递，所以会观测到styleList每一个数据项的地址指向的对应item的fontSize的值被改变，因此触发UI的刷新。
      

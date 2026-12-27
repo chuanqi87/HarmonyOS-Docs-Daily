@@ -96,11 +96,11 @@ async function checkPermissions(): Promise<void> {
        
 路径一：设置 > 隐私和安全 > 权限类型（如键盘输入辅助） > 某个应用
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ND2zfoTnS_CNo50ZRxIcyg/zh-cn_image_0000002810524192.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/6J6RTrCEQyyxJMmtTynrRg/zh-cn_image_0000002815738294.png)
        
 路径二：设置 > 应用和元服务 > 某个应用 > 权限类型（如键盘输入辅助）
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/pP8Cw92_Rk2nFrLxUi3wFA/zh-cn_image_0000002838484125.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Wd0XsNqMT-aGsVn59OIs3A/zh-cn_image_0000002815578324.png)
        
 应用在UIAbility的onWindowStageCreate()回调中调用[openPermissionOnSetting()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#openpermissiononsetting22)方法引导用户跳转到“设置”，或根据业务需要在UI中引导用户跳转到“设置”。
        
@@ -108,7 +108,7 @@ async function checkPermissions(): Promise<void> {
        
 效果展示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ab7_gQTCQc-pKva7P2qZMQ/zh-cn_image_0000002810364198.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/q_pCLW28SXOcYHr8IaXfbg/zh-cn_image_0000002843858067.png)
        
         
 -          

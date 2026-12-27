@@ -483,12 +483,6 @@ struct ListVisibleByH {
  
 
  
-效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/jPzetgCsRta4olHxP37-LA/zh-cn_image_0000002795262643.png)
- 
-
- 
 Q：在List组件中使用ListItemGroup的情况下，如何获取其中ListItem的索引值？
  
 A：onScrollIndex回调将ListItemGroup作为一个整体占一个索引值，不计算ListItemGroup内部ListItem的索引值，因此就会获取不到当前ListItemGroup内ListItem的索引值。可以用[onVisibleAreaChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-visible-area-change-event#onvisibleareachange)回调来监听ListItem的可见状态变化。
@@ -518,7 +512,7 @@ A：List组件控制滑动幅度和范围的方法如下：
  
 控制offsetRemain，滑动速度很缓慢，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/806ASPPuTuuVh2LbgZ9IWQ/zh-cn_image_0000002766024018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/kqiXrWGxSAOoE405mcuMuQ/zh-cn_image_0000002766024018.png)
  
 
 - onScrollIndex的入参firstIndex超过预期值时，表示已经滑动出了预期范围，用this.scroller.scrollToIndex()把滑动强制拉回到预期值。核心代码如下：
@@ -532,7 +526,7 @@ A：List组件控制滑动幅度和范围的方法如下：
  
 下滑超过10之后继续滑动，会强制跳回10，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/aziTbMY2TD2I4En6usFyBg/zh-cn_image_0000002795262887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/z4Fqlms8Q7KB-jtH2HrGaw/zh-cn_image_0000002795262887.png)
  
 全量代码如下：
  
@@ -671,17 +665,11 @@ struct ListChat {
  
 
  
-
-- 效果图：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/F0un30zAQcmNwIgffwtFIg/zh-cn_image_0000002795423231.png)
- 
-
- 
  
 场景二：消息列表从底部开始加载，点击按钮回到最新位置。
 
 - 实现原理：将List组件的[stackFromEnd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#stackfromend19)属性设置为true可以实现列表从底部开始布局加载，给[scrollEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolledge)绑定List底部边界，实现跳转回到最新位置。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/RrHDmVNOS46i1ihwOmvAfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/CxZOx07SQoiQlhmrZhLxSA/note_3.0-zh-cn.png) 
 
 属性stackFromEnd从API version 19开始支持使用。
  
@@ -744,10 +732,6 @@ struct ListBottom {
   }
 }
 ```
- 
-
-- 效果图：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/RvkE4MarQX-JtC-bGg8Jcw/zh-cn_image_0000002765865230.png)
  
 
  
@@ -845,7 +829,7 @@ struct ImageChatPage {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/xCjFOfjBQHi5A3CE4icq_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/giLfbVRaTJCKHZqkZtmjJw/note_3.0-zh-cn.png) 
 
 [scrollEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolledge)不能在aboutToAppear中调用（此时组件未完成渲染），应在onAppear回调或数据变化后的延迟回调中调用。
  
@@ -985,7 +969,7 @@ struct BindSheetTwoPage {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/MTl8gb8pSwqWJtjYEX8VJg/zh-cn_image_0000002795424595.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/lifRfzDPTR2KbiFzq5-k6A/zh-cn_image_0000002795424595.png)
  
 Q：如何通过List组件实现多标签页切换功能的界面？
  

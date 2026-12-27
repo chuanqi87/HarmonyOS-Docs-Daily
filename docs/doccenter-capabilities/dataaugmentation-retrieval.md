@@ -117,7 +117,7 @@ bm25算子：根据查询词在各字段中的命中情况，以bm25评分的加
      
 以多路召回结果作为输入，基于RRF算法实现多路召回结果的重排，并支持多路召回的每路进行权重配置。RRF算法通常会根据元素在各个召回策略中的排名来计算RRF得分。例如，对于一个元素在不同召回策略中的排名分别为_r_1,_r_2,⋯,r**n，其RRF得分可以通过以下公式来计算。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Pfwo4o4sTEuHSMRg8upuiw/zh-cn_image_0000002838484013.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qqxuJu1hT3aK9JR2ue1rpg/zh-cn_image_0000002815578212.png)
      
 其中_k_是一个常数，用于调整排名的影响程度。通过计算每个元素的RRF得分，将元素根据得分进行排序，得到结果列表。
     

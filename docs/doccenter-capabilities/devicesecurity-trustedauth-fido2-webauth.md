@@ -23,7 +23,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/4Ai0nZuUTxWHUC-nU7yv4A/zh-cn_image_0000002838484175.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/IEl0Mx-GSxSgjnyvYi6fzQ/zh-cn_image_0000002815578374.jpg)
      
 网页通过FIDO2实现数字盾认证时，需由调用方网页、浏览器、Online Authentication Kit（FIDO2）、配套的认证应用以及Device Security Kit共同协作完成。流程如下：
      
@@ -158,7 +158,7 @@ const publicKeyCredentialRequestOptions = {
 const assertion = await navigator.credentials.get(publicKeyCredentialRequestOptions);
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/uAbL4yx6TP-guBsBExOQEw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vRfZCOlNQeC7MJQvtF8JPQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -187,7 +187,7 @@ const digShieldAuthData = clientExtensionResults.authData;  // 数字盾认证�
 // response.clientDataJSON等）发送至FIDO服务器进行验证
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/aPcWTm1wS4aQfHxyQ257fg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/zLvnDIa8R6edVFc8vuXh2g/note_3.0-zh-cn.png)         
          
           
 -            

@@ -67,7 +67,7 @@
  
 若需要更简单的开发逻辑、更低的代码维护成本、更高的开发效率，仅ArkTS开发，请参考[《基于AVScreenCaptureRecorder实现屏幕录制（ArkTS）》](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avscreencapture-screen-recording-arkts)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/DNLx6ErMSuOY0NzJRk_Pvw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/hbmUL5NdTnON2iJSXsk8Yw/note_3.0-zh-cn.png) 
  
 在进行屏幕录制开发前需要申请相应权限：麦克风权限（ohos.permission.MICROPHONE）、后台长时任务权限（ohos.permission.KEEP_BACKGROUND_RUNNING）。其他权限可根据需要申请，例如：若需访问公共目录，则应申请公共目录的读写权限。
  
@@ -89,7 +89,7 @@
  
 案例展示图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Wvg5YrKsSuuyohz8RCq0jw/zh-cn_image_0000002810364546.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/kBWExmf8QXmiBlNeEOhHOw/zh-cn_image_0000002843858415.gif)
  
   
 []()[]()
@@ -97,7 +97,7 @@
 
 调用流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/0ifyasLcQ3mQDbHU_eVICA/zh-cn_image_0000002838524443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/1xDhbszMRiGCJhjYS2Koww/zh-cn_image_0000002843778435.png)
  
 当点击录制按钮时，会调用异步方法进行屏幕录制。关键过程如下：
  
@@ -458,7 +458,7 @@ async releaseFD() {
 
 本小节主要介绍通过C语言版本的API实现屏幕录制的另一种方法，即将录屏数据提取为码流，然后通过该码流合成视频文件。此方案需要将录屏的数据类型配置为OH_ORIGINAL_STREAM，实现过程较为复杂，涉及绑定音频和视频编码器以及封装器对数据进行处理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/0ZyFZAblQKWr2Pl8h07rZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/SOKqpwBEReqL8ndnZkYFiA/note_3.0-zh-cn.png) 
  
 本案例中，屏幕录制使用的是AVScreenCapture框架能力，音频流使用的是AudioCapturer创建的音频采集器录制，如需对音频流进行操作，需要修改AudioCapturer对应的相关配置。
   
@@ -468,7 +468,7 @@ async releaseFD() {
  
 案例展示图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/xMEcvHsOQYaory-jrFJstg/zh-cn_image_0000002810524542.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/4Jhso1WyTKCu0FWrbA5fHQ/zh-cn_image_0000002815738644.gif)
  
   
 []()[]()
@@ -476,7 +476,7 @@ async releaseFD() {
 
 调用流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/1s2o6tysRjO_weqvLfGIwg/zh-cn_image_0000002838484475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/lGVcGNdoTASxGvSph_8_rA/zh-cn_image_0000002815578674.png)
  
 当点击录制按钮时，系统会调用异步方法来执行屏幕录制。关键过程如下：
  
@@ -945,7 +945,7 @@ async releaseFD() {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/HaaEDzx9RGqswuJDDrVnqw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/TwOi2m9zRsmbRFPWwUSLcg/note_3.0-zh-cn.png) 
  
 AVScreenCapture在屏幕录制过程中无法动态调整参数。 若要实现动态调整参数，可以通过配置编码器来完成。
   

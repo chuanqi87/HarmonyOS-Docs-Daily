@@ -8,7 +8,7 @@
     
 在阅读@Prop文档前，建议开发者首先了解[@State](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)的基本用法。常见问题请参考[状态管理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/7fYY4XaaSbedJ2QagmZdzQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/6MvPshiaTrqZnxNtG8ofEQ/note_3.0-zh-cn.png)      
       
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -83,7 +83,7 @@ API version 11及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 初始化规则图示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/VmJcohhcSS68DJ-3n9Gw8A/zh-cn_image_0000002838523027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/O4HkCB0eTtSttlyJOVvh8A/zh-cn_image_0000002815577260.png)
     
     
      []()[]()     
@@ -232,7 +232,7 @@ this.title.push('3');
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/kKk3oTUyTFi_Y_7Ih5bC_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/7furG0mBQSqVSE9cwY3aFA/note_3.0-zh-cn.png)       
        
 @Prop同步数据源依赖于数据源所在组件的刷新，而应用进入后台后无法触发刷新，因此应用进入后台后，@Prop无法从数据源更新。在此场景下，若需即时数据同步，推荐使用@Link代替。
       
@@ -708,7 +708,7 @@ class Book {
      
 @Observed装饰的类的实例会被不透明的代理对象包装，此代理可以检测到包装对象内的所有属性更改。如果发生这种情况，此时，代理通知@Prop，@Prop对象值被更新。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/h9L1lxO6Qm6CROt54fyK3A/zh-cn_image_0000002810523122.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/UWkkKY64RCiR4i4jmJXdag/zh-cn_image_0000002843857003.gif)
     
     
      []()[]()     
@@ -791,7 +791,7 @@ struct MainProgram {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/qSM_ZWQ3RIiU5rgqiIW3mA/zh-cn_image_0000002838483057.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/JI4yp3HwTCetffJhtdon7A/zh-cn_image_0000002843777021.gif)
     
     
      []()[]()     
@@ -903,7 +903,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/M0drRch4SiOqPDGICtWhTQ/zh-cn_image_0000002810363130.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/CIhcFCBqTWyZ9NCJx7AZ1Q/zh-cn_image_0000002815737232.gif)
     
     
      []()[]()     
@@ -976,7 +976,7 @@ struct Child {
      []()[]()     
 #### [h2]装饰Map类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/l1pWsZzIQuCmDGl9tRB7TA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/jc3kLOwESi-Bdrqz6z-Naw/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Prop支持Map类型。
       
@@ -1038,7 +1038,7 @@ struct MapSample {
      []()[]()     
 #### [h2]装饰Set类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Vw2Hjb-PQCilQbmu8BWKcQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/0nFy-DDKQLKJ00nqogXNgg/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Prop支持Set类型。
       

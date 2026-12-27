@@ -8,7 +8,7 @@
  
 应用转移后，该应用的应用层面信息不会发生改变，包括：包名、APP ID、公钥指纹、OAuth 2.0客户端ID和之前配置的回调地址。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/gH58aVxgQAGENTehxmKS4g/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/4cbjwjQ-RnOkd4OSvKa6WQ/caution_3.0-zh-cn.png) 
 
 
 - 当前应用转移仅对账号信息做转移，此前接入的服务和申请的权限等可能无法成功转移，转入方需重新配置所有服务和功能，确保无误后再上架。
@@ -79,7 +79,9 @@
 []()[]()
 #### 操作流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qo_r3SSVQwC5NvMIhTTqJg/zh-cn_image_0000002764136712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/kxwxyhZcSiGTfQWnloVjsw/zh-cn_image_0000002820994273.png)
+ 
+
  
  
 []()[]()
@@ -95,13 +97,13 @@
 - 选择目标应用后，左侧导航栏选择“分发 > 应用上架 > 应用信息”。
 
 - 点击页面底部的“应用转移”，系统会自动检测应用是否符合转移条件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/GjX4VKg1TLWZ6b_LLZJ0JA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/OafPUhKcT4eXEbFAHmjyaA/note_3.0-zh-cn.png) 
 
 如果您的应用在转移流程中，则不能再申请应用转移。点击“应用转移”仅用于申请操作，若您想要查看审核情况，请参见“[查看应用转移进度](#section897674113113)”。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/ce-Ryoy9RgSSYZLiiDLzWw/zh-cn_image_0000002793375335.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/gwuhtc62SzqtPe2QcTdvbw/zh-cn_image_0000002820262673.png)
  
 
 - 若应用不符合转移条件，需根据提示进行处理，可参考[前提条件](#section1511853114505)排查原因。
@@ -111,9 +113,9 @@
 - 转入者ID：接收应用的开发者账号。
 
 - 转入者名称：接收应用的开发者名称。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/h7Z-UxxESIG4JVRR1v2wWw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/GwffVzVeQSi2wTeR-P3uiw/note_3.0-zh-cn.png) 
 
-您可以在“HarmonyOS 开发中心 > 开发者管理  > 用户与访问  > 开发者信息”页面查看转入者的名称。个人开发者应填写“个人基本信息”模块的“真实姓名”，企业开发者应填写“企业基本信息”模块的“法人姓名”。
+您可以在“HarmonyOS 开发中心 > 开发者管理  > 用户与访问  > 开发者信息”页面查看转入者的名称。个人开发者应填写“个人基本信息”模块的“真实姓名”，企业开发者应填写“企业基本信息”模块的“企业全称”。
  
 
  
@@ -123,11 +125,11 @@
 - 附件：补充应用转移原因的附件（大小在100MB以内的zip格式文件）。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/2Fd0PQRRROeG9MhWh0LJXg/zh-cn_image_0000002763976816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/P5kMjAgWSMOQDcqQ7GWLkw/zh-cn_image_0000002818836237.png)
  
 
 - []()[]()（可选）如果转出方需要撤回应用转移申请。在转入方尚未接收应用前，转出方可进入“[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)”的“应用审核”模块，在应用转移的对话框中点击“取消转移”即可。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/31KIh2grTEuS7dqqsS9xNA/zh-cn_image_0000002776100668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/K8tSRzvNSHOwDW0RKBJq2A/zh-cn_image_0000002791895216.png)
  
 
  
@@ -141,13 +143,13 @@
 - 转入方进入“[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)”页面。
 
 - 选择“应用审核”，点击“应用转移接受确认”，在对话界面，您可以点击“同意”或者“拒绝”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/7zz_F6rdTL6AlSK8oZyjhw/zh-cn_image_0000002763976812.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/qIPApkQfRiGO_IMAZuQFhQ/zh-cn_image_0000002792055678.png)
  
 
 - 如果您同意接收应用：
 
-- 在弹框的“版权资质文件”处上传版权和版号资质（大小在100MB以内的zip格式文件）。具体请参见《[资质审核要求](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/80301)》。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/RkpefhNaSo-MyrncDYssAw/note_3.0-zh-cn.png) 
+- 在弹框的“版权资质文件”处上传版权和版号资质文件（大小在100MB以内的zip格式）。具体请参见《[资质审核要求](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/80301)》。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Xjicrw6BRyG7q2b0yZlcEA/note_3.0-zh-cn.png) 
 
 
 - 若应用所属原公司已注销无法提供公章，或者个人开发者离职需转移至本公司却无法提供签名，还需要提供相关证明文件进行申请。
@@ -163,7 +165,7 @@
 - 点击“提交”，应用转移提交华为方审核。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ngv4kQF1T0ij7d7AYiFbMg/zh-cn_image_0000002763976818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Is5nz8n1Sl6eb2cOBLHldQ/zh-cn_image_0000002789796788.png)
  
 
 - 如果您拒绝接收应用：
@@ -173,7 +175,7 @@
 - 点击“提交”，应用转移流程结束。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/hxH7DfumS9e0RcFZLO7gaA/zh-cn_image_0000002793375345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/IySQcUlITQCcak55wUVdVg/zh-cn_image_0000002789796774.png)
  
 
  
@@ -183,11 +185,13 @@
 []()[]()
 #### [h2]查看应用转移进度
 
-进入“[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)”的“应用审核”模块，即可查看应用转移的全流程明细。您可以在此进行[取消转移](#ZH-CN_TOPIC_0000002660168715__zh-cn_topic_0000002793453919_li252310582117)、[接收应用](#section178699152820)等操作，同时了解转移情况，包括转入方确认状态、应用审核进度以及最终转移结果。
+进入“[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)”的“应用审核”模块，即可查看应用转移的全流程明细。您可以在此进行[取消转移](#ZH-CN_TOPIC_0000002660168715__zh-cn_topic_0000002789795000_li252310582117)、[接收应用](#section178699152820)等操作，同时了解转移情况，包括转入方确认状态、应用审核进度以及最终转移结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/TmnhBrj1QsWwRid2WAnNZQ/zh-cn_image_0000002776102876.png)“[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)”的“系统通知”模块也会同步反馈应用转移各节点的处理结果。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/dQoPBFoMRt69a18Owb87gA/zh-cn_image_0000002820981969.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/uYV5v7jxSS2eKDlZzYglCw/zh-cn_image_0000002805422607.png)
+“[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)”的“系统通知”模块也会同步反馈应用转移各节点的处理结果。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Lkzaqvs3R02unQlMIcDWew/zh-cn_image_0000002818836243.png)
  
  
 []()[]()
@@ -197,13 +201,13 @@
  
 转入方需在3个工作日内登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)重新提交应用审核并更新版权、版号等资质文件，审核通过后华为应用市场方能显示新的开发者名称。若未及时更新或更新的文件不符合华为应用市场资质审核标准，则华为应用市场有权下架该应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/JIxjyy9kTde8WJXohjrfnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/e4hx7RboTFWhte3Ch13Sdg/note_3.0-zh-cn.png) 
 
 如果转入方提交的资质审核被驳回，可查看[资质审核驳回申诉](#section220042035513)。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/RbhFX8jbRGSYOhyFahlQ8w/zh-cn_image_0000002793375343.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Y7pawwPRRhmW22mTU1IFxw/zh-cn_image_0000002789636838.png)
  
  
 []()[]()
@@ -215,11 +219,11 @@
 
 现象描述：使用Mac电脑进行应用转移，点击“应用转移”按钮时，Safari浏览器会阻止打开应用转移页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/rc2SDs5mSE-gStgU3Y5SDA/zh-cn_image_0000002763976822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/frmSXwf-R4iq-cnjtDaQsQ/zh-cn_image_0000002818956145.png)
  
 取消阻止后，打开的应用转移页面没有展示应用相关信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/h1759WEESOC8mCMl20l7pQ/zh-cn_image_0000002764136708.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/OEI8GyMHQCOdgFPhbTh2Rw/zh-cn_image_0000002818836249.png)
  
 解决方案：请重新点击“应用转移”按钮，进入应用转移页面；或者更换为Chrome浏览器进行应用转移操作。
  
@@ -240,21 +244,15 @@
   
   
  | 
-运营
+分发
    | 
-礼包管理
-   | 
-是
-  
- 
- | 
-活动管理
+测试用户
    | 
 是
   
  
  | 
-云开发
+开放能力配置
    | 
 认证服务
    | 
@@ -298,54 +296,6 @@
   
  
  | 
-增长
-   | 
-App Linking
-   | 
-否，需要重新配置/接入/集成
-  
- 
- | 
-推送服务
-   | 
-否，需要重新配置/接入/集成，同时需要开通新项目下的推送服务权益。
-  
- 
- | 
-Push用户增长
-   | 
-否，需要重新配置/接入/集成，同时需要开通新项目下的推送服务权益。
-  
- 
- | 
-社区管理
-   | 
-是
-  
- 
- | 
-质量
-   | 
-云测试
-   | 
-否，需要重新配置/接入/集成
-  
- 
- | 
-云调试
-   | 
-否，需要重新配置/接入/集成
-  
- 
- | 
-APMS
-   | 
-是
-  
- 
- | 
-构建
-   | 
 地图服务
    | 
 否，需要重新配置/接入/集成
@@ -382,13 +332,59 @@ APMS
   
  
  | 
-游戏多媒体
+质量和运维
+   | 
+云测试
+   | 
+否，需要重新配置/接入/集成
+  
+ 
+ | 
+云调试
+   | 
+否，需要重新配置/接入/集成
+  
+ 
+ | 
+APMS
    | 
 是
   
  
  | 
-高光时刻
+推广运营
+   | 
+App Linking
+   | 
+否，需要重新配置/接入/集成
+  
+ 
+ | 
+推送服务
+   | 
+否，需要重新配置/接入/集成，同时需要开通新项目下的推送服务权益。
+  
+ 
+ | 
+Push用户增长
+   | 
+否，需要重新配置/接入/集成，同时需要开通新项目下的推送服务权益。
+  
+ 
+ | 
+社区管理
+   | 
+是
+  
+ 
+ | 
+礼包管理
+   | 
+是
+  
+ 
+ | 
+活动管理
    | 
 是
   
@@ -402,7 +398,7 @@ APMS
   
  
  | 
-应用内购买服务（IAP Kit）
+应用内支付服务（IAP Kit）
    | 
 否，需要重新配置/接入/集成
   
@@ -414,18 +410,10 @@ APMS
    | 
 否，需要重新配置/接入/集成
   
- 
- | 
-分发
-   | 
-测试用户
-   | 
-是
-  
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/bXD2oJxERrWcG4ll9qR2Ig/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/CFJStF13SlWsYIYHmB6X-Q/note_3.0-zh-cn.png) 
 
 部分服务需手动开通后才能使用，若应用转移后仍需使用该服务，请接收方至页面操作开通服务。（应用转移不影响已上架历史版本的使用。）
  
@@ -502,7 +490,7 @@ APMS
   
  
  | 
-运营
+推广运营
    | 
 用户运营
    | 
@@ -543,8 +531,8 @@ APMS
 
 若转入方提交的资质审核文件被驳回，系统将在应用转移的对话界面发送反馈渠道，您可点击“申诉”链接进行申诉。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/m_w39BkYTJ-iR0yIIjyfig/zh-cn_image_0000002763976808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Rd8w6FToSbu_XmoWrgNu1g/zh-cn_image_0000002789636854.png)
  
-在新建申诉页面，根据页面引导填写信息后，点击“提交”。
+在新建申诉页面，根据页面引导填写信息后，点击“提交”即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bZ5Y0aGcTgi0F5ro2OHbhw/zh-cn_image_0000002805300615.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/241ySt9eRjuxqs6Db_aeKg/zh-cn_image_0000002789636846.png)

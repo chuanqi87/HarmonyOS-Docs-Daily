@@ -13,7 +13,7 @@
      
 图1 文档扫描示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/_MCM69DVTEKsxrkg7Gzghg/zh-cn_image_0000002810525358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/8mgv27-bTZqt0TsMBxsHUA/zh-cn_image_0000002843859233.png)
     
     
      []()[]()     

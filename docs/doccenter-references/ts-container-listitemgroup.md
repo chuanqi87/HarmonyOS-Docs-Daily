@@ -38,7 +38,7 @@ ListItemGroup的预加载是指除了加载显示区域内的子组件外，还�
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/1Gyst6ZaSLO6UiUAo2F6ZA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/qVm9074MSjauPNX6mN-j6w/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 9开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -273,7 +273,7 @@ childrenMainSize(value: ChildrenMainSize)
      
 设置ListItemGroup组件的子组件在主轴方向的大小信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/5Vt2PlWFQpK7EAyzwC-YEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/I4lU-vnGSCCcZihqaSosMA/note_3.0-zh-cn.png)       
        
         
 - 当List组件的子组件包含ListItemGroup时，必须同时给List组件和每个ListItemGroup组件设置childrenMainSize属性。ListItemGroup通过该属性提供其子组件在主轴方向的大小信息，用于使List组件的childrenMainSize属性正常生效。
@@ -503,7 +503,7 @@ struct ListItemGroupExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Cz0Z9-dSRpyL5L0dsDBmoA/zh-cn_image_0000002810525702.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/d57IvgoLQxOvicnCQZ7zLw/zh-cn_image_0000002843859577.gif)
     
     
      []()[]()     
@@ -567,7 +567,7 @@ interface ArrObject {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/kz4Yb3NASyWTNg_B8DttDg/zh-cn_image_0000002838485635.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/FfJmiGOgQwK_koPSGt-nhA/zh-cn_image_0000002843779597.jpeg)
     
     
      []()[]()     
@@ -707,7 +707,7 @@ struct ListItemGroupExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ST4hczzvSwOQgPWtMlkx8g/zh-cn_image_0000002810365708.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/WpOGIpsuQMqn6wJpKpfl8Q/zh-cn_image_0000002815739806.gif)
     
     
      []()[]()     
@@ -873,7 +873,7 @@ struct ListItemGroupExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/NiWGlpS2RXmGO75B_MwmOQ/zh-cn_image_0000002838525607.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/3QJyN6LRSP22TLwd0FmOrg/zh-cn_image_0000002815579836.gif)
     
     
      []()[]()     
@@ -950,4 +950,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/nfPa39P_S_SfV0sPokcEFw/zh-cn_image_0000002810525704.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/UqQ4aAPzSrGZCq8TeQLOaA/zh-cn_image_0000002843859579.gif)

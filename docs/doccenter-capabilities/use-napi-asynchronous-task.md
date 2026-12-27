@@ -31,13 +31,13 @@ napi_queue_async_work接口使用uv_queue_work能力，并管理回调中napi_va
      
 异步调用支持callback和Promise两种方式，选择哪种方式由开发者决定。以下是两种方式的示例代码：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/NYWzGoBDTCurzBZg8j0B0Q/zh-cn_image_0000002810365386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/AK3pxCEaQzKKEkLO66IfAw/zh-cn_image_0000002815739484.png)
     
     
      []()[]()     
 #### 使用Promise方式示例
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/5S4ZzCmxQ_qDtfxFvQb4Iw/zh-cn_image_0000002838525285.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_I04c4prQHqoEWV7GQmlkA/zh-cn_image_0000002815579514.png)
      
       
 -        
@@ -188,7 +188,7 @@ testNapi.asyncWork(1024).then((result: number) => {
      []()[]()     
 #### 使用callback方式示例
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/bxqvy7scTveFjT1YNX3ffg/zh-cn_image_0000002810525382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/2m4xRUD1Q-qpokMwG3ghvQ/zh-cn_image_0000002843859257.png)
      
       
 -        

@@ -6,7 +6,7 @@
     
 PhotoAccessHelper提供图片和视频资源的访问管理能力，支持获取、创建、删除媒体资产，管理相册，监听资产变化等操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_v_HOfWCQE-vJp0mJjkyFA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/kSKGRLUKTzybt9EDrO8sBg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -1039,11 +1039,11 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
       return;
     }
   let onCallback1 = (changeData: photoAccessHelper.ChangeData) => {
-      console.info('onCallback1 success, changData: ' + JSON.stringify(changeData));
+      console.info('onCallback1 success, changeData: ' + JSON.stringify(changeData));
     // file had changed, do something.
   }
   let onCallback2 = (changeData: photoAccessHelper.ChangeData) => {
-      console.info('onCallback2 success, changData: ' + JSON.stringify(changeData));
+      console.info('onCallback2 success, changeData: ' + JSON.stringify(changeData));
     // file had changed, do something.
   }
   // 注册onCallback1监听。
@@ -1308,7 +1308,7 @@ showAssetsCreationDialog(srcFileUris: Array<string>, photoCreationConfigs: Array
      
 弹框需显示应用名称，但无法直接获取。因此，调用此接口时，开发者需确保[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中的abilities标签已配置label和icon项。需要注意的是，图标不受abilities标签中的icon项影响，不支持修改。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/z6Dl_t67SheuMda42v25zA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Jm2fofyFTCWFf5hXuPFU-A/note_3.0-zh-cn.png)       
        
         
 - 当传入URI为沙箱路径时，可正常保存图片/视频，但无界面预览。
@@ -1423,7 +1423,7 @@ showAssetsCreationDialogEx(srcFileUris: Array<string>, creationSettings: Array<C
      
 调用接口显示保存确认弹窗。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rtw6Wg-NQPaigG61sB1DJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ygtjV4ntT7u5LEMGKPmK5g/note_3.0-zh-cn.png)       
        
         
 - 与showAssetsCreationDialog的区别：showAssetsCreationDialogEx使用CreationSetting配置，showAssetsCreationDialog使用PhotoCreationConfig配置。
@@ -1523,7 +1523,7 @@ showSingleAssetCreationDialogEx(srcFileUri: string, creationSetting: CreationSet
      
 针对单个图片/视频调用接口显示保存确认弹窗。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZfpXbywQSxOxYkanmsym_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Tuht6khXQRuNrPY9JnY5uQ/note_3.0-zh-cn.png)       
        
         
 - 与showAssetsCreationDialog的区别：showSingleAssetCreationDialogEx仅支持保存单个资产，showAssetsCreationDialog支持批量保存图片（最多100张）。如需保存单个资产且控制图片显示方式，可使用showSingleAssetCreationDialogEx。
@@ -1634,7 +1634,7 @@ createAssetWithShortTermPermission(photoCreationConfig: PhotoCreationConfig): Pr
      
 在用户"同意"后的5分钟之内，同一个应用再次调用接口，支持无需弹框确认自动返回已授权的uri给应用，支持应用保存图片/视频。退出应用会结束授权，再次进入需要重新弹出弹框进行确认授权。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cVN9IZoGS32A0ScAKOfT6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/HLcTPK7sRhyHkIaoWItYXQ/note_3.0-zh-cn.png)       
        
 与createAssetWithShortTermPermissionEx的区别：createAssetWithShortTermPermission使用PhotoCreationConfig配置；createAssetWithShortTermPermissionEx使用CreationSetting配置。
       
@@ -1740,7 +1740,7 @@ createAssetWithShortTermPermissionEx(creationSetting: CreationSetting): Promise<
      
 应用调用该接口后，系统会首次拉起保存确认弹框。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dYdHfwBJSdWElVNNC-5Sug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/5ZYUMpU0TBmP3_ViJDsKkw/note_3.0-zh-cn.png)       
        
         
 - 与createAssetWithShortTermPermission的区别：createAssetWithShortTermPermissionEx使用CreationSetting配置，createAssetWithShortTermPermission使用PhotoCreationConfig配置。
@@ -1800,7 +1800,7 @@ requestPhotoUrisReadPermission(srcFileUris: Array<string>): Promise<Array<string
      
 从HarmonyOS 3.1/4.0进入HarmonyOS 5.0时，调用接口给未授权的URI进行授权，返回已创建并授予保存权限的URI列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/-J_lQeTJQR6P00nDvWG6mg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yQLA2MjHSwaT-j7jsGgIuw/note_3.0-zh-cn.png)       
        
 与requestPhotoUrisReadPermissionEx的区别：requestPhotoUrisReadPermission仅返回已授权的URI列表；requestPhotoUrisReadPermissionEx返回RequestReadPermissionResult，包含已授权URI列表和无效URI列表，便于开发者识别无效URI。从API版本23开始，优先使用requestPhotoUrisReadPermissionEx以获得更完整的授权结果。
       
@@ -2089,11 +2089,11 @@ phAccessHelper的创建请参考[photoAccessHelper.getPhotoAccessHelper](https:/
 import { dataSharePredicates } from '@kit.ArkData'
 
 let onCallback1 = (changeData: photoAccessHelper.PhotoAssetChangeInfos) => {
-    console.info('onCallback1 success, changData: ' + JSON.stringify(changeData));
+    console.info('onCallback1 success, changeData: ' + JSON.stringify(changeData));
   // file had changed, do something.
 }
 let onCallback2 = (changeData: photoAccessHelper.PhotoAssetChangeInfos) => {
-    console.info('onCallback2 success, changData: ' + JSON.stringify(changeData));
+    console.info('onCallback2 success, changeData: ' + JSON.stringify(changeData));
   // file had changed, do something.
 }
 
@@ -2174,11 +2174,11 @@ phAccessHelper的创建请参考[photoAccessHelper.getPhotoAccessHelper](https:/
 import { dataSharePredicates } from '@kit.ArkData'
 
 let onCallback1 = (changeData: photoAccessHelper.PhotoAssetChangeInfos) => {
-    console.info('onCallback1 success, changData: ' + JSON.stringify(changeData));
+    console.info('onCallback1 success, changeData: ' + JSON.stringify(changeData));
   // file had changed, do something.
 }
 let onCallback2 = (changeData: photoAccessHelper.PhotoAssetChangeInfos) => {
-    console.info('onCallback2 success, changData: ' + JSON.stringify(changeData));
+    console.info('onCallback2 success, changeData: ' + JSON.stringify(changeData));
   // file had changed, do something.
 }
 
@@ -2262,11 +2262,11 @@ phAccessHelper的创建请参考[photoAccessHelper.getPhotoAccessHelper](https:/
 import { dataSharePredicates } from '@kit.ArkData'
 
 let onCallback1 = (changeData: photoAccessHelper.AlbumChangeInfos) => {
-    console.info('onCallback1 success, changData: ' + JSON.stringify(changeData));
+    console.info('onCallback1 success, changeData: ' + JSON.stringify(changeData));
   // file had changed, do something.
 }
 let onCallback2 = (changeData: photoAccessHelper.AlbumChangeInfos) => {
-    console.info('onCallback2 success, changData: ' + JSON.stringify(changeData));
+    console.info('onCallback2 success, changeData: ' + JSON.stringify(changeData));
   // file had changed, do something.
 }
 
@@ -2347,11 +2347,11 @@ phAccessHelper的创建请参考[photoAccessHelper.getPhotoAccessHelper](https:/
 import { dataSharePredicates } from '@kit.ArkData'
 
 let onCallback1 = (changeData: photoAccessHelper.AlbumChangeInfos) => {
-    console.info('onCallback1 success, changData: ' + JSON.stringify(changeData));
+    console.info('onCallback1 success, changeData: ' + JSON.stringify(changeData));
   // file had changed, do something.
 }
 let onCallback2 = (changeData: photoAccessHelper.AlbumChangeInfos) => {
-    console.info('onCallback2 success, changData: ' + JSON.stringify(changeData));
+    console.info('onCallback2 success, changeData: ' + JSON.stringify(changeData));
   // file had changed, do something.
 }
 
@@ -2433,7 +2433,7 @@ createDeleteRequest(uriList: Array<string>, callback: AsyncCallback<void>): void
      
 创建一个弹出框来删除照片，删除的文件进入到回收站，使用callback方式返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/1h8891CfTcGnqw8An5JmBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/XKhcwbS4StiKvuisCvEg2A/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 11开始废弃。建议使用[MediaAssetChangeRequest.deleteAssets](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-mediaassetchangerequest#deleteassets11-1)替代。
       
@@ -2521,7 +2521,7 @@ createDeleteRequest(uriList: Array<string>): Promise<void>
      
 创建一个弹出框来删除照片，删除的文件进入到回收站，使用Promise方式返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/TSE-NmkGQRS45Tuq5oWm9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/V1_foXpBQw2Iyv2EMet1tg/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 11开始废弃。建议使用[MediaAssetChangeRequest.deleteAssets](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-mediaassetchangerequest#deleteassets11-1)替代。
       

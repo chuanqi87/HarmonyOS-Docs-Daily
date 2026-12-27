@@ -6,7 +6,7 @@
     
 ContainerReader是容器断点组件，用于在动态场景下根据容器尺寸获取断点信息并进行响应式布局。该组件通过[双向绑定](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-binding#系统组件参数双向绑定)实时返回容器的尺寸和断点，使开发者能够基于容器尺寸进行差异化的组件创建和布局。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/4ji1-rn6TaGv1C63aVNNkw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7JaC2JopSMWOyjCfIf8cQw/note_3.0-zh-cn.png)      
       
        
 - 使用ContainerReader时，ContainerReader父组件不要依赖其子组件确定自身尺寸。
@@ -269,7 +269,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/umcD3XRmT-C8bAxBZw7x6Q/zh-cn_image_0000002838485617.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/n0-QCJKOS2-he1eGwkDzaw/zh-cn_image_0000002843779579.gif)
     
     
      []()[]()     
@@ -346,7 +346,7 @@ struct Index {
      
 通过单击按钮改变父容器的宽度，返回不同的宽度断点值，从而调整布局方向。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/xHuiSf7jTY-60FFzAvzKnw/zh-cn_image_0000002810365690.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/1UAKSWQ4SB6PGmvVBEHnvw/zh-cn_image_0000002815739788.gif)
     
     
      []()[]()     
@@ -433,4 +433,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/1KJZPCKxTDOYpqoh1Bn5yA/zh-cn_image_0000002838525589.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Lk-Brie0RHauBZDr6sosiw/zh-cn_image_0000002815579818.gif)

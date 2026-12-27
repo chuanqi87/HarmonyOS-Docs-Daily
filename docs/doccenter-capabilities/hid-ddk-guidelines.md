@@ -39,7 +39,7 @@ DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发�
      
 图1 HidDdk调用原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/7Dlr0qjDSOuKQlm3eO5ggQ/zh-cn_image_0000002810364358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/DUZl2fT8Q5a0uZoBjt3N9Q/zh-cn_image_0000002843858227.png)
     
     
      []()[]()     

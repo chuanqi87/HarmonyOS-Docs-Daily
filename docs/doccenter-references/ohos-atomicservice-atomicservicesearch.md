@@ -6,7 +6,7 @@
 
 AtomicServiceSearch为开发者提供满足定制化需求的功能，内容包括默认显示的搜索区、可自定义的选择区和功能区（最多两个）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/pnbX-SnCRn27eQ4QQGox3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/0hqbjmUrTdefZnpQYghqeA/note_3.0-zh-cn.png) 
  
 该组件从API version 18开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -500,7 +500,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/3Q6eKgO-R6ygIN5x2rHujw/zh-cn_image_0000002810526190.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/rMU_NfEdSFSpQvoJYARy0g/zh-cn_image_0000002843860065.gif)
  
   
 []()[]()
@@ -549,7 +549,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/YQPF2W-aTHO2PDyDthmiPg/zh-cn_image_0000002838486123.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/gwCiklWPQvailt3KrYPXog/zh-cn_image_0000002843780085.gif)
  
   
 []()[]()
@@ -617,7 +617,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Lu0t-YGcTkmqJVTxHVviRw/zh-cn_image_0000002810366196.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/praI26uYTG-LfdE8dslSdg/zh-cn_image_0000002815740294.gif)
  
   
 []()[]()
@@ -750,7 +750,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/O5Zpb7QPTjGmHthqzEHrYQ/zh-cn_image_0000002838526095.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-RoPeerDSRiiUPIQOrMqPA/zh-cn_image_0000002815580324.gif)
  
   
 []()[]()
@@ -873,7 +873,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BlsRwLL8RuG6TD02Lj6j2g/zh-cn_image_0000002810526192.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/IJhF78dCQFKg2ikMFqa1Pw/zh-cn_image_0000002843860067.gif)
  
   
 []()[]()
@@ -923,7 +923,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/oW78UI2aSz2nes7gVTO06A/zh-cn_image_0000002838486125.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/fVNyW76zRYqFAvFQWSJGjA/zh-cn_image_0000002843780087.gif)
  
   
 []()[]()
@@ -964,7 +964,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/HVA2acn4SU2Gc78GwGYyrg/zh-cn_image_0000002810366198.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/GpQbESUcSZaeYUBZcJLuhw/zh-cn_image_0000002815740296.gif)
  
   
 []()[]()
@@ -1018,7 +1018,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/X3kUznm8SemzpPuxzEydyw/zh-cn_image_0000002838526097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/6LN9vXN_R9-0VqXlrhYQBQ/zh-cn_image_0000002815580326.png)
  
   
 []()[]()
@@ -1056,7 +1056,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/pEa1BD0dQdOwgQDCk_z8yg/zh-cn_image_0000002810526194.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/HYPR15oWSK6ST7RHCp5iQQ/zh-cn_image_0000002843860069.png)
  
   
 []()[]()
@@ -1127,7 +1127,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/N95_s7pIQj6mwSbVvcM2WQ/zh-cn_image_0000002838486127.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/jFNPy_zhQCqrBebS9XSKNg/zh-cn_image_0000002843780089.gif)
  
   
 []()[]()
@@ -1166,7 +1166,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/81_T-lkmSBmQazfaaEtX8Q/zh-cn_image_0000002810366200.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/MzPvq4W2QWeS4KsJJdCpLA/zh-cn_image_0000002815740298.png)
  
   
 []()[]()
@@ -1207,4 +1207,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/xUOTndf0S-K7q86_72nENQ/zh-cn_image_0000002838526099.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/mUZszBUnSBOgEOCbEUaMrg/zh-cn_image_0000002815580328.gif)

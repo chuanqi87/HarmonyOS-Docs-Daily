@@ -35,7 +35,7 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/1NvN2CSIT8mOTldOZCZY0g/zh-cn_image_0000002810524318.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/eNCDyQx9RGi8H67HL_SGIg/zh-cn_image_0000002815738420.png)
      
       
 -        
@@ -115,7 +115,7 @@ ArkTS数据类型对应剪贴板类型，详见[ohos.pasteboard](https://develop
      []()[]()     
 #### [h2]接口说明
      
-使用剪贴板getData接口获取到uri类型数据之后，请使用文件管理的[fileIo.copy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileiocopy11)接口获取文件。
+使用剪贴板getData接口获取到uri类型数据之后，请使用文件管理的[fileIo.copy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileiocopy11)接口获取文件。
      
       
                

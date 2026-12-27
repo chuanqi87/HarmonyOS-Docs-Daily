@@ -163,7 +163,7 @@ struct Button1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/yPjAfrCcS2KBwx_7Lfst5A/zh-cn_image_0000002838483723.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/FXCGSI0eQu2dS9S1gkbCHg/zh-cn_image_0000002815577922.gif)
      
 ```TypeScript
 export class MyButtonModifier implements AttributeModifier<ButtonAttribute> {
@@ -217,7 +217,7 @@ struct Button2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TerKVLNFSpma2HwoBd8rdw/zh-cn_image_0000002810363796.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/stm5YuvLTrmaT0C7HDPn9Q/zh-cn_image_0000002843857665.gif)
      
 当一个组件上多次使用applyNormalAttribute设置不同的Modifier实例时，每次状态变量刷新均会按顺序执行这些实例的方法属性设置，遵循属性覆盖原则，即后设置的属性生效。
      
@@ -288,7 +288,7 @@ struct Button3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/37Bkf4vpR2ynTIaLjsJf3g/zh-cn_image_0000002838523693.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/JIJ2e7ozQpisrB9kaqUjyQ/zh-cn_image_0000002843777683.gif)
     
     
      []()[]()     
@@ -336,7 +336,7 @@ struct Button4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/mDHMg4MQTCiiLyKKKBcbOQ/zh-cn_image_0000002810523792.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/AyeylZBARbuZGGI_armftA/zh-cn_image_0000002815737894.gif)
     
     
      []()[]()     

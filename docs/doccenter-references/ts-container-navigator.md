@@ -6,7 +6,7 @@
 
 路由容器组件，提供路由跳转能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nHNib0nxQz6AH2N6pY8e9g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/AE5YxBNTRn6aV9UaMY6LbQ/note_3.0-zh-cn.png) 
  
 从API version 13开始，该组件不再维护，建议使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)组件进行页面路由。
   
@@ -29,7 +29,7 @@
 
 Navigator(value?: {target: string, type?: NavigationType})
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/2mBnpcOVRCiWPQTrUGWyNg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ZNR3XOoDTsC0pO46zBd_ag/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 13开始废弃，建议使用[NavPathInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathinfo10)替代。
   
@@ -61,7 +61,7 @@ Navigator(value?: {target: string, type?: NavigationType})
 
 Navigator()
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/q2xFpEYRSd-XH5uGxwqvqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/NbpwzTrqT-2KoFYw31WQJg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 13开始废弃，建议使用NavigationAttribute替代。NavigationAttribute为[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)组件的属性。
   
@@ -123,7 +123,7 @@ active(value: boolean)
  
 设置当前路由组件是否处于激活状态，处于激活状态时，会生效相应的路由操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ffxf1PJdTkuiza3A-uFShw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/URKgAquATZeJTdKq3GyiDA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 13开始废弃，建议使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)替代。
   
@@ -151,7 +151,7 @@ params(value: object)
  
 设置跳转时传递到目标页面的数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/F9ySAcneSSuads61ZUEX0g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/yXouBoqKRma9nKQvuFo0mw/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 13开始废弃，建议使用[param](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#属性-1)替代。
   
@@ -179,7 +179,7 @@ target(value: string)
  
 设置跳转目标页面的路径。目标页面需加入main_pages.json文件中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/o6qDorsATdqTt8QA8D7o5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/NSxf5ZIdScGKo7SI2wJvqg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 13开始废弃，建议使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)替代。
   
@@ -207,7 +207,7 @@ type(value: NavigationType)
  
 设置路由跳转方式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/B9xfcfTtQGKlyf8S2AyCwQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/4a3pFDv7Q9iMlDcNASSHeg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 13开始废弃，建议使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)替代。
   
@@ -316,4 +316,4 @@ struct BackExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/un-Lxl1lQsSOSLqR-3lFkw/zh-cn_image_0000002810526304.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/32qBSMrKTxSiRs8B7VE0pA/zh-cn_image_0000002843860179.gif)

@@ -37,7 +37,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/bxQnm6GFTZWqxJUmc30aTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ZW1xrTtKQKuTNJFECwHuIA/note_3.0-zh-cn.png)       
        
 表格中键的定义请参考[native_avcodec_base.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h)。
       
@@ -67,7 +67,7 @@ OH_AVFormat_Destroy(format);
      
 解码器的OH_MD_KEY_WIDTH和OH_MD_KEY_HEIGHT是开发者通过Configure接口配置的解码分辨率提示。解码器根据此参数预分配内部缓冲区，确保能够容纳码流中的编码帧尺寸。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/UezQRseZROa8W2vfCM16cQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ROBXUKfET9OrfcqySjK0RQ/caution_3.0-zh-cn.png)       
        
         
 - 解码器的width/height是配置阶段的期望值，实际解码输出的有效图像尺寸由OH_MD_KEY_VIDEO_PIC_WIDTH/OH_MD_KEY_VIDEO_PIC_HEIGHT（见下文）决定。
@@ -129,7 +129,7 @@ sliceHeight = height + padding_height        （垂直方向）
      
 图1 NV12格式图像的内存布局示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/t2Z2bH2MQraJk5wutJ92XQ/zh-cn_image_0000002838484371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/buVqbszNRamlB7UUlXUg5w/zh-cn_image_0000002815578570.png)
      
 图1中各参数含义：
      
@@ -153,7 +153,7 @@ sliceHeight = height + padding_height        （垂直方向）
      
 图2 解码器输出Buffer的内存布局示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/HNCColkUTDCgFIHBmlat7A/zh-cn_image_0000002810524446.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/vHHHUfJgTqK7rUN5RLt0Tg/zh-cn_image_0000002815738548.png)
      
 图2中各参数含义：
      
@@ -181,7 +181,7 @@ sliceHeight = height + padding_height        （垂直方向）
      
 图3 含crop信息时解码器侧内存布局示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/uDGJnW13S0asYEh2DQGTlw/zh-cn_image_0000002838484397.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/bHf35JVhSlKdzye2kwmpxQ/zh-cn_image_0000002815578596.png)
      
 解码器特有的4个裁剪参数定义了有效显示区域的矩形范围。
      
@@ -279,7 +279,7 @@ picWidth  = cropRight - cropLeft + 1
 picHeight = cropBottom - cropTop + 1
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/PiO4X3x2TpevAbOg0-TWjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/HgR-8nDkQqC1IEabTBUJlA/note_3.0-zh-cn.png)       
        
 跨距（stride/sliceHeight）是平台/硬件实现相关的内存管理属性，不属于任何视频码流标准。所以不同芯片平台有不同的对齐规则。
        

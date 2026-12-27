@@ -18,7 +18,7 @@
 - 页面转场：页面跳转动画，Navigation默认提供了页面切换的转场动画，也支持开发者自定义转场动画。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/NNx-YfqrRP6TIypsPFXK2g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/jlvUclrLQXuFpJuUwlS_NQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -225,7 +225,7 @@ this.pageStack.pushPathByName('pageTwo', 'PageTwo Param');
 ```TypeScript
 let DOMAIN = 0x0000;
 this.pageInfo.pushPathByName('temp4-pageTwo', 'temp4-pageTwo Param', (popInfo) => {
-  hilog.info(DOMAIN, 'testTag', 'Pop page name is: ', popInfo.info.name, 'result: ',
+  hilog.info(DOMAIN, 'testTag', 'Pop page name is: %{public}s %{public}s %{public}s', popInfo.info.name, 'result: ',
     JSON.stringify(popInfo.result));
   // ...
 });
@@ -239,7 +239,7 @@ this.pageInfo.pushPathByName('temp4-pageTwo', 'temp4-pageTwo Param', (popInfo) =
 const DOMAIN = 0x0000;
 this.pageStack.pushDestination({
   name: 'pageTwo', param: 'PageTwo Param'}).catch((error: BusinessError) => {
-  hilog.error(DOMAIN, 'testTag', '[pushDestination]failed', 'error code = ', error.code,
+  hilog.error(DOMAIN, 'testTag', '[pushDestination]failed %{public}s %{public}s %{public}s %{public}s', 'error code = ', error.code,
     'error.message = ', error.message);
 }).then(() => {
   hilog.info(DOMAIN, 'testTag', '[pushDestination]success.');
@@ -249,7 +249,7 @@ this.pageStack.pushDestination({
 ```TypeScript
 const DOMAIN = 0x0000;
 this.pageStack.pushDestinationByName('pageTwo', 'PageTwo Param').catch((error: BusinessError) => {
-  hilog.error(DOMAIN, 'testTag', '[pushDestinationByName]failed', 'error code = ', error.code,
+  hilog.error(DOMAIN, 'testTag', '[pushDestinationByName]failed %{public}s %{public}s %{public}s %{public}s', 'error code = ', error.code,
     'error.message = ', error.message);
 }).then(() => {
   hilog.info(DOMAIN, 'testTag', '[pushDestinationByName]success.');
@@ -297,7 +297,7 @@ const DOMAIN = 0x0000;
 // 带错误码的替换，跳转结束会触发异步回调，返回错误码信息
 this.pageStack.replaceDestination({ name: 'pageTwo', param: 'PageTwo Param' })
   .catch((error: BusinessError) => {
-    hilog.error(DOMAIN, 'testTag', '[replaceDestination]failed', 'error code = ', error.code,
+    hilog.error(DOMAIN, 'testTag', '[replaceDestination]failed %{public}s %{public}s %{public}s %{public}s', 'error code = ', error.code,
       'error.message = ', error.message);
   }).then(() => {
   hilog.info(DOMAIN, 'testTag', '[replaceDestination]success.');
@@ -423,7 +423,7 @@ this.pageStack.getIndexByName('pageOne');
      
 NavPathStack提供了[setInterception](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#setinterception12)方法，用于设置Navigation页面跳转拦截回调。该方法需要传入一个[NavigationInterception](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navigationinterception12)对象，该对象包含多个回调函数，如willShow、didShow等，不同回调函数的调用时机不同，可根据业务需要选择拦截时机。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Ac9zc5G-TqyqATOMfrMTLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Y5lVPN91Ra-loMFLrQW0KQ/note_3.0-zh-cn.png)       
        
         
 - 无论是哪个回调，在进入回调时路由栈都已经发生了变化。
@@ -804,4 +804,4 @@ router_map.json中配置全局路由表，导航控制器NavPathStack可根据�
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-exjFmtHTf-fyGGyaK-0Lg/zh-cn_image_0000002810363324.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/0c3RRGLvSVutmJGafySNJA/zh-cn_image_0000002843857197.gif)

@@ -7,6 +7,9 @@
  
  
  
+- [数据运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-data-0000002745392548)
+ 
+ 
 - [应用分析总览](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-anaiyze-overview-0000002629889512)
  
  

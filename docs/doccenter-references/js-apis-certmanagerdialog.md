@@ -6,7 +6,7 @@
     
 证书管理对话框主要提供打开证书管理界面的能力，用户在打开的证书管理对话框可对证书进行查看和管理（安装、卸载、授权）。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/wdrV7uneQaqrUFWVB_ZwAw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/tg_De18tS2-8AUQsoMWMSQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 13开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -416,7 +416,7 @@ openInstallCertificateDialog(context: common.Context, certType: CertificateType,
                       
           | context          | [common.Context](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-common#context)          | 是          | 表示应用的上下文信息。        
         
-          | certType          | [CertificateType](#certificatetype14)          | 是          | 表示安装证书类型，目前仅支持CA_CERT、CREDENTIAL_USER、CREDENTIAL_SYSTEM。        
+          | certType          | [CertificateType](#certificatetype14)          | 是          | 表示安装证书类型，支持CA_CERT，从API版本23开始支持CREDENTIAL_USER和CREDENTIAL_SYSTEM。        
         
           | certScope          | [CertificateScope](#certificatescope14)          | 是          | 表示安装证书的使用范围，目前仅支持CURRENT_USER、NOT_SPECIFIED。        
         

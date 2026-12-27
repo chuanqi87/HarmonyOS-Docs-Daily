@@ -15,19 +15,15 @@
      
 可能原因
      
-Popup气泡的默认显示区域是绑定组件以外的窗口区域，框架内部会根据可用空间自动调整气泡位置，而非严格按照开发者设置的placement位置显示。
+Popup气泡的默认显示区域是绑定组件以外的窗口区域（如下图所示），框架内部会根据可用空间自动调整气泡位置，而非严格按照开发者设置的placement位置显示。
      
-Popup气泡优先在开发者设置的placement位置显示，当空间不足时会按以下策略自动避让。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/wfHY7PnkSKGVtELSXCysCA/zh-cn_image_0000002843777827.png)
+     
+Popup气泡优先在开发者设置的placement位置显示，当空间不足时会按以下策略自动避让：
      
       
 -        
-Popup气泡的默认显示区域是绑定组件以外的窗口区域，如下示意图所示：
-       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/B81LW6a5SYakP9GYqJF2ew/zh-cn_image_0000002838523837.png)
-      
-      
--        
-如果设置的位置可用空间不够完整显示气泡，ArkUI框架会判断该位置的镜像位置是否可以显示。例如Placement.Bottom的镜像位置是Placement.Top，Placement.Left的镜像位置是Placement.Right。
+如果指定位置（可用空间）不足以完整显示气泡，ArkUI框架会判断该位置的镜像位置能否完整显示。例如Placement.Bottom的镜像位置是Placement.Top，Placement.Left的镜像位置是Placement.Right。
       
       
 -        

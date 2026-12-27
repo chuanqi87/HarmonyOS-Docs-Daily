@@ -16,7 +16,7 @@
      
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/jznEAgBwQ4CHW1EKkk8t-g/zh-cn_image_0000002810525090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sYa4j0N7Tx2pIzuYKSPobQ/zh-cn_image_0000002843858965.png)
     
      []()[]()     
 #### 接口说明
@@ -31,7 +31,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/0FYTYFagQL2w1QOTsXvEnQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/P2i4Fs9_R7iPLzpHPzMsVA/caution_3.0-zh-cn.png)       
        
 [addWatermark](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice#addwatermark)方法属于耗时业务，需要遍历每一页去添加水印，添加页面较多时建议放到线程里去处理。
       

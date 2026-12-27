@@ -17,7 +17,7 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
      []()[]()     
 #### [h2]实现原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/oxYJMxHkSPaGfjxvsRYUcw/zh-cn_image_0000002838484029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/aPi_bzNJSE-Qf3VH4EHDlQ/zh-cn_image_0000002815578228.png)
      
       
 - 长按卡片弹出菜单，此时桌面通过[formConfigAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#配置文件字段说明)字段判断卡片是否支持卡片编辑能力来决定是否显示编辑按钮。
@@ -142,6 +142,7 @@ export default class EntryFormEditAbility extends FormEditExtensionAbility {
 // entry/src/main/ets/entryformeditability/FormEditSecPageAbility.ets
 import { FormEditExtensionAbility } from '@kit.FormKit';
 import { UIExtensionContentSession, Want } from '@kit.AbilityKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 import { ExtensionEvent } from '../model/ExtensionEvent';
 
 const TAG: string = 'FormEditSecPageAbility';
@@ -173,8 +174,10 @@ export default class FormEditSecPageAbility extends FormEditExtensionAbility {
     try {
       session.loadContent('pages/FormEditSecPage', this.storage);
       console.info(TAG, 'loadContent second edit page success');
-    } catch (e) {
-      console.error(TAG, `FormEditSecPageAbility loadContent err, want: ${e?.message}`);
+    } catch (error) {
+      console.error(TAG,
+        `FormEditSecPageAbility loadContent error, code: ${(error as BusinessError).code}, message: ${(error as
+          BusinessError).message}`);
     }
   }
 
@@ -688,7 +691,7 @@ export class FormData {
 -        
 运行效果如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/T7FhEuJKSsyMpLKWghJxvA/zh-cn_image_0000002810364102.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/8Wm0AI5MRS-T0Btn74-v6Q/zh-cn_image_0000002843857971.gif)
       
      
     
@@ -700,7 +703,7 @@ export class FormData {
      []()[]()     
 #### [h2]实现原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/JakfnAQlSfW95rlJ54ilMw/zh-cn_image_0000002838523999.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nvBArVBDRvCyfrCznnmYww/zh-cn_image_0000002843777989.png)
      
       
 - 长按卡片弹出菜单。桌面通过[formConfigAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#配置文件字段说明)字段判断卡片是否支持卡片编辑能力来决定是否显示编辑按钮。
@@ -1094,4 +1097,4 @@ export class PreferencesUtil {
 -        
 运行效果如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/iZDo_R9oSYqXdVhot51x-w/zh-cn_image_0000002810524098.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/hIcdK_MfQu-1MH_JwTeU4Q/zh-cn_image_0000002815738200.gif)

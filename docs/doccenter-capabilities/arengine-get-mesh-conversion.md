@@ -10,4 +10,4 @@ AR Engine可以实时计算并输出当前画面中的环境网格数据，可�
  
 图1 环境网格扫描示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/FspEdfzEQcuZStvQSynqcg/zh-cn_image_0000002838484497.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/EnkZWWWdTLOjmKOjZkdrWg/zh-cn_image_0000002815578696.png)

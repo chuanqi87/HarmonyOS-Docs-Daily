@@ -6,7 +6,7 @@
     
 用于对组件进行旋转、平移、缩放、矩阵变换等操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/TAbQpDj5Sb2wfpNubmTuCg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/km6v-lDERhqan-aD-a42lw/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -19,7 +19,7 @@ rotate(value: RotateOptions): T
      
 设置组件旋转。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/gtYFETJOQWOtiV_OOqmnZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/zBIerzIdQlad97iSjE_MiQ/note_3.0-zh-cn.png)       
        
 当组件同时设置了rotate和scale属性时，centerX和centerY的取值会发生冲突，此时centerX和centerY的值以属性链中后设置的属性值为准。
       
@@ -58,7 +58,7 @@ perspective: 0
           
 centerX、centerY、centerZ的单位为vp，perspective的单位为px
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/cn60Q_FWSJifbxYff9t2Sw/zh-cn_image_0000002838523887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/zQRKTuheTgGqe0Qec0SWaQ/zh-cn_image_0000002843777877.png)
                  
              
      
@@ -116,7 +116,7 @@ perspective: 0
           
 centerX、centerY、centerZ的单位为vp，perspective的单位为px
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/_zvBEVTCRJq-aNJSMLcwJg/zh-cn_image_0000002838523887.png)。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/kjVA83pfS1uqmHl7WibOgQ/zh-cn_image_0000002843777877.png)。
           
 当options的值为undefined时，恢复为无旋转效果。
                  
@@ -198,7 +198,7 @@ perspective: 0
           
 }
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/l0_W0LioTM-BZFnXMV5O0A/zh-cn_image_0000002838523887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/t7FJiqtFQ3yl8fhwR-4AtQ/zh-cn_image_0000002843777877.png)
           
 当options的值为undefined时，恢复为无旋转效果。
                  
@@ -252,13 +252,13 @@ z: 0
           
 单位：vp
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/xfyUnsIcSPetF3df_BgqdQ/zh-cn_image_0000002838523887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/uMYoIhl3RvyA1AuvA9yEnw/zh-cn_image_0000002843777877.png)
           
 说明：
           
 z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/fYXjMcE6SqGcVbtkXEKLFQ/zh-cn_image_0000002838485509.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/QxuvyvwmT7O-ucqVgsmddw/zh-cn_image_0000002843779471.png)
                  
              
      
@@ -312,13 +312,13 @@ z: 0
           
 单位：vp
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/CQh72w7OTbacV1VjGar56A/zh-cn_image_0000002838523887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Y07qAGqyTPKSSOvl388xLg/zh-cn_image_0000002843777877.png)
           
 说明：
           
 z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/No7kiMNxTpS2xDtbriBaQw/zh-cn_image_0000002838485509.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/MIU2NjuWSwSO15YsAYXavA/zh-cn_image_0000002843779471.png)
           
 当translate的值为undefined时，恢复为无平移效果。
                  
@@ -573,7 +573,7 @@ type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
      
 组件旋转参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/qUkOzPcbTbmfk23qDPrEYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/svbnRSgQQuqCOtOWpDTaeA/note_3.0-zh-cn.png)       
        
 当组件同时设置了[rotate](#rotate)和[scale](#scale)属性时，centerX和centerY的取值会发生冲突，此时centerX和centerY的值以属性链中后设置的属性值为准。
       
@@ -661,7 +661,7 @@ z轴锚点，即3D旋转中心点的z轴分量。
      
 指定各轴旋转角的旋转参数选项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/f7UkLoU-RBegyDN32410zw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8GL9mWyqSgSfUdGAIeukfw/note_3.0-zh-cn.png)       
        
 当组件同时设置了[rotate](#rotate)和[scale](#scale)属性时，centerX和centerY的取值会发生冲突，此时centerX和centerY的值以属性链中后设置的属性值为准。
       
@@ -827,7 +827,7 @@ z轴的平移距离。z轴方向移动时由于观察点位置不变，z的值�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/SLPKSopxRJqoricL69NQOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/DFwYzVbIRAag46VeKaCHiw/note_3.0-zh-cn.png)       
        
 当组件同时设置了[rotate](#rotate)和[scale](#scale)属性时，centerX和centerY的取值会发生冲突，此时centerX和centerY的值以属性链中后设置的属性值为准。
       
@@ -891,7 +891,7 @@ struct TransformExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-FvnZmNZSTuMPR_08D088Q/zh-cn_image_0000002810365582.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/wX9ANw_9QyijP4VohXLn7Q/zh-cn_image_0000002815739680.png)
     
     
      []()[]()     
@@ -937,7 +937,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ZgEdUqD6SmKLmYO7JeBQCA/zh-cn_image_0000002838525481.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/EyRotPhET0urHTVzL-iMZQ/zh-cn_image_0000002815579710.gif)
     
     
      []()[]()     
@@ -1013,7 +1013,7 @@ struct MatrixExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/AdPJjUrlTG2AfleNGsW_Zg/zh-cn_image_0000002810525578.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/hetf2k0iSxGTwmE9k0zMHw/zh-cn_image_0000002843859453.png)
     
     
      []()[]()     
@@ -1053,7 +1053,7 @@ struct Transform3DExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ikJvBrF8SFiNOhgUPX_bAQ/zh-cn_image_0000002838485511.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bENM_xVkRDKtbuLOC21cDw/zh-cn_image_0000002843779473.png)
     
     
      []()[]()     
@@ -1096,4 +1096,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ry8q02VVQkWZFUB-IdIgVQ/zh-cn_image_0000002810365584.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/G4HUngbPTUKfd9z9J682FA/zh-cn_image_0000002815739682.png)

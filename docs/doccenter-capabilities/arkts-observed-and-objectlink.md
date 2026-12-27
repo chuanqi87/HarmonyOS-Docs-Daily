@@ -8,7 +8,7 @@
     
 @Observed/@ObjectLink适用于观察嵌套对象（对象的属性是对象）属性的变化，需要开发者对装饰器的基本观察能力有一定的了解，再来对比阅读该文档。建议提前阅读：[@State](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)的基本用法。常见问题请参考[状态管理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ZT-Y9oPBQrqxGakS7OJLuA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ioRwDjsaRFio5O7O0BuZUQ/note_3.0-zh-cn.png)      
       
 从API version 9开始，这两个装饰器支持在ArkTS卡片中使用。
       
@@ -84,7 +84,7 @@ this.objLink.a= ...
 this.objLink= ...
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/qNqixVZwS5eAf6EFxCBD9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/tx3ImszEQR6Z5O0_DEvrLw/note_3.0-zh-cn.png)       
        
 @ObjectLink装饰的变量不能被赋值，如果要使用赋值操作，请使用[@Prop](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-prop)。
        
@@ -130,7 +130,7 @@ this.objLink= ...
      
 图1 初始化规则图示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/73tQDWsYS3-qGBuC_6B5rg/zh-cn_image_0000002838483071.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/kZhQRx0HQBuz5ksu9ZknPA/zh-cn_image_0000002843777035.png)
     
     
      []()[]()     
@@ -228,7 +228,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/829oRi-NQCuNi43qj48wqA/zh-cn_image_0000002810363144.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/gXNs1RPUROWH27TtX6c17w/zh-cn_image_0000002815737246.gif)
      
 @ObjectLink装饰继承于Map的class时，可以观察到Map整体的赋值，同时可通过调用Map的接口set, clear, delete 更新Map的值。示例请参考[继承Map类](#继承map类)。
      
@@ -424,7 +424,7 @@ struct Parent {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/4ZoO2KZaTYeD7D6GuoE-9w/zh-cn_image_0000002838523043.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/1bdVIdZrTj2H_UCClTr8fA/zh-cn_image_0000002815577276.gif)
       
      
     
@@ -483,7 +483,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/MUC8LojFS6yfEjl4vbsEIA/zh-cn_image_0000002810523138.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/H_IYdzkkRmOUq-gLKoQDKA/zh-cn_image_0000002843857019.gif)
     
     
      []()[]()     
@@ -554,7 +554,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/H22f8Ee2TSmQqgjlZd9Kyg/zh-cn_image_0000002838483073.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/jln-HNR8RBiIyC8Hs1uNVQ/zh-cn_image_0000002843777037.gif)
      
 上述示例中：
      
@@ -572,7 +572,7 @@ struct Index {
      
 对象数组是一种常用的数据结构。以下示例展示了对象数组的用法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/LUpwAWM4SMmTGN7siCJQjQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/xeWlkA3dSu6esjr-XXYAwA/note_3.0-zh-cn.png)       
        
 NextID是用来在[ForEach循环渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)过程中，为每个数组元素生成一个唯一且持久的键值，标识对应的组件。
       
@@ -671,7 +671,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/PtUjrjkGR_y10bwytij49g/zh-cn_image_0000002810363146.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/GW_H13T4QMOiFJgKb67Z5w/zh-cn_image_0000002815737248.gif)
      
       
 -        
@@ -788,7 +788,7 @@ struct IndexPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9VI1aPZSS2uEOACI9rqXyA/zh-cn_image_0000002838523045.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/14FjZkjlSY2Ha_MmwzpXeg/zh-cn_image_0000002815577278.gif)
      
 API version 19及以后，@ObjectLink也可以被[makeV1Observed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#makev1observed19)的返回值初始化。所以开发者如果不想额外声明继承Array的类，也可以使用makeV1Observed来达到同样的效果。
      
@@ -855,13 +855,13 @@ struct IndexPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Gbjxrs5QQBWMN9xzN7PRjw/zh-cn_image_0000002810523140.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/tvnY_T5ZQyO32IBLhYtJ4w/zh-cn_image_0000002843857021.gif)
     
     
      []()[]()     
 #### [h2]继承Map类
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/H2znXhcSTRey2iRcQrjC4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/waJpIeVrS66RT3Vb09_5bQ/note_3.0-zh-cn.png)       
        
 从API version 11开始，@ObjectLink支持@Observed装饰Map类型和继承Map类的类型。
       
@@ -955,13 +955,13 @@ struct MapSampleNestedChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/HxrxiovsQb-_eVlptpxgNg/zh-cn_image_0000002838483075.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/sp_fjbNHTUakECj1BZuvYg/zh-cn_image_0000002843777039.gif)
     
     
      []()[]()     
 #### [h2]继承Set类
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/JTGmHxzQTTCSykWp2UqhRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/qCVbh9sMT5aYYbv6qFGPyQ/note_3.0-zh-cn.png)       
        
 从API version 11开始，@ObjectLink支持@Observed装饰Set类型和继承Set类的类型。
       
@@ -1047,7 +1047,7 @@ struct SetSampleNestedChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/SEuncn7GS4GnnREM27B1yg/zh-cn_image_0000002810363148.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/-s_PHEVnQ8yakRVp_MB4Mg/zh-cn_image_0000002815737250.gif)
     
     
      []()[]()     
@@ -1143,7 +1143,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/sAUWx_LXQk6HrG6CFmAUZA/zh-cn_image_0000002838523047.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/GyD9xjpiTFal7s-5tqDabw/zh-cn_image_0000002815577280.gif)
     
     
      []()[]()     
@@ -1392,7 +1392,7 @@ struct MyView {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/L0m1-p4xR9mFY4Ajth5m6g/zh-cn_image_0000002810523142.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/9oF9dSfhTRSUth2DhfuiYg/zh-cn_image_0000002843857023.gif)
     
     
      []()[]()     
@@ -1577,7 +1577,7 @@ struct CounterChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/B2oHSK2_TgKYFE900Uy5Eg/zh-cn_image_0000002838483077.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/xy6CU_O0T56oS4-1vEKgog/zh-cn_image_0000002843777041.gif)
      
 该方法使得@ObjectLink分别代理了ParentCounter和SubCounter的属性，这样对于这两个类的属性的变化都可以观察到，即都会对UI视图进行刷新。即使删除了上面所说的this.counter[0].incrCounter()，UI也会进行正确的刷新。
      
@@ -1700,7 +1700,7 @@ struct ParentComp {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5ZUQvEAeTBCeWJpb7ALXHA/zh-cn_image_0000002810363150.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/UjZ54vkFSUG8f5fn2TFF1A/zh-cn_image_0000002815737252.gif)
     
     
      []()[]()     
@@ -1776,11 +1776,11 @@ struct UserChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/19sOj8LJQI6FpnLLgWiK_Q/zh-cn_image_0000002838523049.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/oLVvaKndT_igJvnRikRwTQ/zh-cn_image_0000002815577282.gif)
      
 上面的示例关系如图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/imRkG_ATQUyRwP1yoTnCxg/zh-cn_image_0000002810523144.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/MURmhqr5TOGp3J02t4lbnQ/zh-cn_image_0000002843857025.jpg)
     
     
      []()[]()     
@@ -1880,7 +1880,7 @@ struct DelayedChangeIndex {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/GuNEP58bSZCmnCy1dtXAcQ/zh-cn_image_0000002838483079.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/mQPxVhOaQk-3lP8yXalqYw/zh-cn_image_0000002843777043.png)
      
 上文的示例代码将定时器修改移入到组件内，此时界面显示时会先显示“The value of renderClass is: false”。待定时器触发时，renderClass的值改变，触发[@Watch](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-watch)回调，此时界面刷新显示“The value of renderClass is: true”，日志输出“The value of renderClass is changed to: true”。
      
@@ -1977,7 +1977,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xVUuJeyLSWykWlT_P2asQQ/zh-cn_image_0000002810363152.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ZFQf4mLQTzSXr869bJTDsw/zh-cn_image_0000002815737254.gif)
      
 @ObjectLink的数据源更新依赖其父组件，当父组件中数据源改变引起父组件刷新时，会重新设置子组件@ObjectLink的数据源。这个过程不是在父组件数据源变化后立刻发生的，而是在父组件实际刷新时才会进行。上述示例中，Parent包含Child，Parent传递箭头函数给Child，在点击时，日志打印顺序是1-2-3-4-5，打印到日志4时，点击事件流程结束，此时仅仅是将子组件Child标记为需要父组件更新的节点，因此日志4打印的this.per.name的值仍为Bob，等到父组件真正更新时，才会更新Child的数据源。
      
@@ -2096,7 +2096,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/2Ws_q3HqQh6TXaZz9o5RvQ/zh-cn_image_0000002838523051.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/c0HUducWRgO4fX1wNQNtjw/zh-cn_image_0000002815577284.gif)
     
     
      []()[]()     
@@ -2383,4 +2383,4 @@ struct ChildComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/GThu19f0RWGaenuZj82BXQ/zh-cn_image_0000002810523146.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/uyL117O8SemwstzP6axvQw/zh-cn_image_0000002843857027.gif)

@@ -6,7 +6,7 @@
     
 用于决定在组件的宽高动画过程中，动画终态的组件内容在组件上的填充方式。适用于卡片展开、弹窗缩放等需要控制动画内容填充方式的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/fZrzKNB9QV2XBCh4QVqXDA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/6wy4yHzsQFa5ls7JqvU_ig/note_3.0-zh-cn.png)      
       
        
 -         
@@ -91,7 +91,7 @@ renderFit(fitMode: Optional<RenderFit>): T
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/pxaY-BmEQFKRgKfAgkp2hQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/-p2NOqdGQ0C1lgEadtYB3g/note_3.0-zh-cn.png)       
        
 对于TEXTURE和SURFACE类型的[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件，当不设置renderFit属性时，取默认值为RenderFit.RESIZE_FILL。
        
@@ -154,4 +154,4 @@ struct RenderFitExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/ljtl1kJIQuq7wXcVCtMPiQ/zh-cn_image_0000002838525499.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/jMUleagsQ3C14sjPFwVylA/zh-cn_image_0000002815579728.gif)

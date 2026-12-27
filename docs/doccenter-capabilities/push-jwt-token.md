@@ -47,7 +47,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
        
 在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上选择所在项目，创建“服务账号密钥”凭证，并下载推送服务API的服务账号密钥文件。相关创建步骤请参见[API服务操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-credential-0000002723016406#section3554194116341)。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7q-qnjFDTFmAJKHUEHzXSw/zh-cn_image_0000002838525021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jb1ckgYBTHK8L4Fv3RcHvg/zh-cn_image_0000002815579250.png)
        
 您申请后的服务账号密钥样例文件形式可参考（文件内容已经经过脱敏处理）：
        
@@ -70,7 +70,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
        
 您的应用所属项目ID查看方法：登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”，在项目列表中选择对应的项目，左侧导航栏选择“项目设置”，在该页面获取。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Vo_-axfSSue5TjCwT2HtXw/zh-cn_image_0000002810525118.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/lP4NAfSyTKmRXpjMn3qkhQ/zh-cn_image_0000002843858993.png)
       
       
 -        
@@ -155,7 +155,7 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 push-type:0
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/a4rPRUMSS7G93Sdo54Qtdw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/MLJkqdp2SzuOqtVOpj9PQA/note_3.0-zh-cn.png)       
        
 Authorization格式：Bearer后面拼接空格，再拼接获取的鉴权信息。
        
@@ -179,7 +179,7 @@ Authorization格式：Bearer后面拼接空格，再拼接获取的鉴权信息�
 -        
 完成上述[开发步骤](#开发步骤)中的步骤1创建服务账号密钥文件后，从华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上创建并下载推送服务API的服务账号密钥文件（.json文件），格式如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/XufsZRcyRlOGBhzF8TVI8w/zh-cn_image_0000002838485051.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/XCOfE8DuQced-0rMU7oaAA/zh-cn_image_0000002843779013.png)
       
       
 -        

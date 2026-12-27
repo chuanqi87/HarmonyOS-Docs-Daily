@@ -30,7 +30,7 @@ marquee为跑马灯组件，用于展示一段单行滚动的文字。具体用�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/AFymplr6Qh6yrJbAht6lig/zh-cn_image_0000002838523795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/R7X6AyNaSIiW6P9XrY1-nQ/zh-cn_image_0000002843777785.png)
     
     
      []()[]()     
@@ -69,7 +69,7 @@ marquee通过color和font-weight属性设置跑马灯中文本的颜色和字体
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/gN7KGriKRTWV7ahXmuvi9Q/zh-cn_image_0000002810523894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Yywi_YV_QZqIfalUQ8rNdg/zh-cn_image_0000002815737996.png)
      
 通过scrollamount、loop和direction属性实现跑马灯滚动时的移动距离、滚动次数和文字滚动方向。
      
@@ -143,13 +143,13 @@ export default {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/skyvhrByTS6uSpqt2xBWMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/mHHuw0tiSq6i8-K5vLHuXQ/note_3.0-zh-cn.png)       
        
 当loop的值小于等于零时，跑马灯marquee将连续滚动。如果loop未指定，则默认为-1。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/pZhei_O1R2GD5nSHAcSzcg/zh-cn_image_0000002838483827.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/pU3sjlV3Ss6YrlTlo1qCOA/zh-cn_image_0000002815578026.gif)
     
     
      []()[]()     
@@ -232,4 +232,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/YHVoS5J2SoCZg5YXcyjpjQ/zh-cn_image_0000002810363900.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/tZXjf2bYQF26PWWpx4VGyg/zh-cn_image_0000002843857769.gif)

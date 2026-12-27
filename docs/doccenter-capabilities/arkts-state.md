@@ -10,7 +10,7 @@
     
 在阅读@State文档前，建议开发者对状态管理框架有基本的了解。建议提前阅读：[状态管理概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview)。常见问题请参考[状态管理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/G-phPJBARq-5DFI65YyVmg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/V46A74srSrG63fH5LTkpAw/note_3.0-zh-cn.png)      
       
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -81,7 +81,7 @@ API version 11及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 图1 初始化规则图示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/CCNvbXkLT-6fzUQ8nWGNgw/zh-cn_image_0000002838523023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/08dgU2NMQR6ywuUdxiw_wA/zh-cn_image_0000002815577256.png)
     
     
      []()[]()     
@@ -293,7 +293,7 @@ struct MyComponent {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/BC51EAYYSM2oYCYCZuxQpQ/zh-cn_image_0000002810523118.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/_h3Fr8mBTMCpHwLdzr1FdQ/zh-cn_image_0000002843856999.gif)
     
     
      []()[]()     
@@ -362,7 +362,7 @@ struct MyComponent {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Kwvp0k7PSlOMFnauhD--kA/zh-cn_image_0000002838483053.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/9_qpA-imTaGcM45wBeJ0TA/zh-cn_image_0000002843777017.gif)
     
     
      []()[]()     
@@ -435,13 +435,13 @@ struct ArraySample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/SEz87FGHQ7q0Nfuca9VquQ/zh-cn_image_0000002810363126.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/90PRR8IBT06TfWHf-IHl1g/zh-cn_image_0000002815737228.gif)
     
     
      []()[]()     
 #### [h2]装饰Map类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/kP-qvbMhTKaabPl2MdLNkQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/XT4A1d2MT_KdlQsYgpViKg/note_3.0-zh-cn.png)       
        
 从API version 11开始，@State支持Map类型。
       
@@ -506,13 +506,13 @@ struct MapSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/UtGJIWvlQiWBzRX3FizpOA/zh-cn_image_0000002838523025.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mZuGv2lYTFaAydkjoZFeCA/zh-cn_image_0000002815577258.gif)
     
     
      []()[]()     
 #### [h2]装饰Set类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bWtPWbP5RPaGIIybLiurqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ic109vgFRhu1t6KqaE0rnQ/note_3.0-zh-cn.png)       
        
 从API version 11开始，@State支持Set类型。
       
@@ -570,7 +570,7 @@ struct SetSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/k3cfFpx3QYm7VoPN96F3jg/zh-cn_image_0000002810523120.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/2HeJ1rg9SYmWBFB6S-589g/zh-cn_image_0000002843857001.gif)
     
     
      []()[]()     
@@ -628,7 +628,7 @@ struct DatePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/s1CdtyGlTn26aupRv1U0OA/zh-cn_image_0000002838483055.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/6Zy8wHmSTnGLgtm0j4yixA/zh-cn_image_0000002843777019.gif)
     
     
      []()[]()     
@@ -668,4 +668,4 @@ struct UnionTypeSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/viAq6Fo5S0qWlVI-ULXrHw/zh-cn_image_0000002810363128.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/3n_49kxBRbqzratv1lg9gA/zh-cn_image_0000002815737230.gif)

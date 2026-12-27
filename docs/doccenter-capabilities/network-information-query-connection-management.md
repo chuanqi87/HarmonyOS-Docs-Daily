@@ -31,7 +31,7 @@
  
 图 1 连接到指定网络效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/rhLpaox5QTWSTP1G56keJw/zh-cn_image_0000002838484225.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/eUOYOTFOQZCvJJtTjUbstg/zh-cn_image_0000002815578424.gif)
  
   
 []()[]()
@@ -39,7 +39,7 @@
 
 连接到指定Wi-Fi场景主要通过[@ohos.wifiManager (WLAN)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-wifimanager)模块结合[@ohos.net.connection (网络连接管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection)模块相关API来实现。通过@ohos.wifiManager模块检查Wi-Fi是否启用，获取系统扫描的Wi-Fi列表，选中指定Wi-Fi后发起连接请求；通过@ohos.net.connection模块检测网络连通性，判断是否需要进行登录认证（如 Portal 认证）才能正常访问网络。流程图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/kgglbn0OS9Oyu3SD3CKO4g/zh-cn_image_0000002810364298.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/UtkYRwW3TiaiZ19VT1ddcg/zh-cn_image_0000002843858167.png)
  
   
 []()[]()
@@ -295,12 +295,13 @@ this.netCon.on('netAvailable', (data: connection.NetHandle) => {
   }
 });
 ```
-   
-```ts
+     
+```TypeScript
 public static isNetworkAvailable(): boolean {
   try {
     let netHandle = connection.getDefaultNetSync();
     if (netHandle.netId === 0) {
+      // If there is no network connected, the netid of the obtained netHandler is 0
       return false;
     }
     let netCapability = connection.getNetCapabilitiesSync(netHandle);
@@ -308,7 +309,7 @@ public static isNetworkAvailable(): boolean {
     return networkCaps.includes(connection.NetCap.NET_CAPABILITY_VALIDATED);
   } catch (err) {
     let error = err as BusinessError;
-    Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error mesage: ${error.message}`);
+    Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error message: ${error.message}`);
   }
   return false;
 }
@@ -350,7 +351,7 @@ this.netCon.on('netCapabilitiesChange', (data: connection.NetCapabilityInfo) => 
   
 从Wi-Fi切换为蜂窝网络后视频播放场景效果如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/RWIHD-KhSnmjzGXdtMLVBQ/zh-cn_image_0000002838524195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KuIjnyRoSgeYZPY1nmBYfg/zh-cn_image_0000002843778187.png)
   
 
 - 
@@ -369,7 +370,7 @@ this.netCon.on('netLost', (data: connection.NetHandle) => {
   
 网络断开时效果图：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0OZT-76DRPeAesJU_rJtmg/zh-cn_image_0000002810524294.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/oU3B0w3lR86-kXSIkqNoOQ/zh-cn_image_0000002815738396.png)
   
 当网络断开时，将继续播放视频缓存；缓存播放完毕后，将触发Video组件的onError方法。若此时网络仍未连接，需提示用户检查网络。
    
@@ -388,7 +389,7 @@ Video({ src: this.videoUrl, controller: this.controller })
   
 播放错误时效果图
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/y6rwtp_5RHCcWowLWHIfnA/zh-cn_image_0000002838484227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/3ctV2QHtQG2W5mFGcJWCjw/zh-cn_image_0000002815578426.png)
   
 
 - 
@@ -465,7 +466,7 @@ aboutToDisappear(): void {
  
 图 2 获取Wi-Fi MAC地址效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/M3rKVaDeR-SxlibocCpoOg/zh-cn_image_0000002810364300.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/B-Px1gBuSICFQJl-q5jjEQ/zh-cn_image_0000002843858169.gif)
  
   
 []()[]()
@@ -473,7 +474,7 @@ aboutToDisappear(): void {
 
 使用[@ohos.geoLocationManager (位置服务)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager)模块的[getCurrentWifiBssidForLocating()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager#geolocationmanagergetcurrentwifibssidforlocating14)方法获取当前连接的Wi-Fi MAC地址（Bssid）。通过将获取的MAC地址与业务服务端保存的Wi-Fi MAC地址进行比对，判断打卡是否成功。关于业务服务端的实现逻辑需要开发者自己实现，本文不做介绍。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/xEOusBSoQiuLw2cwkZneWg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/TOKVTgq7Q5qSF6yOJnekYQ/note_3.0-zh-cn.png) 
  
 需要注意的是，虽然@ohos.wifiManager的[getLinkedInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-wifimanager#wifimanagergetlinkedinfo)也能获取当前连接Wi-Fi的MAC地址（Bssid），但需要申请ohos.permission.GET_WIFI_PEERS_MAC权限（仅系统应用可申请）才能返回真实地址，否则为随机地址，因此不推荐用于Wi-Fi打卡和其他需要真实MAC地址的场景。
   
@@ -488,9 +489,10 @@ aboutToDisappear(): void {
 检查WLAN连接状态。
   
 通过[wifiManager.isWifiActive()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-wifimanager#wifimanageriswifiactive)和[wifiManager.isConnected()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-wifimanager#wifimanagerisconnected)分别获取WLAN开关的状态和连接状态，确保已经连接了Wi-Fi网络。
-   
-```ts
+      
+```TypeScript
 import { wifiManager } from '@kit.ConnectivityKit';
+// ...
   isWiFiConnected(): boolean {
     try {
       if (!wifiManager.isWifiActive()) {
@@ -506,7 +508,7 @@ import { wifiManager } from '@kit.ConnectivityKit';
       }
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `checkWifiStatus err, errCode: ${error.code}, error mesage: ${error.message}`);
+      Logger.error(TAG, `checkWifiStatus err, errCode: ${error.code}, error message: ${error.message}`);
     }
     return false;
   }
@@ -538,9 +540,10 @@ import { wifiManager } from '@kit.ConnectivityKit';
 ```
   
 动态申请位置权限。
-   
-```ts
+      
+```TypeScript
 import { abilityAccessCtrl, bundleManager, Permissions } from '@kit.AbilityKit';
+// ...
   async requestPermissions(): Promise<number> {
 
     return new Promise((resolve, reject) => {
@@ -565,13 +568,14 @@ import { abilityAccessCtrl, bundleManager, Permissions } from '@kit.AbilityKit';
             showToast(this.getUIContext(), $r('app.string.no_location_permission_tips'));
             resolve(-1);
           }
-        }).catch((error: BusinessError) => {
-          Logger.error(TAG, `request permissions exception, Catch error:${JSON.stringify(error)}`);
+        }).catch((err: BusinessError) => {
+          let error = err as BusinessError;
+          Logger.error(TAG, `request permissions exception, errCode: ${error.code}, error message: ${error.message}`);
           reject(error);
         })
       } catch (err) {
         let error = err as BusinessError;
-        Logger.error(TAG, `requestPermissions err, errCode: ${error.code}, error mesage: ${error.message}`);
+        Logger.error(TAG, `requestPermissions err, errCode: ${error.code}, error message: ${error.message}`);
       }
     });
   }
@@ -582,7 +586,7 @@ import { abilityAccessCtrl, bundleManager, Permissions } from '@kit.AbilityKit';
 获取连接Wi-Fi的MAC地址。
   
 使用[geoLocationManager.getCurrentWifiBssidForLocating()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager#geolocationmanagergetcurrentwifibssidforlocating14)方法获取Wi-Fi的MAC地址。
-     
+      
 ```TypeScript
 import { geoLocationManager } from '@kit.LocationKit';
 // ...
@@ -598,12 +602,12 @@ import { geoLocationManager } from '@kit.LocationKit';
           } catch (err) {
             let error = err as BusinessError;
             Logger.error(TAG,
-              `getCurrentWifiBssidForLocating error, error code: ${error.code}, error mesage: ${error.message}`);
+              `getCurrentWifiBssidForLocating error, error code: ${error.code}, error message: ${error.message}`);
           }
         }
       }).catch((err: BusinessError) => {
         let error = err as BusinessError;
-        Logger.error(TAG, `requestPermissions failed, error code: ${error.code}, error mesage: ${error.message}`);
+        Logger.error(TAG, `requestPermissions failed, error code: ${error.code}, error message: ${error.message}`);
       });
     }
   }
@@ -651,7 +655,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 - 网络时延
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/pI9hEtB1Sc2T8LSWRmMJeA/zh-cn_image_0000002838524197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/TrRwrW_GTYGf8MSpUQ3_yQ/zh-cn_image_0000002843778189.png)
  
   
 []()[]()
@@ -694,7 +698,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 获取网络连接信息。
   
 该步骤整合了通过@ohos.net.connection模块可获取的各类网络基础连接信息，通过[getNetCapabilitiesSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetnetcapabilitiessync10)方法获取网络类型和是否可用。
-     
+      
 ```TypeScript
 checkNetAvailable(): void {
   try {
@@ -718,13 +722,13 @@ checkNetAvailable(): void {
     }
   } catch (err) {
     let error = err as BusinessError;
-    Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error mesage: ${error.message}`);
+    Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error message: ${error.message}`);
   }
 }
 ```
   
 通过[getConnectionPropertiesSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetconnectionpropertiessync10)方法获取路由信息、IP信息、DNS服务信息，通过[getDefaultHttpProxy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetdefaulthttpproxy10-1)方法获取代理信息。
-     
+      
 ```TypeScript
 getConnectionInfo(): void {
   try {
@@ -742,7 +746,7 @@ getConnectionInfo(): void {
       Logger.info(TAG, `getDefaultHttpProxy success, data: ${JSON.stringify(data)}`);
       this.proxyInfo = JSON.stringify(data);
     }).catch((error: BusinessError) => {
-      Logger.error(TAG, `getDefaultHttpProxy err, code: ${error.code}, mesage: ${error.message}`);
+      Logger.error(TAG, `getDefaultHttpProxy err, code: ${error.code}, message: ${error.message}`);
     });
   } catch (err) {
     let error = err as BusinessError;
@@ -807,7 +811,7 @@ async getCellularInfo(): Promise<void> {
     }
   } catch (err) {
     let error = err as BusinessError;
-    Logger.error(TAG, `getCellularInfo err, errCode: ${error.code}, error mesage: ${error.message}`);
+    Logger.error(TAG, `getCellularInfo err, errCode: ${error.code}, error message: ${error.message}`);
   }
 }
 ```
@@ -817,7 +821,7 @@ async getCellularInfo(): Promise<void> {
 检测网络质量。
   
 首先判断网络是否连接和是否可用，如果未连接或者不可用，则显示网络未连接和网络不可用的结果。
-     
+      
 ```TypeScript
 checkNetAvailable(): void {
   try {
@@ -841,7 +845,7 @@ checkNetAvailable(): void {
     }
   } catch (err) {
     let error = err as BusinessError;
-    Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error mesage: ${error.message}`);
+    Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error message: ${error.message}`);
   }
 }
 ```

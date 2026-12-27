@@ -6,7 +6,7 @@
     
 浮层（OverlayManager）用于在页面（Page）之上展示自定义的UI内容，位于Dialog、Popup、Menu、BindSheet、BindContentCover和Toast等组件之下，展示范围为当前窗口的安全区内，适用于常驻悬浮等场景。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/s3FSvJLbRJqoc1SHvlzLKQ/zh-cn_image_0000002810523638.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/uzsYpwF5QiaqoPIRhDa6aw/zh-cn_image_0000002815737744.png)
     
 可以通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getOverlayManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getoverlaymanager12)方法获取当前UI上下文关联的[OverlayManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-overlaymanager)对象，再通过该对象调用对应方法。
     
@@ -148,7 +148,7 @@ export struct OverlayManagerComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/uafwEt7BTpq0zNorEJ8M0g/zh-cn_image_0000002838483573.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/Don2sCeZQP-C7a4UBCyYOA/zh-cn_image_0000002815577774.gif)
      
 显示一个始终在屏幕左侧的悬浮球，点击可以弹出AlertDialog弹窗。
      
@@ -221,7 +221,7 @@ export struct OverlayManagerAlertDialog {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/eILyd080Tfy27ZSI-iKfIQ/zh-cn_image_0000002810363644.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/yOYMVl7ZTdC_gZj9BOg0zg/zh-cn_image_0000002843857517.gif)
      
 从API version 18开始，可以利用OverlayManager对象在指定层级上新增指定节点（[addComponentContentWithOrder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-overlaymanager#addcomponentcontentwithorder18)），层次高的浮层会覆盖在层级低的浮层之上。
      
@@ -321,7 +321,7 @@ export struct OverlayManagerWithOrder {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/7qYjtyRUQvWRu1zTLBfweQ/zh-cn_image_0000002838523543.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/kZXWmVJ4QwqoDmIjmjF12Q/zh-cn_image_0000002843777535.gif)
      
 从API版本26.0.0开始，可通过设置[OverlayManagerOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-i#overlaymanageroptions15)中的onBackPress回调拦截Overlay的侧滑返回事件。当enableBackPressedEvent设置为true并注册onBackPress回调时，侧滑返回事件不会自动关闭Overlay，而是调用该回调由开发者决定是否拦截：返回true表示拦截该事件（事件被消费，不会向下层传递），返回false表示事件向下层组件透传。该回调需在调用getOverlayManager之前通过[setOverlayManagerOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#setoverlaymanageroptions15)设置。
      
@@ -494,4 +494,4 @@ export struct OverlayManagerOnBackPress {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/he1DZvB9SjKOTDDoJDRSQA/zh-cn_image_0000002810523640.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/e5Mi07zoSFimzOBJ1snUhw/zh-cn_image_0000002815737746.png)

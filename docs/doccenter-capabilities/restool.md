@@ -33,7 +33,7 @@ restool工具存放在SDK安装目录下的toolchains文件夹中。
         
           | -j/--json          | 不可缺省          | 带参数          | 指定config.json或者module.json文件路径。        
         
-          | -o/--outputPath          | 不可缺省          | 带参数          | 指定已编译资源的输出路径。        
+          | -o/--outputPath          | 不可缺省          | 带参数          | 指定已编译资源的输出路径，输出目录必须已存在。        
         
           | -p/--packageName          | 不可缺省          | 带参数          | 指定编译资源的bundle名称。        
         
@@ -63,7 +63,7 @@ restool工具存放在SDK安装目录下的toolchains文件夹中。
         
           | -v/--version          | 可缺省          | 不带参数          | 查看工具版本号。        
         
-          | --ids          | 可缺省          | 带参数          | 指定生成id_defined.json的输出目录。        
+          | --ids          | 可缺省          | 带参数          | 指定生成id_defined.json的输出目录，输出目录必须已存在。        
         
           | --defined-ids          | 可缺省          | 带参数          |           
 指定id_defined.json文件路径，一般都是通过--ids生成。
@@ -72,6 +72,8 @@ id_defined.json包含资源类型、名称及其ID的列表。
           
 开发者可以自定义id_defined.json中的资源ID。
                  
+        
+          | --defined-sysids          | 可缺省          | 带参数          | 指定系统资源的id_defined.json文件路径。同一个命令可以多次指定。        
         
           | --dependEntry          | 可缺省          | 带参数          | FA模型下单独编译feature时，指定entry模块的编译结果目录。        
         
@@ -145,6 +147,8 @@ Locale匹配规则：Locale匹配需满足以下三条规则。
      
 用于指定命令选项集合的json文件，json文件包含的字段与命令选项的对应关系如下。
      
+使用-l/--fileList时，工具会自动启用-f/--forceWrite。
+     
       
                
           | 字段名称          | 类型          | 命令选项          | 描述        
@@ -157,7 +161,7 @@ Locale匹配规则：Locale匹配需满足以下三条规则。
         
           | startId          | string          | -e/--startId          | 请参考-e/--startId的说明。        
         
-          | moduleNames          | string          | -m/--modules          | 请参考-o/--outputPath的说明。        
+          | moduleNames          | string | string[]          | -m/--modules          | 请参考-m/--modules的说明。        
         
           | ResourceTable          | string[]          | -r/--resHeader          | 可以包含多个路径，相当于多次指定-r/--resHeader。        
         
@@ -180,6 +184,8 @@ Locale匹配规则：Locale匹配需满足以下三条规则。
           | ids          | string          | --ids          | 请参考--ids的说明。        
         
           | definedIds          | string          | --defined-ids          | 请参考--defined-ids的说明。        
+        
+          | definedSysIds          | string          | --defined-sysids          | 指定系统资源的id_defined.json文件路径。        
         
           | compression          | string          | --compressed-config          | 请参考--compressed-config的说明。        
         
@@ -218,7 +224,7 @@ Locale匹配规则：Locale匹配需满足以下三条规则。
     "filters": [
       {
         // 纹理压缩的方式，type为转换类型，支持"astc"、"sut"
-        // block为转换扩展参数，决定画质和压缩率，当前仅支持"4x4"
+        // blocks为转换扩展参数，决定画质和压缩率，当前仅支持"4x4"
         "method": {
           "blocks": "4x4",
           "type": "astc"
@@ -327,7 +333,7 @@ restool dump config entry.hap
      
 ```text
 entry/src/main
-|    |----resource
+|    |----resources
 |    |    |----base
 |    |    |    |----element
 |    |    |    |----media
@@ -336,6 +342,12 @@ entry/src/main
 |    |    |----resfile
 |    |----config.json/module.json
 ```
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/i9VTFTIfR1Whdcktim8QGA/note_3.0-zh-cn.png)       
+       
+执行前需根据命令自行创建out、out1或out2等输出目录，-f/--forceWrite不会自动创建不存在的目录。
+      
+     
     
     
      []()[]()     
@@ -355,10 +367,11 @@ restool -i entry/src/main -j entry/src/main/module.json -p com.ohos.demo -o out 
 -        
 增量资源编译，具体步骤如下：
        
-步骤一：生成资源中间件，命令如下:
+步骤一：分别对不同的资源目录执行以下命令，生成资源中间件：
        
 ```sh
-restool -x entry/src/main/resource -o out
+restool -x entry/src/main/resources/base/element -o out1
+restool -x entry/src/main/resources/base/media -o out2
 ```
        
 步骤二：编译资源中间件，命令如下:
@@ -395,23 +408,23 @@ restool -i entry/src/main -j entry/src/main/module.json -p com.ohos.demo -o out 
 ```
      
       
-- 方式二：自定义文件，文件名必须是id_defined.json，文件内容如下：
+- 方式二：自定义文件，文件名必须是id_defined.json，文件内容如下。其中，id表示资源需要固定的ID值，name表示资源名称，type表示资源类型。
      
      
-```json5
+```json
 {
     "record" :
     [
         {
-            "id" : "0x01000000", // 资源需要固定的ID值
-            "name" : "app_name", // 资源名称
-            "type" : "string" // 资源类型
+            "id" : "0x01000000",
+            "name" : "app_name",
+            "type" : "string"
         }
     ]
 }
 ```
      
-步骤二：完成资源ID固定。完成固定的方式有两种，通过命令一完成固定或者将自定义的id_defined.json放在resource/base/element/目录下后通过命令二完成固定。
+步骤二：完成资源ID固定。完成固定的方式有两种，通过命令一完成固定或者将自定义的id_defined.json放在resources/base/element/目录下后通过命令二完成固定。
      
       
 - 命令一：
@@ -631,7 +644,7 @@ Failed to create the directory or file 'xxx'.
 - Windows：选中文件，点击鼠标右键，选择属性，取消勾选"只读"属性。
         
 - Linux/MacOS：执行chmod命令"chmod 644 文件路径"。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/0iyFWKEaRxawWIrGlM0HAA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ED7OZooLSuWJISR2OP73Ng/note_3.0-zh-cn.png)           
            
 若报错的文件路径为编译产物build目录下的路径，需先手动删除报错的文件，再修改其对应的源文件的权限。如报错路径为"entry\build\default\intermediates\res\default\resources\base\profile\form_config.json"，则修改对应的源文件"entry\src\main\resources\base\profile\form_config.json"的权限。
           
@@ -667,7 +680,7 @@ Failed to delete the directory or file 'xxx'.
 - Windows：选中文件，点击鼠标右键，选择属性，取消勾选"只读"属性。
         
 - Linux/MacOS：执行chmod命令"chmod 644 文件路径"。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/MjBnR4KgSv6zenl2hi7SAA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/zjraVIkZT_6YMUdmOU9PBQ/note_3.0-zh-cn.png)           
            
 若报错的文件路径为编译产物build目录下的路径，需先手动删除报错的文件，再修改其对应的源文件的权限。如报错路径为"entry\build\default\intermediates\res\default\resources\base\profile\form_config.json"，则修改对应的源文件"entry\src\main\resources\base\profile\form_config.json"的权限。
           
@@ -703,7 +716,7 @@ Failed to copy the file from 'xxx' to 'xxx'.
 - Windows：选中文件，点击鼠标右键，选择属性，取消勾选"只读"属性。
         
 - Linux/MacOS：执行chmod命令"chmod 644 文件路径"。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/5masU_XNQRKy8RfN1LxIBQ/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/gT29DXhMQhmWGiJTRno5Pg/note_3.0-zh-cn.png)           
            
 若报错的文件路径为编译产物build目录下的路径，需先手动删除报错的文件，再修改其对应的源文件的权限。如报错路径为"entry\build\default\intermediates\res\default\resources\base\profile\form_config.json"，则修改对应的源文件"entry\src\main\resources\base\profile\form_config.json"的权限。
           
@@ -739,7 +752,7 @@ Failed to open the file 'xxx'.
 - Windows：选中文件，点击鼠标右键，选择属性，取消勾选"只读"属性。
         
 - Linux/MacOS：执行chmod命令"chmod 644 文件路径"。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Bx4WNBUOSI-yJWbqvmATHg/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/SoZoEvOoTsWyfr0h-Zcbzw/note_3.0-zh-cn.png)           
            
 若报错的文件路径为编译产物build目录下的路径，需先手动删除报错的文件，再修改其对应的源文件的权限。如报错路径为"entry\build\default\intermediates\res\default\resources\base\profile\form_config.json"，则修改对应的源文件"entry\src\main\resources\base\profile\form_config.json"的权限。
           

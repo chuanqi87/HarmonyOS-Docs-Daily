@@ -39,7 +39,7 @@
      
 典型全屏应用窗口包括系统界面元素和应用界面。其中系统界面元素包含状态栏和导航区域，通常在[沉浸式布局](#沉浸式布局)下称为避让区域，避让区域之外的区域称为安全区域。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/qwBSAA09TWm0BA6npSDCqA/zh-cn_image_0000002838483907.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/VZDTDKZ_S7u_blx8cn56XA/zh-cn_image_0000002815578106.png)
     
     
      []()[]()     
@@ -61,7 +61,7 @@
      
 多设备场景下不同窗口形态的沉浸式开发与实现可以参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)最佳实践。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/TV1ijVyXQp6V0tGtlpPwYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/IVBEroo4TZ2l4KsGunstOQ/note_3.0-zh-cn.png)       
        
 沉浸式布局是窗口内元素的布局方式，进入或退出沉浸式布局不会改变窗口尺寸和位置，仅会影响应用界面内元素的布局。
       
@@ -73,7 +73,7 @@
 -        
 非自由窗口状态下，可通过使用[setWindowLayoutFullScreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)或[setImmersiveModeEnabledState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setimmersivemodeenabledstate12)接口设置当前窗口进入/退出窗口沉浸式布局。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ec52CABnQVWnTQZkDPPytA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/hc0cHdDZR1ioEoRps6sffQ/note_3.0-zh-cn.png)         
          
 非自由窗口状态下，除应用子窗外的其他类型窗口在创建时默认为非沉浸式布局，子窗口创建后默认为沉浸式布局。
         
@@ -112,7 +112,7 @@ export default class EntryAbility extends UIAbility {
                    
             | 非自由窗口的非沉浸式布局示意            | 非自由窗口的沉浸式布局示意          
                             
-            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/1nC_9YeRS5W3_sZcjHDCUQ/zh-cn_image_0000002810363980.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/utbjEAAVT_qD0FJPFSa8ZQ/zh-cn_image_0000002838523877.png)          
+            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/UUWYE3JfTUKK-Qp6qccXKQ/zh-cn_image_0000002843857849.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/P91fwBU1TwSrRF8Jc9oXOA/zh-cn_image_0000002843777867.png)          
                  
        
       
@@ -124,7 +124,7 @@ export default class EntryAbility extends UIAbility {
                    
             | 自由窗口的非沉浸式布局示意            | 自由窗口的沉浸式布局示意          
                             
-            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/SxRG14Q_TgmMYpMaQ4-SfQ/zh-cn_image_0000002810523976.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SHhTKbNeRbGIGBGxLPWCHw/zh-cn_image_0000002838483909.png)          
+            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/5yKhEY8BRT2nLrbkrf21Tg/zh-cn_image_0000002815738078.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/z9-hhTmjR6Kg4bD7kVTSYg/zh-cn_image_0000002815578108.png)          
                  
        
       
@@ -175,13 +175,13 @@ visible属性不代表任何系统UI的可见性，没有实际含义，请避�
      
 在避让区域的计算中，将窗口按照对角线分为四个三角形区域，当对应系统界面元素的位置（矩形中心点）落于某个方向上的三角形区域时，提供的避让区域将在对应的Rect中。如下图所示整个矩形为窗口区域，以窗口左上角为原点，水平向右为X轴正方向，垂直向下为Y轴正方向，窗口矩形的两条对角线将整个矩形划分为四个方向上的Rect区域，用以表示避让区域相对窗口的几何位置。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/6f4s9pYNRs-hS9wzUfZH5w/zh-cn_image_0000002810363982.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/xuVdCu0OR-G7H27adZ6f6A/zh-cn_image_0000002843857851.png)
      
 其中每个Rect为(X, Y, Width, Height)构成的四元组，表示以窗口左上角为原点的唯一矩形区域。
      
 如下图，挖孔区域表示为 [topRect, (x1, y1, w1, h1)] ，底部导航区域表示为 [bottomRect, (0, H-h2, W, h2)] 。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/lxY4qHcUT6K5ByeiN0eueg/zh-cn_image_0000002838523879.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/n4kk5gMdTk67h4Cx1Tg8Zw/zh-cn_image_0000002843777869.png)
     
     
      []()[]()     
@@ -189,13 +189,13 @@ visible属性不代表任何系统UI的可见性，没有实际含义，请避�
      
 可通过隐藏系统界面元素实现沉浸式效果，适用于游戏、电影等应用场景。例如，在相机大图页面隐藏状态栏以获得沉浸式的图片查看效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/bUH8u_IqSFqC4rGkvO2jNw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vBVbLVPYSQKxC29PdTKmNg/note_3.0-zh-cn.png)       
        
 [setSpecificSystemBarEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setspecificsystembarenabled11)、[setWindowSystemBarEnable()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowsystembarenable9)等控制系统界面元素显示的接口仅非[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/freeform-window-overview#自由窗口)状态下的主窗口支持调用，在[辅助窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-type-overview#辅助窗口)中调用或[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/freeform-window-overview#自由窗口)状态下调用不生效。在主窗口非全屏/非最大化模式时调用不会立即生效，应用在进入全屏/最大化模式后配置生效。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yKq8ksmBTNSE0H8Kjo0qug/zh-cn_image_0000002810523978.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/2yYAH2MuQduZgzm3FPsbFA/zh-cn_image_0000002815738080.png)
      
       
 -        
@@ -240,7 +240,7 @@ export default class EntryAbility extends UIAbility {
      []()[]()     
 #### 适配沉浸式布局实现沉浸式效果
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/cntIL-UeRCWwYz4_Eii4gA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/KWhdhr8yRnWucIRku2KJGQ/note_3.0-zh-cn.png)       
        
 全局悬浮窗、模态窗口和系统窗口本身不具备获取避让区域的能力，如果需要在这些窗口中适配布局避让，需要使用[setSystemAvoidAreaEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setsystemavoidareaenabled18)接口使能避让区域能力后再进行布局避让。
       
@@ -383,7 +383,7 @@ struct Index {
 -        
 布局中的系统界面元素需要避让状态栏和导航区域，否则可能产生UI元素重叠等情况。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/IQh6KyHITsyIx1Nhi5-JfQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/UTwH5rP2QBSRHV5zgrSg5A/note_3.0-zh-cn.png)         
          
 避让区域存在大小为0的情况，当获取到的避让区域为0时，开发者需注意针对性适配此时的页面区域和布局，避免贴边、内容裁剪等问题，以确保应用界面正常显示且具有良好的美观性。
         
@@ -624,7 +624,7 @@ struct Index {
                
           | 未适配沉浸式布局与避让区          | 适配沉浸式布局与避让区        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/vBRlbX_SQLCG_42VELyxTw/zh-cn_image_0000002838483911.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/WBNHrMwWS0WbytfM7BQteA/zh-cn_image_0000002810363984.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/gfzdumP_QPmDNBkdyISrtw/zh-cn_image_0000002815578110.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/-Rb81EwwQvuMx_47OY6miA/zh-cn_image_0000002843857853.png)        
              
      
     

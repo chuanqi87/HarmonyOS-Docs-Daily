@@ -24,7 +24,7 @@ this.getUIContext().getPromptAction()
   });
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ROrkSu-SRQiqLT7jHQ9n4w/zh-cn_image_0000002838483563.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/J2_0_clJSaCjfPtbDh2jlQ/zh-cn_image_0000002815577764.gif)
     
     
      []()[]()     
@@ -143,7 +143,7 @@ this.getUIContext().getPromptAction()
   });
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/K7Dk4bUnSWGko_nooRERqA/zh-cn_image_0000002838483563.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/DyRCMOyZRvmZnWaGy0eCxQ/zh-cn_image_0000002815577764.gif)
     
     
      []()[]()     
@@ -162,9 +162,9 @@ this.getUIContext().getPromptAction()
   });
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/XLRPYwEuS2WYHmUjIUOcEQ/zh-cn_image_0000002838483563.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/nGENB1d6R16t9BzxvS3I0g/zh-cn_image_0000002815577764.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/LQsKnI7iQOiT8lEYPP6oOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/b9JDimwXSAe41ZEuOTR-tQ/note_3.0-zh-cn.png)       
        
 由于[updateMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#updatemenu18)和[closeMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#closemenu18)依赖content来更新或者关闭指定的菜单，开发者需自行维护传入的content。
       

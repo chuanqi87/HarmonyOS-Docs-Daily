@@ -111,7 +111,6 @@ int ConcurrentQueueCExec()
 {
     ffrt_queue_t bank = CreateBankSystem("Bank", BANK_CONCURRENCY);
     if (!bank) {
-        printf("create bank system failed\n");
         OH_LOG_ERROR(LOG_APP, "create bank system failed");
         return -1;
     }
@@ -139,9 +138,9 @@ int ConcurrentQueueCExec()
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dOHe0HasSXqz8vnOzbXKVg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/_vWuJBwGR9iqiUeDxy0tyA/note_3.0-zh-cn.png) 
  
-ffrt_queue_submit_h_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
+ffrt_queue_submit_h_f()接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)查看如何构造任务结构体。
   
 
  
@@ -171,7 +170,7 @@ ffrt_queue_submit_h_f接口可以接收裸函数指针任务作为参数，如�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/EBv-4vm2QOmOGWQgzUd1Fg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/SDtWf0MET--pdwZTTm6qmQ/note_3.0-zh-cn.png) 
  
 
 - 如何使用FFRT C++ API详见：[FFRT C++接口三方库使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-development-guideline#使用ffrt-c-api-1)。
@@ -186,8 +185,8 @@ ffrt_queue_submit_h_f接口可以接收裸函数指针任务作为参数，如�
 #### 约束限制
 
 
-- ffrt_queue_attr_t必须先调用ffrt_queue_attr_init初始化后再设置/获取属性，不再使用后需要显式调用ffrt_queue_attr_destroy释放资源。
+- ffrt_queue_attr_t必须先调用ffrt_queue_attr_init()初始化后再设置/获取属性，不再使用后需要显式调用ffrt_queue_attr_destroy()释放资源。
 
-- ffrt_queue_t必须在进程退出前显式调用ffrt_queue_destroy释放资源。
+- ffrt_queue_t必须在进程退出前显式调用ffrt_queue_destroy()释放资源。
 
 - 并发队列最大并发度建议控制在合理范围内，配置过大超过Worker线程数没有意义，配置过小可能导致系统资源利用率不足。

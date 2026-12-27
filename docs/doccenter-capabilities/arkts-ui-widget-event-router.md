@@ -6,9 +6,9 @@
     
 在动态卡片中使用[postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction#postcardaction-1)接口的router能力，能够快速拉起动态卡片提供方应用的指定UIAbility(页面)，因此UIAbility较多的应用往往会通过卡片提供不同的跳转按钮，实现一键直达的效果。例如相机卡片，卡片上提供拍照、录像等按钮，点击不同按钮将拉起相机应用的不同UIAbility，从而提升用户的体验。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/T4wUMS8VTmaQcXpelqqf9w/zh-cn_image_0000002838484027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/DtCNXq1UQ7OHdK-PdZRKoQ/zh-cn_image_0000002815578226.png)
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/5Um10J22SRutO0BsEe-ieA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/CCfSfkwSTJircBuiQg7FGA/note_3.0-zh-cn.png)      
       
 本文主要介绍动态卡片的事件开发。对于静态卡片，请参见[FormLink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-formlink)。
      
@@ -174,7 +174,7 @@ struct FunA {
     Column() {
       Row() {
         // $r('app.string.ButtonA_label')需要替换为开发者所需的资源文件
-        Text(($r('app.string.ButtonA_label')))
+        Text($r('app.string.ButtonA_label'))
           .fontSize(24)
           .fontWeight(FontWeight.Bold)
           .textAlign(TextAlign.Start)
@@ -268,7 +268,6 @@ struct FunB {
 在resources/base/profile下的main_pages.json文件中配置FunA.ets和FunB.ets页面。
        
 ```json
-// src/main/resources/base/profile/main_pages.json
 {
     "src": [
       "pages/Index",
@@ -280,10 +279,9 @@ struct FunB {
       
       
 -        
-资源文件如下，请开发者替换为实际使用的资源。
+在src/main/resources/zh_CN/element/下的string.json文件中配置资源，请开发者替换为实际使用的资源。
        
 ```json5
-// src/main/resources/zh_CN/element/string.json
 {
   "string": [
     // ...
@@ -313,4 +311,4 @@ struct FunB {
      []()[]()     
 #### 运行效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Nz0b_CGeTz6bfUxkNBt9bA/zh-cn_image_0000002810364100.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/IHLUKSs5RKy7iIilXA9vow/zh-cn_image_0000002843857969.gif)

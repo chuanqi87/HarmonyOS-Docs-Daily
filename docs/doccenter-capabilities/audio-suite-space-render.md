@@ -39,7 +39,7 @@
      
 固定摆位模式用于将音频源放置在特定空间的固定位置，适用于需要固定音频源位置的场景，用户可通过调用[OH_AudioSuiteEngine_SetSpaceRenderPositionParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-suite-engine-h#oh_audiosuiteengine_setspacerenderpositionparams)对空间渲染效果节点进行参数配置。固定摆位示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/f4VVpu52Q1Sm44NdIxvXfQ/zh-cn_image_0000002838484363.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/AGVMYmVlRB2omZqtjj5ZOw/zh-cn_image_0000002815578562.png)
     
     
      []()[]()     
@@ -47,7 +47,7 @@
      
 旋转模式让音频源在指定位置设定单周环绕时间与时针方向进行动态渲染，用户可通过调用[OH_AudioSuiteEngine_SetSpaceRenderRotationParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-suite-engine-h#oh_audiosuiteengine_setspacerenderrotationparams)对空间渲染效果节点进行参数配置。旋转模式示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/lvXAZKPoTDyXsc5cU3C9Ew/zh-cn_image_0000002810364436.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/zKXFsi-MRaGQQhkKUsWzsA/zh-cn_image_0000002843858305.png)
     
     
      []()[]()     
@@ -55,7 +55,7 @@
      
 扩展模式将音频源按照半径和角度进行扩展，用户可通过调用[OH_AudioSuiteEngine_SetSpaceRenderExtensionParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-suite-engine-h#oh_audiosuiteengine_setspacerenderextensionparams)对空间渲染效果节点进行参数配置。扩展模式示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ldpDxh_ZRGG8zaJCTxedaw/zh-cn_image_0000002838524333.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3r63sL0VSp-SCL3BWedm4w/zh-cn_image_0000002843778325.png)
     
     
      []()[]()     

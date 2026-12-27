@@ -35,7 +35,7 @@
  
  | [shared_mutex.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-shared-mutex-h)  | 声明读写锁（rwlock）的C接口。 
  
- | [sleep.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h)  | 声明[ffrt_usleep](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h#ffrt_usleep)和[ffrt_yield](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h#ffrt_yield)的C接口。 
+ | [sleep.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h)  | 声明[ffrt_usleep()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h#ffrt_usleep)和[ffrt_yield()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h#ffrt_yield)的C接口。 
  
  | [task.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-task-h)  | 声明FFRT任务的C接口，提供任务属性的初始化与销毁、任务QoS设置与获取、任务延迟时间管理、并发队列任务优先级管理、任务栈大小管理、任务提交调度执行、任务句柄引用计数管理以及任务等待等功能。 
  

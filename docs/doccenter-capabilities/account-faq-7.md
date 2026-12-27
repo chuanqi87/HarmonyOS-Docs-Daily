@@ -16,4 +16,4 @@ HarmonyOS APK应用使用UnionID关联用户数据时，在HarmonyOS NEXT/5.0.x�
      
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/D8jmJ79iTDOoxtGKiIaWLQ/zh-cn_image_0000002838484663.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/j_SaHLYZRqymWxuF94EVZQ/zh-cn_image_0000002815578862.png)

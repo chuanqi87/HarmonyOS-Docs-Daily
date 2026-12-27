@@ -15,7 +15,7 @@
 []()[]()
 #### 系统架构
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/oOkH8IWgS86lGkLT6yBeMQ/zh-cn_image_0000002838525115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/iFBSc1aNQ36kdMxCGilMmw/zh-cn_image_0000002815579344.png)
   
 
 
@@ -43,13 +43,13 @@
 []()[]()
 #### [h2]通用凭证开通
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/1GF17OZDT8egFNjfGhnfEA/zh-cn_image_0000002810525234.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/7tT0hvbuRkGopoCEWZTkSQ/zh-cn_image_0000002843859109.png)
  
   
 []()[]()
 #### [h2]通用凭证展示
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/MG5E0O-IRNWAg4A4dM-GXQ/zh-cn_image_0000002838485167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/jTmW9t_PQuG8KUxfVCLd_w/zh-cn_image_0000002843779129.png)
  
   
 []()[]()

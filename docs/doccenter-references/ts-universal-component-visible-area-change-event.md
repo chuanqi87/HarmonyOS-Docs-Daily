@@ -6,7 +6,7 @@
     
 组件可见区域变化事件是组件在屏幕中的显示区域面积变化时触发的事件，提供了判断组件是否完全或部分显示在屏幕中的能力，适用于广告曝光埋点之类的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/nr6yng5UTPWpLu0Hj7-HGQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/hG6JxSbFSHuczMCzDwQ8oA/note_3.0-zh-cn.png)      
       
 从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -19,7 +19,7 @@ onVisibleAreaChange(ratios: Array<number>, event: VisibleAreaChangeCallback): T
      
 组件可见区域变化时触发该回调。开发指导及常见问题请参考[感知组件可见性](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-manage-components-visibility)指南。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ye-QjPIsT_qVhrDwRpmOPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/g1aYHii1SZ2iaLcX-OT6lA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -127,7 +127,7 @@ measureFromViewport设置为true时，祖先节点设置[scale](https://develope
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/rnLn1LJSQCe4WoSJnyltOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/sK3dV1YPRvGSDchmP_7c9g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -153,7 +153,7 @@ onVisibleAreaApproximateChange(options: VisibleAreaEventOptions, event: VisibleA
      
 设置onVisibleAreaApproximateChange事件的回调参数，限制回调的执行间隔。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/2R1NZm6YTQeg78-_ArErhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/xKOPEPt8QviiKT4CbVtSgw/note_3.0-zh-cn.png)       
        
 从API version 23开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -187,7 +187,7 @@ onVisibleAreaApproximateChange(options: VisibleAreaEventOptions, event: VisibleA
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Z6sH8gt7QbO5m6jqoJ3cDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/1EV5BYibSK-uTF0UMx_Ebw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -506,7 +506,7 @@ struct ScrollExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ZRrnyQz7RLqsydRPHgIStQ/zh-cn_image_0000002810525544.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/bADl7KQBQCeaVlE7dy6F8w/zh-cn_image_0000002843859419.gif)
     
     
      []()[]()     
@@ -621,4 +621,4 @@ struct OnVisibleAreaChangeSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/XjZEMVxJTBSEenznqn0vgw/zh-cn_image_0000002838485477.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/trhIdSh9RyG4y_KH7Hudiw/zh-cn_image_0000002843779439.jpg)

@@ -4,9 +4,9 @@
 # UI预览
    
     
-DevEco Studio为开发者提供了UI预览功能，方便查看UI效果并随时调整页面布局。预览支持页面预览和组件预览。图1中左侧图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1BmYSAm8Qb2paX95nFpbXg/zh-cn_image_0000002838523827.png)表示页面预览，右侧图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/-v2Dsk7lTjSG5-b39MDXOQ/zh-cn_image_0000002810523926.png)表示组件预览。
+DevEco Studio为开发者提供了UI预览功能，方便查看UI效果并随时调整页面布局。预览支持页面预览和组件预览。图1中左侧图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wATvrIzkSLe8wNweN4uhng/zh-cn_image_0000002843777817.png)表示页面预览，右侧图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/UNp83vJAR32s4V0JR8YXTQ/zh-cn_image_0000002815738028.png)表示组件预览。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/7mceVz-lTJWnDNMV6voQGQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/FmEMQ5AQQbW1iYEnjGHxKw/note_3.0-zh-cn.png)      
       
 操作系统和真机设备的差异可能导致预览效果与真机效果不同。预览效果仅作参考，实际效果以真机为准。
      
@@ -14,7 +14,7 @@ DevEco Studio为开发者提供了UI预览功能，方便查看UI效果并随时
     
 图1 预览图标
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Y0Rh-8tyTZOWYVpkE5WYDQ/zh-cn_image_0000002838483859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/TVsGeUCXR2G-KIUlpts3lw/zh-cn_image_0000002815578058.png)
     
      []()[]()     
 #### 页面预览
@@ -41,9 +41,9 @@ ArkTS应用/元服务均支持页面预览。页面预览通过在工程的ets�
      []()[]()     
 #### [h2]极速预览
      
-支持在修改组件的属性时，无需使用Ctrl+S进行保存，可以直接观察到修改后的预览效果。极速预览默认开启，若需关闭，点击预览器右上角按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/2KgKHeLxSj6mHFzHcB5DWw/zh-cn_image_0000002810363932.png)即可。
+支持在修改组件的属性时，无需使用Ctrl+S进行保存，可以直接观察到修改后的预览效果。极速预览默认开启，若需关闭，点击预览器右上角按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VaHMkrkASDis1N_tVB0yQQ/zh-cn_image_0000002843857801.png)即可。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/IOUk6t7TSuSjgk96h25aJQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/S0Z-mQYcTR2GI4lTM4meBg/caution_3.0-zh-cn.png)       
        
 部分应用场景不支持极速预览：
        
@@ -67,13 +67,13 @@ ArkTS应用/元服务均支持页面预览。页面预览通过在工程的ets�
      
 图2 极速预览演示图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/1eIFiU-8QlyKN-aw822PhQ/zh-cn_image_0000002838523829.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/fR6ELf1tSmizhfI_bR9hSA/zh-cn_image_0000002843777819.gif)
     
     
      []()[]()     
 #### [h2]Inspector双向预览
      
-支持ets文件与预览器的双向预览。使用时，点击预览器界面图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ImzAcJ7nRGaVEnw5g8-IGw/zh-cn_image_0000002810523928.png)开启双向预览功能。
+支持ets文件与预览器的双向预览。使用时，点击预览器界面图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/BkV3jmJfQFS-4BgrX8Gnww/zh-cn_image_0000002815738030.png)开启双向预览功能。
      
 开启双向预览功能后，支持代码编辑器、UI界面和组件树之间的联动：
      
@@ -99,7 +99,7 @@ ArkTS应用/元服务均支持页面预览。页面预览通过在工程的ets�
      
 图3 Inspector双向预览演示图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/2rrbZLIdRe6Auvo9PaeMog/zh-cn_image_0000002838483861.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/OxEUJPDZR4G4HZVQ_UXXpg/zh-cn_image_0000002815578060.gif)
     
     
      []()[]()     
@@ -108,7 +108,7 @@ ArkTS应用/元服务均支持页面预览。页面预览通过在工程的ets�
 ArkTS应用/元服务支持组件预览功能。组件预览通过在自定义组件前添加[@Preview装饰器](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-previewer#preview装饰器)装饰器实现。在单个源文件中，最多可以使用10个@Preview装饰自定义组件。启动方式：
      
       
-- 当组件被@Entry和@Preview装饰时，点击右侧侧边栏的Previewer按钮，启动页面预览，页面加载成功后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/RQM4tr9nT6uYzRK2G_w4cw/zh-cn_image_0000002810523926.png)，切换到组件预览。
+- 当组件被@Entry和@Preview装饰时，点击右侧侧边栏的Previewer按钮，启动页面预览，页面加载成功后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/9w_K-Kw-QuGM-IaTmBgmPA/zh-cn_image_0000002815738028.png)，切换到组件预览。
       
 - 当组件仅被@Preview装饰时，点击右侧侧边栏的Previewer按钮，则默认为组件预览。
      
@@ -157,16 +157,16 @@ struct ComponentPreviewTwo {
      
 图4 组件预览效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/TT7mNSbOSqGURKGY9bbjCw/zh-cn_image_0000002810363934.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/f8QnYEPdSseEshz-dQWr8Q/zh-cn_image_0000002843857803.png)
     
     
      []()[]()     
 #### 动态修改分辨率
      
-同一个应用/元服务可以运行在多个设备上，因不同设备的屏幕分辨率、形状、大小等不同，开发者需要在不同的设备上查看应用/元服务的UI布局和交互效果。预览支持动态修改分辨率，方便开发者随时查看不同设备上的页面显示效果。启动方式：启动页面预览后，点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/bhI--H4cQFOz01Se0tEBjA/zh-cn_image_0000002838523831.png)，即可拖动页面选中框动态修改当前设备的屏幕大小。
+同一个应用/元服务可以运行在多个设备上，因不同设备的屏幕分辨率、形状、大小等不同，开发者需要在不同的设备上查看应用/元服务的UI布局和交互效果。预览支持动态修改分辨率，方便开发者随时查看不同设备上的页面显示效果。启动方式：启动页面预览后，点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/epZpO2ibQsKtqjs2MUPU1Q/zh-cn_image_0000002843777821.png)，即可拖动页面选中框动态修改当前设备的屏幕大小。
      
 效果如图5所示：
      
 图5 动态修改分辨率效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ZG5PZZcqQoez3STeMN92WQ/zh-cn_image_0000002810523930.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/em9iSyO5SxKAVXzHLpuqCA/zh-cn_image_0000002815738032.gif)

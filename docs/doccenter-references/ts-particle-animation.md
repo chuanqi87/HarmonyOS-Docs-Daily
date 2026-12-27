@@ -8,7 +8,7 @@
     
 粒子动画的效果通过Particle组件展现。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Tfnvsk4DS1qLRFfx3-lnXg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/7zbe-qgxSLi5CS1qjl8kXg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -967,7 +967,7 @@ interface Particles<
      
 粒子动画的集合。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/PqoiozMhQ2mdCnWJVgJaJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/7DF36d8CSeqQLD_IwIV5Fw/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -1017,7 +1017,7 @@ SPIN_UPDATER
      
 粒子速度配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/EwcqbBWSTaK15XrRxZOq_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/2BqnQ7phQ7uMfqplbC1CZQ/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -1065,7 +1065,7 @@ declare interface AccelerationOptions<
      
 粒子加速度配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Ydhh9z5aRs2AWEN--jdGgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/TA6HQ5joQEauEYsyNGcSXw/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -1113,7 +1113,7 @@ interface EmitterParticleOptions<PARTICLE extends ParticleType> {
      
 粒子配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/dUtcqGclTUOnWWfkZPtCng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/UpQoZLzCS-KK-QD0DkKT2w/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -1184,7 +1184,7 @@ interface ParticleUpdaterOptions<TYPE, UPDATER extends ParticleUpdater> {
      
 属性变化配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/gNz6wrVqQJ6DWxayGJ6cTQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/8_nfnElHRtGtfUtVlprhDQ/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -1229,7 +1229,7 @@ interface ParticleColorUpdaterOptions<UPDATER extends ParticleUpdater> {
      
 颜色属性变化配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bzYD4tzlSbC1SmSH5buP5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/_E4HZ_8yR5CQO2y2DH2Jfg/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -1275,7 +1275,7 @@ interface ParticleColorUpdaterOptions<UPDATER extends ParticleUpdater> {
      
 颜色变化方式为随机变化的时候，在区间内随机生成一个差值。r、g、b、a四个颜色通道每秒分别使用差值叠加当前颜色值，生成目标颜色值。实现颜色随机变化的效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/5l_WdQo9SRiUV7imGLOZzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/dRNqIXeZTrapiU-PN3aKRQ/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -1305,7 +1305,7 @@ interface ParticleColorUpdaterOptions<UPDATER extends ParticleUpdater> {
      
 用于设置环形发射器区域的配置信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/kIOLwx3VRXezgMziJJXZDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ReZCrQ56TXmpiv8ZXRNGqg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1321,7 +1321,7 @@ outerRadius、innerRadius小于零或使用百分比单位时，会按零进行�
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/j-Jth95JR7mJrjSHuVLcFg/zh-cn_image_0000002810526134.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/metVd_GcQQi5m6CGs_dZKQ/zh-cn_image_0000002843860009.png)
       
      
      
@@ -1699,7 +1699,7 @@ struct ParticleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/hmmFTCnTQ8my8X4YRbnrZQ/zh-cn_image_0000002838486067.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Dck5GfvXQYOiZWKXpeB0ag/zh-cn_image_0000002843780029.gif)
     
     
      []()[]()     
@@ -1808,7 +1808,7 @@ struct ParticleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/vPkBIgT8TWm3S7z2weFjRQ/zh-cn_image_0000002810366140.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/OI79mz5-TRK9kEUmSGYugA/zh-cn_image_0000002815740238.gif)
     
     
      []()[]()     
@@ -1938,7 +1938,7 @@ struct ParticleExample3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/I5Mx_huVQKyfydmFmrM5dg/zh-cn_image_0000002838526039.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/LuaAfQ6vQf2fPLJ2snuFjA/zh-cn_image_0000002815580268.gif)
     
     
      []()[]()     
@@ -2019,7 +2019,7 @@ struct ParticleExample4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/JDVhN9kLQ26SNzDZKsQaeg/zh-cn_image_0000002810526136.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/MC64vzNdT_mm-VNbxTS00Q/zh-cn_image_0000002843860011.gif)
     
     
      []()[]()     
@@ -2108,7 +2108,7 @@ struct ParticleExample5 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/bHp8in1bT-yzwntS8MmPMg/zh-cn_image_0000002838486069.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/0EU2U5OgROeyCt9HsgYinA/zh-cn_image_0000002843780031.gif)
     
     
      []()[]()     
@@ -2226,7 +2226,7 @@ struct ParticleExample6 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/l6FngAVvQNykNlGCQdAmUw/zh-cn_image_0000002810366142.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/zxsV8jSuROmN87iPIPIyBw/zh-cn_image_0000002815740240.gif)
     
     
      []()[]()     
@@ -2357,4 +2357,4 @@ struct ParticleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/7TYyKog1S-ukLzDoeNi5tg/zh-cn_image_0000002838526041.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/dtCwC_bzSMiaBd_j_2IZ8g/zh-cn_image_0000002815580270.gif)

@@ -15,7 +15,7 @@
 
 页签栏悬浮样式如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/jFinOHAiSUewqpBXbk2A3g/zh-cn_image_0000002838484113.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/iRamODHOQFiFaytlLU5hMw/zh-cn_image_0000002815578312.png)
  
   
 []()[]()
@@ -25,11 +25,11 @@
  
 迷你栏的折叠样式如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/YVIjx1riQWm6zeDaC5YVig/zh-cn_image_0000002810364186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/A-JAARz7SqSmhaQAfV6g_Q/zh-cn_image_0000002843858055.png)
  
 迷你栏的展开样式如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/YNb7PijPSiidIf_tYcDffQ/zh-cn_image_0000002838524083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/zewM0JtAREK_7mLByRDMHQ/zh-cn_image_0000002843778075.png)
  
   
 []()[]()

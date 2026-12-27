@@ -12,7 +12,7 @@
     
 图1 播放状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/jegJxIzTTRedHGi326afHw/zh-cn_image_0000002838484451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Nb_0-s3yROOtBgY2QZfVmA/zh-cn_image_0000002815578650.png)
     
 状态的详细说明请参考[AVPlayerState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-t#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统大量的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源利用。
     
@@ -257,7 +257,7 @@ this.avPlayer.on('timeUpdate', (time: number) => {
 -        
 设置资源：设置属性url，AVPlayer进入initialized状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/vRd4_t7LQXywxC5RVDdGhA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-6dfZ3RDSkuO7623eLVcGw/note_3.0-zh-cn.png)         
          
 下面代码示例中的url仅作示意使用，开发者需根据实际情况，确认资源有效性并设置：
          
@@ -341,7 +341,7 @@ if (this.avPlayer) {
 -        
 音频播控：播放play()、暂停pause()、跳转seek()、停止stop() 等操作。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/uzS5GTCdQ02ra4tkTce8Cg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/F1FiIx4LTceDVS6JVCqu0A/note_3.0-zh-cn.png)         
          
 在API version 23及之后版本中，播放音频时会跳过静音帧。
         

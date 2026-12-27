@@ -24,7 +24,7 @@ UiTest提供UI自动化测试能力，供开发者在测试场景使用，主要
 - [UiDriver(deprecated)](#uidriverdeprecated)：入口类，提供控件匹配/查找，按键注入，坐标点击/滑动，截图等能力。从API version 8开始支持，从API version 9开始废弃，建议使用[Driver9+](#driver9)替代。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/lDdFsx1PSGK0bU8tvxznew/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/SKSAiirnRKq6toToKL89OQ/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -701,7 +701,7 @@ UI事件的相关信息。
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | point          | [Point](#point9)          | 否          | 是          | 空鼠模式下的坐标点，在[triggerPenKey](#triggerpenkey)接口中，当参数key设置为[AIR_MOUSE](#penkey)时必须设置该属性，否则接口调用抛出17000007错误码。        
+          | point          | [Point](#point9)          | 否          | 是          | 空鼠模式下的坐标点，在[triggerPenKey()](#triggerpenkey)接口中，当参数key设置为[AIR_MOUSE](#penkey)时必须设置该属性，否则接口调用抛出17000007错误码。        
              
      
     
@@ -717,7 +717,7 @@ On提供的API能力具有以下几个特点：
      
 2、控件属性支持多种匹配模式。
      
-3、支持控件绝对定位，相对定位，可通过[ON.isBefore](#isbefore9)和[ON.isAfter](#isafter9)等API限定邻近控件特征进行辅助定位。
+3、支持控件绝对定位，相对定位，可通过[ON.isBefore()](#isbefore9)和[ON.isAfter()](#isafter9)等API限定邻近控件特征进行辅助定位。
      
 On类提供的所有API均为同步接口，建议使用者通过静态构造器ON来链式创建On对象。
      
@@ -736,7 +736,7 @@ text(txt: string, pattern?: MatchPattern): On
      
 指定目标控件文本属性，支持多种匹配模式，返回On对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/9olNzCJOQo-60IrXMMRJtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zvV0UY6ZRmmxa4m_FJAsHg/note_3.0-zh-cn.png)       
        
 如果控件的无障碍属性[accessibilityLevel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-accessibility#accessibilitylevel)设置为'no'或'no-hide-descendants'，无法使用本接口指定目标控件的文本属性用于查找控件，可以使用[On.originalText()](#originaltext20)接口实现。
       
@@ -1952,7 +1952,7 @@ belongingDisplay(displayId: number): On
           | displayId          | number          | 是          |           
 指定控件所属屏幕ID，取值范围：大于等于0的整数。
           
-说明： 传入displayId不存在时，将抛出17000007异常。可通过[getAllDisplays](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetalldisplays9)获取当前所有的display对象，并由display对象获取对应的屏幕ID。可以借助[DevEco Testing](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/deveco-testing)中UiViewer获取控件节点属性。
+说明： 传入displayId不存在时，将抛出17000007异常。可通过[getAllDisplays()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetalldisplays9)获取当前所有的display对象，并由display对象获取对应的屏幕ID。可以借助[DevEco Testing](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/deveco-testing)中UiViewer获取控件节点属性。
                  
              
      
@@ -1996,7 +1996,7 @@ originalText(text: string, pattern?: MatchPattern): On
      
 指定控件的文本内容和文本匹配模式，返回On对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/rwFJFlNHQNGFgfy2QV_sqw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/t6orDzhERvGxNofaDoeofw/note_3.0-zh-cn.png)       
        
 如果控件的无障碍属性[accessibilityLevel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-accessibility#accessibilitylevel)设置为'no'或'no-hide-descendants'，可以使用本接口指定目标控件的文本属性用于查找控件，使用[On.text()](#text9)接口不生效。
       
@@ -2053,7 +2053,7 @@ let on: On = ON.originalText('123'); // 使用静态构造器ON创建On对象，
      []()[]()     
 #### Component9+
      
-UiTest框架从API version 9开始，Component类代表UI界面上的一个控件，提供控件属性获取，控件点击，滑动查找，文本注入等API。该类对象可通过[Driver.findComponent](#findcomponent9)、[Driver.findComponents](#findcomponents9)、[Driver.waitForComponent](#waitforcomponent9)等接口获取。
+UiTest框架从API version 9开始，Component类代表UI界面上的一个控件，提供控件属性获取，控件点击，滑动查找，文本注入等API。该类对象可通过[Driver.findComponent()](#findcomponent9)、[Driver.findComponents()](#findcomponents9)、[Driver.waitForComponent()](#waitforcomponent9)等接口获取。
      
 该类提供的所有方法都使用Promise方式作为异步方法，需使用await方式调用。
     
@@ -2264,7 +2264,7 @@ getText(): Promise<string>
      
 获取控件对象的文本信息。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/NDCtml5xQkiEiDs637mOZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/KANvxTxOSl660_zc1U23fg/note_3.0-zh-cn.png)       
        
 如果控件的无障碍属性[accessibilityLevel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-accessibility#accessibilitylevel)设置为'no'或'no-hide-descendants'，无法使用本接口获取控件的文本信息，可以使用[Component.getOriginalText()](#getoriginaltext20)获取控件的文本信息。
       
@@ -4120,7 +4120,7 @@ pressBack(): Promise<void>
      
 模拟点击BACK键。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ZGOitlncQ4q1JYTGQALu1g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/1R3ixTraSMiZx6kq_oOeow/note_3.0-zh-cn.png)       
        
 本方法仅支持在主屏幕上模拟点击BACK键。如需在指定屏幕上模拟点击BACK键，请使用[pressBack(displayId: number)](#pressback20)。
       
@@ -4483,7 +4483,7 @@ async function demo() {
      
 click(x: number, y: number): Promise<void>
      
-在目标坐标点单击。仅支持在设备默认屏幕上操作，如需指定屏幕请使用[clickAt](#clickat20)。使用Promise异步回调。
+在目标坐标点单击。仅支持在设备默认屏幕上操作，如需指定屏幕请使用[clickAt()](#clickat20)。使用Promise异步回调。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -4787,7 +4787,7 @@ async function demo() {
      
 longClick(x: number, y: number): Promise<void>
      
-在目标坐标点长按。仅支持在设备默认屏幕上操作且不支持自定义长按时长，如需指定屏幕或长按时长请使用[longClickAt](#longclickat20)。使用Promise异步回调。
+在目标坐标点长按。仅支持在设备默认屏幕上操作且不支持自定义长按时长，如需指定屏幕或长按时长请使用[longClickAt()](#longclickat20)。使用Promise异步回调。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -4974,7 +4974,7 @@ async function demo() {
      
 swipe(startx: number, starty: number, endx: number, endy: number, speed?: number): Promise<void>
      
-从起始坐标点滑向目的坐标点。仅支持在设备默认屏幕上操作，如需指定屏幕请使用[swipeBetween](#swipebetween20)。使用Promise异步回调。
+从起始坐标点滑向目的坐标点。仅支持在设备默认屏幕上操作，如需指定屏幕请使用[swipeBetween()](#swipebetween20)。使用Promise异步回调。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -5181,7 +5181,7 @@ async function demo() {
      
 drag(startx: number, starty: number, endx: number, endy: number, speed?: number): Promise<void>
      
-从起始坐标点拖拽至目的坐标点。仅支持在设备默认屏幕上操作，不支持自定义拖拽前长按时长，如需指定屏幕或长按时长请使用[dragBetween](#dragbetween20)。使用Promise异步回调。
+从起始坐标点拖拽至目的坐标点。仅支持在设备默认屏幕上操作，不支持自定义拖拽前长按时长，如需指定屏幕或长按时长请使用[dragBetween()](#dragbetween20)。使用Promise异步回调。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -5646,7 +5646,7 @@ getDisplayRotation(): Promise<DisplayRotation>
      
 获取当前设备的屏幕显示方向。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/b6XwKqJnQ-OFWKaIEsKUUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/XpJMjgvCQriVoOUrrV0nmw/note_3.0-zh-cn.png)       
        
 本方法仅支持获取主屏幕的显示方向。如需获取指定屏幕的显示方向，请使用[getDisplayRotation(displayId: number)](#getdisplayrotation20)。
       
@@ -5818,7 +5818,7 @@ async function demo() {
      
 getDisplaySize(): Promise<Point>
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/uR2TyGJOQDGKQfspugui1g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/jtTm02IvRYiOE7zttYfp5Q/note_3.0-zh-cn.png)       
        
 本方法仅支持获取主屏幕的大小。如需获取指定屏幕的大小，请使用[getDisplaySize(displayId: number)](#getdisplaysize20)。
       
@@ -5934,7 +5934,7 @@ getDisplayDensity(): Promise<Point>
      
 获取当前设备屏幕的分辨率。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/xzO7dGzeTHOjXJK9cb_XGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/M39j_QjpTp6fHE4nsczymA/note_3.0-zh-cn.png)       
        
 本方法仅支持获取主屏幕的分辨率。如需获取指定屏幕的分辨率，请使用[getDisplayDensity(displayId: number)](#getdisplaydensity20)。
       
@@ -6530,7 +6530,7 @@ async function demo() {
      
 screenCapture(savePath: string, rect?: Rect): Promise<boolean>
      
-捕获当前屏幕的指定区域，并保存为PNG格式的图片至给出的保存路径中。使用Promise异步回调。适用于支持截屏的场景。与[screenCap](#screencap9)的区别在于本接口支持通过rect参数指定截图区域，而非截取全屏。
+捕获当前屏幕的指定区域，并保存为PNG格式的图片至给出的保存路径中。使用Promise异步回调。适用于支持截屏的场景。与[screenCap()](#screencap9)的区别在于本接口支持通过rect参数指定截图区域，而非截取全屏。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -8117,7 +8117,7 @@ knuckleKnock(pointers: Array<Point>, times: number): Promise<void>
      
 模拟指关节敲击屏幕操作。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/fsBIwflyS9K6p52EfClMQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/pBNROXS7TiyGiYoifvHqwg/note_3.0-zh-cn.png)       
        
 若设备关闭了指关节手势，则调用本接口返回17000005错误码。
       
@@ -8189,7 +8189,7 @@ injectKnucklePointerAction(pointers: PointerMatrix, speed?: number): Promise<voi
      
 模拟指关节多点注入滑动操作。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/MwAE76mQQqquJ3Kf6GfcFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/kG0bAAvZTy-mal4iQHF_dg/note_3.0-zh-cn.png)       
        
 若设备关闭了指关节手势，则调用本接口返回17000005错误码。
       
@@ -8467,7 +8467,7 @@ async function demo() {
      []()[]()     
 #### PointerMatrix9+
      
-存储多指操作中每根手指每一步动作的坐标点及其行为的二维数组。通过[create](#create9)构造对象后，使用[setPoint](#setpoint9)设置每个手指每步操作的坐标值，再作为参数传给[injectMultiPointerAction](#injectmultipointeraction9)执行多指操作。
+存储多指操作中每根手指每一步动作的坐标点及其行为的二维数组。通过[create()](#create9)构造对象后，使用[setPoint()](#setpoint9)设置每个手指每步操作的坐标值，再作为参数传给[injectMultiPointerAction()](#injectmultipointeraction9)执行多指操作。
     
     
      []()[]()     
@@ -8589,7 +8589,7 @@ async function demo() {
      []()[]()     
 #### UiWindow9+
      
-UiWindow代表了UI界面上的一个窗口，提供窗口属性获取，窗口拖动、调整窗口大小等能力。该类对象可通过[Driver.findWindow](#findwindow9)接口获取。
+UiWindow代表了UI界面上的一个窗口，提供窗口属性获取，窗口拖动、调整窗口大小等能力。该类对象可通过[Driver.findWindow()](#findwindow9)接口获取。
      
 该类提供的所有方法都使用Promise方式作为异步方法，需使用await方式调用。
     
@@ -8852,7 +8852,7 @@ isActived(): Promise<boolean>
      
 判断窗口是否为用户正在交互窗口。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/DEAhqZDdRzuN7HyO8UHcSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/xjp2214sTqGZEiGDnQeNzw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 11开始废弃，建议使用[isActive11+](#isactive11)替代。
       
@@ -9714,7 +9714,7 @@ By提供的API能力具有以下几个特点：
      
 By类提供的所有API均为同步接口，建议使用者通过静态构造器BY来链式创建By对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/CklIMWpgQS-ijwhdJqliMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/bJA4ge7kSMCtF9ui0cS6Hg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[On9+](#on9)替代。
       
@@ -9735,7 +9735,7 @@ text(txt: string, pattern?: MatchPattern): By
      
 指定目标控件文本属性，支持多种匹配模式，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Lp5ikStrQZ6iZzySXYqtFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/38tUXq1FRk-ZjWrMfPxjeA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[text9+](#text9)替代。
       
@@ -9782,7 +9782,7 @@ key(key: string): By
      
 指定目标控件key值属性，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/0NGcyVzuRouKhz7y7IcjJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/hq0-xJ-KQR6xXj78sq_NDw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[id9+](#id9)替代。
       
@@ -9827,7 +9827,7 @@ id(id: number): By
      
 指定目标控件id属性，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/YCNt3xulRUi_CxeVjBYzlQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ufRPlBuCSa2wRNPmUQVAhw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[id9+](#id9)替代。
       
@@ -9872,7 +9872,7 @@ type(tp: string): By
      
 指定目标控件的控件类型属性，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/EFnJg3XPTy-jLBFFkG6-0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/hdPyaKkVRM2FkLjFX3n3_Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[type9+](#type9)替代。
       
@@ -9917,7 +9917,7 @@ clickable(b?: boolean): By
      
 指定目标控件的可点击状态属性，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/x6cdESxkQBSgp51qqEDlQA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ThyU6tEtSdG8yHn293-17w/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[clickable9+](#clickable9)替代。
       
@@ -9962,7 +9962,7 @@ scrollable(b?: boolean): By
      
 指定目标控件的可滑动状态属性，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/pJswm930SFeEUXPp5kV5iQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/fmgGFV3_QSOFajL3a5A-Yw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[scrollable9+](#scrollable9)替代。
       
@@ -10007,7 +10007,7 @@ enabled(b?: boolean): By
      
 指定目标控件的使能状态属性，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/6-qN--F2TuWIaTCHGbd07Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/85MVx6fzT5Ku960MsT5EQw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[enabled9+](#enabled9)替代。
       
@@ -10052,7 +10052,7 @@ focused(b?: boolean): By
      
 指定目标控件的获焦状态属性，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/DYVE-3xmSruyP6vcvS-LGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/S4eMPreIRiK2HTzD9nQdRA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[focused9+](#focused9)替代。
       
@@ -10097,7 +10097,7 @@ selected(b?: boolean): By
      
 指定目标控件的被选中状态属性，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/KipHYMdXQa2n16sj9DSI3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/yEhQp9IxSAyZBU-iXPqjqw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[selected9+](#selected9)替代。
       
@@ -10142,7 +10142,7 @@ isBefore(by: By): By
      
 指定目标控件位于给出的特征属性控件之前，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/_nLZb6xlSFqVBYW9wI8ESQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/QcqZpgzYTgOwwEbknq5-JA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[isBefore9+](#isbefore9)替代。
       
@@ -10188,7 +10188,7 @@ isAfter(by: By): By
      
 指定目标控件位于给出的特征属性控件之后，返回By对象自身。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/yMC3ht_UT5-lZ_eU3bv16g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/nzHvI8dlToOZ2sYpIcqPGA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[isAfter9+](#isafter9)替代。
       
@@ -10234,7 +10234,7 @@ UiTest中，UiComponent类代表了UI界面上的一个控件，提供控件属�
      
 该类提供的所有方法都使用Promise方式作为异步方法，需使用await方式调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/fRKSAopnRLKiHO1RG-XaVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/x0Cs_dV-QRqOh2AeNJBGwg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Component9+](#component9)替代。
       
@@ -10248,7 +10248,7 @@ click(): Promise<void>
      
 控件对象进行点击操作。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/jX-DEd5JT8iG2CHEb97euw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/uPCGl75HRDmlzD9NKYylRw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[click9+](#click9)替代。
       
@@ -10287,7 +10287,7 @@ doubleClick(): Promise<void>
      
 控件对象进行双击操作。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/yZ_cBmOsTSGTuNUKVgVd7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dBBPuwa8Rm2SMMuOMgNyLw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[doubleClick9+](#doubleclick9)替代。
       
@@ -10326,7 +10326,7 @@ longClick(): Promise<void>
      
 控件对象进行长按操作。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/XDcunCqpREOx-iM-QwQcuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Cb7dgtDwSXCHsPU8fuUqYw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[longClick9+](#longclick9)替代。
       
@@ -10365,7 +10365,7 @@ getId(): Promise<number>
      
 获取控件对象的id值。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/HXNvdk3JRPSODhvYt7gpLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/431r4Z96TtyAuffvtE8dCw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getId9+](#getid9)替代。
       
@@ -10404,7 +10404,7 @@ getKey(): Promise<string>
      
 获取控件对象的key值。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/BMWLJ5BCT3GWu8r7PskHmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/_7reKncsTGmspSuGgyMFtA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getId9+](#getid9)替代。
       
@@ -10443,7 +10443,7 @@ getText(): Promise<string>
      
 获取控件对象的文本信息。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/y4XTyIP7QaOY3umn-TTZ6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/GE2zIz2sRIeBI_SlE5mkNg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getText9+](#gettext9)替代。
       
@@ -10482,7 +10482,7 @@ getType(): Promise<string>
      
 获取控件对象的控件类型。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/MMVYkNUPR8auUMTmy6CuaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/aFSlZP6YQVStPE4bdQk_iQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getType9+](#gettype9)替代。
       
@@ -10521,7 +10521,7 @@ isClickable(): Promise<boolean>
      
 获取控件对象可点击状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0vk2h7n3QzGLH72UbZDBzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/qe7g_4KpRoOrYQfW3myqJg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[isClickable9+](#isclickable9)替代。
       
@@ -10564,7 +10564,7 @@ isScrollable(): Promise<boolean>
      
 获取控件对象可滑动状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/iHhoOzRcRAyO4kQUpW41dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Y352XEw8QJuxShbIAFKR4Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[isScrollable9+](#isscrollable9)替代。
       
@@ -10607,7 +10607,7 @@ isEnabled(): Promise<boolean>
      
 获取控件使能状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/9OO-mfy7SsGrYlAXbPWj2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/cINK5INiSRm6B9kxw5_LEg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[isEnabled9+](#isenabled9)替代。
       
@@ -10650,7 +10650,7 @@ isFocused(): Promise<boolean>
      
 判断控件对象是否获焦。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/A1A6b-e-QMKDwDtud2k7SQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/bx7RrrcKQoyZiCZj8tNXxA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[isFocused9+](#isfocused9)替代。
       
@@ -10693,7 +10693,7 @@ isSelected(): Promise<boolean>
      
 获取控件对象被选中状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/hBHcuOYkQyKsr6-dLbDusw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Eei_Pnc2RRe6XlFHjqbiWg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[isSelected9+](#isselected9)替代。
       
@@ -10736,7 +10736,7 @@ inputText(text: string): Promise<void>
      
 向控件中输入文本，仅针对可编辑的文本组件生效。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ZEDoEMftRoWt-WrnSOAlZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/xcpG_RJqRQmzSxVZaf-AyA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[inputText9+](#inputtext9)替代。
       
@@ -10785,7 +10785,7 @@ scrollSearch(by: By): Promise<UiComponent>
      
 在控件上滑动查找目标控件（适用于List等支持滑动的控件）。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ynwL0b1BTNyQ_IrjKn0a3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/yWiYWP4lTgSdSu6jnoYgVA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[scrollSearch9+](#scrollsearch9)替代。
       
@@ -10834,7 +10834,7 @@ UiDriver类为UiTest测试框架的总入口，提供控件匹配/查找，按�
      
 该类提供的方法除UiDriver.create()以外的所有方法都使用Promise方式作为异步方法，需使用await方式调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Mn9v3kegRT2SgUVdynrOgQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/jeonqooLS_illXUk8NNMBA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Driver9+](#driver9)替代。
       
@@ -10848,7 +10848,7 @@ static create(): UiDriver
      
 静态方法，构造一个UiDriver对象，并返回该对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/B1rCLj0KTcC_Zu6ZupgdSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ipMivuVeQ1uFQ76cqKzSqg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[create9+](#create9)替代。
       
@@ -10885,7 +10885,7 @@ delayMs(duration: number): Promise<void>
      
 延迟指定的时间。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/wRVwNYrCQWqRjVPvyPNj2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/8tkUvcp1Spit4rCEosEcHg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[delayMs9+](#delayms9)替代。
       
@@ -10933,7 +10933,7 @@ findComponent(by: By): Promise<UiComponent>
      
 在UiDriver对象中，根据给出的目标控件属性要求查找目标控件。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/BcIrdC_zRPeXKeT2Na6ttQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/8AvTJBO7QmqWBA5P0HSIhw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[findComponent9+](#findcomponent9)替代。
       
@@ -10981,7 +10981,7 @@ findComponents(by: By): Promise<Array<UiComponent>>
      
 在UiDriver对象中，根据给出的目标控件属性要求查找出所有匹配控件，以列表保存。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/0Om2Z5M0QCKLJGntGCQf2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/RmOkcIo4RW2RVNVuYBoidg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[findComponents9+](#findcomponents9)替代。
       
@@ -11029,7 +11029,7 @@ assertComponentExist(by: By): Promise<void>
      
 断言API，用于断言当前界面存在满足给出的目标控件属性的控件；如果控件不存在，该API将抛出JS异常，使当前测试用例失败。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/tSwpXc9oQnWq0UFTpVkLlw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/56WRJ3OXRMyHD3Gp7nVRjQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[assertComponentExist9+](#assertcomponentexist9)替代。
       
@@ -11093,7 +11093,7 @@ pressBack(): Promise<void>
      
 UiDriver对象进行点击BACK键的操作。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/VUFAY08xS1iOY0MC8ae36A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/FICyAyfrQcm2uNd3JEjnbQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[pressBack9+](#pressback9)替代。
       
@@ -11131,7 +11131,7 @@ triggerKey(keyCode: number): Promise<void>
      
 传入键码值实现模拟点击对应按键的效果。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/8N0T-YIqT2avhuBJsMHQ2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/rweZJCwtTfSnPmEt8hJieQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[triggerKey9+](#triggerkey9)替代。
       
@@ -11180,7 +11180,7 @@ click(x: number, y: number): Promise<void>
      
 UiDriver对象采取如下操作：在目标坐标点单击。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/J0lOxXzzSLObH6bG8K4SXQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/bj24rr9PT4mHhB6ODSsZ5g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[click9+](#click9)替代。
       
@@ -11230,7 +11230,7 @@ doubleClick(x: number, y: number): Promise<void>
      
 UiDriver对象采取如下操作：在目标坐标点双击。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Yf6t_fkuRtKZVGyl4muC9g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/JEwxrGU7T1aRUon9IDeyiQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[doubleClick9+](#doubleclick9)替代。
       
@@ -11280,7 +11280,7 @@ longClick(x: number, y: number): Promise<void>
      
 UiDriver对象采取如下操作：在目标坐标点长按。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/BBNWvnBgStOWvdrO9Zi0Mg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/GhttoiOmSt-bROx974AA5g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[longClick9+](#longclick9)替代。
       
@@ -11330,7 +11330,7 @@ swipe(startx: number, starty: number, endx: number, endy: number): Promise<void>
      
 UiDriver对象采取如下操作：从给出的起始坐标点滑向给出的目的坐标点。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/FLQEYmgRSK2ucjmS4WiEbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/X_mQA-AsRwSUmrIwgKlUTw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[swipe9+](#swipe9)替代。
       
@@ -11384,7 +11384,7 @@ screenCap(savePath: string): Promise<boolean>
      
 UiDriver对象采取如下操作：捕获当前屏幕，并保存为PNG格式的图片至给出的保存路径中。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/6Tpn8xkyRs-IroqZYhvsgQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/xxnz4nKVSv6o1It-wM87WA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[screenCap9+](#screencap9)替代。
       

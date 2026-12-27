@@ -33,9 +33,9 @@
 
  | 交互诉求  | 效果图  | 交互诉求  | 效果图  | 交互诉求  | 效果图 
   
- | 是否允许侧滑手势关闭弹窗，由交互决定，不让用户太轻易退出。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/dYt058WvTpKxSODD-cz8XQ/zh-cn_image_0000002838483575.gif)  | 点击弹窗外是否关闭弹窗，弹窗内容比较关键或重要时，为确保用户关注并处理，可能不允许点击弹窗外关闭。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/dbMHn6LUR0C36zO7vWlIVA/zh-cn_image_0000002810363646.gif)  | 是否需要自定义配置进出场动画以及动画类型。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/nTjsq3rrSPyGDWHYg2fKdQ/zh-cn_image_0000002838523545.gif) 
+ | 是否允许侧滑手势关闭弹窗，由交互决定，不让用户太轻易退出。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/fouUDJ8nSz21RIZieV-FWg/zh-cn_image_0000002815577776.gif)  | 点击弹窗外是否关闭弹窗，弹窗内容比较关键或重要时，为确保用户关注并处理，可能不允许点击弹窗外关闭。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Wg-Ojy2ISBiiXJuuOf9nVw/zh-cn_image_0000002843857519.gif)  | 是否需要自定义配置进出场动画以及动画类型。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/6xiVR0OfSQ-vEa1nr6Tyjg/zh-cn_image_0000002843777537.gif) 
  
- | 弹窗的内容是否需要在跳转后，保留在之前页面，如隐私弹窗。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/KYMR13IoS3iaToumAlmnVQ/zh-cn_image_0000002810523642.gif)  | 是否抢占焦点，部分使用dialog实现的自定义弹窗在弹出时会抢占焦点，导致键盘被收起再弹出。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/airS87VDQY6sg6cuPNi0wA/zh-cn_image_0000002838483577.gif)  | 是否需要弹窗与键盘避让，为了确保在键盘弹窗时，弹窗及其内容不会被遮挡，也有不需要避让的场景，例如评论回复弹窗。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4yWlcQNUQmqLxttkJzIdcg/zh-cn_image_0000002810363648.gif) 
+ | 弹窗的内容是否需要在跳转后，保留在之前页面，如隐私弹窗。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/7ZlbF-0fRomZamHCCcK5_w/zh-cn_image_0000002815737748.gif)  | 是否抢占焦点，部分使用dialog实现的自定义弹窗在弹出时会抢占焦点，导致键盘被收起再弹出。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/uIbsu53oTqidPoixkwAZxA/zh-cn_image_0000002815577778.gif)  | 是否需要弹窗与键盘避让，为了确保在键盘弹窗时，弹窗及其内容不会被遮挡，也有不需要避让的场景，例如评论回复弹窗。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/gIrkdpVpS9apnZoBL47DQw/zh-cn_image_0000002843857521.gif) 
   
  
  
@@ -147,7 +147,7 @@
 
 图文提示弹窗常用于显示用户操作的结果，如成功或失败提示，也可以在等待系统响应时展示加载动画等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/YehrxAVaSBaIi1w1-Pj8hg/zh-cn_image_0000002838523547.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Rp7VDprQRqCnvke18uo22w/zh-cn_image_0000002843777539.gif)
  
 实现方案
  
@@ -212,7 +212,7 @@ PromptActionClass.setOptions({
 
 隐私弹窗主要用于确保法律合规性，要求应用在收集用户数据前必须获得用户的同意。当用户打开隐私弹窗时，可以通过点击弹窗内的超链接跳转至详细的隐私协议页面。返回后，隐私弹窗依旧保持显示状态，确保用户能够在充分了解相关信息的基础上做出选择。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/cWEvoaj-SPKkgnkivg0w3g/zh-cn_image_0000002810523644.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/aysjSm4GRjyk3rmVGiEPYA/zh-cn_image_0000002815737750.gif)
  
 在隐私页面中，需要关注的点主要有两个：
  
@@ -356,7 +356,7 @@ NavDestination() {
 
 展示进度条的弹窗是一种常见的弹窗组件，用于在耗时操作中向用户反馈任务进度，此类弹窗中主要涉及的特点在于弹窗与页面之间的数据交互，刷新弹窗的内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/yzqpzUb3RYSErh2GlTAIRA/zh-cn_image_0000002838483579.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/9KeAOuYrQ9SiWImWDZlgzQ/zh-cn_image_0000002815577780.gif)
  
 实现方案
  
@@ -433,7 +433,7 @@ transition: TransitionEffect.asymmetric(
 
 操作栏弹窗通常是指在应用界面中，用户点击操作栏（如右上角的“更多”按钮）后触发的半模态菜单，通常具备分享、增删改查类功能。操作列表弹窗的内容主体是列表，分为固定高度，可变高度两种。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/6EapsdXjR6evmqKhnzqQqA/zh-cn_image_0000002810363650.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7iWAn1M3Sim28Pf14dnZyA/zh-cn_image_0000002843857523.gif)
  
 实现方案
  
@@ -492,7 +492,7 @@ uiContext.openBindSheet(contentNode, {
   })
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/lAPf3ch6SFy96f-64wUDlg/zh-cn_image_0000002838523549.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/A8Bxjoy0Q8ar9qFK7oIG2w/zh-cn_image_0000002843777541.gif)
   
 
  

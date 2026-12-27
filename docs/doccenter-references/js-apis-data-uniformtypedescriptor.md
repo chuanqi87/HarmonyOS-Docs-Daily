@@ -6,7 +6,7 @@
     
 本模块对标准化数据类型进行了抽象定义与描述，用于统一表示和管理各类数据类型的层级与归属关系（如JPEG归属于IMAGE、IMAGE归属于MEDIA等），便于跨模块/跨应用的一致化数据交互。详细设计原理参见[UTD预置列表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uniform-data-type-list)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/FkRVg59jQg2HH8pLllqGeQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/g3LAX9VgREmovQU9Y8wB0w/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -524,6 +524,7 @@ belongsTo(type: string): boolean
 示例：
      
 ```ts
+ // Index.ets
 import { uniformTypeDescriptor } from '@kit.ArkData';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -596,6 +597,7 @@ isLowerLevelType(type: string): boolean
 示例：
      
 ```ts
+ // Index.ets
 import { uniformTypeDescriptor } from '@kit.ArkData';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -667,6 +669,7 @@ isHigherLevelType(type: string): boolean
 示例：
      
 ```ts
+ // Index.ets
 import { uniformTypeDescriptor } from '@kit.ArkData';
 import { BusinessError } from '@kit.BasicServicesKit';
 

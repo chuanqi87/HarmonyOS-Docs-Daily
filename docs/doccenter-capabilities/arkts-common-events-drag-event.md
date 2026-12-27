@@ -37,7 +37,7 @@
      
 手势拖拽（手指/手写笔）触发拖拽流程：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/E933KuZ0SFqMgnN6Mzkjyw/zh-cn_image_0000002838523597.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/6F3CtmlGQnaZ4ihEMhs8nw/zh-cn_image_0000002843777589.png)
     
     
      []()[]()     
@@ -211,7 +211,7 @@ API version 12开始可通过[UIContext](https://developer.huawei.com/consumer/c
      
 拖拽背板图当前支持设置透明度、圆角、阴影和模糊，具体用法见[拖拽控制](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-drag-drop)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/7QoTMDdBQTq2VRcSITZTWg/zh-cn_image_0000002810523696.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/mgLzpysrQzu2N-Mv9Tauhw/zh-cn_image_0000002815737800.png)
      
 约束限制：
      
@@ -613,7 +613,7 @@ export struct DefaultDrag {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/9HEWkxVKTy-c9aj0j2DbEQ/zh-cn_image_0000002838483629.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/G37OolWySsSgbPHSOII9vA/zh-cn_image_0000002815577830.gif)
     
     
      []()[]()     
@@ -913,7 +913,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/NSEPmY1BT3ur5LGxgHIZbg/zh-cn_image_0000002810363702.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/JUPIdFweSQujTqEFt2lD-w/zh-cn_image_0000002843857573.gif)
     
     
      []()[]()     
@@ -1077,7 +1077,7 @@ export struct DropAnimationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BRiWJMyGRnS0hrV5JNSqAg/zh-cn_image_0000002838523599.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/EW4uUasoQny0f_J5SCtXGQ/zh-cn_image_0000002843777591.gif)
     
     
      []()[]()     
@@ -1387,7 +1387,7 @@ struct GridEts {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/MQXh5WmyRkqyPXDqCeVzQg/zh-cn_image_0000002810523698.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/yMwo9AHcRlWqpe9dbLDMDw/zh-cn_image_0000002815737802.gif)
     
     
      []()[]()     
@@ -1407,7 +1407,7 @@ Spring Loading，即拖拽悬停检测（又叫弹簧加载）是拖拽操作的
      
 除了实现视图切换跳转功能，该能力也可用于特定视图的激活。例如，在用户将一段文本拖拽至按钮上停留后，可激活一个文本输入框。用户随后可将所拖拽文本移动至该输入框上方释放，触发搜索结果展示，实现单手高效完成整个操作。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/gw6eNioLTYOCMenVPelvQA/zh-cn_image_0000002838483631.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Lq1RBlOkSJOoX3XGvK8mTw/zh-cn_image_0000002815577832.png)
     
     
      []()[]()     
@@ -1417,7 +1417,7 @@ Spring Loading，即拖拽悬停检测（又叫弹簧加载）是拖拽操作的
      
 Spring Loading的整个过程包含三个阶段：悬停检测 -> 回调通知 -> 结束。在结束之前，如果用户重新开始移动，会自动中断Spring Loading，并通知应用取消。如果在悬停检测期间移动，且尚未进入Spring Loading状态，则不会触发取消通知。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/AdJC-pXkRTCavVPpI46Vqw/zh-cn_image_0000002810363704.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Edo4fQaiQmqcqubFTR8aYw/zh-cn_image_0000002843857575.png)
      
 应用通过回调接收当前的状态，动态改变UI显示，从而达到用户提醒的效果。
      
@@ -1435,7 +1435,7 @@ Spring Loading的整个过程包含三个阶段：悬停检测 -> 回调通知 -
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/wXXxGU5OTDWiGIL3vaKTvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/_6oIATJIQLuajXtIOFcP3A/note_3.0-zh-cn.png)       
        
         
 - 在同一个组件内持续保持不动，整个Spring Loading仅会触发一轮，不会重复触发，直到拖离当前组件后再重新进入。
@@ -1461,7 +1461,7 @@ configuration参数必须在检测开始前准备就绪。系统一旦启动Spri
        
 推荐使用默认配置，或通过onDragSpringLoading接口的configuration配置固定参数。在绝大多数情况下，无需在Spring Loading过程中动态修改这些检测参数。但若需针对不同的拖拽数据类型提供不同的用户提示效果，则可考虑使用此功能。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/WGpPbQbOQaSEZqsUwmqB4A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/CRG55RO2S5m6kxA8QhNS3Q/note_3.0-zh-cn.png)         
          
 不要设置过长的时间间隔和过多的触发次数，这对于用户提醒通常没有意义。
         
@@ -1790,7 +1790,7 @@ export struct SpringLoadingPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/x6-2mNzATxm_sgTV6mut8Q/zh-cn_image_0000002838523601.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/l7hMCbjzS1-GlOYSNJW5Uw/zh-cn_image_0000002843777593.gif)
     
     
      []()[]()     

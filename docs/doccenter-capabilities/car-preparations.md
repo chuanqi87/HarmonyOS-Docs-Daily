@@ -9,15 +9,15 @@
      []()[]()     
 #### 配置编译模式
      
-在打包应用时，请在DevEco Studio中，点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ZTo0CL1ERX6wnoev9rVxxw/zh-cn_image_0000002810364346.png)图标，将编译模式修改为“release”，然后点击右下角的“Apply”即可。
+在打包应用时，请在DevEco Studio中，点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ufrP3_-WTDGHjDZI1SgOOA/zh-cn_image_0000002843858215.png)图标，将编译模式修改为“release”，然后点击右下角的“Apply”即可。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/KFqdTGTISOeyVsnfOkzd6A/zh-cn_image_0000002838524243.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/jfjhg90hS22zmVPlY7NGAg/zh-cn_image_0000002843778235.png)
     
     
      []()[]()     
 #### 配置权限
      
-Car Kit为开发者提供了两类接口：导航类接口和出行互联类接口，使用对应接口需要分别配置相应的权限。
+Car Kit为开发者提供了四类接口：导航类接口、出行互联类接口、车辆控制类接口和车机音频类接口，使用对应接口需要分别配置相应的权限。
      
       
 -        
@@ -45,6 +45,49 @@ Car Kit为开发者提供了两类接口：导航类接口和出行互联类接�
   }
 }
 ```
+     
+      
+- 使用车辆控制类接口需要配置[ohos.permission.vehicle.CONTROL_INTERIOR_LIGHT](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionvehiclecontrol_interior_light)、[ohos.permission.vehicle.INTERIOR_LIGHT_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionvehicleinterior_light_info)、[ohos.permission.vehicle.STEERINGWHEEL_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionvehiclesteeringwheel_info)、[ohos.permission.vehicle.ACCELERATOR_PEDAL_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionvehicleaccelerator_pedal_info)、[ohos.permission.vehicle.BRAKE_PEDAL_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionvehiclebrake_pedal_info)、[ohos.permission.vehicle.DRIVE_INFORMATION_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionvehicledrive_information_info)权限。
+     
+     
+开发者需要在entry/src/main路径下的应用配置文件module.json5中配置所需权限。示例代码如下所示：
+     
+```JSON5
+"requestPermissions": [
+      {
+        "name": "ohos.permission.vehicle.CONTROL_INTERIOR_LIGHT"
+      },
+      {
+        "name": "ohos.permission.vehicle.INTERIOR_LIGHT_INFO"
+      },
+      {
+        "name": "ohos.permission.vehicle.STEERINGWHEEL_INFO"
+      },
+      {
+        "name": "ohos.permission.vehicle.ACCELERATOR_PEDAL_INFO"
+      },
+      {
+        "name": "ohos.permission.vehicle.BRAKE_PEDAL_INFO"
+      },
+      {
+        "name": "ohos.permission.vehicle.DRIVE_INFORMATION_INFO"
+      }
+    ]
+```
+     
+      
+- 使用车机音频类接口需要配置[ohos.permission.ACCESS_CAR_AUDIO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissionaccess_car_audio)权限。
+     
+     
+开发者需要在entry/src/main路径下的应用配置文件module.json5中配置所需权限。示例代码如下所示：
+     
+```JSON5
+"requestPermissions": [
+      {
+        "name": "ohos.permission.ACCESS_CAR_AUDIO"
+      }
+    ]
+```
     
     
      []()[]()     
@@ -56,7 +99,7 @@ Car Kit为开发者提供了两类接口：导航类接口和出行互联类接�
 -        
 在[skills](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#skills标签)中配置导航信息服务的actions。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/y_pokCw-RlG7hKsJx6Jycw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/aMhAu1NFQeiE9uALW4GtYw/note_3.0-zh-cn.png)         
          
 生态应用如有其它skills配置，请避免直接修改现有的配置，需在skills数组内追加。
         

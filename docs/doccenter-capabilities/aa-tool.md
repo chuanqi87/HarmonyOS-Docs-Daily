@@ -271,7 +271,7 @@ aa start [-d <deviceId>] [-U <URI>] [-t <type>] [-A <action>] [-e <entity>] [-u 
      
 以隐式启动Ability为例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/NIZAM6sQSK-D6oh310Y7oQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/dkAHExViSjaf_UpfxiybgA/note_3.0-zh-cn.png)       
        
 本例中仅介绍了部分字段的使用。关于Ability匹配的详细规则参考[显式Want与隐式Want匹配规则](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/explicit-implicit-want-mappings)。
       
@@ -422,7 +422,7 @@ aa stop-service -a EntryAbility -b com.example.myapplication -m entry
 aa dump -a
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/bn8xdr21RFi_FFDrKtXlVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/8TV8E4bhQL-aTDZqK06QkA/note_3.0-zh-cn.png)       
        
 aa dump命令从API version 7开始支持，从API version 9废弃，替换命令为[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper) -s AbilityManagerService。
       
@@ -485,21 +485,21 @@ aa dump命令从API version 7开始支持，从API version 9废弃，替换命�
 aa dump -a
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/iXTgIHXoSWGFHBXJgmajPg/zh-cn_image_0000002838524295.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/HFs2PwXyTX2S7BNgnnnEZA/zh-cn_image_0000002843778287.png)
      
 ```bash
 # 打印所有任务链
 aa dump -l
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/RXeAeWZBSwCkiyodih3dmA/zh-cn_image_0000002810524394.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/V4rFAA9wR4OrziUSCOiSnA/zh-cn_image_0000002815738496.png)
      
 ```bash
 # 打印指定应用组件详细信息
 aa dump -i 105
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/FZ3az4n1S3qGSurf9ZZatg/zh-cn_image_0000002838484327.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/VID0NDYSQAGcPojyVZcA2w/zh-cn_image_0000002815578526.png)
     
     
      []()[]()     
@@ -560,7 +560,7 @@ aa force-stop com.example.myapplication
 aa test -b <bundleName> [-m <module-name>] [-p <package-name>] [-s class <test-class>] [-s level <test-level>] [-s size <test-size>] [-s testType <test-testType>] [-s timeout <test-timeout>] [-s <any-key> <any-value>] [-w <wait-time>] -s unittest <testRunner>
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/D5N8VXsxTQmpuvGSCdgxkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/wry0DVDWSHmtHuaeifD4LA/note_3.0-zh-cn.png)       
        
 关于class、level、size、testType等参数的详细说明请参见[命令行执行测试脚本](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#命令行执行测试脚本)。
       
@@ -1381,7 +1381,7 @@ The target application is under control.
       
 - 目标应用刚完成应用克隆，处于数据恢复中，此时会有系统弹框提示“数据恢复中，请稍后再试”。
       
-- [创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1443958124819)的5天有效期已过期，导致应用拉起时被系统管控拦截。
+- [创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section156614215418)的5天有效期已过期，导致应用拉起时被系统管控拦截。
      
      
 处理步骤
@@ -1395,7 +1395,7 @@ The target application is under control.
       
 - 针对可能原因4，需要等待数据恢复完成后再尝试启动。
       
-- 针对可能原因5，需要重新[创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1443958124819)。
+- 针对可能原因5，需要重新[创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section156614215418)。
      
     
     

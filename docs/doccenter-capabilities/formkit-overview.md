@@ -29,7 +29,7 @@ Form Kit（卡片开发服务）提供了一种在桌面、锁屏等系统应用
  
 图1 卡片常见使用步骤
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/EZiRl2K2SQCwNSnk-XRejQ/zh-cn_image_0000002810364086.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/C8Kc8IExRSmd8pmv4O90eQ/zh-cn_image_0000002843857955.png)
  
   
 []()[]()
@@ -37,7 +37,7 @@ Form Kit（卡片开发服务）提供了一种在桌面、锁屏等系统应用
 
 图2 服务卡片架构
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4NXiOvf9QtOih2KZGdw75Q/zh-cn_image_0000002838523983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/fTCpDkIKRAuzECKVHFTLjw/zh-cn_image_0000002843777973.png)
  
 卡片场景中涉及到的基本概念
  

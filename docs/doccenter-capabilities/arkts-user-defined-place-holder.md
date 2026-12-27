@@ -14,7 +14,7 @@ ArkUI提供了系统组件[NodeContainer](https://developer.huawei.com/consumer/
     
 每个生命周期的回调的具体含义参考[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)的接口文档说明。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/pbvdZ76iTJeLQCP_wJX_TA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ZfjbqwdjSgORGFvlW1QfkA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -305,4 +305,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/zA4EXRaJQp-z67BM6nktdA/zh-cn_image_0000002810523760.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/y3l2gEf-QfGpQFClCJYo7w/zh-cn_image_0000002815737864.gif)

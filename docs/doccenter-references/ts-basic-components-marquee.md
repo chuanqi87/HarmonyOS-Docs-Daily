@@ -6,7 +6,7 @@
     
 跑马灯组件，用于滚动展示一段单行文本，支持自定义滚动速度、方向、循环次数等。仅当文本内容宽度大于等于跑马灯组件宽度时滚动，否则不滚动。适用于需要在有限空间内展示较长文本的场景，如新闻标题滚动、通知公告、广告轮播等，可以有效节省界面空间并吸引用户注意。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/_tPD11bRQJSXhrodq1Yh0A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ccZs3kSzSgyuHrPOJUmmKA/note_3.0-zh-cn.png)      
       
 该组件从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -53,7 +53,7 @@ Marquee(options: MarqueeOptions)
      
 Marquee初始化参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/SUoFkqXOQi6vhmzPwsX-SQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/wQSnxn7nSFaehfNBF6g6cA/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -545,7 +545,7 @@ struct MarqueeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/h3HVh8ksR3GI0a10KZyMiA/zh-cn_image_0000002838485967.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/8UDmMn5OSdqaZlcPWSSSHA/zh-cn_image_0000002843779929.gif)
     
     
      []()[]()     
@@ -624,4 +624,4 @@ struct MarqueeStop4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/dbBFGl7GSCmGNOL8axB9Hw/zh-cn_image_0000002810366040.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/uUe_nyy-QTGYNJobr1rvRQ/zh-cn_image_0000002815740138.gif)

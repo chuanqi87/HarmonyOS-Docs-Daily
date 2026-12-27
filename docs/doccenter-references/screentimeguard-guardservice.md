@@ -1017,7 +1017,7 @@ startGuardStrategy(strategyName: string): Promise<void>
  
  | 801  | Capability not supported. function startGuardStrategy can not work correctly due to limited device capabilities. 
  
- | 1019000001  | Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database. 
+ | 1019000001  | Internal error. 
  
  | 1019000002  | The user has not authorized the application to access this interface. 
  
@@ -1088,7 +1088,7 @@ startGuardStrategy(strategyName: string, startDate: Date): Promise<void>
   
  | 201  | Permission verification failed.  The application does not have the permission required to call the API. 
  
- | 1019000001  | Internal error. 
+ | 1019000001  | Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database. 
  
  | 1019000002  | The user has not authorized the application to access this interface. 
  

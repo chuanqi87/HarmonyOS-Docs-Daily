@@ -43,7 +43,7 @@ Module1（HAP）模块Native侧调用Module2（HSP/HAR）模块Native方法。
  
 图 1 Native侧跨HAR/HSP模块调用原理图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/u1CIYecvS32nH0M5QtWCTQ/zh-cn_image_0000002810522930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/K7PE9dVDSJCpP35IfBjmMg/zh-cn_image_0000002843856809.png)
  
   
 []()[]()
@@ -53,7 +53,7 @@ Module1（HAP）模块Native侧调用Module2（HSP/HAR）模块Native方法。
  
 图 2 Native侧跨HAR/HSP模块调用Native方法
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Lbz5tA3QQs2yGsEzWEcoNQ/zh-cn_image_0000002838482865.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/mmniChMRTbGfdjKKBBIyPA/zh-cn_image_0000002843776829.png)
  
   
 []()[]()
@@ -146,7 +146,7 @@ add_library(add SHARED napi_init.cpp napi_har.cpp)
 - 
 在Module1中的CMakeLists.txt中配置so依赖。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/KZG8wVZORpWshSRaJQ8jOw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/tFqbgSq-TduwFJ8w7i5TSQ/note_3.0-zh-cn.png) 
  
 static_module::add中第一个参数static_module是module2的模块名称，第二个参数add是module2编译出来的so名称（不需要带上lib）。默认情况下，module2的模块名称与so名称相同，为了方便说明，在本案例中将so名称修改成了add。
    
@@ -217,7 +217,7 @@ Button($r('app.string.call_har_native_method'))
 
 图 3 Native侧调用HAR模块的Native方法
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/JqsaekYhQEaHoViICVRkGg/zh-cn_image_0000002810362938.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/YJybnD5TQSu0sW5v5kEEQA/zh-cn_image_0000002815737040.gif)
  
   
 []()[]()
@@ -227,7 +227,7 @@ Button($r('app.string.call_har_native_method'))
  
 图 4 Native侧跨HAR/HSP模块调用ArkTS方法
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/rPLhzCUbRp6WFhKK4VySdQ/zh-cn_image_0000002838522837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/rOi9luTPQmO27_M3LG6P_w/zh-cn_image_0000002815577070.png)
  
   
 []()[]()
@@ -407,7 +407,7 @@ Button($r('app.string.call_har_ArkTS_method'))
 
 图 5 Native侧调用HAR模块的ArkTS方法
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/SgsqNsvKQBSmyXBsLtTXpw/zh-cn_image_0000002810522932.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/oeGIu39gTWqLpYFwGxYMSg/zh-cn_image_0000002843856811.gif)
  
   
 []()[]()

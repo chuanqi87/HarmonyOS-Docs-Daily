@@ -6,7 +6,7 @@
     
 提供拖拽控制能力，支持在应用接收到触摸或长按等事件时主动发起拖拽并携带拖拽信息，也支持创建拖拽Action、获取拖拽背板、控制拖拽事件上报和拖拽启动请求、取消拖拽数据加载，以及设置不允许落入目标区域时的禁止角标显示。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/q7-FuavMTUCjwEalVYkYhQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/b0PbfmwpTfWRcR5vB2gjhA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -133,7 +133,7 @@ struct DragControllerPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/9YC5c2qMTUKS19RPtQhR0w/zh-cn_image_0000002838525355.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/DoxEOAI5QW6wOcHdy9cyTA/zh-cn_image_0000002815579584.gif)
     
     
      []()[]()     
@@ -282,7 +282,7 @@ struct DragControllerPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/tT71L-RXRoKtVz9yKVafMA/zh-cn_image_0000002810525452.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/-X2Ns7zrR_qbr0tgMiowfQ/zh-cn_image_0000002843859327.gif)
     
     
      []()[]()     
@@ -292,7 +292,7 @@ createDragAction(customArray: Array<CustomBuilder | DragItemInfo>, dragInfo: dra
      
 创建拖拽的Action对象，需要显式指定拖拽背板图（可多个），以及拖拽的数据，跟手点等信息；当通过一个已创建的Action对象发起的拖拽未结束时，无法再次创建新的Action对象，接口会抛出异常；当Action对象的生命周期结束后，注册在该对象上的回调函数会失效，因此需要在一个尽量长的作用域下持有该对象，并在每次发起拖拽前通过createDragAction返回新的对象覆盖旧值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/AgAITOdtSGqqEHfShUZm6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Dn6Eu9qPRf-PhJGhgjESKw/note_3.0-zh-cn.png)       
        
 建议控制传递的拖拽背板数量，避免因拖拽背板数量增加导致拖起耗时增加。
       
@@ -496,7 +496,7 @@ struct DragControllerPage {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Ik8LdUOFSAe_2UTjbb_0mw/zh-cn_image_0000002838485385.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/bitEGUSAR8ewZcmYjsGPGw/zh-cn_image_0000002843779347.gif)
     
     
      []()[]()     
@@ -707,7 +707,7 @@ struct NormalEts {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/D2kjkHoZQ46uURAIcY8S7g/zh-cn_image_0000002810365458.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/P7tXq5byRyOfdHkP5Qr0bQ/zh-cn_image_0000002815739556.gif)
     
     
      []()[]()     
@@ -790,4 +790,4 @@ struct Index {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/N5lFW3KTRcOwL3H9jmXfNQ/zh-cn_image_0000002838525357.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/m4ODbEFYQ4iOXrTi0H9kyQ/zh-cn_image_0000002815579586.png)

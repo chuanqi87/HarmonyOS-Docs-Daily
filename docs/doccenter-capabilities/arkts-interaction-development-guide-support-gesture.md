@@ -51,19 +51,19 @@
      
 场景1:
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/VvT5MQ-fQeuCM5nMk44buw/zh-cn_image_0000002810523686.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JdILkEERTb-ZpSAnCFhsJQ/zh-cn_image_0000002815737790.png)
      
 Pan A与Pan B为相同阈值条件的滑动手势，Pan B为子组件上的，因此优先级高于父组件上的Pan A，Pan B优先响应成功；
      
 场景2:
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hstTTSJ6SBqpCSxNj9zZkQ/zh-cn_image_0000002838483619.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/pmLbQSD8RqW5r55fVdhoHg/zh-cn_image_0000002815577820.png)
      
 Pan A与 Pan B为不同阈值条件的滑动手势，Pan B为子组件上的，优先级高于父组件上的Pan A，但由于Pan A的阈值小，因此在相同的报点序列情况下，Pan A会优先判定成功；但要注意的是，如果移动速度特别快，那么同一个报点的间距可能都可以使Pan A和Pan B成功，那么这时候就会是Pan B竞争成功，因为是B先处理报点。
      
 场景3:
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/hF_VeUb_Twm5cq-_StxYbA/zh-cn_image_0000002810363692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/tX5QItsSRiqmNjIFSaTFQQ/zh-cn_image_0000002843857563.png)
      
 以实际操作能够响应的手势为准；
      

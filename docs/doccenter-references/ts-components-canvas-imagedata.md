@@ -6,7 +6,7 @@
 
 ImageData对象用于存储Canvas渲染的像素数据，支持对像素进行读取、修改和操作，适用于图像处理、像素级编辑、特效滤镜等场景。通过ImageData可以精确控制图像的每个像素点，实现自定义图像处理算法，为Canvas绘图提供灵活的像素级数据访问能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/jsIHYRL5RmaCNGMmDYM7dA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/pBevlsZlTHaOK0K6H1uPWA/note_3.0-zh-cn.png) 
  
  本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -135,7 +135,7 @@ constructor(width: number, height: number, data?: Uint8ClampedArray, unit?: Leng
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/QDdbPpxZRWmzHjOaGjlp3A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/6TELc1eCTHe5H-xpLL75Og/note_3.0-zh-cn.png) 
  
  可使用[px2vp](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#px2vp12)接口进行单位转换。
   
@@ -175,4 +175,4 @@ struct Translate {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/2fddbCd6TP2W613owl7lbw/zh-cn_image_0000002838485993.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/2xOdKCsuTi-TRvgrjSNVog/zh-cn_image_0000002843779955.png)

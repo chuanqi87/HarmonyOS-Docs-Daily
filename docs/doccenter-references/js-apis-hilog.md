@@ -16,7 +16,7 @@ hilog模块提供以下核心功能：
     
 日志输出管理：通过setOutputType设置日志输出到控制台、私有沙箱或公有沙箱，通过setOutputTypeByDomain按域ID列表精细化控制不同域的输出方式，并提供沙箱日志目录查询、沙箱日志文件获取、沙箱日志刷新与清理等管理能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/9VrS6eZkRKau8UrLNYpezQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/YT5o4A5jRWSUH29DjT-Ejg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -377,7 +377,7 @@ setMinLogLevel(level: LogLevel): void
      
 设置应用日志打印的最低日志级别，用于拦截低级别日志打印，在需要优化应用性能或减少低价值日志干扰时使用，避免冗余日志。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/VVQUiwm6Tja9ybHQUFg4pQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/GqWPl_ThStezhh_ZE5bLBg/caution_3.0-zh-cn.png)       
        
 如果设置的日志级别低于[全局日志级别](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hilog#查看和设置日志级别)，设置不生效。
        
@@ -437,7 +437,7 @@ setLogLevel(level: LogLevel, prefer: PreferStrategy): void
      
 可通过prefer参数配置不同的偏好策略。如果选择策略PREFER_CLOSE_LOG，等同于调用setMinLogLevel函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/7fYtS4XQTQaoCFqIIMXB5A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/p1NmgdnPTzKjFZhn9swI_g/caution_3.0-zh-cn.png)       
        
 debug版本应用下，此函数不生效。
       
@@ -489,7 +489,7 @@ debug版本应用下，此函数不生效。
 hilog.info(0x0001, "testTag", 'this is an info level log, id: %{public}d', 1);
 hilog.setLogLevel(hilog.LogLevel.WARN, hilog.PreferStrategy.PREFER_OPEN_LOG);
 hilog.info(0x0001, "testTag", 'this is an info level log, id: %{public}d', 2);
-hilog.error(0x0001, 'testTag', 'this is an error level log, id: %{public}d', 3);
+hilog.error(0x0001, "testTag", 'this is an error level log, id: %{public}d', 3);
 hilog.setLogLevel(hilog.LogLevel.DEBUG, hilog.PreferStrategy.PREFER_CLOSE_LOG);
 hilog.debug(0x0001, "testTag", 'this is a debug level log, id: %{public}d', 4);
 hilog.info(0x0001, "testTag", 'this is an info level log, id: %{public}d', 5);
@@ -765,7 +765,7 @@ hilog.info(0x0001, "testTag", 'last output type:%{public}d', last);
      
 getOutputDir(): string
      
-返回hilog日志在沙箱中的路径，如果hilog的输出类型为DEFAULT，则返回空。
+返回hilog日志在沙箱中的路径，如果hilog的输出类型为DEFAULT，则返回空字符串。
      
 起始版本：26.0.0
      

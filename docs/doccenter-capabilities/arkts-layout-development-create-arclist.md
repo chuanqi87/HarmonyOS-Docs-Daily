@@ -27,7 +27,7 @@ ArcList({
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/g4ZNjut9St-4EhLUoG0PhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/WhTSB_2KSzmob8RwyqGBYA/note_3.0-zh-cn.png)       
        
 [ArcList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arclist)仅支持[ArcListItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arclistitem)和[自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components)作为子组件。ArcListItem必须配合ArcList来使用。使用自定义组件时，请使用ArcListItem作为自定义组件的顶层组件，请勿直接给自定义组件设置属性和事件方法，因为ArcList通过ArcListItem管理子组件的布局和事件处理，直接设置可能导致部分功能无法正常生效。
       
@@ -154,7 +154,7 @@ export struct ArcListShow {
      
 图1 显示弧形列表数据
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/BpGXJmezQrukphq2xjOjqA/zh-cn_image_0000002838483355.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ITj3S0N4TRqHbfnLAGvgpA/zh-cn_image_0000002815577558.png)
     
     
      []()[]()     
@@ -234,7 +234,7 @@ export struct ArcListContents {
      
 图2 迭代弧形列表内容
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/794qH2J5RJetX644GBI7zA/zh-cn_image_0000002838483371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/QncdPr_-Q9ORoCaiiQQMCQ/zh-cn_image_0000002815577574.png)
     
     
      []()[]()     
@@ -292,7 +292,7 @@ ArcList({ header: this.arcListHeader }) {
      
 图3 自定义弧形列表标题
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/9zx2ROGhQQSkS3nME5YQCQ/zh-cn_image_0000002810363444.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/aXpXngROQQui5BxFHzME3Q/zh-cn_image_0000002843857317.png)
     
     
      []()[]()     
@@ -309,7 +309,7 @@ ArcList({ initialIndex: 2 }) {
      
 图4 设置弧形列表项间距
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/n7hlsGX-QGGFMB6QVhP5xQ/zh-cn_image_0000002838523343.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/PqkJ338xQAGOFtb6CSmdzA/zh-cn_image_0000002843777335.png)
     
     
      []()[]()     
@@ -326,7 +326,7 @@ ArcListItem() {
      
 图5 列表项关闭自动缩放
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/A7JA1A9XQKyavxOQ_ls2Cg/zh-cn_image_0000002810523440.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Psa49Xw6SuCe2WbCFywQIg/zh-cn_image_0000002815737546.png)
     
     
      []()[]()     
@@ -347,7 +347,7 @@ ArcList({ header: this.arcListHeader }) {
      
 图6 弧形列表的内置滚动条
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/NmdebMMbSsuZDk2BBpCw0Q/zh-cn_image_0000002838483373.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/1jGoZe2LQmWlW0a3qPF_kA/zh-cn_image_0000002815577576.gif)
     
     
      []()[]()     
@@ -387,9 +387,9 @@ ArcScrollBar({ scroller: this.arcListScroller })
      
 图7 弧形列表的外置滚动条
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/gQxoU0iESry4jm1_M3pTug/zh-cn_image_0000002810363446.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/LlAvZlBrRA2hd5mIY2mSNg/zh-cn_image_0000002843857319.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/xlKGp_tySI2Wv5Do9ZoP9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/iFVflVgSQ86i24EM-0i2eA/note_3.0-zh-cn.png)       
        
 弧形滚动条组件[ArcScrollBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-arcscrollbar)，还可配合其他可滚动组件使用，如[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)。
       
@@ -471,7 +471,7 @@ export struct ArcListArcIndexerBar {
      
 图8 弧形列表与弧形索引条联动
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/tAb_a67PT1uKO8n9vGTdAg/zh-cn_image_0000002838523345.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4iqsP7BcQtuPEOes7hKz4w/zh-cn_image_0000002843777337.gif)
     
     
      []()[]()     
@@ -536,7 +536,7 @@ ArcListItem() {
      
 图9 侧滑删除列表项
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/cTIFfjBRRyOy1Z7YGC6fJA/zh-cn_image_0000002810523442.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/I3AQZivcS1K7mqXw9MDlbQ/zh-cn_image_0000002815737548.gif)
     
     
      []()[]()     
@@ -552,7 +552,7 @@ ArcList() {
 }.cachedCount(3)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/_7x-nqn_Qyuo1zkRhGFMNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-MHVEYBBSkKIi9JLIc7gxQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -572,7 +572,7 @@ cachedCount的增加会增大UI的CPU、内存开销。使用时需要根据实�
      
 手表设备上弧形列表在获焦的情况下可对旋转表冠做出响应，用户可通过旋转表冠的操作滑动列表，浏览列表项数据。弧形列表可通过下列[焦点控制](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-focus)相关属性成为所在页面的默认焦点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0t01pM9PT5yAM3RjJvRxNw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qKRQBHPDTcuyRjW8JzRRtA/note_3.0-zh-cn.png)       
        
 仅设置默认焦点相关属性不能保证ArcList获焦。ArcList中还需包含可获焦的叶子节点组件，具体设置方式请参考[设置组件是否可获焦](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-events-focus-event#设置组件是否可获焦)。
       

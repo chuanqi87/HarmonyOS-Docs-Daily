@@ -9,7 +9,7 @@
      
 生态应用可以通过主动获取智慧出行连接状态接口来获取HiCar的连接状态（如：判断应用是否在HiCar上拉起）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/j12diaSsQWmeHLgiuMmIbA/zh-cn_image_0000002838524247.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/59sNKYISRUSsrthk4gagkQ/zh-cn_image_0000002843778239.png)
     
     
      []()[]()     

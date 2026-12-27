@@ -37,7 +37,7 @@
 - 依此类推，直到某次响应中hasMore=false，表示数据已全部拉取完成。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/UQoRXLpRT02zndRqYwKJ6w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/5RZ9c1GNR66MrVHkgwUanA/note_3.0-zh-cn.png) 
 
 
 - 本接口专为数据同步与对账设计，是商家保障本地系统与平台数据一致性的核心工具。不适用于实时展示类场景。
@@ -127,20 +127,6 @@ String
 通过[接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396)获取的鉴权令牌。
  
 Bearer后面拼接空格，再拼接获取的鉴权信息。
-  
- 
- | 
-client_id
-   | 
-否
-   | 
-String
-   | 
-服务商接入场景必传。
- 
-API客户端ID。
- 
-创建第三方平台成功后系统自动分配的客户端ID，可在第三方管理平台“开发管理资料 > 开发配置 > 开发资料设置”页面中获取，详情请参见[接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396)。
   
  
  | 

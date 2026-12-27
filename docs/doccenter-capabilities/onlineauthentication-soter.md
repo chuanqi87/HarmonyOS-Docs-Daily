@@ -68,7 +68,7 @@ SOTER服务会将匿名化的指纹ID和面容ID等个人信息返回至应用�
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ajSb3tkMRt-YUmOo4Ek3dw/zh-cn_image_0000002810524256.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/1AaxC9YpQ2eiq_Yd6JIaow/zh-cn_image_0000002815738358.png)
      
 生成应用密钥流程说明：
      

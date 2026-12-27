@@ -12,13 +12,15 @@ Web组件引用第三方H5页面加载的视频，当单击视频全屏时，视
              
          | 图1 退出全屏模式         | 图2 非沉浸式全屏模式         | 图3 沉浸式全屏模式       
                    
-         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/yPUCuneISxGm0EHgeHUt-w/zh-cn_image_0000002810364022.png)         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/JaFCUI8fSkCJIih4IAmrsQ/zh-cn_image_0000002838523919.png)         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/dn5oYU4rTACLh150B2u7xw/zh-cn_image_0000002810524018.png)       
+         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/vEbYQAuNROSG6g1fnVpHzg/zh-cn_image_0000002843857891.png)         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/-KRViBiDTiGVQK8xV4CROQ/zh-cn_image_0000002843777909.png)         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ZeSFk1gPQVmaKpv5nLMfig/zh-cn_image_0000002815738120.png)       
            
     
     
-Web组件可通过[onFullScreenEnter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onfullscreenenter9)和[onFullScreenExit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onfullscreenexit9)回调监听全屏按键的单击事件。其中，onFullScreenEnter表示Web组件进入全屏模式，onFullScreenExit表示Web组件退出全屏模式。在这两个监听事件中，可根据具体业务场景调整某些全局变量，例如组件的显隐状态、组件的margin属性等，以实现退出和进入沉浸式全屏模式的界面效果，如图1和图3所示。
+Web组件可通过[onFullScreenEnter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onfullscreenenter9)和[onFullScreenExit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onfullscreenexit9)回调监听全屏按钮的单击事件。其中，onFullScreenEnter表示Web组件进入全屏模式，onFullScreenExit表示Web组件退出全屏模式。在这两个监听事件中，可根据具体业务场景调整某些全局变量，例如组件的显隐状态、组件的margin属性等，以实现退出和进入沉浸式全屏模式的界面效果，如图1和图3所示。
     
 可见性[visibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-visibility#visibility)是ArkUI提供的组件通用属性。开发者可通过设置组件属性visibility的不同值，控制组件的显隐状态。
+    
+示例：
     
 ```TypeScript
 import { webview } from '@kit.ArkWeb';
@@ -27,20 +29,19 @@ import { webview } from '@kit.ArkWeb';
 @Component
 struct ShortWebPage {
   controller: webview.WebviewController = new webview.WebviewController();
-  CONSTANT_HEIGHT = 100;
-  @State marginTop: number = this.CONSTANT_HEIGHT;
+  @State marginTop: number = 100;
   @State isVisible: boolean = true; // 自定义标志位isVisible，来控制是否需要显示组件
 
   build() {
     Column() {
       Text('TextTextTextText')
         .width('100%')
-        .height(this.CONSTANT_HEIGHT)
+        .height(this.marginTop)
         .backgroundColor('#e1dede')
         .visibility(this.isVisible ? Visibility.Visible :
           Visibility.None) // 当isVisible标志位为true的时候，组件状态为可见，否则组件状态为不可见，不参与布局、不进行占位
       Web({
-        src: $rawfile('FullScreen.html'), // 示例网址
+        src: $rawfile('FullScreen.html'), // 示例本地资源文件
         controller: this.controller
       })
         .onFullScreenEnter((event) => {
@@ -84,7 +85,7 @@ Web组件全屏模式仅改变内容布局，不触发应用窗口方向切换�
 使用Web组件进入全屏模式时，窗口的横竖屏状态不会主动发生变化，需要通过Web组件的[onFullScreenEnter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onfullscreenenter9)和[onFullScreenExit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onfullscreenexit9)方法，监听Web组件进入和退出全屏模式事件。
      
 ```TypeScript
-Web({ src:$rawfile("video.html"), controller: this.controller }) // 注意替换
+Web({ src:$rawfile('video.html'), controller: this.controller }) // 注意替换
   .domStorageAccess(true)
   .expandSafeArea([SafeAreaType.SYSTEM])
   .onFullScreenEnter(() => {

@@ -15,11 +15,11 @@
                
           | 语音来电          | 视频来电          | 视频来电（不支持语音接听）        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/mCLMM8KsTw2s9hglSENdKw/zh-cn_image_0000002838524697.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/fnjCmrFcTs6Lik9AHcz6JA/zh-cn_image_0000002810524796.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/jRMZcd8FQ0G47blA7-A8Qw/zh-cn_image_0000002838484729.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/DDQ4WSKbTr-UzZQnweS0_w/zh-cn_image_0000002843778689.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Imo-JluFTAW28kHAyn1lEA/zh-cn_image_0000002815738898.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/paqqdhycQTabhpe8LGfFwA/zh-cn_image_0000002815578928.jpg)        
         
           | 通话中          | 锁屏语音来电          | 锁屏视频来电        
         
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/iKVB-jAoQB6nAuRTQBmpdQ/zh-cn_image_0000002810364802.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/9j5wBIlgSJS_gP4h8skUNA/zh-cn_image_0000002838524699.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/d0OSQFukRUeALBNGbjrbGQ/zh-cn_image_0000002810524798.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/YXaXtFUtRAGTXB7nzG515Q/zh-cn_image_0000002843858671.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/TqumBwqZSuiW5DUQzOmoDg/zh-cn_image_0000002843778691.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/n_33iu9iSY-7eQUvezOqGw/zh-cn_image_0000002815738900.jpg)        
              
      
     
@@ -37,13 +37,13 @@
      []()[]()     
 #### [h2]来电场景：接听流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/4TqlTqp6RQONq_-XSJC_8A/zh-cn_image_0000002838484731.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ySx8XhqqQFipGCz-DRfxNg/zh-cn_image_0000002815578930.jpg)
     
     
      []()[]()     
 #### [h2]来电场景：拒接流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pWWSMgQoRyO1OrpBh6Iu_Q/zh-cn_image_0000002810364804.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/VK3gke9sQLmDf0meArdtPw/zh-cn_image_0000002843858673.jpg)
     
     
      []()[]()     
@@ -123,6 +123,8 @@ voipCall.reportIncomingCall(voipCallAttribute).then(errorReason => {
   } else {
     hilog.error(0x0000, 'CallDemo', 'Failed to report the incoming call: %{public}d', errorReason);
   }
+}).catch((error: BusinessError) => {
+   hilog.error(0x0000, 'CallDemo', 'reportIncomingCall video error code: ' + error.code);
 });
 ```
        
@@ -178,11 +180,11 @@ voipCall.on('voipCallUiEvent', callback => {
                        
               | 正在接通              | 接通后            
                                   
-              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/TyX8NONyS027uyL9VN0mEA/zh-cn_image_0000002838524701.jpg)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/_wvwnogZQ0mOcaO9xrQC2A/zh-cn_image_0000002810364802.jpg)            
+              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/gJ4amKHwRZ6cyCS2aC5Vrg/zh-cn_image_0000002843778693.jpg)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/G9tIHg0vTKCb50g3XWLgqQ/zh-cn_image_0000002843858671.jpg)            
                      
          
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Th6F2nJAQyuj98f7Xw2voQ/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/nF_jTM2nQrKH0xvXbG0jHw/note_3.0-zh-cn.png)           
            
 通话接听时，上报两次状态的好处是：
            
@@ -260,7 +262,7 @@ voipCall.on('voipCallUiEvent', callback => {
                    
             | 静音            | 解除静音          
                             
-            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Pht6WIs9QUaRe-87-pDNbQ/zh-cn_image_0000002810524800.jpg)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/kvEEjpqpQW6Gis7Ap76SNQ/zh-cn_image_0000002810364802.jpg)          
+            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/jh4EiD_ORf-lG9UrIa2FEw/zh-cn_image_0000002815738902.jpg)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/f3FwPovdSJi4PrkR-nMmuw/zh-cn_image_0000002843858671.jpg)          
                  
        
       

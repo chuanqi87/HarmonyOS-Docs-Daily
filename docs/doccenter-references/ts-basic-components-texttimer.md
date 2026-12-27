@@ -8,7 +8,7 @@ TextTimer是通过文本显示计时信息并控制其计时器状态的组件�
  
 组件不可见（非锁屏状态和应用后台状态）时，UI时间变动将停止（即该组件此时不会绘制），[onTimer](#ontimer)仍然会正常触发。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/DFhAE-TeTEa76RoN9CBZLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/tJ-nZUorRgm59VQIurhz_w/note_3.0-zh-cn.png) 
  
 该组件从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -307,7 +307,7 @@ textShadow(value: ShadowOptions | Array<ShadowOptions>)
  
 设置文字阴影效果。该接口支持以数组形式入参，实现多重文字阴影。不支持fill字段和智能取色模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/GSXtU8_oQo2shk3TCF5LFQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/VZ9J6-xrRJ2Tvsi_gN-pCw/note_3.0-zh-cn.png) 
  
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -578,7 +578,7 @@ struct TextTimerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/o9odJH-0RUimMlmmw7ZQFw/zh-cn_image_0000002838485977.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/FS7ooxOJSn-oXCfnhnR2Bg/zh-cn_image_0000002843779939.gif)
  
   
 []()[]()
@@ -626,7 +626,7 @@ struct TextTimerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/In_oR8VFS9yLjn6zy0hbcg/zh-cn_image_0000002810366050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/yIbnK2EuRyu0uhxuRJ7uSQ/zh-cn_image_0000002815740148.png)
  
   
 []()[]()
@@ -707,7 +707,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/UoUwdFYoQhCmRLIv-CDeRw/zh-cn_image_0000002838525949.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/F-2kJXjaTNm57CJM-fw4wQ/zh-cn_image_0000002815580178.gif)
  
   
 []()[]()
@@ -743,7 +743,7 @@ struct TextTimerStart {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/iSgoTbS2S7y6kiJRExYO7w/zh-cn_image_0000002810526046.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/RS6w6TlXRPqvvKP17-ygYw/zh-cn_image_0000002843859921.gif)
  
   
 []()[]()
@@ -799,7 +799,7 @@ struct TextTimerDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/bVRBBr2FSC6T9ujHoNnnhg/zh-cn_image_0000002838485979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/wJYVRORMSrm9rXB0ogP_Ig/zh-cn_image_0000002843779941.png)
  
   
 []()[]()
@@ -842,4 +842,4 @@ struct TextTimerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/TEaFM_MxTf2t3ECdJtZVmA/zh-cn_image_0000002810366052.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/3SvTf3mqRreBJdmN745k9A/zh-cn_image_0000002815740150.gif)

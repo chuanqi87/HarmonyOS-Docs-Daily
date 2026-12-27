@@ -31,10 +31,6 @@ hvigor ERROR: BUILD FAILED in 12 s 170 ms
 - 检查证书文件和调试Profile文件是否配套使用。
 
 - 检查调试证书和调试Profile文件的文件名是否包含中文。
-[]()[]()参考内容：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/G926tTUkTZaHe0kwuvigKw/zh-cn_image_0000002835064475.png)
- 
 
  
  

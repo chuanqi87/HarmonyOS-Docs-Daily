@@ -17,25 +17,25 @@
 - 
 选择开发者管理ID、证书和Profile->APP ID->开放能力管理，点击选择应用下拉框，配置对应的应用，在下方搜索栏搜索输入外设驱动访问权限，最后点击“外设驱动访问权限”对应的“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/8yZAqnksQZ6sxNeYOq0PyA/zh-cn_image_0000002810364356.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/XMX4RpCJS6O1hG1E_3jcfQ/zh-cn_image_0000002843858225.png)
   
 
 - 
 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用介绍、使用场景、申请用途，然后点击“提交”按钮。（ 注：若当前应用申请驱动权限，无需填写AppId。）
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/OlRmFJE6SWeBtVALPEMoBg/zh-cn_image_0000002838524253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/KO6wamgiRd67DZJKz1og5Q/zh-cn_image_0000002843778245.png)
   
 
 - 
 返回“开放能力管理”页面，申请状态变为“申请中”，1~3个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gPa1A2lWQ9uB4LAeOa2bVg/zh-cn_image_0000002810524352.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/b_WZYqNKRc6iWaty-93ClQ/zh-cn_image_0000002815738454.png)
   
 
 - 
 申请通过后，申请状态从“申请中”会变为“已通过”，至此，应用已成功获取外设驱动访问权限。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/kQJ8eSZhTau9x4PYVGiDNA/zh-cn_image_0000002838484285.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Sqe2dDX1R4CrFVrvh3K0uA/zh-cn_image_0000002815578484.png)
   
 
  

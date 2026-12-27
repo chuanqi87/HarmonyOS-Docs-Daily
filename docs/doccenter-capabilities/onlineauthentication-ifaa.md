@@ -63,7 +63,7 @@ IFAA服务会将匿名化的指纹ID和面容ID等个人信息返回至应用，
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Knfs5UsERZKyF3bXhSM7vg/zh-cn_image_0000002838524157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/84dhem8ATUC0iqbVmRgDjA/zh-cn_image_0000002843778149.png)
      
 注册流程说明：
      

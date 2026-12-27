@@ -306,37 +306,37 @@ enum ArkUI_ShadowStyle
           | ARKUI_SHADOW_STYLE_OUTER_DEFAULT_XS = 0          |           
 超小阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/-ygLFnIJT0Kyq2UBzDbMpg/zh-cn_image_0000002810366650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/7UYmV0rFRpKeFnGHXLfkQg/zh-cn_image_0000002815740750.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_DEFAULT_SM = 1          |           
 小阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/0Pp2IdOjTraZzkbMAL-uRQ/zh-cn_image_0000002838526549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/EX9HPAyWTGWDeII_mzR_bg/zh-cn_image_0000002815580780.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_DEFAULT_MD = 2          |           
 中阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/rI5ZF_OLTgCoNYGl9YKdsA/zh-cn_image_0000002810526646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/vkNGrOgtQD2jD4s7wGIbhw/zh-cn_image_0000002843860521.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_DEFAULT_LG = 3          |           
 大阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/_2JtTUP0QE-7gGc4XN8ypg/zh-cn_image_0000002838486579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/uoTWjSVGRFaupMGn7DjOpg/zh-cn_image_0000002843780541.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_FLOATING_SM = 4          |           
 浮动小阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/P3xd03e-RPmWJs9VEIx73A/zh-cn_image_0000002810366652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/h0kAV1PuTT6PT_3ASyDqWw/zh-cn_image_0000002815740752.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_FLOATING_MD = 5          |           
 浮动中阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/k1guApH-RxiDvJ5I4o4gMA/zh-cn_image_0000002838526551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/iFDyUCuoR8u7q0PnRcpdng/zh-cn_image_0000002815580782.png)
                  
              
      
@@ -436,79 +436,79 @@ enum ArkUI_BlurStyle
           | ARKUI_BLUR_STYLE_THIN = 0          |           
 轻薄材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/PvMok-myRNmE4hkwAT8h_A/zh-cn_image_0000002810526648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/0avFtmx4TpuSOSM5Tc0AcA/zh-cn_image_0000002843860523.png)
                  
         
           | ARKUI_BLUR_STYLE_REGULAR = 1          |           
 普通厚度材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/gXlqEW5GRBqvna7JAODjHg/zh-cn_image_0000002838486581.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/jxQHvi3SQY6bQe3n3XaB5Q/zh-cn_image_0000002843780543.png)
                  
         
           | ARKUI_BLUR_STYLE_THICK = 2          |           
 厚材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/25Tpsk4mQamBpkJxnfYdJg/zh-cn_image_0000002810366654.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/P58e9g-URs20sy0q63lTsg/zh-cn_image_0000002815740754.png)
                  
         
           | ARKUI_BLUR_STYLE_BACKGROUND_THIN = 3          |           
 近距景深模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/tGQwyUZoT-G31K3OeZHKNw/zh-cn_image_0000002838526553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/GGerC1iyT06LYmOpVofmcA/zh-cn_image_0000002815580784.png)
                  
         
           | ARKUI_BLUR_STYLE_BACKGROUND_REGULAR = 4          |           
 中距景深模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/JQhK3OP6TYS9_Fib5Ry2Rw/zh-cn_image_0000002810526650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/yGAuLeQJT2aIyIzidRQcsw/zh-cn_image_0000002843860525.png)
                  
         
           | ARKUI_BLUR_STYLE_BACKGROUND_THICK = 5          |           
 远距景深模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/JA5FaQD5S-qckwX08X-Mrw/zh-cn_image_0000002838486583.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Y9jsfnN_TqGhlBGZwHyuSg/zh-cn_image_0000002843780545.png)
                  
         
           | ARKUI_BLUR_STYLE_BACKGROUND_ULTRA_THICK = 6          |           
 超远距景深模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/iXI73QIdRX-NaNJIl7DpLw/zh-cn_image_0000002810366656.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/69-fcN35Q2eEioerD-znSQ/zh-cn_image_0000002815740756.png)
                  
         
           | ARKUI_BLUR_STYLE_NONE = 7          |           
 关闭模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/6bKZxwAWQzm0ElhrHaz-6g/zh-cn_image_0000002838526555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/y3PUCg5cRIaRkka5MtX7_Q/zh-cn_image_0000002815580786.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_ULTRA_THIN = 8          |           
 组件超轻薄材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/hyW_1mkSQkGmEcSyIqN2YQ/zh-cn_image_0000002810526652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bgOSS__7SUWy-1ilQFGL3A/zh-cn_image_0000002843860527.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_THIN = 9          |           
 组件轻薄材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/-NTkJoX7TgqRz5gMwmOhJg/zh-cn_image_0000002838486585.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/VH_rcafmTS-QlzsUKI9b4Q/zh-cn_image_0000002843780547.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_REGULAR = 10          |           
 组件普通材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/OXBx2lfZSLeKNydc1b0UbA/zh-cn_image_0000002810366658.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/tv2GswodTb6YYYHx3ETi6A/zh-cn_image_0000002815740758.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_THICK = 11          |           
 组件厚材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Z5iIJiHtRaq8KfGVYEAFCg/zh-cn_image_0000002838526557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/zxIIJ7Y8Qa6-z0A-p4O_HQ/zh-cn_image_0000002815580788.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_ULTRA_THICK = 12          |           
 组件超厚材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/ulsCHVVcSn237rlj8nk6fA/zh-cn_image_0000002810526654.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/tAV2gTKHRZe_xq9G7Z6K8A/zh-cn_image_0000002843860529.png)
                  
              
      

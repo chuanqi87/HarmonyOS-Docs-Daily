@@ -87,7 +87,7 @@ return photoAsset.getThumbnail(thumbnailSize);
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/C2bUuhlWQ52Qn8i-_h3Lpg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/UTHM05MFQhSfv8ATrjEFqQ/note_3.0-zh-cn.png) 
  
 使用getAssets()和getThumbnail()方法需要申请受限开放权限[ohos.permission.READ_IMAGEVIDEO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionread_imagevideo)，对于需要克隆、备份或同步图片/视频类文件的应用可申请获取该权限，并通过[getAlbums()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-photoaccesshelper#getalbums)方法获取相册资源再调用这两个方法获取缩略图。或者通过picker的方式可以在不获取权限的情况下，使用这两个方法来访问用户指定的图库资源获取缩略图。本文中的示例使用的是第二种picker的方式。
   
@@ -97,7 +97,7 @@ return photoAsset.getThumbnail(thumbnailSize);
 []()[]()
 #### [h2]实现效果
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/m43_yiCIRVulN7BI5io2OQ/zh-cn_image_0000002810524536.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/op59efqmQr264OpTUUeeCg/zh-cn_image_0000002815738638.gif)
  
   
 []()[]()
@@ -189,7 +189,7 @@ async fetchFrameByTime(time: number) {
 []()[]()
 #### [h2]实现效果
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/YLPgYK7oRw-nd_1A0MJBxQ/zh-cn_image_0000002838484469.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/LkZkTqYNSbajjH21_IFVSg/zh-cn_image_0000002815578668.gif)
  
   
 []()[]()

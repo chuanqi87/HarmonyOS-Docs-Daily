@@ -21,7 +21,7 @@
 - 校验门店是否已生效，以支持门店直达等业务上线。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/OZp1gCUtR0eeQcflvF6BJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/UC4OLCWeSMmkeSaoT3DSaQ/note_3.0-zh-cn.png) 
 
 返回结果中包含venueState字段，用于标识当前门店的审核状态，建议以此字段用于业务逻辑判断。
  
@@ -107,20 +107,6 @@ String
 通过[接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396)获取的鉴权令牌。
  
 Bearer后面拼接空格，再拼接获取的鉴权信息。
-  
- 
- | 
-client_id
-   | 
-否
-   | 
-String
-   | 
-服务商接入场景必传。
- 
-API客户端ID。
- 
-创建第三方平台成功后系统自动分配的客户端ID，可在第三方管理平台“开发管理资料 > 开发配置 > 开发资料设置”页面中获取，详情请参见[接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396)。
   
  
  | 

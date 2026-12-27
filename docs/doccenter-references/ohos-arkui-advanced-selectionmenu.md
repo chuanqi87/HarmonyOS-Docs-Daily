@@ -6,7 +6,7 @@
     
 文本选择菜单，适用于[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)组件通过[bindSelectionMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#bindselectionmenu)或[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件通过[bindSelectionMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#bindselectionmenu11)绑定自定义文本选择菜单，支持编辑菜单和扩展下拉菜单两种类型，可通过配置实现复制、粘贴、剪切、全选等内置功能，也可通过自定义菜单项和事件回调实现扩展功能。建议绑定鼠标右键或鼠标选中方式弹出，不支持作为普通组件单独使用。适用于富文本编辑场景，可为用户提供便捷的文本操作入口，提升文本编辑效率。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/FuI1d_h3QpKHQeSjpvcbTQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/1gThXItDTl2JazajGhFUpg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -608,7 +608,7 @@ struct Index {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/7hpxvDfZSDCPlnxvNb7CLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ZWLrlbDTTniS0cPDjZeqYg/note_3.0-zh-cn.png)       
        
 系统暂未预置加粗、斜体等图标，示例代码使用本地资源图标，开发者使用时需自行替换editorMenuOptions中icon项的资源。
        
@@ -616,7 +616,7 @@ struct Index {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/1_3B5-uaTL2qCF0k-vSvdQ/zh-cn_image_0000002810526260.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/stXQELGrT0-2jI635jhHHg/zh-cn_image_0000002843860135.gif)
     
     
      []()[]()     
@@ -955,7 +955,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/zEt3btR2QNmixPY2xmICiw/zh-cn_image_0000002838486193.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/lCeJAElbSf-4jGbnDgAuHQ/zh-cn_image_0000002843780155.jpg)
     
     
      []()[]()     
@@ -1073,8 +1073,8 @@ struct Index {
      
 未设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/JE5Pm3BXR-WRjxqpOnOvbg/zh-cn_image_0000002810366266.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Hb--ds52SZeaEovao5XRgg/zh-cn_image_0000002815740366.jpg)
      
 设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/YqG_oWL6SPOS729PKy9j6w/zh-cn_image_0000002838526165.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/9-aM6u1gTxKtIN8eSR4tog/zh-cn_image_0000002815580396.jpg)

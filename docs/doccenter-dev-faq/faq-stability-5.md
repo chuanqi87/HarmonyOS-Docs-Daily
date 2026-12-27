@@ -282,7 +282,7 @@ Tid:53862, Name:com.hx.example
  
 
 - 使用[HiSmartPerf](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/smartperf-tool-0000001873208929)工具抓取该过程的Trace信息，观察该操作的执行耗时。
-当前任务运行时间Duration已达到7s，长时间占用主线程。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/iESlxKpWQrG23BjGEOxQGQ/zh-cn_image_0000002658555527.png)
+当前任务运行时间Duration已达到7s，长时间占用主线程。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/m8RyfrhbT-Ko1h0hG2vdgw/zh-cn_image_0000002658555527.png)
  
 
  
@@ -480,7 +480,7 @@ Tid:15805, Name:com.hx.example
 []()[]()
 #### [h2]场景二
 
-lock()和unlock()需要成对使用，以确保锁得到正确的管理，在异常分支提前返回时释放互斥锁，修复方式可参考案例[ThreadBlock类问题案例-未正确使用锁](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-app-freeze#section7412134135816)。
+lock()和unlock()需要成对使用，以确保锁得到正确的管理，在异常分支提前返回时释放互斥锁，修复方式可参考案例[ThreadBlock类问题案例-未正确使用锁](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-app-freeze#threadblock类问题案例-未正确使用锁)。
  
  
 []()[]()

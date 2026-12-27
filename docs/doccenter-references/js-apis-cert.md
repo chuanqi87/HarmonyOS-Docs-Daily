@@ -6,7 +6,7 @@
     
 证书算法库框架提供证书相关接口。其中，依赖加解密算法库框架的基础算法能力的部分，详细接口说明可参考[@ohos.security.cryptoFramework (加解密算法库框架)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/2SgvMk-1TjyAA6VgrELuIg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/mYo2Ly5qS16jXYI6bw5xgg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API版本9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -396,7 +396,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/2oOBkgkiQmWmzpufPqVLrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Z-0fpc6jSNuTffVarvGXaQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -675,7 +675,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
                  
         
           | authorityKeyIdentifier12+          | Uint8Array          | 否          | 是          |           
-指定证书颁发机构密钥。
+指定证书颁发机构密钥标识符。
           
 元服务API： 从API版本12开始，该接口支持在元服务中使用。
                  
@@ -971,11 +971,11 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
           
 首先使用[X509CertRevokedParams](#x509certrevokedparams)的ocspResponses参数，未匹配到响应且[X509CertRevokedParams](#x509certrevokedparams)的allowOcspCheckOnline参数设置为true则尝试从证书AIA扩展获取OCSP URL并发送请求获取响应。
           
-始终使用系统当前时间校验ocsp响应的有效期，并允许前后5分钟的时间容差。
+始终使用系统当前时间校验OCSP响应的有效期，并允许前后5分钟的时间容差。
           
-始终使用系统当前时间校验ocsp签名者证书链的有效期。
+始终使用系统当前时间校验OCSP签名者证书链的有效期。
           
-允许ocsp响应缺少nonce和nextUpdate。
+允许OCSP响应缺少nonce和nextUpdate。
                  
         
           | CERT_REVOCATION_CHECK_ALL_CERT          | 3          |           
@@ -983,7 +983,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
           
 设置后对证书链中所有证书执行吊销检查（跳过自签名证书）；
           
-不设置则仅检查终端证书（证书链第一个证书）。
+不设置则仅检查终端实体证书（证书链第一个证书）。
                  
              
      
@@ -1247,7 +1247,7 @@ false：不允许从网络下载中间的CA证书。
           
 true表示允许；false表示不允许。默认值为false。
           
-下载地址将从证书AIA扩展中获取，仅支持http，如需使用网络下载，需申请ohos.permission.INTERNET权限。配置方式请参见[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
+下载地址将从证书AIA扩展中获取，仅支持HTTP，如需使用网络下载，需申请ohos.permission.INTERNET权限。配置方式请参见[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
           
 元服务API： 从API版本23开始，该接口支持在元服务中使用。
                  
@@ -1450,7 +1450,7 @@ true为获取，返回PKCS #8编码的私钥数据；false为不获取。
         
           | macSaltLen          | number          | 否          | 是          | 表示PKCS #12的MAC的盐值长度。最小值为8，默认为16。        
         
-          | macIterations          | number          | 否          | 是          | 表示PKCS #12的MAC的迭代次数。默认为2048。        
+          | macIterations          | number          | 否          | 是          | 表示PKCS #12的MAC的迭代次数。默认为2048。取值应为正整数。        
         
           | macDigestAlgorithm          | [Pkcs12MacDigestAlgorithm](#pkcs12macdigestalgorithm21)          | 否          | 是          | 表示PKCS #12的MAC的摘要算法。默认为SHA256。        
              
@@ -1460,7 +1460,7 @@ true为获取，返回PKCS #8编码的私钥数据；false为不获取。
      []()[]()     
 #### CmsContentType18+
      
-表示Cms内容类型的枚举。
+表示CMS内容类型的枚举。
      
 系统能力： SystemCapability.Security.Cert
      
@@ -1486,7 +1486,7 @@ true为获取，返回PKCS #8编码的私钥数据；false为不获取。
      []()[]()     
 #### CmsContentDataFormat18+
      
-表示Cms内容数据格式的枚举。
+表示CMS内容数据格式的枚举。
      
 元服务API： 从API版本18开始，该接口支持在元服务中使用。
      
@@ -1636,7 +1636,7 @@ CMS封装数据的内容加密算法的枚举。
      []()[]()     
 #### CmsSignerConfig18+
      
-表示Cms签名者的配置选项。
+表示CMS签名者的配置选项。
      
 系统能力： SystemCapability.Security.Cert
      
@@ -1724,7 +1724,7 @@ CMS封装数据的KeyAgree接收方信息。
      
 CMS封装数据的接收者信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/u1tpRDS7SrCqu3C80dB82Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/MK1_h9TkTzalJG9M4lA_3Q/note_3.0-zh-cn.png)       
        
 至少需要设置一个接收者。
       
@@ -1760,9 +1760,9 @@ CMS封装数据的接收者信息。
                       
           | contentDataFormat          | [CmsContentDataFormat](#cmscontentdataformat18)          | 否          | 是          | 内容数据的格式。默认为CmsContentDataFormat.BINARY。        
         
-          | outFormat          | [CmsFormat](#cmsformat18)          | 否          | 是          | Cms最终数据的输出格式。默认为DER。        
+          | outFormat          | [CmsFormat](#cmsformat18)          | 否          | 是          | CMS最终数据的输出格式。默认为DER。        
         
-          | isDetached          | boolean          | 否          | 是          | Cms最终数据是否不包含原始数据。默认为false。true为不包含，false为包含。        
+          | isDetached          | boolean          | 否          | 是          | CMS最终数据是否不包含原始数据。默认为false。true为不包含，false为包含。        
              
      
     
@@ -2676,7 +2676,7 @@ getSerialNumber() : number
      
 表示获取X.509证书序列号。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/sjEKVBBdQkqCjE03gwVMQQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/6Xo9hMrHQ_a5ffQmj3NL8w/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本10开始废弃，建议使用[getCertSerialNumber()](#getcertserialnumber10)替代。
       
@@ -2834,7 +2834,7 @@ getIssuerName() : DataBlob
      
 表示获取X.509证书颁发者名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/XaE4OcUaS72mnrURavBzcQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/-uHbSRu2TvWACqwUoeY02Q/note_3.0-zh-cn.png)       
        
 获取的X.509证书颁发者名称末尾包含一个NUL终止符（值为0），请根据业务需求决定是否去除该终止符。
        
@@ -3058,7 +3058,7 @@ getSubjectName(encodingType?: EncodingType) : DataBlob
      
 表示获取X.509证书主体名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ldTDwNonRuS8Hp40ghw1dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/6iOhVt_YQZKBBpVHOb4gdw/note_3.0-zh-cn.png)       
        
 若不设置encodingType参数，获取的证书主体名称末尾包含一个NUL终止符（值为0），请根据业务需求决定是否去除该终止符。
        
@@ -3567,7 +3567,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
      
 getSignatureAlgOid() : string
      
-表示获取X.509证书签名算法的对象标识符OID(Object Identifier)。OID是由国际标准组织(ISO)的名称注册机构分配。
+表示获取X.509证书签名算法的对象标识符OID（Object Identifier）。OID是由国际标准组织（ISO）的名称注册机构分配。
      
 元服务API： 从API版本12开始，该接口支持在元服务中使用。
      
@@ -4037,7 +4037,7 @@ getSubjectAltNames() : DataArray
      
 表示获取X.509证书主体可选名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/v_0dPl2eTVWlX4EEpBi6Ow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/qrUBGeRJSLqEXBIEbhL4dw/note_3.0-zh-cn.png)       
        
 获取到的X.509证书主体可选名称数据带字符串结束符。
       
@@ -4148,7 +4148,7 @@ getIssuerAltNames() : DataArray
      
 表示获取X.509证书颁发者可选名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/27lv9UXYRgmngSlzimnjlw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/OHOlGOCMRwaa8-Nmy9WIsQ/note_3.0-zh-cn.png)       
        
 获取到的X.509证书颁发者可选名称数据带字符串结束符。
       
@@ -5891,7 +5891,7 @@ createX509Crl(inStream : EncodingBlob, callback : AsyncCallback<X509Crl>) : void
      
 表示创建X.509证书吊销列表对象。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/vCdaaRcXTy6IKC7nnnILeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8RzSym-SQymEY3higPIOzQ/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL()](#certcreatex509crl11)替代。
       
@@ -5982,7 +5982,7 @@ createX509Crl(inStream : EncodingBlob) : Promise<X509Crl>
      
 表示创建X.509证书吊销列表对象。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/yYPlvFH8RbuEQq5Gad2QXQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/8kwi25IATEChIHOAAFvTJA/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL()](#certcreatex509crl11-1)替代。
       
@@ -6259,7 +6259,7 @@ cert.createX509CRL(encodingBlob).then(_X509CRL => {
      
 提供用于X.509证书吊销列表操作的API。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/EoyOjDkdS2iCKPR_nH_tvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/QNCdRKy6R1-OTu3BbGDwvA/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL](#x509crl11)替代。
       
@@ -6273,7 +6273,7 @@ isRevoked(cert : X509Cert) : boolean
      
 表示检查证书是否吊销。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/lW00foWzQVycKA1_qXE_8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/sAsB-EqzS960GQFqulRImQ/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.isRevoked()](#isrevoked11)替代。
       
@@ -6399,7 +6399,7 @@ getType() : string
      
 表示获取证书吊销列表类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/g8GtV7-GRL2jiQJhppNuow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/IC8Mw2RcTlym73vHRLDkuw/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getType()](#gettype11)替代。
       
@@ -6466,7 +6466,7 @@ getEncoded(callback : AsyncCallback<EncodingBlob>) : void
      
 表示获取X.509证书吊销列表的序列化数据。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wFGSeHVRQDeL8CtxyFIDIQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/MntkjE7tReyLMiqpUkbDaQ/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded()](#getencoded11)替代。
       
@@ -6570,7 +6570,7 @@ getEncoded() : Promise<EncodingBlob>
      
 表示获取X.509证书吊销列表的序列化数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/xI5MuMmQTtCdi0KsTRcO0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ksTi9pK8R2uF5PFhB1AVVQ/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded()](#getencoded11-1)替代。
       
@@ -6671,7 +6671,7 @@ verify(key : cryptoFramework.PubKey, callback : AsyncCallback<void>) : void
      
 表示对X.509证书吊销列表进行验签。使用callback异步回调。验签支持RSA算法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/KdLVQhRcQbOTALxLNJuQ_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/0aCUPnvrRw-DugcHWluvVQ/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify()](#verify11)替代。
       
@@ -6846,7 +6846,7 @@ verify(key : cryptoFramework.PubKey) : Promise<void>
      
 表示对X.509证书吊销列表进行验签。使用Promise异步回调。验签支持RSA算法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Y_f1Q5LxSjWQm96uJy3gog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/gRXLbejOSmSSQGjg9fEbug/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify()](#verify11-1)替代。
       
@@ -7025,7 +7025,7 @@ getVersion() : number
      
 表示获取X.509证书吊销列表的版本号。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/MMapxsW3Q2un4priGLvemw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/CRqVUq1DSL-iwBWiBACJ2w/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getVersion()](#getversion11)替代。
       
@@ -7092,7 +7092,7 @@ getIssuerName() : DataBlob
      
 表示获取X.509证书吊销列表颁发者名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/mtPTg5O-Suu3PAKbmI1REQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/EXIZJ46STyq8jGo10gqrTQ/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getIssuerName()](#getissuername11)替代。
       
@@ -7189,7 +7189,7 @@ getLastUpdate() : string
      
 表示获取X.509证书吊销列表最后一次更新日期。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/4dwaZ7e2QF-46x43SDAVOQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/RC_rVj0tQMSTwGjfs1XJag/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getLastUpdate()](#getlastupdate11)替代。
       
@@ -7286,7 +7286,7 @@ getNextUpdate() : string
      
 表示获取证书吊销列表下一次更新的日期。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/j172D0-5R8-UXdraBShubw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/EkRQxaL-TMWWjuzDFM-JxA/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getNextUpdate()](#getnextupdate11)替代。
       
@@ -7383,7 +7383,7 @@ getRevokedCert(serialNumber : number) : X509CrlEntry
      
 表示通过指定证书序列号获取证书吊销条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/uR4mYUSZQtGjHxHFxkNfhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/mAhjW9tLRcCY-7UtBAzOdA/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCert()](#getrevokedcert11)替代。
       
@@ -7490,7 +7490,7 @@ getRevokedCertWithCert(cert : X509Cert) : X509CrlEntry
      
 表示通过指定证书对象获取证书吊销条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/6t5ohXyfQdmOe6kd0k8k6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/YFi5VefHR82LwzbS9RFZcw/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCertWithCert()](#getrevokedcertwithcert11)替代。
       
@@ -7633,7 +7633,7 @@ getRevokedCerts(callback : AsyncCallback<Array<X509CrlEntry>>) : void
      
 表示获取证书吊销条目列表。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/X8nWjYjbR3KphjZC7GvZgQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/8IwtkoKoRy2emcYW5Di4Wg/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts()](#getrevokedcerts11)替代。
       
@@ -7727,7 +7727,7 @@ getRevokedCerts() : Promise<Array<X509CrlEntry>>
      
 表示获取证书吊销条目列表。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/L4bLwyIVTmO90cmbFmuvhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nJwQwWppQ1GuiiNJyttiQA/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts()](#getrevokedcerts11-1)替代。
       
@@ -7818,7 +7818,7 @@ getTbsInfo() : DataBlob
      
 表示获取证书吊销列表的tbsCertList信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Ja_vC5D5RdOJeKTlhyjJWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/08ZGTeXoRpWJ5ULlPGaLBw/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getTBSInfo()](#gettbsinfo11)替代。
       
@@ -7915,7 +7915,7 @@ getSignature() : DataBlob
      
 表示获取X.509证书吊销列表的签名数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/_rf-plVKSo2u_rMoq15zpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/JT3F_sJwRd2R7mLxP2048g/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignature()](#getsignature11)替代。
       
@@ -8012,7 +8012,7 @@ getSignatureAlgName() : string
      
 表示获取X.509证书吊销列表签名的算法名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ukzBmrwSSaO8q_A9mw76UQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/dLsXNUq1TIG-Y3k05HoPMg/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgName()](#getsignaturealgname11)替代。
       
@@ -8109,7 +8109,7 @@ getSignatureAlgOid() : string
      
 表示获取X.509证书吊销列表签名算法的对象标识符OID（Object Identifier）。OID是由国际标准化组织（ISO）的名称注册机构分配。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ql2V85Z4RrC4F7A3ES2p-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/AUvIxV1WTl2EnvplhUhyrg/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgOid()](#getsignaturealgoid11)替代。
       
@@ -8206,7 +8206,7 @@ getSignatureAlgParams() : DataBlob
      
 表示获取X.509证书吊销列表签名的算法参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/yw0vpLC8SfOI2WTiFa3hxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/A8GQ3rqRSNCckngHkSBwwA/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgParams()](#getsignaturealgparams11)替代。
       
@@ -9102,7 +9102,7 @@ getIssuerName() : DataBlob
      
 表示获取X.509证书吊销列表颁发者名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ly7CR6HMRj-fuXDJZ6tAxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8snN7px4RtSSMlavyj2SmA/note_3.0-zh-cn.png)       
        
 获取到的X.509证书吊销列表颁发者名称数据带字符串结束符。
       
@@ -11773,7 +11773,7 @@ validateCert();
      
 证书吊销条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Zyd_8kNCS_KQ8Jnl85vi4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Y4n9N6sAS_euL9mh2BBGEQ/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry](#x509crlentry11)替代。
       
@@ -11787,7 +11787,7 @@ getEncoded(callback : AsyncCallback<EncodingBlob>) : void
      
 表示获取被吊销证书的序列化数据。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/iV7GzKgDTTy8CbJ1dYakUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/SblmwNStS86AiOzSDYDqgw/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded()](#getencoded11-2)替代。
       
@@ -11899,7 +11899,7 @@ getEncoded() : Promise<EncodingBlob>
      
 表示获取被吊销证书的序列化数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Fg7JCQ2mQ4qC5-pRDWaJLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fMdGGwtRSmK7f9RM04L6sg/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded()](#getencoded11-3)替代。
       
@@ -12009,7 +12009,7 @@ getSerialNumber() : number
      
 表示获取被吊销证书的序列号。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/BsTGaybtRgS0U-ozid4VAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/YTiY3grSSC6osB-D9oXZaw/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getSerialNumber()](#getserialnumber11)替代。
       
@@ -12084,7 +12084,7 @@ getCertIssuer() : DataBlob
      
 表示获取被吊销的证书的颁发者名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ogPqGSX6TIWNdjIh0nPX9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/l0kOEWDzSluSs1_p6FyVPQ/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getCertIssuer()](#getcertissuer11)替代。
       
@@ -12183,7 +12183,7 @@ getRevocationDate() : string
      
 获取证书的吊销日期。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/j6yUg2EbSQGOy9qe9jAxOw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/WL_zANnLQQyuN2PqPTSjTA/note_3.0-zh-cn.png)       
        
 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getRevocationDate()](#getrevocationdate11)替代。
       
@@ -12597,7 +12597,7 @@ getCertIssuer(): DataBlob
      
 表示获取被吊销证书的颁发者名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/jbkHi4dJTmehPVviUIBiBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7wiAdVd-SJ6sHzKBofLI3g/note_3.0-zh-cn.png)       
        
 获取到的被吊销证书的颁发者名称数据带字符串结束符。
       
@@ -15023,7 +15023,7 @@ function doTestParsePkcs12() {
      
 parsePkcs12(data: Uint8Array, password: string): Promise<Pkcs12Data>
      
-解析PKCS #12。使用Promise方式返回结果。
+解析PKCS #12。使用Promise异步回调。
      
 元服务API： 从API版本21开始，该接口支持在元服务中使用。
      
@@ -15255,8 +15255,8 @@ async function doTestParsePkcs12() {
     }
     if (p12.otherCerts && Array.isArray(p12.otherCerts)) {
       console.info('otherCerts counts:', p12.otherCerts.length);
-      p12.otherCerts.forEach((cert, idx) => {
-        console.info(`otherCerts[${idx}]:\n${cert.toString()}`);
+      p12.otherCerts.forEach((certItem, idx) => {
+        console.info(`otherCerts[${idx}]:\n${certItem.toString()}`);
       });
     } else {
       console.info('otherCerts is empty or not an array.');
@@ -16787,7 +16787,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 async function createCsrTest() {
   let nameStr = '/CN=John Doe/OU=IT Department/O=ACME Inc./L=San Francisco/ST=California/C=US/CN=ALN C/CN=XTS';
-  let priKeyEnstr: string =
+  let priKeyEncStr: string =
     '-----BEGIN RSA PRIVATE KEY-----\n' +
       'Proc-Type: 4,ENCRYPTED\n' +
       'DEK-Info: AES-128-CBC,B5FFA3AEEE7176106FDDB0988B532F07\n\n' +
@@ -16806,7 +16806,7 @@ async function createCsrTest() {
       'd5Y4a6q13V4O5b73T5INmKl8rEbPGIw7WLR7BNj05QuzNcn5kA1aBFIJqsxQv46l\n' +
       '-----END RSA PRIVATE KEY-----\n';
   let priKeyInfo: cert.PrivateKeyInfo = {
-    key: priKeyEnstr,
+    key: priKeyEncStr,
     password: '123abc'
   };
   let keyUsage: cert.CsrAttribute = {
@@ -16927,15 +16927,6 @@ Runtime error. Possible causes:
 ```ts
 import { cert } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
-
-// string转Uint8Array。
-function stringToUint8Array(str: string): Uint8Array {
-  let arr: Array<number> = [];
-  for (let i = 0, j = str.length; i < j; i++) {
-    arr.push(str.charCodeAt(i));
-  }
-  return new Uint8Array(arr);
-}
 
 let nameStr = '/CN=John Doe/OU=IT Department/O=ACME Inc./L=San Francisco/ST=California/C=US/CN=ALN C/CN=XTS';
 async function createX500DistinguishedName() {
@@ -17215,7 +17206,7 @@ async function getName() {
     cert.createX500DistinguishedName(nameStr)
       .then((data) => {
         console.info('createX500DistinguishedName result: success.');
-        console.info('createX500DistinguishedName getName: ' + data.getName("CN"));
+        console.info('createX500DistinguishedName getName: ' + data.getName('CN'));
       })
       .catch((err: BusinessError) => {
         console.error(`createX500DistinguishedName failed, errCode: ${err.code}, errMsg: ${err.message}`);
@@ -17393,7 +17384,7 @@ async function getName() {
     cert.createX500DistinguishedName(nameStr)
       .then((data) => {
         console.info('createX500DistinguishedName result: success.');
-        console.info('createX500DistinguishedName getName: ' + data.getName("CN", cert.EncodingType.ENCODING_UTF8));
+        console.info('createX500DistinguishedName getName: ' + data.getName('CN', cert.EncodingType.ENCODING_UTF8));
       })
       .catch((err: BusinessError) => {
         console.error(`createX500DistinguishedName failed, errCode: ${err.code}, errMsg: ${err.message}`);
@@ -17602,7 +17593,7 @@ function testCreateCmsGenerator() {
      
 提供生成CMS（Cryptographic Message Syntax）消息的API。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Kn_fL3npRWKTvgZ-6gGG4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/F3pjTmQoQQutZDcOcmPNcQ/note_3.0-zh-cn.png)       
        
 PKCS #7是用于存储签名或加密数据的标准语法。注意CMS是PKCS #7的扩展，PKCS #7支持的数据类型包括数据、签名数据、封装数据、
        
@@ -17618,7 +17609,7 @@ addSigner(cert: X509Cert, keyInfo: PrivateKeyInfo, config: CmsSignerConfig): voi
      
 用于为内容类型为SIGNED_DATA的CMS添加签名者信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/xDaGiArcTNKmOtAtZ2ebBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Ef5aBTN-QEKRcdr6h5Ew1w/note_3.0-zh-cn.png)       
        
 由于OpenSSL不支持自签名证书的验签操作，因此自签名证书不能作为签名者。
       
@@ -18280,7 +18271,7 @@ async function testDoFinalByPromise() {
      
 doFinalSync(data: Uint8Array, options?: CmsGeneratorOptions): Uint8Array | string
      
-用于获取CMS消息，例如CMS签名数据或CMS封装数据。
+用于获取CMS最终数据，例如CMS签名数据或CMS封装数据。
      
 元服务API： 从API版本18开始，该接口支持在元服务中使用。
      
@@ -18637,7 +18628,7 @@ Runtime error. Possible causes:
 import { cert } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-let ECC_256_PUB_ENTRY_CERT: string =
+const ECC_256_PUB_ENTRY_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICejCCAiCgAwIBAgIUGE371/LcCW79mzMm6UiJdyC4khcwCgYIKoZIzj0EAwIw\n' +
     'fjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -18655,7 +18646,7 @@ let ECC_256_PUB_ENTRY_CERT: string =
     '1Cyy/+qufhBUJw5om7E=\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_INTER_CERT: string =
+const ECC_256_PUB_INTER_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICTDCCAfGgAwIBAgIUc1x0keEiLIcS1oKtSpeEiPoaepkwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -18672,7 +18663,7 @@ let ECC_256_PUB_INTER_CERT: string =
     'ia4tt478nYeQgMChg+xtSw==\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_ROOT_CERT: string =
+const ECC_256_PUB_ROOT_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICUzCCAfqgAwIBAgIUPma0DkC+ck+t/3eykmsKsy5D0egwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -18688,7 +18679,7 @@ let ECC_256_PUB_ROOT_CERT: string =
     'ADBEAiAjo+sFDtGVhyc+NqdwxhepqSXOjRI5As6TSz3OYTvERwIgayLgfBn2uABH\n' +
     'wYQI60CEJkDF9Pn2fxsGuNEyyn0ks28=\n' +
     '-----END CERTIFICATE-----';
-let ECC_256_PRI_ENTRY_KEY: string =
+const ECC_256_PRI_ENTRY_KEY: string =
   '-----BEGIN EC PRIVATE KEY-----\n' +
     'MHcCAQEEII8+yfaMTjUyWtjIopGgNxHUMPKhAYTnIVYbiTOVB4x5oAoGCCqGSM49\n' +
     'AwEHoUQDQgAEDSjuWFwLJnZv0oRFOVckJUEnZ1eoTUCKHx4UPxsnitVu7dypzInu\n' +
@@ -18751,7 +18742,7 @@ async function testCmsVerifyTest() {
      
 提供解析、验签和解封装CMS消息的API。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/DkAZJfPHRvq1mFKbkafE7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/HDH2VxmpTZ6N6CuUSCdfQQ/note_3.0-zh-cn.png)       
        
 PKCS #7是用于存储签名或加密数据的标准语法。注意CMS是PKCS #7的扩展，PKCS #7支持的数据类型包括数据、签名数据、封装数据、
        
@@ -18767,7 +18758,7 @@ setRawData(data: Uint8Array | string, cmsFormat: CmsFormat): Promise<void>
      
 设置CMS消息数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/cD5JXsQMT1ieLfHUAHkQSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rJw0NjgRRv6TfUOzGqpvxQ/note_3.0-zh-cn.png)       
        
 支持PEM和DER格式的CMS消息。string对应PEM格式；Uint8Array对应DER格式数据。
       
@@ -18837,7 +18828,7 @@ Parameter check failed. Possible causes:
 import { cert } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-let ECC_256_PUB_ENTRY_CERT: string =
+const ECC_256_PUB_ENTRY_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICejCCAiCgAwIBAgIUGE371/LcCW79mzMm6UiJdyC4khcwCgYIKoZIzj0EAwIw\n' +
     'fjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -18855,7 +18846,7 @@ let ECC_256_PUB_ENTRY_CERT: string =
     '1Cyy/+qufhBUJw5om7E=\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_INTER_CERT: string =
+const ECC_256_PUB_INTER_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICTDCCAfGgAwIBAgIUc1x0keEiLIcS1oKtSpeEiPoaepkwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -18872,7 +18863,7 @@ let ECC_256_PUB_INTER_CERT: string =
     'ia4tt478nYeQgMChg+xtSw==\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_ROOT_CERT: string =
+const ECC_256_PUB_ROOT_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICUzCCAfqgAwIBAgIUPma0DkC+ck+t/3eykmsKsy5D0egwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -18888,7 +18879,7 @@ let ECC_256_PUB_ROOT_CERT: string =
     'ADBEAiAjo+sFDtGVhyc+NqdwxhepqSXOjRI5As6TSz3OYTvERwIgayLgfBn2uABH\n' +
     'wYQI60CEJkDF9Pn2fxsGuNEyyn0ks28=\n' +
     '-----END CERTIFICATE-----';
-let ECC_256_PRI_ENTRY_KEY: string =
+const ECC_256_PRI_ENTRY_KEY: string =
   '-----BEGIN EC PRIVATE KEY-----\n' +
     'MHcCAQEEII8+yfaMTjUyWtjIopGgNxHUMPKhAYTnIVYbiTOVB4x5oAoGCCqGSM49\n' +
     'AwEHoUQDQgAEDSjuWFwLJnZv0oRFOVckJUEnZ1eoTUCKHx4UPxsnitVu7dypzInu\n' +
@@ -18999,7 +18990,7 @@ Runtime error. Possible causes:
 import { cert } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-let ECC_256_PUB_ENTRY_CERT: string =
+const ECC_256_PUB_ENTRY_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICejCCAiCgAwIBAgIUGE371/LcCW79mzMm6UiJdyC4khcwCgYIKoZIzj0EAwIw\n' +
     'fjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19017,7 +19008,7 @@ let ECC_256_PUB_ENTRY_CERT: string =
     '1Cyy/+qufhBUJw5om7E=\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_INTER_CERT: string =
+const ECC_256_PUB_INTER_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICTDCCAfGgAwIBAgIUc1x0keEiLIcS1oKtSpeEiPoaepkwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19034,7 +19025,7 @@ let ECC_256_PUB_INTER_CERT: string =
     'ia4tt478nYeQgMChg+xtSw==\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_ROOT_CERT: string =
+const ECC_256_PUB_ROOT_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICUzCCAfqgAwIBAgIUPma0DkC+ck+t/3eykmsKsy5D0egwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19050,7 +19041,7 @@ let ECC_256_PUB_ROOT_CERT: string =
     'ADBEAiAjo+sFDtGVhyc+NqdwxhepqSXOjRI5As6TSz3OYTvERwIgayLgfBn2uABH\n' +
     'wYQI60CEJkDF9Pn2fxsGuNEyyn0ks28=\n' +
     '-----END CERTIFICATE-----';
-let ECC_256_PRI_ENTRY_KEY: string =
+const ECC_256_PRI_ENTRY_KEY: string =
   '-----BEGIN EC PRIVATE KEY-----\n' +
     'MHcCAQEEII8+yfaMTjUyWtjIopGgNxHUMPKhAYTnIVYbiTOVB4x5oAoGCCqGSM49\n' +
     'AwEHoUQDQgAEDSjuWFwLJnZv0oRFOVckJUEnZ1eoTUCKHx4UPxsnitVu7dypzInu\n' +
@@ -19117,7 +19108,7 @@ async function testCmsVerifyTest() {
      
 verifySignedData(config: CmsVerificationConfig): Promise<void>
      
-用于验证签名数据类型的CMS消息。使用Promise方式返回结果。
+用于验证签名数据类型的CMS消息。使用Promise异步回调。
      
 元服务API： 从API版本22开始，该接口支持在元服务中使用。
      
@@ -19189,7 +19180,7 @@ Parameter check failed. Possible causes:
 import { cert } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-let ECC_256_PUB_ENTRY_CERT: string =
+const ECC_256_PUB_ENTRY_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICejCCAiCgAwIBAgIUGE371/LcCW79mzMm6UiJdyC4khcwCgYIKoZIzj0EAwIw\n' +
     'fjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19207,7 +19198,7 @@ let ECC_256_PUB_ENTRY_CERT: string =
     '1Cyy/+qufhBUJw5om7E=\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_INTER_CERT: string =
+const ECC_256_PUB_INTER_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICTDCCAfGgAwIBAgIUc1x0keEiLIcS1oKtSpeEiPoaepkwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19224,7 +19215,7 @@ let ECC_256_PUB_INTER_CERT: string =
     'ia4tt478nYeQgMChg+xtSw==\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_ROOT_CERT: string =
+const ECC_256_PUB_ROOT_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICUzCCAfqgAwIBAgIUPma0DkC+ck+t/3eykmsKsy5D0egwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19240,7 +19231,7 @@ let ECC_256_PUB_ROOT_CERT: string =
     'ADBEAiAjo+sFDtGVhyc+NqdwxhepqSXOjRI5As6TSz3OYTvERwIgayLgfBn2uABH\n' +
     'wYQI60CEJkDF9Pn2fxsGuNEyyn0ks28=\n' +
     '-----END CERTIFICATE-----';
-let ECC_256_PRI_ENTRY_KEY: string =
+const ECC_256_PRI_ENTRY_KEY: string =
   '-----BEGIN EC PRIVATE KEY-----\n' +
     'MHcCAQEEII8+yfaMTjUyWtjIopGgNxHUMPKhAYTnIVYbiTOVB4x5oAoGCCqGSM49\n' +
     'AwEHoUQDQgAEDSjuWFwLJnZv0oRFOVckJUEnZ1eoTUCKHx4UPxsnitVu7dypzInu\n' +
@@ -19350,7 +19341,7 @@ Runtime error. Possible causes:
 import { cert } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-let ECC_256_PUB_ENTRY_CERT: string =
+const ECC_256_PUB_ENTRY_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICejCCAiCgAwIBAgIUGE371/LcCW79mzMm6UiJdyC4khcwCgYIKoZIzj0EAwIw\n' +
     'fjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19368,7 +19359,7 @@ let ECC_256_PUB_ENTRY_CERT: string =
     '1Cyy/+qufhBUJw5om7E=\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_INTER_CERT: string =
+const ECC_256_PUB_INTER_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICTDCCAfGgAwIBAgIUc1x0keEiLIcS1oKtSpeEiPoaepkwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19385,7 +19376,7 @@ let ECC_256_PUB_INTER_CERT: string =
     'ia4tt478nYeQgMChg+xtSw==\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_ROOT_CERT: string =
+const ECC_256_PUB_ROOT_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICUzCCAfqgAwIBAgIUPma0DkC+ck+t/3eykmsKsy5D0egwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19401,7 +19392,7 @@ let ECC_256_PUB_ROOT_CERT: string =
     'ADBEAiAjo+sFDtGVhyc+NqdwxhepqSXOjRI5As6TSz3OYTvERwIgayLgfBn2uABH\n' +
     'wYQI60CEJkDF9Pn2fxsGuNEyyn0ks28=\n' +
     '-----END CERTIFICATE-----';
-let ECC_256_PRI_ENTRY_KEY: string =
+const ECC_256_PRI_ENTRY_KEY: string =
   '-----BEGIN EC PRIVATE KEY-----\n' +
     'MHcCAQEEII8+yfaMTjUyWtjIopGgNxHUMPKhAYTnIVYbiTOVB4x5oAoGCCqGSM49\n' +
     'AwEHoUQDQgAEDSjuWFwLJnZv0oRFOVckJUEnZ1eoTUCKHx4UPxsnitVu7dypzInu\n' +
@@ -19529,7 +19520,7 @@ Parameter check failed. Possible causes:
 import { cert } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-let ECC_256_PUB_ENTRY_CERT: string =
+const ECC_256_PUB_ENTRY_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICejCCAiCgAwIBAgIUGE371/LcCW79mzMm6UiJdyC4khcwCgYIKoZIzj0EAwIw\n' +
     'fjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19547,7 +19538,7 @@ let ECC_256_PUB_ENTRY_CERT: string =
     '1Cyy/+qufhBUJw5om7E=\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_INTER_CERT: string =
+const ECC_256_PUB_INTER_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICTDCCAfGgAwIBAgIUc1x0keEiLIcS1oKtSpeEiPoaepkwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19564,7 +19555,7 @@ let ECC_256_PUB_INTER_CERT: string =
     'ia4tt478nYeQgMChg+xtSw==\n' +
     '-----END CERTIFICATE-----';
 
-let ECC_256_PUB_ROOT_CERT: string =
+const ECC_256_PUB_ROOT_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICUzCCAfqgAwIBAgIUPma0DkC+ck+t/3eykmsKsy5D0egwCgYIKoZIzj0EAwIw\n' +
     'bjELMAkGA1UEBhMCQ04xEDAOBgNVBAgMB0JlaWppbmcxEDAOBgNVBAcMB0JlaWpp\n' +
@@ -19580,7 +19571,7 @@ let ECC_256_PUB_ROOT_CERT: string =
     'ADBEAiAjo+sFDtGVhyc+NqdwxhepqSXOjRI5As6TSz3OYTvERwIgayLgfBn2uABH\n' +
     'wYQI60CEJkDF9Pn2fxsGuNEyyn0ks28=\n' +
     '-----END CERTIFICATE-----';
-let ECC_256_PRI_ENTRY_KEY: string =
+const ECC_256_PRI_ENTRY_KEY: string =
   '-----BEGIN EC PRIVATE KEY-----\n' +
     'MHcCAQEEII8+yfaMTjUyWtjIopGgNxHUMPKhAYTnIVYbiTOVB4x5oAoGCCqGSM49\n' +
     'AwEHoUQDQgAEDSjuWFwLJnZv0oRFOVckJUEnZ1eoTUCKHx4UPxsnitVu7dypzInu\n' +
@@ -19713,7 +19704,7 @@ Parameter check failed. Possible causes:
 import { cert } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-let ECC_256_PUBKEY: string =
+const ECC_256_PUBKEY: string =
   '-----BEGIN CERTIFICATE-----\n' +
     'MIICGDCCAb6gAwIBAgIGAXKnJjrAMAoGCCqGSM49BAMCMFcxCzAJBgNVBAYTAkNO\n' +
     'MQ8wDQYDVQQIDAbpmZXopb8xDzANBgNVBAcMBuilv+WuiTEPMA0GA1UECgwG5rWL\n' +
@@ -19728,7 +19719,7 @@ let ECC_256_PUBKEY: string =
     'zUnFFL3X3lRQ0IOJrb6cvkSZuaFd4bW2lgUCIHW6QGGnECDFMbDNz7Og9kjkt+3k\n' +
     'FmEJWqEMYudBH3Ul\n' +
     '-----END CERTIFICATE-----';
-let ECC_256_PRIVATE: string =
+const ECC_256_PRIVATE: string =
   '-----BEGIN PRIVATE KEY-----\n' +
     'MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgOYwEyIw3ZNIAL4xO\n' +
     'pP6eVcQYcrL2sfnt6vB0z9tKmMmhRANCAAQHTqHhLM6vKLd3s9b3I3bAAIJXGV24\n' +

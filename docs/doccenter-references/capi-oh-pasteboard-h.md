@@ -141,7 +141,7 @@
         
           | [uint32_t OH_Pasteboard_GetChangeCount(OH_Pasteboard *pasteboard)](#oh_pasteboard_getchangecount)          | -          | 获取剪贴板内容的变化次数。        
         
-          | [void OH_Pasteboard_SyncDelayedDataAsync(OH_Pasteboard* pasteboard, void (*callback)(int errorCode))](#oh_pasteboard_syncdelayeddataasync)          | -          | 通知剪贴板从应用同步所有延迟数据，与延迟复制接口[OH_UdmfRecordProvider_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)搭配使用。当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH_Pasteboard_SetData](#oh_pasteboard_setdata)接口主动提交所有复制数据或调用此接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。        
+          | [void OH_Pasteboard_SyncDelayedDataAsync(OH_Pasteboard* pasteboard, void (*callback)(int errorCode))](#oh_pasteboard_syncdelayeddataasync)          | -          | 通知剪贴板从应用同步所有延迟数据，与延迟复制接口[OH_UdmfRecordProvider_SetData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)搭配使用。当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH_Pasteboard_SetData()](#oh_pasteboard_setdata)接口主动提交所有复制数据或调用此接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。        
         
           | [bool OH_Pasteboard_HasRemoteData(OH_Pasteboard* pasteboard)](#oh_pasteboard_hasremotedata)          | -          | 判断当前待粘贴的剪贴板数据是否在远端设备上。        
              
@@ -345,7 +345,7 @@ typedef void (*Pasteboard_Notify)(void* context, Pasteboard_NotifyType type)
                
           | 参数项          | 描述        
                       
-          | void* context          | 上下文信息，由函数[OH_PasteboardObserver_SetData](#oh_pasteboardobserver_setdata)传入。        
+          | void* context          | 上下文信息，由函数[OH_PasteboardObserver_SetData()](#oh_pasteboardobserver_setdata)传入。        
         
           | [Pasteboard_NotifyType](#pasteboard_notifytype) type          | 数据变更的类型。详见：[Pasteboard_NotifyType](#pasteboard_notifytype)。        
              
@@ -385,10 +385,10 @@ OH_PasteboardObserver* OH_PasteboardObserver_Create()
      
 描述：
      
-创建一个剪贴板数据变更观察者[OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver)指针及实例对象。典型使用场景包括：监听剪贴板内容变化以实现数据同步、在剪贴板内容更新时触发业务逻辑等。调用此函数后，系统会初始化一个剪贴板数据变更观察者对象，返回指向该对象的指针。创建成功后，开发者需要通过[OH_PasteboardObserver_SetData](#oh_pasteboardobserver_setdata)设置回调函数，然后通过[OH_Pasteboard_Subscribe](#oh_pasteboard_subscribe)订阅剪贴板变更事件。
+创建一个剪贴板数据变更观察者[OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver)指针及实例对象。典型使用场景包括：监听剪贴板内容变化以实现数据同步、在剪贴板内容更新时触发业务逻辑等。调用此函数后，系统会初始化一个剪贴板数据变更观察者对象，返回指向该对象的指针。创建成功后，开发者需要通过[OH_PasteboardObserver_SetData()](#oh_pasteboardobserver_setdata)设置回调函数，然后通过[OH_Pasteboard_Subscribe()](#oh_pasteboard_subscribe)订阅剪贴板变更事件。
      
       
-- 调用者应在不需要监听剪贴板数据变更时调用[OH_PasteboardObserver_Destroy](#oh_pasteboardobserver_destroy)释放资源，否则会导致内存泄漏。
+- 调用者应在不需要监听剪贴板数据变更时调用[OH_PasteboardObserver_Destroy()](#oh_pasteboardobserver_destroy)释放资源，否则会导致内存泄漏。
       
 - 观察者对象不支持多线程并发访问，需要在同一线程中创建和销毁。
      
@@ -404,7 +404,7 @@ OH_PasteboardObserver* OH_PasteboardObserver_Create()
           | [OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver)*          |           
 执行成功时返回一个指向剪贴板数据变更观察者[OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver)实例对象的指针，否则返回空指针。
           
-当不再需要使用指针时，请使用[OH_PasteboardObserver_Destroy](#oh_pasteboardobserver_destroy)销毁实例对象，否则会导致内存泄漏。
+当不再需要使用指针时，请使用[OH_PasteboardObserver_Destroy()](#oh_pasteboardobserver_destroy)销毁实例对象，否则会导致内存泄漏。
                  
              
      
@@ -419,7 +419,7 @@ int OH_PasteboardObserver_Destroy(OH_PasteboardObserver* observer)
      
 描述：
      
-销毁剪贴板数据变更观察者[OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver)指针指向的实例对象。当不再需要监听剪贴板数据变更时，调用此函数销毁观察者对象，使用前请确保已调用[OH_Pasteboard_Unsubscribe](#oh_pasteboard_unsubscribe)取消订阅。
+销毁剪贴板数据变更观察者[OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver)指针指向的实例对象。当不再需要监听剪贴板数据变更时，调用此函数销毁观察者对象，使用前请确保已调用[OH_Pasteboard_Unsubscribe()](#oh_pasteboard_unsubscribe)取消订阅。
      
 起始版本： 13
      
@@ -471,11 +471,11 @@ int OH_PasteboardObserver_SetData(OH_PasteboardObserver* observer, void* context
                       
           | [OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver)* observer          | 表示指向剪贴板数据变更观察者[OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver)实例的指针。        
         
-          | void* context          | 表示指向上下文数据的指针，将作为第一个参数传入[Pasteboard_Notify](#pasteboard_notify)。        
+          | void* context          | 表示指向上下文数据的指针，将作为第一个参数传入[Pasteboard_Notify()](#pasteboard_notify)。        
         
-          | const [Pasteboard_Notify](#pasteboard_notify) callback          | 表示数据变更回调函数，在剪贴板数据变更时触发。详见[Pasteboard_Notify](#pasteboard_notify)。        
+          | const [Pasteboard_Notify](#pasteboard_notify) callback          | 表示数据变更回调函数，在剪贴板数据变更时触发。详见[Pasteboard_Notify()](#pasteboard_notify)。        
         
-          | const [Pasteboard_Finalize](#pasteboard_finalize) finalize          | 表示可选的回调函数，可以用于剪贴板数据变更观察者销毁时释放上下文数据。默认为nullptr，不执行释放操作。详见[Pasteboard_Finalize](#pasteboard_finalize)。        
+          | const [Pasteboard_Finalize](#pasteboard_finalize) finalize          | 表示可选的回调函数，可以用于剪贴板数据变更观察者销毁时释放上下文数据。默认为nullptr，不执行释放操作。详见[Pasteboard_Finalize()](#pasteboard_finalize)。        
              
      
      
@@ -497,7 +497,7 @@ int OH_PasteboardObserver_SetData(OH_PasteboardObserver* observer, void* context
      
 参考：
      
-[OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver) [Pasteboard_Notify](#pasteboard_notify) [PASTEBOARD_ErrCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-err-code-h#pasteboard_errcode)
+[OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver) [Pasteboard_Notify()](#pasteboard_notify) [PASTEBOARD_ErrCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-err-code-h#pasteboard_errcode)
     
     
      []()[]()     
@@ -522,7 +522,7 @@ OH_Pasteboard* OH_Pasteboard_Create()
           | [OH_Pasteboard](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboard)*          |           
 执行成功则返回一个指向剪贴板[OH_Pasteboard](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboard)实例对象的指针，否则返回nullptr。
           
-当不再需要使用指针时，请使用[OH_Pasteboard_Destroy](#oh_pasteboard_destroy)销毁实例对象，否则会导致内存泄漏。
+当不再需要使用指针时，请使用[OH_Pasteboard_Destroy()](#oh_pasteboard_destroy)销毁实例对象，否则会导致内存泄漏。
                  
              
      
@@ -561,10 +561,10 @@ int OH_Pasteboard_Subscribe(OH_Pasteboard* pasteboard, int type, const OH_Pasteb
      
 描述：
      
-订阅剪贴板的数据变更事件。典型使用场景包括：监听剪贴板内容变化、实现跨设备剪贴板同步、剪贴板内容变化时更新UI等。调用此函数后，当剪贴板数据发生变化时，系统会通过观察者的回调函数[Pasteboard_Notify](#pasteboard_notify)通知应用。可以订阅本地设备或远端设备的数据变更事件，通过type参数指定需要订阅的事件类型。
+订阅剪贴板的数据变更事件。典型使用场景包括：监听剪贴板内容变化、实现跨设备剪贴板同步、剪贴板内容变化时更新UI等。调用此函数后，当剪贴板数据发生变化时，系统会通过观察者的回调函数[Pasteboard_Notify()](#pasteboard_notify)通知应用。可以订阅本地设备或远端设备的数据变更事件，通过type参数指定需要订阅的事件类型。
      
       
-- 调用此方法订阅剪贴板变更事件后，当不再需要监听时，必须调用[OH_Pasteboard_Unsubscribe](#oh_pasteboard_unsubscribe)取消订阅。
+- 调用此方法订阅剪贴板变更事件后，当不再需要监听时，必须调用[OH_Pasteboard_Unsubscribe()](#oh_pasteboard_unsubscribe)取消订阅。
       
 - 取消订阅时需传入与订阅时相同的观察者对象和事件类型。
       
@@ -850,9 +850,9 @@ OH_UdmfData* OH_Pasteboard_GetData(OH_Pasteboard* pasteboard, int* status)
       
 - 如果剪贴板为空或数据格式不支持，会返回nullptr。
       
-- 返回的OH_UdmfData对象需要开发者调用[OH_UdmfData_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfdata_destroy)释放。
+- 返回的OH_UdmfData对象需要开发者调用[OH_UdmfData_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfdata_destroy)释放。
       
-- 粘贴的数据量大时，建议使用[OH_Pasteboard_GetDataWithProgress](#oh_pasteboard_getdatawithprogress)接口以获取进度信息。
+- 粘贴的数据量大时，建议使用[OH_Pasteboard_GetDataWithProgress()](#oh_pasteboard_getdatawithprogress)接口以获取进度信息。
      
      
 起始版本： 13
@@ -1019,7 +1019,7 @@ Pasteboard_GetDataParams *OH_Pasteboard_GetDataParams_Create(void)
      
 描述：
      
-创建剪贴板[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams)指针及实例对象。当应用需要获取剪贴板数据并监控进度（如大文件拷贝场景）时，应用按需调用[OH_Pasteboard_GetDataParams_SetProgressIndicator](#oh_pasteboard_getdataparams_setprogressindicator)、[OH_Pasteboard_GetDataParams_SetDestUri](#oh_pasteboard_getdataparams_setdesturi)、[OH_Pasteboard_GetDataParams_SetFileConflictOptions](#oh_pasteboard_getdataparams_setfileconflictoptions)接口配置进度条指示选项、拷贝文件时目标路径、文件冲突选项。
+创建剪贴板[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams)指针及实例对象。当应用需要获取剪贴板数据并监控进度（如大文件拷贝场景）时，应用按需调用[OH_Pasteboard_GetDataParams_SetProgressIndicator()](#oh_pasteboard_getdataparams_setprogressindicator)、[OH_Pasteboard_GetDataParams_SetDestUri()](#oh_pasteboard_getdataparams_setdesturi)、[OH_Pasteboard_GetDataParams_SetFileConflictOptions()](#oh_pasteboard_getdataparams_setfileconflictoptions)接口配置进度条指示选项、拷贝文件时目标路径、文件冲突选项。
      
 起始版本： 15
      
@@ -1032,7 +1032,7 @@ Pasteboard_GetDataParams *OH_Pasteboard_GetDataParams_Create(void)
           | [Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams) *          |           
 执行成功时返回一个指向剪贴板[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams)实例对象的指针，否则返回空指针。
           
-当不再需要使用指针时，请使用[OH_Pasteboard_GetDataParams_Destroy](#oh_pasteboard_getdataparams_destroy)销毁实例对象，否则会导致内存泄漏。
+当不再需要使用指针时，请使用[OH_Pasteboard_GetDataParams_Destroy()](#oh_pasteboard_getdataparams_destroy)销毁实例对象，否则会导致内存泄漏。
                  
              
      
@@ -1050,9 +1050,9 @@ void OH_Pasteboard_GetDataParams_Destroy(Pasteboard_GetDataParams* params)
 销毁剪贴板[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams)指针指向的实例对象。调用此函数后，Pasteboard_GetDataParams对象被释放，参数配置随之失效。如果在获取粘贴数据过程中销毁参数对象，可能导致进度回调无法正常触发。适用于不再需要Pasteboard_GetDataParams对象时，销毁释放资源。
      
       
-- 此方法与[OH_Pasteboard_GetDataParams_Create](#oh_pasteboard_getdataparams_create)配对使用。
+- 此方法与[OH_Pasteboard_GetDataParams_Create()](#oh_pasteboard_getdataparams_create)配对使用。
       
-- 必须在[OH_Pasteboard_GetDataWithProgress](#oh_pasteboard_getdatawithprogress)调用完成后销毁参数对象。
+- 必须在[OH_Pasteboard_GetDataWithProgress()](#oh_pasteboard_getdatawithprogress)调用完成后销毁参数对象。
       
 - 不能在进度回调函数中调用此方法销毁。
      
@@ -1133,7 +1133,7 @@ void OH_Pasteboard_GetDataParams_SetFileConflictOptions(Pasteboard_GetDataParams
      
 描述：
      
-向剪贴板[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams)设置文件冲突选项。调用[OH_Pasteboard_GetDataWithProgress](#oh_pasteboard_getdatawithprogress)时，需将已设置文件冲突选项的[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams)作为参数传入。适用于拷贝文件时，目标路径存在同名文件，需要设置冲突处理策略。
+向剪贴板[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams)设置文件冲突选项。调用[OH_Pasteboard_GetDataWithProgress()](#oh_pasteboard_getdatawithprogress)时，需将已设置文件冲突选项的[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams)作为参数传入。适用于拷贝文件时，目标路径存在同名文件，需要设置冲突处理策略。
      
       
 - PASTEBOARD_OVERWRITE：需要确保使用最新文件内容时选择覆盖。
@@ -1177,13 +1177,13 @@ void OH_Pasteboard_GetDataParams_SetProgressListener(Pasteboard_GetDataParams* p
                       
           | [Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams)* params          | 表示指向剪贴板Pasteboard_GetDataParams的指针。        
         
-          | const [OH_Pasteboard_ProgressListener](#oh_pasteboard_progresslistener) listener          | 表示进度上报回调函数，仅在[progressIndicator](#oh_pasteboard_getdataparams_setprogressindicator)设置为PASTEBOARD_NONE时生效。该参数支持传入NULL，以表示无需进度回调。        
+          | const [OH_Pasteboard_ProgressListener()](#oh_pasteboard_progresslistener) listener          | 表示进度上报回调函数，仅在[progressIndicator](#oh_pasteboard_getdataparams_setprogressindicator)设置为PASTEBOARD_NONE时生效。该参数支持传入NULL，以表示无需进度回调。        
              
      
      
 参考：
      
-[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams) [OH_Pasteboard_ProgressListener](#oh_pasteboard_progresslistener)
+[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams) [OH_Pasteboard_ProgressListener()](#oh_pasteboard_progresslistener)
     
     
      []()[]()     
@@ -1229,7 +1229,7 @@ void OH_Pasteboard_ProgressCancel(Pasteboard_GetDataParams* params)
      
 描述：
      
-取消正在进行的粘贴操作。该函数用于中断[OH_Pasteboard_GetDataWithProgress](#oh_pasteboard_getdatawithprogress)执行过程中的数据传输。调用后，当前粘贴操作将被终止，已传输的部分数据可能保留或清理，取决于具体操作状态。取消后如需再次获取剪贴板数据，需重新调用[OH_Pasteboard_GetDataWithProgress](#oh_pasteboard_getdatawithprogress)。适用于用户主动取消、错误中断传输，或限制粘贴超时等情形。
+取消正在进行的粘贴操作。该函数用于中断[OH_Pasteboard_GetDataWithProgress()](#oh_pasteboard_getdatawithprogress)执行过程中的数据传输。调用后，当前粘贴操作将被终止，已传输的部分数据可能保留或清理，取决于具体操作状态。取消后如需再次获取剪贴板数据，需重新调用[OH_Pasteboard_GetDataWithProgress()](#oh_pasteboard_getdatawithprogress)。适用于用户主动取消、错误中断传输，或限制粘贴超时等情形。
      
       
 - 取消操作是异步的，可能不会立即生效。
@@ -1259,7 +1259,7 @@ OH_UdmfData* OH_Pasteboard_GetDataWithProgress(OH_Pasteboard* pasteboard, Pasteb
      
 描述：
      
-获取剪贴板的数据以及粘贴进度，不支持对文件夹的拷贝。调用此函数后，系统开始从系统剪贴板获取数据。如果剪贴板数据来自远端设备或包含大量文件，会通过[OH_Pasteboard_ProgressListener](#oh_pasteboard_progresslistener)回调函数上报进度。数据传输完成后，返回统一数据对象指针。整个过程可能耗时较长，建议在非UI线程调用。
+获取剪贴板的数据以及粘贴进度，不支持对文件夹的拷贝。调用此函数后，系统开始从系统剪贴板获取数据。如果剪贴板数据来自远端设备或包含大量文件，会通过[OH_Pasteboard_ProgressListener()](#oh_pasteboard_progresslistener)回调函数上报进度。数据传输完成后，返回统一数据对象指针。整个过程可能耗时较长，建议在非UI线程调用。
      
 起始版本： 15
      
@@ -1341,12 +1341,12 @@ void OH_Pasteboard_SyncDelayedDataAsync(OH_Pasteboard* pasteboard, void (*callba
      
 描述：
      
-通知剪贴板从应用同步所有延迟数据（延迟数据指在延迟复制模式下，先写入数据类型到剪贴板，实际数据内容按需延迟加载的数据传输机制），与延迟复制接口[OH_UdmfRecordProvider_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)搭配使用。当所有延迟数据同步完成时，使用callback异步通知应用。当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH_Pasteboard_SetData](#oh_pasteboard_setdata)接口主动提交所有复制数据或调用此接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
+通知剪贴板从应用同步所有延迟数据（延迟数据指在延迟复制模式下，先写入数据类型到剪贴板，实际数据内容按需延迟加载的数据传输机制），与延迟复制接口[OH_UdmfRecordProvider_SetData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)搭配使用。当所有延迟数据同步完成时，使用callback异步通知应用。当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH_Pasteboard_SetData()](#oh_pasteboard_setdata)接口主动提交所有复制数据或调用此接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/f4lWL210SK-EFnzEBHbEbw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/WSsoVlyeQh2la6Tf3egPLQ/caution_3.0-zh-cn.png)       
        
         
-- 调用此接口会延长退出过程，建议应用直接设置数据到剪贴板，而不是调用延迟复制接口[OH_UdmfRecordProvider_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)和此接口。
+- 调用此接口会延长退出过程，建议应用直接设置数据到剪贴板，而不是调用延迟复制接口[OH_UdmfRecordProvider_SetData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)和此接口。
        
       
      

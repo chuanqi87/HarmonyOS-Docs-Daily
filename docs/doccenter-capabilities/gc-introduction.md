@@ -50,7 +50,7 @@ function main() {
      
 对象追踪
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/9lqRo9bQSba_l8Pv6k64TA/zh-cn_image_0000002838482951.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/BWGFl60gQ-u6JfJIXOn4Fg/zh-cn_image_0000002843776915.png)
      
 根对象包括程序运行中的栈内对象和全局对象等当前时刻一定存活的对象。从根对象开始，通过引用链可以访问到的所有对象（可达对象）也是存活的。通过遍历可以找到所有存活对象。如图所示，从根对象开始遍历，所有可达对象标记为蓝色，即为活对象。剩下的不可达对象标记为黄色，即为垃圾。
      
@@ -70,7 +70,7 @@ function main() {
      
 标记-清扫回收
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/8mG6CxtKSzWo_rgyP8w6kA/zh-cn_image_0000002810363024.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Yks-YePrRTul13MA9e2bag/zh-cn_image_0000002815737126.png)
      
 完成对象图遍历后，删除不可达对象内容，并将其放入空闲队列，以便下次对象分配。
      
@@ -78,7 +78,7 @@ function main() {
      
 标记-复制回收
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/rAqE0-ZrThOM_ADzgksPaA/zh-cn_image_0000002838522923.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/aOv_XzngStiHykSMRM85bQ/zh-cn_image_0000002815577156.png)
      
 遍历对象图时，将可达对象复制到新内存空间。遍历完成后，回收旧内存空间。
      
@@ -86,7 +86,7 @@ function main() {
      
 标记-整理回收
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/G0m3ssGsQcyhj3_cGLf6Zw/zh-cn_image_0000002810523018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/fADKQysjQQSrqgocUojmBw/zh-cn_image_0000002843856899.png)
      
 完成对象图遍历后，将可达对象（蓝色）复制到本区域或指定区域的头部空闲位置，然后将已复制的对象回收整理到空闲队列中。
      
@@ -106,7 +106,7 @@ HPP GC（High Performance Partial Garbage Collection），即高性能部分垃�
      
 ArkTS运行时采用传统的分代模型，将对象进行分类。大多数新分配的对象会在一次GC后被回收，而大多数经过多次GC后依然存活的对象会继续存活。ArkTS运行时将对象划分为年轻代和老年代对象，并分配到不同空间。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ee83H7hOTUWsRg8n_nyzmw/zh-cn_image_0000002838482953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/zw18fT2fRRuz4IncS1tftA/zh-cn_image_0000002843776917.png)
      
 ArkTS运行时将新分配的对象直接分配到年轻代（YoungSpace，又称SemiSpace）的From空间。经过一次GC后依然存活的对象，会移动到To空间。经过再次GC后依然存活的对象，会被移动到老年代（OldSpace）。
      
@@ -152,7 +152,7 @@ HPP GC流程中引入了大量的并发和并行优化，以减少对应用性�
      []()[]()     
 #### GC流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/x8Uepo5gR8m8agmkDtpJfw/zh-cn_image_0000002810363026.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/QbLbHwNiSwKVDskoFQxm1g/zh-cn_image_0000002815737128.png)
     
     
      []()[]()     
@@ -320,7 +320,7 @@ Heap包含两种类型：LocalHeap和SharedHeap。LocalHeap是应用进程中每
      []()[]()     
 #### [h2]LocalHeap结构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/GWFNGQ-HQKWFv7ANVHva5A/zh-cn_image_0000002838522925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/YBvq_eyWQ4KyM2kvFI6iRw/zh-cn_image_0000002815577158.png)
      
       
 - YoungSpace：年轻代（Young Generation），又称SemiSpace，存放新创建出来的对象，存活率低，主要使用半空间复制算法进行内存回收。
@@ -338,7 +338,7 @@ Heap包含两种类型：LocalHeap和SharedHeap。LocalHeap是应用进程中每
 - MachineCodeSpace：机器码空间，存放程序机器码。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xpwV0lJ6QHaM6gm7kRd-dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/yRCtPgHQQrCZJAC24ybmxA/note_3.0-zh-cn.png)       
        
 每个空间由一个或多个Region进行分区域管理。Region是空间向内存分配器申请的单位。
       
@@ -348,7 +348,7 @@ Heap包含两种类型：LocalHeap和SharedHeap。LocalHeap是应用进程中每
      []()[]()     
 #### [h2]LocalHeap相关参数
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Rbbk_rtwRmWJO4SV92CEJA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/CBOpucI9R46R5hpf-x24Gg/caution_3.0-zh-cn.png)       
        
 以下参数未提示可配置的均为不可配置项，由系统自行设定。
       
@@ -474,7 +474,7 @@ OldSpace和HugeObjectSpace
      []()[]()     
 #### [h2]SharedHeap结构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ZvuGSveWQ5y6DRsVQgVO5w/zh-cn_image_0000002810523020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/MvgynEQNRhWGUdq3T2K8fw/zh-cn_image_0000002843856901.png)
      
       
 - SharedOldSpace：共享堆老年代空间，存放一般的共享对象。
@@ -486,7 +486,7 @@ OldSpace和HugeObjectSpace
 - SharedNonMovableSpace：共享堆不可移动空间，存放不可移动的共享对象。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/tLsVLnd5R7a2cTn7cJBgpg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/RWUrzQ_OQMm2iJhnU04tJA/note_3.0-zh-cn.png)       
        
 SharedHeap用于存储线程间共享对象，提高效率并节省内存。共享堆不单独属于任何线程，保存具有共享价值的对象，提高对象的存活率。
        
@@ -502,7 +502,7 @@ SharedHeap去除了SemiSpace类型，因为共享对象通常生命周期较长�
      
 以下参数适用于手机等大内存设备，开发者可以通过[getAllVMHeapMemoryInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-util#getallvmheapmemoryinfo24)获取Shared堆内存信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/SUJ6tLnmRiih5NS-ooD2ww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/9UmoGKaKRCekcZ4HiwOW1w/note_3.0-zh-cn.png)       
        
 SharedOldSpace和SharedHugeObjectSpace的阈值上限在共享堆初始化时均设定为SharedHeap剩余未分配空间的一半，手机设备默认分配的空间上限接近350MB，超过该值会发生内存溢出。
       
@@ -566,7 +566,7 @@ Smart GC是一种智能GC抑制机制，在冷启动场景和性能敏感场景�
      
 交互流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KQ2OtVxUQ6ODCl1pIH32EQ/zh-cn_image_0000002838482955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/DDoNxEuQSlW0vSwT9I-VZA/zh-cn_image_0000002843776919.png)
     
     
      []()[]()     
@@ -668,7 +668,7 @@ C03F00/ArkCompiler: Heap average alive rate: 0.635325
      []()[]()     
 #### GC开发者调试接口
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/CO_3z70UQ9ijvgHDt9x_pg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/phlKVhz3TcaDZucaxjqvuA/caution_3.0-zh-cn.png)       
        
 以下接口仅供调试使用，非正式对外SDK接口，不应在应用正式版本中使用。
       

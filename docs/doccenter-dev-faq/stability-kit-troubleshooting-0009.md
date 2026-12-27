@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/stability-kit-troubleshooting-0009)
 
 []()[]()  
-# 应用卡死问题定位
+# 应用卡死全场景故障排查与解决
  
 
 []()[]()
@@ -994,7 +994,7 @@ WebviewController还没有和具体的Web组件关联，无法进行相应的操
  
 
 - 异常信息是：Error message:unterminated entity ref。未正确转义特殊字符。
-[]()[]()检查解析的XML/HTML中是否包含特殊字符，对特殊字符进行转义，例如：&字符需要转义成&。
+[]()[]()检查解析的XML/HTML中是否包含特殊字符，对特殊字符进行转义，例如：&字符需要转义成&amp。
  
 
 - 异常信息是：Syntax Error. Invalid Url string。

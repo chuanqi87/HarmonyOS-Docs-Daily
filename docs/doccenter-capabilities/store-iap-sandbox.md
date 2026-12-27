@@ -6,7 +6,7 @@
     
 沙盒测试允许开发者在接入数字商品服务的调测过程中无需真实付款即可完成数字商品的购买等相关测试。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Kcwkhr90TNOBO_MDMOzDPQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ouFtRoBbTRSKfrxcezOJQw/note_3.0-zh-cn.png)      
       
 沙盒订单并非真实订单，无法在[开发者中心]->[我的报表]->[支付报表]中查询。
      
@@ -29,17 +29,17 @@
 -          
 左侧导航栏选择“沙盒测试 > 测试账号”，点击“新增”。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/WrOUJRaiRMi1tm_PW6gqqA/zh-cn_image_0000002810524738.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/qxWWeDp7TkKFq1F9zUaZxw/zh-cn_image_0000002815738840.png)
         
         
 -          
 填写测试账号信息后，点击“确认”。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/7MW35TQ6ROu4-rz_BLETlw/zh-cn_image_0000002838484671.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/khfutzOhSQePQ3xCYe2GgA/zh-cn_image_0000002815578870.png)
         
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/cL_zDd_lT02BAFBHVcHrVQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/TYOc3jY8RYqqc06ZlU7SNA/note_3.0-zh-cn.png)         
          
 沙盒测试账号必须填写已注册、真实的华为账号。添加完成之后需要5~10min才能生效。使用时请检查当前的账号是否支持沙盒测试。
         
@@ -99,7 +99,7 @@
 -        
 沙盒环境下购买非消耗型商品，购买之后可以确认发货以完成购买，之后可以再次购买，以方便测试。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/N-0ef35oRqa1h0eWeo4_6g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/TWyVcbOLTqqTQMdpsiJjjA/note_3.0-zh-cn.png)         
          
 正式环境下，非消耗型商品仅允许用户购买一次，不能重复购买。
         
@@ -111,13 +111,13 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/9HypSMjkQsuqdE1H-pnKEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Acu586fxQx6cTGm6U58F4A/note_3.0-zh-cn.png)       
        
 如果未显示截图的提示页面，表示本次交易未进入沙盒测试环境，继续测试会实际扣费，请检查当前是否满足沙盒测试的两个条件。开发者也可在应用中使用[isSandboxActivated](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapissandboxactivated)接口来检查当前沙盒环境不可用的原因。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/q1sto-xnQ6KdnehwM2eJ-A/zh-cn_image_0000002810364744.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/F2k-HPbZQSqWJ4vkxwfJgg/zh-cn_image_0000002843858613.png)
     
     
      []()[]()     
@@ -147,7 +147,7 @@ IAP扣费成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/6OMHN5RURrW1pcJ9UPyPDw/zh-cn_image_0000002838524641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/4tyJnQA_Rmq1Tm_Qcgghyg/zh-cn_image_0000002843778633.png)
     
     
      []()[]()     
@@ -169,7 +169,7 @@ IAP购买成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/s_ilcYKQS7mfdK3uSp1VVQ/zh-cn_image_0000002810524740.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Eh5UlaxoTdmSewRGYhRW5w/zh-cn_image_0000002815738842.png)
     
     
      []()[]()     
@@ -183,16 +183,16 @@ IAP购买成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
 -        
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“用户与访问”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/pI2u6Yy-Sd-vid_2rn3kKQ/zh-cn_image_0000002838484673.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/vr-KlON3R1aojMfZ3zbFsg/zh-cn_image_0000002815578872.png)
       
       
 -        
 左侧导航栏选择“沙盒测试 > 测试账号”，勾选对应的测试账号，点击右上角的“清除购买历史记录”按钮。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/mGIAbwQSQs2ocsSVJ3aSRg/zh-cn_image_0000002810364746.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ONYFoyPVTZWknQT3H4uU9g/zh-cn_image_0000002843858615.png)
       
       
 -        
 在出现的提示弹窗中，点击“确认”按钮，随后该账号在沙盒环境中产生的购买历史记录将被清除，此操作无法被撤销。如果该沙盒账号的购买次数较多，则清除其购买历史记录可能需要更长时间。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/jwRBcIltTMCT5uV2no2gzg/zh-cn_image_0000002838524643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/V8JvfeVQQGudc4yUvJIf1Q/zh-cn_image_0000002843778635.png)

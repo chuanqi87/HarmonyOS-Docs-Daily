@@ -10,10 +10,10 @@
 - 
 创建DevEco Studio项目，选择“Native C++”模板，点击“Next”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ROid-yEkTUqr2vqFYF1COg/zh-cn_image_0000002810365256.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/eZpbHHbxSySq3pvj9CHISA/zh-cn_image_0000002815739354.png)
   
 
 - 
 按需填写“Project name”、“Save location”和“Module name”，选择“Compile SDK”为“5.1.0(18)”及以上版本，点击“Finish”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/1EIavz4gRWexUvyeJ7EHZw/zh-cn_image_0000002838525155.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/aaWCdEM6RuikIc06FEeEAg/zh-cn_image_0000002815579384.png)

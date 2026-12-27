@@ -4,7 +4,7 @@
 # 广告服务框架错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/hK-kvsjgSTa0hI0tWZYTYQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/qFZoD1z8Qj2UyDLRW2GaXw/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -93,7 +93,7 @@ Failed to display the ad.
     
     
      []()[]()     
-#### 21800005 广告数据解析失败
+#### 21800005 广告响应数据解析失败
      
 错误信息
      
@@ -101,7 +101,7 @@ Failed to parse the ad response.
      
 错误描述
      
-广告数据解析失败。
+广告响应数据解析失败。
      
 可能原因
      

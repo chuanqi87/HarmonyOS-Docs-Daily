@@ -6,7 +6,7 @@
 
 本模块提供了监控ArkTS对象是否发生泄漏的能力，可在应用开发、测试阶段发现并定位ArkTS对象的内存泄漏问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/iUz3RC02Rf633kz_qoxTHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/dveDRjdaQ9uGvoBH5qU93w/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -254,7 +254,7 @@ enableLeakWatcher(isEnabled: boolean, configs: Array<string>, callback: Callback
 ```ts
 let config: Array<string> = ['XComponent'];
 // 监测ArkTS对象XComponent的内存泄漏
-// 传入空数组代表监测全部对象
+// 本示例仅监测XComponent对象；如需监测全部对象，可传入空数组[]
 jsLeakWatcher.enableLeakWatcher(true, config, (filePath: Array<string>) => {
     console.info('JsLeakWatcher leaklistFileName:' + filePath[0]);
     console.info('JsLeakWatcher heapDumpFileName:' + filePath[1]);
@@ -271,7 +271,7 @@ enableLeakWatcher(isEnabled: boolean, configs: LeakWatcherConfig, callback: Call
  
 此接口通过一次调用即可检测ArkTS对象的内存泄漏，比之前需要调用四个函数（enable、watch、check、dump）的方法更加简洁；通过configs可配置项参数，自定义设置监测项各属性，相比较之前极大提升了泄漏检测性能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/bIEKmoTkQEyVHmKk6FOTaA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/OoiPhLVZS3uSQbjuqY0AhQ/caution_3.0-zh-cn.png) 
  
 当前jsLeakWatcher泄漏检测性能开销较大，会导致应用卡顿，建议增大检测间隔时间，减少卡顿频率。
   

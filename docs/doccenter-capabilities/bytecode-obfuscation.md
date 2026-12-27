@@ -118,7 +118,7 @@ test(a2);
      
 下图为应用编译的简要流程图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/CeEZhxS9Tj6WQSAG1eJ4Yg/zh-cn_image_0000002810523036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/29J_N-4FTGOogTYVAGcOHA/zh-cn_image_0000002843856917.png)
      
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[字节码混淆开启指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/bytecode-obfuscation-guide)，从而在编译打包的过程中自动对abc进行混淆处理。
      
@@ -397,7 +397,7 @@ const module = import('../a/b');
 - 非路径引用方式，例如import module from 'json5'中的json5不会被混淆。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/4-H1FzdxTuGauhxcDedDpw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/v9gHNv3vQ765T_VQyuOGQw/caution_3.0-zh-cn.png)       
        
 由于系统会在应用运行时加载某些指定的文件，针对这类文件，开发者需要手动在[-keep-file-name](#section-keep-file-name)选项中配置相应的白名单，防止指定文件被混淆，导致运行失败。
        
@@ -427,7 +427,7 @@ TestA.prop1;
 class TestA { static prop1: number = 0; } TestA.prop1;
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0MBUazFhQ-meUbveTGYdGA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/nKBYvPruQxG8lq0-2jJweA/caution_3.0-zh-cn.png)       
        
 release模式构建的应用栈信息仅包含代码行号，不包含列号，因此-compact功能开启后无法依据报错栈中的行号定位到源码具体位置。
       
@@ -514,9 +514,9 @@ switch (value) {
 ./customCache/nameCache.json
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/g0Qoyw32RfiRcKqBM0myuw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/MNW1GDAjTimobuVhsBWl_Q/caution_3.0-zh-cn.png)       
        
-每次全量构建工程时都会生成新的namecache.json文件，因此开发者每次发布新版本时都要注意保存一个该文件的副本。
+每次全量构建工程时都会生成新的nameCache.json文件，因此开发者每次发布新版本时都要注意保存一个该文件的副本。
       
      
     
@@ -759,7 +759,7 @@ export namespace Ns {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/2oDOPX-FRomX1TXdClWKLw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Ktx7nphJSiG4puRRyUETDw/caution_3.0-zh-cn.png)       
        
 -keep-global-name指定的白名单作用于全局。即代码中出现多个顶层作用域名称或者导出名称，只要与-keep-global-name配置的白名单名称相同，均不会被混淆。
       

@@ -9,11 +9,11 @@
      
 对于拥有自定义前端的第三方框架（如JSON、XML、DOM树等），需将特定的DSL转换为ArkUI的声明式描述。如下图描述了JSON定义的前端框架和ArkUI声明式描述的对应关系。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/UWkhC0LDT3afumHjwq2luQ/zh-cn_image_0000002838483695.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ZQxOkddKSFaulnUzKFmzEA/zh-cn_image_0000002815577894.png)
      
 上述转换过程需要依赖额外的数据驱动，绑定至[Builder](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder)中，较为复杂且性能欠佳。这类框架通常依赖于ArkUI的布局、事件处理、基础的节点操作和自定义能力。大部分组件通过自定义实现，但需结合使用部分系统组件以实现混合显示，如下图示例既使用了[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)的自定义方法进行绘制，又使用了系统组件[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)及其子组件[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)，通过[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode)的方式将其挂载到根节点的FrameNode上混合显示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jv1uONb0QnW8jN2Um6o8TA/zh-cn_image_0000002810363768.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/Ulcjk9-fSouxW3iKjxO0uQ/zh-cn_image_0000002843857637.png)
      
 [FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)的设计初衷正是为了解决上述转换问题。FrameNode表示组件树中的实体节点，与自定义占位容器组件[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)相配合，实现在占位容器内构建一棵自定义的节点树。该节点树支持动态操作，如节点的增加、修改和删除。基础的FrameNode具备设置通用属性和事件回调的功能，同时提供完整的自定义能力，涵盖自定义测量、布局和绘制等方面。
      
@@ -25,7 +25,7 @@
      
 FrameNode提供了节点创建和删除的能力。可以通过FrameNode的构造函数创建自定义FrameNode节点，通过构造函数创建的节点对应一个实体的节点。同时，可以通过FrameNode中的[dispose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#dispose12)接口来实现与实体节点的绑定关系的解除。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/BL_5KPfYQLqryvV1K5W_pg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/1N96Sa7LTNytyi_Eh_S9Lw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -55,7 +55,7 @@ FrameNode提供了节点创建和删除的能力。可以通过FrameNode的构�
      
 FrameNode提供了[getRenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getrendernode)接口，用于获取FrameNode中的RenderNode。可以通过对获取到的RenderNode对象进行操作，动态修改FrameNode上绘制相关的属性，具体可修改的属性参考[RenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode)的接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/RvMsSi9cT82ps86k1jJMEA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/tmr01_QwTpeo210UJnjUHg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -75,7 +75,7 @@ BuilderNode中调用[getFrameNode](https://developer.huawei.com/consumer/cn/doc/
      
 FrameNode提供了节点的增、删、查、改的能力，能够修改非代理节点的子树结构。可以对所有FrameNode的节点的父子节点做出查询操作，并返回查询结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/-lgORI_7RXGUk16rDT00Pw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/VFAAyloaT5iW-keL7fNQ1w/note_3.0-zh-cn.png)       
        
 对节点进行增、删、改操作的时候，会对非法操作抛出异常信息。
        
@@ -154,9 +154,8 @@ class MyNodeController extends NodeController {
 
   operationFrameNodeWithFrameNode(frameNode: FrameNode | undefined | null) {
     if (frameNode) {
-      hilog.info(0x0000, `${TEST_TAG} get ArkTSNode success.`, 'success')
-      hilog.info(0x0000, `${TEST_TAG} check rootNode whether is modifiable ${frameNode.isModifiable()}`,
-        'isModifiable');
+      hilog.info(0x0000, TEST_TAG, 'get ArkTSNode success.')
+      hilog.info(0x0000, TEST_TAG, `check rootNode whether is modifiable ${frameNode.isModifiable()}`);
     }
     if (this.uiContext) {
       let frameNode1 = new FrameNode(this.uiContext);
@@ -169,34 +168,30 @@ class MyNodeController extends NodeController {
         .position({ x: 120, y: 60 })
       try {
         frameNode?.appendChild(frameNode1);
-        hilog.info(0x0000, `${TEST_TAG} appendChild success`, 'success');
+        hilog.info(0x0000, TEST_TAG, 'appendChild success');
       } catch (err) {
-        hilog.error(0x0000, `${TEST_TAG} appendChild fail :${(err as BusinessError).code}:
-        ${(err as BusinessError).message}`, 'appendChild error');
+        hilog.error(0x0000, TEST_TAG, `appendChild fail: ${(err as BusinessError).code}: ${(err as BusinessError).message}`);
       }
       try {
         frameNode?.insertChildAfter(frameNode2, null);
-        hilog.info(0x0000, `${TEST_TAG} insertChildAfter success `, 'success');
+        hilog.info(0x0000, TEST_TAG, 'insertChildAfter success');
       } catch (err) {
-        hilog.error(0x0000, `${TEST_TAG} insertChildAfter fail :${(err as BusinessError).code}:
-        ${(err as BusinessError).message}`, 'insertChildAfter error');
+        hilog.error(0x0000, TEST_TAG, `insertChildAfter fail: ${(err as BusinessError).code}: ${(err as BusinessError).message}`);
       }
       setTimeout(() => {
         try {
           frameNode?.removeChild(frameNode?.getChild(0))
-          hilog.info(0x0000, `${TEST_TAG} removeChild success`, 'success');
+          hilog.info(0x0000, TEST_TAG, 'removeChild success');
         } catch (err) {
-          hilog.error(0x0000, `${TEST_TAG} removeChild fail :${(err as BusinessError).code} :
-          ${(err as BusinessError).message}`, 'removeChild error');
+          hilog.error(0x0000, TEST_TAG, `removeChild fail: ${(err as BusinessError).code}: ${(err as BusinessError).message}`);
         }
       }, 2000)
       setTimeout(() => {
         try {
           frameNode?.clearChildren();
-          hilog.info(0x0000, `${TEST_TAG} clearChildren success `, 'success');
+          hilog.info(0x0000, TEST_TAG, 'clearChildren success');
         } catch (err) {
-          hilog.error(0x0000, `${TEST_TAG} clearChildren fail: ${(err as BusinessError).code}:
-          ${(err as BusinessError).message}`, 'clearChildren error');
+          hilog.error(0x0000, TEST_TAG, `clearChildren fail: ${(err as BusinessError).code}: ${(err as BusinessError).message}`);
         }
       }, 4000)
     }
@@ -220,7 +215,7 @@ class MyNodeController extends NodeController {
     try {
       if (parent && child) {
         parent.appendChild(child);
-        hilog.info(0x0000, `${TEST_TAG} appendChild success`, 'success');
+        hilog.info(0x0000, TEST_TAG, 'appendChild success');
       }
     } catch (err) {
       console.error(`${TEST_TAG} appendChild fail : ${(err as BusinessError).code} : ${(err as BusinessError).message}`);
@@ -395,7 +390,7 @@ struct Index {
      
 从API版本18开始，支持使用[moveTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#moveto18)接口将FrameNode节点移动到新的父节点下，从而按需改变节点树结构。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Deer86mPS26RjaVo1GqD6w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/I2AjYA9MSbqF7aWq1aiyjQ/note_3.0-zh-cn.png)       
        
 当前FrameNode如果不可修改，抛出异常信息。
        
@@ -467,7 +462,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/P_oJFgK-RnOU34SgHDAALg/zh-cn_image_0000002838523665.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/BL3F-pzTQ-CuvSBOagVW6w/zh-cn_image_0000002843777655.gif)
     
     
      []()[]()     
@@ -475,7 +470,7 @@ struct Index {
      
 FrameNode提供了[commonAttribute](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#commonattribute12)和[commonEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#commonevent12)两个对象用于设置节点的[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)和[设置事件回调](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-uicommonevent)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/S9M3Bs_eTsaSCUvHtIa7uA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/S8rge0BMQ2WCK95qfk-UiA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -505,7 +500,7 @@ function buttonBuilder(params: Params) {
     .borderWidth(2)
     .backgroundColor(Color.Orange)
     .onClick((event: ClickEvent) => {
-      hilog.info(0x0000, `Button ${JSON.stringify(event)}`, 'isClicked');
+      hilog.info(0x0000, 'testTag', `Button ${JSON.stringify(event)}`);
     })
 }
 
@@ -574,8 +569,8 @@ struct Index {
         Button('modify ArkTS-FrameNode')
           .onClick(() => {
             // 获取到的是当前页面中的开发者创建的FrameNode对象，该节点可修改。即节点大小与位置。
-            hilog.info(0x0000, `Check the whether the node can be modified ${this.myNodeController?.frameNode
-            ?.isModifiable()}`, 'isClicked');
+            hilog.info(0x0000, 'testTag',
+              `Check the whether the node can be modified ${this.myNodeController?.frameNode?.isModifiable()}`);
             this.myNodeController.modifyNode(this.myNodeController?.frameNode, { width: 150, height: 100 }, {
               x: 100,
               y: 0
@@ -584,9 +579,8 @@ struct Index {
         Button('modify FrameNode get by BuilderNode')
           .onClick(() => {
             // 获取到的是当前页面中的BuilderNode的根节点，该节点不可修改。即节点大小与位置未发生改变。
-            hilog.info(0x0000, `Check the whether the node can be modified
-            ${this.myNodeController?.buttonNode?.getFrameNode()
-            ?.isModifiable()}`, 'isClicked');
+            hilog.info(0x0000, 'testTag',
+              `Check the whether the node can be modified ${this.myNodeController?.buttonNode?.getFrameNode()?.isModifiable()}`);
             this.myNodeController.modifyNode(this.myNodeController?.buttonNode?.getFrameNode(), {
               width: 100,
               height: 100
@@ -595,9 +589,8 @@ struct Index {
         Button('modify proxyFrameNode get by search')
           .onClick(() => {
             // rootNode调用getParent()获取到的是当前页面中的NodeContainer节点，该节点不可修改。即节点大小与位置未发生改变。
-            hilog.info(0x0000,
-              `Check the whether the node can be modified ${this.myNodeController?.rootNode?.getParent()
-              ?.isModifiable()}`, 'isClicked');
+            hilog.info(0x0000, 'testTag',
+              `Check the whether the node can be modified ${this.myNodeController?.rootNode?.getParent()?.isModifiable()}`);
             this.myNodeController.modifyNode(this.myNodeController?.rootNode?.getParent(), {
               width: 500,
               height: 500
@@ -621,26 +614,23 @@ struct Index {
           .onClick(() => {
             // 获取到的是当前页面中的开发者创建的FrameNode对象，该节点可增加点击事件。
             // 增加的点击事件参与事件竞争，即点击事件会在该节点被消费且不再向父组件冒泡。
-            hilog.info(0x0000,
-              `Check the whether the node can be modified ${this.myNodeController?.rootNode?.getParent()
-              ?.isModifiable()}`, 'isClicked');
+            hilog.info(0x0000, 'testTag',
+              `Check the whether the node can be modified ${this.myNodeController?.rootNode?.getParent()?.isModifiable()}`);
             this.myNodeController.addClickEvent(this.myNodeController?.frameNode);
           })
         Button('add click event to FrameNode get by BuilderNode')
           .onClick(() => {
             // 获取到的是当前页面中的BuilderNode的根节点，该类节点可增加点击事件。
             // 点击的时候优先回调通过系统组件接口设置的click事件回调，然后回调通过commonEvent增加的click监听。
-            hilog.info(0x0000, `Check the whether the node can be modified
-            ${this.myNodeController?.buttonNode?.getFrameNode()
-            ?.isModifiable()}`, 'isClicked');
+            hilog.info(0x0000, 'testTag',
+              `Check the whether the node can be modified ${this.myNodeController?.buttonNode?.getFrameNode()?.isModifiable()}`);
             this.myNodeController.addClickEvent(this.myNodeController?.buttonNode?.getFrameNode());
           })
         Button('add click event to proxyFrameNode get by search')
           .onClick(() => {
             // rootNode调用getParent()获取到的是当前页面中的NodeContainer节点，该类节点可增加点击事件。
-            hilog.info(0x0000,
-              `Check the whether the node can be modified ${this.myNodeController?.rootNode?.getParent()
-              ?.isModifiable()}`, 'isClicked');
+            hilog.info(0x0000, 'testTag',
+              `Check the whether the node can be modified ${this.myNodeController?.rootNode?.getParent()?.isModifiable()}`);
             this.myNodeController.addClickEvent(this.myNodeController?.rootNode?.getParent());
           })
       }
@@ -656,7 +646,7 @@ struct Index {
         .width('100%')
         .height(100)
         .onClick((event: ClickEvent) => {
-          hilog.info(0x0000, `NodeContainer ${JSON.stringify(event)}`, 'isClicked');
+          hilog.info(0x0000, 'testTag', `NodeContainer ${JSON.stringify(event)}`);
         })
     }
     .padding({
@@ -683,7 +673,7 @@ struct Index {
      
 [setNeedsLayout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#setneedslayout12)可以将当前节点标记，在下一帧触发重新布局。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Z7uoD_vCSau6oMfhDzLL_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Fk-KSZgUQE-RjIjBh7IZnw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -870,7 +860,7 @@ FrameNode提供了查询接口用于返回实体节点的基础信息。具体�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/L5eYli_jTKmsj9iq23F2_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xa2Oj_-SQt2n1JL-bFHbNg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -908,7 +898,7 @@ FrameNode提供了查询节点相对窗口、父组件以及屏幕位置偏移�
      
 [getPositionToWindow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getpositiontowindow12)，[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getpositiontoparent12)，[getPositionToScreen](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getpositiontoscreen12)三个接口获取到的位置信息关系如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DVew58x4SrqEITWL46HaQA/zh-cn_image_0000002810523762.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/byWaJtPVTrGKsIoHBVp1Jg/zh-cn_image_0000002815737866.png)
      
 ```TypeScript
 import { NodeController, FrameNode, UIContext } from '@kit.ArkUI';
@@ -929,40 +919,40 @@ class MyNodeController extends NodeController {
 
   getPositionToWindow() {
     let positionToWindow = this.rootNode?.getPositionToWindow(); // 获取FrameNode相对于窗口的位置偏移
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(positionToWindow)}`, 'positionToWindow');
+    hilog.info(0x0000, TEST_TAG, `positionToWindow: ${JSON.stringify(positionToWindow)}`);
   }
 
   getPositionToParent() {
     let positionToParent = this.rootNode?.getPositionToParent(); // 获取FrameNode相对于父组件的位置偏移
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(positionToParent)}`, 'positionToParent');
+    hilog.info(0x0000, TEST_TAG, `positionToParent: ${JSON.stringify(positionToParent)}`);
   }
 
   getPositionToScreen() {
     let positionToScreen = this.rootNode?.getPositionToScreen(); // 获取FrameNode相对于屏幕的位置偏移
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(positionToScreen)}`, 'positionToScreen');
+    hilog.info(0x0000, TEST_TAG, `positionToScreen: ${JSON.stringify(positionToScreen)}`);
   }
 
   getGlobalPositionOnDisplay() {
     let positionOnGlobalDisplay = this.rootNode?.getGlobalPositionOnDisplay(); // 获取FrameNode相对于全局屏幕的位置偏移
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(positionOnGlobalDisplay)}`, 'positionOnGlobalDisplay');
+    hilog.info(0x0000, TEST_TAG, `positionOnGlobalDisplay: ${JSON.stringify(positionOnGlobalDisplay)}`);
   }
 
   getPositionToWindowWithTransform() {
     let positionToWindowWithTransform =
       this.rootNode?.getPositionToWindowWithTransform(); // 获取FrameNode相对于窗口带有绘制属性的位置偏移
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(positionToWindowWithTransform)}`, 'positionToWindowWithTransform');
+    hilog.info(0x0000, TEST_TAG, `positionToWindowWithTransform: ${JSON.stringify(positionToWindowWithTransform)}`);
   }
 
   getPositionToParentWithTransform() {
     let positionToParentWithTransform =
       this.rootNode?.getPositionToParentWithTransform(); // 获取FrameNode相对于父组件带有绘制属性的位置偏移
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(positionToParentWithTransform)}`, 'positionToParentWithTransform');
+    hilog.info(0x0000, TEST_TAG, `positionToParentWithTransform: ${JSON.stringify(positionToParentWithTransform)}`);
   }
 
   getPositionToScreenWithTransform() {
     let positionToScreenWithTransform =
       this.rootNode?.getPositionToScreenWithTransform(); // 获取FrameNode相对于屏幕带有绘制属性的位置偏移
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(positionToScreenWithTransform)}`, 'positionToScreenWithTransform');
+    hilog.info(0x0000, TEST_TAG, `positionToScreenWithTransform: ${JSON.stringify(positionToScreenWithTransform)}`);
   }
 }
 
@@ -1108,62 +1098,62 @@ class MyNodeController extends NodeController {
 
   getUserConfigBorderWidth(frameNode: FrameNode) {
     let userConfigBorderWidth = frameNode?.getUserConfigBorderWidth(); // 获取用户设置的边框宽度
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(userConfigBorderWidth)}`, 'userConfigBorderWidth');
+    hilog.info(0x0000, TEST_TAG, `userConfigBorderWidth: ${JSON.stringify(userConfigBorderWidth)}`);
   }
 
   getUserConfigPadding(frameNode: FrameNode) {
     let userConfigPadding = frameNode?.getUserConfigPadding(); // 获取用户设置的内边距
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(userConfigPadding)}`, 'userConfigPadding');
+    hilog.info(0x0000, TEST_TAG, `userConfigPadding: ${JSON.stringify(userConfigPadding)}`);
   }
 
   getUserConfigMargin(frameNode: FrameNode) {
     let userConfigMargin = frameNode?.getUserConfigMargin(); // 获取用户设置的外边距
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(userConfigMargin)}`, 'userConfigMargin');
+    hilog.info(0x0000, TEST_TAG, `userConfigMargin: ${JSON.stringify(userConfigMargin)}`);
   }
 
   getUserConfigSize(frameNode: FrameNode) {
     let userConfigSize = frameNode?.getUserConfigSize(); // 获取用户设置的宽高
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(userConfigSize)}`, 'userConfigSize');
+    hilog.info(0x0000, TEST_TAG, `userConfigSize: ${JSON.stringify(userConfigSize)}`);
   }
 
   getId(frameNode: FrameNode) {
     let id = frameNode?.getId(); // 获取用户设置的节点ID
-    hilog.info(0x0000, `${TEST_TAG} ${id}`, 'getId');
+    hilog.info(0x0000, TEST_TAG, `id: ${id}`);
   }
 
   getUniqueId(frameNode: FrameNode) {
     let uniqueId = frameNode?.getUniqueId(); // 获取系统分配的唯一标识的节点UniqueID
-    hilog.info(0x0000, `${TEST_TAG} ${uniqueId}`, 'uniqueId');
+    hilog.info(0x0000, TEST_TAG, `uniqueId: ${uniqueId}`);
   }
 
   getNodeType(frameNode: FrameNode) {
     let nodeType = frameNode?.getNodeType(); // 获取节点的类型
-    hilog.info(0x0000, `${TEST_TAG} ${nodeType}`, 'nodeType');
+    hilog.info(0x0000, TEST_TAG, `nodeType: ${nodeType}`);
   }
 
   getOpacity(frameNode: FrameNode) {
     let opacity = frameNode?.getOpacity(); // 获取节点的不透明度
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(opacity)}`, 'opacity');
+    hilog.info(0x0000, TEST_TAG, `opacity: ${JSON.stringify(opacity)}`);
   }
 
   isVisible(frameNode: FrameNode) {
     let visible = frameNode?.isVisible(); // 获取节点是否可见
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(visible)}`, 'visible');
+    hilog.info(0x0000, TEST_TAG, `visible: ${JSON.stringify(visible)}`);
   }
 
   isClipToFrame(frameNode: FrameNode) {
     let clipToFrame = frameNode?.isClipToFrame(); // 获取节点是否是剪裁到组件区域
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(clipToFrame)}`, 'clipToFrame');
+    hilog.info(0x0000, TEST_TAG, `clipToFrame: ${JSON.stringify(clipToFrame)}`);
   }
 
   isAttached(frameNode: FrameNode) {
     let attached = frameNode?.isAttached(); // 获取节点是否被挂载到主节点树上
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(attached)}`, 'attached');
+    hilog.info(0x0000, TEST_TAG, `attached: ${JSON.stringify(attached)}`);
   }
 
   getInspectorInfo(frameNode: FrameNode) {
     let inspectorInfo = frameNode?.getInspectorInfo(); // 获取节点的结构信息
-    hilog.info(0x0000, `${TEST_TAG} ${JSON.stringify(inspectorInfo)}`, 'inspectorInfo');
+    hilog.info(0x0000, TEST_TAG, `inspectorInfo: ${JSON.stringify(inspectorInfo)}`);
   }
 }
 
@@ -1367,7 +1357,7 @@ struct Index {
      
 使用[dispose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#dispose12)接口可以立即解除当前FrameNode对象对实体FrameNode节点的引用关系。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/5JI3yFkiRSK4Z4teOioBcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/UVpISeVjQ3KQ0dJaEjf5ew/note_3.0-zh-cn.png)       
        
 在调用dispose方法后，FrameNode对象不再对应任何实际的FrameNode节点。此时，若尝试调用以下查询接口：[getMeasuredSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getmeasuredsize12)、[getLayoutPosition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getlayoutposition12)、[getUserConfigBorderWidth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getuserconfigborderwidth12)、[getUserConfigPadding](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getuserconfigpadding12)、[getUserConfigMargin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getuserconfigmargin12)、[getUserConfigSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getuserconfigsize12)，将导致应用程序触发[jscrash](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-stability-guide#jscrash)。
        
@@ -1430,13 +1420,12 @@ class MyNodeController extends NodeController {
   // 打印节点的唯一ID
   printUniqueId(): void {
     if (this.rootNode !== null && this.builderNode !== null) {
-      hilog.info(0x0000, `${TEST_TAG} rootNode's uniqueId: ${this.rootNode.getUniqueId()}`, 'isClicked');
+      hilog.info(0x0000, TEST_TAG, `rootNode's uniqueId: ${this.rootNode.getUniqueId()}`);
       const frameNode = this.builderNode.getFrameNode();
       if (frameNode) {
-        hilog.info(0x0000, `${TEST_TAG} the uniqueId of builderNode's framenode: ${frameNode.getUniqueId()}`,
-          'isClicked');
+        hilog.info(0x0000, TEST_TAG, `the uniqueId of builderNode's framenode: ${frameNode.getUniqueId()}`);
       } else {
-        hilog.info(0x0000, `${TEST_TAG} builderNode's framenode is undefined`, 'isClicked');
+        hilog.info(0x0000, TEST_TAG, `builderNode's framenode is undefined`);
       }
     }
   }
@@ -1444,7 +1433,7 @@ class MyNodeController extends NodeController {
   // 销毁所有自定义节点
   disposeFrameNode(): void {
     if (this.rootNode !== null && this.builderNode !== null) {
-      hilog.info(0x0000, `${TEST_TAG} disposeFrameNode`, 'isClicked');
+      hilog.info(0x0000, TEST_TAG, 'disposeFrameNode');
       this.rootNode.removeChild(this.builderNode.getFrameNode());
       this.builderNode.dispose();
 
@@ -1559,7 +1548,7 @@ struct Index {
      
 提供[NodeAdapter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#nodeadapter12)对象替代ArkTS侧的[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)功能，提供自定义节点的数据懒加载功能，实现按需迭代数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/SQGGyguKTWqOqYySnuwcJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/vCx5grXSQtWTwQ1fWYfzdA/note_3.0-zh-cn.png)       
        
 入参不能为负数，入参为负数时不做处理。
       
@@ -1598,7 +1587,7 @@ class MyNodeAdapter extends NodeAdapter {
   // 刷新数据
   refreshData(): void {
     let items = this.getAllAvailableItems()
-    hilog.info(0x0000, `${TEST_TAG} get All items: ${items.length}`, 'isClicked');
+    hilog.info(0x0000, TEST_TAG, `get All items: ${items.length}`);
     this.totalNodeCount -= 1;
     this.reloadAllItems();
   }
@@ -1634,7 +1623,7 @@ class MyNodeAdapter extends NodeAdapter {
     }
     this.insertItem(from, count); // 通知列表插入对应节点
     this.totalNodeCount += count;
-    hilog.info(0x0000, `TEST_TAG after insert count ${this.totalNodeCount}`, 'insertData');
+    hilog.info(0x0000, TEST_TAG, `after insert count: ${this.totalNodeCount}`);
   }
 
   // 从指定位置删除数据
@@ -1642,7 +1631,7 @@ class MyNodeAdapter extends NodeAdapter {
     let arr = this.data.splice(from, count);
     this.removeItem(from, count);
     this.totalNodeCount -= arr.length;
-    hilog.info(0x0000, `TEST_TAG after remove count: ${this.totalNodeCount}`, 'removeData');
+    hilog.info(0x0000, TEST_TAG, `after remove count: ${this.totalNodeCount}`);
   }
 
   moveData(from: number, to: number): void {
@@ -1652,28 +1641,28 @@ class MyNodeAdapter extends NodeAdapter {
   }
 
   onAttachToNode(target: FrameNode): void {
-    hilog.info(0x0000, `TEST_TAG onAttachToNode id: ${target.getUniqueId()}`, 'onAttachToNode');
+    hilog.info(0x0000, TEST_TAG, `onAttachToNode id: ${target.getUniqueId()}`);
     this.hostNode = target;
   }
 
   // 适配器从宿主节点解绑时触发
   onDetachFromNode(): void {
-    hilog.info(0x0000, 'TEST_TAG onDetachFromNode', 'onDetachFromNode');
+    hilog.info(0x0000, TEST_TAG, 'onDetachFromNode');
   }
 
   // 获取指定索引的子节点ID
   onGetChildId(index: number): number {
-    hilog.info(0x0000, `TEST_TAG onGetChildId: ${index}`, 'onGetChildId');
+    hilog.info(0x0000, TEST_TAG, `onGetChildId: ${index}`);
     return index;
   }
 
   onCreateChild(index: number): FrameNode {
-    hilog.info(0x0000, `${TEST_TAG} onCreateChild: ${index}`, 'onCreateChild');
+    hilog.info(0x0000, TEST_TAG, `onCreateChild: ${index}`);
     // 缓存池有可用节点时，优先复用
     if (this.cachePool.length > 0) {
       let cacheNode = this.cachePool.pop();
       if (cacheNode !== undefined) {
-        hilog.info(0x0000, `TEST_TAG onCreateChild reused id: ${cacheNode.getUniqueId()}`, 'getUniqueId');
+        hilog.info(0x0000, TEST_TAG, `onCreateChild reused id: ${cacheNode.getUniqueId()}`);
         let text = cacheNode?.getFirstChild();
         let textNode = text as typeNode.Text;
         textNode?.initialize(this.data[index]).fontSize(20);
@@ -1681,7 +1670,7 @@ class MyNodeAdapter extends NodeAdapter {
       }
     }
     // 无缓存时创建新节点
-    hilog.info(0x0000, 'TEST_TAG onCreateChild createNew', 'createNew');
+    hilog.info(0x0000, TEST_TAG, 'onCreateChild createNew');
     let itemNode = typeNode.createNode(this.uiContext, 'ListItem');
     let textNode = typeNode.createNode(this.uiContext, 'Text');
     textNode.initialize(this.data[index]).fontSize(20);
@@ -1690,10 +1679,10 @@ class MyNodeAdapter extends NodeAdapter {
   }
 
   onDisposeChild(id: number, node: FrameNode): void {
-    hilog.info(0x0000, `TEST_TAG onDisposeChild: ${id}`, 'onDisposeChild');
+    hilog.info(0x0000, TEST_TAG, `onDisposeChild: ${id}`);
     if (this.cachePool.length < 10) {
       if (!this.cachePool.includes(node)) {
-        hilog.info(0x0000, `TEST_TAG caching node id: ${node.getUniqueId()}`, 'getUniqueId');
+        hilog.info(0x0000, TEST_TAG, `caching node id: ${node.getUniqueId()}`);
         this.cachePool.push(node);
       }
     } else {
@@ -1818,7 +1807,7 @@ class BasicDataSource implements IDataSource {
   // 该方法为框架侧调用，为LazyForEach组件向其数据源处添加listener监听
   registerDataChangeListener(listener: DataChangeListener): void {
     if (this.listeners.indexOf(listener) < 0) {
-      hilog.info(0x0000, 'add listener', 'registerDataChangeListener');
+      hilog.info(0x0000, TEST_TAG, 'add listener');
       this.listeners.push(listener);
     }
   }
@@ -1827,7 +1816,7 @@ class BasicDataSource implements IDataSource {
   unregisterDataChangeListener(listener: DataChangeListener): void {
     const pos = this.listeners.indexOf(listener);
     if (pos >= 0) {
-      hilog.info(0x0000, 'remove listener', 'unregisterDataChangeListener');
+      hilog.info(0x0000, TEST_TAG, 'remove listener');
       this.listeners.splice(pos, 1);
     }
   }
@@ -1919,7 +1908,7 @@ function buildData(params: Params) {
           Text(item)
             .fontSize(20)
             .onAppear(() => {
-              hilog.info(0x0000, `TEST_TAG node appear: ${item}`, 'item');
+              hilog.info(0x0000, TEST_TAG, `node appear: ${item}`);
             })
             .backgroundColor(Color.Pink)
             .margin({
@@ -1962,44 +1951,42 @@ class MyNodeController extends NodeController {
   }
 
   getFirstChildIndexWithoutExpand() {
-    hilog.info(0x0000,
-      `${TEST_TAG} getFirstChildIndexWithoutExpand: ${this.rootNode!.getFirstChildIndexWithoutExpand()}`,
-      'getFirstChildIndexWithoutExpand');
+    hilog.info(0x0000, TEST_TAG,
+      `getFirstChildIndexWithoutExpand: ${this.rootNode!.getFirstChildIndexWithoutExpand()}`);
   }
 
   getLastChildIndexWithoutExpand() {
-    hilog.info(0x0000,
-      `${TEST_TAG} getLastChildIndexWithoutExpand: ${this.rootNode!.getLastChildIndexWithoutExpand()}`,
-      'getLastChildIndexWithoutExpand');
+    hilog.info(0x0000, TEST_TAG,
+      `getLastChildIndexWithoutExpand: ${this.rootNode!.getLastChildIndexWithoutExpand()}`);
   }
 
   getChildWithNotExpand() {
     const childNode = this.rootNode!.getChild(3, ExpandMode.NOT_EXPAND);
-    hilog.info(0x0000, `${TEST_TAG} getChild(3, ExpandMode.NOT_EXPAND): ${childNode!.getId()}`, 'getId');
+    hilog.info(0x0000, TEST_TAG, `getChild(3, ExpandMode.NOT_EXPAND): ${childNode!.getId()}`);
     if (childNode!.getId() === 'N9') {
-      hilog.info(0x0000, `${TEST_TAG} getChild(3, ExpandMode.NOT_EXPAND) result: success.`, 'success');
+      hilog.info(0x0000, TEST_TAG, 'getChild(3, ExpandMode.NOT_EXPAND) result: success.');
     } else {
-      hilog.info(0x0000, `${TEST_TAG} getChild(3, ExpandMode.NOT_EXPAND)  result: fail.`, 'fail');
+      hilog.info(0x0000, TEST_TAG, 'getChild(3, ExpandMode.NOT_EXPAND) result: fail.');
     }
   }
 
   getChildWithExpand() {
     const childNode = this.rootNode!.getChild(3, ExpandMode.EXPAND);
-    hilog.info(0x0000, `${TEST_TAG} getChild(3, ExpandMode.EXPAND): ${childNode!.getId()}`, 'getId');
+    hilog.info(0x0000, TEST_TAG, `getChild(3, ExpandMode.EXPAND): ${childNode!.getId()}`);
     if (childNode!.getId() === 'N3') {
-      hilog.info(0x0000, `${TEST_TAG} getChild(3, ExpandMode.EXPAND)  result: success.`, 'success');
+      hilog.info(0x0000, TEST_TAG, 'getChild(3, ExpandMode.EXPAND) result: success.');
     } else {
-      hilog.info(0x0000, `${TEST_TAG} getChild(3, ExpandMode.EXPAND)  result: fail.`, 'fail');
+      hilog.info(0x0000, TEST_TAG, 'getChild(3, ExpandMode.EXPAND) result: fail.');
     }
   }
 
   getChildWithLazyExpand() {
     const childNode = this.rootNode!.getChild(3, ExpandMode.LAZY_EXPAND);
-    hilog.info(0x0000, `${TEST_TAG} getChild(3, ExpandMode.LAZY_EXPAND): ${childNode!.getId()}`, 'getId');
+    hilog.info(0x0000, TEST_TAG, `getChild(3, ExpandMode.LAZY_EXPAND): ${childNode!.getId()}`);
     if (childNode!.getId() === 'N3') {
-      hilog.info(0x0000, `${TEST_TAG} getChild(3, ExpandMode.LAZY_EXPAND) result: success.`, 'success');
+      hilog.info(0x0000, TEST_TAG, 'getChild(3, ExpandMode.LAZY_EXPAND) result: success.');
     } else {
-      hilog.info(0x0000, `${TEST_TAG} getChild(3, ExpandMode.LAZY_EXPAND)  result: fail.`, 'fail');
+      hilog.info(0x0000, TEST_TAG, 'getChild(3, ExpandMode.LAZY_EXPAND) result: fail.');
     }
   }
 }
@@ -2067,7 +2054,7 @@ struct Index {
      
 通过[concatMatrix](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#concatmatrix12)可以调整自定义绘制画布的变换矩阵。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/A80wRmKbREKxwAin7Na8kQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Nr_cTKrSSYCDxxj1dkWi6A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2217,7 +2204,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/9LSkEr8tTPa6qYlJx45huA/zh-cn_image_0000002838483697.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/XOvpJIqcToGgQ1i7ohcSqw/zh-cn_image_0000002815577896.png)
     
     
      []()[]()     
@@ -2319,7 +2306,7 @@ struct ListNodeTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OJObcQTWRkK_vsi_ANRPcQ/zh-cn_image_0000002810363770.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/cfzfzt5sQbOKS3BNeOerKw/zh-cn_image_0000002843857639.png)
     
     
      []()[]()     
@@ -2392,4 +2379,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/0LZXupsqTSKV3r-I5SXsug/zh-cn_image_0000002838523667.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/d4NEgq79TZ27ThfDvquyWQ/zh-cn_image_0000002843777657.png)

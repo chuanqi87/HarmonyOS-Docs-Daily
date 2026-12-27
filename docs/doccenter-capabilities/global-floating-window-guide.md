@@ -23,7 +23,7 @@
      
 创建WindowType.TYPE_FLOAT即全局悬浮窗类型的窗口，需要申请[ohos.permission.SYSTEM_FLOAT_WINDOW](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionsystem_float_window)权限，该权限为受控开放权限。申请方式请参考：[申请使用受限权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Rc_AnvECT-iBh6xe8hiJiw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/M17MX1RLT_agkYrLpE5Y-Q/caution_3.0-zh-cn.png)       
        
 如果应用未在应用市场（AGC）申请相应的权限证书，却试图在配置文件中声明此类权限，将会导致应用安装失败。
       
@@ -72,17 +72,14 @@ floatWindowClass.moveWindowTo(100, 100, (err) => {
     return;
   }
   console.info('Succeeded in moving the window.');
-  if (!floatWindowClass) {
-    console.error('float_windowClass is null');
+});
+
+floatWindowClass.resize(600, 900, (err) => {
+  if (err?.code) {
+    console.error(`Failed to change the window size. Cause code: ${err.code}, message: ${err.message}`);
     return;
   }
-  floatWindowClass.resize(600, 900, (err) => {
-    if (err?.code) {
-      console.error(`Failed to change the window size. Cause code: ${err.code}, message: ${err.message}`);
-      return;
-    }
-    console.info('Succeeded in changing the window size.');
-  });
+  console.info('Succeeded in changing the window size.');
 });
 ```
       

@@ -444,7 +444,7 @@ let originMenusMap: Map<string, C | null> = new Map<string, C | null>
  
 原因
  
-(item instanceof C) ? item: null 需要声明类型为C | null，由于编译器无法推导出map的泛型类型参数，需要显式标注。
+(item instanceof C) ? item: null 需要声明类型为C | null，由于编译器无法推导出map()的泛型类型参数，需要显式标注。
  
   
 []()[]()
@@ -1410,7 +1410,7 @@ console.info(t.createController()!.value);
 
 ArkTS不支持globalThis。一方面无法为globalThis添加静态类型，只能通过查找方式访问其属性，导致额外性能开销。另一方面，无法为globalThis的属性标记类型，无法保证操作的安全性和高性能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/EBdCin-2ROe9PiUX9Jp51w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/adZacVF1QNaI0BK4h7CRMw/note_3.0-zh-cn.png) 
  
 
 - 

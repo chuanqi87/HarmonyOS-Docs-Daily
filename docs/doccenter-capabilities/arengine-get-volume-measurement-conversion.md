@@ -10,12 +10,12 @@ AR Engine高精几何重建用于识别空间中的立方体物体或者嵌入�
  
 图1 稠密点云绘制示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/vjpEKT8xQfqxZsXQv7M3PA/zh-cn_image_0000002838524467.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/0WtB2IZ7RcakUkkwYBGcJw/zh-cn_image_0000002843778459.png)
  
 图2 体积测量示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/JcpjyVmsRmKuSb4CC-uWuQ/zh-cn_image_0000002810524566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/rYnD_FWGR62yNtmjq3iYmg/zh-cn_image_0000002815738668.png)
  
 图3 空间识别示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/f35nQ_XnTm-vbyapvftXUg/zh-cn_image_0000002838484499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/2SgvINZLT86fnGW3rb7uIg/zh-cn_image_0000002815578698.png)

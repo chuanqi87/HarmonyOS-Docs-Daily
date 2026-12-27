@@ -11,7 +11,7 @@
      
 通过Push Kit更新实况窗的流程如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/izDS7YDMREy9i1CpUlFkCA/zh-cn_image_0000002810524962.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ELtGhuwpQhO2LQ2s8xi5Cw/zh-cn_image_0000002843858837.png)
      
       
 -        
@@ -59,14 +59,14 @@
                
           | 模板类型          | 示意图        
                       
-          | 基础模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/hsOwPaPrR3Ch5xsvU5wXrw/zh-cn_image_0000002838484895.png)        
+          | 基础模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/51Lw82cvS2O8W0gRzXRuCg/zh-cn_image_0000002843778857.png)        
         
-          | 进度可视化模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Sqgtjuh2Tue233kH-DRXkg/zh-cn_image_0000002810364968.png)        
+          | 进度可视化模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/c6TFEGAESmO0OGUmlxpSXQ/zh-cn_image_0000002815739066.png)        
         
-          | 强调文本模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/wlbgzrjNRTaXPDvRxmXLAQ/zh-cn_image_0000002838524867.png)        
+          | 强调文本模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/jvPlLj4NR-yuehX_UaKmuQ/zh-cn_image_0000002815579096.png)        
         
-          | 左右文本模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/F63Wb5qgRRqiVBBvfZtF8g/zh-cn_image_0000002810524964.png)        
+          | 左右文本模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/OVTEIawSSPGRJFGKJA8Gng/zh-cn_image_0000002843858839.png)        
         
-          | 赛事比分模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Ctww85S6SI-bkAef5DGHvg/zh-cn_image_0000002838484897.png)        
+          | 赛事比分模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/cPj64t8QQ8mzbr6Fk6cm9Q/zh-cn_image_0000002843778859.png)        
         
-          | 胶囊模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/R64eSQVzSSeOWXymPRgcfw/zh-cn_image_0000002810364970.png)
+          | 胶囊模板          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/JHuALV4QT6eRxnHU-KYZMg/zh-cn_image_0000002815739068.png)

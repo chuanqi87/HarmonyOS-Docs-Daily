@@ -37,7 +37,7 @@ ONNX开发者
 
 开发者需提供bin格式或图片格式的校准集。bin格式的输入数据需按照以下方式存储，如表1。图片格式的数据为存放测试图片的文件夹，图片格式的输入默认以BGR的三通道彩图读取，读出的数据格式为NCHW，其中N为提供图片的数量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/UTH-u3rXQpSf2ADUD8SEsQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/rsULSIT4T_evKBnsC-kgBA/note_3.0-zh-cn.png) 
  
 轻量化工具支持的图片格式包括 ".bmp"，".dib"，".jpeg"，".jpg"，".jpe"，".png"，".webp"，".pbm"，".pgm"，".ppm"，".tiff"，".tif"，".BMP"，".DIB"，".JPEG"，".JPG"，".JPE"，".PNG"，".WEBP"，".PBM"，".PGM"，".PPM"，".TIFF"，".TIF"。
   
@@ -97,7 +97,7 @@ Magic number
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Rs86nJpRTpKdrQOVKc1JAg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/UfKLXVXFRmKu4KoLOeH8kQ/note_3.0-zh-cn.png) 
  
 轻量化工具已提供脚本支撑bin格式文件的转换，详见[Tools下载](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-preparations#tools下载)的tools_dopt/dopt_tf_py3/demo/quant8-8/notrain/bin_data_preprocessing.py。
   
@@ -134,7 +134,7 @@ config.prototxt参数说明如下表所示。其中BINARY模式不进行预处�
  
 当所给op_name不在模型内时，会报错。
  
-说明： ONNX的exclude_op应该为weight name。
+说明：ONNX的exclude_op应该为weight name。
    | 否，默认值为None 
  
  | preprocess_parameter  | 校准数据配置文件路径。  | 是 
@@ -185,7 +185,7 @@ mean_value个数必须和输入的C维度相等。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/3uevZskWRLCtbaL5pJXakw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/qy9B8C8mSU2HPDW3MTiJ-w/note_3.0-zh-cn.png) 
  
 
 - 
@@ -283,7 +283,7 @@ pip3 install tensorflow-gpu==2.8
  
 运行该脚本对TensorFlow模型进行无训练量化的参数如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/USSk6fGgSlKIi7l9RgT_ig/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/tXIxxXjgTkqp7VxoumSG5Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -375,7 +375,7 @@ pip3 install torch==1.11
 
 运行"python3 tools_dopt/dopt_pytorch_py3/dopt_so.py"。运行该脚本对PyTorch模型进行无训练量化的参数如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/51eK-fz4SByUk0BjRPnBfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Lg_sM3wKS9-3K1MRr2D7YA/note_3.0-zh-cn.png) 
  
 路径：支持大小写字母、数字、下划线。
   
@@ -475,7 +475,7 @@ pip3 install onnxruntime==1.15
  
 运行该脚本对ONNX模型进行无训练量化的参数如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/VXq1_mE7RkyeqnagdQOCpQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/m5Mw9FOGS9-TtC2S6YStMQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -559,7 +559,7 @@ ONNX框架的无训练量化支持输出历史旧版本v1格式（9020以前的�
  
 PyTorch框架的无训练量化不支持量化参数格式控制，历史平台部署请使用ONNX框架或PyTorch插件式量化（插件式配置参见[插件式量化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-plugin-based-quantization)）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-Isfw4DdRl-otR1abQUaJw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/vDpQijHRTNGp8oLZgA5bfg/note_3.0-zh-cn.png) 
  
 
 - ONNX框架无训练量化：通过config.prototxt中的qpara_version控制量化参数格式，配置V1后产物量化参数文件为v1格式；缺省不配置或配置V2则输出v2格式。

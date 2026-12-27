@@ -17,19 +17,19 @@
      
 图1 单栏（NavigationMode.Stack）效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/5AznqSilTYqfDzbGkOGVgA/zh-cn_image_0000002838483253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/KxJmr5KLQ8G8_JusaJUXBA/zh-cn_image_0000002815577456.png)
      
 图2 分栏（NavigationMode.Split）效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/3OPDDB0tRCGoIT4zlj0EEg/zh-cn_image_0000002810363326.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bNMKEhbyTkqDMiiHfYEc_Q/zh-cn_image_0000002843857199.png)
      
 图3 自适应（NavigationMode.Auto）效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ve_ddq-GTJaD-C16HbsDlQ/zh-cn_image_0000002838523225.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/4QW0DgUWTUGbB6ZjsNUD4A/zh-cn_image_0000002843777217.gif)
      
 图4 根据高宽比自适应（NavigationMode.AUTO_WITH_ASPECT_RATIO）效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XMyqPdXwR5uylnQi1hwZaw/zh-cn_image_0000002810523322.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/93CEG6LnROqPUTRodmN2UA/zh-cn_image_0000002815737428.gif)
     
     
      []()[]()     
@@ -41,21 +41,21 @@ NavBarPosition.Start
      
 图5 系统语言为LTR时NavBarPosition.Start效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/Rvyou0mHQGiZRKn4ZVyeaQ/zh-cn_image_0000002838483255.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/JAI2ibznQ3SyO0Jo0DpKMw/zh-cn_image_0000002815577458.png)
      
 图6 系统语言为RTL时NavBarPosition.Start效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/iNJOAR_SRI6cOtDRtHD50w/zh-cn_image_0000002810363328.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/c8B5VcoVRd-hoUU2DOgXxw/zh-cn_image_0000002843857201.png)
      
 NavBarPosition.End
      
 图7 系统语言为LTR时NavBarPosition.End效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/7tY9hR6vTR2YddRD27zG2A/zh-cn_image_0000002838523227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IelZ-3RXTXm6rp8vb6VpBw/zh-cn_image_0000002843777219.png)
      
 图8 系统语言为RTL时NavBarPosition.End效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/UazyMdXtTuaHr1aH2iu8pw/zh-cn_image_0000002810523324.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/w_31VAsLTrSlJ4v8MZUcQw/zh-cn_image_0000002815737430.png)
     
     
      []()[]()     
@@ -65,11 +65,11 @@ NavBarPosition.End
      
 图9 enableDragBar为false效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/4YxNVHPTQyyBdQw_lCmLBA/zh-cn_image_0000002838483257.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/GuDcaCpiSSaQtpJJF8P58A/zh-cn_image_0000002815577460.png)
      
 图10 enableDragBar为true
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/nxIi2N8sRNOv4M02eJyfZg/zh-cn_image_0000002810363330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5QB_w-6qQzGjLTkUTQhW-g/zh-cn_image_0000002843857203.png)
     
     
      []()[]()     
@@ -256,4 +256,4 @@ struct Index {
      
 图11 运行效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LnNOKLjSQvmTj8N4hzdSIw/zh-cn_image_0000002838523229.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/LZ0YZwcYRzyz0yQU-Y_H8Q/zh-cn_image_0000002843777221.gif)

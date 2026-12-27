@@ -86,7 +86,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/oV-X-8xyTG2xs1JLAisfbg/zh-cn_image_0000002838523881.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/QFdE4VtYR5mrSvwbVzs2sw/zh-cn_image_0000002843777871.gif)
     
     
      []()[]()     
@@ -164,4 +164,4 @@ export default class EntryAbility extends UIAbility {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/li6XOFpyRSWm87L08Spw7g/zh-cn_image_0000002810523980.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/lgDzIkFNSpCF-dcgF2-QHg/zh-cn_image_0000002815738082.gif)

@@ -52,7 +52,7 @@ libdl：dlopen等动态链接器接口，当前在HarmonyOS中是一个链接，
 
 - 支持dlclose真实卸载动态库能力，musl的开源版本不支持。
 
-- 支持symbol-versioning功能。
+- 支持符号版本控制（symbol-versioning）功能。
 
 - dlopen支持直接加载zip包中未压缩的文件。
 
@@ -63,7 +63,7 @@ libdl：dlopen等动态链接器接口，当前在HarmonyOS中是一个链接，
 []()[]()
 #### APIAVAILABLE 兼容性版本保护
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/N1FcEHBOSkm_FlEX5u9syQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/AbB5RsnLQ4CziX9hQ_0-RQ/caution_3.0-zh-cn.png) 
  
 使用APIAVAILABLE特性，需要对强符号、弱符号、弱库等机制非常熟悉，而且要严格按照指导书步骤操作，否则可能存在运行期崩溃现象。
  
@@ -101,7 +101,7 @@ libdl：dlopen等动态链接器接口，当前在HarmonyOS中是一个链接，
 
 musl支持的字符集编码格式，以及受支持的别名。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/k09dZXrrQ1eN6vUzOaomRQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KjnhPD29QPOnQj7SFKQ7EA/caution_3.0-zh-cn.png) 
  
 在进行字符集编码格式转换时，请使用正确的源字符集编码格式，且目标字符集编码格式必须支持这些受转换的字符，否则转换失败。
  

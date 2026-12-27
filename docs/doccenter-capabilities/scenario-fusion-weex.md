@@ -4,7 +4,7 @@
 # Weex框架+H5接入智能填充
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/PTbrpPnSS029Qq6GVYVgEw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/C1q-4nXpSke4V-8HE_2peA/note_3.0-zh-cn.png) 
  
 目前仅支持已适配HarmonyOS的三方框架应用使用。
   
@@ -37,7 +37,7 @@
 []()[]()
 #### 效果图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/D35Y9M9pQeab2bIA7dFRow/zh-cn_image_0000002838485087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/R0fBW5K4Q0y9bdhoHxLWmQ/zh-cn_image_0000002843779049.png)
  
   
 []()[]()

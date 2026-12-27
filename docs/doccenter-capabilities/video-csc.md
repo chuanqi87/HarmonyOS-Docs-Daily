@@ -12,13 +12,13 @@
 - 
 视频编辑
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/iCVFw7vtTBmy2IY5j4g4aQ/zh-cn_image_0000002810524544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/cMXquwpLQwCb6rgxGTOcSQ/zh-cn_image_0000002815738646.png)
   
 
 - 
 视频分享
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vybQ8IMdS_6e-1bsB0sa6Q/zh-cn_image_0000002838484477.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/C-zXCdMvTJiPCGt1_vbHsA/zh-cn_image_0000002815578676.png)
   
 
 - 
@@ -28,7 +28,7 @@
  
 使用HDR Vivid视频直播连麦，且对端不支持HDR Vivid视频录制场景。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/uxozPuTRRC6Gan3eClURVg/zh-cn_image_0000002810364550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/vS2TihQzSgaweRGcg2LOKQ/zh-cn_image_0000002843858419.png)
   
 
   
@@ -589,7 +589,7 @@ ret = OH_VideoProcessing_GetSurface(videoProcessor, &inWindow);
 - 
 设置Surface。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/--2Md0SuSoOW8jwotDJ_vw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/jlD7uON9TgufGgxEXmxydQ/note_3.0-zh-cn.png) 
   
 可以通过XComponent等其他方式获取OHNativeWindow实例，具体参见[NativeWindows开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-window-guidelines)。
   

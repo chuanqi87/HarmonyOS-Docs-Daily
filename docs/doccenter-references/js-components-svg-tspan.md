@@ -6,7 +6,7 @@
 
 添加文本样式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kKR9s3GSRIOn2IkwMnsLig/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/JdWD10qvQj-cyJMf1bOv9A/note_3.0-zh-cn.png) 
  
 
 - 
@@ -112,7 +112,7 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/tHg1rVz7TwiCrxKxsO9LQQ/zh-cn_image_0000002838486317.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/8X0u4uj0RsiR1rK_VkvHTg/zh-cn_image_0000002843780279.png)
  
 属性动画示例
  
@@ -150,7 +150,7 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Sq7MWSDVQxet-nQv4S08UQ/zh-cn_image_0000002810366390.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Vch4aHweRmWQUintqab2_Q/zh-cn_image_0000002815740490.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -167,7 +167,7 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ly0m6WigSqamrwU0FLiL_Q/zh-cn_image_0000002838526289.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/XNkEH_UPReGyRwrLyk6Jaw/zh-cn_image_0000002815580520.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -183,7 +183,7 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/VZYT2QwgSrCZy6_8kjlmMA/zh-cn_image_0000002810526386.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/L8l_7ngQRmCjimbpnUv5yg/zh-cn_image_0000002843860261.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -206,4 +206,4 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/hOSEGTaDRQmTwFryw7anOQ/zh-cn_image_0000002838486319.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/kktb3uy-RWGj_n5otXFXgw/zh-cn_image_0000002843780281.gif)

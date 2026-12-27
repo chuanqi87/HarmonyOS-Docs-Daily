@@ -41,7 +41,7 @@ Circle(value?: { width?: string | number, height?: string | number })
 Circle({ width: 150, height: 150 })
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ewd2QxPaRc6caCDvFxdtqQ/zh-cn_image_0000002810523652.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/W8fVHynjSCm76apzZIc03A/zh-cn_image_0000002815737758.jpg)
       
      
     
@@ -127,7 +127,7 @@ struct ViewPort1 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/PmrawHFBTuWzPGrHZ-ciww/zh-cn_image_0000002838483587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/cbRh_lzwQmOAeMDWlUyfig/zh-cn_image_0000002815577788.png)
       
       
 -        
@@ -161,7 +161,7 @@ struct ViewPort2 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1SrJMTV1T9Gk_PvqAMpg9g/zh-cn_image_0000002810363660.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/imPQp5MSTPS0jUA4GMTAmw/zh-cn_image_0000002843857531.jpg)
       
       
 -        
@@ -195,7 +195,7 @@ struct ViewPort3 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/rz8ArrkLTtuiYzYatQkFXQ/zh-cn_image_0000002838523557.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/o4Ushi6iTUu1ovYYiiLw-g/zh-cn_image_0000002843777549.jpg)
       
      
     
@@ -203,7 +203,7 @@ struct ViewPort3 {
      []()[]()     
 #### 自定义样式
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/8JgNGBnwQlGGtkRFjflrWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/EXju-drbQhSNKpp84FscvQ/note_3.0-zh-cn.png)       
        
 示例通过commands来绘制路径，commands参数说明请参考[SVG路径描述规范](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-drawing-components-path#svg路径描述规范)。
       
@@ -224,7 +224,7 @@ Path()
   .strokeWidth(0)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/nrZVEMUzTW2ziP0auHu5Jw/zh-cn_image_0000002810523654.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/KP5kt4lQRICob3vl8weAPQ/zh-cn_image_0000002815737760.jpg)
       
       
 -        
@@ -239,7 +239,7 @@ Path()
   .stroke(Color.Red)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/AYyxSkAXQiynHM6HTvtGLA/zh-cn_image_0000002838483589.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/-D4wZkJmQmu55BNXz4oHqQ/zh-cn_image_0000002815577790.jpg)
       
       
 -        
@@ -256,7 +256,7 @@ Path()
   .strokeOpacity(0.2)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/upZ7G7a7S2O0PrNg2uhNEw/zh-cn_image_0000002810363662.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/jlpuG5BtSfSyQcTHB1JPRQ/zh-cn_image_0000002843857533.jpg)
       
       
 -        
@@ -274,7 +274,7 @@ Polyline()
   .strokeLineJoin(LineJoinStyle.Round)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/UTpheI6NTPiqGtZjYINqwg/zh-cn_image_0000002838523559.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/7mpZf6XuSnO_1Vbe4rSwDg/zh-cn_image_0000002843777551.jpg)
       
       
 -        
@@ -307,7 +307,7 @@ Polyline()
   .strokeMiterLimit(1.42)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hXA7JytpQrWD4JxFuXpBOA/zh-cn_image_0000002810523656.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1tyl1OYNT428oYpOJcQs2w/zh-cn_image_0000002815737762.jpg)
       
       
 -        
@@ -323,7 +323,7 @@ Circle()
   .stroke(Color.Black)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/X1JMl4eYSOmtpwfPyGtCzg/zh-cn_image_0000002838483591.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/PuoRkR0lQHmm4Nym191xeQ/zh-cn_image_0000002815577792.png)
        
 ```TypeScript
 // 关闭抗锯齿
@@ -336,13 +336,13 @@ Circle()
   .antiAlias(false)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/EQMt1EJCS7iWwFDtMeS8FQ/zh-cn_image_0000002810363664.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/NaMl3z6UTgqTS-s2hZUY5A/zh-cn_image_0000002843857535.jpg)
       
       
 -        
 通过[mesh](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-drawing-components-shape#mesh8)设置网格效果，实现图像局部扭曲。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/j6bXK0JgTD6tAlGiCfXiUg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/jkO7pVS1TIGqRhosPEWgUQ/note_3.0-zh-cn.png)         
          
 示例通过commands来绘制路径，commands参数说明请参考[SVG路径描述规范](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-drawing-components-path#svg路径描述规范)。
         
@@ -494,7 +494,7 @@ struct Mesh {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/cYxdFkE2RQCL4fS3_eT_tQ/zh-cn_image_0000002838523561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/DzxOcSYbSUebnYi6kIO7AQ/zh-cn_image_0000002843777553.png)
       
      
     
@@ -508,7 +508,7 @@ struct Mesh {
      
 在Shape的(-80, -5)点绘制一个封闭路径，填充颜色rgb(213, 213, 213)，线条宽度3，边框颜色rgb(39, 135, 217)，拐角样式锐角（默认值）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/9Grm6tzHQKeMh1QYI5Po9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/kDulCjiwQcmEqLBSPQxd4A/note_3.0-zh-cn.png)       
        
 示例通过commands来绘制路径，commands参数说明请参考[SVG路径描述规范](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-drawing-components-path#svg路径描述规范)。
       
@@ -539,7 +539,7 @@ struct ShapeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/2ydXSESRSXyzaX9NdVC-HQ/zh-cn_image_0000002810523658.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/BRdz6xslTzqRYVbqmxQ29Q/zh-cn_image_0000002815737764.png)
     
     
      []()[]()     
@@ -547,7 +547,7 @@ struct ShapeExample {
      
 绘制一个直径为150的圆，和一个直径为150、线条为红色虚线的圆环（宽高设置不一致时以短边为直径）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/D7p1MwOpSi2-26hjeTliUQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/dDyk3_ONR_KilEWN9PyTfw/note_3.0-zh-cn.png)       
        
 本示例通过strokeDashArray属性设置边框间隙来实现红色虚线的圆环，strokeDashArray属性参考[strokeDashArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-drawing-components-common#strokedasharray)。
       
@@ -575,13 +575,13 @@ struct CircleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ZiUkdzdRRkWrFXsMLLJeJA/zh-cn_image_0000002838483593.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/d18ht_v_Tsq8r3-IJyAyzQ/zh-cn_image_0000002815577794.jpg)
     
     
      []()[]()     
 #### [h2]UI视觉属性作用效果
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/U3dERe41S3OrOkbqULcCkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/KRF8X1Y1RReMEsWcOSYvSw/note_3.0-zh-cn.png)       
        
 [backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)、[linearGradient](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-gradient-color#lineargradient)等通用属性作用于组件的背景区域，而不会在组件具体的内容区域生效。
       
@@ -604,4 +604,4 @@ struct CircleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ucCVzIdxTPqBN4_Gwq5ZqQ/zh-cn_image_0000002810363666.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/GZfjd9zvRkyhVg9jImDCSQ/zh-cn_image_0000002843857537.jpg)

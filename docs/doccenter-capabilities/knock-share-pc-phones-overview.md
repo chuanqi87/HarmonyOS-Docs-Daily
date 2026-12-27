@@ -11,7 +11,7 @@ Share Kit支持Phone和PC/2in1之间的碰一碰分享。利用PC/2in1设备的�
  
 从6.1.0(23)版本开始，支持Phone与Tablet设备之间的碰一碰分享。支持机型的产品型号也可以参考[社区问答贴](https://developer.huawei.com/consumer/cn/forum/topic/0204230812498813456?fid=0104164651529951067)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/DJiC-P2XRwKptpxKHwBp-w/zh-cn_image_0000002810525170.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/QgX_nFdZQ1y7pSE-yh4rjg/zh-cn_image_0000002843859045.gif)
  
   
 []()[]()
@@ -21,13 +21,13 @@ Share Kit支持Phone和PC/2in1之间的碰一碰分享。利用PC/2in1设备的�
 - 
 PC/2in1设备作为数据接收端
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/IziwvkjeR0utKXNSM5zXUA/zh-cn_image_0000002838485115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/tlGGKmN1TQ6_f8owgsU0yg/zh-cn_image_0000002843779077.png)
   
 
 - 
 PC/2in1设备作为数据发送端
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/3JS-XQWrTEW5QJe4pePfdw/zh-cn_image_0000002810365188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/VuBHrylkSvmBVoKsEktmEw/zh-cn_image_0000002815739286.png)
   
 
  
@@ -65,7 +65,7 @@ PC/2in1设备作为数据发送端
 - 
 仅支持直板手机或折叠手机直板态与PC/2in1屏幕碰一碰分享。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/JZIytMAET-moJkfuhG5Mpg/zh-cn_image_0000002838525087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/hFTc5LoyQIiQFe6c9Wfa_w/zh-cn_image_0000002815579316.png)
   
 
 - 
@@ -75,25 +75,25 @@ PC/2in1设备作为数据发送端
 - 
 手机与PC/2in1屏幕俯视夹角应≤5°。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/z08PlLCeRNSWt0zLSy9IXQ/zh-cn_image_0000002810525184.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/SOCUtosyRWGdOA7qrqYCjg/zh-cn_image_0000002843859059.png)
   
 
 - 
 手机与PC/2in1屏幕侧视夹角应＞35°。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/eJ8Zht7-TLGK8UeUD8zhlA/zh-cn_image_0000002838485117.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/M35LL4_zSqirgPf2HeIWbA/zh-cn_image_0000002843779079.png)
   
 
 - 
 手机与PC/2in1屏幕正视夹角应≤25°。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/bMxer4MmSI2Z5gUxF5WZEA/zh-cn_image_0000002810365190.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/71HSoHTCRQ2D4-qBCbWZjQ/zh-cn_image_0000002815739288.png)
   
 
 - 
 手机不能超出PC/2in1设备屏幕。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/-TCzWXTQR7qrvYTotpbNKA/zh-cn_image_0000002838525089.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/npiEbb0IRTSTy3D0ZRV6AA/zh-cn_image_0000002815579318.png)
   
 
   

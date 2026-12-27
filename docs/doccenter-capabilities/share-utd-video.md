@@ -14,7 +14,7 @@
 - 
 目标应用接收时，可便捷地处理视频内容。例如：将一个视频分享给畅连，发送给畅连好友。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/kJ9C-HW1R3yjG0xgM5YEhQ/zh-cn_image_0000002838485107.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JDbmOSlQQG2B5qPotgtGUw/zh-cn_image_0000002843779069.png)
   
 
   
@@ -72,7 +72,7 @@ let shareData: systemShare.SharedData = new systemShare.SharedData({
 });
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/5X2WRo_aSkWrjjXQlfYYRw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/8azHMZGST3qd7-zoZD77Ng/note_3.0-zh-cn.png) 
   
 沙箱路径可通过[fileUri.getUriFromPath](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fileuri#fileurigeturifrompath)方法获取文件URI。
   

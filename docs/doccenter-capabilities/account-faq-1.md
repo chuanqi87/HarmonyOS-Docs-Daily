@@ -46,13 +46,13 @@ client_id配置错误（例如：错配成项目的Client ID）。
 - 
 检查module type为entry的模块下的module.json5配置文件中的Client ID是否正确，请参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-client-id)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ErP6mLweS0Or9VAjP2h2IA/zh-cn_image_0000002810524730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/22EOW9eTQ4m1kGwTRFT1hg/zh-cn_image_0000002815738832.png)
   
 
 - 
 检查HarmonyOS 开发者中心上是否正确配置应用的指纹证书，详情请见[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933#section7398154810570)。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Qt4ybpbtSRqjpDMR5IQriQ/zh-cn_image_0000002810364714.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/eOkoM9V4RpqM9au18qZEog/zh-cn_image_0000002843858583.png)
   
 
 - 
@@ -68,11 +68,11 @@ client_id配置错误（例如：错配成项目的Client ID）。
  
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kWL64XBBRESs1JT7D2Wxug/zh-cn_image_0000002838484639.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/6lANZPYqSgmv4J7BJJOxwQ/zh-cn_image_0000002815578838.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/bJRHrOqJQymEzNQpbInH4Q/zh-cn_image_0000002810364712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/jTR4uwrVRCKK8McIlJnaIg/zh-cn_image_0000002843858581.png)
   
 
 - 

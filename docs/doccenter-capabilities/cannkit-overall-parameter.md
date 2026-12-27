@@ -4,7 +4,7 @@
 # ATC参数
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/wMlpjsZgRfKmKD7iyi7FhQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/417WfTvQQ6mo-1KT6o6n0w/note_3.0-zh-cn.png) 
  
 
 - 
@@ -227,10 +227,12 @@ input_name必须是转换前的网络模型中的节点名称。
  
   硬件强相关Davinci模型，仅可在--soc_version指定的平台部署
    | 否  | om 
+ 
+ | save_weights_as_external_data  | 将模型权重保存为外部数据。  | 否  | false 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/vNBBexjvSVCj-sI1oOHo_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/sjEBjfVnTCGpkWo32uS9Ng/note_3.0-zh-cn.png) 
  
 当前只支持下表列出的情况。
   

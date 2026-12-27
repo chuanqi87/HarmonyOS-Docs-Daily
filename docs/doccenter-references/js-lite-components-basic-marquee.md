@@ -6,7 +6,7 @@
 
 跑马灯组件，用于展示一段单行滚动的文字。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/lIMdo4htQiKApQBhmkyIAg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/y4ncXHWEQ7m2ULnee05ctg/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -201,4 +201,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/L_4z7HlgSDuZydI8SPEb1A/zh-cn_image_0000002838486481.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/SdO7Sxt-TjKnizmr_P4KaQ/zh-cn_image_0000002843780443.gif)

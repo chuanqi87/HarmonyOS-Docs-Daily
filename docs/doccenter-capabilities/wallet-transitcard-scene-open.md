@@ -11,7 +11,7 @@
      
 交通卡的开通过程分为：获取卡片开通入口、确认卡片是否支持添加、生成并支付订单和完成添卡四个步骤，如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/AEc5JIYAQq-psBfg2-heBQ/zh-cn_image_0000002810365206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/e4xyDZo9TVKfKpIHns1J8w/zh-cn_image_0000002815739304.png)
     
     
      []()[]()     

@@ -135,31 +135,31 @@ struct PurchaseMovieTicketsIntentPage {
 - 
 打开CodeGenie插件：在DevEco Studio右侧边栏点击CodeGenie或输入快捷键Alt/Option+U，可以进入DevEco CodeGenie。若使用非最新版本的DevEco Studio，可通过[下载中心](https://developer.huawei.com/consumer/cn/download/deveco-codegenie)获取并使用相关功能，具体请参考[插件获取及安装](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-codegenie#section18337533718)。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pgA8MsmcQxaIcwlLhhl-BA/zh-cn_image_0000002838485251.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/7DsZScQ6S1yP68Dl1RKYYA/zh-cn_image_0000002843779213.png)
   
 
 - 
 框选想要接入意图框架功能的代码。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/_Hoz8JnNTLW6JcQ0aOqdSQ/zh-cn_image_0000002810365324.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/YsVCzGX9TlKSLJYteXG6LQ/zh-cn_image_0000002815739422.png)
   
 
 - 
 在选中的代码块上右键CodeGenie > Insight Intent，选择适合的装饰器。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/nkkEQi0tTNGTDz-zjRN4RA/zh-cn_image_0000002838525223.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/V7EZkhjEQPulLzgfqWMQMA/zh-cn_image_0000002815579452.png)
   
 
 - 
 在DevEco CodeGenie对话框中对意图定义，功能，参数等进行描述。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/zV4bgchiRC-t2cQVPTZp5Q/zh-cn_image_0000002810525320.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/9FmglGCnRzeUB5nEdy__gQ/zh-cn_image_0000002843859195.png)
   
 
 - 
 回车或者点击发送按钮，即可生成对应的装饰器内容。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/YhBbIt8fRVCg2sQLXWvdQg/zh-cn_image_0000002838485253.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/7cYqqmk6SLWshcbsQZGDNw/zh-cn_image_0000002843779215.png)
   
 
 - 
@@ -167,8 +167,8 @@ struct PurchaseMovieTicketsIntentPage {
   
  插入前：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/03BDs3okTDS8Q4IFGLTiIw/zh-cn_image_0000002810365326.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-s9LvrsaSFqmn4MqM45F4g/zh-cn_image_0000002815739424.png)
   
  插入后：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/D4QVqcuCS6idMhVeABJxuw/zh-cn_image_0000002838525225.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/aUlhMAaPTZyJtlrBa6M7fw/zh-cn_image_0000002815579454.png)

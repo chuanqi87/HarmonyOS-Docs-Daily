@@ -6,7 +6,7 @@
     
 photoAccessHelper提供用户相册相关的接口，支持查询和重命名相册，以及添加和删除相册中的图片和视频资源。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/I9L_zZDWQ0WEIsahWLxqOg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/_fmnz2auR_KU-MWyHOLmRw/note_3.0-zh-cn.png)      
       
 在进行功能开发前，请查阅[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-preparation)，了解如何获取相册管理模块实例和申请相关权限。
       
@@ -186,7 +186,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
       
 - 调用[FetchResult.getFirstObject](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-fetchresult#getfirstobject-1)接口获取第一个用户相册。
       
-- 调用[PhotoAccessHelper.getAssets](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-photoaccesshelper#getassets)接口获取图片资源。
+- 调用[PhotoAccessHelper.getAssets](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-photoaccesshelper#getassets-1)接口获取图片资源。
       
 - 调用[FetchResult.getFirstObject](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-fetchresult#getfirstobject-1)接口获取第一张图片。
       

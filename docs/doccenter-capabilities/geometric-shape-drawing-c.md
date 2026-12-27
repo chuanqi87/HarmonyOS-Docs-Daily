@@ -113,7 +113,7 @@ OH_Drawing_PenDestroy(pen);
      
 效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/FcGsv7NXSOmWm8TP57Dw4w/zh-cn_image_0000002838484541.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/y7ELieVgQSibhz7GerOsZw/zh-cn_image_0000002815578740.png)
     
     
      []()[]()     
@@ -163,7 +163,7 @@ OH_Drawing_RectDestroy(rect);
      
 效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/hjTbp2xWShOSCqTYXF4QrQ/zh-cn_image_0000002810364614.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fJrXz7_aQsWttjjrgxOmGg/zh-cn_image_0000002843858483.png)
     
     
      []()[]()     
@@ -209,7 +209,7 @@ OH_Drawing_PointDestroy(point);
      
 效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/kdVvRPdGSRiNETWcmwYKOg/zh-cn_image_0000002838524511.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/CF2fWvkTRR-f-_vEl_Jewg/zh-cn_image_0000002843778503.png)
     
     
      []()[]()     
@@ -286,7 +286,7 @@ OH_Drawing_PathDestroy(path);
      
 效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/pxwYdAWNQguqM_0iOqngZw/zh-cn_image_0000002810524610.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/m8-yNOdQQca_qKigupZFHg/zh-cn_image_0000002815738712.png)
     
     
      []()[]()     
@@ -328,7 +328,7 @@ OH_Drawing_RectDestroy(rect2);
      
 效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/qqgEc-WvQUy4ufSilZGKiA/zh-cn_image_0000002838524501.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ka37xG82T6yhqAOMc_qXpw/zh-cn_image_0000002843778493.jpg)
     
     
      []()[]()     
@@ -357,7 +357,7 @@ OH_Drawing_RectDestroy(rect);
      
 效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/lzu8QYw5QT2MpgV4rqdkIw/zh-cn_image_0000002838484543.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/njGch76UQb-kz4YclM7SAw/zh-cn_image_0000002815578742.png)
     
     
      []()[]()     
@@ -404,7 +404,7 @@ OH_Drawing_RoundRectDestroy(roundRect);
      
 效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/52c3Iqg4R1G1d7pKxThOGw/zh-cn_image_0000002810364616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/X7PGJC4OQyyc6vbt-Ywo3Q/zh-cn_image_0000002843858485.png)
     
     
      []()[]()     

@@ -6,7 +6,7 @@
     
 webNativeMessagingExtensionManager模块是ArkWeb提供的Web原生消息扩展管理模块，用于在应用侧（调用方）发起并管理到[WebNativeMessagingExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-web-webnativemessagingextensionability)的连接。开发者可通过[connectNative](#webnativemessagingextensionmanagerconnectnative)方法指定目标扩展Ability并建立连接，通过返回的连接ID与[WebExtensionConnectionCallback](#webextensionconnectioncallback)监听连接建立、断开及失败事件，也可通过[disconnectNative](#webnativemessagingextensionmanagerdisconnectnative)主动释放连接。该模块适用于浏览器扩展与应用通信的场景；使用前需申请[ohos.permission.WEB_NATIVE_MESSAGING](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionweb_native_messaging)权限，且仅在Stage模型下可用。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/9vV8Mn-mQPaKgPaiTCE6Wg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/AROT0hzfQN6pHSxz3jsoiQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 21开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -59,9 +59,9 @@ Native Messaging的错误列表。
                       
           | PERMISSION_DENY          | 17100203          | 由于缺少ohos.permission.WEB_NATIVE_MESSAGING，权限被拒绝。        
         
-          | WANT_CONTENT_ERROR          | 17100202          | Want内容无效。        
+          | WANT_CONTENT_ERROR          | 17100202          | 所需内容无效。        
         
-          | INNER_ERROR          | 17100201          | 表示有内部错误发生。        
+          | INNER_ERROR          | 17100201          | 原生消息的内部错误。        
              
      
     

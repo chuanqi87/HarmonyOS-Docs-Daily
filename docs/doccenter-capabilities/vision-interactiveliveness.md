@@ -11,7 +11,7 @@
      
 动作活体检测支持实时捕捉人脸，需要用户配合做指定动作就可以判断是真实活体，还是非活体攻击（比如：打印图片、人脸翻拍视频以及人脸面具等）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/7Cuv_8SKRZGqBk5ZXTT-_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/YCBFUWxwT-Km18Z7BrTToA/note_3.0-zh-cn.png)       
        
 活体检测是一项纯端侧算法、试用期免费的系统基础服务，推荐开发者使用在考勤打卡、辅助登录和实名认证等低危业务场景中。活体检测减少动作数量或者指定特定动作会降低其安全性，增加被攻破的风险。
        
@@ -21,11 +21,11 @@
      
 图1 权威认证增强级检测报告
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/MKOpQM6mTmChEVQMdCZA8w/zh-cn_image_0000002810365362.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/mAbapz40Q5urewJgup64TQ/zh-cn_image_0000002815739460.png)
      
 图2 活体检测示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/oE4uONy-QwOugmR4CCdkig/zh-cn_image_0000002838525261.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Edlb0O95S5KdYf4lhbSx_Q/zh-cn_image_0000002815579490.png)
     
     
      []()[]()     

@@ -227,9 +227,9 @@ urpcStubCreate(config: UrpcInitConfiguration, funcList: string | string[]): Prom
 
  | 错误码ID  | 错误信息 
   
- | 201  | Permission denied. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section201-权限校验失败)  | Permission denied. 
  
- | 401  | Parameter error. 
+ | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. 
  
  | 10079100998  | Function name error. 
   

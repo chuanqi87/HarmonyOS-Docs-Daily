@@ -51,7 +51,7 @@ AI识图特性中的AIButton与图片中是否有文本存在关联，显性的�
      
 图1 AI识图示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/sTO2l46-R_idUEWWR63Ilg/zh-cn_image_0000002838485291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/L_F8m_rEQkiRq8hq4OAS1g/zh-cn_image_0000002843779253.png)
     
     
      []()[]()     

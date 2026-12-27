@@ -79,7 +79,7 @@ iap支付出现错误码1001860003无效的商品信息提示，如何解决？
 
 - 排查是否使用手动签名，并配置公钥指纹，详情参考官方文档：[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview#条件必选添加公钥指纹)；
 
-- 应用内购买服务开关是否开通，可参考官方文档：[打开应用内购买服务(HarmonyOS 5) API开关](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/switch-0000001958955097)；Q：调用iap.finishPurchase报错误码1001860052如何解决？A：由于未拥有该商品，发货失败。处理办法请参考[1001860052](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-iap#section1001860052-由于未支付该商品发货失败)。
+- 应用内购买服务开关是否开通，可参考官方文档：[打开应用内购买服务(HarmonyOS 5) API开关](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/switch-0000001958955097)；
 
  
  

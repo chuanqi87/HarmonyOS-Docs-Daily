@@ -95,7 +95,7 @@ ArkTS是优选的主力应用开发语言，围绕应用开发在[TypeScript](ht
      
 图1 整体架构图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/gXu1eciyR5iFtfhveXK-_w/zh-cn_image_0000002810523040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/H4Khvj3HR8CnNSeqwLCnOA/zh-cn_image_0000002843856921.png)
      
       
 -        

@@ -4,7 +4,7 @@
 # popup
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Lbt7hq_sS1utcBQB5SA3HA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/joy6qJNcRZeJrl_5BXpzpw/note_3.0-zh-cn.png) 
  
 从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -63,7 +63,7 @@ popup相对于目标元素的位置。可选值为：
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/O4Lo7oy-QvWvDmZ-RpRqdA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/PH8vI39WSuCjt6J9kVm9sQ/note_3.0-zh-cn.png) 
  
 
 - 不支持focusable属性。
@@ -85,7 +85,7 @@ popup相对于目标元素的位置。可选值为：
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Ooad9BvKQgCWTBX5wYzbyg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/fqUQqbrWQlqEbBs-XEIEjg/note_3.0-zh-cn.png) 
  
 
 - 不支持position相关样式。
@@ -123,7 +123,7 @@ popup相对于目标元素的位置。可选值为：
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/UMbY8a90Ssyg7pLV8-wgwg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/aRQ1zuLFSjqdF5FZ8uRNiw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -202,4 +202,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fph9db8FSIKUoszExnlq1g/zh-cn_image_0000002810526322.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/0VDd18e5SFKEXPrlo7aLFg/zh-cn_image_0000002843860197.png)

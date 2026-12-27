@@ -4,7 +4,7 @@
 # qrcode
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Fks2wlLOTEOrHlkWi-pNgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/sMY00PzFRhGHuEK01pq1iQ/note_3.0-zh-cn.png) 
  
  从API version 5开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -61,7 +61,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/_rt2rw_rRem0LzlvPG0VTA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/RT5lAk5ySIG8XrS9AqaIhQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -159,4 +159,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/OBmqpS2HT-yIhCnFUH5PqA/zh-cn_image_0000002838486269.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/eWdwERDgQfO5B7D_AZ5iWw/zh-cn_image_0000002843780231.gif)

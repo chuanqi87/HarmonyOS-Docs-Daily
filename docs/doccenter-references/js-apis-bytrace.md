@@ -6,7 +6,7 @@
 
 本模块提供了追踪进程轨迹的能力，用于应用性能分析场景。开发者可以通过性能打点来追踪关键代码段的执行时间，定位性能瓶颈，优化应用性能。适用于应用启动耗时分析、业务流程性能监控、帧率分析等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/abt_o802Tqut3Li54HK1nQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/F8Saly_iQHm4wY2PKJlhRA/note_3.0-zh-cn.png) 
  
 
 - 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -31,12 +31,12 @@ startTrace(name: string, taskId: number, expectedTime?: number): void
  
 标记一个时间片跟踪任务的开始。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/-FY3KPbLScu71AjLk1WtGQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/DF8KqPgBTn63xIz9nDK7Bg/note_3.0-zh-cn.png) 
  
 
 - 如果有多个相同name的任务需要追踪或者对同一个任务要追踪多次，并且这些跟踪任务会同时被执行，则每次调用startTrace的taskId必须不一致。如果具有相同name的跟踪任务是串行执行的，则taskId可以相同。在下面bytrace.finishTrace的示例中会举例说明。
 
-- 从API version 7开始支持，从API version 8开始废弃。建议使用[startTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter#hitracemeterstarttrace)替代。
+- 从API version 7开始支持，从API version 8开始废弃。建议使用[startTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter#hitracemeterstarttrace)替代。
 
   
 
@@ -72,12 +72,12 @@ finishTrace(name: string, taskId: number): void
  
 标记一个时间片跟踪事件的结束。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/uquFTDfOQIKjSD8IT6E3OQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ZQIgpUpsQbCOkeGTWaQMEQ/note_3.0-zh-cn.png) 
  
 
 - finishTrace的name和taskId必须与流程开始的startTrace对应参数值一致。
 
-- 从API version 7开始支持，从API version 8开始废弃。建议使用[finishTrace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter#hitracemeterfinishtrace)替代。
+- 从API version 7开始支持，从API version 8开始废弃。建议使用[finishTrace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter#hitracemeterfinishtrace)替代。
 
   
 
@@ -132,9 +132,9 @@ traceByValue(name: string, count: number): void
  
 标记预追踪耗时任务的数值变量，该变量的数值会不断变化。traceByValue可独立使用，用于记录某个数值变量的变化轨迹。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8Jf1h6ERTUOBw0hNQKO4hQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/1PiJHH04Tg-RxImFYFh1Eg/note_3.0-zh-cn.png) 
  
-从API version 7开始支持，从API version 8开始废弃。建议使用[traceByValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter#hitracemetertracebyvalue)替代。
+从API version 7开始支持，从API version 8开始废弃。建议使用[traceByValue()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter#hitracemetertracebyvalue)替代。
   
 
  

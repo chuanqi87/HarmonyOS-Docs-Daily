@@ -9,7 +9,7 @@
      []()[]()     
 #### 约束与限制
      
-从5.1.0(18)开始，管理AR会话支持部分Phone、部分Tablet设备。并且从6.1.0(23)版本开始，新增支持TV设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-preparations#硬件要求)判断设备是否支持。
+从API版本5.1.0(18)开始，管理AR会话支持部分Phone、部分Tablet设备。并且从API版本6.1.0(23)版本开始，新增支持TV设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-preparations#硬件要求)判断设备是否支持。
     
     
      []()[]()     
@@ -45,7 +45,7 @@ AR会话主要依赖[ARViewContext](https://developer.huawei.com/consumer/cn/doc
      []()[]()     
 #### 开发步骤
      
-对于使用ArkTS的任何AR应用，从6.1.0(23)开始，AREngine对于任何AR特性，都可以通过[arViewController.isARTypeSupported](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-api-arviewcontroller#arviewcontrollerisartypesupported)接口来查询当前设备是否支持该特性，当判断该设备支持特性后，进行之后的开发工作。
+对于使用ArkTS的任何AR应用，从API版本6.1.0(23)开始，AREngine对于任何AR特性，都可以通过[arViewController.isARTypeSupported](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-api-arviewcontroller#arviewcontrollerisartypesupported)接口来查询当前设备是否支持该特性，当判断该设备支持特性后，进行之后的开发工作。
      
 首先需要创建一个AR会话[ARViewContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-api-arviewcontroller#arviewcontext)，用于管理AR Engine的系统状态。
     
@@ -240,6 +240,6 @@ private async stopARView(): Promise<void> {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/y_556wmsTFK06P6Yfgge6w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/wvtYwYblSpiOh3kZ3N1_4g/note_3.0-zh-cn.png)       
        
 组件生命周期的方法，除[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)、[aboutToDisappear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttodisappear)、[onPageShow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#onpageshow)、[onPageHide](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#onpagehide)外，还可以使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)的[页面生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-navdestination#页面生命周期)所示方法，开发者可根据需要进行选择。

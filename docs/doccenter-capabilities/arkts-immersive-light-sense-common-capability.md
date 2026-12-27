@@ -4,7 +4,7 @@
 # 沉浸式系统材质视效
    
     
-本文介绍如何按场景定制沉浸式系统材质的视效，包括设置沉浸式系统材质反色、为沉浸式系统材质赋色、设置沉浸式系统材质交互效果以及设置沉浸式系统材质阴影效果。
+从API版本26.0.0开始，支持按场景定制沉浸式系统材质的视效，包括设置沉浸式系统材质反色、为沉浸式系统材质赋色、设置沉浸式系统材质交互效果以及设置沉浸式系统材质阴影效果。
     
      []()[]()     
 #### 设置沉浸式系统材质反色
@@ -81,7 +81,7 @@ struct PageMaterialReverse {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/OFfQ2dp0RDuVzX6GBG-xrg/zh-cn_image_0000002838483581.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/w41LxsMBR1-VkKnMePQriQ/zh-cn_image_0000002815577782.gif)
     
     
      []()[]()     
@@ -89,7 +89,7 @@ struct PageMaterialReverse {
      
 通过[ImmersiveOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uimaterial#immersiveoptions)中的[materialColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uimaterial#immersiveoptions)参数，可为材质滤镜再混合一层纯色效果，用于色调表达或降低折射的可见程度。该颜色需要带有一定的透明度，传入纯不透明颜色（如Color.Red或'#FFFF0000'）会遮挡材质滤镜效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ZxeL-T5eRsKkDvjwAf6z1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/KDJuKa98Sz2lzvMYTuKbZA/note_3.0-zh-cn.png)       
        
 materialColor参数对所有档位的算力设备均生效。在高算力和中算力设备上，该参数为材质滤镜再混合一层纯色效果；在低算力设备上，该参数作为背景色[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)属性值。
       
@@ -144,7 +144,7 @@ struct MaterialColorExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/owh1W0BYSPC3j9G3NOODWQ/zh-cn_image_0000002810363654.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/tZQcsrVfQvmSu5ZaOIk3fw/zh-cn_image_0000002843857525.jpg)
     
     
      []()[]()     
@@ -207,7 +207,7 @@ struct MaterialInteractiveLightExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/uQPpFbgsTU6ItXiAO4i-TA/zh-cn_image_0000002838523551.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/69vsIr5mRae-rydgZDK9NQ/zh-cn_image_0000002843777543.gif)
     
     
      []()[]()     
@@ -265,4 +265,4 @@ struct CustomShadowExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/nTIGOT6gTBu5cQIZ1Ho52Q/zh-cn_image_0000002810523648.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/8S0aWfoATEyoCQZiXfx6tw/zh-cn_image_0000002815737754.jpg)

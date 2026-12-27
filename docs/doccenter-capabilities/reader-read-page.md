@@ -9,7 +9,7 @@ Reader Kit提供的阅读页组件ReadPageComponent，支持对标准的txt和�
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/6mMY0uUmRziEiZTr1CHWPw/zh-cn_image_0000002838525039.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/26mYrcf-TIKHos9emM8Fkw/zh-cn_image_0000002815579268.png)
     
     
      []()[]()     

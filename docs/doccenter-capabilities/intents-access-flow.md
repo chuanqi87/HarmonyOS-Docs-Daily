@@ -4,7 +4,7 @@
 # Intents Kit接入流程
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/VGp4YyguQZeYkcaMAUKsvw/zh-cn_image_0000002810365308.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/P6w-zJVgSq2KDYzX7M-HbA/zh-cn_image_0000002815739406.png)
  
 阶段一：意向
   
@@ -24,7 +24,7 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，选择“开发与服务”，在项目列表选择项目。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/5u8rwyMSSCe9DKXoHRCaWA/zh-cn_image_0000002838525207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ssJ1vR-yQSC4xTdel6czdg/zh-cn_image_0000002815579436.png)
   
 
 - 
@@ -34,19 +34,19 @@
 - 
 进入“项目设置 > 开放能力管理”页面，点击“意图框架”对应能力的“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/QyFY6LQpSr6NsFBWEFOmwg/zh-cn_image_0000002810525304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/TcpH-ICLS4C_Y39QuYTv6Q/zh-cn_image_0000002843859179.png)
   
 
 - 
 参考“申请原因”中的模版，提供必要的申请信息，然后点击“提交”按钮。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/94Z7PrICRceJlgtB7kBZPQ/zh-cn_image_0000002838485237.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Mfz_jYDuRiOLTIL0RNlhfg/zh-cn_image_0000002843779199.png)
   
 
 - 
 返回“开放能力管理”页面，原“申请”变为“申请中”，1~3个工作日内反馈申请结果。申请结果请留意互动中心的“服务开通申请”信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/1u1Q3RZpTyqFihSbWdkr8g/zh-cn_image_0000002810365310.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/QbvOMjmwTz-dVvj9f_k5nQ/zh-cn_image_0000002815739408.png)
   
 
  

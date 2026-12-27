@@ -17,19 +17,19 @@
 - 
 登录[华为开发者联盟](https://developer.huawei.com/consumer/cn/) ，选择“管理中心 > 生态服务 > 智慧服务 > 小艺开放平台”，在管理中心找到小艺开放平台。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_ghGqerDQZaB-ZejrFXauw/zh-cn_image_0000002810525336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/CTof1couTUG8p3bY4xHeGA/zh-cn_image_0000002843859211.png)
   
 
 - 
 点击“立即体验”按钮，进入项目管理页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/mzWL35dtSFeQXIFzMZ0Mng/zh-cn_image_0000002838485269.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/aldjxsWBREmWNOVAxYoI2Q/zh-cn_image_0000002843779231.png)
   
 
 - 
 在资源库中点击“意图框架”页签，即可到达意图注册配置操作入口。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/czvD-CtlSyKXdvPy1xP17g/zh-cn_image_0000002810365342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/j5RbDNDqQSOdTIlcsCZKYA/zh-cn_image_0000002815739440.png)
   
 
   
@@ -37,29 +37,29 @@
 - 
 选择意图集：携有意图声明文件的应用在AGC正式上架后可自动生成一条草稿态的记录，记录中包含开发者在意图配置文件中声明的所有端侧意图。如果本次接入意图框架也涉及到使用云侧意图，则需要在意图集内手动进行云侧意图的配置（配置方式参考下文意图配置部分）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/TCZQFnfNRb2rDNve1FhCsA/zh-cn_image_0000002838525241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/uIlXyLP5SjWK7UucgPqSOg/zh-cn_image_0000002815579470.png)
   
 
 - 
 基本信息编辑：点击对应的意图集记录的“编辑”按钮，进入基本信息编辑页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/zgV-pGx3SmaN_3suIcrReQ/zh-cn_image_0000002810525338.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/MVdGoJSiRRCbEF-tDT0v_A/zh-cn_image_0000002843859213.png)
   
 此处的版本号和版本描述为智慧分发配置的版本信息，用于开发者记录和识别智慧分发配置版本变更，与APP软件包版本无关，意图注册名称与APP名称保持一致。开发者补充完基本信息后点击“保存”即可。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Vp3jyxAJQbmmcTkMF0DvrQ/zh-cn_image_0000002838485271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/BOnx0zD0RYa8xBOkLCJTVw/zh-cn_image_0000002843779233.png)
   
 
 - 
 意图配置：切换至“意图”页签，点击“保存”会触发刷新，需检查接入特性所依赖的全量意图是否在此页面都已列出。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/w8KUt7_MR6ueMEddBIUsmg/zh-cn_image_0000002810365344.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/t1apMhVkS4e150-kMyJsoQ/zh-cn_image_0000002815739442.png)
   
 
 - 
 端侧意图：“端云类型”为端侧的意图，在APP软件包中定义，此处会自动呈现。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/shsxpb-hTkKldESYl-oTPw/zh-cn_image_0000002838525243.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/vLewIS3gTBSb9nDjGYGwJA/zh-cn_image_0000002815579472.png)
   
 
 - 
@@ -69,19 +69,19 @@
 - 
 点击“添加”，进行意图新增。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/WNTAfYU3RECxuVg7pz0Okg/zh-cn_image_0000002810525340.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/CjnsfLRgT--RwZWPG78uQQ/zh-cn_image_0000002843859215.png)
   
 
 - 
 选择云侧意图分类，搜索意图名称，勾选所需意图进行添加。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/fgXbP4I1TH-t7cDdTdW7Qg/zh-cn_image_0000002838485273.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/xdAkULtyTm--qCigSN_AaQ/zh-cn_image_0000002843779235.png)
   
 
 - 
 添加完成后，需录入接口信息配置，具体信息如下：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/evXYtfEbRPqa2RnL9SIyCw/zh-cn_image_0000002810365346.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hP7G5ngUSo2ZqBSSwePEyQ/zh-cn_image_0000002815739444.png)
   
 
 - API：即开发者的URL地址信息，供华为侧服务器进行云侧意图调用。
@@ -117,13 +117,13 @@
 - 若提示特性undefined，则说明华为意图框架后台未配置该特性。如需使该特性生效，请按照[Intents Kit接入流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-access-flow)中的能力申请步骤，表述意图使用的场景提交审核。审核成功后，根据审核成功的反馈提示，重新操作该特性的配置。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Cix9_VAAQsSgUgaKquU1CQ/zh-cn_image_0000002838525245.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/JbkAqSwWSHC-uEa42hTrhg/zh-cn_image_0000002815579474.png)
   
 
 - 
 审核：提交审核后，该条记录状态变为“上架审核中”，一般审核周期为3-5个工作日，审核通过后状态变为“已上架”，至此意图标准协议上架配置已完成。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/niYI5_FBSgGSxPUOeNX6aw/zh-cn_image_0000002810525342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/KRXuEbJRSK2RBvcAHE06Zg/zh-cn_image_0000002843859217.png)
   
 
 - 

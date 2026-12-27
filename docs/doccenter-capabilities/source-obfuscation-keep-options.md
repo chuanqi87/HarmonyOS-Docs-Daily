@@ -488,7 +488,7 @@ filepath仅支持相对路径，./和../为相对于混淆配置文件所在目�
  
 模块级oh_modules和工程级oh_modules在DevEco Studio中的目录结构如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/OHEOpsdFT_iYSxuGdd4aAA/zh-cn_image_0000002810523032.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/qgQgUreFTgqg_eBHHw7DWg/zh-cn_image_0000002843856913.png)
  
 使用该选项时，需要注意以下事项：
  

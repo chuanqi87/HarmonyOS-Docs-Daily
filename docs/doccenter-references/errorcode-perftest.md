@@ -4,7 +4,7 @@
 # PerfTest错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/SMIE6fE9SZmb1xROGpefiw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/yNFz7LLIQJisgfRz49ZE_A/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -54,7 +54,7 @@ Internal error.
       
 - 尝试通过重试解决IPC传输失败问题。
       
-- 判断PerfTest对象是否已被销毁，若已销毁需要重新使用[PerfTest.create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-perftest#create)创建PerfTest对象。
+- 判断PerfTest对象是否已被销毁，若已销毁需要重新使用[PerfTest.create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-perftest#create)创建PerfTest对象。
      
     
     
@@ -139,7 +139,7 @@ Failed to obtain the measurement result.
      
 处理步骤
      
-首先保证[PerfTest.run](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-perftest#run)接口已执行完成且未抛出异常，确保测试数据已采集完成，再获取指定数据。
+首先保证[PerfTest.run()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-perftest#run)接口已执行完成且未抛出异常，确保测试数据已采集完成，再获取指定数据。
     
     
      []()[]()     

@@ -8,7 +8,7 @@
  
 Map Kit地图Logo不可见。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/uCwg32NkQ5GffJTH3nRfGg/zh-cn_image_0000002838524943.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ZUPk6aSHQGuRXI-tiGgqKQ/zh-cn_image_0000002815579172.jpg)
  
 可能原因
  
@@ -144,4 +144,4 @@ struct MapKitAppDemo {
  
 展示效果如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/JwCf_uN5RqCGhoPIaqXfhg/zh-cn_image_0000002810525040.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/abrgZAG6TsilbgViaXBtIw/zh-cn_image_0000002843858915.gif)

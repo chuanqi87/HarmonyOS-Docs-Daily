@@ -10,16 +10,16 @@ ArkTS运行时提供了多种模块化调试工具，帮助开发者快速定位
 
  | 工具名称  | 主要功能  | 适用场景  | API版本 
   
- | [模块加载链路调试工具](#模块加载链路调试工具)  | 检测循环依赖，记录模块加载路径  | 循环依赖问题、模块加载路径分析  | 26.0.0 
+ | [模块加载链路调试工具](#模块加载链路调试工具)  | 检测循环依赖，记录模块加载链路  | 循环依赖问题、模块加载链路分析  | 26.0.0 
  
- | [模块化trace打点工具](#模块化trace打点工具)  | 分析模块性能，统计使用情况  | 性能分析、性能优化  | 26.0.0 
+ | [模块化trace打点工具](#模块化trace打点工具)  | 分析文件加载性能  | 性能分析、性能优化  | 26.0.0 
   
  
   
 []()[]()
 #### 模块加载链路调试工具
 
-当应用在模块加载阶段因异常发生崩溃，或开发者希望获取模块调用链路时，开发者可以通过该功能快速找到出问题的模块和它的调用路线，尤其适用于多层级嵌套import场景下的故障诊断。
+当应用在模块加载阶段因异常发生崩溃，或开发者希望获取模块调用链路时，开发者可以通过该功能快速找到出问题的模块和它的调用链路，尤其适用于多层级嵌套import场景下的故障诊断。
  
   
 []()[]()
@@ -68,7 +68,7 @@ HiLog:
  
 CppCrash日志示例：
  
-开启模块加载链路调试功能后，CppCrash 崩溃日志LastFatalMessage字段中将显示模块调用链。
+开启模块加载链路调试功能后，CppCrash 崩溃日志LastFatalMessage字段中将显示模块调用链路。
  
 ```text
 ...
@@ -79,7 +79,7 @@ Fault thread info:
 ...
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/wr4aSTTcRo-q3taiP7VtCg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/IiWmsBEzRtSsWA44XFcwkQ/caution_3.0-zh-cn.png) 
  
 模块加载链路调试最多打印64KB内容，对于嵌套深度较大的场景，CppCrash和JsCrash会省略掉中间的栈。
   
@@ -95,9 +95,9 @@ ModuleImportStack:
  
   
 []()[]()
-#### [h2]使用JsCrash追踪模块加载路径
+#### [h2]使用JsCrash追踪模块加载链路
 
-开发者若需快速定位引发问题的模块导入链路，可在问题模块的顶层抛出一个JsError。例如，在B模块的顶层抛出异常后，开发者在打开工具并复现场景时，即可查看模块加载链路。
+开发者若需快速定位引发问题的模块导入链路，可在问题模块的顶层抛出一个Error。例如，在B模块的顶层抛出异常后，开发者在打开工具并复现场景时，即可查看模块加载链路。
  
 ```js
 // entry/src/main/ets/pages/Index.ets
@@ -202,7 +202,7 @@ hdc shell param set persist.ark.properties 0x000105c
  
 使用HiSmartPerf抓取trace：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/7YNxyQvqSEadhKJnXr0v_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/fz9LIfg7Q8G7kSwDRaz2SA/note_3.0-zh-cn.png) 
  
 HiSmartPerf工具是一个独立的性能调优工具，用于采集测试时间段内系统、CPU和GPU的性能数据。通过可视化界面进行直观的呈现，便于开发者分析所开发应用运行时的性能表现和原因，以此为基础进行深入的性能优化，以使应用运行更加流畅。
   
@@ -216,7 +216,7 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
   
 打开HiSmartPerf工具，进入游戏性能分析的CPU Trace页面。虽然标题是游戏性能分析，但分析场景并不仅限于游戏场景。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-1GpBHuSQQqjcFrDvsPkKg/zh-cn_image_0000002838482959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/WXQ_tBQGSMC5SkMDSFOhCg/zh-cn_image_0000002843776923.png)
   
 
 - 
@@ -224,13 +224,13 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
   
 采集完成后将提示文件回传，当文件较大时请耐心等待。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/i7QcubjdTH-u-BrleOsCLA/zh-cn_image_0000002810363032.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/vmblANL9SqONisdcmjxqYw/zh-cn_image_0000002815737134.png)
   
 
 - 
 打开trace文件并选择需要查看的应用
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MHiBMaX6SNKUD22BvaCRow/zh-cn_image_0000002838522931.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/T__HGobjRqqS9791_YVjKQ/zh-cn_image_0000002815577164.png)
   
 
  
@@ -240,12 +240,12 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
 
 实例化的文件以及so在SourceTextModule::Instantiate下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/CGvLSai8RF2uwHz0DY_JRw/zh-cn_image_0000002810523026.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/236eRMOfSA-gilE7hp5gEQ/zh-cn_image_0000002843856907.png)
  
 执行的文件以及so在SourceTextModule::Evaluate下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/i6qn4bHrQ9yvd_T9EdQRKA/zh-cn_image_0000002838482961.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/vEFvWQ4zRfyHVwtthE9_jg/zh-cn_image_0000002843776925.png)
  
 选中需要分析的区域，会在下方生成表格。可以根据表格数据对耗时长的文件进行性能优化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/WREon4skSXSgtUUoGCtspA/zh-cn_image_0000002810363034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/OELimSlUTwq6mAYMsALtHg/zh-cn_image_0000002815737136.png)

@@ -19,7 +19,7 @@
 []()[]()
 #### 操作流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/8FO9Tc9TRXCYpqJXGNLjtQ/zh-cn_image_0000002660644847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Out-6skZTaCIAKrhMK_aNg/zh-cn_image_0000002660644847.png)
  
  
 []()[]()
@@ -30,11 +30,9 @@
 #### [h2]进入调查问卷页面
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/dX-MY85nTbqTYzOXA9p1RQ/zh-cn_image_0000002740143706.png)，在筛选列表选择想要创建问卷的应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/7xqOmU3bTAGeZpvP9Xl4qA/zh-cn_image_0000002740143706.png)，在筛选列表选择想要创建问卷的应用。
 
 - 选择“分发 > 更多服务 > 问卷服务”，在页面右侧点击“新建”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/qulvgvPRRYWDFCd_uNkmZQ/zh-cn_image_0000002769543553.png)
- 
 
  
  
@@ -42,8 +40,6 @@
 #### [h2]填写基础信息
 
 在“调查问卷”页面的“问卷基础信息”区域根据提示填写信息。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/0hFni5rzSnSYKz3a3fF5rw/zh-cn_image_0000002769544483.png)
   
 
 
@@ -109,18 +105,14 @@
 
 在“调查问卷”页面的“问卷内容设置”区域填写问卷标题、上传提前准备的问卷说明配图并添加问卷题目。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Fo1yyR-WS-aB1Cn98q1N3w/zh-cn_image_0000002740146118.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oIlLUsj7S_yXiKzfyPFRVQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/nFXamLwqSOKWfeJiq8wftw/note_3.0-zh-cn.png) 
 
 问卷题目中请勿出现涉黄、涉恐、涉毒、敏感字等信息，否则将无法提交问卷或发布问卷。
  
 
  
 
-- 点击“添加题目”，您可以单次仅添加一道问卷题目。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/e-Ngy62MRrS7qXMF5oNJ7A/zh-cn_image_0000002739986386.png)
-  
+- 点击“添加题目”，您可以单次仅添加一道问卷题目。 
 
 
  | 
@@ -183,8 +175,6 @@
  
 
 - 点击“批量创建题目”，您可以按照模板或提示单次添加若干问卷题目。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/MRHdeloUSMKaHYlohjNNYw/zh-cn_image_0000002769546045.png)
- 
 
  
  
@@ -192,8 +182,6 @@
 #### [h2]编辑题目配置
 
 成功添加问卷题目后，您可以管理已创建的若干题目或设置题目跳转逻辑。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/sb_QR9ymQdCOWqurZahUzA/zh-cn_image_0000002739995748.png)
  
 
 - 题目操作 
@@ -250,47 +238,43 @@
  | 
 单选
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/zKjlaOJUQXSDqYtu2QeOVg/zh-cn_image_0000002630245682.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/lK0iCthdRpuFAWsV26bV9A/zh-cn_image_0000002630245682.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/nVJ3_0kDS0GwRD-klCn7lg/zh-cn_image_0000002660644851.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/LcCx5hipStOFeT_BSujtHw/zh-cn_image_0000002660644851.png)
   
  
  | 
 多选
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/FGs7XEBzSh6MPat-KenMyA/zh-cn_image_0000002660524921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/6bHfshSwSbeT6AYzutL1vw/zh-cn_image_0000002660524921.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/zPIzCv2USxW8LwifZ3ykzQ/zh-cn_image_0000002630405598.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/fy2211FHTsyG7LvLS26p6Q/zh-cn_image_0000002630405598.png)
   
  
  | 
 单项填空
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/uNnoXNsYT96wz7ViGI3Jyg/zh-cn_image_0000002630245684.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/gtj9fPYKSdGjwW1ori06UQ/zh-cn_image_0000002630245684.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/GtAddwHrTzuv03gSgpXwIw/zh-cn_image_0000002660644853.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/TCghl6ToS4e0vV4vUsnjYw/zh-cn_image_0000002660644853.png)
   
  
  | 
 多项填空
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/c3OrnX1xT2SSfVaLIZc2ig/zh-cn_image_0000002660524923.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/2l3ODCHJQhuAMR9wcPtdJg/zh-cn_image_0000002660524923.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/G4djEImcTViUk9-bLS4ZpQ/zh-cn_image_0000002630405600.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/s2oAp2B7QkyEz0wNt-DnDQ/zh-cn_image_0000002630405600.png)
   
   
  
  
 
 - 若勾选“按选项跳题”，您可以设置当前题目中每个选项跳转的下一题。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/evDKntEpS_WlMt959rRZVg/zh-cn_image_0000002630245686.png)
- 
 
  
 
 - 若勾选“无条件跳题”，您可以直接设置当前题目跳转的下一题。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/zi22aDjwQ5q04gB8BWuQPQ/zh-cn_image_0000002660644855.png)
- 
 
  
 
@@ -301,9 +285,7 @@
 
 完成问卷信息和题目的配置后，您可以在页面右上角点击“手机预览”或“PC端预览”进行实时预览。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ogGsaBfYSsCRWSncKk8A7Q/zh-cn_image_0000002660524925.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ZRhKhq6jSr6zle4_PdWO3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ow5pTpZgRhSjaiJoQIyDkw/note_3.0-zh-cn.png) 
 
 问卷预览界面不能参与作答。
  
@@ -316,9 +298,7 @@
 完成问卷信息和题目的配置后，您可以点击“编辑分组”并在“编辑分组”页面填写分组标题并添加问题的范围，将配置的问卷题目进行分组。
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/tDoHnT7VTA2bAmiWsi0IJw/zh-cn_image_0000002630405602.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/hQaSOLBPTZKUKI9JHNVyuA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/k_Bd9bx5QeeKmcRZy9aPdA/note_3.0-zh-cn.png) 
 
 编辑问题分组后，将无法新增、删减、移动题目顺序等操作。
  
@@ -329,17 +309,15 @@
 
 
 - 您可以填写提交问卷后的话语，同时根据样例填写当前问卷的期望投放人群。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/CIlXbKA1RE6uqd4QyINAQQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/-PM7VuHLTw-ouDeHbwvwAg/note_3.0-zh-cn.png) 
 
 “期望投放人群”仅对“联运调研”场景中“华为账号登录”方式显示。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ymBV8YkMQueGae7P5CBBGA/zh-cn_image_0000002630245688.png)
- 
 
 - 问卷信息及问卷题目确定无误之后，您可以发布问卷。不同场景的问卷有不同的流程状态。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/sq9v2BXCQbeVUDUMOh8OgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ven8Ze4UQKGkwGJX6tNdTw/note_3.0-zh-cn.png) 
 
 
 - “先锋测试”场景的问卷无需审核，发布之后直接上线。
@@ -409,7 +387,7 @@
 
 成功发布问卷后，您可以对不同状态的问卷进行管理操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/S9AdJwaKSEaD7IjByE5Jkw/zh-cn_image_0000002660644857.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/RhCv7qVhTNWUifChZK3GOA/zh-cn_image_0000002660644857.png)
  
  
 []()[]()
@@ -417,15 +395,13 @@
 
 您可以点击“问卷内容操作”列的“查看”，进入“调查问卷”页面查看问卷信息和题目。若“联运调研”场景的问卷审核被拒，您可以根据“审核意见”重新编辑后发布问卷。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ro1mucDTQcG-8OgaOd8aDg/zh-cn_image_0000002660524927.png)
- 
  
 []()[]()
 #### [h2]编辑问卷内容
 
 您可以点击“问卷内容操作”列的“编辑”，对当前问卷的信息和题目进行重新编辑。处于“上线审核中”和“已上线”状态的问卷不支持“编辑”操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/y6j7gHiESIC4nydIfCUlkw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/5VduT6bcQNOd0-dtA8lXsQ/note_3.0-zh-cn.png) 
 
 
 - 为了确保反馈结果统计准确，不允许对已有用户反馈的“已下线”问卷内容进行修改。
@@ -453,8 +429,6 @@
 
 您可以点击“问卷内容操作”列的“复制”，将复制当前问卷的所有题目，包括题目的图片。请在弹出的窗口填写新问卷的名称，复制后的问卷初始状态为“草稿”状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/CE9WJ33yRFCT40WrQrdPMA/zh-cn_image_0000002769676357.png)
- 
  
 []()[]()
 #### 发送问卷
@@ -465,8 +439,6 @@
 - 您可以复制问卷URL链接，用户打开链接后即可作答。
 
 - 您可以下载二维码图片，用户扫描/识别二维码后即可作答。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/NpfqJJquRJmcAdlmcEzk-A/zh-cn_image_0000002630245690.png)
- 
 
  
  
@@ -474,5 +446,3 @@
 #### 查看问卷结果
 
 您可以点击“结果统计”列的“查看”，查看问卷结果统计，后续可以根据选项权重制定有效的改进计划。您也可以将问卷结果导出至本地Word文件。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/HMFM_tB6QoGoAXhlZrjNNg/zh-cn_image_0000002660644859.png)

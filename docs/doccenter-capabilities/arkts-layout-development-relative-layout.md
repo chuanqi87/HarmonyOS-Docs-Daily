@@ -13,7 +13,7 @@ RelativeContainer是一种采用相对布局的容器，支持容器内部的子
      
 图1 相对布局示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/BH2U9VskR7S1E7hpjrtq2A/zh-cn_image_0000002838523271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qZapegHHTD6LdR4fhydkvg/zh-cn_image_0000002843777263.png)
      
 子元素并不完全是上图中的依赖关系。比如，Item4可以以Item2为依赖锚点，也可以以RelativeContainer父容器为依赖锚点。
     
@@ -61,13 +61,13 @@ RelativeContainer是一种采用相对布局的容器，支持容器内部的子
 -        
 在水平方向上，可以按照起始（left）、居中（middle）或尾端（right）的组件边界与锚点对齐。当设置三个边界时，仅起始（left）和居中（middle）的边界设置生效。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/6TcAE7b4RCShVFdpasaW1Q/zh-cn_image_0000002810523368.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/FKbn2Dp1Rx2pxgpcOCqmIg/zh-cn_image_0000002815737474.png)
       
       
 -        
 在垂直方向上，可以设置组件边界与锚点对齐，具体包括顶部（top）、居中（center）和底部（bottom）。当设置三个边界时，仅顶部（top）和居中（center）生效。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/eXGkHZ-3QAqntqt0W6XDUQ/zh-cn_image_0000002838483301.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/GdzTeMSJQJqRg7Q6pNHqww/zh-cn_image_0000002815577504.png)
       
      
     
@@ -79,7 +79,7 @@ RelativeContainer是一种采用相对布局的容器，支持容器内部的子
      
 为了准确定义锚点，RelativeContainer的子元素必须拥有唯一的组件标识（id），用于指定锚点信息。父元素RelativeContainer的标识默认为“__container__”，其他子元素的组件标识（id）则通过[id](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#id)属性设置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/5YZ-OzfMTj29A4Ogop8n4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/cFKYr7zaQwGYcjAqsM6oyw/note_3.0-zh-cn.png)       
        
         
 - 未设置组件标识（id）的组件虽可显示，但无法被其他组件引用为锚点。相对布局容器会为其拼接组件标识，但组件标识（id）的规律无法被应用感知。辅助线（guideline）与屏障（barrier）的组件标识（id）需确保唯一，避免与任何组件冲突。若有重复，遵循组件 > guideline > barrier 的优先级。
@@ -136,7 +136,7 @@ struct ParentRefRelativeContainer {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Zau-VrhGTvKX-bvP8fx-3g/zh-cn_image_0000002810363374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/jOar3H1ITRye_f-biseZgQ/zh-cn_image_0000002843857247.png)
       
       
 -        
@@ -185,7 +185,7 @@ struct SiblingRefRelativeContainer {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/LWq7RuQDTpahQ1gU0fBYTw/zh-cn_image_0000002838523273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/hXdIjxPKQCOHfuFX2uTw4g/zh-cn_image_0000002843777265.png)
       
       
 -        
@@ -258,7 +258,7 @@ struct ChildRefRelativeContainer {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/AOWsZy7ZSHiSY-EFwtDprg/zh-cn_image_0000002810523370.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/CU0tyFwrSmaDb_PT6pcJrw/zh-cn_image_0000002815737476.png)
       
      
     
@@ -270,11 +270,11 @@ struct ChildRefRelativeContainer {
      
 在水平方向上，对齐位置可以设置为HorizontalAlign.Start、HorizontalAlign.Center、HorizontalAlign.End。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/whOPHWXaSIS3woQs4XGJQw/zh-cn_image_0000002838483303.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/RO57jG0JRzOxc3VsQDrXDA/zh-cn_image_0000002815577506.png)
      
 在垂直方向上，对齐位置可以设置为VerticalAlign.Top、VerticalAlign.Center、VerticalAlign.Bottom。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/bb-h4NOLQOWm19mRznXDwg/zh-cn_image_0000002810363376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/AxGOLieiTQqUnShK0oF_6g/zh-cn_image_0000002843857249.png)
     
     
      []()[]()     
@@ -398,7 +398,7 @@ struct ChildComponentOffsetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/MrAJxUQ7RNG_IRh7LDdVMA/zh-cn_image_0000002838523275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/3dLPI81SRV-_ESOK8AmopA/zh-cn_image_0000002843777267.png)
     
     
      []()[]()     
@@ -477,7 +477,7 @@ struct RelativeContainerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/fCCox4peS7W8EIjQP324QA/zh-cn_image_0000002810523372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/nGp-XZCVSGqFnDiZ6X3bBg/zh-cn_image_0000002815737478.png)
     
     
      []()[]()     
@@ -485,7 +485,7 @@ struct RelativeContainerExample {
      
 当同时存在前端页面设置的子组件尺寸和相对布局规则时，子组件的绘制尺寸依据约束规则确定。从API version 11开始，此规则有所变化，子组件自身设置的尺寸优先级高于相对布局规则中的对齐锚点尺寸。因此，若要使子组件与锚点严格对齐，应仅使用alignRules，避免使用[尺寸设置](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/z4J11rC6RfSGylKOl2XAtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/n8DSyq-KT7qW7GijAb5OZw/note_3.0-zh-cn.png)       
        
         
 - 根据约束条件和子组件自身的size属性无法确定子组件的大小，此时，不绘制该子组件。
@@ -589,7 +589,7 @@ struct RelativeAlignRulesExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/xInwXPJFQXS6gzUpZypJog/zh-cn_image_0000002838483305.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ONalurf1SZ6HuMsCosNixA/zh-cn_image_0000002815577508.png)
     
     
      []()[]()     
@@ -750,7 +750,7 @@ struct RelativeChainModeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/FdTaNGJTQueiP_7km2wptw/zh-cn_image_0000002810363378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/LYpMN4XrSleBYh2XMNsDng/zh-cn_image_0000002843857251.png)
     
     
      []()[]()     
@@ -797,7 +797,7 @@ struct RelativeGuideLineExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/mxpJHEPwStahVbzhHB0fCA/zh-cn_image_0000002838523277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/wxMjhOD4QHeSCxXY_ZLDuw/zh-cn_image_0000002843777269.png)
     
     
      []()[]()     
@@ -927,4 +927,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/5ttiDSIvQFKTaRaJNTSAyQ/zh-cn_image_0000002810523374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/WbaZAEg5TPObnci0koE9TQ/zh-cn_image_0000002815737480.png)

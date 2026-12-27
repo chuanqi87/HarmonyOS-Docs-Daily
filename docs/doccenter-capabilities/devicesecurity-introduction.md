@@ -93,7 +93,7 @@ nonce：由开发者生成，并且在系统完整性检测结果中会包含这
  
 业务关联如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/6m6TmXiBSaCP_u_pX5JtUQ/zh-cn_image_0000002838524123.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/JzyHCu6rSqGnoc1PPo5ZnA/zh-cn_image_0000002843778115.jpg)
  
   
 []()[]()
@@ -169,7 +169,7 @@ nonce：由开发者生成，并且在系统完整性检测结果中会包含这
  
  | 反诈选择器  | Phone、Tablet 
  
- | 侧载安全管控  | Phone、Tablet、PC/2in1、Wearable、TV 
+ | 侧载安全管控  | Phone、Tablet、PC/2in1、Wearable、TV、Car 
  
  | 防窥保护  | Phone 
  

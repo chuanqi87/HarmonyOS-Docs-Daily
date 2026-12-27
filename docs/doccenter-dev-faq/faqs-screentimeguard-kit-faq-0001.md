@@ -28,7 +28,7 @@ try {
 - [TimeStrategyType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#timestrategytype)时长策略类型有以下3种类型，按照不同的场景配置策略类型，具体配置如下：
 
 - START_END_TIME_TYPE：管控策略可以设置为起止时间策略，表示策略在一天内配置的起始时间和结束时间内生效。常用于周期性管控，使用场景举例：每天22点到第二天7点，禁止使用XX应用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ue_8M58-TjeUQgc_4rDAcw/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/YyUuQM09SAeVB6jBal4EbQ/notice_3.0-zh-cn.png) 
 
 如果为此类型，则TimeStrategy接口中的startTime、endTime必填，totalDuration非必填。
  
@@ -65,7 +65,7 @@ try {
  
 
 - TOTAL_DURATION_TYPE：总时长策略类型，表示一天内策略生效的总时长，从调用startGuardStrategy接口成功后开始计时。使用场景举例：启动策略后1小时内，禁止使用XX应用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/VgOpDYKyTT-6tF7pWRaW1A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/qu-8q6sRSy2GI4fcy-Wp3g/note_3.0-zh-cn.png) 
 
 如果为此类型，则TimeStrategy接口中的startTime、endTime非必填，totalDuration必填。
  
@@ -103,7 +103,7 @@ try {
  
 
 - INCLUSIVE_DURATION_TYPE：共享时长策略类型，表示策略关联的所有应用共享同一可用时长配额，超额后所有应用均受时长限制，从调用startGuardStrategy接口成功后开始计时。使用场景举例：每天限制使用指定视频类应用（A应用、B应用）时长2小时。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/dKYjtmrnQIuowdueDniFHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/dIkbZVhdTZC6OjcxmmZyiA/note_3.0-zh-cn.png) 
 
 如果为此类型，则TimeStrategy接口中的startTime、endTime非必填，totalDuration必填，RestrictionType只支持TRUSTLIST_TYPE。
  
@@ -377,3 +377,16 @@ A：调用[queryGuardStrategyData](https://developer.huawei.com/consumer/cn/doc/
 Q：应用内能否展示被限制应用的图标和应用名等信息？
  
 A：暂不支持在应用内展示被限制应用的图标和应用名等信息。建议使用已有功能，根据tokens拉起许可应用跳转页。
+ 
+Q：Screen Time Guard Kit是否支持跨应用用屏达到阈值后仅提醒？
+ 
+A：不支持。Screen Time Guard Kit只能对选定范围内的应用进行立即生效的允许/禁止管理，跨应用用屏阈值回调不在Kit的实现范围内，当前不支持该场景。
+ 
+若尝试以下替代方案，均无法实现该需求：
+ 
+
+- 动态订阅公共事件：可订阅亮屏（[COMMON_EVENT_SCREEN_ON](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/commoneventmanager-definitions#common_event_screen_on)）、锁屏（[COMMON_EVENT_SCREEN_LOCKED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/commoneventmanager-definitions)）、解锁（[COMMON_EVENT_SCREEN_UNLOCKED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/commoneventmanager-definitions)）等事件，但动态订阅不支持后台服务，无法在后台计时。
+
+- 静态订阅公共事件：支持后台服务，但仅限系统应用，普通上架应用不可用。
+
+- [长时任务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)：当前长时任务支持的类型中不包含计时类，若开放计时类长时任务存在恶意保活风险，因此不支持。

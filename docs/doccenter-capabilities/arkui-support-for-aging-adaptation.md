@@ -274,7 +274,7 @@ struct SideBarContainerExample {
                
           | 系统字体为一倍（适老化能力开启前）          | 系统字体为1.75倍（适老化能力开启后）        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Z7kZiJc2QuOO8Ghpkyh-aw/zh-cn_image_0000002838483729.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/AspZOQ2eRpqrE5NiXFaf5Q/zh-cn_image_0000002810363802.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/w2ASGBdaTnW46jvCYV36yw/zh-cn_image_0000002815577928.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/rHOjrLSMQz2cnvfcCI94GA/zh-cn_image_0000002843857671.png)        
              
      
      
@@ -365,4 +365,4 @@ struct TextPickerExample {
                
           | 系统字体为一倍（适老化能力开启前）          | 系统字体为1.75倍（适老化能力开启后）        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/rDh-KIDpTs271_q2onEDLg/zh-cn_image_0000002838523699.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/DOS3fmoNQWOqcW_lNxXmVQ/zh-cn_image_0000002810523798.png)
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/FXJ2ExrmTN6tmde_4KENqQ/zh-cn_image_0000002843777689.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/JaL3QgBzTwmMlXjBVprhWQ/zh-cn_image_0000002815737900.png)

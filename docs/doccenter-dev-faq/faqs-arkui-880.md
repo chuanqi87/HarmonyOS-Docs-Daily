@@ -9,7 +9,7 @@
 
 在设置>显示和亮度>字体大小和界面缩放中调整显示大小缩放后，出现组件遮挡、截断、错乱等布局异常问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/H9-CO04QR0idfascpJu_RA/zh-cn_image_0000002658918849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XiTeSzN7RzW1TI-oRe4O-g/zh-cn_image_0000002658918849.png)
  
  
 []()[]()
@@ -20,7 +20,7 @@
 
 - [onSizeChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-size-change-event#onsizechange)：组件尺寸变化事件。组件区域变化时触发该回调。仅会响应由布局变化所导致的组件尺寸发生变化时的回调。
 
-- [显示缩放对断点的影响](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section677963818362)：系统修改显示大小缩放会影响页面布局。在用户变更缩放比例后DPI会随之变化，从而导致vp会发生变化，需要考虑vp变化后对断点区间的影响。
+- [显示缩放对断点的影响](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#显示缩放对断点的影响)：系统修改显示大小缩放会影响页面布局。在用户变更缩放比例后DPI会随之变化，从而导致vp会发生变化，需要考虑vp变化后对断点区间的影响。
 
 - [响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)：页面可以根据不同屏幕尺寸自动调整布局，提供更舒适的界面和更好的用户体验。
 
@@ -33,7 +33,7 @@
 
 
 - 使用DevEco Testing的UIViewer工具查看布局异常时的UI结构。在显示大小缩放修改后，页面组件尺寸发生变化，页面布局出现异常。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/qEfSNOAOS6umcYICMt3UCg/zh-cn_image_0000002628399634.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/6EGYkxaOSIWRIH-GWurfsQ/zh-cn_image_0000002628399634.png)
  
 
 - 排查是否采用响应式布局或自适应布局。排查代码中是否在[on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowsizechange7)事件中更新断点。排查代码中是否使用flexGrow、justifyContent、layoutWeight等和自适应布局相关的属性。
@@ -90,7 +90,7 @@ struct FlexLayout {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oF-zlFqtSbm6WD8h0uiz7g/zh-cn_image_0000002658798899.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/1hnFuWJ6TIeoKRRlA4I6xg/zh-cn_image_0000002658798899.png)
  
 
 - 在densityUpdate或onSizeChange监听事件中，调整组件大小和位置。
@@ -176,7 +176,7 @@ struct OnEventLayout {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/JTSAW8KATlW7kC1owqaAYw/zh-cn_image_0000002628559540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Y0mB84a9SNi_JU329XEaZg/zh-cn_image_0000002628559540.png)
  
 
  

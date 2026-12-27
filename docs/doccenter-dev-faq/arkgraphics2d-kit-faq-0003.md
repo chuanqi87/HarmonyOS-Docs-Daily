@@ -16,7 +16,7 @@ A：具体步骤如下：
 import { image } from '@kit.ImageKit';
 
 const canvas_width = 400;
-const canvas_heith = canvas_width / 2;
+const canvas_heigth = canvas_width / 2;
 
 @Entry
 @Component
@@ -47,7 +47,7 @@ export struct Index1 {
     // 完整绘制：参数对应绘制区域左上角在x/y轴的位置
     this.context.drawImage(pixelMap, 100, 0);
     // 拉伸绘制：参数对应绘制区域左上角在x/y轴的位置以及绘制区域的宽度和高度
-    this.contextFull.drawImage(pixelMap, 0, 0, canvas_width, canvas_heith);
+    this.contextFull.drawImage(pixelMap, 0, 0, canvas_width, canvas_heigth);
   }
   build() {
     Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center, justifyContent: FlexAlign.Start }) {
@@ -61,7 +61,7 @@ export struct Index1 {
           this.drawImage();
         })
         .width(canvas_width)
-        .height(canvas_heith);
+        .height(canvas_heigth);
     };
   }
 }

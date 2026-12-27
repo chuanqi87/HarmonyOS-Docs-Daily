@@ -26,10 +26,10 @@
 提交内测申请前，您需先提交内测版本审核。
  
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/ewB9X5GpRA-zTjV29GBSqA/zh-cn_image_0000002768032647.png)，在筛选列表页面选择需要申请内测的游戏。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/dx9TfrjwQ_-L7L9dfPUZCg/zh-cn_image_0000002768032647.png)，在筛选列表页面选择需要申请内测的游戏。
 
 - 在“分发 > 应用测试 > 测试版本列表”页面提交内测包，添加测试用户以及创建测试版本的接入要求、流程请参见[邀请测试](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-apptest-invite-test-0000002258071220)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_0NrpW4gSsKM0gwqF47tUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/de6QMDXwTSSlRkG3SmFsrg/note_3.0-zh-cn.png) 
 
 
 - 添加测试用户时，“添加方式”选择“邀请码添加”。
@@ -40,8 +40,6 @@
 
  
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/I4uuPETlTEmW_IvTW-i6OA/zh-cn_image_0000002739578264.png)
  
 
 - 内测包的审核预计需要3~5个工作日，请耐心等待。审核结果可在“版本信息”页面查看。
@@ -54,14 +52,11 @@
 提交内测版本并审核通过后，您可以提交内测申请。
  
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/xjQbDiyTQ12zw2ndKcmtkQ/zh-cn_image_0000002738554416.png)，在筛选列表页面选择需要申请内测的游戏。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/1bRHKNnoQZ2aDKEpdVxBAg/zh-cn_image_0000002738554416.png)，在筛选列表页面选择需要申请内测的游戏。
 
-- 选择“分发 > 应用测试 > 游戏测试计划”，在页面右侧点击“新建测试计划”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/IlbC1MwuTlqT6mKFuVNnjw/zh-cn_image_0000002769249485.png)
- 
+- 选择“分发 > 应用测试 > 测试计划”，在页面右侧点击“新建测试计划”。
 
-- 在弹窗页面选择“游戏内测”，进入游戏测试申请编辑页面，按照提示填写信息，并点击提交审核。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/691zv6cbR4mllYg_abaBeQ/zh-cn_image_0000002769383161.png) 
+- 在弹窗页面选择“游戏内测”，进入游戏测试申请编辑页面，按照提示填写信息，并点击提交审核。 
 
 
  | 
@@ -180,15 +175,12 @@
   
  
  
- 
 
 - 内测申请的审核预计需要1~3个工作日，请耐心等待。审核结果可在状态栏或您预留的邮箱查看。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/HoqSI9AdQzG59kySiSR-8Q/zh-cn_image_0000002791932035.png)
- 
-内测游戏提交之后需审核通过即可上架，请您关注测试计划状态。
- 
-任务状态共包含以下几种：
- 
+
+- 内测游戏提交之后审核通过即可上架，请您关注测试计划状态。
+
+- 测试计划状态共包含以下几种：
 
 - 待提交：测试版本未提交的状态。您可以点击进入测试计划编辑页面新增或修改信息。
 
@@ -220,7 +212,6 @@
 #### [h2]需要补充用户数量怎么办？
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/JJaO3VxsTziANGIPeGalFw/zh-cn_image_0000002768034137.png)，在筛选列表页面中选择申请内测的应用，在“分发 > 应用测试 > 测试用户”页面[创建测试群组](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-appgallery-create-testgroup-0000002258071216)，并添加测试用户。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1I0rUlvBRSqw4DeJj_4xBA/zh-cn_image_0000002768034137.png)，在筛选列表页面中选择申请内测的应用，在“分发 > 应用测试 > 测试用户”页面[创建测试群组](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-appgallery-create-testgroup-0000002258071216)，并添加测试用户。
 
 - 在“分发 > 应用测试 > 测试版本列表”页面版本列表中选择需要补充用户数量的测试版本，配置测试发布中的测试用户，添加新增的用户群组。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/aojwD8pxSaaLWIWbNUMbOQ/zh-cn_image_0000002371347453.png)

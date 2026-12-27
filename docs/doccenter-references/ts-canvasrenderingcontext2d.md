@@ -6,7 +6,7 @@
     
 CanvasRenderingContext2D是Canvas组件的2D绘图上下文对象，用于在Canvas组件上进行自定义绘图。支持绘制形状（矩形、圆形、椭圆、路径等）、文本、图片、渐变、阴影等多种绘制类型，适用于数据可视化、游戏开发、图像编辑、自定义UI绘制等场景。通过该对象，开发者可以灵活控制绘制过程，实现复杂的2D图形效果。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/fhFqdC9JQISF7A0O5LQ9lw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/zj5qbk1UStGlB-kts8xsag/note_3.0-zh-cn.png)      
       
        
 -         
@@ -47,7 +47,7 @@ constructor(settings?: RenderingContextSettings)
      
 构造Canvas画布对象，支持配置CanvasRenderingContext2D对象的参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/t8_tg-jDR4CkU_hiVT2oCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Zx6r0Do4QqKqcoXg0Gc_eg/note_3.0-zh-cn.png)       
        
 建议使用时将CanvasRenderingContext2D对象与Canvas组件封装到同一个自定义组件中，保证两者一一对应且生命周期保持一致。
       
@@ -81,7 +81,7 @@ constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)
      
 构造Canvas画布对象，支持配置CanvasRenderingContext2D对象的参数和单位模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/b0VNlULjT6mRXwWm6n1ULA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/VGt7M8VtQe29LDGYaOhd2Q/note_3.0-zh-cn.png)       
        
 建议使用时将CanvasRenderingContext2D对象与Canvas组件封装到同一个自定义组件中，保证两者一一对应且生命周期保持一致。
       
@@ -159,7 +159,7 @@ struct LengthMetricsUnitDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/K4nRwyx7TIu-0zOI132LAg/zh-cn_image_0000002838525957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/NCi3rPu_S3WzMJXOVTWvrA/zh-cn_image_0000002815580186.png)
     
     
      []()[]()     
@@ -284,7 +284,7 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ZwQUmg-7T2C-izi-i7wVdA/zh-cn_image_0000002810526054.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/uj5a66gzRtWs7WX-qx6SgA/zh-cn_image_0000002843859929.png)
     
     
      []()[]()     
@@ -332,7 +332,7 @@ on(type: 'onAttach', callback: Callback<void>): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/4Eev0pdXRPuHLqI5ULBWnA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/sfLDDr2dQTq3p9mqvFUilw/note_3.0-zh-cn.png)       
        
 CanvasRenderingContext2D对象在同一时间只能与一个Canvas组件绑定。
        
@@ -400,7 +400,7 @@ on(type: 'onDetach', callback: Callback<void>): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/AWzYKmbuQaWYK1SnLCxvcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/8pIRV0YcQY-rpbquodVtAw/note_3.0-zh-cn.png)       
        
 当CanvasRenderingContext2D对象和Canvas组件解除绑定时，会触发'onDetach'回调，表示应停止绘制行为。
        
@@ -607,7 +607,7 @@ struct AttachDetachExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/x_p7pmg5SeyDTt7W79kGZg/zh-cn_image_0000002838485987.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8-zyuByzTy-C6Y3GWyqcfA/zh-cn_image_0000002843779949.gif)
     
     
      []()[]()     
@@ -621,7 +621,7 @@ startImageAnalyzer(config: ImageAnalyzerConfig): Promise<void>
      
 未执行完重复调用该方法会触发错误回调。示例代码同stopImageAnalyzer。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/50nCT2X5TrqGygKAoRr-ow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/a69O8mHuRWGsbbAw2I1csg/note_3.0-zh-cn.png)       
        
 分析类型不支持动态修改。
        
@@ -685,7 +685,7 @@ stopImageAnalyzer(): void
      
 停止AI分析功能，AI分析展示的内容将被销毁。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zi9to5a1TJKwmzSYRIppJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Y_evUKt3TDKa-M_Ed4GaDQ/note_3.0-zh-cn.png)       
        
 在startImageAnalyzer方法未返回结果时调用本方法，会触发其错误回调。
        
@@ -765,7 +765,7 @@ struct ImageAnalyzerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/nFA5shHTRpmYq3qNid6_QQ/zh-cn_image_0000002810366060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/GjBFgbQHS6uC7blPiAk9Pg/zh-cn_image_0000002815740158.png)
     
     
      []()[]()     
@@ -775,7 +775,7 @@ static getContext2DFromDrawingContext(drawingContext: DrawingRenderingContext, o
      
 从一个DrawingRenderingContext对象中获取一个CanvasRenderingContext2D对象，该CanvasRenderingContext2D对象与入参的DrawingRenderingContext对象绑定了相同的Canvas组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/6OjRfXIDQy2iGZnw9NkoKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/MXYKf8qCSjOTO_CZ-TVDVg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -867,7 +867,7 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Ju4sHb5WRLu_bHX5gJ8qYg/zh-cn_image_0000002838525959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/O33uVRWESMSw86JdH6C99A/zh-cn_image_0000002815580188.png)
     
     
      []()[]()     
@@ -1024,7 +1024,7 @@ struct WidthExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/5PjpyGfiSEKIoOBEhf9xWA/zh-cn_image_0000002810526056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/X6H7poHBSoS5K4-280P7Ew/zh-cn_image_0000002843859931.png)
     
     
      []()[]()     
@@ -1055,7 +1055,7 @@ struct HeightExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/m1fKMb7KQ_m0AuiFGLSNCA/zh-cn_image_0000002838485989.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/v6OCGwqRTO2y1pEJ3T5E-Q/zh-cn_image_0000002843779951.png)
     
     
      []()[]()     
@@ -1101,4 +1101,4 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/jljZKLrlQFWpZ3CzS9kqcw/zh-cn_image_0000002810366062.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/EEUZj_Q8RJu93BqjJwwkQQ/zh-cn_image_0000002815740160.png)

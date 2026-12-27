@@ -8,7 +8,7 @@
     
 开发者通过调用证书算法库框架接口，忽略底层不同三方算法库的差异，实现快速开发。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/e6PBgXVHSvi4nb4ehSQ2qA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/hlose6iTSwSZCs8Qf4tx6g/note_3.0-zh-cn.png)      
       
 本框架具备处理已有证书及证书吊销列表数据的能力，并不具备生成或签发证书及证书吊销列表的能力，签发证书及证书吊销列表的能力由证书颁发机构（CA）来完成，不由单个应用签发。
      
@@ -45,21 +45,21 @@
      []()[]()     
 #### [h2]X.509证书的基本结构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/IItHNxP4Qhir8u8kVkrUxw/zh-cn_image_0000002838524117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/zUqwYqpyTk2H90T3jaCfyQ/zh-cn_image_0000002843778109.png)
      
 样例证书文件：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QIM5X_-MQn6csqHxWYNXyg/zh-cn_image_0000002810524216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/HOFsIED1TJib-8D4KrB4EA/zh-cn_image_0000002815738318.png)
     
     
      []()[]()     
 #### [h2]X.509证书吊销列表（CRL）基本结构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1HJwyJgJREebdthsHZ1P3A/zh-cn_image_0000002838484149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Dxiv_4DaQh6TsDsQaO14fA/zh-cn_image_0000002815578348.png)
      
 样例CRL文件：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/PCVjsjzYTP2hyL3DF9ERuw/zh-cn_image_0000002810364222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/FnjJwXp0QDCv6Nlyikw7Ew/zh-cn_image_0000002843858091.png)
     
     
      []()[]()     

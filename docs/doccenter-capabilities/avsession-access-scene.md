@@ -53,13 +53,21 @@ video类型，播控中心的控制样式为：快退、上一首、播放/暂�
       
       
 -        
-voice_call类型，通话类型。
+voice_call类型，音频通话。
+      
+      
+-        
+video_call类型，视频通话。
+      
+      
+-        
+photo类型，图片。
       
      
      
 使用代码示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/BuYJcPGpRICpGz13lXEHPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8p-cP5MTR7GE_WGzFJCt2A/note_3.0-zh-cn.png)       
        
 以下示例代码仅展示创建AVSession对象的接口调用，应用在真正使用时，需要确保AVSession对象实例在应用后台播放业务活动期间一直存在，避免被系统回收、释放，导致后台发声时被系统管控。
       
@@ -181,7 +189,7 @@ singleLyricText字段：单条歌词内容，系统蓝牙模块会根据该字�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/kZJn85QCSRCsBEnuawAmRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ib8b9zHRRMKVuVlPqS0FqA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -189,7 +197,7 @@ lyric字段仅支持LRC格式（时间标签+歌词信息，如[00:25.44]歌词�
         
         
 -          
-lyric字段和singleLyricText字段的大小均不允许超过40960字节，否则会由于系统传输限制导致歌词信息设置失效。
+lyric字段和singleLyricText字段的大小均需小于40960字节，否则会由于系统传输限制导致歌词信息设置失效。
         
        
       
@@ -640,7 +648,7 @@ struct Index {
      
 应用接入AVSession，通过on接口可以注册控制命令，实现播控中心界面上对应的控制按钮操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/j5SY7mxyQoepwsPdASTnBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/YnfXO79xRs-tOJVtZNAWfQ/note_3.0-zh-cn.png)       
        
 创建AVSession后，请先注册应用支持的控制命令，再激活Session。
       
@@ -681,6 +689,8 @@ struct Index {
           | [handleKeyEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onhandlekeyevent10)          | 设置按键事件的命令。        
         
           | [commonCommand](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#oncommoncommand10)          | 设置自定义控制命令。        
+        
+          | [setTargetLoopMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onsettargetloopmode18)          | 设置目标循环模式的命令。        
              
      
      
@@ -742,7 +752,7 @@ struct Index {
      
 系统支持三种快进/快退的时长，应用可以通过接口进行设置；同时注册快进/快退的回调命令，以响应控制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/2oxfPkdPT3-kdLQEp7qEkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/a_oTtHb8StqbRiNRE24TrQ/note_3.0-zh-cn.png)       
        
 应用注册快进/快退及上/下一首资源切换的命令时，在播控中心的显示存在实际差异。
       
@@ -1249,7 +1259,7 @@ struct Index {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Gb1udT82TUeLnujKosqz_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ksDQplKFSyWGHJO62cjnzA/note_3.0-zh-cn.png)       
        
         
 - 方式一与方式二均需要应用正确设置元数据信息（AVMetadata），并注册相应的控制命令接口，否则会无法接收到控制指令与按键事件。

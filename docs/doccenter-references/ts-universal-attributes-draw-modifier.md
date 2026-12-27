@@ -6,7 +6,7 @@
     
 当组件本身的绘制内容不满足需求时，可使用自定义组件绘制功能，在原有组件基础上部分绘制，或者全部自行绘制，以达到预期效果。例如：独特的按钮形状、文字和图像混合的图标等。自定义组件绘制提供了自定义绘制修改器，来实现更自由的组件绘制。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ryyI8F5KSUGAlegKBmbVZQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/uEO3_Q8PQUi25kNyK6RDzQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -27,7 +27,7 @@ drawModifier(modifier: DrawModifier | undefined): T
      
 设置组件的自定义绘制修改器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/DK64EoR3S-GrcZZp51cmtg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RAZZvcrzRoubZIZeXiO1aw/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -75,7 +75,7 @@ drawModifier(modifier: DrawModifier | undefined): T
      
 DrawModifier可设置遮罩层（drawOverlay23+）、前景（drawForeground20+）、内容前景（drawFront）、内容（drawContent）和内容背景（drawBehind）的绘制方法，还提供主动触发重绘的方法[invalidate](#invalidate)。每个DrawModifier实例只能设置到一个组件上，禁止重复设置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/2iy23tUhQkadyhMI_QkENA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/9xhq_6y8QvCf5C2QswiwVQ/note_3.0-zh-cn.png)       
        
 绘制顺序从下到上依次为：内容背景（drawBehind）→ 内容（drawContent）→ 内容前景（drawFront）→ 前景（drawForeground）→ 遮罩层（drawOverlay）。每个层级独立绘制，各层级方法可选实现。
       
@@ -83,7 +83,7 @@ DrawModifier可设置遮罩层（drawOverlay23+）、前景（drawForeground20+�
      
 自定义层级示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/HdOV5Gg8T2e7sM5T6CX5wg/zh-cn_image_0000002810365662.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kEYyr6HZRQOMMwSVlacQ4A/zh-cn_image_0000002815739760.png)
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
@@ -513,7 +513,7 @@ struct DrawModifierExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/01X7v3fvQqCkYFzE4YtMhg/zh-cn_image_0000002838525561.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ThjfQFzFRhGdZphPVr8FvA/zh-cn_image_0000002815579790.gif)
     
     
      []()[]()     
@@ -580,4 +580,4 @@ struct DrawModifierExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/S1tQhQutRbC79hyzzkgAGA/zh-cn_image_0000002810525658.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/i7dDOR8yQy6JaIsTPCV4Lg/zh-cn_image_0000002843859533.png)

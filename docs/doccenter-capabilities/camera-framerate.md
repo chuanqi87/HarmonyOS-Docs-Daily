@@ -25,7 +25,7 @@
  
 流程图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/RTROgqMFQkaVm7wz-_Anew/zh-cn_image_0000002810364508.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/eKeyqLJAT9ikLuG80_C4Uw/zh-cn_image_0000002843858377.png)
  
 与普通的[预览](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-preview)流程相比，动态调整预览帧率的注意点如图上标识：
  
@@ -98,7 +98,7 @@ function createPhotoSession(cameraManager: camera.CameraManager): camera.Session
 - 
 调用[PreviewOutput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-previewoutput)的[getSupportedFrameRates](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-previewoutput#getsupportedframerates12)，查询当前支持的帧率范围。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/7jU9rLDMSxikMHIxlLn9nA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/uqfb2qo1Q-ecgZoZFGAfpQ/note_3.0-zh-cn.png) 
   
 需要在Session调用[commitConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-session#commitconfig11)完成配流之后调用。
   
@@ -115,7 +115,7 @@ function getSupportedFrameRange(previewOutput: camera.PreviewOutput): Array<came
 - 
 根据实际开发需求，调用[PreviewOutput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-previewoutput)类提供的[setFrameRate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-previewoutput#setframerate12)接口对帧率进行动态调整。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/TkJub54FQM6HtfICs9dBmA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/KJK8AryKR9aDAwFH3pW9JA/note_3.0-zh-cn.png) 
   
 调用时机：
   

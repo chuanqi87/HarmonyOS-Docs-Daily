@@ -65,7 +65,7 @@ isDlpAntiPeepSwitchOn(): Promise<boolean>
      
 错误码：
      
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
      
       
                
@@ -100,7 +100,7 @@ on(type: 'dlpAntiPeep', callback: Callback<DlpAntiPeepStatus>): void
      
 订阅防窥保护通知。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/wNM9a-JhRASHOiiatTWqPw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/fadioj8VTjecLPjL8z_Yhw/caution_3.0-zh-cn.png)       
        
 请在满足[开发前置条件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-dlpantipeep#开发前置条件)后再调用此接口，避免无法触发防窥回调。调用接口成功后，并且应用在前台可见时才会收到防窥回调。
       
@@ -128,7 +128,7 @@ on(type: 'dlpAntiPeep', callback: Callback<DlpAntiPeepStatus>): void
      
 错误码：
      
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
      
       
                
@@ -186,7 +186,7 @@ off(type: 'dlpAntiPeep', callback?: Callback<DlpAntiPeepStatus>): void
      
 错误码：
      
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
      
       
                
@@ -242,7 +242,7 @@ getDlpAntiPeepInfo(): DlpAntiPeepStatus
      
 错误码：
      
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
      
       
                
@@ -279,7 +279,7 @@ passDlpAntiPeepInfo(): void
      
 若应用在生命周期内不再需要接受窥视状态，可直接调用[off("dlpAntiPeep")](#offdlpantipeep)接口解注册，若仍想接受放通后的非窥视状态，则可以调用该接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/rUZpbdwVQrSV0GSkaMbLVQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/yFHxO-oJTeaDR9Ski1M-eg/caution_3.0-zh-cn.png)       
        
 请在满足[开发前置条件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-dlpantipeep#开发前置条件)并调用[on("dlpAntiPeep")](#ondlpantipeep)接口注册后再调用该接口，可用于在应用注册的生命周期内将回调状态变更为非防窥状态，直到应用退出或设备锁屏。
       
@@ -295,7 +295,7 @@ passDlpAntiPeepInfo(): void
      
 错误码：
      
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
      
       
                
@@ -330,7 +330,7 @@ setAntiPeepMaskLayer(windowId: number): Promise<void>
      
 对指定窗口设置系统级蒙层，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/a9RkKfTQSnKSJ7tO135Vcw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/VBQOj2NARVyrJN-24sO8TQ/caution_3.0-zh-cn.png)       
        
 该接口调用后会拉起蒙层，覆盖应用窗口，建议开发者在检测到窥视状态后调用一次即可，频繁调用可能对用户体验造成影响。
       
@@ -366,7 +366,7 @@ setAntiPeepMaskLayer(windowId: number): Promise<void>
      
 错误码：
      
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
      
       
                
@@ -440,7 +440,7 @@ requestAntiPeepOptions(context: Context): Promise<AntiPeepOptionsResult>
      
 错误码：
      
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
      
       
                
@@ -524,7 +524,7 @@ publishAntiPeepInformation(): Promise<void>
      
 错误码：
      
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-dlpantipeep)。
      
       
                

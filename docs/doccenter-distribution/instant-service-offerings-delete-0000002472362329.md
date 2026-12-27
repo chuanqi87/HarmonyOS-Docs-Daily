@@ -88,20 +88,6 @@ Bearer后面拼接空格，再拼接获取的鉴权信息。
   
  
  | 
-client_id
-   | 
-否
-   | 
-String
-   | 
-服务商接入场景必传。
- 
-API客户端ID。
- 
-创建第三方平台成功后系统自动分配的客户端ID，可在第三方管理平台“开发管理资料 > 开发配置 > 开发资料设置”页面中获取，详情请参见[接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396)。
-  
- 
- | 
 appId
    | 
 是

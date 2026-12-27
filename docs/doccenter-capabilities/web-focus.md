@@ -210,7 +210,7 @@ struct WebComponent {
      
 通过requestFocus()接口主动请求获焦，并监听通用接口onFocus和onBlur事件，改变Web组件边框颜色。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/7lFyySYFQHiUuWyOxGEr0Q/zh-cn_image_0000002810364004.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2UIyp4gCTSObHtxQ35TdeQ/zh-cn_image_0000002843857873.gif)
     
     
      []()[]()     
@@ -306,4 +306,4 @@ form.addEventListener(
      
 通过监听W3C接口focus和blur事件，改变输入背景色。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/7D1lTXqtSCiUgzxNstFCXA/zh-cn_image_0000002838523901.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/5OEdQg-4RSu_k4crsakPvw/zh-cn_image_0000002843777891.gif)

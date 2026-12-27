@@ -116,7 +116,7 @@ canvas.detachBrush();
                
           | 原始图          | 裁剪后的图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/XCeY6XLeQTWoZtGBPNDoeA/zh-cn_image_0000002810364580.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/km7vGRYgQpilf80EKW08lg/zh-cn_image_0000002838524477.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Ipovv9kRRjm9QkbTY3ZTNg/zh-cn_image_0000002843858449.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/8xD96jK7SyGyJB9SW5SGpw/zh-cn_image_0000002843778469.jpg)        
              
      
     
@@ -189,7 +189,7 @@ canvas.detachBrush();
                
           | 原始图          | 平移后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/5Ge5pq92RbGEA9qFKNJkrg/zh-cn_image_0000002810524576.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/fL9acediQsiuv0jfxCvDuw/zh-cn_image_0000002838484509.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/npXhIqdKSxye6LuV0s7Y4A/zh-cn_image_0000002815738678.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/eVJoIJ22Q5iKESeM38u8HQ/zh-cn_image_0000002815578708.jpg)        
              
      
     
@@ -220,7 +220,7 @@ canvas.detachBrush();
                
           | 原始图          | 旋转后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/wymmAJEIT3SUaiip_ex8wA/zh-cn_image_0000002810524576.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/WGnDbvrmQIGq-vIHlcf6Ig/zh-cn_image_0000002810364582.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/t0vvxMaFSgSumkAfCIYSxQ/zh-cn_image_0000002815738678.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/2LShvJimSperq4RJJe3Zzg/zh-cn_image_0000002843858451.jpg)        
              
      
     
@@ -251,7 +251,7 @@ canvas.detachBrush();
                
           | 原始图          | 缩放后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/OnqjKcClRIG35mlz6TGPYQ/zh-cn_image_0000002810524576.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ZiRBNQeZQbic-C-AMl4wDw/zh-cn_image_0000002838524479.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/D4I7wLAtS9-ZJYbRm20Ysg/zh-cn_image_0000002815738678.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/3U9w92O7TUiEQq00slCPUw/zh-cn_image_0000002843778471.jpg)        
              
      
     
@@ -304,7 +304,7 @@ canvas.drawCircle(VALUE_300, VALUE_300, VALUE_200);
 canvas.detachPen();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/R-W7rAsoQc63dhbDHICWfg/zh-cn_image_0000002810524578.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/-l_blBjJTE2FIkiE45SsUQ/zh-cn_image_0000002815738680.jpg)
     
     
      []()[]()     

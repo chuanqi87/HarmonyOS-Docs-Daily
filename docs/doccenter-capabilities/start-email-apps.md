@@ -6,7 +6,7 @@
     
 本章节介绍如何拉起邮件类应用扩展面板。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/4RoHwXP2Q36dMGCGTx7jQA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/z-tRDxPzSOijFg_Oc3vSKw/note_3.0-zh-cn.png)      
       
 如果拉起方的参数为mailto协议字符串，可以[使用mailto方式拉起邮件应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/start-email-apps-by-mailto)。邮件应用会解析收到的mailto协议字符串，并填充发件人、收件人、邮件内容等信息。
      
@@ -39,7 +39,7 @@ startAbilityByType接口中type字段为mail，对应的wantParam参数：
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/cnMUkcAlR7W0TV1GEZ5NgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/kXcraaieQCWaS3Mef8VGEQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -121,7 +121,7 @@ struct Index {
        
 效果示例图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/0omP5TQATU6kSXn4ZSm2Ng/zh-cn_image_0000002810362978.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/5yJDPhOqT7Ovop_7bN88Uw/zh-cn_image_0000002815737080.png)
       
      
     
@@ -190,7 +190,7 @@ UIAbility.onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/wYE0OjdbQ4-24bvqR4PvPg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/KGaBVoUwSfqAiHIbvwj45A/note_3.0-zh-cn.png)         
          
           
 -            

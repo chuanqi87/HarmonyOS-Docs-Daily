@@ -52,7 +52,7 @@ Swiper() {
 .loop(true)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/1Pur_7m2RmObYsglLViqQA/zh-cn_image_0000002838483491.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/HKMaIBBVT2OAsq1aZHsatA/zh-cn_image_0000002815577694.gif)
      
       
 - loop为false
@@ -66,7 +66,7 @@ Swiper() {
   .loop(false)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/sogiPzJkQ5Cp2a_6qQp3Qg/zh-cn_image_0000002810363564.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/2pcNWr3gSkemBVH4SA9GbA/zh-cn_image_0000002843857437.gif)
     
     
      []()[]()     
@@ -86,7 +86,7 @@ autoPlay为true时，会自动切换播放子组件，子组件与子组件之�
   .interval(1000)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/2z2DTgm9T7WEO3lNMk2l9g/zh-cn_image_0000002838523463.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/q3WyYQpCRcyKNFTQZ6Lucg/zh-cn_image_0000002843777455.gif)
     
     
      []()[]()     
@@ -125,7 +125,7 @@ Swiper() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/5CHfrhMwRPeO2rJ8WZTB5A/zh-cn_image_0000002810523560.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/PWFBTKNiRu6a_Ox8J78Xzg/zh-cn_image_0000002815737666.png)
      
       
 - 自定义导航点样式
@@ -150,7 +150,7 @@ Swiper() {
   )
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ELt6H0pcSW-XLgROrpOzTA/zh-cn_image_0000002838483493.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Ozoq2LLmSIKuUbT9jDF6hw/zh-cn_image_0000002815577696.png)
      
 Swiper通过设置[displayArrow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#displayarrow10)属性，可以控制导航点箭头的大小、位置、颜色，底板的大小及颜色，以及鼠标悬停时是否显示箭头。
      
@@ -166,7 +166,7 @@ Swiper通过设置[displayArrow](https://developer.huawei.com/consumer/cn/doc/do
   .displayArrow(true, false)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gmYR2U5TQJWbdJmKziELSg/zh-cn_image_0000002810363566.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/1S-f_GKQTAuNa8mWuZChag/zh-cn_image_0000002843857439.gif)
      
       
 - 自定义箭头样式
@@ -189,7 +189,7 @@ Swiper通过设置[displayArrow](https://developer.huawei.com/consumer/cn/doc/do
   }, false)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/M875v412SHyWeqmg2yxREA/zh-cn_image_0000002838523465.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ST4lxJBzQs-awt6xyQRAFg/zh-cn_image_0000002843777457.gif)
     
     
      []()[]()     
@@ -284,7 +284,7 @@ export struct SwiperPageSwitchMethod {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Zuw3oCGrTWmLOecueG_TcA/zh-cn_image_0000002810523562.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/yzCXtTiGQ2-EbxBcDyFyPw/zh-cn_image_0000002815737668.gif)
     
     
      []()[]()     
@@ -309,7 +309,7 @@ Swiper(
 .vertical(false)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/78vTYDYxQkeeNgGv7nYVJQ/zh-cn_image_0000002838483495.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/0UcNmw0qRT-g_gjQldsp0g/zh-cn_image_0000002815577698.png)
      
       
 - 设置垂直方向轮播。
@@ -326,7 +326,7 @@ Swiper(
 .vertical(true)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Wv6KMikJRyyvsJdQWOsMzw/zh-cn_image_0000002810363568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/YiQTkDq8Q1qE7thyT3KUug/zh-cn_image_0000002843857441.png)
     
     
      []()[]()     
@@ -366,7 +366,7 @@ Swiper() {
 .displayCount(2)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/bUwML47XRCW8OJ_O2I-lTw/zh-cn_image_0000002838523467.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/m-ftRFT0QKiEP1XnT8TNyg/zh-cn_image_0000002843777459.png)
     
     
      []()[]()     
@@ -454,7 +454,7 @@ export struct SwiperCustomAnimation {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/T0EsUt5MSr6Vee5czeH2Nw/zh-cn_image_0000002810523564.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/psDFKa0CRrKnAYXhSUW-Ew/zh-cn_image_0000002815737670.gif)
     
     
      []()[]()     
@@ -568,7 +568,7 @@ export struct SwiperAndTabsLinkage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/poYy7P2CSNSDeAJ56Q3zWg/zh-cn_image_0000002838483497.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EMOo7jF_QKq6crz_iamPdg/zh-cn_image_0000002815577700.gif)
     
     
      []()[]()     
@@ -732,7 +732,7 @@ export struct SwiperIgnoreComponentSize {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/XK4KfcdKRQCQuED8kvmuqA/zh-cn_image_0000002810363570.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/jAQPurJqQWyhu4_WMjpAzw/zh-cn_image_0000002843857443.gif)
     
     
      []()[]()     
@@ -837,7 +837,7 @@ export struct SwiperVisibleContentPosition {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/3c26eTg8RyK0fX0XboWvwQ/zh-cn_image_0000002838523469.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/xVLLbragSmiHe-3_POIUBw/zh-cn_image_0000002843777461.gif)
     
     
      []()[]()     

@@ -13,7 +13,7 @@
      []()[]()     
 #### 约束与限制
      
-从5.0.0(12)开始，检测环境平面能力支持部分Phone、部分Tablet设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-preparations#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE_FEATURE_TYPE_SLAM](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_featuretype)）。
+从API版本5.0.0(12)开始，检测环境平面能力支持部分Phone、部分Tablet设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-preparations#硬件要求)判断设备是否支持运动跟踪及平面识别特性（[ARENGINE_FEATURE_TYPE_SLAM](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_featuretype)）。
     
     
      []()[]()     
@@ -102,7 +102,7 @@ CHECK(HMS_AREngine_ARTrackableList_AcquireItem(arSession, planeList, i, &arTrack
 AREngine_ARPlane *arPlane = reinterpret_cast<AREngine_ARPlane *>(arTrackable);
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/g0rA-HlORd6DgzJjd8fVMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/QvsxFFCTTLazXiSG5VK3ow/note_3.0-zh-cn.png)       
        
 AR Engine中，任何物体都被定义为可跟踪对象[AREngine_ARTrackable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_artrackable)。平面也是一种可跟踪对象，开发者可以通过类型转换reinterpret_cast将可跟踪对象[AREngine_ARTrackable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_artrackable)转化为平面对象[AREngine_ARPlane](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_arplane)。
       

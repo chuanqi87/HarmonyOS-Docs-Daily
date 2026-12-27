@@ -10,7 +10,7 @@ Web组件支持使用Crashpad记录进程崩溃信息。Crashpad是Chromium内�
     
      
 -       
-在应用使用Web组件导致的进程崩溃出现后，Crashpad收到信号，对应Hilog日志（节选部分）如下
+在应用使用Web组件导致的进程崩溃出现后，Crashpad收到信号，对应Hilog日志（节选部分）如下：
       
 ```c
 pid-30069             I     [crashpad_ohos.cc:254] crashpad SandboxedHandler::HandleCrash, received signo = 6
@@ -27,7 +27,7 @@ arkweb_cr..._handler  I     [crash_report_database.cc:91] crash dmp path : /data
      
      
 -       
-参考[Native访问应用沙箱](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/file-native-side)实现访问应用沙箱dmp文件；也可将存放dmp文件的沙箱路径的文件复制到可以查看的路径。示例如下
+参考[Native访问应用沙箱](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/file-native-side)实现访问应用沙箱dmp文件；也可将存放dmp文件的沙箱路径的文件复制到可以查看的路径。示例如下：
       
 ```TypeScript
 import { fileIo } from '@kit.CoreFileKit'
@@ -69,7 +69,7 @@ struct Index {
       
 这个路径可以利用DevEco Studio查看。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/m8wrc0ncRLa0QK6JvgUjPA/zh-cn_image_0000002810364048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/w1g_t1xYSTqarDp5BK7Pgw/zh-cn_image_0000002843857917.png)
      
      
 -       

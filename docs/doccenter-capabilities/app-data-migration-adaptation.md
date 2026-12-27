@@ -7,17 +7,17 @@
 []()[]()
 #### 环境准备
 
-开发者需要通过OTA升级的形式，将终端设备升级到HarmonyOS NEXT Developer Beta1及之后版本。
+开发者需要通过OTA升级的形式，将终端设备升级到HarmonyOS 5.0及以上版本。
   
 
 
  | 工具  | 版本  | 说明 
   
- | “迁移调试”工具  | 205.0.0.115及之后版本  | 模拟验证数据迁移 
+ | “迁移调试”工具  | 6.0.0.190及之后版本  | 模拟验证数据迁移 
  
  | DevEco Studio  | DevEco Studio NEXT Developer Beta3及之后版本  | 请参考：[DevEco Studio使用指南](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-tools-overview)。 
  
- | Compatible SDK  | 5.0.0(12)  | 请参考：[版本说明](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-allversion)。 
+ | Compatible SDK  | 5.0.0(12)及以上版本  | 请参考：[版本说明](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-allversion)。 
   
  
  
@@ -35,9 +35,9 @@
 []()[]()
 #### [h2]BackupExtensionAbility的实现
 
-开发者可以在BackupExtension.ts文件中自定义类继承BackupExtensionAbility，通过重写其中的onBackup和onRestore方法，自定义应用数据的转换和迁移。终端设备从HarmonyOS升级到HarmonyOS NEXT数据迁移场景中，onRestore回调接口中的参数bundleVersion.name的前缀为“0.0.0.0”。
+开发者可以在BackupExtension.ts文件中自定义类继承BackupExtensionAbility，通过重写其中的onBackup和onRestore方法，自定义应用数据的转换和迁移。终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本数据迁移场景中，onRestore回调接口中的参数bundleVersion.name的前缀为“0.0.0.0”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/uoDpK86qREyMtfUEOCvAtw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/K1RZKyOpQpqYPKfbqEyjZA/caution_3.0-zh-cn.png) 
  
 onRestore 接口是同步接口，其内部所有的异步操作请进行同步等待。
   
@@ -48,20 +48,20 @@ onRestore 接口是同步接口，其内部所有的异步操作请进行同步�
 
 - 
 在entry/src/main/ets/目录下，点击 New > Directory 创建backupExtension目录。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/WuFsK3UhSp217QzqWRNqyQ/zh-cn_image_0000002838483991.png)
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/DIXloZzMQMGhRXW_Zrxwjg/zh-cn_image_0000002815578190.png)
   
 
 - 
 点击entry/src/main/ets/backupExtension/目录，点击 New > File 创建BackupExtension.ets文件。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/jzeTpOE9TN-f_JGXugwoJQ/zh-cn_image_0000002810364064.png)
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fRjq2ZC2Ss6LjCKf_JfB2Q/zh-cn_image_0000002843857933.png)
   
 
 - 
 参考示例代码实现BackupExtensionAbility，应用的数据转换和迁移逻辑，请在指定位置填充实现。
- 
-终端设备从HarmonyOS升级到HarmonyOS NEXT中，会将原有APK应用沙箱目录中文件放置到HarmonyOS备份恢复目录。对应关系详见[APK应用沙箱目录与备份恢复目录映射关系](#apk应用沙箱目录与备份恢复目录映射关系)。
+  
+终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本中，会将原有APK应用沙箱目录中文件放置到HarmonyOS备份恢复目录。对应关系详见[APK应用沙箱目录与备份恢复目录映射关系](#apk应用沙箱目录与备份恢复目录映射关系)。
   
 ```ts
 import { BackupExtensionAbility, BundleVersion } from '@kit.CoreFileKit';
@@ -84,13 +84,13 @@ export default class EntryBackupAbility extends  BackupExtensionAbility {
    */
   async onRestore (bundleVersion : BundleVersion): Promise<void> {
     console.info(TAG, `onRestore ok ${JSON.stringify(bundleVersion)}`);
-    //bundleVersion.name的前缀为“0.0.0.0”时，表示终端设备从HarmonyOS升级到HarmonyOS NEXT数据迁移场景
+    // bundleVersion.name的前缀为“0.0.0.0”时，表示终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本数据迁移场景
     if (bundleVersion.name.startsWith("0.0.0.0")){
-      // 在此处实现终端设备从HarmonyOS 4.x升级到HarmonyOS NEXT后，应用数据的转换和迁移
+      // 在此处实现终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本后，应用数据的转换和迁移
       // 涉及异步操作请进行同步等待
-      console.info(TAG, `HarmonyOS to HarmonyOS NEXT scenario`);
+      console.info(TAG, `HarmonyOS 4.X to HarmonyOS 5.0及以上版本 scenario`);
     } else {
-      // 在此处实现从HarmonyOS NEXT设备迁移到HarmonyOS NEXT设备后，应用数据的处理。无特殊要求，可以空实现
+      // 在此处实现从HarmonyOS 5.0及以上版本设备迁移到HarmonyOS 5.0及以上版本设备后，应用数据的处理。无特殊要求，可以空实现
       // 涉及异步操作请进行同步等待
       console.info(TAG, `Other scenario`);
     }
@@ -98,7 +98,7 @@ export default class EntryBackupAbility extends  BackupExtensionAbility {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/3f7MLIhwSD2QiEnmD3Lb8A/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/goXuDjcCR6Of3GEbXn4Y5A/caution_3.0-zh-cn.png) 
   
 
 - 
@@ -149,7 +149,7 @@ export default class EntryBackupAbility extends  BackupExtensionAbility {
 
 开发者需要在应用配置文件module.json5中进行注册，其中注册类型type需要设置为backup，元数据信息metadata需要新增一个name为ohos.extension.backup的条目。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/WoKli6XXTZ-oBvBG7IBOPg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/8vxrhD0ESrWjDvyNZNGAxw/caution_3.0-zh-cn.png) 
  
 extensionAbilities需要配置在entry内的module.json5才能正常访问。
   

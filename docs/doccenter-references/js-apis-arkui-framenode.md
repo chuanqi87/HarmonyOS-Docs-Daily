@@ -6,7 +6,7 @@
     
 FrameNode表示组件树的实体节点，支持节点树操作、自定义绘制与布局、位置查询、动画等能力。[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)可通过[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode)持有的FrameNode将其挂载到[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)上，也可通过FrameNode获取[RenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode)，挂载到其他FrameNode上。适用于需要通过代码动态创建和管理组件节点树的场景，可实现声明式组件无法直接满足的灵活UI组合与自定义渲染需求。最佳实践请参考[组件动态创建](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-component-dynamic-creation)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/wxdqoUrMQVO_UEl6wDObuA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/37-hycMATWuE5OleJ-RNjQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -341,7 +341,7 @@ type UIStatesChangeHandler = (node: FrameNode, currentUIStates: number) => void
      
 FrameNode表示组件树的实体节点，支持节点树操作、自定义绘制与布局、位置查询、动画等能力。[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)可通过[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode)持有的FrameNode将其挂载到[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)上，也可通过FrameNode获取[RenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode)，挂载到其他FrameNode上。适用于需要通过代码动态创建和管理组件节点树的场景，可实现声明式组件无法直接满足的灵活UI组合与自定义渲染需求。[getInspectorInfo返回结果$attrs映射表.xlsx](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkui/figures/getInspectorInfo返回结果$attrs映射表.xlsx)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/lt6FxfV-R0SmY3Jw4CIfFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/BjeYqPWzTqeeke5CRaylrg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1218,7 +1218,7 @@ moveTo(targetParent: FrameNode, index?: number): void
      
 将当前FrameNode移动到目标FrameNode的指定位置。当前FrameNode如果不可修改，抛出异常信息。targetParent为[typeNode](#typenode12)时会校验子组件类型或个数，不满足时抛出异常信息，限制情况请查看[typeNode](#typenode12)描述。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/hFy0QWuHRUu3dIFsocl0fQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/rBK6UMe1RceZgqCIDBcAew/note_3.0-zh-cn.png)       
        
 当前仅支持以下类型的[TypedFrameNode](#typedframenode12)进行移动操作：[Stack](#stack12)、[XComponent](#xcomponent12)。对于其他类型的节点，移动操作不会生效。
        
@@ -2130,7 +2130,7 @@ isVisible(): boolean
      
 获取节点是否可见。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ol7u5ba5R-mo5yI1VPftTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/bVgCpWH6T1SE0LMM9Cpi-g/note_3.0-zh-cn.png)       
        
 根据组件设置的visibility属性值判断该节点是否可见。
       
@@ -2260,7 +2260,7 @@ getInspectorInfo(): Object
      
 获取节点的结构信息，该信息和DevEco Studio内置[ArkUI Inspector](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arkui-inspector)工具里面的一致。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/-ClxqyYQQkiYDMm7-8aSQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/ysqzhqHeQMCG2o-hUpFk3Q/note_3.0-zh-cn.png)       
        
 getInspectorInfo接口用于获取所有节点的信息，作为调试接口使用，频繁调用会导致性能下降。
       
@@ -2364,7 +2364,7 @@ dispose(): void
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/IeKddTIUQOeWma4m6GFZnw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/tWSe830jQyWyPN7h1cIJDg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2466,7 +2466,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/iiog0GCGRu2QWthC7RVmLA/zh-cn_image_0000002810365514.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/nFCYr0r-TNqsNvq8HiY_oQ/zh-cn_image_0000002815739612.gif)
     
     
      []()[]()     
@@ -2478,7 +2478,7 @@ get commonAttribute(): CommonAttribute
      
 仅可以修改自定义节点的属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/xMFg_EhvSj2Vr9AiD2IBrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/r5WTW66MQ_yC0aCW6DVUpw/note_3.0-zh-cn.png)       
        
 FrameNode的效果参考对齐方式为顶部起始端的[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)容器组件。
        
@@ -3076,7 +3076,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/5UtWFfoOSp-ip0SdP5WYNg/zh-cn_image_0000002838525413.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/X_EbZDaiRySZrZDKJUjLhA/zh-cn_image_0000002815579642.gif)
     
     
      []()[]()     
@@ -3086,7 +3086,7 @@ setCrossLanguageOptions(options: CrossLanguageOptions): void
      
 设置当前FrameNode的跨ArkTS语言访问选项。例如ArkTS语言创建的节点，设置该节点是否可通过非ArkTS语言进行属性设置，从API版本26.0.0开始支持设置是否可通过非ArkTS语言进行组件树操作。当前FrameNode如果不可修改或不可设置跨ArkTS语言访问选项，抛出异常信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ajFu7ZoITQOjcUzSygfN5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/sgHgzwbCQxuiIfAJNAcvrQ/note_3.0-zh-cn.png)       
        
 当前仅支持[Scroll](#scroll12)、[Swiper](#swiper12)、[List](#list12)、[ListItem](#listitem12)、[ListItemGroup](#listitemgroup12)、[WaterFlow](#waterflow12)、[FlowItem](#flowitem12)、[Grid](#grid14)、[GridItem](#griditem14)、[TextInput](#textinput12)、[TextArea](#textarea14)、[Column](#column12)、[Row](#row12)、[Stack](#stack12)、[Flex](#flex12)、[RelativeContainer](#relativecontainer12)、[Progress](#progress12)、[LoadingProgress](#loadingprogress12)、[Image](#image12)、[Button](#button12)、[Checkbox](#checkbox18)、[Radio](#radio18)、[Slider](#slider18)、[Toggle](#toggle18)、[XComponent](#xcomponent12)类型的[TypedFrameNode](#typedframenode12)设置跨ArkTS语言访问选项。
       
@@ -4871,7 +4871,7 @@ TypedFrameNode继承自[FrameNode](#framenode-1)，用于声明具体类型的Fr
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/SxxCWN0HRQ-NVxJR2-BzOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Aj724ffUSUCt2VgVYUa_Pw/note_3.0-zh-cn.png)       
        
 [commonAttribute](#commonattribute12)仅在FrameNode上生效，TypedFrameNode上commonAttribute行为未定义。建议使用[attribute](#属性)接口而非[commonAttribute](#commonattribute12)接口进行通用属性设置，如node.attribute.backgroundColor(Color.Pink)。
       
@@ -11363,7 +11363,7 @@ struct FrameNodeTypeTest {
      
 NodeAdapter提供FrameNode的数据懒加载能力，通过[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)实现接口功能。适用于长列表等需要按需加载节点数据的场景，可提升渲染性能并降低内存占用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/1ROvNN0_QSulCZ4C967kXQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lOQO6BymSgqHrQTYX1KGbA/note_3.0-zh-cn.png)       
        
 NodeAdapter各方法中的数值入参（如start、count、from、to）不能为负数，入参为负数时不做处理。
       
@@ -11801,7 +11801,7 @@ static attachNodeAdapter(adapter: NodeAdapter, node: FrameNode): boolean
      
 给FrameNode绑定一个NodeAdapter。一个节点只能绑定一个NodeAdapter。已经绑定NodeAdapter的再次绑定会失败并返回false。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/vxWPSLqqQNmIE2HKYh0LaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/uxuV13C3ThWqj9yfp0fwyQ/note_3.0-zh-cn.png)       
        
 支持绑定的组件：Column、Row、Stack、GridRow、Flex、Swiper、RelativeContainer、List、ListItemGroup、WaterFlow、Grid。
       
@@ -11929,7 +11929,7 @@ struct FrameNodeTypeTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/efgSMwJDRRGHH_QI0W0jtQ/zh-cn_image_0000002810525510.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Tzh-po7xQeyo6PN-Z-G0ig/zh-cn_image_0000002843859385.png)
     
     
      []()[]()     
@@ -13809,7 +13809,7 @@ struct FrameNodeTypeTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/QpC7jfI9TWiWmVk4asEcSA/zh-cn_image_0000002838485443.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/wC8IOF3ZSHyFQPAf_LOLyA/zh-cn_image_0000002843779405.gif)
     
     
      []()[]()     
@@ -13914,7 +13914,7 @@ struct CreateAnimationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/GvN0E_nFSeynVM-nOkr3wg/zh-cn_image_0000002810365516.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/IPkHK0ZxRAOc29XqqnJ_FQ/zh-cn_image_0000002815739614.gif)
     
     
      []()[]()     
@@ -14124,7 +14124,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/SwXH6vf2Q3uOAfCUFIqMuw/zh-cn_image_0000002838525415.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/NVysqeFSSDWCiIjyixiFXA/zh-cn_image_0000002815579644.gif)
     
     
      []()[]()     
@@ -14245,7 +14245,7 @@ struct ListNodeTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/L8lZNHXYQnOlGz8LjoNMmQ/zh-cn_image_0000002810525512.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/2ItAkfVkRjCfbRu8E7PCOg/zh-cn_image_0000002843859387.gif)
     
     
      []()[]()     

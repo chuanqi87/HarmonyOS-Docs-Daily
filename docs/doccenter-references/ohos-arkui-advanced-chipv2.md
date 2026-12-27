@@ -8,7 +8,7 @@ ChipV2是提供丰富样式和交互能力的操作块组件，支持前缀图�
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以更灵活地控制组件的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/7D5x0cgoSS67X6hp-HtkoA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/k8QKlTpYRnKvPYcFNcQBFg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -134,7 +134,7 @@ ChipV2前缀图标。
           
 值为undefined时，按默认值处理。
           
-图标为Symbol类型时，非激活态下图标颜色fontColor默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色fontColor默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。
+图标为Symbol类型时，非激活态下图标颜色默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。
           
 图标为Image类型时，fillColor默认值为：$r('sys.color.chip_usually_icon_color')，activatedFillColor默认值为：$r('sys.color.chip_active_icon_color')，fillColor和activatedFillColor对颜色的解析与Image组件保持一致。仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效；非SVG图片不应用默认值。
           
@@ -150,7 +150,7 @@ ChipV2后缀图标。
           
 说明：当suffixIcon有传入参数时，allowClose属性不生效。
           
-图标为Symbol类型时，非激活态下图标颜色fontColor默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色fontColor默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。
+图标为Symbol类型时，非激活态下图标颜色默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。
           
 图标为Image类型时，fillColor默认值为：$r('sys.color.chip_usually_icon_color')，activatedFillColor默认值为：$r('sys.color.chip_active_icon_color')。fillColor和activatedFillColor对颜色的解析与Image组件保持一致，仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效。
           
@@ -2255,7 +2255,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/y2RsWSuER46sbdTPf57s8w/zh-cn_image_0000002810366214.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/2P_K2Q4tT0qHCoLOKiCjYA/zh-cn_image_0000002815740314.png)
     
     
      []()[]()     
@@ -2322,7 +2322,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/vGZNQcM6T3qT6sFqgoGIyQ/zh-cn_image_0000002838526113.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/iFOLwjo4QTa1UIQppdb1rg/zh-cn_image_0000002815580342.gif)
     
     
      []()[]()     
@@ -2383,7 +2383,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/7r98airsQaS8qwR4mp1DMg/zh-cn_image_0000002810526210.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/9bKNfiXjQqCVd0FE8mG63A/zh-cn_image_0000002843860085.gif)
     
     
      []()[]()     
@@ -2428,7 +2428,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ErTufSn5SgyB_PnyxOB1EA/zh-cn_image_0000002838486143.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/M83tHmgpTJ2QAdNpDpJybw/zh-cn_image_0000002843780105.gif)
     
     
      []()[]()     
@@ -2488,4 +2488,4 @@ struct Index {
      
 该示例配图为高算力设备强档效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/jqVZ7XDlQ8-6GSwJ-VYShw/zh-cn_image_0000002810366216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/rBARTLACTyKeRRgVMCnAGA/zh-cn_image_0000002815740316.png)

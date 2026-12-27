@@ -9,8 +9,6 @@
 
 页面在向上滑动过程中，页面顶部区域透视出应用其他页面的内容，页面重叠显示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Y5X_snkeS-6W9_flRtDBzw/zh-cn_image_0000002766053810.png)
- 
  
 []()[]()
 #### 定位过程

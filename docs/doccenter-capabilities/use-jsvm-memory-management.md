@@ -37,7 +37,7 @@ JSVM-API接口开发流程请参考[使用JSVM-API实现JS与C/C++语言交互�
  
   
 []()[]()
-#### [h2]OH_JSVM_AdjustExternalMemory
+#### [h2]OH_JSVM_AdjustExternalMemory()
 
 设置JavaScript对象保持活动状态的外部分配内存的数量
  
@@ -96,9 +96,9 @@ JSVM Allocate memory size: 1048576
  
   
 []()[]()
-#### [h2]OH_JSVM_MemoryPressureNotification
+#### [h2]OH_JSVM_MemoryPressureNotification()
 
-使用OH_JSVM_MemoryPressureNotification通知虚拟机系统内存不足并有选择地触发垃圾回收。
+使用OH_JSVM_MemoryPressureNotification()通知虚拟机系统内存不足并有选择地触发垃圾回收。
  
 cpp部分代码：
  

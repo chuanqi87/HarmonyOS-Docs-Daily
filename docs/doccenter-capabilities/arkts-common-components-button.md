@@ -29,7 +29,7 @@ Button('Ok', { type: ButtonType.Normal, stateEffect: true })
   .height(40)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/UiG7vKFFR9ixHaM7F3ewhQ/zh-cn_image_0000002838523489.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/euYhrdCmQaSMzl1wrJXSGg/zh-cn_image_0000002843777481.png)
       
       
 -        
@@ -51,7 +51,7 @@ Button({ type: ButtonType.Normal, stateEffect: true }) {
 }.borderRadius(8).backgroundColor(0x317aff).width(90).height(40)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/uDmmxIP3SiKmUSsGftZoBQ/zh-cn_image_0000002810523586.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ZeVgF1CZRueJtXWRYR9l7A/zh-cn_image_0000002815737692.png)
       
      
     
@@ -74,7 +74,7 @@ Button('Disable', { type: ButtonType.Capsule, stateEffect: false })
   .height(40)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/lEY7n6WESxugyjUd0q47-Q/zh-cn_image_0000002838483519.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/OgcX-tzWQBWiyrcpWyRG7A/zh-cn_image_0000002815577722.png)
       
       
 -        
@@ -89,7 +89,7 @@ Button('Circle', { type: ButtonType.Circle, stateEffect: false })
   .height(90)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XWyySrv-Tp6vEsuOxx3M0w/zh-cn_image_0000002810363592.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Er5jo5MZRRSLhTfdgPoAOg/zh-cn_image_0000002843857465.png)
       
       
 -        
@@ -105,7 +105,7 @@ Button('Ok', { type: ButtonType.Normal, stateEffect: true })
   .height(40)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Qz99COdTS7q05-v2zhFt2w/zh-cn_image_0000002838523491.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/brv7x0fjQ8m9zzJRsYqXXQ/zh-cn_image_0000002843777483.png)
       
       
 -        
@@ -120,7 +120,7 @@ Button('Disable', { type: ButtonType.ROUNDED_RECTANGLE, stateEffect: true })
   .height(40)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/V4i97CPKT_GSNnvGKptJMA/zh-cn_image_0000002838483519.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/UQlDu3XmRUudJM5M_da3KA/zh-cn_image_0000002815577722.png)
       
      
     
@@ -140,7 +140,7 @@ Button('circle border', { type: ButtonType.Normal })
   .height(40)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/tyHsckPBShWtx8NZYKVNdg/zh-cn_image_0000002810523588.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/1sQnH55USoCU972DnQAF-A/zh-cn_image_0000002815737694.png)
       
       
 -        
@@ -155,7 +155,7 @@ Button('font style', { type: ButtonType.Normal })
   .fontWeight(800)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/eOKpAuLNTkSyklYFsgAKdQ/zh-cn_image_0000002838483521.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/LbsrbLIvQMybjAeEOkVdRg/zh-cn_image_0000002815577724.png)
       
       
 -        
@@ -167,7 +167,7 @@ Button('font style', { type: ButtonType.Normal })
 Button('background color').backgroundColor(0xF55A42)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/U9nRsy3MTYOKfK9NaOGRBg/zh-cn_image_0000002810363594.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/LIGC3ZhhQWOiJKgxQgMlow/zh-cn_image_0000002843857467.png)
       
       
 -        
@@ -182,7 +182,7 @@ Button({ type: ButtonType.Circle, stateEffect: true }) {
 }.width(55).height(55).margin({ 'left': 20 }).backgroundColor(0xF55A42)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/QtmrXcJNR-u3JjdRyNvS2w/zh-cn_image_0000002838523493.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Q57DABDmTMSUHUHzSbaH0Q/zh-cn_image_0000002843777485.png)
       
      
     
@@ -334,7 +334,7 @@ export struct pageThreeTmp {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/d-MOvEXVQoemgHRuh6FryA/zh-cn_image_0000002810523590.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/CGVNBBD-QOauXFKbr-8ndA/zh-cn_image_0000002815737696.gif)
       
       
 -        
@@ -364,7 +364,7 @@ export struct ButtonCaseLogin {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/hrpImkcESZqoGvvFAtoZGQ/zh-cn_image_0000002838483523.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/8LVRGQDqT8SkVivXFLLaEQ/zh-cn_image_0000002815577726.png)
       
       
 -        
@@ -418,4 +418,4 @@ export struct HoverButtonExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/vR0_ZzFzQlWDr3uJUj44eA/zh-cn_image_0000002810363596.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/DQKXmnMgRrGC1c45xqX0YA/zh-cn_image_0000002843857469.gif)

@@ -21,7 +21,7 @@ MDNS管理的典型场景有：
 - 发现本地服务，通过[DiscoveryService](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-mdns#discoveryservice)对象，对指定类型的本地服务状态变化进行监听。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/JGSsSQ7eQAGBzGIxpXkqJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/d7l8hmCgTPGi-p2TmAzm5w/note_3.0-zh-cn.png)       
        
 为了保证应用的运行效率，大部分API调用都是异步的，对于异步调用的API均提供了callback和Promise两种方式，以下示例均采用Promise函数，更多方式可以查阅[@ohos.net.mdns (MDNS管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-mdns)。
       
@@ -29,7 +29,7 @@ MDNS管理的典型场景有：
      
 以下分别介绍具体开发方式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/WiWs0S8ISdi7BfDHhUqTtg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/DKewuXpQRZefUlsQJcfRIg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -45,7 +45,7 @@ MDNS管理的典型场景有：
       
       
 -        
-从@kit.NetworkKit里导入mdns、错误码、以及[common](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-common)命名空间。
+导入mdns、错误码、以及[common](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-common)命名空间。
        
 ```TypeScript
 // 从@kit.NetworkKit中导入mdns命名空间。

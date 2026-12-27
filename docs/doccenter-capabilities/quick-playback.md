@@ -9,7 +9,7 @@
 []()[]()
 #### 播放按钮一键冷启动播放
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/J7qNVNanQteoHY66HibHRA/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/8ulzgKsqQLeGCGgRinBE9w/notice_3.0-zh-cn.png) 
  
 自验证关注点： 用户在应用内播放后，上滑结束应用进程，再进入播控中心，点击播放键查看是否正常拉起应用播放，播控中心是否正确显示当前播放信息及播放状态。
   
@@ -41,13 +41,13 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/48mGA4IiQlC70_8u5RxcRw/zh-cn_image_0000002810524474.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ObnSfU1cTqW0NNR6UVsi-Q/zh-cn_image_0000002815738576.png)
  
   
 []()[]()
 #### 历史歌单/歌单推荐
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/VLcFXrb8QleWMjR_fLzNTA/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/WmhBK8F3QLmJnjs1k0dSFA/notice_3.0-zh-cn.png) 
  
 自验证关注点：
   
@@ -79,4 +79,4 @@
   
 如果用户开启了 “[播控推荐服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-recommendation)”，歌单列表展示 “为你推荐”。最多可展示 8 个基于算法推荐的歌单。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/M9oSepFZQTOoBlBam8Fn3g/zh-cn_image_0000002838484407.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/i0u17942T5-RJrcGsOi-Ow/zh-cn_image_0000002815578606.png)

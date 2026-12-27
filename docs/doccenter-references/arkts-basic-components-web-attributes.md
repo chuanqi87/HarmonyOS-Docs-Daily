@@ -6,7 +6,7 @@
     
 通用属性仅支持[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)、[backdropBlur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backdropblur)、[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)、[bindContentCover](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-modal-transition#bindcontentcover)、[bindContextMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-menu#bindcontextmenu8)、[bindMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-menu#bindmenu)、[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)、[borderColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#bordercolor)、[borderRadius](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#borderradius)、[borderStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#borderstyle)、[borderWidth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#borderwidth)、[clip](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sharp-clipping#clip12)、[constraintSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#constraintsize)、[defaultFocus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-focus#defaultfocus9)、[focusable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-focus#focusable)、[tabIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-focus#tabindex9)、[groupDefaultFocus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-focus#groupdefaultfocus9)、[displayPriority](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#displaypriority)、[enabled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-enable#enabled)、[flexBasis](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-flex-layout#flexbasis)、[flexShrink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-flex-layout#flexshrink)、[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)、[id](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#id)、[gridOffset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-grid#属性)、[gridSpan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-grid#属性)、[useSizeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-grid#属性)、[height](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#height)、[touchable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-click#touchabledeprecated)、[margin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#margin)、[markAnchor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#markanchor)、[offset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#offset)、[width](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#width)、[zIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-z-order#zindex)、[visibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-visibility#visibility)、[scale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#scale)、[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)、[responseRegion](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-touch-target#responseregion)、[size](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#size)、[opacity](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-opacity#opacity)、[shadow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#shadow)、[sharedTransition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-transition-animation-shared-elements)、[transition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-transition-animation-component)、[position](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#position)、[direction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#direction)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/7QtjhNp0RpGosfg4qLhoUA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/dnVdurtsSEmBYegDouQPwg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -51,7 +51,7 @@ true表示开启，false表示不开启。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/56gfEW2XRriUKbR6c7PaYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/sgCQ3qHxRNK4bQzlD0ZWcA/note_3.0-zh-cn.png)       
        
         
 - 网页中使用到文档对象模型存储接口（DOM Storage API），需将其设置为true，才可正常加载网页。
@@ -181,7 +181,7 @@ javaScriptProxy(javaScriptProxy: JavaScriptProxy)
      
 将javaScriptProxy中的ArkTS对象注册到Web组件中，该对象将使用JavaScriptProxy中指定的名称注册到网页的所有框架中，包括所有iframe，这使得JavaScript可以调用javaScriptProxy中ArkTS对象的方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ds8oBiQnStyfhOyWLw-c3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/AvKB8vbLSouaICHXdN-OTw/note_3.0-zh-cn.png)       
        
 javaScriptProxy接口需要和[deleteJavaScriptRegister9+](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#deletejavascriptregister)接口配合使用，防止内存泄漏。
        
@@ -546,7 +546,7 @@ databaseAccess(databaseAccess: boolean)
      
 设置Web SQL数据库存储API权限，若未显式调用，此权限默认关闭。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/LEYE8WN1TaSZxqS_JMEdnA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/d42Hh4fuSIGTHaJAw2Xniw/note_3.0-zh-cn.png)       
        
         
 - 本接口在ArkWeb内核升级到M132版本后因内核废弃Web SQL，对Web SQL数据库的控制失效。ArkWeb内核版本参考ArkWeb简介[约束与限制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-component-overview#约束与限制)。
@@ -697,8 +697,7 @@ struct WebComponent {
 <body>
 <h1>视频播放</h1>
 <video id="testVideo" controls autoplay>
-    // 需要在video标签中配置autoplay属性，允许视频自动播放
-    // 在resources的rawfile目录放置任意一个mp4媒体文件，并将其命名为example.mp4
+    <!-- 需要在video标签中配置autoplay属性，允许视频自动播放；在resources的rawfile目录放置任意一个mp4媒体文件，并将其命名为example.mp4 -->
     <source src="example.mp4" type="video/mp4">
 </video>
 </body>
@@ -739,7 +738,7 @@ horizontalScrollBarAccess(horizontalScrollBar: boolean)
      
 设置是否显示横向滚动条，包括系统默认滚动条和用户自定义滚动条。该属性没有显式调用时，默认显示。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/wm1bfYExTlaUTxF6vR4v4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/k3rkYxxCQgKxhQSJN1iq2Q/note_3.0-zh-cn.png)       
        
         
 - 通过[@State](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)变量控制横向滚动条的隐藏/显示后，需要调用[controller.refresh()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#refresh)生效。
@@ -839,7 +838,7 @@ verticalScrollBarAccess(verticalScrollBar: boolean)
      
 设置是否显示纵向滚动条，包括系统默认滚动条和用户自定义滚动条。该属性没有显式调用时，默认显示。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/GGMXBxDRRNGNPEStmF_e9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/RsprZebNT2iWkH_eGqoVIw/note_3.0-zh-cn.png)       
        
         
 - 通过@State变量控制纵向滚动条的隐藏/显示后，需要调用controller.refresh()生效。
@@ -984,7 +983,7 @@ copyOptions(value: CopyOptions)
      
 设置剪贴板复制范围选项。该属性没有显式调用时，默认支持复制后在当前设备所有应用内粘贴。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/eq3jheNzT0iTu7hERXhCbg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8nTWvfoMQD2rg6jPgoRGlA/note_3.0-zh-cn.png)       
        
 当设置为CopyOptions.None时，[dataDetectorConfig](#datadetectorconfig20)中的enablePreviewMenu配置项无效。当[enableDataDetector](#enabledatadetector20)设置为true且此属性设置为CopyOptions.LocalDevice时，AI菜单功能将被激活。
       
@@ -1800,7 +1799,7 @@ allowWindowOpenMethod(flag: boolean)
      
 设置网页是否可以通过JavaScript自动打开新窗口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/oX1IZWHETzmjPxAgu0SMew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/P_WVjBf7S0qVdpi1stwkyQ/note_3.0-zh-cn.png)       
        
         
 - 该属性仅在[javaScriptAccess](#javascriptaccess)开启时生效。
@@ -1928,7 +1927,7 @@ mediaOptions(options: WebMediaOptions)
      
 设置Web媒体播放的策略，其中包括：Web中的音频在重新获焦后能够自动续播的有效期、应用内多个Web实例的音频是否独占。当该属性未显式设置时，默认Web中的音频重新获焦后无法自动续播、应用内多个Web实例的音频是独占的。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/3lapG4XSTbSzb4QPCa4n-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/tCkxVf-cTwSLJFwbKiFhww/note_3.0-zh-cn.png)       
        
         
 - 同一Web实例中的多个音频均视为同一音频。
@@ -1989,7 +1988,7 @@ javaScriptOnDocumentStart(scripts: Array<ScriptItem>)
      
 将JavaScript脚本注入到Web组件中，当指定页面或者文档开始加载时，该脚本将在其来源与scriptRules匹配的任何页面中执行。当属性没有显式调用时，默认不将JavaScript脚本注入到Web组件中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/h62wqaI7TvybRy2_Vb_GvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/owi04IP6T-OksrlZyqnCNA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2096,7 +2095,7 @@ javaScriptOnDocumentEnd(scripts: Array<ScriptItem>)
      
 将JavaScript脚本注入到Web组件中，当指定页面或者文档加载完成时，该脚本将在其来源与scriptRules匹配的任何页面中执行。当属性没有显式调用时，默认不将JavaScript脚本注入到Web组件中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Ox5CRCvlR2-HaYTFzHbkiQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/xk9BN3leRwWJlZl7Ft_1Qw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2190,7 +2189,7 @@ runJavaScriptOnDocumentStart(scripts: Array<ScriptItem>)
      
 将JavaScript脚本注入到Web组件中，当指定页面或者文档开始加载时，该脚本将在其来源与scriptRules匹配的任何页面中执行。当属性没有显式调用时，默认不将JavaScript脚本注入到Web组件中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/n5GWpQ7lRxufFF4IJKfNMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/2gGwA0-hQfKe70Fia668ew/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2292,7 +2291,7 @@ runJavaScriptOnDocumentEnd(scripts: Array<ScriptItem>)
      
 将JavaScript脚本注入到Web组件中，当指定页面或者文档加载完成时，该脚本将在其来源与scriptRules匹配的任何页面中执行。当属性没有显式调用时，默认不将JavaScript脚本注入到Web组件中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/iGGutdR4SRuLIMbtscXfnA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/fNJmzKPSTdKqfqhnpLWcqQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2380,7 +2379,7 @@ runJavaScriptOnHeadEnd(scripts: Array<ScriptItem>)
      
 将JavaScript脚本注入到Web组件中，当页面DOM树head标签解析完成时，该脚本将在其来源与scriptRules匹配的任何页面中执行。当属性没有显式调用时，默认不将JavaScript脚本注入到Web组件中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/hGemTEXXTSqgKSb49jbvgQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/P-7yqRG8QNSTGfSYreGsPQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2464,7 +2463,7 @@ layoutMode(mode: WebLayoutMode)
      
 设置Web布局模式。当属性没有显式调用时，默认Web布局跟随系统模式（WebLayoutMode.NONE）。常见问题请参考[Web组件大小自适应页面内容布局](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-fit-content)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/vJwhSrysRHaTjajp8peJsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/xO3v5sZ7R-iHBPAqivPGXQ/note_3.0-zh-cn.png)       
        
 目前只支持两种Web布局模式，分别为
        
@@ -2578,7 +2577,7 @@ nestedScroll(value: NestedScrollOptions | NestedScrollOptionsExt)
      
 调用以设置嵌套滚动选项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/tLvidHR1Tl6nfaTD9zKzig/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/QFJw3bz0TOyc_Ke9XGenMA/note_3.0-zh-cn.png)       
        
         
 - 可以设置上下左右四个方向，或者设置向前、向后两个方向的嵌套滚动模式，实现与父组件的滚动联动。
@@ -2802,7 +2801,7 @@ enableNativeEmbedMode(enabled: boolean)
      
 设置是否开启同层渲染功能。当该方法没有显式调用时，默认不开启同层渲染功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/yQzsZL9tQHy1uTiMswmqoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/JUuYegTUQfW2mYcj_NxmNw/note_3.0-zh-cn.png)       
        
 [registerNativeEmbedRule](#registernativeembedrule12)和[nativeEmbedOptions](#nativeembedoptions16)等接口依赖此属性开启时才生效。
       
@@ -2855,7 +2854,7 @@ forceDisplayScrollBar(enabled: boolean)
      
 全量展开模式下不支持滚动条常驻，即layoutMode为WebLayoutMode.FIT_CONTENT模式时，参数enabled为false。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/1W4WbQWYQSK85Y4JXe7MYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/v6582d5cTSmkwExo3PiexA/note_3.0-zh-cn.png)       
        
         
 - 该接口在当前应用的所有Web组件中全局生效。多个Web组件设置不同值时，以首次设置的值为准。
@@ -3153,7 +3152,7 @@ metaViewport(enabled: boolean)
      
 设置meta标签的viewport属性是否可用。当属性没有显式调用时，默认支持meta标签的viewport属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/XUKLONqRTTK2AaacMZhnsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/M_AvaMDbTpufxN06H7xpCQ/note_3.0-zh-cn.png)       
        
         
 - 当前通过User-Agent中是否含有"Mobile"字段来判断是否开启前端HTML页面中meta标签的viewport属性。当User-Agent中不含有"Mobile"字段时，meta标签中viewport属性默认关闭，此时可通过显式设置metaViewport属性为true来覆盖关闭状态。
@@ -3228,7 +3227,7 @@ textAutosizing(textAutosizing: boolean)
      
 文本字体大小自动调整生效后，对于字号过小的文本将自动加大字号至16px~32px，避免屏幕较小（默认视口宽度 < 980px）的设备因为缺少移动端适配出现字体过小的可读性问题。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/WKgwYHw-SLOC2MltcaxBBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/hwBtriCOQHGBMK5qfVesVQ/note_3.0-zh-cn.png)       
        
         
 - 文本字体大小自动调整生效需要满足的前置条件：         
@@ -3450,7 +3449,7 @@ editMenuOptions(editMenu: EditMenuOptions)
      
 设置Web组件自定义文本选择菜单。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/HqkeaywkQ9anULv8aZe3ow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/3T1W14M7SnKYlajnYvZAIg/note_3.0-zh-cn.png)       
        
 本接口与bindSelectionMenu功能类似，差异如下：
        
@@ -4100,7 +4099,7 @@ enableFollowSystemFontWeight(follow: boolean)
      
 设置Web组件是否开启字重跟随系统设置变化。当属性没有显式调用时，Web组件默认字重不跟随系统设置变化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/rIWDrOQbRomd0kLgPW6kRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/-onWHywzTuC5G2SVkM_4uA/note_3.0-zh-cn.png)       
        
 目前该能力只支持前端文本元素跟随变化，暂不支持canvas元素、内嵌docx和pdf格式中的文本跟随变化。
       
@@ -4202,7 +4201,7 @@ enableWebAVSession(enabled: boolean)
      
 设置是否支持应用对接到播控中心。当属性没有显式设置时，默认支持应用对接到播控中心。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/XsX-BHK0T3SZPjUEmxCs9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/LxVkKkflTv2Y2VRYbSdXnA/note_3.0-zh-cn.png)       
        
         
 - 当enabled为false时，Web音视频不接入播控中心。若应用退至后台后，网页音频继续播放，Web组件代理申请AUDIO_PLAYBACK类型长时任务。API版本26.0.0及以上，系统会在通知栏显示对应的[长时任务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)通知；删除该通知会停止对应的长时任务。
@@ -4337,7 +4336,7 @@ enableDataDetector(enable: boolean)
      
 设置是否识别网页文本特殊实体，如邮件、电话、网址等。该接口依赖设备底层具备文本识别能力，否则设置无效。该属性没有显式调用时，默认不启用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/GXEqxKcoSAO5yayW2OOzyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/sQpI4rbkRHiIThc4EbWyYg/note_3.0-zh-cn.png)       
        
 [dataDetectorConfig](#datadetectorconfig20)和[enableSelectedDataDetector](#enableselecteddatadetector22)等属性依赖此属性开启时才能正常生效。
       
@@ -4376,7 +4375,7 @@ AI菜单生效时，需在选中范围内，包括一个完整的AI实体，才�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/MnadmsRMQOCXcn1BGTcjSg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/z8GnKbm5S2mBiWUfGfCr5A/note_3.0-zh-cn.png)       
        
 动态更新enableDataDetector的启用状态不会即时影响当前页面，需通过刷新页面来使新配置生效。
       
@@ -4452,7 +4451,7 @@ dataDetectorConfig(config: TextDataDetectorConfig)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/BA7IJ8cSRYKEZ_Jo80NRQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/uxfAmtMdQ_-_unfUCE5ovw/note_3.0-zh-cn.png)       
        
 TextDataDetectorConfig中的onDetectResultUpdate在Web组件中不支持，设置的回调不会调用。
        
@@ -4541,7 +4540,7 @@ AI菜单生效时，需在选中范围内，包括一个完整的AI实体，才�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/9EXXlNBqT1S6KP4KDMfU0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/LLdIMPz_TNyfoagBGbwmhQ/note_3.0-zh-cn.png)       
        
 当enableSelectedDataDetector未配置或设置为true时，将遵循[dataDetectorConfig](#datadetectorconfig20)中types的配置；若[dataDetectorConfig](#datadetectorconfig20)也未配置，则默认识别所有类型。
        
@@ -4847,7 +4846,7 @@ blankScreenDetectionConfig(detectConfig: BlankScreenDetectionConfig)
      
 设置白屏检测的策略配置，如使能开关、检测时间和检测策略等。当属性没有显式调用时，默认关闭白屏检测。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/xzjO3s8OSgifAWYP1x_8WA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BNhgjkXNSuCnL8E9j1WoFQ/note_3.0-zh-cn.png)       
        
         
 - 根据detectConfig的配置，在网页加载后检测到白屏或者近似白屏现象，可触发回调[onDetectedBlankScreen](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#ondetectedblankscreen22)。
@@ -4960,7 +4959,7 @@ enableImageAnalyzer(enable: boolean)
      
 设置是否启用网页图片AI分析，当前支持图片文字识别功能。属性未显式调用时，该功能默认开启。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/HtYi4b-WTBmgsk2MkvwyLw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/fdbnbbAgRhin5HcJDAzCWQ/note_3.0-zh-cn.png)       
        
 长按或鼠标悬停在图片文字上时，触发图片AI分析，可以选中图片中的文字。能够触发分析的图片规格如下。
        
@@ -5047,7 +5046,7 @@ enableAutoFill(value: boolean)
      
 设置是否启用网页自动填充，默认开启。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/Yr-9JLCBToiAFucZay7Etw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/sRizESCNQg-oN7IwfvqqOQ/note_3.0-zh-cn.png)       
        
 网页使用智能填充和密码填充前，需要网页接入对应的填充服务。具体接入方法请查看[网页接入智能填充](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-h5)、[网页接入密码填充](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkweb-access-password-safe)
       
@@ -5124,7 +5123,7 @@ enableDefaultContextMenu(enable: boolean)
      
 设置是否启用默认右键上下文菜单。不调用该方法时，默认不启用。默认菜单仅支持CUT、COPY、PASTE、SELECT_ALL菜单项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/AeFHPFauRX6NbyxHK8ILbQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/chOlkKAGSUm_ixa825teZw/note_3.0-zh-cn.png)       
        
         
 - 当设置了[onContextMenuShow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#oncontextmenushow9)回调并在回调中返回true时，本接口的设置不生效。
@@ -5244,7 +5243,7 @@ password(password: boolean)
      
 设置是否应保存密码。该接口为空接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/WfGqvD14QsWXEgRm0-u-rg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/fy-R-YWcSqSV60WEj4KahA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃，建议使用[enableAutoFill23+](#enableautofill23)替代。
       
@@ -5276,7 +5275,7 @@ textZoomAtio(textZoomAtio: number)
      
 设置页面的文本缩放百分比。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/QMhbZPQeTFmGQ9MpP5Palw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ejj8zunDQlmupu8ObsCMMQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[textZoomRatio9+](#textzoomratio9)替代。
       
@@ -5324,7 +5323,7 @@ userAgent(userAgent: string)
      
 设置用户代理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/FKM4WG6USX2A13Zj_KG7Eg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/-uIjFD3QSoWHyOJvQM4MtA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃。建议使用[setCustomUserAgent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setcustomuseragent10)10+替代。
       
@@ -5371,7 +5370,7 @@ tableData(tableData: boolean)
      
 设置是否应保存表单数据。当属性没有显式调用时，默认允许Web保存表单数据。该接口为空接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/w6gTc5rjRc6yp3d_dKS2oA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/4kpe3yx6T1-yytcHjCEvxQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃，建议使用[enableAutoFill23+](#enableautofill23)替代。
       
@@ -5403,7 +5402,7 @@ wideViewModeAccess(wideViewModeAccess: boolean)
      
 设置Web是否支持html中meta标签的viewport属性。该接口为空接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/fwskYk1aTyyykSrLMtor2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/DyY7KnS7SQ24-kQmxFaA4Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃，建议使用[metaViewport12+](#metaviewport12)替代。
       
@@ -5435,7 +5434,7 @@ Web组件自定义菜单扩展项接口，允许用户设置扩展项的文本�
      
 该接口只支持选中纯文本，当选中内容包含图片及其他非文本内容时，action信息中会显示乱码。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/JPb6B7J-RX6E2HKQRruo1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/RmzRilZXSlm2csBSFy39pw/note_3.0-zh-cn.png)       
        
 本接口在与[editMenuOptions](#editmenuoptions12)同时使用时，本接口不生效。
        
@@ -5809,12 +5808,20 @@ enableFullscreenVideoOverlay(enabled: boolean)
      
 设置Web组件是否开启覆盖式全屏播放功能。当属性没有显式调用时，默认不开启该能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/HY-MkAWMSgWGyKLnTnGeyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/JgDjEwuHR56xMRjbzwr9Lw/note_3.0-zh-cn.png)       
        
         
-- 当前只支持H264、H265解码格式的视频。
+-          
+当前只支持H264、H265解码格式的视频。
         
-- 只有视频元素发出的全屏请求才会响应。
+        
+-          
+只有视频元素发出的全屏请求才会响应。
+        
+        
+-          
+该接口在PC/2in1设备中无效果，在其他设备中可正常调用。
+        
        
       
      
@@ -5824,8 +5831,6 @@ enableFullscreenVideoOverlay(enabled: boolean)
 系统能力： SystemCapability.Web.Webview.Core
      
 模型约束： 此接口仅可在Stage模型下使用。
-     
-设备行为差异： 该接口在PC/2in1设备中无效果，在其他设备中可正常调用。
      
 参数：
      
@@ -5873,7 +5878,7 @@ enableMediaNetworkProxy(enabled: boolean)
      
 设置Web组件是否开启媒体资源网络请求代理功能。当属性没有显式调用时，默认不开启该能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Mw_HzCM6T1uBfF2fInxyIQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/duZlbbEuSzezLetwluwqlA/note_3.0-zh-cn.png)       
        
         
 - 当前只支持HLS流媒体视频。

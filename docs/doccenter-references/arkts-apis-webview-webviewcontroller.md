@@ -6,7 +6,7 @@
     
 WebviewController是Web组件各种行为的核心控制器，提供网页加载与导航控制、JavaScript交互、生命周期、滚动控制、页面缩放与内容查找、消息端口通信、缓存与证书管理等广泛功能。一个WebviewController对象只能控制一个Web组件，且必须在Web组件和WebviewController绑定后，才能调用WebviewController上的方法（静态方法除外）。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/wwNzdzV5T5-7Pv8f5bZi9Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/vZghT-39TDqR_0MuU_vSfg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ constructor(webTag?: string)
      
 用于创建 WebviewController 对象的构造函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/6_-dQVtoQ-ipEbAVNzsdYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/nScYs6pFR7ah-6L732lWSQ/note_3.0-zh-cn.png)       
        
 不传参：new webview.WebviewController()表示构造函数为空，不使用C API时不需要传参。
        
@@ -47,7 +47,7 @@ constructor(webTag?: string)
        
 传入参数为空：new webview.WebviewController("")或new webview.WebviewController(undefined)，该场景下参数无意义，无法区分多个实例，直接返回undefined，需要开发者判断返回值是否正常。
        
-Web组件销毁后会解绑WebViewController，之后调用WebviewController的非静态方法会抛出[17100001](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-webview#section17100001-webviewcontroller没有和具体的web组件关联)异常，应注意调用时机和捕获异常，防止进程异常退出。
+Web组件销毁后会解绑WebviewController，之后调用WebviewController的非静态方法会抛出[17100001](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-webview#section17100001-webviewcontroller没有和具体的web组件关联)异常，应注意调用时机和捕获异常，防止进程异常退出。
       
      
      
@@ -152,7 +152,7 @@ static initializeWebEngine(): void
      
 在Web组件初始化之前，通过此接口加载Web引擎的动态库文件，以提高启动性能。自动预连接历史访问过的高频网站。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/1TcBMvx6Qa2uTN9F1k0_Ng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/QjmcjmG7Q-yS5nErccRyuA/note_3.0-zh-cn.png)       
        
         
 - initializeWebEngine不支持在异步线程中调用，否则会造成崩溃。
@@ -538,7 +538,7 @@ encoding如果为非base64（包括空值），则假定数据对安全URL字符
      
 data数据必须使用base64编码或将内容中的任何#字符编码为%23。否则#将被视为内容的结尾而剩余的文本将被用作文档片段标识符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Zeve1L-hRlyPGCqc03Z6ZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/aP1Zv9BcScOPO0TkPjjL9Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -897,7 +897,7 @@ accessBackward(): boolean
      
 可以结合使用[getBackForwardEntries](#getbackforwardentries)来获取当前WebView的历史信息列表，以及使用[accessStep](#accessstep)来判断是否可以按照给定的步数前进或后退。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Ye2DGGAlQGKHI29UzLTlXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/_l73UTezQXaaIXypkuq1cw/note_3.0-zh-cn.png)       
        
 在Web组件首次加载过程中调用[setCustomUserAgent](#setcustomuseragent10)，可能会导致在当前存在多个历史节点的情况下，获取的accessBackward实际为false，即没有后退节点。建议先调用setCustomUserAgent方法设置UserAgent，再通过loadUrl加载具体页面。
        
@@ -1370,7 +1370,7 @@ registerJavaScriptProxy提供了应用与Web组件加载的网页之间强大的
      
 示例请参考[前端页面调用应用侧函数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-in-page-app-function-invoking)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/24ImrcNjRYqmQwlwtPJfOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/h6s1to0KS1upr9_MZ25kyA/note_3.0-zh-cn.png)       
        
         
 - registerJavaScriptProxy需要和deleteJavaScriptRegister接口配合使用，防止内存泄漏。
@@ -1601,7 +1601,7 @@ runJavaScript(script: string, callback : AsyncCallback<string>): void
      
 在当前显示页面的上下文中异步执行JavaScript脚本，脚本执行的结果将通过异步回调方式返回。此方法必须在用户界面（UI）线程上使用 ，并且回调也将在用户界面（UI）线程上调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/DSb0mH5aTYKSDMHgWhpL9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/C7nxIpi_Q_abEaSY4Dd3wA/note_3.0-zh-cn.png)       
        
         
 - 跨导航操作（如loadUrl）时，JavaScript状态将不再保留。例如，调用loadUrl前定义的全局变量和函数在加载的页面中将不存在。
@@ -1721,7 +1721,7 @@ runJavaScript(script: string): Promise<string>
      
 在当前显示页面的上下文中异步执行JavaScript脚本，脚本执行的结果将通过Promise方式返回。此方法必须在用户界面（UI）线程上使用 ，并且回调也将在用户界面（UI）线程上调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/L4Us3i7QSRyKYTJhl-_czw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/rlReiglvR3K6BFpYnWORlQ/note_3.0-zh-cn.png)       
        
         
 - 跨导航操作（如loadUrl）时，JavaScript状态将不再保留，例如，调用loadUrl前定义的全局变量和函数在加载的页面中将不存在。
@@ -1843,7 +1843,7 @@ runJavaScriptExt(script: string | ArrayBuffer, callback : AsyncCallback<JsMessag
      
 异步执行JavaScript脚本，并通过回调方式返回脚本执行的结果。runJavaScriptExt需要在loadUrl完成后，比如onPageEnd中调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/OnJQH1wjS5KHxzTLSwCCLw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/hjorhf3-TCaLAUJ2S7tH9w/note_3.0-zh-cn.png)       
        
         
 - 前端页面传到应用侧的string数据类型会被视为JSON格式的数据，需要调用JSON.parse反序列化。
@@ -2087,7 +2087,7 @@ runJavaScriptExt(script: string | ArrayBuffer): Promise<JsMessageExt>
      
 异步执行JavaScript脚本，并通过Promise方式返回脚本执行的结果。runJavaScriptExt需要在loadUrl完成后，比如[onPageEnd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onpageend)中调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ImjJ_vzXTmSCLZIK-tv5vA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/6Qmf7F_LQzms1Nqmk9fnYA/note_3.0-zh-cn.png)       
        
         
 - 前端页面传到应用侧的string数据类型会被视为JSON格式的数据，需要调用JSON.parse反序列化。
@@ -2444,7 +2444,7 @@ zoom(factor: number): void
      
 调整当前网页的缩放比例，[zoomAccess](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#zoomaccess)需为true。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/XSp3zSt1RB-_d_QlLJeFLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/WTdyusDhQg68FfrtcRaxPA/note_3.0-zh-cn.png)       
        
 入参超出取值范围时，本次调用不生效，网页缩放比例保持不变。
        
@@ -2480,7 +2480,7 @@ zoom(factor: number): void
         
           | 17100004          | Function not enabled.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
@@ -3878,7 +3878,7 @@ scrollTo(x:number, y:number, duration?:number): void
                       
           | 17100001          | Init error. The WebviewController must be associated with a Web component.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
@@ -3992,11 +3992,11 @@ scrollBy(deltaX:number, deltaY:number,duration?:number): void
                       
           | 17100001          | Init error. The WebviewController must be associated with a Web component.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/HrPvLiA-QM271wCttv-4Vw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/V_s9bQH5Tz-L407ueeCHtg/note_3.0-zh-cn.png)       
        
 嵌套滚动场景中，调用scrollBy不会触发父组件的嵌套滚动。
       
@@ -4112,11 +4112,11 @@ scrollByWithResult(deltaX: number, deltaY: number): boolean
                       
           | 17100001          | Init error. The WebviewController must be associated with a Web component.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ClOXTvj_SROghvIHtaUPdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/8J_hlhLZQn6t_1QXMVWDsQ/note_3.0-zh-cn.png)       
        
         
 - 返回值场景：Web页面处于触摸中状态时，返回false，否则返回true。
@@ -4223,7 +4223,7 @@ slideScroll(vx:number, vy:number): void
                       
           | 17100001          | Init error. The WebviewController must be associated with a Web component.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
              
      
      
@@ -4794,7 +4794,7 @@ false表示将页面内容向上滚动半个视框大小，true表示跳转到�
                       
           | 17100001          | Init error. The WebviewController must be associated with a Web component.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types.        
              
      
      
@@ -4893,7 +4893,7 @@ false时表示将页面内容向下滚动半个视框大小，true表示跳转�
                       
           | 17100001          | Init error. The WebviewController must be associated with a Web component.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types.        
              
      
      
@@ -4968,7 +4968,7 @@ getBackForwardEntries(): BackForwardList
      
 获取当前WebView的历史信息列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/WUDMkQI6QymXmOB2hvMsyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/q6EFSnX-To6sjDMglXe0eg/note_3.0-zh-cn.png)       
        
 [onLoadIntercept](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onloadintercept10)在加载开始的时候触发，该时刻还未生成历史节点，所以在onLoadIntercept中调用getBackForwardEntries拿到的历史栈不包括当前正在加载中的跳转。
       
@@ -5790,7 +5790,7 @@ prefetchPage(url: string, additionalHeaders?: Array<WebHeader>, prefetchOptions?
      
 在预测到将要加载的页面之前调用，可提前下载页面所需的资源（包括：主资源和子资源），但不会执行网页JavaScript代码或呈现网页，以加快页面加载速度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XMVmWzlXQwCfMfvUewUE7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Y1vF08DHRduhEGYVJS41sw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -5899,7 +5899,7 @@ prefetchPage(url: string, additionalHeaders?: Array<WebHeader>): void
      
 在预测到将要加载的页面之前调用，可提前下载页面所需的资源（包括：主资源和子资源），但不会执行网页JavaScript代码或呈现网页，以加快页面加载速度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/N7jhzGwpRUmar2Czv737Ug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/w_zKTtDiSDKaH0vo3zKGIw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -6232,7 +6232,7 @@ setCustomUserAgent(userAgent: string): void
      
 设置自定义用户代理，会覆盖系统的用户代理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/nfxfz6NxR4K_aobBXTw0Yg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/pW6skhExRKSihUb_HmwR7Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -6772,7 +6772,7 @@ enableSafeBrowsing(enable: boolean): void
      
 本功能默认不生效，HarmonyOS只提供恶意网址拦截页WebUI，网址风险检测以及显示WebUI的功能由Vendor实现。推荐在WebContentsObserver中监听跳转[DidStartNavigation](https://gitcode.com/openharmony-tpc/chromium_src/blob/master/content/public/browser/web_contents_observer.h)、[DidRedirectNavigation](https://gitcode.com/openharmony-tpc/chromium_src/blob/master/content/public/browser/web_contents_observer.h)进行检测。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/x4Fd44AjTvuuvwwWCziCpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/A38CE2fsQTOdEaZ1fGSGlA/note_3.0-zh-cn.png)       
        
 该接口不生效，调用不会产生任何实际效果。
       
@@ -7277,7 +7277,7 @@ enableAdsBlock(enable: boolean): void
      
 启用广告过滤功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/bLrp9y8gSMC3QW6rxruHzQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/wH1f-eU2TJyZ5GPvVELfEw/note_3.0-zh-cn.png)       
        
         
 - 广告过滤功能需要release包，使用debug包不生效。
@@ -7305,7 +7305,7 @@ true表示启用广告过滤功能，false表示取消广告过滤功能。
      
 错误码：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/QC5uC4lBTG-XBCv7Bbvhdg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/RwxkY9umQV2pRnzm97l7ig/note_3.0-zh-cn.png)       
        
 从API version 18开始，在不支持广告过滤功能的设备上调用该API会抛出801异常。
       
@@ -7384,7 +7384,7 @@ isAdsBlockEnabled() : boolean
      
 错误码：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/0VT18KyNSVCryCy8V1fDIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/tsdmGHcISQKl5BGwkRaU0w/note_3.0-zh-cn.png)       
        
 从API version 18开始，在不支持广告过滤功能的设备上调用该API会抛出801异常。
       
@@ -7457,7 +7457,7 @@ isAdsBlockEnabledForCurPage() : boolean
      
 错误码：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cx3NGQAiSsy8IgyeQNgHNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/LOytDGK8QJujwL-1e6M1Rw/note_3.0-zh-cn.png)       
        
 从API version 18开始，在不支持广告过滤功能的设备上调用该API会抛出801异常。
       
@@ -7527,7 +7527,7 @@ static setRenderProcessMode(mode: RenderProcessMode): void
           
 可以先调用[getRenderProcessMode()](#getrenderprocessmode12)查看当前设备的ArkWeb渲染子进程模式，枚举值0为单子进程模式，枚举值1为多子进程模式。
           
-手机默认为单渲染子进程模式，平板和PC/2in1默认为多渲染子进程模式。
+手机默认为单渲染子进程模式，平板和2in1设备通常为多渲染子进程模式。
           
 如果传入RenderProcessMode枚举值之外的非法数字，则默认识别为多渲染子进程模式。
                  
@@ -8010,7 +8010,7 @@ true表示设置为允许滚动，false表示禁止滚动。
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.        
         
           | 17100001          | Init error. The WebviewController must be associated with a Web component.        
              
@@ -9026,7 +9026,13 @@ struct WebComponent {
      
 startCamera(): void
      
-开启当前网页摄像头捕获。使用摄像头功能前请在module.json5中添加权限: ohos.permission.CAMERA，具体权限的添加方法请参考[在配置文件中声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions#在配置文件中声明权限)。
+开启当前网页摄像头捕获。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/DxbdrPB0SISLqGrpPavNRw/note_3.0-zh-cn.png)       
+       
+请在module.json5中添加权限：ohos.permission.CAMERA，具体权限的添加方法请参考[在配置文件中声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions#在配置文件中声明权限)。
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -9366,7 +9372,7 @@ export const precompile = async (controller: WebviewController, configs: Array<C
     try {
       controller.precompileJavaScript(config.url, content, config.options)
         .then(errCode => {
-          console.error("precompile successfully! " + errCode);
+          console.info("precompile successfully! " + errCode);
         }).catch((errCode: number) => {
           console.error("precompile failed. " + errCode);
       });
@@ -9758,7 +9764,7 @@ webPageSnapshot(info: SnapshotInfo, callback: AsyncCallback<SnapshotResult>): vo
      
 获取网页全量绘制结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/qEKEWq0zSYiVaoNUrxCIug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/eUEucEP2S86_Mxfa1U7vfg/note_3.0-zh-cn.png)       
        
 此接口不支持并发调用。
        
@@ -10255,7 +10261,7 @@ getSurfaceId(): string
      
 获取ArkWeb对应Surface的ID，此ID可用于网页截图。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/sCZfjD8LRE-AAZp2V3CUiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/jZwsEYyeQ_OR5xD7B1qwXg/note_3.0-zh-cn.png)       
        
 仅Web组件渲染模式是ASYNC_RENDER时有效。getSurfaceId需要在Web组件初始化之后才能获取到值。
       
@@ -11030,6 +11036,7 @@ getScrollOffset(): ScrollOffset
 ```ts
 // xxx.ets
 import { webview } from '@kit.ArkWeb';
+import { componentUtils } from '@kit.ArkUI';
 
 @Entry
 @Component
@@ -11056,9 +11063,11 @@ struct WebComponent {
         .key("web_01")
         .overScrollMode(this.mode)
         .onTouch(() => {
-          this.controllerX = this.controller.getScrollOffset().x;
-          this.controllerY = this.controller.getScrollOffset().y;
-          let componentInfo = this.getUIContext().getComponentUtils().getRectangleById("web_01");
+          let offset = this.controller.getScrollOffset();
+          this.controllerX = offset.x;
+          this.controllerY = offset.y;
+          // 通过getRectangleById获取Web组件高度，用于判断网页向上过滚动时下边界与Web组件下边界的偏移量
+          let componentInfo: componentUtils.ComponentInfo = this.getUIContext().getComponentUtils().getRectangleById("web_01");
           let webHeight = this.getUIContext().px2vp(componentInfo.size.height);
           let pageHeight = this.controller.getPageHeight();
           if (this.controllerY < 0) {
@@ -11133,7 +11142,7 @@ getPageOffset(): ScrollOffset
                
           | 错误码ID          | 错误信息        
                       
-          | 801          | Capability not supported.        
+          | 801          | Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported.        
              
      
      
@@ -11266,7 +11275,7 @@ struct WebComponent {
      
 getAttachState(): ControllerAttachState
      
-查询当前WebViewController是否绑定一个Web组件。
+查询当前WebviewController是否绑定一个Web组件。
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -11276,13 +11285,13 @@ getAttachState(): ControllerAttachState
                
           | 类型          | 说明        
                       
-          | [ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#controllerattachstate20)          | WebViewController与Web组件的绑定状态。        
+          | [ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#controllerattachstate20)          | WebviewController与Web组件的绑定状态。        
              
      
      
 示例：
      
-点击Button可以获取当前WebViewController的绑定状态并输出日志。
+点击Button可以获取当前WebviewController的绑定状态并输出日志。
      
 ```ts
 // xxx.ets
@@ -11320,7 +11329,7 @@ struct WebComponent {
      
 on(type: 'controllerAttachStateChange', callback: Callback<ControllerAttachState>): void
      
-注册WebViewController绑定状态事件，通过Callback方式获取WebViewController绑定状态的变化通知。
+注册WebviewController绑定状态事件，通过Callback方式获取WebviewController绑定状态的变化通知。
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -11330,9 +11339,9 @@ on(type: 'controllerAttachStateChange', callback: Callback<ControllerAttachState
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 表示注册WebViewController绑定状态事件，固定为"controllerAttachStateChange"。        
+          | type          | string          | 是          | 表示注册WebviewController绑定状态事件，固定为"controllerAttachStateChange"。        
         
-          | callback          | Callback<[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#controllerattachstate20)>          | 是          | WebViewController绑定状态改变时的回调函数。        
+          | callback          | Callback<[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#controllerattachstate20)>          | 是          | WebviewController绑定状态改变时的回调函数。        
              
      
      
@@ -11346,7 +11355,7 @@ on(type: 'controllerAttachStateChange', callback: Callback<ControllerAttachState
      
 off(type: 'controllerAttachStateChange', callback?: Callback<ControllerAttachState>): void
      
-取消WebViewController绑定状态事件的注册，取消后将不再接收Callback通知。
+取消WebviewController绑定状态事件的注册，取消后将不再接收Callback通知。
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -11356,10 +11365,10 @@ off(type: 'controllerAttachStateChange', callback?: Callback<ControllerAttachSta
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 表示注册WebViewController绑定状态事件，固定为"controllerAttachStateChange"。        
+          | type          | string          | 是          | 表示注册WebviewController绑定状态事件，固定为"controllerAttachStateChange"。        
         
           | callback          | Callback<[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#controllerattachstate20)>          | 否          |           
-WebViewController绑定状态发生改变时的回调函数，默认情况下不填写回调函数。如果填写了Callback，将仅取消注册该特定的回调。如果不填写Callback，将取消注册所有回调。
+WebviewController绑定状态发生改变时的回调函数，默认情况下不填写回调函数。如果填写了Callback，将仅取消注册该特定的回调。如果不填写Callback，将取消注册所有回调。
           
 传入null或undefined时会抛出异常错误码401。
                  
@@ -11427,7 +11436,7 @@ struct WebComponent {
      
 waitForAttached(timeout: number):Promise<ControllerAttachState>
      
-异步等待WebViewController与Web组件绑定完成，绑定完成或超时触发回调，通过Promise方式返回当前[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#controllerattachstate20)状态。
+异步等待WebviewController与Web组件绑定完成，绑定完成或超时触发回调，通过Promise方式返回当前[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#controllerattachstate20)状态。
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -11459,7 +11468,7 @@ waitForAttached(timeout: number):Promise<ControllerAttachState>
      
 示例：
      
-在初始化阶段设置WebViewController等待绑定完成，超时时间为1000ms。若绑定完成或者超时则会触发回调。
+在初始化阶段设置WebviewController等待绑定完成，超时时间为1000ms。若绑定完成或者超时则会触发回调。
      
 ```ts
 // xxx.ets
@@ -11640,7 +11649,7 @@ getHitTest(): WebHitTestType
      
 获取当前被点击区域的元素类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ihxmrcv5TYqVJdXFsCxUjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/Ls9ttGe1TaWJ5S8eHSmRdQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 18开始废弃。建议使用[getLastHitTest](#getlasthittest18)替代。
       
@@ -11707,7 +11716,7 @@ getHitTestValue(): HitTestValue
      
 获取当前被点击区域的元素信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/8UKzp0CXSh2Xhcu7mdO8zQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/KuawAa36SKOoZ4BwDbpILg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 18开始废弃。建议使用[getLastHitTest](#getlasthittest18)替代。
       
@@ -11775,7 +11784,7 @@ avoidVisibleViewportBottom(avoidHeight: number): void
      
 设置Web网页可视视口底部避让高度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/KIs32mI5RTOT16wlNYt_IA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/zDgg6rqoTXGiS3Ymu8BYUg/note_3.0-zh-cn.png)       
        
         
 - avoidHeight有效值区间为[0, Web组件高度]，超出有效值区间时取边界值。
@@ -11897,6 +11906,7 @@ setErrorPageEnabled(enable: boolean): void
 ```ts
 // xxx.ets
 import { webview } from '@kit.ArkWeb';
+import { BusinessError } from '@kit.BasicServicesKit';
 @Entry
 @Component
 struct WebComponent {
@@ -11905,11 +11915,13 @@ struct WebComponent {
     Column() {
       Web({ src: 'www.example.com', controller: this.controller })
        .onControllerAttached(() => {
-            this.controller.setErrorPageEnabled(true);
-            if (!this.controller.getErrorPageEnabled()) {
-                this.controller.setErrorPageEnabled(true);
-            }
-        })
+        try {
+          this.controller.setErrorPageEnabled(true);
+          console.info('errorPageEnabled: ' + this.controller.getErrorPageEnabled());
+        } catch (error) {
+          console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
+        }
+      })
     }
   }
 }
@@ -11956,6 +11968,7 @@ true：已启用；false：未启用。
 ```ts
 // xxx.ets
 import { webview } from '@kit.ArkWeb';
+import { BusinessError } from '@kit.BasicServicesKit';
 @Entry
 @Component
 struct WebComponent {
@@ -11964,11 +11977,13 @@ struct WebComponent {
     Column() {
       Web({ src: 'www.example.com', controller: this.controller })
        .onControllerAttached(() => {
-            this.controller.setErrorPageEnabled(true);
-            if (!this.controller.getErrorPageEnabled()) {
-                this.controller.setErrorPageEnabled(true);
-            }
-        })
+        try {
+          let enabled: boolean = this.controller.getErrorPageEnabled();
+          console.info('errorPageEnabled: ' + enabled);
+        } catch (error) {
+          console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
+        }
+      })
     }
   }
 }
@@ -11984,7 +11999,7 @@ static enablePrivateNetworkAccess(enable: boolean): void
      
 启用后，Web组件将对私有网络请求（如访问本地服务器或内网资源）进行CORS预检。它会先发送OPTIONS预检请求，获取目标服务器的显式授权，然后传输实际数据。禁用此功能将跳过安全检查。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-D-AxYI8T2Oz3zEUC41tDw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/oLUrLLqRTCCNm55XGZJHZw/note_3.0-zh-cn.png)       
        
 当前私有网络访问检查功能主要针对Web Worker场景生效。
       
@@ -12032,7 +12047,7 @@ static isPrivateNetworkAccessEnabled(): boolean
      
 获取Web组件是否启用了私有网络访问检查功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/J64a1ZkrQ424M80kEjPykQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/GxXj3PATTnmTS8hsHSjsXA/note_3.0-zh-cn.png)       
        
 当前私有网络访问检查功能主要针对Web Worker场景生效。
       
@@ -12088,9 +12103,9 @@ struct WebComponent {
      
 getBlanklessInfoWithKey(key: string): BlanklessInfo
      
-获取页面首屏加载预测信息（详细说明见[BlanklessInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-i#blanklessinfo20)），并开始本次加载过渡帧生成，应用根据此信息确定是否需要启用无白屏加载。必须与[setBlanklessLoadingWithKey](#setblanklessloadingwithkey20)接口配套使用，并且必须在触发加载页面的接口之前或在onLoadIntercept中调用。需在WebViewController与Web组件绑定后才能使用。
+获取页面首屏加载预测信息（详细说明见[BlanklessInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-i#blanklessinfo20)），并开始本次加载过渡帧生成，应用根据此信息确定是否需要启用无白屏加载。必须与[setBlanklessLoadingWithKey](#setblanklessloadingwithkey20)接口配套使用，并且必须在触发加载页面的接口之前或在onLoadIntercept中调用。需在WebviewController与Web组件绑定后才能使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/fDdmvqCGQHGIsYYHkr1Ysg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/dD52PP1cSeaxQc2tK153bg/note_3.0-zh-cn.png)       
        
         
 - 持久缓存容量：默认大小为30MB（约30页），可以通过接口[setBlanklessLoadingCacheCapacity](#setblanklessloadingcachecapacity20)设置缓存容量，具体见该接口说明。超过容量时根据LRU（Least Recently Used，淘汰不常用缓存的策略）机制更新缓存。自动清理超过7天的持久缓存数据，缓存清除后第三次加载页面开始有优化效果。
@@ -12193,7 +12208,7 @@ setBlanklessLoadingWithKey(key: string, is_start: boolean): WebBlanklessErrorCod
      
 设置无白屏加载是否启用，本接口必须与[getBlanklessInfoWithKey](#getblanklessinfowithkey20)接口配套使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/1jK2PEZqQzKLvgGVf6eBtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/YGGibNLiQyOfFzDGat9Ixg/note_3.0-zh-cn.png)       
        
         
 - 需在触发页面加载的接口之后调用，其他约束同[getBlanklessInfoWithKey](#getblanklessinfowithkey20)。
@@ -12298,7 +12313,7 @@ setBlanklessLoadingWithParams(key: string, param: BlanklessLoadingParam): WebBla
      
 设置白屏插帧的配置参数，本接口必须与[getBlanklessInfoWithKey](#getblanklessinfowithkey20)接口配套使用。相比于[setBlanklessLoadingWithKey](#setblanklessloadingwithkey20)，本接口支持白屏插帧更多的参数设置，包括插帧持续时间，缓存数据有效时间，插帧完成后的自定义回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/PbPuVFtGT0irLWkoVXL3sQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/d8GL_qBmQ4ukvlxZ2_bv3g/note_3.0-zh-cn.png)       
        
         
 - 需在触发页面加载的接口之后调用，其他约束同[getBlanklessInfoWithKey](#getblanklessinfowithkey20)。
@@ -12408,7 +12423,7 @@ static clearBlanklessLoadingCache(keys?: Array<string>): void
      
 在小程序或Web应用场景中，当页面加载时内容变化显著，可能会出现一次明显的跳变。若对此跳变有所顾虑，可使用该接口清除页面缓存。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AbLKE4sEQdezEOPO7AIonw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/IactsOuETyaRCMvZ6p8FCg/note_3.0-zh-cn.png)       
        
         
 - 清除之后的页面，需在第三次加载页面时才会产生优化效果。
@@ -12556,11 +12571,11 @@ export default class EntryAbility extends UIAbility {
      []()[]()     
 #### setWebDestroyMode20+
      
-setWebDestroyMode(mode: WebDestroyMode): void
+static setWebDestroyMode(mode: WebDestroyMode): void
      
 设置Web组件的销毁模式。当Web组件销毁时，销毁模式会影响Web内核资源释放的时机，例如JavaScript运行上下文、渲染上下文等。默认值：[WebDestroyMode.NORMAL_MODE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#webdestroymode20)（普通模式），由系统决定销毁时机。应用可设置[WebDestroyMode.FAST_MODE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#webdestroymode20)（快速模式），以立即销毁资源，从而提升特定场景的性能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/XCglJXJGRKSRaHzElLjMyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/IPTjEH16SQ2pAMjL2mI-VQ/note_3.0-zh-cn.png)       
        
 [WebDestroyMode.FAST_MODE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#webdestroymode20)（快速模式）会改变Web组件销毁时机，应用需关注依赖Web组件销毁时机的错误实现，例如：Web组件销毁后仍调用WebviewController的未定义行为，与[WebDestroyMode.NORMAL_MODE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#webdestroymode20)（普通模式）相比，销毁时机提前，有更高的几率触发未关联绑定的异常（17100001），建议应用捕捉异常，或者通过[getAttachState](#getattachstate20)方法查询是否绑定状态，来避免稳定性问题。
       
@@ -12608,14 +12623,14 @@ static setScrollbarMode(scrollbarMode: ScrollbarMode): void
      
 在Web页面场景，设置全局滚动条模式。不显式调用时，默认为[ScrollbarMode.OVERLAY_LAYOUT_SCROLLBAR ](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#scrollbarmode23)（非常驻滚动条）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/KEGI_kjeSjamZk9u8dPlXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/q-2kh-jbR1mPwkfwjgbeew/note_3.0-zh-cn.png)       
        
         
 - 根据滚动条模式，改变当前应用所有web滚动条模式为常驻滚动条或非常驻滚动条。
         
 - 若[forceDisplayScrollBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#forcedisplayscrollbar14)接口与当前接口同时设置，forceDisplayScrollBar接口设置不生效。
         
-- 该接口需要在WebViewController绑定Web组件之前调用。
+- 该接口需要在WebviewController绑定Web组件之前调用。
        
       
      
@@ -12693,7 +12708,7 @@ static setActiveWebEngineVersion(engineVersion: ArkWebEngineVersion): void
      
 在HarmonyOS 7.0及以后，使用遗留内核（M132）时，部分ArkWeb接口不会生效，参考[M132内核在HarmonyOS 7.0系统上的适配指导](https://gitcode.com/openharmony-tpc/chromium_src/blob/master/web/ReleaseNote/CompatibleWithLegacyWebEngine_7.0.md)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/9GEB2FPaSW6cTYQDzxukyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/nBGwSXI3TMyJlE3ry-cN-A/note_3.0-zh-cn.png)       
        
         
 - setActiveWebEngineVersion不支持在异步线程中调用。
@@ -12937,13 +12952,13 @@ struct WebComponent {
      []()[]()     
 #### setSiteIsolationMode21+
      
-setSiteIsolationMode(mode: SiteIsolationMode): void
+static setSiteIsolationMode(mode: SiteIsolationMode): void
      
 设置站点隔离模式。站点隔离机制将不同源的网站隔离在不同的渲染进程中，减少跨域攻击面。例如：PC等设备上，在未启用站点隔离模式时，原有进程模型是每一个Tab对应一个渲染进程，开启站点隔离后，一个Tab下不同源的Iframe可在独立的渲染进程中运行。
      
 对于仅加载可信网页的第三方应用，可以关闭此功能，以提升性能并减少内存占用，同时减少跨域访问的拦截。默认值根据不同的设备而定，PC/Tablet采用严格站点隔离[SiteIsolationMode.STRICT](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#siteisolationmode21)，Phone默认部分站点隔离[SiteIsolationMode.PARTIAL](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-e#siteisolationmode21)。[坚盾守护模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-secure-shield-mode)下采用严格站点隔离。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/d4df6wqnRFWrDlZZdEC84A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Mo-Xoe06Q-qjgXMJ-dus0Q/note_3.0-zh-cn.png)       
        
 不能在单子进程模式下设置严格站点隔离。
        
@@ -13111,7 +13126,13 @@ struct WebComponent {
      
 resumeMicrophone(): void
      
-恢复当前网页麦克风捕获。使用麦克风功能前请在module.json5中添加权限: ohos.permission.MICROPHONE，具体权限的添加方法请参考[在配置文件中声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions#在配置文件中声明权限)。
+恢复当前网页麦克风捕获。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/wFe-uSAVQ-W8oLu3aMlTEQ/note_3.0-zh-cn.png)       
+       
+请在module.json5中添加权限：ohos.permission.MICROPHONE，具体权限的添加方法请参考[在配置文件中声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions#在配置文件中声明权限)。
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -13253,7 +13274,7 @@ pauseMicrophone(): void
      
 暂停当前网页麦克风捕获。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/TmcCFaWYSx6sv-xtUHSvGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/LoPUwJtWQ7-Zwa9_tUQ2Ng/note_3.0-zh-cn.png)       
        
 与resumeMicrophone和stopMicrophone的区别：
        
@@ -13313,7 +13334,7 @@ static setUserAgentClientHintsEnabled(enabled: boolean): void
      
 设置是否开启User-Agent Client Hints功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/WaPLUzbCTI2bdzwipxLJMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/7xpG5NI6RH-UAENTRRO0rg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -13417,9 +13438,6 @@ struct WebComponent {
         .onControllerAttached(() => {
           try {
             this.userAgent = this.controller.getUserAgent();
-            let metaData: webview.UserAgentMetadata = new webview.UserAgentMetadata();
-            metaData.setPlatform("HarmonyOS");
-            this.controller.setCustomUserAgent(this.userAgent);
             let enabled: boolean = webview.WebviewController.getUserAgentClientHintsEnabled();
             console.info("isUserAgentClientHintsEnabled:", enabled);
             webview.WebviewController.setUserAgentClientHintsEnabled(true);
@@ -13464,7 +13482,7 @@ setUserAgentMetadata(userAgent: string, metaData: UserAgentMetadata): void
      
 设置与User-Agent相对应的UserAgent Metadata数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/bN_ovinSRheIF4OzFNdIBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/J_BTt9WbQQOMv7oFz4kfwg/note_3.0-zh-cn.png)       
        
 User-Agent Metadata将用于填充用户代理客户端提示，它们可以提供客户端的品牌和版本信息、底层操作系统的品牌和主要版本，以及底层设备的详细信息。
        
@@ -13758,7 +13776,7 @@ static enableAdvancedSecurityMode(securityParams: SecurityParams): void
      
 通过配置安全特性选项禁用特定的Web引擎能力，以降低攻击面。典型使用场景包括：高安全要求的应用（如金融、政务类应用）应启用高级安全模式以禁用不必要的Web引擎能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/DksGO4CWQxqg4l_Prctpvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/9l0cj6NCTbe6BHvkIj19vg/note_3.0-zh-cn.png)       
        
         
 - 该接口为全局静态API，在整个APP生命周期中调用一次即可，不需要重复调用。
@@ -13823,7 +13841,7 @@ executeAIPageCommand(command: string): Promise<string>
      
 异步执行AIPageCommand。该接口通过JSON字符串形式的command参数指定命令类型和命令参数，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/6Ca5AJJJQsOiknpJiBF6mQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/SugMbjq9RLqMczeuYK-1qg/note_3.0-zh-cn.png)       
        
         
 - 当网页不可用、命令无法执行或无结果返回时，Promise返回空字符串。
@@ -13918,7 +13936,7 @@ setErrorPageEnabled(enable: boolean, includeSubframe: boolean): void
      
 当enable设置为true时，mainframe加载发生错误将展示错误页：若设置了[onOverrideErrorPage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onoverrideerrorpage20)回调，则展示用户自定义的错误页；若未设置，则展示ArkWeb提供的默认错误页。当enable和includeSubframe同时设置为true时，subframe加载发生错误也会展示错误页，onOverrideErrorPage回调对subframe同样生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/ZiLBTVuqQaqTFOvjS7mhPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/UIQYz-W1THuKD6k9TrdceA/note_3.0-zh-cn.png)       
        
         
 - 当enable设置为false时，无论includeSubframe取何值，mainframe和subframe的错误页功能均不启用。
@@ -14007,7 +14025,7 @@ struct WebComponent {
 </html>
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Z6mDRmePQ1Oxo8F7r8r6Mw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Hsyh3nV4SGyfDSHuZ2SizQ/note_3.0-zh-cn.png)       
        
 示例中使用的iframe_error.html文件需放置在应用资源的resources/rawfile/目录下，该HTML文件中包含一个加载失败URL的iframe，用于触发subframe错误页。
       

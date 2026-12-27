@@ -43,7 +43,7 @@
      
 认证控件的样式如图所示，通过[WidgetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#widgetparam10)配置对应参数。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/a9LMxrdlRRW1K_Otk8tFeA/zh-cn_image_0000002810524268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/g2GgwWeNQouMXfmOTNsXDQ/zh-cn_image_0000002815738370.png)
      
       
 -        
@@ -281,7 +281,7 @@ initiatingUserAuthentication3() {
      
 以模应用弹窗方式拉起身份认证控件对用户进行身份认证：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/lp62tsvtRUKX1mPIDjwVbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Pda9F_GzSqOOsT5DiuujgQ/note_3.0-zh-cn.png)       
        
 在PC/2in1设备上，应用如果使用模应用弹窗方式发起认证（即配置用户界面参数[widgetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#widgetparam10)时传入了有效的uiContext），收到认证结果后，若需弹出其他窗口，应先获取控件弹窗释放的标志消息，通过[on('authTip')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#onauthtip20)接口订阅控件释放消息（authTipInfo.tipCode = UserAuthTipCode.WIDGET_RELEASED）。
       

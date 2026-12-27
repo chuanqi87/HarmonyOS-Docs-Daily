@@ -419,7 +419,7 @@ liteprocessdump： render/cpu等低权限进程崩溃时由用户态生成
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/8niqK-mUS_WmxJWNqd9UZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/X8qj3Oj0SMG-cJyQ9DMjag/note_3.0-zh-cn.png)       
        
 从API version 20开始，故障现场寄存器中新增状态寄存器pstate和esr。
       
@@ -457,7 +457,7 @@ liteprocessdump： render/cpu等低权限进程崩溃时由用户态生成
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Mtb7P76vSgGQ2yG4X65-2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/eDuQjt6PScG0QrHSiAalDw/note_3.0-zh-cn.png)       
        
 以下崩溃日志示例中"<-"右边的文字不是日志内容，是用来解释日志格式的说明文字。
       
@@ -638,7 +638,7 @@ HiTraceId：HiTraceChain提供的唯一跟踪标识，参考[HiTraceChain介绍]
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/KFM1G6BJTOCcpGq8yZ_tjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/yLjfFD-IQD-TM0THIPBRDQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -859,7 +859,7 @@ pstate:0000000060001000 esr:0000000000000000
      
 原理示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/5veaf0D3QcGEr87800GWBA/zh-cn_image_0000002838524279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/iO4amnkSRamZ7gn1FbKvQw/zh-cn_image_0000002843778271.png)
      
       
 -        
@@ -901,7 +901,7 @@ processdump跨进程读取异步栈表，根据stackId值查询获取提交线�
      
 以下是一份DevEco Studio归档在FaultLog的进程崩溃日志的核心内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XPtaABkuReax467Mzpzc_A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/P_CxqKlJTKmhssuQwRMmLg/caution_3.0-zh-cn.png)       
        
 异步线程栈跟踪维测功能默认仅在ARM 64位系统中开启。
        
@@ -1064,7 +1064,7 @@ Uid:0
     切换时间      页面URL       页面名
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/E9O9YsoXRxmtkB8WUJbWhQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kvNRB0aMTji0yMVl454uiA/caution_3.0-zh-cn.png)       
        
 仅在通过Navigation跳转到子页面时才会有页面名，页面名在[系统路由表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-cross-package#系统路由表)中定义。
        
@@ -1404,7 +1404,7 @@ onPageShow (sample|sample|1.0.0|src/main/ets/pages/Index.ts:381:36)
      
 从API version 24开始，当应用发生SIGPIPE异常退出时，可开启SIGPIPE信号打印调用栈功能，重启应用后，开发者复现问题场景，可以抓取调用栈信息并输出到HILOG。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/01zTSaYCQqGJlnCYizXzWQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/NH5a09GoQUeO9rToU3b1dQ/caution_3.0-zh-cn.png)       
        
 此功能只能在[debug版本应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#debug版本应用)开启。
       

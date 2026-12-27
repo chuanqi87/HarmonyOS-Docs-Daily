@@ -57,7 +57,7 @@ HiAppEvent是系统为应用开发者提供的事件订阅和事件打点机制�
      
 应用调用HiAppEvent的addWatcher接口订阅系统事件并创建共享目录。当应用进程发生故障时，DFX系统捕获相关信息，生成事件和日志，并写入到共享目录。HiAppEvent监听到事件后，将事件回调给应用。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/t9X6Q2vPTk6xUubQnoo8Cg/zh-cn_image_0000002810364392.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/EAmh3AEkSB-HdZAxBQDzgg/zh-cn_image_0000002843858261.png)
     
     
      []()[]()     
@@ -67,9 +67,9 @@ HiAppEvent是系统为应用开发者提供的事件订阅和事件打点机制�
      
 HiAppEvent通过事件领域和事件名称关联应用事件，并通过addWatcher接口设置的回调方式将事件回调给应用。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/_oe5zOL4RQ6O6u28sLgfxA/zh-cn_image_0000002838524289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/KIpiGIPlSOmNUcTL834QPw/zh-cn_image_0000002843778281.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Rjf0gGufQcegRlfKJmaGbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/wEF9IPz2RQKoI2uodHyzLg/note_3.0-zh-cn.png)       
        
 若应用已订阅到相关事件，但在触发回调前应用退出，则未回调的事件会在应用下次启动调用addWatcher后进行回调。例如订阅崩溃事件场景，在应用崩溃退出后，下次启动调用addWatcher后执行事件回调。
       

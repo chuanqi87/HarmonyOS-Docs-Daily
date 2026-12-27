@@ -15,7 +15,7 @@
      
 华为支付支付并签约页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ijxfxgD-SUWj0HZ6a8BzyA/zh-cn_image_0000002810525074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/9oZhrCOBTLCsPFCWCOQZDQ/zh-cn_image_0000002843858949.png)
     
     
      []()[]()     
@@ -23,7 +23,7 @@
      
 开发者通过接入Payment Kit 提供的支付并签约能力，可以让用户在支付完成后快速与商户建立签约代扣的关系。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/_SVDJF73Q5GBke4X-2lxwQ/zh-cn_image_0000002838485007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/8mYtYAb4QFuVAZ7pvt9hAA/zh-cn_image_0000002843778969.png)
      
       
 -        
@@ -133,7 +133,7 @@ Payment Kit客户端展示结果页。
      
 商户在构建[直连商户预下单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-pas-prepay)或[服务商预下单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-partner-pas-prepay)请求参数时，传入一个callbackUrl。在完成支付并签约后，华为支付服务器将以POST方式调用callbackUrl，将支付并签约的结果返回给商户服务器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/rSFudlb5RO2vUdGtSJwDSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/0T6d9hV6ThiHeFC7NZCo_A/note_3.0-zh-cn.png)       
        
         
 -          

@@ -35,6 +35,3 @@
  
  
 - [窗口开发常见日志问题与定位](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-log-faqs)
- 
- 
-- [ohos-window CLI工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-cli)

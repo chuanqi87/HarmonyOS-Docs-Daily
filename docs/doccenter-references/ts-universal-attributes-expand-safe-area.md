@@ -16,7 +16,23 @@
  
 页面中有标题栏等文字不希望和避让区重叠时，建议对组件设置expandSafeArea属性实现沉浸式效果，也可直接通过窗口接口[setWindowLayoutFullScreen](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)实现全屏沉浸式效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/UWF_92BKQzmL2WMztAwGgg/note_3.0-zh-cn.png) 
+从API version 12开始，可在module.json5中添加以下配置项，摄像头挖孔区域会视为避让区，实现页面默认避让挖孔：
+ 
+```json5
+{
+  "module": {
+    // 其他配置项省略
+    "metadata": [
+      {
+        "name": "avoid_cutout",
+        "value": "true"
+      }
+    ]
+  }
+}
+```
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/0gJz_Kl4TbK5DMCaAxXFIA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -31,22 +47,6 @@
 摄像头挖孔区域不属于避让区，页面默认不避让挖孔。
   
 
-- 
-从API version 12开始，可在module.json5中添加以下配置项，摄像头挖孔区域会视为避让区，实现页面默认避让挖孔：
- 
-"metadata": [
- 
-   {
- 
-     "name": "avoid_cutout",
- 
-     "value": "true",
- 
-   }
- 
-],
-  
-
   
 
   
@@ -57,7 +57,7 @@ expandSafeArea(types?: Array<SafeAreaType>, edges?: Array<SafeAreaEdge>): T
  
 控制组件扩展其安全区域，实现沉浸式效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/pgTVrbUrReGO4m8ZxaJBRA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/soKHgG-5Rim-xQn4X2iLQA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -223,7 +223,7 @@ setKeyboardAvoidMode传入异常值时，该属性设置不生效。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/WokinC-ES7qw_DlnqDw2SQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/JA2MlIMDSmmkg9LueeTv9g/note_3.0-zh-cn.png) 
  
  KeyboardAvoidMode.RESIZE模式会压缩页面大小，页面中设置百分比宽高的组件会跟随页面压缩，而直接设置宽高的组件会按设置的固定大小布局。设置KeyboardAvoidMode的RESIZE模式时，expandSafeArea([SafeAreaType.KEYBOARD],[SafeAreaEdge.BOTTOM])不生效。
   
@@ -303,7 +303,7 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/3L5-8ZrNREytw5m03Pctpg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/bbACaq-ZRW-67V6J3d4N5g/note_3.0-zh-cn.png) 
  
 忽略布局安全区边缘的组件，如果其宽度或高度设置了[LayoutPolicy.matchParent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutpolicy15)，其大小和位置都会改变，否则仅改变其位置。
   
@@ -418,7 +418,7 @@ struct SafeAreaExample1 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/L1ZpORr-SkqovZHYQoY4xw/zh-cn_image_0000002810525566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/g4NOzrqSQBKIQ2NKDZGCQQ/zh-cn_image_0000002843859441.png)
  
   
 []()[]()
@@ -452,7 +452,7 @@ struct SafeAreaExample2 {
  
 如下图：Column组件扩展至了顶部状态栏[SafeAreaEdge.TOP]，未扩展至底部导航条[SafeAreaEdge.BOTTOM]，扩展后的组件高度维持设置值不变。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/HSN3MITASYuQsmpToKSr1A/zh-cn_image_0000002838485499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/FkRttMccSyKhXtET12EhhA/zh-cn_image_0000002843779461.png)
  
   
 []()[]()
@@ -498,7 +498,7 @@ struct SafeAreaExample3 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/7eKUdsnJQ9y5ZqQo-F5yzw/zh-cn_image_0000002810365572.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/-OxIg36qSDKXbn_LXBB3mw/zh-cn_image_0000002815739670.gif)
  
   
 []()[]()
@@ -550,7 +550,7 @@ struct KeyboardAvoidExample1 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GXTj42AeQwC6qV3V24U3nw/zh-cn_image_0000002838525471.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/rkajd2-KRkyc90Dgxp1rbg/zh-cn_image_0000002815579700.gif)
  
   
 []()[]()
@@ -602,7 +602,7 @@ struct KeyboardAvoidExample2 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/uo4t6KgdTRekncDFyeQhpw/zh-cn_image_0000002810525568.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/e0bMH90oQUy9GgS86T1dVQ/zh-cn_image_0000002843859443.gif)
  
   
 []()[]()
@@ -663,7 +663,7 @@ struct KeyboardAvoidExample3 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/j5W3myiUTJKy0FYxHLpTKg/zh-cn_image_0000002838485501.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/-sYDMuC8SBKZ_NMs3hknow/zh-cn_image_0000002843779463.gif)
  
   
 []()[]()
@@ -731,7 +731,7 @@ struct ExpandSafeAreaTest {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/FcwBfSMTR4OflpgfK9ME2Q/zh-cn_image_0000002810365574.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/O9Rn7ve6RAiVUfGDue1ZJA/zh-cn_image_0000002815739672.png)
  
   
 []()[]()
@@ -774,7 +774,7 @@ struct IgnoreLayoutSafeAreaTest1 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/uCB5W8qYTc27Xj62PA7png/zh-cn_image_0000002838525473.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/SXbb-S3WTAaK-kcrBTqCug/zh-cn_image_0000002815579702.jpg)
  
   
 []()[]()
@@ -815,7 +815,7 @@ struct IgnoreLayoutSafeAreaTest2 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/G6oRFhmRQYGMaldrkBPmjQ/zh-cn_image_0000002810525570.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ogzBYDf8TO2U0yJiyDxfOA/zh-cn_image_0000002843859445.jpg)
  
   
 []()[]()
@@ -889,4 +889,4 @@ struct IgnoreLayoutSafeAreaTest3 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/kOuiKetUTC2QoAH8o0U4Ew/zh-cn_image_0000002838485503.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/e4Hj2X0eTgiD8kespCYOgg/zh-cn_image_0000002843779465.jpg)

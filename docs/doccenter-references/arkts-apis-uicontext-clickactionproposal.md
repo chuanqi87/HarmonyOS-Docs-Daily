@@ -6,7 +6,7 @@
 
 智慧手势点击动作处理。当通过[registerMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-smartgesturecontroller#registermonitor)接口动态自定义智慧手势行为时，设置返回值[Class (GestureHandlingResolution)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-gesturehandlingresolution)的selectedProposal为该类型对象，会触发目标组件的点击操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Q3kxRBChQAehy0dFrmmSfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/tItIF471RROeFNYlUsJDoQ/note_3.0-zh-cn.png) 
  
 
 - 该动作处理遵循“先选中，再点击”的处理语义。
@@ -106,4 +106,4 @@ struct SmartGestureControllerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/P6re9_cJQS2tph1Ty4glfw/zh-cn_image_0000002838525361.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/FTDZybBoTxiZ6hebkHMeHQ/zh-cn_image_0000002815579590.png)

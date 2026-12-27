@@ -35,7 +35,7 @@
 
 图 1 ArkTS侧获取沙箱路径传递给Native侧访问文件示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/-8v1jXyETSWRY4MM4Nskqw/zh-cn_image_0000002838523975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/l19L7aAAQHSom54aZp1Q_g/zh-cn_image_0000002843777965.png)
  
 实现方案
  
@@ -146,9 +146,9 @@ FileAccess.transferSandboxPath(this.sandboxFilesDir, content);
  
 图 2 ArkTS侧传递沙箱路径到Native侧方案效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/G4hiWPk9Rqmmb-TnT6nWQQ/zh-cn_image_0000002810524074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aRLT7P7DT46glFJhTBQ3ag/zh-cn_image_0000002815738176.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/HkNIuFAQTFuN0hH8Ta5kMA/zh-cn_image_0000002838484007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/SzhvLYAFQIWQbGJWlgNUQQ/zh-cn_image_0000002815578206.png)
  
   
 []()[]()
@@ -156,7 +156,7 @@ FileAccess.transferSandboxPath(this.sandboxFilesDir, content);
 
 图 3 Native侧直接拼接沙箱路径访问文件示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/up22Y9X9S-SqLfRDFm22Sw/zh-cn_image_0000002810364080.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/mvJq5CULQiq8QGl39C4LEQ/zh-cn_image_0000002843857949.png)
  
 实现方案
  
@@ -267,9 +267,9 @@ FileAccess.splicePath(content);
  
 图 4 Native侧拼接沙箱路径方案效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/arTCLMBeRNO0c91Tyrc70A/zh-cn_image_0000002838523977.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/9-Kc3718Qc2KrP6buULOgg/zh-cn_image_0000002843777967.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/BsjcQZDmQP6KnXAJmXpVng/zh-cn_image_0000002810524076.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Rult01eTQN6QBRjDcKktuQ/zh-cn_image_0000002815738178.png)
  
   
 []()[]()
@@ -293,7 +293,7 @@ ArkTS侧通过文件picker在公共目录下创建文件，并传递文件描述
  
 图 7 Native侧写入公共目录文件场景示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/poN7c4YDSB-jlCx-ywxNLA/zh-cn_image_0000002838484009.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/HkP4aLztQTKRfr2Gqk6QUg/zh-cn_image_0000002815578208.png)
  
 实现方案
  
@@ -317,7 +317,7 @@ napi_get_value_string_utf8(env, argv[1], contentsBuf, sizeof(contentsBuf), &cont
     
 ```cpp
 // Write a file using the file operation function of the C standard library.
-size_t buffSize = write(fd, contentsBuf, contentsSize);
+ssize_t buffSize = write(fd, contentsBuf, contentsSize);
 ```
   
 
@@ -358,7 +358,7 @@ static napi_value WriteFileUsingPickerFd(napi_env env, napi_callback_info info) 
     napi_get_value_string_utf8(env, argv[1], contentsBuf, sizeof(contentsBuf), &contentsSize);
     ftruncate(fd, 0);
     // Write a file using the file operation function of the C standard library.
-    size_t buffSize = write(fd, contentsBuf, contentsSize);
+    ssize_t buffSize = write(fd, contentsBuf, contentsSize);
     std::string res;
     // According to the return value of the write function, judge whether
     // the operation returns the result successfully.
@@ -434,9 +434,9 @@ async function WriteFileByPicker(contents: string): Promise<string> {
  
 图 8 Native侧写公共目录文件场景方案效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/1eeGVUyxSmW7YTMSwi91gg/zh-cn_image_0000002810364082.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/1orGZ9yRSc2aH4UKXyjarQ/zh-cn_image_0000002843857951.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/QbOkifvTSwOBuYzG5v0UKw/zh-cn_image_0000002838523979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Xh-vmDWKQmOW_2isvuXk-g/zh-cn_image_0000002843777969.png)
  
   
 []()[]()
@@ -448,7 +448,7 @@ ArkTS侧通过文件picker选择文件，并传递文件描述符到Native侧，
  
 图 9 Native侧读取公共目录文件场景示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/pAXjYZKxRB6HARWiCnV-AQ/zh-cn_image_0000002810524078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/cEJAAiILQl-FmOaraq4Sig/zh-cn_image_0000002815738180.png)
  
 实现方案
  
@@ -472,7 +472,7 @@ napi_get_value_uint32(env, argv[0], &fd);
 ```cpp
 // Use the file operation function of the C standard library to read the file.
 char buff[READ_SIZE];
-size_t buffSize = read(fd, buff, sizeof(buff));
+ssize_t buffSize = read(fd, buff, sizeof(buff));
 ```
   
 
@@ -507,7 +507,7 @@ static napi_value ReadFileUsingPickerFd(napi_env env, napi_callback_info info) {
     napi_get_value_uint32(env, argv[0], &fd);
     // Use the file operation function of the C standard library to read the file.
     char buff[READ_SIZE];
-    size_t buffSize = read(fd, buff, sizeof(buff));
+    ssize_t buffSize = read(fd, buff, sizeof(buff));
     // Judge whether the reading is successful or not and return the file content.
     napi_value contents;
     if (buffSize == -1) {
@@ -578,9 +578,9 @@ async function ReadFileByPicker(): Promise<string> {
  
 图 10 Native侧读公共目录文件场景方案效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Vh8m57trQZuD0Kkm1b9ksQ/zh-cn_image_0000002838484011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/GKJNQrqJS_aN1NIH3J8kSA/zh-cn_image_0000002815578210.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/SIG5zJ9HQz2sGyoAVWUFpQ/zh-cn_image_0000002810364084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Y42T6eKkQCmURYFszjGxmA/zh-cn_image_0000002843857953.png)
  
   
 []()[]()

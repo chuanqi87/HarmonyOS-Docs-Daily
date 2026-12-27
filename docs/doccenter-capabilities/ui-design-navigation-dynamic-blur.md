@@ -21,7 +21,7 @@
      
 对组件背景进行均匀的模糊处理，模糊强度一致，边界清晰，用于强调控件与内容的层级分隔。滑动内容进入/离开标题栏区域过程中，模糊背板和分割线透明渐变出现/消失。此方式适用于非沉浸式场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/aelQuXrPSsStLLPrh9iz3g/zh-cn_image_0000002810524168.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/IMepFjqXTsqE6zqrSXSXqA/zh-cn_image_0000002815738270.gif)
     
     
      []()[]()     
@@ -29,7 +29,7 @@
      
 对组件背景进行均匀的模糊处理，模糊强度一致，边界清晰，用于强调控件与内容的层级分隔。滑动时标题栏内容发生颜色/状态变化，滑动过程中，随滑动距离，标题栏样式线性变化。此方式仅适用于沉浸式页面，随内容区滚动修改标题栏样式的场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fnMTHkYQQhmltssRVxyhrQ/zh-cn_image_0000002838484101.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/WHzlXEI4Q8Orj30qU5vhNg/zh-cn_image_0000002815578300.gif)
     
     
      []()[]()     
@@ -37,7 +37,7 @@
      
 模糊效果在空间维度上呈现逐渐增强/减弱的变化，模糊边界柔和，用于增强页面沉浸感。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/P8--B9beSYiX857zfzm-0w/zh-cn_image_0000002810364174.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/XxBnlKsBS1aiPVmEJh9sUg/zh-cn_image_0000002843858043.gif)
     
     
      []()[]()     

@@ -8,7 +8,7 @@
  
 图1 控制单元
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/OHdH1zfFSKmQ2-S2sGcPQQ/zh-cn_image_0000002810365262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2jW0qJgeQjai4NMaPCaSPw/zh-cn_image_0000002815739360.png)
  
 表1 控制单元及相关的指令队列介绍
   

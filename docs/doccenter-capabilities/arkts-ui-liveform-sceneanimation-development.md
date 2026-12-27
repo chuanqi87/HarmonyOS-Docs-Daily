@@ -17,11 +17,11 @@
      
 图1 互动卡片状态切换说明
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/LgDxlI05RxCLrZ5-4sm0Lw/zh-cn_image_0000002810364118.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/YkKsmcv6RGyfWsN1V48Gbg/zh-cn_image_0000002843857987.png)
      
 图2 互动卡片动效触发流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/zG7ErJE3SL6y9mE-QGjzIA/zh-cn_image_0000002838524015.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/esKp42-rT6mlnMQithjDXQ/zh-cn_image_0000002843778005.png)
     
     
      []()[]()     
@@ -31,15 +31,15 @@
      
 图3 点击触发互动卡片动效时序图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/UTOJ4GnCTcCgZQWVwP1zzw/zh-cn_image_0000002810524114.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/0q_kFlD7RlCvOpW-3dZ4Bg/zh-cn_image_0000002815738216.png)
      
 图4 定时定点触发互动卡片动效时序图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/8TKHYV9mTmeN9Ui6G3kK7Q/zh-cn_image_0000002838484047.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/-GwwoIwnR3iUPBvbZm6sxw/zh-cn_image_0000002815578246.png)
      
 图5 摇一摇触发互动卡片动效时序图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/gYf7-qBTQXanUPb144PjyQ/zh-cn_image_0000002810364120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/J5iQXTUvQeSGBYxD-lRBsA/zh-cn_image_0000002843857989.png)
     
     
      []()[]()     
@@ -85,7 +85,7 @@
      
 图6 互动卡片动效区域申请规则说明
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/h_6y4q1-SnyjcBHqdGcMVw/zh-cn_image_0000002838524017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/F2lGiUoKR12-2NNa-7IGGQ/zh-cn_image_0000002843778007.png)
      
 例如：某设备上一个2*2卡片宽度为158vp，高度为158vp。对应上图则有：
      
@@ -371,10 +371,9 @@ struct MyLiveFormPage {
     // ...
 ```
        
-在main_pages.json文件中声明互动卡片页面。
+在entry/src/main/resources/base/profile/中的main_pages.json文件中声明互动卡片页面。
        
 ```ts
-// entry/src/main/resources/base/profile/main_pages.json
 {
   "src": [
     "pages/Index",
@@ -595,4 +594,4 @@ export class Constants {
      
 以下是按照本文档代码示例开发而成的效果demo，demo执行动效时，点击按钮，将调用 [formProvider.cancelOverflow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formprovidercanceloverflow20) 接口，打断当前破框动效，卡片切换为非激活态。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/AdPVbEswSGKllo1SGysyOg/zh-cn_image_0000002810524116.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/buFRPRLGQYO8O-nl5jlAkQ/zh-cn_image_0000002815738218.gif)

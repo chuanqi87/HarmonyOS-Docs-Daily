@@ -241,7 +241,7 @@ selectFraudMessage(context: common.Context, options?: [AntifraudMessageOptions](
  
 错误码：
  
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-antifraudpicker)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-antifraudpicker)。
   
 
 
@@ -331,7 +331,7 @@ selectFraudCallLog(context: common.Context, options?: [AntifraudCallLogOptions](
  
 错误码：
  
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-antifraudpicker)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-antifraudpicker)。
   
 
 
@@ -507,7 +507,7 @@ selectFraudApp(context: common.Context, options?: [AntifraudAppOptions](#antifra
  
 错误码：
  
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-antifraudpicker) 。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-antifraudpicker)。
   
 
 

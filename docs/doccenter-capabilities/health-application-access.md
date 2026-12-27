@@ -4,7 +4,7 @@
 # 接入流程
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/FmbASoB4SXONFpm7A033pA/zh-cn_image_0000002838524785.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Zco86LzKS92cdbtKe_m1Yw/zh-cn_image_0000002843778775.png)
   
 
 
@@ -26,7 +26,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GOxd7IqaTlukSJ9UMCcFmw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4RKwi4YbSMeZcGa0esynjQ/note_3.0-zh-cn.png) 
  
 
 - 

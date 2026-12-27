@@ -15,7 +15,7 @@
      
 为了保护用户图片中的隐私信息，应用在读取图片时，[Media Library Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-overview)（媒体文件管理服务）会对图片进行脱敏（抹除图片EXIF中敏感字段信息）处理，因此在图片使用过程中会出现地理位置丢失的情况。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/BA_qFK4_SG6QNZS5wA4_zA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/YA8QS5GRQMSY5qfg78TftA/caution_3.0-zh-cn.png)       
        
 脱敏处理仅针对图片，视频不提供脱敏能力。
       
@@ -64,6 +64,9 @@ export struct Scene1 {
 }
 
 async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, context: Context): Promise<string> {
+  let fetchResult: photoAccessHelper.FetchResult<photoAccessHelper.PhotoAsset> = null;
+  const imageSourceObj = null;
+  let file: fs.File = null;
   try {
     // 获取图片URI。
     let predicates: dataSharePredicates.DataSharePredicates = new dataSharePredicates.DataSharePredicates();
@@ -71,12 +74,11 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
       fetchColumns: [],
       predicates: predicates
     };
-    let fetchResult: photoAccessHelper.FetchResult<photoAccessHelper.PhotoAsset> =
-      await phAccessHelper.getAssets(fetchOption);
+    fetchResult = await phAccessHelper.getAssets(fetchOption);
     let photoAsset: photoAccessHelper.PhotoAsset = await fetchResult.getFirstObject();
     // 通过图片URI打开图片。
-    let file: fs.File = fs.openSync(photoAsset.uri, fs.OpenMode.READ_ONLY);
-    const imageSourceObj = image.createImageSource(file.fd);
+    file = fs.openSync(photoAsset.uri, fs.OpenMode.READ_ONLY);
+    imageSourceObj = image.createImageSource(file.fd);
     console.info("getImagePropertySync");
     // 获取图片中的纬度信息。
     let latitude = imageSourceObj.getImagePropertySync(image.PropertyKey.GPS_LATITUDE);
@@ -84,6 +86,16 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
   } catch (err) {
     console.error(`get latitude failed with error: ${err.code}, ${err.message}`);
     return `get latitude failed with error: ${err.code}, ${err.message}`;
+  } finally {
+    if (fetchResult !== null) {
+      fetchResult.close();
+    }
+    if (imageSourceObj !== null) {
+      imageSourceObj.release();
+    }
+    if (file !== null) {
+      fs.closeSync(file);
+    }
   }
 }
 ```

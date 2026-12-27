@@ -4,11 +4,11 @@
 # ContinuationExtraParams
    
     
-流转管理入口中设备选择模块所需的过滤参数，可以作为[startContinuationDeviceManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-continuation-continuationmanager#continuationmanagerstartcontinuationdevicemanagerdeprecated)的入参。
+流转管理入口中设备选择模块所需的过滤参数，可以作为[startContinuationDeviceManager()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-continuation-continuationmanager#continuationmanagerstartcontinuationdevicemanagerdeprecated)的入参。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/tdz33A5BSW6PE5_bzHzyzQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ybE-anoZQcOWciAYHNMyFQ/note_3.0-zh-cn.png)      
       
-本模块首批接口从API version 8开始支持，从API version 22开始废弃，建议使用[分布式设备管理](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributeddevicemanager)替代。
+本模块首批接口从API version 8开始支持，从API version 22开始废弃，建议使用[设备管理](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributeddevicemanager)替代。
       
 本模块接口仅可在Stage模型下使用。
      
@@ -19,7 +19,7 @@
      
 表示流转管理入口中设备选择模块所需的过滤参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/lY7P5uxrR-KINBm7nd_T2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/tijR4XRIQ22-xfry1aUc2A/note_3.0-zh-cn.png)       
        
 从API version 22开始废弃，建议使用[devicebasicinfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributeddevicemanager#devicebasicinfo)代替。
       

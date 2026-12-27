@@ -10,9 +10,9 @@
  
 您的应用可以读取已安装应用证书凭据的证书链，及使用对应私钥进行签名，但不能读取私钥数据（保护私钥数据的安全）。应用证书凭据的公私钥对存储在[Universal Keystore Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-overview)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/HfWbDI0OTYe8U3QqWoCNHg/zh-cn_image_0000002810524220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/nn03_zU1RmuNqGecYqC7Yg/zh-cn_image_0000002815738322.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/z1VmmGaNTRqbvYivjZmBlA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/5coCj72cQlqQoufwtzdaJg/note_3.0-zh-cn.png) 
  
 本开发指导需使用API版本11及以上版本SDK。
   
@@ -55,7 +55,7 @@ import { util } from '@kit.ArkTS';
   
 installPrivateCertificate接口还需要输入证书凭据别名，用于区分不同的应用证书凭据。如果应用使用相同的别名再次安装应用证书凭据，证书管理服务将覆盖并更新已安装的应用证书凭据数据。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/4-GFyRKWRBep8n76qUzZPA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/NRyOGYVQQZuZoGLliTFVfQ/note_3.0-zh-cn.png) 
   
 应用证书凭据功能当前仅支持RSA、ECC及SM2算法类型的证书和私钥。
   
@@ -95,7 +95,7 @@ installPrivateCertificate接口当前只支持P12格式的密钥库文件。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/glBcztZqTiCMc-v8oNrJkg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BEIfptVGQrGCifm5IMgj_Q/note_3.0-zh-cn.png) 
   
 签名、验签操作支持的参数组合，详见HUKS声明的[签名/验签介绍及算法规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification-overview)中RSA、ECC及SM2的描述。
   
@@ -123,17 +123,17 @@ async function privateCredSample() {
   let keystoreBase64Str = 'MIIMJgIBAzCCC+AGCSqGSIb3DQEHAaCCC9EEggvNMIILyTCCBW4GCSqGSIb3DQEH' +
     // ...
     'G615kxCjeS6uixCHuij3pgQUhHiChcSeohRPrVkVPSPmYr9tjAYCAgQA';
-  /* 凭据数据转换为Uint8Array，凭据数据为der格式 */
+  /* 凭据数据转换为Uint8Array，凭据数据为P12格式 */
   let keystore: Uint8Array = new util.Base64Helper().decodeSync(keystoreBase64Str);
 
   /* 安装凭据对应的密码，业务赋值。 */
   let keystorePwd: string = 'huawei';
-  let appKeyUri: string = '';
+  let keyUri: string = '';
   try {
     /* 安装应用证书凭据。 */
     const res: certificateManager.CMResult = await certificateManager.installPrivateCertificate(keystore, keystorePwd, 'testPriCredential');
-    appKeyUri = (res.uri != undefined) ? res.uri : '';
-    console.info(`InstallPrivateCertificate success appKeyUri: ${appKeyUri}`);
+    keyUri = (res.uri != undefined) ? res.uri : '';
+    console.info(`InstallPrivateCertificate success keyUri: ${keyUri}`);
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`Failed to install private certificate. Code: ${e.code}, message: ${e.message}`);
@@ -141,7 +141,7 @@ async function privateCredSample() {
 
   try {
     /* 获取应用证书凭据。 */
-    let res: certificateManager.CMResult = await certificateManager.getPrivateCertificate(appKeyUri);
+    let res: certificateManager.CMResult = await certificateManager.getPrivateCertificate(keyUri);
     if (res === undefined || res.credential == undefined) {
       console.error('The result of getting private certificate is undefined.');
     } else {
@@ -166,7 +166,7 @@ async function privateCredSample() {
     };
 
     /* 签名。 */
-    const signHandle: certificateManager.CMHandle = await certificateManager.init(appKeyUri, signSpec);
+    const signHandle: certificateManager.CMHandle = await certificateManager.init(keyUri, signSpec);
     await certificateManager.update(signHandle.handle, srcData);
     const signResult: certificateManager.CMResult = await certificateManager.finish(signHandle.handle);
 
@@ -178,7 +178,7 @@ async function privateCredSample() {
     };
 
     /* 验签。 */
-    const verifyHandle: certificateManager.CMHandle = await certificateManager.init(appKeyUri, verifySpec);
+    const verifyHandle: certificateManager.CMHandle = await certificateManager.init(keyUri, verifySpec);
     await certificateManager.update(verifyHandle.handle, srcData);
     const verifyResult = await certificateManager.finish(verifyHandle.handle, signResult.outData);
     console.info('Succeeded in signing and verifying.');
@@ -189,7 +189,7 @@ async function privateCredSample() {
 
   try {
     /* 删除应用证书凭据。 */
-    await certificateManager.uninstallPrivateCertificate(appKeyUri);
+    await certificateManager.uninstallPrivateCertificate(keyUri);
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`Failed to uninstall private certificate. Code: ${e.code}, message: ${e.message}`);

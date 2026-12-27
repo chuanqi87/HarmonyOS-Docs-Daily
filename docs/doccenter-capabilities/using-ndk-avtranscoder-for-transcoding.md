@@ -12,7 +12,7 @@
     
 图1 转码状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_FYT7xwoSn6N9xej4CP0vQ/zh-cn_image_0000002810364548.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/zh4ljaMURXioU1kR7FNT_g/zh-cn_image_0000002843858417.png)
     
 状态的详细说明请参考[OH_AVTranscoder_State](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avtranscoder-base-h#oh_avtranscoder_state)。
     

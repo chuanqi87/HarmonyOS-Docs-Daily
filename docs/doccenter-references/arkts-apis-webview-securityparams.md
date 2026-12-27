@@ -6,7 +6,7 @@
 
 安全特性选项配置。该类提供了一组布尔开关，用于控制 ArkWeb 内核中特定 Web 功能的启用状态。通过关闭业务非必需的高风险模块（如 JIT编译、WebAssembly、WebGL 等），可减小攻击面、降低潜在漏洞利用风险。所有属性均为可选，默认 false（不禁用），请根据具体业务场景按需配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/BunX38SKS8KxVE0gOs9iAA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/VjpFHrPPTmCtZrm7pc8H4A/note_3.0-zh-cn.png) 
  
 示例效果请以真机运行为准。
   
@@ -70,6 +70,6 @@ Service Worker具有持久化控制权，可在Web页面后台常驻并拦截网
   
  
  | disableNonProxyUDP  | boolean  | 否  | 是  | 
-是否禁用WebRTC非代理UDP。true表示禁用，false表示不禁用。默认值：false。
+是否禁用WebRTC（Web Real-Time Communications，网页实时通信）非代理UDP。true表示禁用，false表示不禁用。默认值：false。
  
 WebRTC开启时可能导致恶意流量绕过代理通道，暴露用户的真实物理IP地址，造成隐私泄露。禁用后强制所有流量走TCP代理会增加延迟，视频通话、实时对讲等功能可能无法建立连接。匿名社交、出海业务、强制代理等场景建议禁用。

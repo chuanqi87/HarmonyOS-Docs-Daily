@@ -4,9 +4,7 @@
 # 面包屑导航效果实现常见问题
  
 
-Q：如何在HarmonyOS中实现面包屑导航的效果，具体演示如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/3LfwWFndRwm-GjVrwOK3SA/zh-cn_image_0000002772839722.png)
+Q：如何在HarmonyOS中实现面包屑导航的效果？
  
 A：实现面包屑导航效果的步骤如下：
  
@@ -305,7 +303,3 @@ struct BreadcrumbTab {
   }
 }
 ```
- 
-运行效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/nP1w2jYCTUiuCsj5DIOPBA/zh-cn_image_0000002772679748.png)

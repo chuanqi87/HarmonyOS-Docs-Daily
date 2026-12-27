@@ -6,7 +6,7 @@
     
 弹出框是一种模态窗口，用于临时展示用户需关注的信息或待处理的操作，同时保持当前上下文环境。用户必须完成交互才能退出该模式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/mBUPEidZSTaTxE_3XyA_Fw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/0zQy_A_nQViR3nqfl6NdUQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -519,7 +519,7 @@ CustomContentDialog({controller: CustomDialogController, contentBuilder: () => v
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/F6p7YJGQRdKanGw_4bO-cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/9eXQRQUkQGGbpqpmuo7HRA/note_3.0-zh-cn.png)       
        
 当弹框高度不足时，触发全局滚动的规格为contentBuilder被压缩，压缩至小于100vp时启动全局滚动。
        
@@ -620,13 +620,15 @@ PopoverDialog({visible: boolean, popover: PopoverOptions, targetBuilder: Callbac
                  
         
           | defaultFocus18+          | boolean          | 否          | 是          |           
-按钮是否设置默认焦点。
+按钮是否设置默认焦点。按钮的实际获焦效果与弹窗内所有按钮的defaultFocus设置情况相关：
           
-true：按钮是默认焦点。
+- true：该按钮是默认焦点，弹窗弹出后焦点默认落在该按钮上。
           
-false：按钮不是默认焦点。
+- false：该按钮不是默认焦点。若弹窗内所有按钮的defaultFocus均显式设置为false，则所有按钮均不默认获焦，焦点停留在弹窗根容器上。
           
-默认值：false
+- undefined（未设置）：若弹窗内所有按钮均未设置defaultFocus，或仅有部分按钮设置为false且没有任何按钮设置为true，则默认焦点为显示顺序的第一个按钮，此时按钮上显式设置的false不生效。
+          
+缺省时与取值为undefined表现一致。
           
 元服务API： 从API version 18开始，该接口支持在元服务中使用。
                  
@@ -641,11 +643,11 @@ false：按钮不是默认焦点。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/4vp1MwTQReG-MaBq9nLlrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/unxd4ON1TvWhWH4DB84RnQ/note_3.0-zh-cn.png)       
        
 buttonStyle和role优先级高于fontColor和background。当buttonStyle和role设置的是默认值时，fontColor和background生效。
        
-若同时给多个按钮设置defaultFocus，则默认焦点为设置defaultFocus按钮中显示顺序的第一个按钮。
+若同时给多个按钮设置defaultFocus为true，则默认焦点为这些按钮中显示顺序的第一个按钮。
       
      
     
@@ -657,7 +659,7 @@ buttonStyle和role优先级高于fontColor和background。当buttonStyle和role�
      
 继承自[CustomPopupOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-popup#custompopupoptions8类型说明)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fIl5TXmnSqqpLb4EDggeOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Wdm-qDXYTNGiIRCr8G8wMg/note_3.0-zh-cn.png)       
        
 radius默认值为32vp。
       
@@ -732,7 +734,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/EQUB0d2_TcesBLy9J-CUpg/zh-cn_image_0000002838526081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/2dnUr9soTsK1GiGKANYgRA/zh-cn_image_0000002815580310.png)
     
     
      []()[]()     
@@ -801,7 +803,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/RsT4dWxIS-GXNcaqzHsqQA/zh-cn_image_0000002810526178.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/TK4qHAmJTgKWX2oBG4tDtA/zh-cn_image_0000002843860053.png)
     
     
      []()[]()     
@@ -866,7 +868,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/TZELx_yMQruNjkQhEbC8-Q/zh-cn_image_0000002838486111.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/1-B7_O_iSOW8-OXXa4RiBw/zh-cn_image_0000002843780073.png)
     
     
      []()[]()     
@@ -923,7 +925,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/IK2wfszwT4SXWi7ZAES79Q/zh-cn_image_0000002810366184.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/famvCT-xQqiEJRprBOvAeA/zh-cn_image_0000002815740282.png)
     
     
      []()[]()     
@@ -966,7 +968,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/_1kVxuzVRFyVdEnmMqwqCA/zh-cn_image_0000002838526083.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VZhrbQrlT_2JVDzW2wnhhA/zh-cn_image_0000002815580312.gif)
     
     
      []()[]()     
@@ -1025,7 +1027,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/MO7RdyrgR164NiEfQwQ2VA/zh-cn_image_0000002810526180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/7AVX-XXeQpiHp7f_MGrx8Q/zh-cn_image_0000002843860055.png)
     
     
      []()[]()     
@@ -1069,7 +1071,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Kby_akHNRpOpzwGosoaG3A/zh-cn_image_0000002838486113.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/gMqAAj2oQZ-j_VESEPYanw/zh-cn_image_0000002843780075.png)
     
     
      []()[]()     
@@ -1130,7 +1132,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ahBd6SIhS1S22U-W0VAWqw/zh-cn_image_0000002810366186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pDuo8g5QRkCINGOnMV-Wbw/zh-cn_image_0000002815740284.png)
     
     
      []()[]()     
@@ -1193,7 +1195,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hVO_6oMERzKarcs8EiJ0dA/zh-cn_image_0000002838526085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/CEqXSceoQX6B3RGjcY310A/zh-cn_image_0000002815580314.png)
     
     
      []()[]()     
@@ -1247,4 +1249,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Gj-g9npBS5K9vyw_JBRZKA/zh-cn_image_0000002810526182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/91LfO8ZjTvml9XlwIV_L9g/zh-cn_image_0000002843860057.png)

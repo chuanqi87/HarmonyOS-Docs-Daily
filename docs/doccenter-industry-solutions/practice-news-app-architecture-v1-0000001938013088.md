@@ -21,7 +21,7 @@
 []()[]()
 #### 应用布局
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/nxZpg-zuSBuohWlist8ybg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/d7oYPOvTQ8igqyjZFOGh6A/note_3.0-zh-cn.png) 
 
 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
  
@@ -42,7 +42,7 @@
 - 我的页是用户账号管理，包括：用户账号登录，用户的评论记录、用户的收藏记录等。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SxK1_qVfSR2GURgEkaQoVA/zh-cn_image_0000002832333961.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/61XyXDEKTK6nlSFIf2NDtw/zh-cn_image_0000002840755457.png) 
   
   
  
@@ -68,25 +68,25 @@
  | 
 新闻
    | 
-新闻列表、新闻详情、新闻分类等。
+新闻列表、新闻详情、新闻分类等
   
  
  | 
 视频
    | 
-视频列表、视频播放等。
+视频列表、视频播放等
   
  
  | 
 直播
    | 
-直播列表等。
+直播列表等
   
  
  | 
 我的
    | 
-用户登录、账号管理，用户评论、点赞、收藏等。
+用户登录、账号管理，用户评论、点赞、收藏等
   
   
  
@@ -105,7 +105,7 @@
  
 图1 软件视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-Dn3lu_-Sa-R08fj9-CkFw/zh-cn_image_0000002832336433.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/wtB0X9A_RqiUQPIItnEKiQ/zh-cn_image_0000002840635571.png)
  
  
 []()[]()
@@ -115,7 +115,7 @@
  
 图2 逻辑视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hSX00Ac7RA-e0qERweuW1Q/zh-cn_image_0000002832256741.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ftKMRu5rSj69gps-dbaocQ/zh-cn_image_0000002812755718.png)
  
  
 []()[]()
@@ -137,7 +137,7 @@
  
 图3 上拉加载下拉刷新效果示意
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/iNFnyNn3SVCunwbL7gYc6Q/zh-cn_image_0000002832259253.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/-FrQbNbrT1m59RYudmZ1MQ/zh-cn_image_0000002812595740.png) 
  
 方案设计
  
@@ -161,7 +161,7 @@
  
 图4 首页feed流效果示意
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/e4o9hmuOSa-0JFvfR7TaMQ/zh-cn_image_0000002804101814.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/ZQX_-nO8RwqGlKciXX_40w/zh-cn_image_0000002840755645.png) 
  
 方案设计
  
@@ -175,7 +175,7 @@
 []()[]()
 #### 行业创新设计
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/oXiGdcFZTqyxrF4GbpzzuA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/8s8FRX1qSa6ATXoj6ZODWQ/note_3.0-zh-cn.png) 
 
 结合HarmonyOS生态，针对行业的创新场景设计，开发者可以参考行业创新设计方案，实现创新场景代码。
  
@@ -195,7 +195,7 @@
  
 图5 新闻资讯语音播报示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/PgZvnMZOT96a4B7k-EU2sQ/zh-cn_image_0000002803943628.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/NbGubNLFRDaiyd9KBTSCkg/zh-cn_image_0000002812595972.png) 
  
 代码参考
  
@@ -205,7 +205,7 @@
 []()[]()
 #### 应用框架代码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/OJ6nfGDpTmGKMm6hibOlgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/kaWNUAVdRHyM8U2j-81OYw/note_3.0-zh-cn.png) 
 
 本篇代码非应用的全量代码，只包括应用的部分框架代码。
  

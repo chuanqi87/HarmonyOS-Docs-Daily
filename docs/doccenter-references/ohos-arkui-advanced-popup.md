@@ -6,7 +6,7 @@
 
 Popup是用于显示特定样式气泡的组件，支持图标、文本和按钮的灵活组合，适用于通知提示、信息确认、警告提示等场景。通过可定制的样式选项，能够快速实现一致的气泡交互体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/CB3i3rctSBaQxwx9-Lolhw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/tqXNLhGARdimhYJKWDPrmQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -359,7 +359,7 @@ struct PopupExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Sa7AWdSfQwaRqTm2F0FDsQ/zh-cn_image_0000002838526149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/CeAcgzlxRZK-9Ct0VLgFJg/zh-cn_image_0000002815580380.png)
  
   
 []()[]()
@@ -436,7 +436,7 @@ struct PopupPage {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/CfL6eQ-gQcO8Z4o5yDeupg/zh-cn_image_0000002810526246.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/hyvL1y5KRrm8dH3gLIoN3g/zh-cn_image_0000002843860121.png)
  
   
 []()[]()
@@ -504,4 +504,4 @@ struct PopupPage {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/PjlFUZObQtSso4rllnW_pA/zh-cn_image_0000002838486179.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/vZpbNmMDQ7u_W_H9PSLjBQ/zh-cn_image_0000002843780141.png)

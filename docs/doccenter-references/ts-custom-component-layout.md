@@ -6,7 +6,7 @@
     
 自定义组件的自定义布局允许开发者通过onMeasureSize和onPlaceChildren接口，以数据计算的方式精确控制子组件的位置和尺寸，实现更灵活的布局效果。适用于需要实现复杂非标准布局、内置布局组件无法满足特定排列需求、需要根据动态数据计算子组件位置和尺寸等场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/IojfbHlkThy6pcq1YmZy0g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/CPAreXqsQC68ukrz_lr_oQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持，后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -25,7 +25,7 @@ onMeasureSize?(selfLayoutInfo: GeometryInfo, children: Array<Measurable>, constr
      
 ArkUI（方舟UI框架）会在自定义组件确定尺寸时，将该自定义组件的节点信息和尺寸范围通过onMeasureSize传递给开发者。不允许在onMeasureSize函数中改变状态变量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/XztranjmR6ezlkzSPnvoYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/uOdAB1iwSr6Wc08bJUYUVg/note_3.0-zh-cn.png)       
        
         
 - 使用自定义布局方法时，推荐同时实现onMeasureSize和onPlaceChildren方法，否则可能出现布局异常。
@@ -437,7 +437,7 @@ getBorderWidth(): DirectionalEdgesT<number>
      
 组件尺寸信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/aH4GLV1YSoim_kKZczmbVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/uBGItx4RSgqBdnU1ratqig/note_3.0-zh-cn.png)       
        
         
 - 使用builder形式的自定义布局创建，自定义组件的build()方法内只允许存在this.builder()，即示例的推荐用法。
@@ -485,7 +485,7 @@ onLayout?(children: Array<LayoutChild>, constraint: ConstraintSizeOptions): void
      
 ArkUI框架会在自定义组件确定子组件位置时，将该自定义组件的子节点信息和自身的尺寸范围通过onLayout传递给自定义组件，开发者可在该方法中对子组件进行布局操作。不允许在onLayout函数中改变状态变量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ZCDPXeXJR8SGzAho-PcKMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/m1dbKJu9QGmnxPyXG4EHvw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 10开始废弃。建议使用[onPlaceChildren](#onplacechildren10)替代。
       
@@ -515,7 +515,7 @@ onMeasure?(children: Array<LayoutChild>, constraint: ConstraintSizeOptions): voi
      
 ArkUI框架会在自定义组件确定尺寸时，将该自定义组件的子节点信息和自身的尺寸范围通过onMeasure传递给自定义组件，开发者可在该方法中对子组件进行测量操作。不允许在onMeasure函数中改变状态变量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/lUeerBC9TUye2a4gSxCYJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/647dGnfuTTSRmphLpvtanA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 10开始废弃。建议使用[onMeasureSize](#onmeasuresize10)替代。
       
@@ -543,7 +543,7 @@ ArkUI框架会在自定义组件确定尺寸时，将该自定义组件的子节
      
 子组件布局信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/7O0oVjqMQ7qo5scHzYIVWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/qBxf6kzRTCqxShG8TKm0cA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 10开始废弃。建议使用[Measurable](#measurable10)或者[Layoutable](#layoutable10)替代。
       
@@ -581,7 +581,7 @@ measure(childConstraint: ConstraintSizeOptions)
      
 调用此方法对子组件的尺寸范围进行限制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/XLpl68VNToSTBQtxpI4CtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/JlDtsRprTiqykSc0PkHMNQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 10开始废弃。建议使用[Measurable](#measurable10)或者[Layoutable](#layoutable10)替代。
       
@@ -609,7 +609,7 @@ layout(childLayoutInfo: LayoutInfo)
      
 调用此方法对子组件的位置信息进行限制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/4qH3Z3AFRPCdBq1i9wt8uA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/6_jkmox_QpiDAGg7bMLteA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 10开始废弃。建议使用[Measurable](#measurable10)或者[Layoutable](#layoutable10)替代。
       
@@ -635,7 +635,7 @@ layout(childLayoutInfo: LayoutInfo)
      
 子组件border信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/fb_7-OgXQgalqsvX8tAixA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/nZZ6uTRaS2eepPrjJGH_ZA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 10开始废弃。建议使用[getBorderWidth](#getborderwidth12)、[getMargin](#getmargin12)、[getPadding](#getpadding12)替代。
       
@@ -675,7 +675,7 @@ layout(childLayoutInfo: LayoutInfo)
      
 子组件layout信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/1xLn4cQ8TiODcaa6TdW9LQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/IRaB08zLTo6LrltUT13sVg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 10开始废弃。建议使用[Layoutable](#layoutable10)替代。
       
@@ -775,7 +775,7 @@ struct CustomLayout {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/mEu4SxI0TKit9OUseOyhBw/zh-cn_image_0000002810366206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ttUIqnqWQeedyBTTXpQ4xA/zh-cn_image_0000002815740306.png)
     
     
      []()[]()     
@@ -880,7 +880,7 @@ struct CustomLayout {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/usi6IbmPQ2iwBIcTjLyMLA/zh-cn_image_0000002838526105.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uXW2h4fmSU-sp968SAWEAQ/zh-cn_image_0000002815580334.png)
     
     
      []()[]()     
@@ -959,7 +959,7 @@ struct CustomLayout {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/BzUXQulHQBaOZzzL5i2coQ/zh-cn_image_0000002810526202.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/AH1O5HjPQAyUq7TzpDi4VQ/zh-cn_image_0000002843860077.jpg)
     
     
      []()[]()     
@@ -1035,4 +1035,4 @@ struct CustomLayoutText {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/U2HJWREVSHO0dFaqlILUhQ/zh-cn_image_0000002838486135.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/vyHHJM_MTc632FVD-Pdovw/zh-cn_image_0000002843780097.jpg)

@@ -53,7 +53,7 @@ RAG（Retrieval-Augmented Generation，检索增强生成）模块提供基于�
 []()[]()
 #### [h2]UML类图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2XDIuuoGQcGnBrOsykCERQ/zh-cn_image_0000002838486587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/QdtePj-KRAi-gKjNh6dquA/zh-cn_image_0000002843780549.png)
  
   
 []()[]()

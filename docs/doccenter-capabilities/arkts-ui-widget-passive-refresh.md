@@ -40,7 +40,7 @@
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/GZU2fMcQT3id3u2O7PGyHA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/bY-LzcooTTSNVw6ofyrclw/note_3.0-zh-cn.png)         
          
 在使用定时刷新时，需要在form_config.json配置文件中设置updateEnabled字段为true，以启用周期性刷新功能。
         
@@ -183,7 +183,7 @@ export default class UpdateByTimeFormAbility extends FormExtensionAbility {
      
 在触发定点刷新后，系统会调用FormExtensionAbility的[onUpdateForm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionabilityonupdateform)生命周期回调，在回调中，可以使用[updateForm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderupdateform)接口刷新卡片内容。onUpdateForm生命周期回调的使用请参见[卡片生命周期管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-lifecycle)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/fL4EG9Z-S7-K0nPUm56Emg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/iim-5Zn4T1OCKoc3m5ZAig/note_3.0-zh-cn.png)       
        
         
 - 当同时配置了定时刷新updateDuration和定点刷新scheduledUpdateTime时，定时刷新的优先级更高且定点刷新不会执行。如果想要配置定点刷新，则需要将updateDuration配置为0。
@@ -213,7 +213,7 @@ export default class UpdateByTimeFormAbility extends FormExtensionAbility {
 - 网络刷新：API版本26.0.0开始支持在网络变化的场景下调用[onUpdateForm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionabilityonupdateform)的生命周期回调函数自动刷新卡片内容。可以在[form_config.json](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration)配置文件的conditionUpdate字段中进行设置，设置字段为network。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/gzjlABh5RHeZCmA6ejuJGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qmdVuKhMSP6bH1p_JYzM4g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -231,7 +231,7 @@ export default class UpdateByTimeFormAbility extends FormExtensionAbility {
 {
   "forms": [
     {
-      "name": "UpdateDuration",
+      "name": "conditionUpdate",
       "description": "$string:widget_updateduration_desc",
       "src": "./ets/updateduration/pages/UpdateDurationCard.ets",
       "uiSyntax": "arkts",

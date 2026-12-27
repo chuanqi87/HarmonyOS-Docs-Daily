@@ -73,7 +73,7 @@ DMA_ALLOC允许GPU直接访问解码后数据，减少了内存复制带来的�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/3m0c-Ul2TAWBS9_k9zyUtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/yNz8wEdkT_CQiiWnY1LGkQ/note_3.0-zh-cn.png)       
        
 开发者在使用DMA_ALLOC时，必须关注stride（步幅）与图片宽度的差异，并在数据读取、解析、送显前进行对齐处理。
       
@@ -120,7 +120,7 @@ stride的值可以通过[OH_PixelmapNative_GetImageInfo](https://developer.huawe
      
      
       
-- 调用[OH_PixelmapNative_GetImageInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapnative_getimageinfo)方法，获取 OH_Pixelmap_ImageInfo对象。
+- 调用[OH_PixelmapNative_GetImageInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapnative_getimageinfo)方法，获取OH_Pixelmap_ImageInfo对象。
       
 - 调用[OH_PixelmapImageInfo_GetRowStride](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapimageinfo_getrowstride)方法，获取stride的值。
      
@@ -131,7 +131,7 @@ C API 获取和操作stride示例代码如下。在使用下面的示例代码�
 target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libimage_packer.so libpixelmap.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/AzrRiCCiRoquhCfLNSFivA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/dgUrXchUSte3rY7TQ_gFEw/note_3.0-zh-cn.png)       
        
 部分接口在API version 20以后才支持，需要开发者在进行开发时选择合适的API版本。
       
@@ -380,7 +380,7 @@ JPEG等格式的图片在硬件解码时，解码器可直接输出YUV格式数�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/aSlVCrNJTHW4B793o7f9wA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/k5D21hdiTumr2zbm2vnJoQ/note_3.0-zh-cn.png)       
        
         
 - SVG格式和TIFF格式的图片不支持解码为YUV像素格式。

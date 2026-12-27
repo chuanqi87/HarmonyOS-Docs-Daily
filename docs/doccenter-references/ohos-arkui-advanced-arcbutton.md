@@ -6,7 +6,7 @@
     
 弧形按钮组件提供强调、常规、自定义等样式按钮，推荐用于圆形屏幕的设备。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/2npaVnj8Rz-TTpw7H4P0Bw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/uHiqdoC1QEOX6r8CvkHWig/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 18开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -604,7 +604,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/VDTun_iASbqSCdkEWi8u4Q/zh-cn_image_0000002810365838.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/ejAWzfCgQNS5RFk0zKhujQ/zh-cn_image_0000002815739936.jpg)
     
     
      []()[]()     
@@ -704,4 +704,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/-E3qV_iiSx61SjgcQ1OsSw/zh-cn_image_0000002838525737.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/AQTfNf3SRoCElSXlTesajQ/zh-cn_image_0000002815579966.jpg)

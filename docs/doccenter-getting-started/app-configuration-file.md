@@ -6,7 +6,7 @@
     
 应用级配置文件，包含应用的全局配置信息和特定设备类型的配置信息，用于向编译工具、操作系统和应用市场提供应用的基本信息。每个工程下必须包含一个app.json5配置文件，文件所在目录为工程名称/AppScope/app.json5。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/uoM25xX_SYSFxEMkgHq1Pg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/pfSqHpc1SiSF4O0H15LNKg/note_3.0-zh-cn.png)      
       
 配置文件中的示例代码直接拷贝到工程中可能编译不通过，请开发者根据需求进行配置。例如：通过$符号引用的资源文件如果工程中不存在，需要开发者手动添加或替换为实际的资源文件。
       
@@ -262,11 +262,11 @@ app.json5配置文件包含以下标签。
                    | 对象          | 该标签可缺省，缺省时PC/2in1设备使用app.json5公共区域配置的属性值。        
         
           | GWPAsanEnabled          |           
-标识应用程序是否开启[GWP-asan](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection#section2735718353)堆内存检测工具，用于对内存越界、内存释放后使用等内存破坏问题进行分析。
+标识应用程序是否开启[GWP-Asan](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection)堆内存检测工具，用于对内存越界、内存释放后使用等内存破坏问题进行分析。
           
-- true：应用程序开启GWP-asan检测。
+- true：应用程序开启GWP-Asan检测。
           
-- false：应用程序不开启GWP-asan检测。
+- false：应用程序不开启GWP-Asan检测。
                    | 布尔值          | 该标签可缺省，缺省值为false。        
         
           | [appEnvironments](#appenvironments标签)          | 标识当前应用配置的应用环境变量。          | 对象数组          | 该标签可缺省，缺省值为空。        

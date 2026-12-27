@@ -12,7 +12,7 @@
  
 当一个导航点组件和多个Swiper绑定时，只有最后一个Swiper能成功和导航点组件绑定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/mCCmsR-WR2Gxz6wmQV70Bg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/GxOqS77KS5OzIPqaUZhu7Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -97,7 +97,7 @@ style(indicatorStyle: DotIndicator | DigitIndicator)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/nYSAku86Te-1o1ru6YCjJg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/SSdolfSqTCy99A60thiwrA/note_3.0-zh-cn.png) 
  
 当indicatorStyle类型为DotIndicator且未与Swiper组件绑定时，API版本26.0.1之前[maxDisplayCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#maxdisplaycount12)不生效，从API版本26.0.1开始生效。
   
@@ -406,7 +406,7 @@ struct DotIndicatorDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/gKgYfJCQQ0GCcWQ4i6OV4Q/zh-cn_image_0000002810525752.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/jf-fLPHlT5iOcNCDwkrHDw/zh-cn_image_0000002843859627.gif)
  
   
 []()[]()
@@ -470,4 +470,4 @@ struct DigitIndicatorDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/4nB_cst8SA6kme-MFpN7sw/zh-cn_image_0000002838485685.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/6nMpMHMPS7e31n4SD5LhOA/zh-cn_image_0000002843779647.gif)

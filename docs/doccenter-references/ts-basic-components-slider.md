@@ -6,7 +6,7 @@
     
 滑动条组件，通常用于快速调节设置值，如音量调节、亮度调节等应用场景。支持样式定制、方向配置、交互方式和无障碍功能，能解决UI一致性问题，提升开发效率，从而改善用户体验并降低开发成本。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/JHWzmalETWC0aaxSBfhm2g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/hbo_K4FyS_KSdG0wTpNXhw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -171,7 +171,7 @@ true：横向Slider从右往左滑动，竖向Slider从下往上滑动；false�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/shVgmlV9QiO1O_7MkNDggQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/20hXZAZTTROAs6DMiAvj4Q/note_3.0-zh-cn.png)       
        
         
 - Slider无默认padding。
@@ -845,7 +845,7 @@ ContentModifier为内容修改器，需自定义class实现该接口。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/R6yOQcKLQS6tlPfNb56XYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/66y4YlTMTRG6SO2vo1S_mw/note_3.0-zh-cn.png)       
        
         
 - 设置了contentModifier后，自定义区域内点击和手势滑动均不会触发原Slider组件的onChange事件。
@@ -927,7 +927,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
      
 设置旋转表冠灵敏度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/y4qUmrL0RryMpWLIrSaYPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/64XrdyGVQmupLTS-DJTDfQ/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1063,7 +1063,7 @@ minLabel(value: string)
      
 设置最小值标签的文本内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_vMXsOnIQ3KKeIcxebPuug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Xx4WJO0HTGy5HoL9lPh6ZQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[SliderOptions](#slideroptions对象说明)的min属性替代。
       
@@ -1089,7 +1089,7 @@ maxLabel(value: string)
      
 设置最大值标签的文本内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/scYNIuvPTdSa7h96BnlxXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/AA5z6F-LSUCywS7u8u-egg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[SliderOptions](#slideroptions对象说明)的max属性替代。
       
@@ -1405,7 +1405,7 @@ Slider组件滑块形状枚举。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/xaZkaQwwRIKe7Ki1f_AOvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/hEojZamQSkqkYhuOA1B6Zw/note_3.0-zh-cn.png)       
        
         
 - 仅当min<=from<=to<=max时生效（min和max取实际生效值）。
@@ -1732,7 +1732,7 @@ struct SliderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/v-Z_d_M_QaeDnLRLcIag0A/zh-cn_image_0000002838525731.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/aFKknFhJTWybA7zMcoqEaw/zh-cn_image_0000002815579960.gif)
     
     
      []()[]()     
@@ -1789,7 +1789,7 @@ struct SliderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/aHXaMEaOTd2HJ26C4q8Msg/zh-cn_image_0000002810525828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/VuFvKVYUQ1KPAUjYD0hqmQ/zh-cn_image_0000002843859703.png)
     
     
      []()[]()     
@@ -1910,7 +1910,7 @@ struct SliderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/uwwYfRIgTyu1KN_EEoFceQ/zh-cn_image_0000002838485761.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/NpRh83knQ1yp6cnKM0CJ3Q/zh-cn_image_0000002843779723.gif)
     
     
      []()[]()     
@@ -1995,7 +1995,7 @@ struct SliderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Oh-mXQj3SQOFgguL8Y7DKg/zh-cn_image_0000002810365834.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/jKzu27J9TiaYL03VjnfWwg/zh-cn_image_0000002815739932.gif)
     
     
      []()[]()     
@@ -2214,7 +2214,7 @@ struct SliderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/EPNOURYJRZ6SGAeDR0Bl0g/zh-cn_image_0000002838525733.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/TJG4gcsqTnOW4cji1x0laQ/zh-cn_image_0000002815579962.jpeg)
     
     
      []()[]()     
@@ -2284,7 +2284,7 @@ struct SliderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/0vO3h5M2SNKXywlkFtb_9w/zh-cn_image_0000002810525830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/-ZEktrDhTF2st8xPIIdxNQ/zh-cn_image_0000002843859705.png)
     
     
      []()[]()     
@@ -2319,7 +2319,7 @@ struct SliderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/mlgNnrdAR42Dr4qJV9li3A/zh-cn_image_0000002838485763.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/AyGknR-XQ6KLR-7rLik4gw/zh-cn_image_0000002843779725.gif)
     
     
      []()[]()     
@@ -2440,7 +2440,7 @@ struct SliderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/tCbPHZiERn2c1XgN23EHIQ/zh-cn_image_0000002810365836.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/uEhFTWtSSqCiBq1l5yqWUQ/zh-cn_image_0000002815739934.png)
     
     
      []()[]()     
@@ -2486,7 +2486,7 @@ struct SliderExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/iapLw9M3Q0-gvWme2825gQ/zh-cn_image_0000002838525735.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Jx-lHbT9SqGrwkbXoyjHbw/zh-cn_image_0000002815579964.png)
     
     
      []()[]()     
@@ -2528,8 +2528,8 @@ struct SliderSystemMaterial {
      
 未设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/_XYqP4IbRlSpp023gd0v3Q/zh-cn_image_0000002810525832.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Nb_reWhEQtSfTudKDizizQ/zh-cn_image_0000002843859707.gif)
      
 设置系统材质后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/92nMa3SUSLyAWgjlpU9K0g/zh-cn_image_0000002838485765.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Bo1cwKuYRYSJHsrvE0M_ZQ/zh-cn_image_0000002843779727.gif)

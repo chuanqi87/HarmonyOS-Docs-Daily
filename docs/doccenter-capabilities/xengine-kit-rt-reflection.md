@@ -47,7 +47,7 @@ XEngine Kit提供光线追踪反射（Ray-Traced Reflections）渲染能力。�
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/UVVP35FRREK2qVKN0cVE_A/zh-cn_image_0000002810524702.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/z1nANjrKQuKPRSYXY8vlBA/zh-cn_image_0000002815738804.jpg)
      
       
 - 当用户进入游戏场景时，调用[HMS_XEG_EnumerateDeviceExtensionProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/xengine-kit-xengine#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性列表。

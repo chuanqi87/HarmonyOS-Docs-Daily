@@ -18,7 +18,7 @@
 - 异步调用链路监控。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/28WUR45oS0eiKx-UxJdLog/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/b-qMv-JWSNetyMW3dsUhsw/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -163,7 +163,7 @@ begin(name: string, flags?: number): HiTraceId
  
 开始跟踪，同步接口。用于在业务流程的起始节点启动分布式跟踪，例如在用户点击按钮发起请求、服务端收到请求开始处理、启动后台任务等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Qli-5yOmQvKxtL4yVft2fQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wm9O7Ja2SQ-FJEC-dKyKWQ/note_3.0-zh-cn.png) 
  
 
 - 当前线程TLS（Thread Local Storage，线程本地存储）中不存在有效的HiTraceId时，生成有效的HiTraceId并设置到当前线程TLS中，返回该HiTraceId。
@@ -220,7 +220,7 @@ end(id: HiTraceId): void
  
 结束跟踪，同步接口。用于在业务流程的结束节点终止分布式跟踪，例如在请求处理完成返回结果、用户操作流程结束、后台任务执行完毕等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/S07b0kWkQ0ipcyLbfLDaCA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/cnJE__knRU2DWWsZrG6xCA/note_3.0-zh-cn.png) 
  
 
 - 若给定的HiTraceId有效，且等于当前线程TLS中的HiTraceId，结束跟踪并将当前线程TLS中的HiTraceId设置为无效。若给定的HiTraceId无效，或不等于当前线程TLS中的HiTraceId，结束跟踪失败，打印结束跟踪失败hilog日志。
@@ -259,7 +259,7 @@ getId(): HiTraceId
  
 获取跟踪标识，同步接口。用于在需要传递当前跟踪标识的场景，例如将跟踪标识传递给子线程、传递给其他进程、或者在日志中记录当前跟踪标识。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/QzfiyCHUT8Gu5u0V2vEGPw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/8eso_0taSdiOTDSjM3KqEA/note_3.0-zh-cn.png) 
  
 
 - 获取当前线程TLS中的HiTraceId。若当前线程TLS中不存在有效的HiTraceId，返回各属性值均为0的无效HiTraceId。
@@ -304,7 +304,7 @@ setId(id: HiTraceId): void
  
 设置跟踪标识，同步接口。用于在需要将外部跟踪标识设置到当前线程的场景，例如从父线程继承跟踪标识、从其他进程接收跟踪标识、从设备间通信获取跟踪标识。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/iCd2PW-iTh-yR1qsDnyQvw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/koITTIMdSmywCI682bEQ5Q/note_3.0-zh-cn.png) 
  
 将给定的HiTraceId设置到当前线程TLS中。若给定的HiTraceId无效，则不执行任何操作。
   
@@ -339,7 +339,7 @@ clearId(): void
  
 清除跟踪标识，同步接口。用于在需要切断当前跟踪链的场景，例如业务逻辑分支不再需要跟踪、任务完成后清理跟踪标识、或者在开始新的跟踪前清理旧的跟踪标识。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/qMImh2rVQ-Sgl75l-m2pEA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/MI60JMu2Qn2uy9LYNj37Aw/note_3.0-zh-cn.png) 
  
 将当前线程TLS中的HiTraceId设置为无效。
   
@@ -366,7 +366,7 @@ createSpan(): HiTraceId
  
 创建跟踪分支，同步接口。用于在业务流程中标记重要的子流程，例如在请求处理过程中的关键步骤、服务端处理链中的各个阶段、或者需要重点关注的业务分支。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/WRklcgppT1CGRioIUe6OoA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/DlZLd0K1RFSY4za096JnzA/note_3.0-zh-cn.png) 
  
 
 - 创建一个HiTraceId，使用当前线程TLS中的chainId、spanId初始化HiTraceId的chainId、parentSpanId，并为HiTraceId生成一个新的spanId，返回该HiTraceId。
@@ -411,7 +411,7 @@ tracepoint(mode: HiTraceCommunicationMode, type: HiTraceTracepointType, id: HiTr
  
 [@ohos.hiTraceMeter (性能打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter)跟踪信息埋点，同步接口。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/deDeZS_8TGOHLN4LAxw91A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qKXhDJJZRy243YMLel0yOQ/note_3.0-zh-cn.png) 
  
 本接口与HiTraceMeter模块协同工作，HiTraceChain负责跟踪链的管理，HiTraceMeter负责性能数据的采集和统计。当type为客户端发送CS且服务端接收到SR时，进行同步HiTraceMeter开始打点；当type为服务端发送SS且客户端接收到CR时，进行同步HiTraceMeter结束打点；CS和CR以及SR和SS的信息埋点需配套使用。否则，HiTraceMeter开始与结束打点无法正常匹配；当type为通用类型GENERAL时，不会进行HiTraceMeter打点。
   
@@ -481,9 +481,9 @@ isValid(id: HiTraceId): boolean
 ```ts
 // 开始跟踪，跟踪标志是DEFAULT。
 let traceId = hiTraceChain.begin("business", hiTraceChain.HiTraceFlag.DEFAULT);
-// traceIdIsvalid为true
-let traceIdIsvalid = hiTraceChain.isValid(traceId);
-if (traceIdIsvalid) {
+// traceIdIsValid为true
+let traceIdIsValid = hiTraceChain.isValid(traceId);
+if (traceIdIsValid) {
 // 基于跟踪标识合法性校验成功的场景的处理逻辑。
 }
 // 业务结束，结束跟踪。

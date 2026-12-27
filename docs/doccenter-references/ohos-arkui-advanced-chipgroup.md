@@ -6,7 +6,7 @@
 
 ChipGroup组件提供操作块群组能力，支持单选或多选模式，可自定义样式、图标和间距，支持选中状态管理和事件回调。适用于文件分类、资源筛选、标签选择、内容分组等多种场景，帮助开发者快速实现选择功能，提供统一的视觉和交互体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/jtMmB_hOQD2NDDkr3Dp3Pg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/FO2sGYPESuWd2gvUgCqWNg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -195,7 +195,7 @@ Chip状态改变时的回调方法，用于监听Chip选中状态的变更。该
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Y8oxsTT2Q-qsJ7I7Oit7vg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/oTJXlcKqTC2lmnTbPUOgUw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -359,7 +359,7 @@ ChipGroup中Chip项无障碍重要性。用于控制ChipGroup中Chip项是否可
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/RLOY7rj9S-aOvX06fz3cHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/UojSvz9OSeqZF4fUvfmtRw/note_3.0-zh-cn.png) 
  
 当传入suffixSymbol参数时，allowClose不生效；当传入suffixImageIcon参数而suffixSymbol没有传入参数时，allowClose不生效；当suffixSymbol和suffixImageIcon都没有传入参数时，allowClose决定是否显示关闭图标。suffixIcon已废弃，请使用suffixImageIcon。
   
@@ -433,7 +433,7 @@ Chip激活时的背景颜色。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/NzfFnTdDRe677va2icAbzA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/lxWTZ4NYQXSEJoTKY9r-1Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -716,7 +716,7 @@ IconGroupSuffix({
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/JUTIeAzZSjG4zEjPfRjQWg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/D4TZICeeTO-VLqd6eSA3Xw/note_3.0-zh-cn.png) 
  
 传参SymbolGlyphModifier时，不支持使用symbolEffect修改动效类型和[effectStrategy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-symbolglyph#effectstrategy)设置动效。
   
@@ -929,7 +929,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/I8lv9ND8Sxare1VBhLes4g/zh-cn_image_0000002838526115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/yg8sR15jTn27FLCVc2JGaQ/zh-cn_image_0000002815580344.png)
  
   
 []()[]()
@@ -1027,7 +1027,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/jzZEi8JKRu60Gb026-nhmw/zh-cn_image_0000002810526212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/zCpwvWguRVe18NNU-_Vlgw/zh-cn_image_0000002843860087.png)
  
   
 []()[]()
@@ -1129,7 +1129,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/rMSfHRYrRJ-xLmMN14RLMg/zh-cn_image_0000002838486145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ZNJgDZoFToW8u16mV1fE6A/zh-cn_image_0000002843780107.png)
  
   
 []()[]()
@@ -1316,7 +1316,7 @@ export struct ChipGroupExample2 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Xf20YQjYQrCdLUvWnWE4sw/zh-cn_image_0000002810366218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/mjEawGdUQcW76zqzXgwl-A/zh-cn_image_0000002815740318.png)
  
   
 []()[]()
@@ -1472,7 +1472,7 @@ export struct ChipGroupExample2 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/tP1pMORTQ_CCtsbq-A0ceA/zh-cn_image_0000002838526117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/LZhS0nG9SL2aBbRHeNSvtQ/zh-cn_image_0000002815580346.png)
  
   
 []()[]()
@@ -1562,7 +1562,7 @@ struct ChipGroupMaterialExample {
  
 该示例配图为高算力设备强档效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Ggjik3rjT9yXN_JATJuAxQ/zh-cn_image_0000002810526214.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/-P9SGRfxRBqiBV195VjK3Q/zh-cn_image_0000002843860089.png)
  
   
 []()[]()
@@ -1658,4 +1658,4 @@ struct ChipGroupMaterialExample {
  
 该示例配图为高算力设备强档效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/8ToQYXtTTBWCXn3VlKIfiw/zh-cn_image_0000002838486147.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/rZLIKuqxT1uhtOywl8-tWw/zh-cn_image_0000002843780109.png)

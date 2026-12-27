@@ -11,7 +11,7 @@
      
 本章节将向您介绍如何使用地图组件[MapComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-mapcomponent#mapcomponent)和[MapComponentController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller)呈现地图，效果如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/PYLdSB-RQ7KSbMMl7yMoNA/zh-cn_image_0000002810524980.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/PqauRN4rSTahoZ-vRzagvA/zh-cn_image_0000002843858855.jpg)
     
     
      []()[]()     
@@ -129,7 +129,7 @@ struct MapPresentingDemo {
        
 如果没有成功加载地图，请参见[地图不显示](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-faq-1)。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/oxpzOZZIRsig62QI8I3FqQ/zh-cn_image_0000002838484913.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zhK813bkTNaCCxymqFtTzQ/zh-cn_image_0000002843778875.jpg)
       
      
     
@@ -195,7 +195,7 @@ struct MapPresentingDemo {
 -        
 设置myLocationControlsEnabled，展示我的位置按钮。
        
-在mapOptions中设置myLocationControlsEnabled属性为true，可展示我的位置按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/qiJtZ3zVRXCIIhtUds_sXw/zh-cn_image_0000002810364986.png)，显示效果如下图所示。
+在mapOptions中设置myLocationControlsEnabled属性为true，可展示我的位置按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/XSxTFIVpRkCKxgPVnMEUJg/zh-cn_image_0000002815739084.png)，显示效果如下图所示。
        
 也可通过调用[MapComponentController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller)对象的方法展示我的位置按钮，详情见[显示我的位置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-location)章节。
        
@@ -212,7 +212,7 @@ this.mapOptions = {
 };
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/PgB6l-BvQOy5Ik8-Ipiy3g/zh-cn_image_0000002838524885.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/mFnYaXvESYWro4C01Z56zw/zh-cn_image_0000002815579114.jpg)
       
       
 -        
@@ -233,7 +233,7 @@ this.mapOptions = {
 };
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/sfK9TpEXTVWz4VgcRu6BbA/zh-cn_image_0000002810524982.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/2lHe1K_SSJmWjAvVRAWlKA/zh-cn_image_0000002843858857.jpg)
       
      
     
@@ -249,7 +249,7 @@ this.mapController.setBuildingEnabled(true);
      
 显示效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/x4wXWZV2Qkye95mgkLoHCg/zh-cn_image_0000002838484915.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/DwNcQ9OQS6mhSnpA1wshpw/zh-cn_image_0000002843778877.jpg)
     
     
      []()[]()     
@@ -306,7 +306,7 @@ this.mapOptions = {
 };
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/mV9W6uIpTyGf7r6yhNvHzg/zh-cn_image_0000002810364988.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/gELnjVttRMu-GKE37W9tWQ/zh-cn_image_0000002815739086.jpg)
      
 方式二：创建地图后
      
@@ -343,7 +343,7 @@ this.mapOptions = {
 };
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/j4tE06HZRtGhBCPj8_Px4w/zh-cn_image_0000002838524887.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/j9hZgig1SAuigLlvsBk2ag/zh-cn_image_0000002815579116.jpg)
      
 方式二：创建地图后
      
@@ -469,7 +469,7 @@ let result: boolean = this.mapController.isSphereEnabled();
      
 显示效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/qaAZtAudSuK5Z6tNdDo4Ag/zh-cn_image_0000002810524984.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/wc-s9qrDR62bQ9qbBOOQpw/zh-cn_image_0000002843858859.jpg)
     
     
      []()[]()     
@@ -477,7 +477,7 @@ let result: boolean = this.mapController.isSphereEnabled();
      
 调用[MapComponentController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller)对象的[setSphereEnabled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#setsphereenabled-2)(enabled: boolean, animateDuration: number, cityLight: boolean)方法开启城市灯光效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/2G4c68XbQySfYhw2nDw9pQ/zh-cn_image_0000002838484917.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/bNTJvbnmS16m4TgeBE6uNg/zh-cn_image_0000002843778879.jpg)
     
     
      []()[]()     
@@ -502,4 +502,4 @@ let mSphereOptions: mapCommon.SphereParams =
 await this.mapController.setSphereMapEnabled(true, mSphereOptions);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Ian5CslvTmOhO3X_Ots3hA/zh-cn_image_0000002810364990.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/wvCI2Y-6SDK7dntwgk9ATQ/zh-cn_image_0000002815739088.png)

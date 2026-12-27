@@ -93,7 +93,7 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/vidmHPx8RBuMhXC__nOADg/zh-cn_image_0000002810523912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Hv5JC6muT9OIBnX8HLeBIg/zh-cn_image_0000002815738014.png)
  
   
 []()[]()
@@ -173,7 +173,7 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ERVcZIgHTVKDnbSHCuf0rw/zh-cn_image_0000002838483845.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/blp_Ge5MSx66ChOq39s0PA/zh-cn_image_0000002815578044.gif)
  
   
 []()[]()
@@ -307,9 +307,9 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3MXocAJxQlS8dyoOJyWMJg/zh-cn_image_0000002810363918.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/j9LxPS8NQoqnSspnRLNK5A/zh-cn_image_0000002843857787.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/mkMU2ZcDTGKziPHJGEnF0w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/V7zQj1oER9CynQGX1lSTow/note_3.0-zh-cn.png) 
  
 transform-origin变换对象的原点位置，如果仅设置一个值，另一个值为50%，若设置两个值第一个值表示X轴的位置，第二个值表示Y轴的位置。
   
@@ -423,9 +423,9 @@ text{
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/fChmEOnpTpWgXJvzoJj8Jw/zh-cn_image_0000002838523815.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/yPDZztlaSHWu6O2ZtTzXHw/zh-cn_image_0000002843777805.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/-BvrfXirSxCXnstwGGiR2Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/5JhoVYZ2QdmciAZ5pNyHOg/note_3.0-zh-cn.png) 
  
 设置transform属性值后，子元素会跟着父元素一起改变，若只改变父元素其他属性值时（如：height，width），子元素不会改变。
   
@@ -475,7 +475,7 @@ matrix是一个参数为六个值的矩阵，6个值分别代表：scaleX, skewY
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/yd67QuF-SPmqvp0COODQ3A/zh-cn_image_0000002810523914.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/YWik7LScR3yLv974pkOHUg/zh-cn_image_0000002815738016.gif)
  
   
 []()[]()
@@ -586,9 +586,9 @@ transform可以设置多个值并且多个值可同时设置，下面案例中�
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/BUTbOEKsSmiQOBYoSP7rIQ/zh-cn_image_0000002838483847.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/h088VyBjTEWWQJk6gN2vHg/zh-cn_image_0000002815578046.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/5UR8tK9tTt25iOVbSJk23g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/FH6nFaYxTceJB2Lt8SUnWQ/note_3.0-zh-cn.png) 
  
 
 - 

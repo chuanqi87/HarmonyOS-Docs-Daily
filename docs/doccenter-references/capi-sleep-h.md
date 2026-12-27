@@ -7,7 +7,7 @@
 []()[]()
 #### 概述
 
-声明[ffrt_usleep](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h#ffrt_usleep)和[ffrt_yield](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h#ffrt_yield)的C接口。
+声明[ffrt_usleep()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h#ffrt_usleep)和[ffrt_yield()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-sleep-h#ffrt_yield)的C接口。
  
 引用文件： <ffrt/sleep.h>
  

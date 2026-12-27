@@ -10,7 +10,7 @@
  
 当应用界面触发账号密码自动保存时，若密码保险箱中不存在同应用下的相同账号，系统将弹出账号密码保存提示框，用户点击“保存密码”按钮后，本次使用的账号和密码将被保存至密码保险箱。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GluBsg3US7CqEIc6cYk69A/zh-cn_image_0000002810524196.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/s_Bm-LncRyGyLq8bL4pt5A/zh-cn_image_0000002815738298.png)
  
 当应用触发账号登录或注册时，均可触发保存功能，以下分别介绍两种布局的标准适配场景。
  
@@ -53,7 +53,7 @@ InputType.NEW_PASSWORD表示新密码输入框，适用于注册界面和修改�
 []()[]()
 #### 账号密码登录
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/VSlkINx4SEWMqzJ_zkw7Vw/zh-cn_image_0000002838484129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/jCfBjLv5QYa9QGQQ2nq4-A/zh-cn_image_0000002815578328.png)
  
 示例代码如下：
  
@@ -153,7 +153,7 @@ function commonButtonStyles() {
 []()[]()
 #### 账号密码注册
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/2w2V5eecRS6U9iLnT4hZHA/zh-cn_image_0000002810364202.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Q5HNGG9HQJesyfj2MlJl1g/zh-cn_image_0000002843858071.png)
  
 示例代码如下：
  

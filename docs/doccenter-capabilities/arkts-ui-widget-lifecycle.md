@@ -8,7 +8,7 @@
     
      
 -       
-在EntryFormAbility.ets中，导入相关模块。
+在EntryFormAbility.ts中，导入相关模块。
       
 ```TypeScript
 // entry/src/main/ets/entryformability/EntryFormAbility.ts
@@ -20,7 +20,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
      
      
 -       
-在EntryFormAbility.ets中，实现[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability)生命周期接口，其中在onAddForm的入参[want](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want)中可以通过[FormParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-forminfo#formparam)取出卡片的相关信息。
+在EntryFormAbility.ts中，实现[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability)生命周期接口，其中在onAddForm的入参[want](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want)中可以通过[FormParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-forminfo#formparam)取出卡片的相关信息。
       
 ```TypeScript
 // entry/src/main/ets/entryformability/EntryFormAbility.ts
@@ -91,6 +91,6 @@ export default class EntryFormAbility extends FormExtensionAbility {
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BqeM0tr-TLCWFlt8nGr50g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/QYYauiqtSROKwItP5sKsFA/note_3.0-zh-cn.png)      
       
 FormExtensionAbility进程不能常驻后台，即在卡片生命周期回调函数中无法处理长时间的任务，在生命周期调度完成后会继续存在10秒，若在10秒内未收到新的生命周期回调，则进程将自动退出。针对可能需要10秒以上才能完成的业务逻辑，建议[拉起主应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-event-overview)进行处理，处理完成后使用[updateForm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderupdateform)通知卡片进行刷新。

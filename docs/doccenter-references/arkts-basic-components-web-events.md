@@ -10,7 +10,7 @@ Web组件事件模块是ArkWeb框架中Web组件的事件回调接口集合，�
     
 通用事件仅支持[onAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#onappear)、[onDisAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#ondisappear)、[onBlur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-focus-event#onblur)、[onFocus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-focus-event#onfocus)、[onDragEnd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragend10)、[onDragEnter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragenter)、[onDragStart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragstart)、[onDragMove](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragmove)、[onDragLeave](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragleave)、[onDrop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)、[onHover](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-hover#onhover)、[onMouse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-mouse-key#onmouse)、[onKeyEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-key#onkeyevent)、[onTouch](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch#ontouch)、[onVisibleAreaChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-visible-area-change-event#onvisibleareachange)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/FjbWENDIRgS13b18JHCbcg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/TQU_TiWYRkWNUtOSGUY13w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -117,7 +117,7 @@ onBeforeUnload(callback: Callback<OnBeforeUnloadEvent, boolean>)
      
 即将完成页面刷新或关闭当前页面时触发此回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VmlxOtzHT1a8De3NLoBq2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/QJMr8YbyTIS4ZC_kQkZUyg/note_3.0-zh-cn.png)       
        
         
 - 如果当前Web组件没有得到焦点，刷新或关闭当前页面时onBeforeUnload不会触发。
@@ -779,7 +779,7 @@ onLoadStarted(callback: Callback<OnLoadStartedEvent>)
      
 通知宿主应用页面开始加载。此方法在每次主frame加载时调用一次，因此对于包含iframes或frameset的页面，onLoadStarted仅针对主frame调用一次。这意味着当嵌入式frame的内容发生变化时，如点击iframe中的链接或Fragment跳转（即跳转到#fragment_id的导航）等，不会调用onLoadStarted。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ut_9Sl0FRiyWfMv5rSZoOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/5z9EGyxSSd2f0dofxMKzsw/note_3.0-zh-cn.png)       
        
         
 - 当弹出窗口的文档在加载之前被JavaScript修改时，它将模拟触发onLoadStarted，并将URL设置为空，因为显示当前正在加载的URL可能不安全。onPageBegin将不会被模拟。
@@ -831,7 +831,7 @@ onLoadFinished(callback: Callback<OnLoadFinishedEvent>)
      
 通知宿主应用页面已加载完成。此方法仅在主frame加载完成时被调用。对于片段跳转（即导航至#fragment_id），onLoadFinished同样会被触发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/lUTi_z_TR52s3uz8ywdUBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/jP8DXIZwTVahRfIv0uT-bg/note_3.0-zh-cn.png)       
        
         
 - 片段导航也会触发onLoadFinished，但onPageEnd不会被触发。
@@ -1022,7 +1022,7 @@ onRenderExited(callback: Callback<OnRenderExitedEvent>)
      
 多个Web组件可能共享单个渲染进程，每个受影响的Web组件都会触发该回调。
      
-应用处理该回调时，可以调用绑定的webviewController相关接口来恢复页面。例如[refresh](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#refresh)、[loadUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#loadurl)等。
+应用处理该回调时，可以调用绑定的WebviewController相关接口来恢复页面。例如[refresh](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#refresh)、[loadUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#loadurl)等。
      
 组件生命周期回调详情可参考[Web组件的生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-event-sequence)。
      
@@ -1419,7 +1419,7 @@ onInterceptRequest(callback: Callback<OnInterceptRequestEvent, WebResourceRespon
      
 当Web组件加载URL之前触发该回调，用于拦截URL并返回响应数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/w1L651XrQ0-hGypIIrdygw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/6-mr4i7jQxavhYO0r9Gkjw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1599,7 +1599,7 @@ onSslErrorEventReceive(callback: Callback<OnSslErrorEventReceiveEvent>)
      
 如果需要支持子资源，请使用[OnSslErrorEvent](#onsslerrorevent12)接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/5NlHKa1PRiO2HvwZm7muxA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/sZDOzOpUTD2XfrRGWzkXEg/note_3.0-zh-cn.png)       
        
         
 - 主资源：浏览器加载网页的入口文件，通常是HTML文档。
@@ -1717,7 +1717,7 @@ onSslErrorEvent(callback: OnSslErrorEventCallback)
      
 通知用户加载资源（主资源+子资源）时发生SSL错误，如果只想处理主资源的SSL错误，请用[isMainFrame](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-webresourcerequest#ismainframe)字段进行区分。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/FzX7l5SvR--NX1cPwsT5VA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/TsMLl5NGSw-qQCfPAUaA2w/note_3.0-zh-cn.png)       
        
         
 - 主资源：浏览器加载网页的入口文件，通常是HTML文档。
@@ -1838,7 +1838,7 @@ onClientAuthenticationRequest(callback: Callback<OnClientAuthenticationEvent>)
      
 通知用户收到SSL客户端证书请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/KlQYfk4tRVOr5l9CJX7Ptg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/T3HXa482R229cFOh_vkZZA/note_3.0-zh-cn.png)       
        
         
 - Web组件有三种响应方式：[ClientAuthenticationHandler.confirm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-clientauthenticationhandler#confirm10)（继续）、[ClientAuthenticationHandler.cancel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-clientauthenticationhandler#cancel9)（取消）或[ClientAuthenticationHandler.ignore](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-clientauthenticationhandler#ignore9)（忽略）。
@@ -1869,7 +1869,6 @@ onClientAuthenticationRequest(callback: Callback<OnClientAuthenticationEvent>)
 ```ts
 // xxx.ets
 import { webview } from '@kit.ArkWeb';
-import { common } from '@kit.AbilityKit';
 import { certificateManager } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -1878,7 +1877,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 struct Index {
   controller: webview.WebviewController = new webview.WebviewController();
   uiContext : UIContext = this.getUIContext();
-  context : Context | undefined = this.uiContext.getHostContext() as common.UIAbilityContext;
+  context : Context | undefined = this.uiContext.getHostContext();
   uri: string = ''
 
   aboutToAppear(): void {
@@ -2180,7 +2179,6 @@ onVerifyPin(callback: OnVerifyPinCallback)
 ```ts
 // xxx.ets
 import { webview } from '@kit.ArkWeb';
-import { common } from '@kit.AbilityKit';
 import { certificateManagerDialog } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -2189,7 +2187,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 struct Index {
   controller: webview.WebviewController = new webview.WebviewController();
   uiContext : UIContext = this.getUIContext();
-  context : Context | undefined = this.uiContext.getHostContext() as common.UIAbilityContext;
+  context : Context | undefined = this.uiContext.getHostContext();
 
   aboutToAppear(): void {
     webview.WebviewController.setRenderProcessMode(webview.RenderProcessMode.MULTIPLE)
@@ -2273,7 +2271,9 @@ struct Index {
      
 onPermissionRequest(callback: Callback<OnPermissionRequestEvent>)
      
-通知收到获取权限请求，需配置"ohos.permission.CAMERA"、"ohos.permission.MICROPHONE"权限。用于自定义权限申请弹窗样式、实现细粒度的权限控制、在特定条件下拒绝或授予权限请求，提供更好的权限管理体验。
+通知收到获取权限请求。用于自定义权限申请弹窗样式、实现细粒度的权限控制、在特定条件下拒绝或授予权限请求，提供更好的权限管理体验。
+     
+需要权限： ohos.permission.CAMERA 和 ohos.permission.MICROPHONE
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -2548,11 +2548,11 @@ struct WebComponent {
             console.info(TAG + "x coord = " + event.param.x());
             console.info(TAG + "link url = " + event.param.getLinkUrl());
             this.linkUrl = event.param.getLinkUrl();
+            this.showMenu = true;
+            this.offsetX = 0;
+            this.offsetY = Math.max(this.uiContext.px2vp(event?.param.y() ?? 0), 0);
+            console.info(TAG, `x: ${this.offsetX}, y: ${this.offsetY}`);
           }
-          console.info(TAG, `x: ${this.offsetX}, y: ${this.offsetY}`);
-          this.showMenu = true;
-          this.offsetX = 0;
-          this.offsetY = Math.max(this.uiContext!.px2vp(event?.param.y() ?? 0) - 0, 0);
           return true;
         })
         .bindPopup(this.showMenu,
@@ -2640,7 +2640,7 @@ onScroll(callback: Callback<OnScrollEvent>)
      
 通知网页全局滚动位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/bWOU8xnDSYmtn5q3r57vxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/AmZ2NlCyQR65-7Dt7kjC9Q/note_3.0-zh-cn.png)       
        
 通知的是页面全局滚动位置，局部滚动位置的变化是无法触发此回调。
        
@@ -3047,7 +3047,7 @@ onWindowNewExt(callback: Callback<OnWindowNewExtEvent>)
      
 在启用[multiWindowAccess](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#multiwindowaccess9)的情况下，通知应用有新建窗口请求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/frSDvZgTTQesa1o7pQXVUQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/gPxipQMlRSKtGh4Z4JZEmQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3172,7 +3172,7 @@ onActivateContent(callback: Callback<void>)
      
 Web页面触发window.open(url, name)时，会根据name查找是否存在已绑定的Web实例。若存在，该实例将收到此回调以通知应用需将其展示至前端；若不存在，则通过[onWindowNew](#onwindownew9)通知应用创建新Web实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/JtengRuEQd-W8FMPhZjkfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/pXAznaonSzKkfeQdFSMQtQ/note_3.0-zh-cn.png)       
        
         
 - 通过name绑定Web实例‌：需在[onWindowNew](#onwindownew9)回调中调用event.handler.setWebController方法，并传入新Web实例的controller，以完成绑定。
@@ -3803,7 +3803,7 @@ onLoadIntercept(callback: Callback<OnLoadInterceptEvent, boolean>)
      
 当Web组件加载url之前触发该回调，用于判断是否阻止此次访问。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/2BSIKfMxS5mqZxzzb8qEKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/YARSekJGRd-NA2Darzlgkg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -4164,7 +4164,7 @@ onSafeBrowsingCheckResult(callback: OnSafeBrowsingCheckResultCallback)
      
 收到网站安全风险检查结果时触发的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/VZc5PmwsT36IKYtIIOLipQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Spkfc5pjS0GlzHBotbgqsQ/note_3.0-zh-cn.png)       
        
         
 - 需要使用release包，debug包不生效。
@@ -4217,7 +4217,7 @@ onSafeBrowsingCheckFinish(callback: OnSafeBrowsingCheckResultCallback)
      
 网站安全风险检查结束时触发的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/3ovtq24NQVWLyoCPJXssKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/rNOjw7F9Sg--Iwh2b18-PQ/note_3.0-zh-cn.png)       
        
         
 - 需要使用release包，debug包不生效。
@@ -4270,7 +4270,7 @@ onNativeEmbedLifecycleChange(callback: (event: NativeEmbedDataInfo) => void)
      
 当同层标签生命周期变化时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/sVBATCEYRWSFAmyPu18Kcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/W_JHH-DFQwquIXvMG6GmOw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -4635,7 +4635,7 @@ onIntelligentTrackingPreventionResult(callback: OnIntelligentTrackingPreventionC
      
 智能防跟踪功能使能时，当追踪者cookie被拦截时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/e42e4GhzROqAdSQbTyaBVA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/32DtwkZxR7yTRe-_Qje9hw/note_3.0-zh-cn.png)       
        
         
 - 需要使用release包，debug包不生效。
@@ -4696,7 +4696,7 @@ onOverrideUrlLoading(callback: OnOverrideUrlLoadingCallback)
      
 当URL将要加载到当前Web中时触发该回调，让宿主应用程序有机会获得控制权，判断是否阻止Web加载URL。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/2QnH9S3LRtqEHnhnS5C0uA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/vhsmYvaIQHKrsgki-YNhnQ/note_3.0-zh-cn.png)       
        
         
 - POST请求不会触发该回调。
@@ -5481,7 +5481,7 @@ onOverrideErrorPage(callback: OnOverrideErrorPageCallback)
      
 网页加载遇到错误时触发该回调，可用于设置自定义错误页替换ArkWeb提供的默认错误页。默认仅mainframe加载出错时触发；启用subframe错误页功能后，subframe加载出错时也会触发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Dx2rxwOmR9GNWJEx6_pRVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ieeBVs8gRPy7ZnR0jeknmA/note_3.0-zh-cn.png)       
        
         
 - 该功能需通过调用[setErrorPageEnabled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#seterrorpageenabled20)20+启用mainframe错误页功能后才会生效。如需同时启用subframe错误页功能，请调用[setErrorPageEnabled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#seterrorpageenabled)接口并将includeSubframe设置为true。
@@ -5537,7 +5537,7 @@ struct WebComponent {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/qIfvjiAxQTe12kd7VM3_Xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/H7KGSB3nTLC6rxWmeV489w/note_3.0-zh-cn.png)       
        
 示例中使用的iframe_error.html文件与[setErrorPageEnabled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#seterrorpageenabled)示例中相同，需放置在应用资源的resources/rawfile/目录下。
       
@@ -5551,7 +5551,7 @@ onSslErrorReceive(callback: (event?: { handler: Function, error: object }) => vo
      
 通知用户加载资源时发生SSL错误。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/c2mDG2uTQcGRp4fuipWPKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/M_VDAGnbSKC6jJCWGaipWQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[onSslErrorEventReceive9+](#onsslerroreventreceive9)替代。
       
@@ -5577,7 +5577,7 @@ onFileSelectorShow(callback: (event?: { callback: Function, fileSelector: object
      
 调用此函数以处理具有“文件”输入类型的HTML表单，以响应用户按下的“选择文件”按钮。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/lrRbmmYASpqycrrjhZX4og/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/VWnmi5VKRFuoalmZBE8fXw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[onShowFileSelector9+](#onshowfileselector9)替代。
       
@@ -5603,7 +5603,7 @@ onUrlLoadIntercept(callback: (event?: { data:string | WebResourceRequest }) => b
      
 当Web组件加载url之前触发该回调，用于判断是否阻止此次访问。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Qr1tn9_pTV-GBLJHS6WUVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/uh_wuuADTQGlFiYhR0XByw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃，建议使用[onLoadIntercept10+](#onloadintercept10)代替。
       
@@ -5744,7 +5744,7 @@ onDetectedBlankScreen(callback: OnDetectBlankScreenCallback)
      
 Web组件检测到白屏时触发此回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/96DoTs2ZTe6ZDDVsl9JVyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/DvONhmfWRe-xyUWZ1alVLA/note_3.0-zh-cn.png)       
        
         
 - 需配合[blankScreenDetectionConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#blankscreendetectionconfig22)使用。否则，默认关闭白屏检测功能，不会返回检测到白屏时的回调函数。
@@ -5802,7 +5802,7 @@ onMonitoredBlankScreen(callback: OnMonitorBlankScreenCallback)
      
 Web组件监测到白屏并完成根因归因时会触发回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-4tWFfRsQ3WwsyEKlSJ8Jg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/_qon1bn5SaGbXYRJjrGdlg/note_3.0-zh-cn.png)       
        
         
 - 需配合[enableBlankScreenMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#enableblankscreenmonitor)使用。未开启白屏监控时，不会触发本回调。
@@ -5861,11 +5861,11 @@ onRenderExited(callback: (event?: { detail: object }) => boolean)
      
 多个Web组件可能共享单个渲染进程，每个受影响的Web组件都会触发该回调。
      
-应用处理该回调时，可以调用绑定的WebViewController接口来恢复页面。例如[refresh](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#refresh)、[loadUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#loadurl)等。
+应用处理该回调时，可以调用绑定的WebviewController接口来恢复页面。例如[refresh](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#refresh)、[loadUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#loadurl)等。
      
 详情可参考[Web组件的生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-event-sequence)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/d5Fzzr8DSVelF04AqeQ0VQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/2Qaze9FsTNW_bm_YLPE2EQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[onRenderExited9+](#onrenderexited9)代替。
       
@@ -5891,9 +5891,9 @@ onCameraCaptureStateChange(callback: OnCameraCaptureStateChangeCallback)
      
 通知应用当前网页的摄像头状态，摄像头有三个状态：未工作、捕获中、暂停中。使用callback异步回调。
      
-可以通过startCamera，stopCamera，closeCamera这三个接口来切换摄像头的状态。这三个接口分别对应开启，暂停，停止摄像头功能。示例使用场景详见[startCamera](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#startcamera12)。
+可以通过startCamera，stopCamera，closeCamera这三个接口来切换摄像头的状态。这三个接口分别对应开启、暂停、停止摄像头功能。示例使用场景详见[startCamera](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#startcamera12)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ou20IjZvSQinu92KLhpuKg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/xN5-ez6yQ3afjP3tKp4pUA/note_3.0-zh-cn.png)       
        
 当前网页正在使用摄像头时，返回在捕获中状态。
        
@@ -6039,7 +6039,7 @@ onMicrophoneCaptureStateChange(callback: OnMicrophoneCaptureStateChangeCallback)
      
 可以通过resumeMicrophone，pauseMicrophone，stopMicrophone这三个接口来切换麦克风的状态。这三个接口功能分别对应解除暂停，暂停，停止麦克风。示例使用场景详见[resumeMicrophone23+](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#resumemicrophone23)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_8cM1hyISXeYbwvc0L8n3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/tEqMEHA6QJq9nOa7awwiUg/note_3.0-zh-cn.png)       
        
 当前网页正在使用麦克风时，返回捕获中状态；当前网页暂停使用麦克风时，返回暂停中状态；当前网页完全没有使用麦克风时，返回未工作状态。
        
@@ -6086,6 +6086,10 @@ struct WebComponent {
   aboutToAppear(): void {
     let context: Context | undefined = this.uiContext.getHostContext() as common.UIAbilityContext;
     atManager.requestPermissionsFromUser(context, ['ohos.permission.MICROPHONE'], (err: BusinessError, data: PermissionRequestResult) => {
+      if (err) {
+        console.error(`requestPermissionsFromUser failed, Code: ${err.code}, Message: ${err.message}`);
+        return;
+      }
       console.info('data:' + JSON.stringify(data));
       console.info('data permissions:' + data.permissions);
       console.info('data authResults:' + data.authResults);
@@ -6189,7 +6193,7 @@ onTextSelectionChange(callback: TextSelectionChangeCallback)
      
 设置Web组件选区文本改变时的回调函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/8Ql2w3S8SIGHwybOqEWJTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/8L5tknYgQumxwU1sm20JuQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -6264,7 +6268,7 @@ onFirstScreenPaint(callback: OnFirstScreenPaintCallback)
      
 网页首屏渲染结束时触发此回调，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/cF4vGzLMSBiuGBu0Ue6QaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/EUA_v1VBT82Rvz4FFBgQGg/note_3.0-zh-cn.png)       
        
         
 -          

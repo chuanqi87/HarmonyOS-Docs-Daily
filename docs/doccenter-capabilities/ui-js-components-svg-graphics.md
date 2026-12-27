@@ -38,4 +38,4 @@ svg组件可以用来绘制常见图形和线段，如矩形（<rect>）、圆�
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/CNbAFIItQVGAHVdIR8i2gQ/zh-cn_image_0000002838523811.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/pSeKNqncR_mWaKuh1igpdg/zh-cn_image_0000002843777801.png)

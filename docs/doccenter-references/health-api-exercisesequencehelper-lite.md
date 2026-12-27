@@ -15,7 +15,7 @@
 import healthStore from '@hms.health.store';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/H4FQout4QxCiaB9So62IXw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/uku2seh4QDemut50fKOSaQ/note_3.0-zh-cn.png) 
  
 此模块为healthStore子模块，需通过healthStore.exerciseSequenceHelper方式使用。
   
@@ -485,7 +485,7 @@ type DetailFields = healthFields.StrengthTrainingDetail
  
   
 []()[]()
-#### OutdoorSnowboard
+#### outdoorSnowboard
 
 户外单板滑雪数据类型常量及数据模型。
  
@@ -559,7 +559,7 @@ type DetailFields = healthFields.OutdoorSnowboardDetail
  
   
 []()[]()
-#### OutdoorSkiing
+#### outdoorSkiing
 
 户外双板滑雪数据类型常量及数据模型。
  
@@ -633,7 +633,7 @@ type DetailFields = healthFields.OutdoorSkiingDetail
  
   
 []()[]()
-#### IndoorSnowboard
+#### indoorSnowboard
 
 室内单板滑雪数据类型常量及数据模型。
  
@@ -707,7 +707,7 @@ type DetailFields = healthFields.IndoorSnowboardDetail
  
   
 []()[]()
-#### IndoorSkiing
+#### indoorSkiing
 
 室内双板滑雪数据类型常量及数据模型。
  
@@ -781,7 +781,7 @@ type DetailFields = healthFields.IndoorSkiingDetail
  
   
 []()[]()
-#### CrossCountrySkiing
+#### crossCountrySkiing
 
 越野滑雪数据类型常量及数据模型。
  
@@ -855,7 +855,7 @@ type DetailFields = healthFields.CrossCountrySkiingDetail
  
   
 []()[]()
-#### SkiMountaineering
+#### skiMountaineering
 
 滑雪登山数据类型常量及数据模型。
  
@@ -929,7 +929,7 @@ type DetailFields = healthFields.SkiMountaineeringDetail
  
   
 []()[]()
-#### Padel
+#### padel
 
 笼式网球数据类型常量及数据模型。
  
@@ -1003,7 +1003,7 @@ type DetailFields = healthFields.PadelDetail
  
   
 []()[]()
-#### Running
+#### running
 
 户外跑步数据类型常量及数据模型。
  
@@ -1077,7 +1077,7 @@ type DetailFields = healthFields.RunningDetail
  
   
 []()[]()
-#### Pilates
+#### pilates
 
 普拉提数据类型常量及数据模型。
  
@@ -1151,7 +1151,7 @@ type DetailFields = healthFields.PilatesDetail
  
   
 []()[]()
-#### FreeTraining
+#### freeTraining
 
 自由训练数据类型常量及数据模型。
  
@@ -1225,7 +1225,7 @@ type DetailFields = healthFields.FreeTrainingDetail
  
   
 []()[]()
-#### Cycling
+#### cycling
 
 户外骑行数据类型常量及数据模型。
  

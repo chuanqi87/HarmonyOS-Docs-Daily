@@ -12,7 +12,7 @@
     
 Push Token是Push Kit为应用分配的推送令牌，每台设备上每个应用的Push Token具有唯一性。开发者获取Push Token后需上报到应用服务器，用于向终端设备推送消息，Push Cloud将根据消息体中携带的Push Token，将消息下发至目标设备的目标应用。推送消息流程图如下。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/x37ZiFZ_QU2Q6TkX0oX35w/zh-cn_image_0000002838526957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/c-dZQZskSUGbZpGUGzYnfg/zh-cn_image_0000002815581188.png)
     
 若应用服务器未及时更新Push Token，将影响消息的正常推送。
     
@@ -78,7 +78,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
     
 接收消息流程图如下：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/CxTFF3OQS3iShuSU3iHuGg/zh-cn_image_0000002810527054.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/_mb3uyvRS3ikecYlzTbSzw/zh-cn_image_0000002843860929.png)
     
 模型约束： 此接口仅可在Stage模型下使用。
     
@@ -1285,7 +1285,7 @@ on(type: 'distributedMessageReceive', callee: Callee, callback: DistributedMessa
      
 注册分布式消息接收事件监听，使用callback异步回调。应用需要在UIAbility的onCreate()方法进行注册，每个应用只能注册一次。该UIAbility对应action为action.ohos.push.distribute.listener。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1PMtTELpQkOWOJLoKv4LrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/FE0gb6liT6megszT1aJIHQ/note_3.0-zh-cn.png)       
        
 若调用接收场景化消息接口（[pushService.receiveMessage](#pushservicereceivemessage)）和注册分布式消息事件在同一个UIAbility中，则action.ohos.push.distribute.listener和action.ohos.push.listener定义在同一个actions数组中，否则分别定义在对应UIAbility中的actions中。
       

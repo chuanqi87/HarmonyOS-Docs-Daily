@@ -33,7 +33,7 @@
 
 需要提供方便、快速、安全的本地应用或网页登录方式时，可以使用通行密钥服务的通行密钥注册能力为用户创建通行密钥。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xOA317BeRZOIpwH0r3U6Lw/zh-cn_image_0000002838484189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3usGJxu9R3a8Q_bTppX_5w/zh-cn_image_0000002815578388.png)
  
   
 []()[]()
@@ -41,7 +41,7 @@
 
 用户在登录应用或者网页时，需要验证用户的身份，可以使用通行密钥服务的本地免密认证能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/2QOCZVNeT6qlKPsqITqUdg/zh-cn_image_0000002810364262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/OJZEaNz4RHyyWztfrZN5Lg/zh-cn_image_0000002843858131.png)
  
   
 []()[]()
@@ -49,9 +49,9 @@
 
 用户在其他设备上登录应用或网页时，需要验证用户的身份，可以使用通行密钥服务的跨设备扫码认证能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/m4xJWYE-TOWft3i3ay_npQ/zh-cn_image_0000002838524159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/yRtnKdP9SwqE6HNvkODH8g/zh-cn_image_0000002843778151.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Pml1zy0CTcSEkO7JI-rXQg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/IAG2wQ9KRPukjq6pFV1www/note_3.0-zh-cn.png) 
  
 以上使用场景均需要开发者部署符合FIDO2标准协议的FIDO服务器。
   

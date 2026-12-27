@@ -15,7 +15,7 @@
      
 当设备有物理键盘时，用户也能够通过键盘快捷键：CTRL + X（剪切）、CTRL + C（复制）、CTRL + V（粘贴），与剪贴板进行交互。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/CWYgsfnxRk2FqxVckuIsGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/6l4IXIGhSlixRnLE4empnQ/note_3.0-zh-cn.png)       
        
 通过[paste](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-webcontextmenuresult#paste9)、[pasteAndMatchStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-webcontextmenuresult#pasteandmatchstyle20)接口读取系统剪贴板数据，需[申请访问剪贴板权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/get-pastedata-permission-guidelines)：ohos.permission.READ_PASTEBOARD。
       
@@ -67,7 +67,7 @@ const clipboardItems = await navigator.clipboard.read();
 const htmlBlob = await clipboardItems[0].getType('text/html');
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/nYUneoI6QGW9j4obeMJ4-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/9UntcXe5Q0K3sAwlyVw1lA/note_3.0-zh-cn.png)       
        
 通过异步剪贴板接口read()和readText()方法读取系统剪贴板数据，需[申请访问剪贴板权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/get-pastedata-permission-guidelines)：ohos.permission.READ_PASTEBOARD。
       
@@ -207,7 +207,7 @@ module.json5权限配置：
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/aQcMYdl2Teefp4_pnOybKA/zh-cn_image_0000002810524024.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/bJFHqEhxQbmegXQ3edTepA/zh-cn_image_0000002815738126.gif)
     
     
      []()[]()     
@@ -292,7 +292,7 @@ struct WebComponent {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bzHtQZI_RNu7F8VYjpKTVQ/zh-cn_image_0000002838483957.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/jBMHu1xYRMKsjA3A_qoCYw/zh-cn_image_0000002815578156.gif)
     
     
      []()[]()     

@@ -6,7 +6,7 @@
     
 本模块提供组件动画效果，包括定义动画、启动动画和以相反的顺序播放动画等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ZETatufsQ_GYMjbr_CtjyQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Yctr6SMvRqCZD-zBDlmc4Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -65,7 +65,7 @@ create(options: AnimatorOptions): AnimatorResult
      
 创建animator动画结果对象（AnimatorResult）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/UhLogLALRae3pyqBuWJsfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/n9yqR0rZQIqsArBVDvHQ2w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -119,7 +119,7 @@ create(options: AnimatorOptions): AnimatorResult
      
 完整示例请参考[基于ArkTS扩展的声明式开发范式](#基于arkts扩展的声明式开发范式)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/yj1in8RVSHW2EneKesNQmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/eyaqBuU-RJyqHYnw2z6VDw/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[createAnimator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#createanimator)接口明确UI上下文。
       
@@ -191,7 +191,7 @@ create(options: AnimatorOptions | SimpleAnimatorOptions): AnimatorResult
      
 完整示例请参考[基于ArkTS扩展的声明式开发范式](#基于arkts扩展的声明式开发范式)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/6zMq3kJFT6iVD7Si43-How/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/zd_Wbrz3RDmGk2JDt6KNmw/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[createAnimator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#createanimator)接口明确UI上下文。
       
@@ -211,7 +211,7 @@ createAnimator(options: AnimatorOptions): AnimatorResult
      
 创建动画。本模块功能依赖UI的执行上下文，不可在UI上下文不明确的地方使用，推荐通过使用UIContext中的createAnimator接口明确UI上下文。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/xoPuGvnLS6-HU7j6PUXlZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/J2jGpiI2Qd60X991StHhTA/note_3.0-zh-cn.png)       
        
         
 - 从API version 6开始支持，从API version 9开始废弃，建议使用[create](#createdeprecated)替代。
@@ -616,7 +616,7 @@ setExpectedFrameRateRange(rateRange: ExpectedFrameRateRange): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/M5lWdFUqRoyGM7R3t_Z0YQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/pMI45bw6S1mZFHGfODGVXQ/note_3.0-zh-cn.png)       
        
 开发者通过设置有效的期望帧率后，系统会收集设置的请求帧率，进行决策和分发，在渲染管线上进行分频，尽量能够满足开发者的期望帧率。开发者设置的期望帧率值不能代表最终实际效果，会受限于系统能力和屏幕刷新率。
       
@@ -666,7 +666,7 @@ update(options: AnimatorOptions): void
      
 更新当前animator动画参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/iriorxQ0Q2KDiQSdSW8KNA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/a1BKXI_FQW-iD8mONbJNrw/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃。建议使用[reset](#reset9)替代。
       
@@ -1362,13 +1362,13 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/9OYuJcNtTNu9El_PkImk0A/zh-cn_image_0000002838485371.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/VrznbpdZTd-7rz-TP6FicQ/zh-cn_image_0000002843779333.gif)
     
     
      []()[]()     
 #### [h2]基于ArkTS扩展的声明式开发范式
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Uz_tdi6aQOKofadAHhpRHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/JvyPWqaEQkq9oUkZTIjGIA/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[createAnimator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#createanimator)接口明确UI上下文。
       
@@ -1538,7 +1538,7 @@ struct AnimatorTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/YX_MtDLPRuefxXe3pjGJjQ/zh-cn_image_0000002810365444.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/dVDLPBCXSBax_C9_T3fEjQ/zh-cn_image_0000002815739542.gif)
     
     
      []()[]()     
@@ -1641,4 +1641,4 @@ struct AnimatorTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/0_7USTruRn6kJswUCzvVPA/zh-cn_image_0000002838525343.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/obKsq_D4SfuolpLZ-9pUsw/zh-cn_image_0000002815579572.gif)

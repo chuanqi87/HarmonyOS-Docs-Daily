@@ -11,6 +11,3 @@
  
  
 - [游戏大事件](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-big-event-all-0000002630049404)
- 
- 
-- [数据运营](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-data-0000002745392548)

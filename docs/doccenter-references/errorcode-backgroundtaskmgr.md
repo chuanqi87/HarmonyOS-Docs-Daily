@@ -4,7 +4,7 @@
 # backgroundTaskManager错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/l7vsJWyuT7KVnX_MJlv-yg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/92bvj0dySwG8sOkcC99Y7Q/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -166,7 +166,7 @@ Continuous task verification failed.
       
 - 请检查应用代码与日志，确认是否存在重复取消操作。
       
-- 请检查应用配置属性backgroundModes是否已配置申请的长时任务类型，是否配置在申请长时任务所属的UIAbility配置项，参考：[声明后台模式类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task#stage模型)。
+- 请检查应用配置属性backgroundModes是否已配置申请的长时任务类型，是否配置在申请长时任务所属的UIAbility配置项，参考：[声明后台模式类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)。
       
 - 请检查应用所在设备类型。
       

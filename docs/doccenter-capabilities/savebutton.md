@@ -12,7 +12,7 @@
     
 保存控件效果如图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/x_YS5JAtTmWoFFMMxC5Lsg/zh-cn_image_0000002810364200.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/CG5Lzz2iTwCejsm-ddMLow/zh-cn_image_0000002843858069.png)
     
      []()[]()     
 #### 约束与限制
@@ -41,7 +41,7 @@
 -        
 当开发者需要自定义保存控件的图标和文本时，需要向应用市场申请ohos.permission.CUSTOMIZE_SAVE_BUTTON权限。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/PkLKGDILQ9m3VUi95jdygw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/9LP1GFaXSziWZAY-VxgGBQ/caution_3.0-zh-cn.png)         
          
 ohos.permission.CUSTOMIZE_SAVE_BUTTON受限开放，仅默认样式无法满足业务场景时可申请，申请方式请参考[申请使用受限权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)。
         

@@ -6,7 +6,7 @@
     
 TabContent组件用于在[Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)中定义每个页签的内容视图，支持单个子组件渲染、内容裁切控制、页签样式自定义等特性。适用于需要多页签切换的应用场景，如分类导航、功能模块切换等，帮助开发者快速实现内容分页展示和交互。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/aqzgYVWBQ8uT-Lkc3c-mdA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/NAUo0tg0Q1CHR2lO90vyZA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -25,7 +25,7 @@ TabContent组件用于在[Tabs](https://developer.huawei.com/consumer/cn/doc/doc
      
 支持单个子组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/6tSC7-wJRjqTnmatcSHSnQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/EqbMSkLpQdyNiAd-0onnsg/note_3.0-zh-cn.png)       
        
 可内置系统组件和自定义组件，支持渲染控制类型（[if/else](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-ifelse)、[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)和[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)）。
       
@@ -39,7 +39,7 @@ TabContent()
      
 创建TabContent页签和内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Mgm4E9mRT06u6vkH8IQerg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/FES7G3GAR_-XPMmHJmOZjw/note_3.0-zh-cn.png)       
        
 TabContent组件仅能作为Tabs组件的子组件使用，否则会导致组件无法正常显示。
       
@@ -101,7 +101,7 @@ tabBar(value: SubTabBarStyle | BottomTabBarStyle)
      
 设置的内容超出TabBar页签时进行裁切。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/7ZEWp99NR9S6ACUOUYVf8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/NrVKOUsKT3CmDV0AiSn8wQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -199,7 +199,7 @@ TabBarOptions： 设置页签内的图片和文字内容。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Rkec4lVxRrurprc3TlS3lw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/GpzTiJn0TFaLM0ZPpmqcAg/note_3.0-zh-cn.png)       
        
         
 - TabContent组件不支持设置通用宽度属性，其宽度默认撑满Tabs父组件。
@@ -227,7 +227,7 @@ tabBarVisibility(visibility: TabVisibility, displayMode?: TabBarDisplayMode)
      
 设置Tab页签的可见性。未通过该接口设置时，Tab页签可见性默认为TabVisibility.VISIBLE。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/aRvPDSLpSuS3Fhjt-qPZOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4fFD5AU3S0eB3Z6qm_m3uQ/note_3.0-zh-cn.png)       
        
         
 - 当visibility为TabVisibility.HIDDEN且displayMode为TabBarDisplayMode.SIDEBAR时，该页签在侧边栏中不显示，但在底部TabBar中仍可见。
@@ -273,7 +273,7 @@ tabBarVisibility(visibility: TabVisibility, displayMode?: TabBarDisplayMode)
      
 设置页签内的图片和文字内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/tgyp0-qEThueEukoWbfXPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/jQnO_EzuTlStAp8ej11Ocg/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -511,7 +511,7 @@ DrawableTabBarIndicator：图片形式的下划线样式。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/C-UokfzIQSOfB8mBiN1jUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/b0kk2swvQyqLtd8hu7W4LQ/note_3.0-zh-cn.png)       
        
         
 - 一般形式的下划线样式（IndicatorStyle）：为一条实线，切换页签时默认支持动画跳转效果。
@@ -1517,7 +1517,7 @@ onWillShow(event: VoidCallback)
      
 逻辑回调，TabContent将要显示的时候触发该回调。场景包括TabContent首次显示，TabContent切换，页面切换，窗口前后台切换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/c208aY4TToScJqOKkCNACg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/g_fB9O7fSI6b5053GMyzaw/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1547,7 +1547,7 @@ onWillHide(event: VoidCallback)
      
 逻辑回调，TabContent将要隐藏的时候触发该回调。场景包括TabContent切换，页面切换，窗口前后台切换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/X2O1B-WnRDeE-ZPjcw2VlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/yNvyZsQwRYKhHw0WBaARAA/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1579,7 +1579,7 @@ onWillHide(event: VoidCallback)
      
 本示例通过[onAnimationStart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#onanimationstart11)、[onChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#onchange)实现切换时自定义tabBar和TabContent的联动。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/l9XaCK6-Q-S1W-QBeQYN6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/GhtHNsExQM-9IhZgyfbUtQ/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2开始，新建工程或者模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOptions > resOptions > copyCodeResource > enable设置为true，详见[resOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)中相关介绍。
       
@@ -1702,7 +1702,7 @@ struct TabContentExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/JOE-SA9FTKW224adNwFSXQ/zh-cn_image_0000002838485715.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4iqq7_nIT16RvKcCYdadmA/zh-cn_image_0000002843779677.gif)
     
     
      []()[]()     
@@ -1710,7 +1710,7 @@ struct TabContentExample {
      
 本示例通过[vertical](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#vertical)、[barPosition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#barposition9)实现侧边页签。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/P_eISp9LQEWzqsuNIfEMjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ncm2PuijQ0qEpdnc-UCT2w/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2开始，新建工程或者模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOptions > resOptions > copyCodeResource > enable设置为true，详见[resOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)中相关介绍。
       
@@ -1781,7 +1781,7 @@ struct TabContentExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Sb6GZhdzRUeh0efbG1PqNA/zh-cn_image_0000002810365788.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/cF6HP1t0S1mJEkdcush7RQ/zh-cn_image_0000002815739886.gif)
     
     
      []()[]()     
@@ -1960,7 +1960,7 @@ struct TabBarStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/6vrrgep8S--RA2W_3zGviA/zh-cn_image_0000002838525687.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Zr3rzfSuTdq-2iI5SDn2hQ/zh-cn_image_0000002815579916.jpeg)
     
     
      []()[]()     
@@ -2200,7 +2200,7 @@ struct TabsAttr {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rNtGRQ1AR0yX8zqtbcLfLg/zh-cn_image_0000002810525784.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/1WJaggzDReWyWEhWg2KQyQ/zh-cn_image_0000002843859659.gif)
     
     
      []()[]()     
@@ -2290,7 +2290,7 @@ struct TabsTextOverflow {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ANFKgR5OTZSj9FcAvOspfA/zh-cn_image_0000002838485717.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/LYqY7e6kTK29sAaKEc0vMg/zh-cn_image_0000002843779679.png)
     
     
      []()[]()     
@@ -2444,7 +2444,7 @@ struct TabContentExample6 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/TkY3JulTRSm3_8wGltzgKw/zh-cn_image_0000002810365790.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/1ACMx275TiKxKq8As4vJLg/zh-cn_image_0000002815739888.gif)
     
     
      []()[]()     
@@ -2454,7 +2454,7 @@ struct TabContentExample6 {
      
 通过[iconStyle](#iconstyle12)中的unselectedColor和selectedColor改变底部页签的图标颜色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/QUdzU4kES0GJS3lwltBIBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/FkS_b0JRTuO1_uAXr6PPyQ/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2开始，新建工程或者模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOptions > resOptions > copyCodeResource > enable设置为true，详见[resOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)中相关介绍。
       
@@ -2548,7 +2548,7 @@ struct TabBarStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/00aM8O9NQoqa42l1A-7s7g/zh-cn_image_0000002838525689.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/gVxo_52LSKOc0CAEHyYHWA/zh-cn_image_0000002815579918.gif)
     
     
      []()[]()     
@@ -2634,7 +2634,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/8Ed6DpuFRWCP7lSBF1ft_Q/zh-cn_image_0000002810525786.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/zkiO6z7jQgqHJpz1wQrllg/zh-cn_image_0000002843859661.gif)
     
     
      []()[]()     
@@ -2742,7 +2742,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ICjDuzS2TcKdGYsmbaJAsw/zh-cn_image_0000002838485719.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/6jUenLbrR2ecKI1sIR-ORA/zh-cn_image_0000002843779681.gif)
     
     
      []()[]()     
@@ -2920,7 +2920,7 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/oWIgr22UScendc8Oh4T3FQ/zh-cn_image_0000002810365792.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/EvxSm-xXTsyUQvThUcrR1A/zh-cn_image_0000002815739890.gif)
     
     
      []()[]()     
@@ -2988,7 +2988,7 @@ struct TabsIndicatorExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/X2PhRLe2SW2LyT-5citoFA/zh-cn_image_0000002838525691.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/T5dGeRFiTHi8YehnD875ZA/zh-cn_image_0000002815579920.png)
     
     
      []()[]()     
@@ -3110,4 +3110,4 @@ struct TabBarVisibilityExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/6RuQZ-ekRN67HLVPnoSp6Q/zh-cn_image_0000002810525788.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/onUHOq_dShCryZ9ZQuGZ8A/zh-cn_image_0000002843859663.gif)

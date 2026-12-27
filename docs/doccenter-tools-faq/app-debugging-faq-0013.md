@@ -6,7 +6,7 @@
 
 Q：在设备中运行HAP时，提示"Hdc server port XXXX已被使用。请配置环境变量'OHOS_HDC_SERVER_PORT'并重启DevEco Studio。"
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/zI5ZJamDTHGfPFeECKyD9Q/zh-cn_image_0000002802394017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/SrnfQ54zQ3KZVhgGRl4mcg/zh-cn_image_0000002802394017.png)
  
 A：HDC的默认端口8710导致服务无法启动。解决方法如下：
  
@@ -14,11 +14,11 @@ A：HDC的默认端口8710导致服务无法启动。解决方法如下：
  
 
 - 运行CMD命令行工具，输入"netstat -ano | findstr 端口号"，查询占用端口号的进程PID。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/qjqmQQJVR_GT8uLBNrRP6Q/zh-cn_image_0000002802394019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hqF3yLHLTruvag9U4KH9-w/zh-cn_image_0000002802394019.png)
  
 
 - 打开任务管理器，选择详细信息页，查看PID对应的应用。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/8AJAbyvfTfyhhWPzW8JPIg/zh-cn_image_0000002773154174.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/v8ib_qB-ShOJew3eZbntWQ/zh-cn_image_0000002773154174.png)
  
 
 - 结束掉对应应用后，重启DevEco Studio。
@@ -29,8 +29,6 @@ A：HDC的默认端口8710导致服务无法启动。解决方法如下：
 
 - Windows环境变量设置方法：
 []()[]()在此电脑 > 属性 > 高级系统设置 > 高级 > 环境变量中，添加变量名OHOS_HDC_SERVER_PORT，变量值设置为任意未占用的端口，例如7035。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/s_XjcosWQkSll3FnY_GXiQ/zh-cn_image_0000002802353941.png)
  
 环境变量配置完成后，关闭并重启DevEco Studio。
  

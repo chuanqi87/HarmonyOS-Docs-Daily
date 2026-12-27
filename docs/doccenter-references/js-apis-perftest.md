@@ -6,7 +6,7 @@
 
 PerfTest提供白盒性能测试能力，供开发者在测试场景使用。支持对指定代码段或指定场景自动化执行测试，并采集耗时、CPU、内存、时延、帧率等性能数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/IJG6h0AhSiqnOyTISywMeQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1Iy7u1pLQAOMchAa2m32JQ/note_3.0-zh-cn.png) 
  
 
 - 本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -61,7 +61,7 @@ import { PerfMetric, PerfTest, PerfTestStrategy, PerfMeasureResult } from '@kit.
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/SdnwKyk0S-yirf1m8b4tHA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Yp69NhBVRjCPKOjNWtK51w/note_3.0-zh-cn.png) 
  
 
 - 以上指标均用于采集指定应用进程的性能数据，非系统整机性能数据。
@@ -133,7 +133,7 @@ import { PerfMetric, PerfTest, PerfTestStrategy, PerfMeasureResult } from '@kit.
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/susVO7uLSH2MhyWmoJKAbQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/1HUl6OFoQGmV6NKs7SlMBw/note_3.0-zh-cn.png) 
  
 属性actionCode和resetCode的入参类型为回调函数"Callback<boolean>"。在代码段中需要主动调用此回调函数，通知框架代码段执行完成，否则会导致代码段执行超时。
  
@@ -171,7 +171,7 @@ import { PerfMetric, PerfTest, PerfTestStrategy, PerfMeasureResult } from '@kit.
 []()[]()
 #### PerfTest
 
-PerfTest类为白盒性能测试框架的总入口，提供测试任务创建、测试代码段执行和数据采集、测量结果获取等能力。通过[PerfTest.create](#create)创建实例。
+PerfTest类为白盒性能测试框架的总入口，提供测试任务创建、测试代码段执行和数据采集、测量结果获取等能力。通过[PerfTest.create()](#create)创建实例。
  
   
 []()[]()
@@ -258,7 +258,7 @@ async function demo() {
 
 run(): Promise<void>
  
-运行性能测试，按配置次数迭代执行测试代码段并采集性能数据，使用Promise回调。每次迭代中，框架依次执行actionCode和resetCode（若已配置），并在actionCode执行期间采集性能数据。执行完成后，可通过[getMeasureResult](#getmeasureresult)获取采集到的测量结果数据。
+运行性能测试，按配置次数迭代执行测试代码段并采集性能数据，使用Promise回调。每次迭代中，框架依次执行actionCode和resetCode（若已配置），并在actionCode执行期间采集性能数据。执行完成后，可通过[getMeasureResult()](#getmeasureresult)获取采集到的测量结果数据。
  
 元服务API： 从API version 20开始，该接口支持在元服务中使用。
  
@@ -395,7 +395,7 @@ async function demo() {
 
 destroy(): void
  
-销毁PerfTest对象，释放该对象占用的相关资源。与[create](#create)方法配对使用，在PerfTest对象使用完毕后调用，未调用此方法可能导致资源无法释放。调用后不应再使用该PerfTest对象。
+销毁PerfTest对象，释放该对象占用的相关资源。与[create()](#create)方法配对使用，在PerfTest对象使用完毕后调用，未调用此方法可能导致资源无法释放。调用后不应再使用该PerfTest对象。
  
 元服务API： 从API version 20开始，该接口支持在元服务中使用。
  

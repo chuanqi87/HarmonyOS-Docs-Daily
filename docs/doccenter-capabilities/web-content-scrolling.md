@@ -160,4 +160,4 @@ struct WebComponent {
 -        
 效果展示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/leqUN5BJTL-QCrQW2p-Opw/zh-cn_image_0000002838523897.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/46HgLeOITx2bsXbPj3GzhQ/zh-cn_image_0000002843777887.gif)

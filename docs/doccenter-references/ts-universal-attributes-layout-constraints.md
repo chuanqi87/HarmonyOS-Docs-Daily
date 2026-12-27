@@ -12,7 +12,7 @@
 - displayPriority：适用于响应式布局场景，当父容器空间不足时，可以根据优先级自动隐藏低优先级组件。解决响应式布局中空间不足时组件显示优先级控制问题，避免内容溢出或布局错乱。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/zkrbJtG0QgeDk_ZQbl2pYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/6ovXiCnHRVWVAUdFsaR2vQ/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -194,11 +194,11 @@ struct AspectRatioExample {
  
 图1 竖屏显示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/1iO2gt5nRL2tWs6pqCAISg/zh-cn_image_0000002810525564.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/T7gJkgvZQ3ehHwK0DqF9Hg/zh-cn_image_0000002843859439.png)
  
 图2 横屏显示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/sMejuqIwTWKTSJuvAcAYYQ/zh-cn_image_0000002838485497.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lmkFZKkJQJm2Ndj0urK8SQ/zh-cn_image_0000002843779459.png)
  
   
 []()[]()
@@ -264,4 +264,4 @@ struct DisplayPriorityExample {
  
 横屏显示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/dNtTT8WITtyq1UWH-otMDw/zh-cn_image_0000002810365570.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/_SVCSXnBR96KQg6Vnos-PQ/zh-cn_image_0000002815739668.gif)

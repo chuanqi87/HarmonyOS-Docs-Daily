@@ -26,7 +26,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/us0oV_5wSgu52u_o47zWfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/b2vYd9YYRPqqeRSEm5msgA/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -337,7 +337,7 @@ getDistance(): number
 []()[]()
 #### 事件
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/7KEDLHKCR_ytkEhHgbwn5g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/oB5GjchVQ7K_kPJfIlYiuA/note_3.0-zh-cn.png) 
  
  在[GestureEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-gesture-common#gestureevent对象说明)的fingerList元素中，手指索引编号与位置相对应，即fingerList[index]的id为index。对于先按下但未参与当前手势触发的手指，fingerList中对应的位置为undefined。建议优先使用fingerInfos。
   
@@ -521,8 +521,8 @@ struct PanGestureExample {
  
 向左滑动：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/mm_eBQ2bTZaAyUDtHfke4w/zh-cn_image_0000002810365668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/efUpV2MPQz26vR6ENdwf_w/zh-cn_image_0000002815739766.png)
  
 点击按钮时，修改PanGesture触发条件为双指向任意方向滑动：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/zifc9BVQSt6J_criPPWLNQ/zh-cn_image_0000002838525567.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/iUZU9r2aQCmHTF5oKwT8QQ/zh-cn_image_0000002815579796.png)

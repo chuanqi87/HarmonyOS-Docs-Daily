@@ -55,7 +55,7 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
  
   
 []()[]()
-#### [h2]OH_JSVM_CoerceToBool
+#### [h2]OH_JSVM_CoerceToBool()
 
 用于将一个给定的JavaScript值强制转为JavaScript boolean值。
  
@@ -105,7 +105,7 @@ JSVM OH_JSVM_CoerceToBool success:1
  
   
 []()[]()
-#### [h2]OH_JSVM_CoerceToNumber
+#### [h2]OH_JSVM_CoerceToNumber()
 
 用于将给定的JavaScript value强转为JavaScript number。
  
@@ -155,7 +155,7 @@ JSVM OH_JSVM_CoerceToNumber success:1
  
   
 []()[]()
-#### [h2]OH_JSVM_CoerceToObject
+#### [h2]OH_JSVM_CoerceToObject()
 
 用于将给定的JavaScript value强转为JavaScript Object类型。
  
@@ -204,7 +204,7 @@ JSVM OH_JSVM_CoerceToObject success
  
   
 []()[]()
-#### [h2]OH_JSVM_CoerceToString
+#### [h2]OH_JSVM_CoerceToString()
 
 用于将给定的JavaScript value强转为JavaScript string类型。
  
@@ -253,7 +253,7 @@ JSVM OH_JSVM_CoerceToString success
  
   
 []()[]()
-#### [h2]OH_JSVM_GetBoolean
+#### [h2]OH_JSVM_GetBoolean()
 
 获取给定布尔值的JavaScript单例对象。
  
@@ -317,7 +317,7 @@ JSVM OH_JSVM_GetBoolean success:1
  
   
 []()[]()
-#### [h2]OH_JSVM_GetValueBool
+#### [h2]OH_JSVM_GetValueBool()
 
 使用这个函数将JavaScript中的布尔值转为等价的C布尔值。
  
@@ -373,7 +373,7 @@ JSVM OH_JSVM_GetValueBool success:0
  
   
 []()[]()
-#### [h2]OH_JSVM_GetGlobal
+#### [h2]OH_JSVM_GetGlobal()
 
 用于获取全局JavaScript对象。该函数的主要作用是获取表示JavaScript全局对象的JSVM_Value，使JSVM模块能够与JavaScript运行时的全局对象进行交互。
  
@@ -422,7 +422,7 @@ JSVM OH_JSVM_GetGlobal success
  
   
 []()[]()
-#### [h2]OH_JSVM_GetNull
+#### [h2]OH_JSVM_GetNull()
 
 用于获取 JavaScript null 对象。
  
@@ -467,7 +467,7 @@ JSVM OH_JSVM_GetNull success
  
   
 []()[]()
-#### [h2]OH_JSVM_GetUndefined
+#### [h2]OH_JSVM_GetUndefined()
 
 用于获取 JavaScript undefined 对象。
  

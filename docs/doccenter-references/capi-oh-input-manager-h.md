@@ -5029,7 +5029,7 @@ Input_Result OH_Input_AddHotkeyMonitor(const Input_Hotkey* hotkey, Input_HotkeyC
      
 订阅快捷键事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/dRBcSUTXR4qN4sUCsyctRQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/bVsMBbrtQL6je0J06X-eQg/note_3.0-zh-cn.png)       
        
 订阅快捷键事件时，对于preKeys和finalKey有以下约束：
        
@@ -6635,9 +6635,9 @@ Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)
      
 需要权限： ohos.permission.HOOK_KEY_EVENT
      
-设备行为差异：该接口在Wearable设备上返回801错误码，在其他设备上可正常调用。
-     
 起始版本： 21
+     
+设备行为差异：该接口在PC/2in1和Tablet设备上生效，在其他设备上返回错误码。
      
 参数：
      
@@ -7912,6 +7912,8 @@ Input_Result OH_Input_BindInputDeviceToDisplay(int32_t inputDeviceId, int32_t di
 需要权限： ohos.permission.INPUT_DEVICE_CONFIGURATOR
      
 起始版本： 26.0.0
+     
+设备行为差异：该接口仅在PC/2in1设备上生效，在其他设备上返回201错误码。
      
 参数：
      

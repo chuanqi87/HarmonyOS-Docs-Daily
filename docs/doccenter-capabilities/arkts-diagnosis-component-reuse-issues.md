@@ -35,19 +35,19 @@
 - 
 本文展示的[正反例代码](https://gitcode.com/harmonyos_samples/BestPracticeSnippets/tree/master/ComponentReuse)分别位于positive和negative模块中，检测时需选择相应模块。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/pjAE0U2CTUOf6erF-w4-Eg/zh-cn_image_0000002810523066.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/c7HeHQQ3SnWmv7Of7Mq4Tg/zh-cn_image_0000002843856947.png)
   
 
 - 
 点击工具“手动性能页面滑动体检”，按照提示进行检测操作。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/rIPbgBsOT_yGlGaB2q8X7A/zh-cn_image_0000002838483001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/TLyEH9c8RUm4SL4r-O3fTQ/zh-cn_image_0000002843776965.png)
   
 
 - 
 通过分析检测结果，结合滑动过程中列表卡片的创建次数，可以分析出当前列表的组件未使用复用或者复用未生效。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/7JNIPzt7Tz6z7qcr3fuX2g/zh-cn_image_0000002810363074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/GJ6-hhz6ROmuwlqZv1Rfhg/zh-cn_image_0000002815737176.png)
   
 
  
@@ -63,7 +63,7 @@
   
 ListItem的根组件只有一个，且根组件整体结构组成不变。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ezHY77QpTz6UvRy2ctR8iQ/zh-cn_image_0000002838522973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/mpXspwWfQu2uUejmwlPtNA/zh-cn_image_0000002815577206.png)
   
 例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部的文本，中部的图片以及底部的发布时间。
   
@@ -123,7 +123,7 @@ struct NewsContent {
   
   ①"总-分式"子组件可变结构：ListItem的根组件只有一个，且根组件整体结构组成不变，局部子组件进行替换。
   
-  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pXqC7rSnTImE3WXdXl45Hg/zh-cn_image_0000002810523068.png)
+  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/JkXKpXsRSMir4vj8wFMOJA/zh-cn_image_0000002843856949.png)
   
   如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部文本、底部发布时间，根据展示类型不同，中部可展示单张图片、三张图片或视频。
   
@@ -189,7 +189,7 @@ struct NewsContent {
   
   ②分类组合式结构：ListItem的根组件有多种类型，不同类型的根组件布局组成不同。
   
-  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/5B3bnyBhQFiZQimvCK7CNw/zh-cn_image_0000002838483003.png)
+  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Vu5kTu-CQsO8mqTw1p3fDQ/zh-cn_image_0000002843776967.png)
   
   例如以下示例中，新闻列表的内容列表页，根据展示类型的不同，可分别展示包含单张图片、三张图片、视频的内容NewsContent。
   
@@ -262,7 +262,7 @@ struct VideoNewsContent {
   
 ListItem没有根组件，通过不同子组件相互组合，形成多种布局形态。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/TviTFfdwSlSrQQiZaP06rA/zh-cn_image_0000002810363076.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/X00HTTAnRBOUErRfNFJ-qw/zh-cn_image_0000002815737178.png)
   
 例如以下示例中，ListItem列表项根据type的不同，其子组件包含了顶部文本元素、底部的文本元素，根据展示类型的不同，中间可分别展示单张图片、三张图片、视频。
   
@@ -358,7 +358,7 @@ struct MiddleVideoView {
 - 
 场景一：父组件未使用复用，子组件使用复用
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/sQtPh4EfQXmRcq-3i3lQSQ/zh-cn_image_0000002838522975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/4QRU2oXrSKuBMoGqQgDfvg/zh-cn_image_0000002815577208.png)
   
 例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部的文本，中部的图片以及底部的发布时间。
   
@@ -413,7 +413,7 @@ struct NewsContent {
 - 
 场景二：复用嵌套
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/pjWEDGNOTRC8axd4070i1A/zh-cn_image_0000002810523070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/eAqv376mTH6twQvY3VLfpA/zh-cn_image_0000002843856951.png)
   
 例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部的文本，中部的图片以及底部的发布时间。
   
@@ -480,7 +480,7 @@ struct MiddleSingleImageView {
 - 
 场景三：reuseId分类过粗
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/iC5aRl4UR0yCZ-2Vf8NP2Q/zh-cn_image_0000002838483005.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/T86YjJELT9Kkw4gGXEt2WQ/zh-cn_image_0000002843776969.png)
   
 如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部文本、底部发布时间，根据展示类型不同，中部可展示单张图片、三张图片或视频。
   
@@ -545,7 +545,7 @@ List() {
 
 下图中简单示意了常见的列表效果，显示区域中有三种不同类型的列表项，真实场景中还会有更多类型的列表项，复杂场景可能会多达几十种，此时如果严格按照列表项类型分类，会造成分类过细，滑动时不断有新的类型元素进入可视区，创建新的类型列表项，此时就容易发生滑动卡顿。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/IvNUtlpZSNGWJqSpK9KWwQ/zh-cn_image_0000002810363078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Fm_Qocv4T8ybB1-dMf3lsA/zh-cn_image_0000002815737180.png)
  
 例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含多种子组件：顶部文本、底部发布时间，根据展示类型不同，中部可展示文本、单张图片、三张图片、视频等。
  
@@ -675,11 +675,11 @@ struct MiddleTextView {
  
 典型Trace分析
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/caN9zgT5SYmZfLyy2GVKtA/zh-cn_image_0000002838522977.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dY7zvSeZRKaXNNDD_h_rRQ/zh-cn_image_0000002815577210.png)
  
 上述案例中，BuildRecycle是典型的复用成功回调，此处执行耗时过长造成了应用丢帧，虽然当前操作在帧间，但是长耗时仍然会影响下一帧的执行。通过耗时函数检测，可以定位到具体的耗时方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/-Z3DQGdsRhCQmN5bftY_PQ/zh-cn_image_0000002810523072.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/W-kzrvOuQwysOCoWem5xdA/zh-cn_image_0000002843856953.png)
  
 这个场景下识别到Index文件中有stringify耗时长，此时可迅速定位到问题点，通过逻辑优化或者异步方案进行优化。
  

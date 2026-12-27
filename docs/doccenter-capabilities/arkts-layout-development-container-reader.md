@@ -23,7 +23,7 @@ ContainerReader在实际开发中常用于[Flex](https://developer.huawei.com/co
      
 从API版本26.0.0开始，[ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)组件在不同父容器类型下的布局规格如下。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/AnKZGLnEQs6RHjTJJq5XzQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/tawMr4GGQZOPtZn4tY_smw/note_3.0-zh-cn.png)       
        
         
 - 当父容器为Flex组件、Row组件或Column组件时，ContainerReader会撑满父容器剩余空间，Flex的弹性特性生效优先级不变。
@@ -76,7 +76,7 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/OhPGn6DDTx-t7JZFYBAqng/zh-cn_image_0000002810523390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qpTVLtCfS12BWMOuelAL-A/zh-cn_image_0000002815737496.png)
      
 [ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)作为Flex、Row或Column的子组件使用时，会优先为非ContainerReader类型的子组件测算尺寸，再结合父容器剩余空间与开发者设置为ContainerReader组件分配空间。这在固定内容与自适应内容并存的场景中较为适用。
      
@@ -118,7 +118,7 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/pu2fMsKZTd2_YNE1XeUBdA/zh-cn_image_0000002838483323.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/6l3cpBdQQkaqS-5-CNmygA/zh-cn_image_0000002815577526.png)
      
 当Flex、Row或Column容器中有多个[ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)子组件时，按开发者书写顺序第一个ContainerReader会撑满剩余空间，此时其余ContainerReader组件的主轴大小为0。但开发者可以通过layoutWeight属性使多个ContainerReader平分剩余空间。
      
@@ -182,7 +182,7 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/MWXwQZT2Rjq0lkQ01AVJqA/zh-cn_image_0000002810363396.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Zu9bBsOsTQ694ZVeIh4ZhA/zh-cn_image_0000002843857269.png)
     
     
      []()[]()     
@@ -352,7 +352,7 @@ struct Example {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/JfJsUK6MRy2ePg47_3r3fA/zh-cn_image_0000002810523390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/GJypvtT1QNKrb_fJT6tJ2Q/zh-cn_image_0000002815737496.png)
       
      
     
@@ -419,7 +419,7 @@ struct MultiContainerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/UKZnzlwvT3-sy1__j8rvcw/zh-cn_image_0000002838523295.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0g9iffr0TUyWbVsPKvlmhw/zh-cn_image_0000002843777287.png)
     
     
      []()[]()     
@@ -498,7 +498,7 @@ struct GridBreakpointExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/2zA0LzyHQ7imcpx4Z-IRxg/zh-cn_image_0000002810523392.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/7NlF6aYUS6yejtfE9U3G4w/zh-cn_image_0000002815737498.png)
     
     
      []()[]()     
@@ -571,7 +571,7 @@ struct AdaptiveCardExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/4vQ3AnzaQE6-iaUhD_n3rw/zh-cn_image_0000002838483325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ib9RVezuRmeuQbTbh0Y7Yw/zh-cn_image_0000002815577528.png)
     
     
      []()[]()     
@@ -690,8 +690,8 @@ struct SplitLayoutExample {
      
 窄屏时上下排列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/TWmJ9UiOQdqyP5Yy214q5Q/zh-cn_image_0000002810363398.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/0pcPSp52Rle2A4yXpVrmMQ/zh-cn_image_0000002843857271.png)
      
 宽屏时左右排列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/L8rD7ucxQBmghSQtiJGJDA/zh-cn_image_0000002838523297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/W0Jm3ElBQ1yM3P3u3aaGkQ/zh-cn_image_0000002843777289.png)

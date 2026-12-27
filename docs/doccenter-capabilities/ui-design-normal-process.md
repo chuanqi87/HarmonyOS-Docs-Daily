@@ -21,7 +21,7 @@
      []()[]()     
 #### 开发步骤
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/RdAfVPEXQiSjPzLpBUiZ2w/zh-cn_image_0000002838524069.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/nNWi8VdnT7uYsMZwEVO-PA/zh-cn_image_0000002843778061.png)
      
       
 -        

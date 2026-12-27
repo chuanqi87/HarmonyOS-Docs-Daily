@@ -21,11 +21,11 @@
 
 视频文件格式是视频保存的格式，常见的格式有MP4、AVI等。在视频文件（以MP4文件解码为例）解码时，首先需要将视频进行解封装，解封装会将一个封装好的音视频文件（如MP4、FLV等）中的音频和视频数据流分离出来。然后，从数据流中取出视频的媒体样本sample，通过视频解码器将媒体数据解码成YUV数据，流程如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/OKBGxyimRJG9boVlBq2DPg/zh-cn_image_0000002810524460.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/yBXoDViERQadA6QSHDrGTg/zh-cn_image_0000002815738562.png)
  
 在视频文件编码（以MP4文件编码为例）时，首先会通过视频编码器对YUV数据进行编码，将未压缩的视频数据YUV压缩成视频码流H.264，然后，将编码后的媒体数据按一定的格式封装存储到MP4文件里，流程如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/pHUtbU3SRDKVR5iywfHigg/zh-cn_image_0000002838484393.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/I47Et9RSSPeH-EeHvnoGfg/zh-cn_image_0000002815578592.png)
  
 关于视频文件编解码支持的格式，详情请参考[AVCodec支持的格式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avcodec-support-formats)。
  
@@ -39,7 +39,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
  
 以I420格式为例，其跨距对齐后的格式如下所示。其中，w_stride是数据填充后的宽跨距，h_stride是数据填充后的高跨距，height是实际的高度，width是实际的宽度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/EOe1P2rhQpqqJ7zawi0Uhw/zh-cn_image_0000002810364466.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/zyr98E6FTOiUp3OC-s4paw/zh-cn_image_0000002843858335.png)
  
   
 []()[]()
@@ -49,7 +49,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
  
 在视频解码的过程中，主要包含两个部分，分别为输入数据流转和输出数据流转。开发者需要通过输入数据流转将需要解码的数据填充给解码器，解码器再进行解码处理。在输出数据流转中，解码器会将解码完成的数据返回给开发者使用，在开发者使用完毕后，需要通知解码器释放视频数据，从而实现整体的Buffer循环，详细原理流程如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/mzvUL96mRN2ialuJeoTfHA/zh-cn_image_0000002838524363.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ZCWcXoLGTj6be0gWWL4WWg/zh-cn_image_0000002843778355.png)
  
 输入数据流转的步骤如下所示。
  
@@ -93,7 +93,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
 
 在视频转码的场景中，视频文件会经历解封装、视频解码、视频编码和视频封装的步骤，如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wApSNRCaSMGEXcOgdhKvmg/zh-cn_image_0000002810524462.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/BsxYJyqzQc6nGG3MUE9y-g/zh-cn_image_0000002815738564.png)
  
 其主要包含三个大步骤。
  
@@ -125,7 +125,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
  
 在视频文件解码中，主要包含两个步骤，输入缓存处理、输出缓存处理。在OnNeedInputBuffer()回调函数中，维护了一个空Buffer的缓存队列，在实现输入缓存处理时，需要解封装、填充视频数据。在OnNewOutputBuffer()回调函数中，维护了一个已解码视频数据的缓存队列，在实现输出缓存处理时，需要处理视频数据，其调用顺序如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/2OWc6-1oQ56sBMGHinhvgQ/zh-cn_image_0000002838484395.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/9aAQQAKIS_mMm_5q6iCkNQ/zh-cn_image_0000002815578594.png)
  
 视频文件解码开发步骤如下所示。
  
@@ -375,7 +375,7 @@ int32_t VideoDecoder::Config(const SampleInfo &sampleInfo, CodecUserData *codecU
 - 
 初始化视频编码环境，包括创建配置视频编码器、视频封装器。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/BqQ-zshZSJuvgyfBwtkMZw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/V2DM2PDOTwmVPCbNMOMKFQ/note_3.0-zh-cn.png) 
   
 
 - 系统支持的封装格式有限，支持的格式列表请参考[AVCodec支持的格式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avcodec-support-formats)。
@@ -839,7 +839,7 @@ void SampleCallback::EncOnNeedInputBuffer(OH_AVCodec *codec, uint32_t index, OH_
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/EF5e73_4Si2Ep-QFyfp8FQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/_nIRsopeS1W8BbHWOMyvng/note_3.0-zh-cn.png) 
  
 在处理跨距时，需要注意size属性的计算与设置，如果size的大小和设置buffer的大小不一致，视频编解码时会出现buffer数据丢失。
   

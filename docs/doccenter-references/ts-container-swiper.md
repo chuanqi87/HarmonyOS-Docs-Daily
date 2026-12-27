@@ -6,7 +6,7 @@
     
 滑块视图容器，提供子组件滑动轮播显示的能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/rKSTLug8Re-PMS6Kdn5_Mw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ANLJmKjxSRS2mYlNb3-Wpg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -29,7 +29,7 @@ Swiper中复用[NodeContainer](https://developer.huawei.com/consumer/cn/doc/docc
      
 可以包含子组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/tPQSYVLASMeMuWxxIbfXrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/cKIG3jONQIKbdm57l-Qf0w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -85,7 +85,7 @@ Swiper(controller?: SwiperController)
      
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)外，还支持以下属性：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/t92HMJLxQ5OxCDW6PNprQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/JAOVnMvrSJOugUTqXF5pxg/note_3.0-zh-cn.png)       
        
 Swiper组件通用属性[clip](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sharp-clipping#clip12)的默认值为true。
       
@@ -241,7 +241,7 @@ indicator(indicator: IndicatorComponentController | DotIndicator | DigitIndicato
      
 设置外部绑定的导航点组件控制器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/N-IzerSET8asoBsGNDts7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/JoDZAvMLTb6FwyBbPxcXYg/note_3.0-zh-cn.png)       
        
 设置外部绑定的导航点组件控制器后，可以和外部导航点结合使用。外部导航点支持自定义设置显示位置和大小。详细介绍可参看[Indicator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-swiper-components-indicator)。
       
@@ -287,7 +287,7 @@ nestedScroll(value: SwiperNestedScrollMode)
      
 设置Swiper组件和父组件的嵌套滚动模式。[loop](#loop)为true时Swiper组件没有边缘，不会触发父组件嵌套滚动。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/BjE08godQRqA9pWCkv0ggw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/wI2X2DVAR92LnqGQ15q9VQ/note_3.0-zh-cn.png)       
        
 由于Swiper的抛滑动画逻辑和其它滚动类组件不同（Swiper一次只能滑动一页，抛滑时做翻页动画），当Swiper内嵌套其它滚动组件时，如果Swiper的翻页动画已经启动，将无法接受子节点上传的滚动偏移量。这时Swiper的翻页动画和子节点的边缘效果动画会同时执行。
       
@@ -321,7 +321,7 @@ loop(value: boolean)
      
 设置是否开启循环。在LazyForEach懒循环加载模式下，加载的组件数量建议大于5个。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/tMO0aXElReWGnZafaHzS5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/wVdn172MRC2VHOgpCpdlZw/note_3.0-zh-cn.png)       
        
 循环场景下，设置prevMargin/nextMargin属性，屏幕朗读线性遍历子组件时会触发“聚焦-滚动-暴露新子节点”的无限循环。建议在该场景下，设置loop为false或者使用[accessibilityGroup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-accessibility#accessibilitygroup14)设置子组件不启用无障碍服务。
       
@@ -541,7 +541,7 @@ cachedCount(value: number)
      
 设置预加载子组件个数，以当前页面为基准，加载当前显示页面的前后个数。前面item删除，后面会向前补位。例如cachedCount=1时，会将当前显示的页面的前面一页和后面一页的子组件都预加载。如果设置为按组翻页，即displayCount的swipeByGroup参数设为true，预加载时会以组为基本单位。例如cachedCount=1，swipeByGroup=true时，会将当前组的前面一组和后面一组的子组件都预加载。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/qxxvoVONQc--R15RDQgoMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0jluph8yTTiDO5PQScCiMw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -585,7 +585,7 @@ cachedCount(count: number, isShown: boolean)
      
 设置预加载子组件个数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Gi2nYXmETMOrRnGQJ1SLXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/lyZXzsZQQD-RM6hs1ewIDw/note_3.0-zh-cn.png)       
        
         
 - isShown值为true，且设置的count过大时，如果前后预加载范围内可加载的节点不足，循环场景下同一个可加载节点只会布局在一侧。
@@ -633,7 +633,7 @@ cachedCount(count: number, options: CachedCountOptions)
      
 设置预加载子组件个数和配置选项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/hW6V9curRR6LmawlwtGVTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/uqtneZl5SxqEFUcddQfIBQ/note_3.0-zh-cn.png)       
        
         
 - 当options的independent设置为true时，预加载子组件个数按count个数计算，与[displayCount](#displaycount22)的分组swipeByGroup计算解耦。例如cachedCount的count为1时，会将当前显示子节点的前一个和后一个子组件预加载。
@@ -711,7 +711,7 @@ displayCount(value: number | string | SwiperAutoFill, swipeByGroup?: boolean)
      
 使用SwiperAutoFill类型时，子元素主轴宽度会基于Swiper主轴宽度适应。通过设置一个子组件最小宽度值minSize，会根据Swiper当前宽度和minSize值自动计算并更改一页内元素显示个数。当minSize为空或者小于等于0时，Swiper显示1列。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/PbfVeK1bQ1OiB1nj_23yZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/zcFXvXg3SKiXSKOkRsItqw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -833,7 +833,7 @@ displayCount(value: number | string | SwiperAutoFill | ItemFillPolicy, swipeByGr
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/bYufkAdFRxilVbqB2tAweA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/4YxB56UjQMulqFYkCWbYwA/note_3.0-zh-cn.png)       
        
 当Swiper子组件个数小于等于Swiper组件内容区内显示的节点总个数(totalDisplayCount = DisplayCount + prevMargin? (1 : 0) + nextMargin? (1 : 0))时，一般按照非循环模式布局处理，此时，前后边距对应子组件不显示，但依然会在视窗内占位。Swiper组件按照totalDisplayCount个数判断测算规格。例外情况如下：
        
@@ -857,7 +857,7 @@ displayArrow(value: ArrowStyle | boolean, isHoverShow?: boolean)
      
 设置导航点箭头样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/ztq_od7xTWaUbE8U_Xpycg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/bpEZGsWeQXWfVWBkkQm1ZQ/note_3.0-zh-cn.png)       
        
 Swiper视窗内显示所有子节点时，只显示一屏，无法翻页，左右翻页箭头均不显示。
       
@@ -939,7 +939,7 @@ nextMargin(value: Length, ignoreBlank?:boolean)
      
 使用nextMargin/prevMargin接口时，不要对子组件设置[constraintSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#constraintsize)属性，否则子节点主轴将不会被拉伸到预期长度，边距失去效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/sukxIw35STWjAwFOBBXmgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/7i03hp7TSqygMSyzL3LOrA/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -991,7 +991,7 @@ prevMargin(value: Length, ignoreBlank?:boolean)
      
 使用nextMargin/prevMargin接口时，不要对子组件设置[constraintSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#constraintsize)属性，否则子节点主轴将不会被拉伸到预期长度，边距失去效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/BPZCGIslSZWNSdwg6pKKhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/1pKEX7EERReZs1XSMi-lLQ/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1129,7 +1129,7 @@ indicatorStyle(value?: IndicatorStyle)
      
 设置导航点样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Dw4wRIKxTdi2zMDEln0ddQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/TLwMsiUSRweT5VlCb4pVdg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃，建议使用[indicator(value: DotIndicator | DigitIndicator | boolean)](#indicator)替代。
       
@@ -1321,7 +1321,7 @@ changeIndex(index: number, animationMode?: SwiperAnimationMode | boolean)
      
 翻页至指定页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/H2LQo2cbTMavRTJbkfDO5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/X6W3Akf4TMupbiHmFdeW1w/note_3.0-zh-cn.png)       
        
 该接口本身提供了不带动画跳转页面的能力（animationMode设置为false或者SwiperAnimationMode.NO_ANIMATION），不建议使用changeIndex接口启动动画后，直接使用finishAnimation接口打断来实现页面不带动画跳转。
       
@@ -1397,7 +1397,7 @@ preloadItems(indices: Optional<Array<number>>): Promise<void>
      
 与[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)和自定义组件结合使用时，由于[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)只会保留缓存范围内的自定义组件，在缓存范围外的会被删除，因此需要开发者保证通过该接口预加载的节点index在缓存范围内。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/L3gcaK1rTf-cS8-6oIxvuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Wmk9VC1NTlm0lKergJP6FA/note_3.0-zh-cn.png)       
        
 Swiper的preloadItems需要在Swiper创建之后去调用，首次预加载推荐在Swiper的[onAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#onappear)生命周期中去控制。
       
@@ -1453,7 +1453,7 @@ startFakeDrag(): boolean
      
 开启模拟拖拽功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/XvNWAQyISDG7vgKs15Uuew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/cA_6j3H1Qz-NtDx22hmGUw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1497,7 +1497,7 @@ fakeDragBy(offset: number): boolean
      
 设置模拟拖拽的拖拽距离。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/emRY6nFlTxKp4ItRg11CmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/B86s9-HxQkeb1knD5LCMaw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1561,7 +1561,7 @@ stopFakeDrag(): boolean
      
 关闭模拟拖拽功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/EelEzuh4RS222aisqhpvYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/qXzm5KzzTlSWXvBtyeETXw/note_3.0-zh-cn.png)       
        
 在开启模拟拖拽后，如果接收到真实拖拽手势，模拟拖拽会结束。
       
@@ -2079,7 +2079,7 @@ constructor()
      
 DotIndicator的构造函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/DNnCH2HJQuue53_FlLrVUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/dvVA9FxEQXWJIf0HJFCOWQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2541,7 +2541,7 @@ indicatorIcon(iconList: Array<IndicatorIconInfo>): DotIndicator
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/63PN42WyR9qDEBYBJKGCXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/uKp9w54PTviCLSVp_T9myg/note_3.0-zh-cn.png)       
        
 按组翻页时，数字导航点显示的子节点数量不包括占位节点。
        
@@ -2707,7 +2707,7 @@ selectedDigitFont(value: Font): DigitIndicator
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Yxsh_ByRTZmHEETgCxwiuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/kjs3T-vVTcawlNT62UmLTQ/note_3.0-zh-cn.png)       
        
 按组翻页时，数字导航点显示的子节点数量不包括占位节点。
       
@@ -2921,7 +2921,7 @@ showBackground为true时，arrowSize为backgroundSize的3/4。
      
 圆点导航点图标配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/2fljpZUgRxCdhNjnGXKV5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/uQ2tn_7BRVOqOcxTX9wkhw/note_3.0-zh-cn.png)       
        
 仅支持通过SymbolGlyphModifier对象的[fontColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-symbolglyph#fontcolor)属性修改图标颜色。
       
@@ -2977,7 +2977,7 @@ onChange(event: Callback<number>)
      
 Swiper组件结合LazyForEach使用时，不能在onChange事件里触发子页面UI的刷新。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/I8K8FSRoShS4fy__1fvzzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/yOU49m_9R0CS2Lu-12Ol2A/note_3.0-zh-cn.png)       
        
 如果是动画引起的索引变化，回调在动画结束时触发。
       
@@ -3007,7 +3007,7 @@ onAnimationStart(event: OnSwiperAnimationStartCallback)
      
 切换动画开始时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6M22diviRfaGvFpe-yZrAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/dPdTOp0RRzKKHNvItSS6sA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3063,7 +3063,7 @@ onAnimationEnd(event: OnSwiperAnimationEndCallback)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Lvvx8EKiTgO54Sb4LfEZVA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/D9XoAKpDSI2S5E91iv_3aw/note_3.0-zh-cn.png)       
        
         
 - 当翻页动画时长为0时，只有以下场景会触发该回调：滑动翻页、自动轮播、调用SwiperController.showNext()和SwiperController.showPrevious()接口以及手指点击导航点翻页。
@@ -3207,7 +3207,7 @@ onSelected(event: Callback<number>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/BUTTYLeAQiG4QUD2LagA_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/d-cWb6RaTaCB1pSpPkwG7A/note_3.0-zh-cn.png)       
        
 onSelected回调中不可修改swiper的index属性，不可调用SwiperController.changeIndex()、SwiperController.showNext()和SwiperController.showPrevious()方法。
       
@@ -3239,7 +3239,7 @@ onUnselected(event: Callback<number>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/XjLpFOqVR7COrKM5C5PZfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VMycrTZxS1e0fxuYShPtXw/note_3.0-zh-cn.png)       
        
 onUnselected回调中不可修改swiper的index属性，不可调用SwiperController.changeIndex()、SwiperController.showNext()和SwiperController.showPrevious()方法。
       
@@ -3579,7 +3579,7 @@ Swiper自定义切换动画执行过程中，返回给开发者的proxy对象。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/RCOP34IhT8G04uEEuU0T1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/qPOCS_u6RBCfAWAlUrkqug/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3615,7 +3615,7 @@ finishTransition(): void
      
 导航点样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/MgT-vwPTTqaVaEt8v7pfig/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/v7w3Rc_KST-XX7QKyimPOg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃，建议使用[indicator](#indicator10)替代。
       
@@ -3847,7 +3847,7 @@ struct SwiperExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/XcEHJnmvTpSMrX1iJrMq6w/zh-cn_image_0000002810525726.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/UPNn_GJTT3OGPlP8bp4Iuw/zh-cn_image_0000002843859601.gif)
     
     
      []()[]()     
@@ -3936,7 +3936,7 @@ struct SwiperExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/-pY30kCTRSmklX-D5eWOig/zh-cn_image_0000002838485659.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/kcgrqn54TUyk5yyWixc7MA/zh-cn_image_0000002843779621.gif)
     
     
      []()[]()     
@@ -4028,7 +4028,7 @@ struct SwiperExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/z1OaZWYCS6S5So1Q6MHHlQ/zh-cn_image_0000002810365732.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WHaaib_qS1WXMQwC91Aq4w/zh-cn_image_0000002815739830.gif)
     
     
      []()[]()     
@@ -4166,7 +4166,7 @@ struct SwiperCustomAnimationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/auhla3BIQkqxlej4WXy1Rg/zh-cn_image_0000002838525631.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/MlYe_T6KQRC9yYEZj_cQ8A/zh-cn_image_0000002815579860.gif)
     
     
      []()[]()     
@@ -4264,7 +4264,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/YhuCR0KxRJqGjItxqHKFWQ/zh-cn_image_0000002810525728.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/xGahjc2sR36UsdtVCJLZEQ/zh-cn_image_0000002843859603.gif)
     
     
      []()[]()     
@@ -4449,7 +4449,7 @@ struct TabsSwiperExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/cdqE7ayeTkCToxhcJnaBeA/zh-cn_image_0000002838485661.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/gHWsABnbSuCObihpOg3lEg/zh-cn_image_0000002843779623.gif)
     
     
      []()[]()     
@@ -4540,7 +4540,7 @@ struct SwiperExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/3IaU_qkSSty_yiarRHuQFQ/zh-cn_image_0000002810365734.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/yFRh3GT4T6GzbgxA-rnq3g/zh-cn_image_0000002815739832.gif)
     
     
      []()[]()     
@@ -4551,7 +4551,6 @@ struct SwiperExample {
 ```ts
 import { LengthMetrics } from '@kit.ArkUI';
 
-// MyDataSource.ets
 class MyDataSource implements IDataSource {
   private list: number[] = [];
 
@@ -4574,7 +4573,6 @@ class MyDataSource implements IDataSource {
   }
 }
 
-// SwiperExample.ets
 @Entry
 @Component
 struct SwiperExample {
@@ -4646,7 +4644,7 @@ struct SwiperExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/kTv1fVKXTZy-gbMViHfBkw/zh-cn_image_0000002838525633.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/l856ccV1SNmyrbq6Gi-p4Q/zh-cn_image_0000002815579862.gif)
     
     
      []()[]()     
@@ -4712,11 +4710,11 @@ struct SwiperExample {
      
 Swiper宽度属于[sm](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-grid-layout#栅格容器断点)及更小的断点区间时显示1列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/uXllzo57R7iHpO6yCie4Gg/zh-cn_image_0000002810525730.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/zN6Q3lnYTpS9W2p0XIDCpA/zh-cn_image_0000002843859605.jpg)
      
 Swiper宽度属于[md](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-grid-layout#栅格容器断点)断点区间时显示2列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/32mJt-tLSCqaGzYGetzT2w/zh-cn_image_0000002838485663.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/p3ZCsJNNQbu0WsovOCnE1Q/zh-cn_image_0000002843779625.jpg)
     
     
      []()[]()     
@@ -4782,7 +4780,7 @@ struct SwiperFakeDragExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/O5aO-obwTIKfcskoU28Ugw/zh-cn_image_0000002810365736.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/4myL5ULjQ7qI-uBipJXuqg/zh-cn_image_0000002815739834.gif)
     
     
      []()[]()     
@@ -4831,4 +4829,4 @@ struct SwiperIndicatorIconExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/BuD0PTTQSEek_YEg8HyFNQ/zh-cn_image_0000002838525635.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/P8mIEy1wTISjkC7TSFyVKQ/zh-cn_image_0000002815579864.jpg)

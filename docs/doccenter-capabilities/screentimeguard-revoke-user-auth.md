@@ -13,7 +13,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/NICaw_WBR9mtXTcn3psHEA/zh-cn_image_0000002838485091.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/cpFRgtBCSOe4SdXTmtqVWQ/zh-cn_image_0000002843779053.png)
      
 流程说明：
      

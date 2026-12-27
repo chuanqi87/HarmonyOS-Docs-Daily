@@ -6,7 +6,7 @@
     
 分段按钮组件用于创建页签型、单选或多选的胶囊型分段按钮，支持文本、图标、Symbol等多种选项类型及图文混合配置，可自定义字体、颜色、圆角等样式。页签型分段按钮适用于页签切换场景，单选胶囊型分段按钮适用于单选切换场景，多选胶囊型分段按钮适用于多选筛选场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/c6PsdoEWQPKXg0ZNboHv4w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/2vlfLn05Rser_6KI5DngpA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -598,7 +598,7 @@ true表示开启分段按钮的属性动画；未配置该属性或值为false�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/DZxZYfO3RDKNfN3u86c-3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/A6YvnJZiTiWm_lWroTEtLA/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，backgroundSystemMaterial设置自动反色的系统材质时，itemFontColor、itemSelectedFontColor、itemIconFillColor、itemSelectedIconFillColor、itemSymbolFontColor、itemSelectedSymbolFontColor使用支持反色的特殊系统资源，颜色自动适配到材质背景色的反色。
       
@@ -1157,7 +1157,7 @@ true表示开启分段按钮的属性动画；未配置该属性或值为false�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/TiAwOYtURN2VaWCA78qgKg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/tUO8qo5JQ2GlNYfrADQkMg/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，backgroundSystemMaterial设置自动反色的系统材质时，itemFontColor、itemSelectedFontColor、itemIconFillColor、itemSelectedIconFillColor、itemSymbolFontColor、itemSelectedSymbolFontColor使用支持反色的特殊系统资源，颜色自动适配到材质背景色的反色。
       
@@ -1734,7 +1734,7 @@ true：可用；false：不可用。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/zm96ZyZ9QHqKYovShKoxgg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/8_fX6p9eT9S36pGUXqY_EQ/note_3.0-zh-cn.png)       
        
         
 - 当配置了symbol和icon 时，symbol的显示优先级更高。
@@ -1884,7 +1884,7 @@ true：可用；false：不可用。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/kECW9vqVSgakjPhtsJj8qA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/HyXG7jkYQOqHrfJO_XKLDA/note_3.0-zh-cn.png)       
        
         
 - 当配置symbol和icon时，symbol的显示优先级更高。
@@ -2084,7 +2084,7 @@ export struct VCard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/6MfxfY_cQACXRZ1Z0PgpEg/zh-cn_image_0000002810366260.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/WVoyPlsvQGGIGmey54To-w/zh-cn_image_0000002815740360.gif)
     
     
      []()[]()     
@@ -2216,7 +2216,7 @@ export struct VCard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rv8waqnPTKqvSdJXJTFdYw/zh-cn_image_0000002838526159.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/icm7d4NRShCvnkkp6XfkbA/zh-cn_image_0000002815580390.gif)
     
     
      []()[]()     
@@ -2348,7 +2348,7 @@ export struct VCard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/wqt983JsQRet21ip9YnbEw/zh-cn_image_0000002810526256.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/P-kbLYQ2SmaO1avTPVIJ_A/zh-cn_image_0000002843860131.gif)
     
     
      []()[]()     
@@ -2445,7 +2445,7 @@ export struct VCard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/EDfwdsZaQUOJPj-9zZeCPQ/zh-cn_image_0000002838486189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ad2025aQTr-r6UT8yDpqxw/zh-cn_image_0000002843780151.png)
     
     
      []()[]()     
@@ -2542,7 +2542,7 @@ export struct VCard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/AEK4_nJTTq-VVMfsNiOJfg/zh-cn_image_0000002810366262.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/SG13Btu8RBSzy3ZMcYFuFg/zh-cn_image_0000002815740362.gif)
     
     
      []()[]()     
@@ -2664,7 +2664,7 @@ export struct VCard {
      
 该示例配图为高算力设备强档效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/U05mZUGTQOS3o0dTdJZl2Q/zh-cn_image_0000002838526161.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/mKbvgvtpR-i7m__IDgcszg/zh-cn_image_0000002815580392.gif)
     
     
      []()[]()     
@@ -2713,4 +2713,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/BoErQzhDRO-6Xy_MFcsDng/zh-cn_image_0000002810526258.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xpf4dclXTmm5j632dz_wng/zh-cn_image_0000002843860133.gif)

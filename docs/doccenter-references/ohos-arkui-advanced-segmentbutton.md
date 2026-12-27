@@ -6,7 +6,7 @@
     
 分段按钮组件包含页签类分段按钮和胶囊类分段按钮。页签类分段按钮适用于页面或内容区域的切换场景；胶囊类分段按钮适用于单选或多选的选择场景，包含胶囊类单选分段按钮和胶囊类多选分段按钮。该组件支持自定义文本颜色、字体大小、字体粗细、背景色、图片尺寸、内边距、背景模糊材质等外观属性，支持仅文本、仅图标和图标+文本三种按钮样式，并提供无障碍朗读、布局方向镜像、自定义圆角、属性动画等能力，适用于需要快速构建符合设计规范的分段选择界面的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/dju-a2IMRIW1QyFJK-AKGw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/hQ_l2UnZROqCj1FhLN6k9Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -57,7 +57,7 @@ SegmentButton({ options: SegmentButtonOptions, selectedIndexes: number[], onItem
      
 设备行为差异： 该接口在Wearable设备上使用时，应用程序运行异常，异常信息中提示接口未定义，在其他设备中可正常调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/MoyjqVg0TCWMZSIFW3zOEw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/g59kcQZqQFqIE6YgBmAICg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -127,7 +127,7 @@ true表示开启分段按钮的属性动画；false表示不开启分段按钮�
      []()[]()     
 #### SegmentButtonOptions
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Rq5XVxoyR_aDST6U7BuaTQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/k_5GT-CgSxiuJ5YU356aIQ/note_3.0-zh-cn.png)       
        
 不支持设置字体类型。
       
@@ -397,7 +397,7 @@ imageSize属性对仅图标按钮和图标+文本按钮生效，对纯文本按�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/6kk7v0yBTECWOQegXjom5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/EqfhbEvUTZyqbZjRcuYWEA/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，除胶囊类多选按钮（即type为"capsule"且multiply为true）外，backgroundSystemMaterial设置自动反色的系统材质时，fontColor和selectedFontColor使用支持反色的特殊系统资源，颜色自动适配到材质背景色的反色。
       
@@ -883,7 +883,7 @@ type ItemRestriction<T> = [T, T, T?, T?, T?]
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/A1M2Uiz3QP2wq-j5KusJvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/2wzi5uu5QF6G0Haw2D7huA/note_3.0-zh-cn.png)       
        
 分段按钮组件仅支持2到5个按钮。
       
@@ -949,7 +949,7 @@ type SegmentButtonItemArray = Array<SegmentButtonTextItem> | Array<SegmentButton
      
 装饰器类型： @Observed
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jMQ3Bcr0Toi4CJlf6wZyww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/0EBjs9GPTkKpU8QemNOxLw/note_3.0-zh-cn.png)       
        
 SegmentButtonItemOptionsArray仅支持保存2到5个按钮信息元素。
       
@@ -979,7 +979,7 @@ constructor(elements: SegmentButtonItemTuple)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/d4skuQy1TwGgbJsutyCf0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/rljU8JT2RHSJSe0QqQyRvQ/note_3.0-zh-cn.png)       
        
 SegmentButtonItemOptionsArray仅支持保存2到5个按钮信息元素。
       
@@ -1023,7 +1023,7 @@ push(...items: SegmentButtonItemArray): number
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/m497uXrITUu47snTy6gtGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/4BbXelD0RpeGmkMR1IH0RA/note_3.0-zh-cn.png)       
        
 分段按钮组件数组仅支持保存2到5个按钮信息。当传入的元素数量导致数组超过5个，操作不执行并返回当前数组的长度。
       
@@ -1053,7 +1053,7 @@ pop(): SegmentButtonItemOptions | undefined
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Sxue0Ij8TNqlcKTORblskw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/udOhYQwnQsyKWYHkF8QHVg/note_3.0-zh-cn.png)       
        
 分段按钮组件数组仅支持保存2到5个按钮信息。若移除后按钮数量少于2个，操作不执行并返回undefined，数组保持不变。
       
@@ -1083,7 +1083,7 @@ shift(): SegmentButtonItemOptions | undefined
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Go-jV5NGRhumoO84znoO5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Aph7tg9tQCmFRkk4XbxaIA/note_3.0-zh-cn.png)       
        
 分段按钮组件数组仅支持保存2到5个按钮信息。若移除后按钮数量少于2个，操作不执行并返回undefined，数组保持不变。
       
@@ -1127,7 +1127,7 @@ unshift(...items: SegmentButtonItemArray): number
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/77ussSFwQmCQJZ_3DhTX4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/A9-2p6GLQPKTLgTca4xdAg/note_3.0-zh-cn.png)       
        
 分段按钮组件数组仅支持保存2到5个按钮信息。当传入的元素数量导致数组超过5个，操作不执行并返回当前数组的长度。
       
@@ -1175,7 +1175,7 @@ splice(start: number, deleteCount: number, ...items: SegmentButtonItemOptions[])
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Bu6PGquPQMO_5E8bqkWaLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Y86ucE78QCCKWvC5FsoxDA/note_3.0-zh-cn.png)       
        
 分段按钮组件数组仅保存2到5个按钮信息。若操作结果会导致按钮数量少于2个或多于5个，操作将不执行并返回空数组。若删除操作导致数量少于2个，或添加操作导致数量超过5个，整个splice操作将不会生效，数组保持原状态。
       
@@ -1215,7 +1215,7 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/5Auw0LiwTEGj1rqEm4rfrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/DJJCXh8qRg66qZTo2-ZFug/note_3.0-zh-cn.png)       
        
 SegmentButtonItemOptionsArray仅支持保存2到5个按钮信息元素。
       
@@ -1399,7 +1399,7 @@ SegmentButtonItemOptionsArray仅支持保存2到5个按钮信息元素。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/2Fz09YbeR1uoxQKeda513Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/2-ki4jvURQaXXo9HENjuDw/note_3.0-zh-cn.png)       
        
 未选中态的图标icon和选中态的图标selectedIcon都需设置，单独设置无效。
       
@@ -1499,7 +1499,7 @@ SegmentButtonItemOptionsArray仅支持保存2到5个按钮信息元素。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/PzBEdy5vSWSg0HtkjKp-mg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/zI7AUV5fQmWfn8r2Z27rzQ/note_3.0-zh-cn.png)       
        
 未选中态的图标icon和选中态的图标selectedIcon都需设置，单独设置无效。
       
@@ -1611,7 +1611,7 @@ SegmentButtonItemOptionsArray仅支持保存2到5个按钮信息元素。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/DoW8BDOhSAqopGJMFOqVTg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/fMwSdywpSBumfTeSPT0agQ/note_3.0-zh-cn.png)       
        
 未选中态的图标icon和选中态的图标selectedIcon都需设置，单独设置无效。
       
@@ -1741,7 +1741,7 @@ constructor(options: SegmentButtonItemOptionsConstructorOptions)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/fT_-oVUqR5O1nDy08bd0hg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/plgLwK_CQv2zIWsBahIQjQ/note_3.0-zh-cn.png)       
        
 未选中态的图标icon和选中态的图标selectedIcon都需设置，单独设置无效。
       
@@ -1849,7 +1849,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/HRBONLa7Q1u3qil-6XkWGg/zh-cn_image_0000002838486183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/QXznAYFKTX6dcPcn52cj4g/zh-cn_image_0000002843780145.png)
     
     
      []()[]()     
@@ -1959,7 +1959,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/yRhCFKUTTX--lKf4stlPtQ/zh-cn_image_0000002810366256.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/RjjJ13TPQCC3trYxHko0sA/zh-cn_image_0000002815740356.png)
     
     
      []()[]()     
@@ -2038,7 +2038,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/eEHercKVRhyiVYs-7j6fIQ/zh-cn_image_0000002838526155.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/xQ2CEVgCRDOcYe12csSGRA/zh-cn_image_0000002815580386.gif)
     
     
      []()[]()     
@@ -2150,7 +2150,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/IUHjbovHQyayzQ8KRBFL-w/zh-cn_image_0000002810526252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/OZ9LXoGKT62H1YIf-Lg0dg/zh-cn_image_0000002843860127.png)
     
     
      []()[]()     
@@ -2299,7 +2299,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/gSYjLzRhTAqr_ZqRgKHQgQ/zh-cn_image_0000002838486185.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/XZwpedABQhKAYF30wXIIwA/zh-cn_image_0000002843780147.png)
     
     
      []()[]()     
@@ -2346,7 +2346,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/dQ8skv0nRK6fU5cXoQHzSw/zh-cn_image_0000002810366258.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/mJQV4EVwSBicKN6IxErsUQ/zh-cn_image_0000002815740358.png)
     
     
      []()[]()     
@@ -2424,7 +2424,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ughAwWibSyWKFwIWCqS83w/zh-cn_image_0000002838526157.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/K8NciF7aRMG_I7gYTmWYmg/zh-cn_image_0000002815580388.gif)
     
     
      []()[]()     
@@ -2498,7 +2498,7 @@ struct Index {
      
 该示例配图为高算力设备强档效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/XnOLr-lYSjmp3TAfZJr6EQ/zh-cn_image_0000002810526254.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/LksujF7YROGvuLTgHml-hw/zh-cn_image_0000002843860129.gif)
     
     
      []()[]()     
@@ -2564,4 +2564,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/w0-71mibSYis3eoG2Ku-Fw/zh-cn_image_0000002838486187.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Ec1Hwh2GSxmT4lQ4gky3sA/zh-cn_image_0000002843780149.gif)

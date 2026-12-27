@@ -6,7 +6,7 @@
     
 如果接入了IAP Kit订单/订阅功能，建议在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站[配置通知接收地址](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-set-necessary-parameters#配置订单订阅通知接收地址)，用于接收IAP服务器发送的关键事件通知。IAP关键事件通知版本只支持v3。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/YPBlhLUvSVO22l3eA0tOYw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/bvqfwNLXRCizTGfiWVgLwA/note_3.0-zh-cn.png)      
       
 建议所有提供消耗型/非消耗型/自动续期订阅/非续期订阅商品的App均配置该通知接收地址，以便接收关键事件通知，为用户提供更好、更及时的服务。另外，通知接收地址必须基于HTTPS并且配置有商业域名机构颁发的证书。
      
@@ -85,7 +85,7 @@
      
 若开发者服务器返回结果为非成功响应（请求返回的HTTP状态码不为200），IAP服务器将对本次关键事件的通知进行周期性重发。建议在收到通知后立即返回成功响应，避免通知消息堆积。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/-Y2sHY2sS4WH28iWp2camg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/m2mYT1lPQpusoqmC8PpeRg/note_3.0-zh-cn.png)       
        
 为保证可靠性，系统具备补偿机制，所以可能出现重发的通知比预期的多。
        
@@ -113,7 +113,7 @@
      
 关键事件通知处理流程建议如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/njq8gqCuTs6z6NQ6cu2bpA/zh-cn_image_0000002838526943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/2eqd2ISuQkKlaenH81Ndhg/zh-cn_image_0000002815581174.png)
      
       
 -        
@@ -219,7 +219,7 @@ IAP服务器返回购买数据及其签名数据。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ywYh883ZTE6KVrygDcjXVg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/R0ulE8n1SNKvskMBRUp0dA/caution_3.0-zh-cn.png)       
        
 服务端关键事件通知可能会在后续版本中新增参数和取值。开发者在处理通知时应保留兼容性，避免因收到非预期的类型而导致程序异常或中断。
       

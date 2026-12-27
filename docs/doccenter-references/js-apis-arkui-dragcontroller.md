@@ -6,7 +6,7 @@
     
 本模块提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽动作，并在拖拽过程中携带拖拽信息，适用于应用需要自主控制拖拽发起时机、拖拽预览效果和拖拽数据传递的场景，帮助应用实现更灵活的自定义拖拽交互。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/bcSL4VcOQ1mfYKX83WZJEA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/W2sdcrWdSTeyf61QxPV0ig/note_3.0-zh-cn.png)      
       
        
 -         
@@ -43,7 +43,7 @@ executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: DragInfo, callback: 
      
 主动发起拖拽能力，传入拖拽发起后跟手效果所拖拽的对象以及携带拖拽信息。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/fWZjtPVvQjaU0wYHY_IyrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/vKwuGcLiSvKAJiHKZSpheg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -97,7 +97,7 @@ executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: DragInfo, callback: 
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/gKKHHZyMR7KQtGlMLxv3mg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/EMmDvd-BT6WQy22zHMjSww/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getDragController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getdragcontroller11)方法获取当前UI上下文关联的DragController对象。
       
@@ -180,7 +180,7 @@ struct DragControllerPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/3RHlRQcCQ1OUa7imG2L4Og/zh-cn_image_0000002838485375.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/zs8eMYQVTX2XyimON42ecg/zh-cn_image_0000002843779337.gif)
     
     
      []()[]()     
@@ -190,7 +190,7 @@ executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: DragInfo): Promise<D
      
 主动发起拖拽能力，传入拖拽发起后跟手效果所拖拽的对象以及携带拖拽信息。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/xVxx3YaoRR23mbU0BKloPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/lkFjYrRtSiOWF_GLrJIZvA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -246,7 +246,7 @@ executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: DragInfo): Promise<D
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/svHPXWcKScKPOTCIXE8V3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/bm3ypOHmSCa2ygdtJ9X3xQ/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getDragController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getdragcontroller11)方法获取当前UI上下文关联的DragController对象。
       
@@ -359,7 +359,7 @@ struct DragControllerPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0oRvy4QzQlKcL24KTbIXeA/zh-cn_image_0000002810365448.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/VNXirhG7TqmfwVCqrT7gMg/zh-cn_image_0000002815739546.gif)
     
     
      []()[]()     
@@ -572,7 +572,7 @@ createDragAction(customArray: Array<CustomBuilder | DragItemInfo>, dragInfo: Dra
      
 创建拖拽的Action对象，需要显式指定拖拽背板图(可多个)，以及拖拽的数据，跟手点等信息；当通过一个已创建的 Action 对象发起的拖拽未结束时，无法再次创建新的 Action 对象，接口会抛出异常；当Action对象的生命周期结束后，注册在该对象上的回调函数会失效，因此需要在一个尽量长的作用域下持有该对象，并在每次发起拖拽前通过createDragAction返回新的对象覆盖旧值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/3lWH8-JpRR6kpPjr5BK2kg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/44cMU_OVTw6kHluas_lMtw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -632,7 +632,7 @@ createDragAction(customArray: Array<CustomBuilder | DragItemInfo>, dragInfo: Dra
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/QAvViANmT5eHBjpvPfSXcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/f7fczRiISA2QQoWYfqElLg/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getDragController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getdragcontroller11)方法获取当前UI上下文关联的DragController对象。
       
@@ -742,7 +742,7 @@ struct DragControllerPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/2Nft-Xu3RZuLRWVvTA4WOQ/zh-cn_image_0000002838525347.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/QopM92ZwRAiX4H8Jw3f4JA/zh-cn_image_0000002815579576.gif)
     
     
      []()[]()     
@@ -788,7 +788,7 @@ startDrag(): Promise<void>
      
 示例1：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/V-51NdS2SpSILDNQdWygHQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/UspV6r7PR3SSSgs6kFZ4uA/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getDragController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getdragcontroller11)方法获取当前UI上下文关联的DragController对象。
       
@@ -1032,7 +1032,7 @@ struct ImageExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/O-vESG0aTMGpaS5Ki5QPpw/zh-cn_image_0000002810525444.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/0j_amw51S3G5AigEK74zGA/zh-cn_image_0000002843859319.gif)
     
     
      []()[]()     
@@ -1060,7 +1060,7 @@ on(type: 'statusChange', callback: Callback<[DragAndDropInfo](#draganddropinfo11
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/kYY-o3bRSl-E0Tj3SFj0mQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/bPoNsdfRTVG2NoYd-4CxYQ/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getDragController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getdragcontroller11)方法获取当前UI上下文关联的DragController对象。
       
@@ -1160,7 +1160,7 @@ off(type: 'statusChange', callback?: Callback<[DragAndDropInfo](#draganddropinfo
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/24kSCauBTw-kIRveCq1WgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/LcFUa6d9SNGrCzvBzAAhFQ/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getDragController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getdragcontroller11)方法获取当前UI上下文关联的DragController对象。
       
@@ -1335,7 +1335,7 @@ getDragPreview(): DragPreview
      
 返回一个代表拖拽背板的对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/FhDgGuAqRFiHsQ1iTA46Cw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/_q3odNxlRr2oG3w4MYEW5A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1429,7 +1429,7 @@ animate(options: AnimationOptions, handler: () => void): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/OlWK9dPLReGolMpL-3lTdg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/E4wfEWB6RuaR6tfS74y0uQ/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getDragController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getdragcontroller11)方法获取当前UI上下文关联的DragController对象。
       
@@ -1569,7 +1569,7 @@ struct DragControllerPage {
   }
 }
 ```
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/BhxNuKp9Shqkbl_22aioaw/zh-cn_image_0000002838485377.gif)
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/V6eUlKT_SUGw_kk-S-ny1w/zh-cn_image_0000002843779339.gif)
      
     
     

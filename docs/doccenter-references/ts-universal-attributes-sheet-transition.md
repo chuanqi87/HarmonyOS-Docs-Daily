@@ -6,7 +6,7 @@
     
 通过bindSheet属性为组件绑定半模态页面，支持底部、居中、跟手、侧边、全屏等多种弹窗样式，在组件插入时可通过设置自定义或默认的内置高度确定半模态大小（侧边弹窗和全屏弹窗不支持自定义高度）。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/fsZAkz74Rx6ZjJKFonuN7w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/w1eF1_UAQrCExb_nM0CJ6w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -31,7 +31,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
      
 给组件绑定半模态页面，通过isShow参数控制半模态页面的显示与隐藏，builder参数配置半模态页面的内容，options参数配置半模态页面的可选属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/w86duZtCSFenDwnAd4Hm7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/sjCo6uGYQCqd3x0VgoVfZA/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -75,7 +75,7 @@ false：隐藏半模态页面。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/fucUviOvS4WTyWSsfxsGWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/GT1sc51GTSyFRjSEOagfiQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -128,13 +128,13 @@ false：隐藏半模态页面。
           
 3. 底部弹窗竖屏时，最大高度为距离状态栏8vp。
           
-4. 居中弹窗和跟手弹窗设置类型为SheetSize.LARGE和SheetSize.MEDIUM无效，显示默认高度560vp。
+4. 居中弹窗和气泡弹窗设置类型为SheetSize.LARGE和SheetSize.MEDIUM无效，显示默认高度560vp。
           
-5. 居中弹窗和跟手弹窗最小高度为320vp，最大高度为窗口短边的90%。
+5. 居中弹窗和气泡弹窗最小高度为320vp，最大高度为窗口短边的90%。
           
-6. 居中弹窗和跟手弹窗当使用Length设置的高度时，高度大于最大高度，则显示最大高度，小于最小高度，则显示最小高度。
+6. 居中弹窗和气泡弹窗当使用Length设置的高度时，高度大于最大高度，则显示最大高度，小于最小高度，则显示最小高度。
           
-7. 如果半模态使用SheetSize.FIT_CONTENT自适应模式，且类型设置为居中弹窗或跟手弹窗，API version 22及之前版本，高度大于最大高度时显示最大高度，高度小于最小高度时显示最小高度。从API version 23开始，高度大于最大高度时显示最大高度，高度小于最小高度时按照实际自适应高度生效。
+7. 如果半模态使用SheetSize.FIT_CONTENT自适应模式，且类型设置为居中弹窗或气泡弹窗，API version 22及之前版本，高度大于最大高度时显示最大高度，高度小于最小高度时显示最小高度。从API version 23开始，高度大于最大高度时显示最大高度，高度小于最小高度时按照实际自适应高度生效。
           
 8. 侧边弹窗样式下，高度只支持全屏高度。
           
@@ -164,13 +164,13 @@ false：隐藏半模态页面。
           
 说明：
           
-半模态在不同窗口所支持的显示类型：
+半模态在不同窗口所支持的显示类型可参考[不同窗口尺寸下支持的半模态形态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sheet-page#不同窗口尺寸下支持的半模态形态)：
           
 1. 宽度 < 600vp：底部、全屏。默认底部样式。
           
-2. 600vp <= 宽度 < 840vp：底部、居中、跟手、侧边、全屏。默认居中样式。
+2. 600vp <= 宽度 < 840vp：底部、居中、气泡、侧边、全屏。默认居中样式。
           
-3. 宽度 >= 840vp：底部、居中、跟手、侧边、全屏。默认跟手样式。
+3. 宽度 >= 840vp：底部、居中、气泡、侧边、全屏。默认气泡样式。
           
 4. API version 20开始，窗口宽度大于600vp时，preferType支持设置为SheetType.SIDE。
           
@@ -250,7 +250,7 @@ false：不显示控制条。
           
 说明：
           
-设置为true时允许交互，不显示蒙层；设置为false时不允许交互，显示蒙层；若不进行设置，默认底部弹窗与居中弹窗不允许交互，跟手弹窗允许交互。当设置为true时，maskColor设置无效。
+设置为true时允许交互，不显示蒙层；设置为false时不允许交互，显示蒙层；若不进行设置，默认底部弹窗与居中弹窗不允许交互，气泡弹窗允许交互。当设置为true时，maskColor设置无效。
           
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
                  
@@ -270,7 +270,7 @@ false：不显示控制条。
           
 shouldDismiss与[onWillDismiss](#sheetoptions)同为半模态交互式关闭回调函数，不建议同时注册两者。若需获取关闭操作类型并自主决定是否关闭，建议使用[onWillDismiss](#sheetoptions)替代shouldDismiss。
           
-建议在[二次确认](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sheet-page#二次确认能力)场景使用。
+建议在[设置是否关闭半模态弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sheet-page#设置是否关闭半模态弹窗)场景使用。
           
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
                  
@@ -288,13 +288,13 @@ shouldDismiss与[onWillDismiss](#sheetoptions)同为半模态交互式关闭回�
           
 在onWillDismiss回调中，不能再做onWillDismiss拦截。
           
-建议在[二次确认](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sheet-page#二次确认能力)场景使用。
+建议在[设置是否关闭半模态弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sheet-page#设置是否关闭半模态弹窗)场景使用。
           
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
                  
         
           | onWillSpringBackWhenDismiss12+          | [Callback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#callback12)<[SpringBackAction](#springbackaction12)>          | 否          | 是          |           
-半模态页面交互式关闭前控制回弹函数。允许开发者注册，以控制半模态页面交互式关闭时的回弹效果。建议在[二次确认](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sheet-page#二次确认能力)场景或需要自定义关闭交互反馈的场景中使用。
+半模态页面交互式关闭前控制回弹函数。允许开发者注册，以控制半模态页面交互式关闭时的回弹效果。建议在[设置是否关闭半模态弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sheet-page#设置是否关闭半模态弹窗)场景或需要自定义关闭交互反馈的场景中使用。
           
 说明：
           
@@ -476,7 +476,7 @@ false：不响应悬停态。
           
 说明：
           
-底部弹窗样式、跟手弹窗样式、侧边弹窗样式和全屏模态样式不响应悬停态。子窗模式不支持悬停态。
+底部弹窗样式、气泡弹窗样式、侧边弹窗样式和全屏模态样式不响应悬停态。子窗模式不支持悬停态。
           
 元服务API： 从API version 14开始，该接口支持在元服务中使用。
                  
@@ -704,7 +704,7 @@ bindSheet全屏模态样式的系统转场方式。该属性仅在[preferType](#
           
 说明：
           
-居中弹窗和跟手弹窗设置此值无效，显示默认高度560vp。
+居中弹窗和气泡弹窗设置此值无效，显示默认高度560vp。
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
                  
@@ -716,7 +716,7 @@ bindSheet全屏模态样式的系统转场方式。该属性仅在[preferType](#
           
 说明：
           
-居中弹窗和跟手弹窗设置此值无效，显示默认高度560vp。
+居中弹窗和气泡弹窗设置此值无效，显示默认高度560vp。
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
                  
@@ -730,11 +730,11 @@ bindSheet全屏模态样式的系统转场方式。该属性仅在[preferType](#
           
 1. FIT_CONTENT是半模态容器高度去适应子builder根节点的布局。此场景下builder根节点的高度不能使用百分比，两者不能相互依赖彼此的布局。
           
-2. 如果半模态使用SheetSize.FIT_CONTENT自适应模式，且类型设置为居中弹窗或跟手弹窗，API version 22及之前版本，高度大于最大高度，则显示最大高度，高度小于最小高度，则显示最小高度。
+2. 如果半模态使用SheetSize.FIT_CONTENT自适应模式，且类型设置为居中弹窗或气泡弹窗，API version 22及之前版本，高度大于最大高度，则显示最大高度，高度小于最小高度，则显示最小高度。
           
 API version 23开始，高度大于最大高度，则显示最大高度，高度小于最小高度，按照实际自适应高度生效。
           
-其中居中弹窗和跟手弹窗最小高度为320vp，最大高度为窗口短边的90%。
+其中居中弹窗和气泡弹窗最小高度为320vp，最大高度为窗口短边的90%。
                  
              
      
@@ -858,7 +858,7 @@ API version 23开始，高度大于最大高度，则显示最大高度，高度
                  
         
           | POPUP          | 2          |           
-跟手弹窗。跟手弹窗面板不支持跟手滑动，下滑面板不关闭。
+气泡弹窗。气泡弹窗面板不支持跟手滑动，下滑面板不关闭。
           
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
                  
@@ -1228,7 +1228,7 @@ DismissReason.SLIDE_DOWN生效半模态底部弹窗形态和居中弹窗形态�
                  
         
           | POPUP_SHEET20+          | 4          |           
-设置半模态popup样式弹窗避让软键盘。该避让方式仅在[preferType](#sheetoptions)设置为[SheetType.POPUP](#sheettype11枚举说明)（跟手弹窗样式）时生效，其他弹窗样式不支持此避让方式。
+设置半模态popup样式弹窗避让软键盘。该避让方式仅在[preferType](#sheetoptions)设置为[SheetType.POPUP](#sheettype11枚举说明)（气泡弹窗样式）时生效，其他弹窗样式不支持此避让方式。
           
 1. 避让软键盘时，在popup样式弹窗当前显示位置无法容纳弹窗尺寸的前提下，遵循先垂直翻转避让，后尝试90°水平旋转避让的规则调整显示位置，以预设方向为下方为例，调整避让顺序依次为：下、上、右、左。
           
@@ -1240,14 +1240,14 @@ DismissReason.SLIDE_DOWN生效半模态底部弹窗形态和居中弹窗形态�
           
 （2）若属性值为false，则在四个方向中，选择能够完全展示弹窗宽度且剩余高度最大的方向，通过调整半模态高度以适应当前方向，确保弹窗能够放下，同时保持预设placement对应的对齐方式不变。
           
-4. 若此时半模态不是跟手样式，则不具备避让软键盘能力。
+4. 若此时半模态不是气泡样式，则不具备避让软键盘能力。
           
 元服务API： 从API version 20开始，该接口支持在元服务中使用。
                  
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/PgluQvxcTom7qjkmlT6HTA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/uc8idrGHQVS00F5uA7r6Kw/note_3.0-zh-cn.png)       
        
 设置POPUP_SHEET避让方式时，半模态只避让由面板内的文本框组件拉起的软键盘场景，其他场景半模态无需避让。
       
@@ -1355,7 +1355,7 @@ struct SheetTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/dMKh-jW7S1CMZzO0m7pk0Q/zh-cn_image_0000002838485577.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LtGsf4ObRKKwz3e80cIzJg/zh-cn_image_0000002843779539.gif)
     
     
      []()[]()     
@@ -1414,7 +1414,7 @@ struct SheetTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ezR-HNttT8S9Dy0aPATF9Q/zh-cn_image_0000002810365650.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/HacdjYE7QPm0JaYZardOCw/zh-cn_image_0000002815739748.gif)
     
     
      []()[]()     
@@ -1472,11 +1472,11 @@ struct SheetTransitionExample {
      
 从左至右显示语言模式示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/KkQb_BTMRaa5fDKnQsmgmg/zh-cn_image_0000002838525549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/MxwEM8gHRsK4yoituoYf6w/zh-cn_image_0000002815579778.png)
      
 从右至左显示语言模式示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/4gANQQTeSVyRh8L49_SkdA/zh-cn_image_0000002810525646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/8TNVLXFOSauZbiYv-TlEOw/zh-cn_image_0000002843859521.png)
     
     
      []()[]()     
@@ -1532,7 +1532,7 @@ struct BindSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SHOX5VCIR_-T_fCb5_TwKg/zh-cn_image_0000002838485579.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/JvIL8FlbSgy866OT-hg7xg/zh-cn_image_0000002843779541.gif)
     
     
      []()[]()     
@@ -1587,11 +1587,11 @@ struct Index {
      
 跟手触发挡位切换时，松手才触发面板内容高度刷新。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Aa4_5NLSSoGj1Z6U038YLw/zh-cn_image_0000002810365652.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Qyu39iH2RgSd0ccF7vUbsw/zh-cn_image_0000002815739750.gif)
      
 跟手触发挡位切换时，跟手时期就会触发面板内容高度刷新。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/JA8wXVA6TF-NY3iC6RhbMw/zh-cn_image_0000002838525551.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/HGQK0e0USbaRKxg3cX4Zig/zh-cn_image_0000002815579780.gif)
     
     
      []()[]()     
@@ -1709,7 +1709,7 @@ struct ListenKeyboardHeightChange {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/_d_RSgA5TUardBTczi_d-w/zh-cn_image_0000002810525648.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/1wSfywl2QdqoSeJz83NPzA/zh-cn_image_0000002843859523.gif)
     
     
      []()[]()     
@@ -1764,11 +1764,11 @@ struct SheetTransitionExample {
      
 从左至右显示语言模式示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/uecZzKm4Rz-FMjlYOG3l3w/zh-cn_image_0000002838485581.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/cXGsmbn5TvO7ely-kegzYQ/zh-cn_image_0000002843779543.png)
      
 从右至左显示语言模式示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/JOS828SCRDi7ixdb8rnXxQ/zh-cn_image_0000002810365654.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/XDwA29NWSs6sG_inSrxRoQ/zh-cn_image_0000002815739752.png)
     
     
      []()[]()     
@@ -1873,7 +1873,7 @@ struct SheetSideExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/nro1BVoVRqyADY-IeSO-Xg/zh-cn_image_0000002838525553.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/5wQH3E79TsqvG9qk5oA-PQ/zh-cn_image_0000002815579782.gif)
     
     
      []()[]()     
@@ -1937,7 +1937,7 @@ struct ContentCoverExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZnWIZDB9S02_s5iNY_nNCA/zh-cn_image_0000002810525650.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/PAF-XEGkRPK6hSggIvYoiA/zh-cn_image_0000002843859525.gif)
     
     
      []()[]()     
@@ -2002,7 +2002,7 @@ struct SheetMaterialExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/N0wcDUCZQUCLycuk3lSu_Q/zh-cn_image_0000002838485583.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/LpXe2e5wTrye8buIaMMkOw/zh-cn_image_0000002843779545.jpg)
     
     
      []()[]()     
@@ -2073,7 +2073,7 @@ struct SheetMaterialExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/LshPOvsPQTSCgaaWDxq8KA/zh-cn_image_0000002810365656.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/dtzspC0fRrKlUOvx4T4Yzg/zh-cn_image_0000002815739754.jpg)
     
     
      []()[]()     
@@ -2161,4 +2161,4 @@ struct SheetMaterialExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ia1BM5JQQWGvebv_P7vFKw/zh-cn_image_0000002838525555.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/lnitl2rhQpuI1PganVQyZQ/zh-cn_image_0000002815579784.gif)

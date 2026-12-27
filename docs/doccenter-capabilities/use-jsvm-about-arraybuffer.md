@@ -47,7 +47,7 @@ JSVM-API 接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
  
   
 []()[]()
-#### [h2]OH_JSVM_GetArraybufferInfo
+#### [h2]OH_JSVM_GetArraybufferInfo()
 
 检索 ArrayBuffer 的底层数据缓冲区及其长度。
  
@@ -106,7 +106,7 @@ JSVM GetArraybufferInfo: success
  
   
 []()[]()
-#### [h2]OH_JSVM_IsArraybuffer
+#### [h2]OH_JSVM_IsArraybuffer()
 
 判断一个 JavaScript 对象是否为 ArrayBuffer 类型对象。
  
@@ -161,15 +161,15 @@ JSVM IsArrayBuffer: 1
  
   
 []()[]()
-#### [h2]OH_JSVM_DetachArraybuffer
+#### [h2]OH_JSVM_DetachArraybuffer()
 
 调用 ArrayBuffer 对象的 Detach 操作。
  
-示例代码与OH_JSVM_IsDetachedArraybuffer合并展示，请参考下文[OH_JSVM_IsDetachedArraybuffer](#oh_jsvm_isdetachedarraybuffer)中的DetachArraybuffer方法。
+示例代码与OH_JSVM_IsDetachedArraybuffer()合并展示，请参考下文[OH_JSVM_IsDetachedArraybuffer](#oh_jsvm_isdetachedarraybuffer)中的DetachArraybuffer方法。
  
   
 []()[]()
-#### [h2]OH_JSVM_IsDetachedArraybuffer
+#### [h2]OH_JSVM_IsDetachedArraybuffer()
 
 检查给定的 ArrayBuffer 是否已被分离。
  
@@ -244,7 +244,7 @@ JSVM IsDetachedArraybuffer: 1
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateArraybuffer
+#### [h2]OH_JSVM_CreateArraybuffer()
 
 创建一个指定大小的 ArrayBuffer 对象。
  

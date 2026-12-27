@@ -6,7 +6,7 @@
     
 可滑动面板，提供一种轻量的内容展示窗口，方便在不同尺寸中切换。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/BT7eZqUmQU-neoKQ3Nz4vw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/R1YGkqXsS8qdYaqsrX5yeg/note_3.0-zh-cn.png)      
       
 从API version 12开始，该组件不再维护，推荐使用通用属性[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)。
       
@@ -19,7 +19,7 @@
      
 可以包含子组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Vug_CofpSJes1-0h5_1EsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/WvYwqr7pSIqJOaoB5Le2XQ/note_3.0-zh-cn.png)       
        
 子组件类型：系统组件和自定义组件，支持渲染控制类型（[if/else](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-ifelse)、[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)和[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)）。
       
@@ -33,7 +33,7 @@ Panel(show: boolean)
      
 滑动面板组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/qAeYTBo2SMuYfepVa5rLAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/i4roT34kTMim5AVoVn1FcA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。建议使用[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)替代。
       
@@ -75,7 +75,7 @@ type(value: PanelType)
      
 可滑动面板的类型。type属性值制约其他属性的使用：当type为Minibar时，PanelMode.Half不生效；当type为Temporary时，PanelMode.Mini不生效；当type为CUSTOM时，不支持尺寸切换效果，需配合customHeight属性使用；当type为Foldable时，所有PanelMode值均可用，可配合fullHeight、halfHeight、miniHeight属性设置各状态高度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/kNUt5Z8_QTiNTTmkb5d-4g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/WCsRfdW4StWXl-PDEgiDzQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetoptions)中的preferType替代。
       
@@ -107,7 +107,7 @@ mode(value: PanelMode)
      
 可滑动面板的初始状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/D07sB2oHSiKn5_hTtH2tHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/4Ri5iZNXRcOAtDJLSNKwtA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetoptions)中的preferType替代。
       
@@ -141,7 +141,7 @@ dragBar(value: boolean)
      
 设置是否存在控制条。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/peKQ64MLRfWHneiKztKyZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/GR3eCg31T-yGvi1fUOM5sg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetoptions)中的dragBar替代。
       
@@ -173,7 +173,7 @@ customHeight(value: Dimension | PanelHeight)
      
 指定PanelType.CUSTOM状态下的高度。此属性仅在[type](#type)设置为PanelType.CUSTOM时生效，使用PanelHeight.WRAP_CONTENT时高度自适应内容，使用Dimension值时设置固定高度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/2N5xpxaiT3qzw8yUYxHELw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/2wva7L5CRIugfPj6sVmDKw/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetoptions)中的height替代。
       
@@ -209,7 +209,7 @@ fullHeight(value: number | string)
      
 指定PanelMode.Full状态下的高度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/1AngXLreRC6iHf0ko_YCZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Cx99cuy8TvSmGela9PvtoQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetoptions)中的height替代。
       
@@ -247,7 +247,7 @@ halfHeight(value: number | string)
      
 指定PanelMode.Half状态下的高度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/8VyEQ1rATRmFKWFz0m-W8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/_xd8HJFmRgaUExPYimP1xg/note_3.0-zh-cn.png)       
        
 此属性仅在type为Foldable或Temporary时生效。当type为Minibar时，Half模式不生效，halfHeight设置无效。
        
@@ -287,7 +287,7 @@ miniHeight(value: number | string)
      
 指定PanelMode.Mini状态下的高度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/KyhtYPfBSIiQTi9qIlCXxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5iA3ZSwvSny_CebmPz6GpA/note_3.0-zh-cn.png)       
        
 此属性仅在type为Minibar或Foldable时生效。当type为Temporary时，Mini模式不生效，miniHeight设置无效。
        
@@ -327,7 +327,7 @@ show(value: boolean)
      
 当滑动面板弹出时调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/skFh_1J_TZOlbiLtnvih5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/hDgM2TzqSLS8ppEaZlC-Ag/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)中的isShow替代。
       
@@ -363,7 +363,7 @@ backgroundMask(color: ResourceColor)
      
 指定Panel的背景蒙层。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/JAwMP2ZkThKCuNiWE6DtCw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/SJ0FPSphT_unvJ0Cqk5b-Q/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetoptions)中的maskColor替代。
       
@@ -395,7 +395,7 @@ showCloseIcon(value: boolean)
      
 设置是否显示关闭图标。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SkyXsgmSQr6qMdv01cDz1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/-baD9fTISKi71x5uSEefYg/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetoptions)中的showClose替代。
       
@@ -423,7 +423,7 @@ showCloseIcon(value: boolean)
      []()[]()     
 #### PanelType枚举说明
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/n5hxXA3bSUO5OU7fpb25Ug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Mo5YYNhJQyaZPL3_eMINCw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。建议使用[SheetSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetsize枚举说明)替代。
       
@@ -451,7 +451,7 @@ showCloseIcon(value: boolean)
      []()[]()     
 #### PanelMode枚举说明
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Il1cBfDFRjeycHDUFZADUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qbFLyZ4DQYWFgHDFK1Pvtg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。
       
@@ -477,7 +477,7 @@ showCloseIcon(value: boolean)
      []()[]()     
 #### PanelHeight10+枚举说明
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/jlA1fP7MRwKY3Z0FoCxF8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/LYQFWmPRQEC-Z9sLt45uig/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 12开始废弃。建议使用[SheetSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetsize枚举说明)替代。
       
@@ -509,7 +509,7 @@ onChange(event: (width: number, height: number, mode: PanelMode) => void)
      
 当可滑动面板发生状态变化时触发。与onHeightChange的区别：onChange在面板模式切换时触发，返回宽高和模式信息；onHeightChange在面板高度变化时触发，仅返回高度值。需要感知模式切换时使用onChange，仅需感知高度变化时使用onHeightChange。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/GActelqbT6q8BWS0zS--hw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/vUtobQQLRPKqdYPEUZVM1Q/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetoptions)中的onTypeDidChange替代。
       
@@ -545,7 +545,7 @@ onHeightChange(callback: (value: number) => void)
      
 当可滑动面板发生高度变化时触发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/h2e2ztP6QBuVRfE4YAfOsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/a8xcT_uRSgSj4zJ-VyMxNw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。建议使用[SheetOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheetoptions)中的onHeightDidChange替代。
       
@@ -613,4 +613,4 @@ struct PanelExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/lTBXrFfkS9GqNxBTjtNV8A/zh-cn_image_0000002810366308.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/7aZ1FX1jSgOGunpn8qAXEQ/zh-cn_image_0000002815740408.gif)

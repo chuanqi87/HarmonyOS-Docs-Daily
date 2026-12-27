@@ -4,7 +4,7 @@
 # 部署全流程
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/SmUOouZdRp2oHvUX3DwxDQ/zh-cn_image_0000002810365254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/zm-Y_vfSQUuYZ1XJdMS0Bg/zh-cn_image_0000002815739352.png)
   
 []()[]()
 #### 离线模型转换

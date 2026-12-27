@@ -13,9 +13,9 @@
  
 图1 项目工程结构示意图（以实际为准）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/SX7ZpXzjS1GKfhQNRpaifg/zh-cn_image_0000002810362930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/eBTnhvC7QY2POCKGQ3sVKQ/zh-cn_image_0000002815737032.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Qobds6JxSB69TPCmNlhKzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/n4552wPyRZGMDOt9O4tWOw/note_3.0-zh-cn.png) 
  
 
 - AppScope目录由DevEco Studio自动生成，该目录名称更改会导致当前目录下配置文件和资源加载失败，导致编译报错问题，因此该目录名称请勿修改。
@@ -71,7 +71,7 @@
  
 图2 开发态与编译态的工程结构视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/XM0Ufqh7RNuLdyf8YryqEw/zh-cn_image_0000002838522829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ja5ky1bvTaiQog4JaX3z0A/zh-cn_image_0000002815577062.png)
  
 从开发态到编译态，Module文件变更如下：
  
@@ -91,16 +91,18 @@
  
 当应用发布上架到应用市场时，需要将Bundle打包为一个.app后缀的文件用于上架，这个.app文件称为App Pack（Application Package），与此同时，DevEco Studio工具会自动生成一个pack.info文件。pack.info文件描述了App Pack中每个HAP和HSP的属性，包含APP中的bundleName和versionCode信息、以及Module中的name、type和abilities等信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/37h6b3-HR0OQtepDyhz-cg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/RuFFyNs2TZe7H1CGxHTPgA/note_3.0-zh-cn.png) 
  
 
 - App Pack是发布上架到应用市场的基本单元。
 
 - 在[应用签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing)时，是以HAP/HSP/APP为单位进行签名的；在云端分发、端侧安装时，是以HAP/HSP为单位进行分发和安装的。
 
+- 本地安装：在PC/2in1设备上，点击应用包文件即可直接安装到设备，无需上架应用市场。详见[本地安装应用开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)。
+
   
 
  
 图3 编译发布与上架部署流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/OVW6XIsBQUO1pFqcHv4ytA/zh-cn_image_0000002810522924.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/j67-w1gzRM6B3X5tDgHjNg/zh-cn_image_0000002843856803.png)

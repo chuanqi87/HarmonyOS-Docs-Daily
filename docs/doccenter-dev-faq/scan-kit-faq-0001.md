@@ -15,7 +15,7 @@
 
 
 - 检查是否有相机权限ohos.permission.CAMERA。流程图如下：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/TfbmQHr3T6O4XCxyqvvtRQ/zh-cn_image_0000002773902926.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/aH2ceCNaTLKdiZkPvqyFdw/zh-cn_image_0000002773902926.png)
  
 检查日志，如果出现以下日志，则代表调用[customScan.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscaninit)方法时已获得相机权限：
  
@@ -34,7 +34,7 @@ C05506/包名/ScanFrameworkCustomScan    包名  E    [InitScan:556] camera not 
 C05506/包名/ScanFramework              包名  I    [CreateBusinessError:30] CreateBusinessError errCode: 201 errMsg: Permission denied.
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/e49ifwFZR8WRr_hKaZDqYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/KLNkfMthQ-WBaetvm44xEA/note_3.0-zh-cn.png) 
 
 需要考虑用户拒绝授权后，应用没有再调用init方法的场景，该场景下不会出现上方的日志，此时需要参照下方第1.3步检查用户是否拒绝授权。
  
@@ -48,7 +48,7 @@ C05506/包名/ScanFramework              包名  I    [CreateBusinessError:30] C
 [IsDynamicRequest:444]Permission: ohos.permission.CAMERA: state: 2, errorReason: 2
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/vIFiblw_S3iYyY49ude3LQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/r5IH1AVYT1mdzxAyftJV3g/note_3.0-zh-cn.png) 
 
 errorReason: 2表示应用未声明该权限。详情参照[PermissionRequestResult属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-permissionrequestresult#属性)中errorReasons属性部分。
  
@@ -82,10 +82,6 @@ C05506/包名/ScanFramework    包名  I     [CreateBusinessError:30] CreateBusi
 C05506/包名/ScanFramework    包名  I     [CreateBusinessError:57] CreateBusinessError exit
 ```
  
-错误流程示意图：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/OftxJuL8RIOwR8tkFC9jQg/zh-cn_image_0000002774068432.png)
- 
 出现该问题可能得原因有：
  
 
@@ -103,7 +99,7 @@ C05506/包名/ScanFramework    包名  I     [CreateBusinessError:30] CreateBusi
 C05506/包名/ScanFramework    包名  I     [CreateBusinessError:57] CreateBusinessError exit
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/_RXIu6CfRsuNStUiRnoL5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/8qoHDUUsR62SC-ti_EBxUg/note_3.0-zh-cn.png) 
 
 此处是高度异常，宽度异常对应ViewControl's width range error.。此时应用正常会闪退，如果应用自行抓取处理错误就不会闪退，但扫码区域会黑屏。
  
@@ -125,7 +121,7 @@ C05506/包名/ScanFrameworkCustomScan    包名  E    [CreatePreviewOutput:744] 
 C05506/包名/ScanFrameworkCustomScan    包名  E    [CreateCaptureOutput:714] Create preview output failed, ret: -2
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/sxRT8kM5RsOf9fVZL0IIAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/v3YHZVioTz6rzzwL1HhUdw/note_3.0-zh-cn.png) 
 
 surfaceId错误时应用正常会闪退，如果应用自行抓取处理错误就不会闪退，但扫码区域会黑屏显示。
  
@@ -135,9 +131,9 @@ surfaceId错误时应用正常会闪退，如果应用自行抓取处理错误�
  
 排查流程图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OyTI3gnCTqusgwltxTKQ5w/zh-cn_image_0000002803228499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/F4MHPikrT_aU71ja0T79Fw/zh-cn_image_0000002803228499.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/ld4P0huWQFuZT-KjL68xZw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/wtbv0pOiRye_eyb2LVXjmA/note_3.0-zh-cn.png) 
 
 流程图中置绿色背景部分是较新版本中宽高比不匹配时也能正常扫码，不会黑屏。在2025年5月之前的版本中，宽高比不匹配会有报错日志Internal error. The width and height of viewControl do not match the width and height supported by the camera.，并且扫码区域显示黑屏。后续版本已移除相关报错，可以正常显示画面，但会出现画面拉伸问题影响预览流体验，建议宽高比保持在16:9、4:3、1:1范围内。
  
@@ -147,7 +143,7 @@ surfaceId错误时应用正常会闪退，如果应用自行抓取处理错误�
  
 
 - 排查在应用退至后台/手机设备锁屏/退出页面等场景下，是否释放扫码相机流。流程图如下：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/6bkUlwY3Q0elcC5zwLFflg/zh-cn_image_0000002773909858.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/sk5ElYl2R1anOEVVbA2J9g/zh-cn_image_0000002773909858.png)
  
 
  
@@ -158,7 +154,7 @@ C05506/包名/ScanFramework  包名  I     [CreateBusinessError:30] CreateBusine
 C05506/包名/ScanFramework  包名  I     [CreateBusinessError:57] CreateBusinessError exit
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/l1BHCj1IQgi_UUwHKY6QtQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/lGGsA8pNSLmjzLKXRaY6lg/note_3.0-zh-cn.png) 
 
 该场景下扫码区域会画面静止，重新进入扫码页面时扫码区域才会显示黑屏。
  

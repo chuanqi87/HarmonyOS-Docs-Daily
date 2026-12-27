@@ -36,7 +36,7 @@ await this.pixelMap.getImageInfo().then((info: image.ImageInfo) => {
        
 原图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/aXm3U3CrTm2dXGI3Nm-r1A/zh-cn_image_0000002810364514.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/jzeAnL2GQg6r-5mRSFLhcQ/zh-cn_image_0000002843858383.jpeg)
        
         
 -          
@@ -55,7 +55,7 @@ this.pixelMap.crop({ x: 0, y: 0, size: { width: cropWidth, height: cropHeight } 
 });
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/vD3yFhrnTzG0Ox8boavDCA/zh-cn_image_0000002838524411.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/nH_5RpUURheW1hnQi-H0zw/zh-cn_image_0000002843778403.jpeg)
         
         
 -          
@@ -69,7 +69,7 @@ this.pixelMap.scale(0.5, 0.5).then(() => {
 });
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/zLg4fgWgSKqYNzZwnFX7vQ/zh-cn_image_0000002810524510.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/idTd0gO1RoWKwG_sywnZaw/zh-cn_image_0000002815738612.jpeg)
         
         
 -          
@@ -82,7 +82,7 @@ this.pixelMap.translate(100, 100).then(() => {
 });
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/y92Yx6_-TciqAVoGiDxYnA/zh-cn_image_0000002838484443.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/az2R1o9MRYuXeT0EnNMXPg/zh-cn_image_0000002815578642.jpeg)
         
         
 -          
@@ -95,7 +95,7 @@ this.pixelMap.rotate(90).then(() => {
 });
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/0QVxACncRJyKNcyBIT24tQ/zh-cn_image_0000002810364516.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/R-y7iQloSEuE3qbsvvYv9Q/zh-cn_image_0000002843858385.jpeg)
         
         
 -          
@@ -108,7 +108,7 @@ this.pixelMap.flip(false, true).then(() => {
 });
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/UEBrVZicQUiusGtVFKAdYw/zh-cn_image_0000002838524413.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/X4PltU_6RHKZVR0jZMv_fg/zh-cn_image_0000002843778405.jpeg)
          
 ```TypeScript
 // 水平翻转。
@@ -117,7 +117,7 @@ this.pixelMap.flip(true, false).then(() => {
 });
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/U4dKTCuSQfaoYiOh--Y3TA/zh-cn_image_0000002810524512.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/IeZm3AODR1CwdcMSt3Ct3A/zh-cn_image_0000002815738614.jpeg)
         
         
 -          
@@ -130,4 +130,4 @@ this.pixelMap.opacity(0.5).then(() => {
 });
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/K5lIOpXSQH6RS0LtsNZvfw/zh-cn_image_0000002838484445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/KPcA0uG3Q9WZCUiF-j93eQ/zh-cn_image_0000002815578644.png)

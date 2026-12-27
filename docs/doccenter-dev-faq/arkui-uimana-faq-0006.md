@@ -708,12 +708,6 @@ class Param {
  
 
  
-方案一和方案二实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qmvjSoKETyu6OLdHq2frHw/zh-cn_image_0000002795290405.gif)
- 
-
- 
 
  
  
@@ -798,10 +792,6 @@ struct ChildComponent {
   }
 }
 ```
- 
-实现效果如下：点击父组件中的Button时，触发了子组件的弹窗效果。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/0M-gPBKMRayc0bMj3e_vNQ/zh-cn_image_0000002795289405.png)
  
 方案二：父组件通知子组件调用子组件函数。
  
@@ -1326,7 +1316,3 @@ struct SecondPage {
   }
 }
 ```
- 
-效果图：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/w1khMdSRTzmRwgDqtvMNqA/zh-cn_image_0000002766052340.png)

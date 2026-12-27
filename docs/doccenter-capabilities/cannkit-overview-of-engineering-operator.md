@@ -10,7 +10,7 @@
  
 工程化算子开发流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/j5br_8XGT9KgWE4OezQ72Q/zh-cn_image_0000002810525276.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/jecVR6UaR_y0jOpzMaEaVQ/zh-cn_image_0000002843859151.png)
  
 
 - 

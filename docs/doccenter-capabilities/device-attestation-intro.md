@@ -6,7 +6,7 @@
     
 您可以利用应用真实性证明能力在服务器验证来自应用的请求，具体包括验证请求是否源自真实应用、真实设备，以及请求内容是否未经篡改。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/oHNCXj15TXWzbOAnNmPlPw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/y300nB9LQwyl3gToWP4oEQ/note_3.0-zh-cn.png)      
       
 为方便您理解此功能的应用场景，提高接入效率，特此更新该文档，原《设备真实性证明》文档更改为《应用真实性证明》。
      
@@ -39,7 +39,7 @@
      
 您的应用可以通过调用Universal Keystore Kit相关接口，并在您的服务器上完成对应的校验，以验证应用请求的真实性。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/gZSEa-1bQIexq0S09UkelQ/zh-cn_image_0000002838484195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/yFplEqH_RpKulK48Zgws5g/zh-cn_image_0000002815578394.png)
      
 本文介绍如何在您的应用和应用服务器上验证应用请求真实性，使用过程为：
      
@@ -75,7 +75,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/4mAm7uLWSHCfolZrNMSCzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/JBmmMQC3SeClrXjdiL2Bsg/note_3.0-zh-cn.png)       
        
 “对密钥和应用ID证明”步骤从API 26.0.0开始已支持离线密钥证明接口（[anonAttestKeyItemOffline](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksanonattestkeyitemoffline)），该接口没有服务配额限制，且与在线密钥证明接口（[anonAttestKeyItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksanonattestkeyitem11)）提供了相同功能，推荐您的应用优先采用和集成离线接口。
        

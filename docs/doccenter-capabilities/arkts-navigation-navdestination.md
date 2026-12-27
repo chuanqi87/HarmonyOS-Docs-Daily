@@ -81,7 +81,7 @@ export struct DialogPage {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/2Ub0zF9rQIq2bW5DGiZAQQ/zh-cn_image_0000002810523318.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/mQo7ZUvpQwK7YyllPiDZvw/zh-cn_image_0000002815737424.gif)
       
      
     
@@ -93,7 +93,7 @@ export struct DialogPage {
      
 生命周期时序如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/YImixeBDS0OZ4DvVQAqZag/zh-cn_image_0000002838483251.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/VkIapLcGQpOaa8srzFWq-w/zh-cn_image_0000002815577454.png)
      
       
 - [aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)：在创建自定义组件后，执行其build()函数之前执行（NavDestination创建之前），允许在该方法中改变状态变量，更改将在后续执行build()函数中生效。

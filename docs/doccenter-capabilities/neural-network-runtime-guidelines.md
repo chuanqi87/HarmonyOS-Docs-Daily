@@ -13,7 +13,7 @@ Neural Network Runtime作为AI推理引擎和加速芯片的桥梁，为AI推理
      
 图1 Add单算子网络示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CajWs2VlSHqrN6USp_k-SA/zh-cn_image_0000002838525259.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/7TMPgGyXSiWt-8DzUxmnUQ/zh-cn_image_0000002815579488.png)
     
     
      []()[]()     
@@ -194,6 +194,8 @@ Neural Network Runtime部件的环境要求如下：
           | OH_NN_ReturnCode OH_NNTensor_GetOffset(const NN_Tensor *tensor, size_t *offset)          | 获取张量数据所在共享内存上的偏移量，张量数据可使用的大小为所在共享内存的大小减去偏移量。        
         
           | OH_NN_ReturnCode OH_NNTensor_Destroy(NN_Tensor **tensor)          | 销毁张量实例。        
+        
+          | OH_NN_ReturnCode OH_NNModel_SetTensorType(OH_NNModel *model, uint32_t index, OH_NN_TensorType tensorType)          | 设置张量类型。        
              
      
     
@@ -444,7 +446,7 @@ OH_NN_ReturnCode BuildModel(OH_NNModel** pmodel)
     CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set TensorDesc format failed.");
 
     returnCode = OH_NNModel_AddTensorToModel(model, tensorDesc);
-    CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add second TensorDesc to model failed.");
+    CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add third TensorDesc to model failed.");
 
     returnCode = OH_NNModel_SetTensorType(model, 2, OH_NN_ADD_ACTIVATIONTYPE);
     CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set model tensor type failed.");
@@ -468,7 +470,7 @@ OH_NN_ReturnCode BuildModel(OH_NNModel** pmodel)
     CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set TensorDesc format failed.");
 
     returnCode = OH_NNModel_AddTensorToModel(model, tensorDesc);
-    CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add forth TensorDesc to model failed.");
+    CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add fourth TensorDesc to model failed.");
 
     returnCode = OH_NNModel_SetTensorType(model, 3, OH_NN_TENSOR);
     CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set model tensor type failed.");
@@ -537,7 +539,7 @@ OH_NN_ReturnCode CreateCompilation(OH_NNModel* model, const std::vector<size_t>&
 {
     // 创建编译实例compilation，将构图的模型实例或MSLite传下来的模型实例传入
     OH_NNCompilation* compilation = OH_NNCompilation_Construct(model);
-    CHECKEQ(compilation, nullptr, OH_NN_FAILED, "OH_NNCore_ConstructCompilationWithNNModel failed.");
+    CHECKEQ(compilation, nullptr, OH_NN_FAILED, "OH_NNCompilation_Construct failed.");
 
     // 设置编译的硬件、缓存路径、性能模式、计算优先级、是否开启float16低精度计算等选项
     // 选择在第一个设备上编译模型
@@ -809,7 +811,7 @@ Output index: 11, value is: 22.000000.
        
 如果在调测环境下，Neural Network Runtime对接的HDI服务支持模型缓存功能，执行完 nnrt_example, 可以在 /data/local/tmp 目录下找到生成的缓存文件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/q6OGG6NiQrSizgpMgTsRGA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/dSKoUkG1TUeQKd27qliEQg/note_3.0-zh-cn.png)         
          
 模型的IR需要传递到硬件驱动层，由HDI服务将统一的IR图，编译成硬件专用的计算图，编译的过程非常耗时。Neural Network Runtime支持计算图缓存的特性，可以将HDI服务编译生成的计算图，缓存到设备存储中。当下一次在同一个加速芯片上编译同一个模型时，通过指定缓存的路径，Neural Network Runtime可以直接加载缓存文件中的计算图，减少编译消耗的时间。
         

@@ -6,7 +6,7 @@
 
 按钮组件，可快速创建不同样式的按钮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/4JAvZhROTkqvPNiy_cyTtA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/aeSvn8m_T1a9pYv8qWaPEQ/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -357,7 +357,7 @@ true：开启按压效果；false：关闭按压效果。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/areofoxORiioh9GxTiyXUw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/dqmREeaoQGamwQyNw_1CJA/note_3.0-zh-cn.png) 
  
  使用多态样式设置按压态时，需优先设置stateEffect为false，防止内置按压态与多态样式按压态冲突。
   
@@ -395,7 +395,7 @@ labelStyle(value: LabelStyle)
  
 设置Button组件label文本和字体的样式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/7P7zQCEpSfqqddGzyMWOmA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/JvisnbcYQHuX9ebdthRjuQ/note_3.0-zh-cn.png) 
  
 labelStyle会覆盖之前已设置的font相关属性（如[fontSize](#fontsize)、[fontColor](#fontcolor)、[fontWeight](#fontweight)、[fontStyle](#fontstyle8)、[fontFamily](#fontfamily8)）。由于[LabelStyle](#labelstyle10对象说明)的font字段带有默认值，即使用户未设置font字段，已设置的font相关属性也会被该默认值覆盖，因此建议在其他文本属性之前设置labelStyle。
   
@@ -425,7 +425,7 @@ buttonStyle(value: ButtonStyleMode)
  
 设置Button组件的样式和重要程度。根据设置枚举值的不同，系统自动调整按钮的背景色和文字颜色。背景色和文字颜色也支持开发者通过[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)、[fontColor](#fontcolor)和[role](#role12)接口设置，实际显示效果以最后一次设置为准。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/XKvX2eQiSK-SxQ6bMtqRKw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Vuxl0fPxSnyK3_pzXXylwg/note_3.0-zh-cn.png) 
  
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -461,7 +461,7 @@ controlSize(value: ControlSize)
  
 设置Button组件的尺寸。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/wDXpvBcATmWX5CPKtW51Zw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Y9G8OtmaSg--J77AhBvaDw/note_3.0-zh-cn.png) 
  
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -661,7 +661,7 @@ maxFontScale(scale: number | Resource)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/UpeYByTERz6AKRSXOo2pgg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/nbttNKXJSpuqlo8AFfiC1Q/note_3.0-zh-cn.png) 
  
 
 - 按钮圆角通过[通用属性borderRadius](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#borderradius)设置。
@@ -991,7 +991,7 @@ struct ButtonExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/7o9tXPoDSBO_O5Rl5u2-SQ/zh-cn_image_0000002838485721.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/iEBqtH54T6-cPXwkYfkjvA/zh-cn_image_0000002843779683.gif)
  
   
 []()[]()
@@ -1025,7 +1025,7 @@ struct ButtonRenderControlExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xo2Y63w-RK6F6M8PHtTOAg/zh-cn_image_0000002810365794.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/C7MWXIvORUKeBpHhT6XHvg/zh-cn_image_0000002815739892.gif)
  
   
 []()[]()
@@ -1069,7 +1069,7 @@ struct ButtonTestDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/XQiV8FSSQmuYVAOHd7_cmg/zh-cn_image_0000002838525693.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/RjBoIrk8QJyivVaDNED1OA/zh-cn_image_0000002815579922.png)
  
   
 []()[]()
@@ -1110,7 +1110,7 @@ struct ButtonExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/SmmMyAwdRceccD3PWOlYTg/zh-cn_image_0000002810525790.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/zGJSZXTpTMqvZQtC8lgoRA/zh-cn_image_0000002843859665.jpeg)
  
   
 []()[]()
@@ -1142,7 +1142,7 @@ struct ButtonExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8dygRc_qTOizN68KK_iQ8A/zh-cn_image_0000002838485723.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/jLozmSYiRymgku-DoLT5vg/zh-cn_image_0000002843779685.jpeg)
  
   
 []()[]()
@@ -1213,7 +1213,7 @@ struct ButtonExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8EeDIxABSNSfuYRnjjeoYQ/zh-cn_image_0000002810365796.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/zcNGSQNlR5aey1nIVfq9hQ/zh-cn_image_0000002815739894.gif)
  
   
 []()[]()
@@ -1257,7 +1257,7 @@ struct ButtonExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3M3-kkzJTGybBPq1UM1bqw/zh-cn_image_0000002838525695.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/6UJj6n46T-SbcgW0mBGCpg/zh-cn_image_0000002815579924.jpeg)
  
   
 []()[]()
@@ -1285,7 +1285,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/ajKuQ8eyTl69yY8N9ZJtFw/zh-cn_image_0000002810525792.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/DekzWptwSraiK1C4SowCiQ/zh-cn_image_0000002843859667.jpeg)
  
   
 []()[]()
@@ -1295,7 +1295,7 @@ struct Index {
  
 该示例配图为高算力设备强档效果，组件沉浸光感效果会根据设备算力与用户在系统中设置的沉浸光感效果自适应调整，开发者无需额外适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/vLLic8UwRfCa29jvlQB4Zw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/0O9nRaijTdS6tmma0DYylQ/note_3.0-zh-cn.png) 
  
 如果开发者没有主动设置Button的背景色属性，即使用Button组件默认的背景色参数时，设置系统材质后会自动继承默认的背景色参数。如果开发者主动设置了背景色，且背景色参数设置在系统材质参数之前，则系统材质参数会强制清除开发者主动设置的背景色，将其改为透明色。 如果主动设置的背景色在系统材质之后，则背景色和系统材质会叠加显示（背景色层级更高）。
   
@@ -1365,8 +1365,8 @@ struct Index {
  
 未设置系统材质时：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/h1l4K5OdROanxnNJRvFA_A/zh-cn_image_0000002838485725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/mNY2GD90S72nRAN1DjSvJA/zh-cn_image_0000002843779687.png)
  
 设置系统材质后：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/22kxugmBRNSKA9RcsdL-yQ/zh-cn_image_0000002810365798.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/b42HivMtRPSSrUWz5gIVgA/zh-cn_image_0000002815739896.png)

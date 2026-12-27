@@ -16,7 +16,7 @@
 
 - [Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)：通过页签进行内容视图切换的容器组件，每个页签对应一个内容视图。
 
-- [舵式底部导航](https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-multi-tab-practice#section670810557305)：是基础底部导航的一种扩展，中间按钮一般为核心功能，并且在设计效果上中心图标可以超出导航条的高度，两侧为普通操作按钮。
+- [舵式底部导航](https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-multi-tab-practice#舵式底部导航)：是基础底部导航的一种扩展，中间按钮一般为核心功能，并且在设计效果上中心图标可以超出导航条的高度，两侧为普通操作按钮。
 
 - [offset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#offset)：相对偏移，组件相对原本的布局位置进行偏移。
 
@@ -63,7 +63,7 @@
  
 
 - 场景一：中间图标超出标签栏显示。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/P8abBj3PRrajuGVuK0H9Vg/zh-cn_image_0000002658798905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/coUAX2ieTju28ZngxXj5Ag/zh-cn_image_0000002658798905.png)
  
 实现方案：导航条通过Flex布局实现，替代tabBar属性设置，并通过offset控制中心图标与两侧图标的位置。详细说明请参考舵式底部导航。实现代码见[基于Tabs组件实现常见导航样式](https://gitcode.com/HarmonyOS_Samples/multi-tab-navigation)。
  
@@ -77,7 +77,7 @@
  
 
 - 场景四：中间页签凸起显示，并伴有弧形背景。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/efch1DpQQ8eEpUvzsDIYzQ/zh-cn_image_0000002628559544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WjNnAjFWSfiU5dYGCz2cvQ/zh-cn_image_0000002628559544.png)
  
 实现方案：未使用tabBar属性，通过自定义组件实现页签栏。通过Stack堆叠组件实现弧形背景，通过offset属性超出页签栏显示。
  

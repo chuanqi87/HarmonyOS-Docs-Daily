@@ -38,7 +38,7 @@ struct ParticleExample {
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/FR_WyuCFSuy_90xISHmlxA/zh-cn_image_0000002810523728.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/AZDrE-SJRqK5diEpDacMsw/zh-cn_image_0000002815737832.gif)
     
      []()[]()     
 #### 实现粒子发射器
@@ -60,7 +60,7 @@ Particle(...).width(300).height(300).emitter(this.emitterProperties) // 动态�
 // ...
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/eAmIRGUzRqyX7qQgPjBh3w/zh-cn_image_0000002838483661.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/DssHHyWeT_GJDeUI69GLQw/zh-cn_image_0000002815577862.gif)
     
     
      []()[]()     
@@ -77,13 +77,13 @@ color: {
 // ...
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Eca4sBfERY-b3FM25VYScg/zh-cn_image_0000002810363734.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/J6fnwe0PQkCmVExOSwIkzQ/zh-cn_image_0000002843857605.gif)
     
     
      []()[]()     
 #### 粒子的生命周期
      
-粒子的生命周期（Lifecycle）是粒子从生成至消亡的整个过程，用于确定粒子的存活时间长度。粒子的生命周期可通过设置[EmitterParticleOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-particle-animation#emitterparticleoptions18)的lifetime和lifetimeRange属性来指定。
+从API版本18开始，支持设置粒子的生命周期。粒子的生命周期（Lifecycle）是粒子从生成至消亡的整个过程，用于确定粒子的存活时间长度。粒子的生命周期可通过设置[EmitterParticleOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-particle-animation#emitterparticleoptions18)的lifetime和lifetimeRange属性来指定。
      
 ```ts
 // ...
@@ -103,7 +103,7 @@ color: {
 // ...
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/2B7zgDSGTZW4bCDQxIYM8Q/zh-cn_image_0000002838523633.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Hnju-gMiTb-PF-PSsQ6zxA/zh-cn_image_0000002843777623.gif)
     
     
      []()[]()     
@@ -160,4 +160,4 @@ Particle({ particles: [
 // ...
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/FYw4fli6Sxmz7JInYt2MZQ/zh-cn_image_0000002810523730.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/WHCcHjH9SoubX4M4yqR-9Q/zh-cn_image_0000002815737834.gif)

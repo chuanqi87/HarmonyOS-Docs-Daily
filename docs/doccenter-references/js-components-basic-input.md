@@ -4,7 +4,7 @@
 # input
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ZSbEd1brQEGLEwc2jmpqMw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/tT9mtlxOTfWR1gq6Qtb8IQ/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -374,7 +374,7 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ZGltSNo7TPmF3bwj3Aa6ZA/zh-cn_image_0000002810366334.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/9MUXUC8VQOyuoQ9QYN5dgw/zh-cn_image_0000002815740434.png)
   
 
 - 
@@ -399,7 +399,7 @@ type为button
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Ln2n2dwSRwq5PDTu-PTyyQ/zh-cn_image_0000002838526233.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/L5Qf5ksySC-saNGsfKENTg/zh-cn_image_0000002815580464.png)
   
 
 - 
@@ -435,7 +435,7 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/L18Sd3tHS9yCjwxLDJ2YDw/zh-cn_image_0000002810526330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/bwLaxQYyTM2AeNw-2cI_VQ/zh-cn_image_0000002843860205.png)
   
 
 - 
@@ -475,4 +475,4 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/i4W9m6CvQWadkJmQ5FNngw/zh-cn_image_0000002838486263.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/eZLCz5FPS2SpsBqrlNRNFw/zh-cn_image_0000002843780225.png)

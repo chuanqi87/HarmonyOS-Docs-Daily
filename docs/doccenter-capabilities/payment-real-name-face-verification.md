@@ -15,7 +15,7 @@
      
 人脸核身实人验证页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/4Gcq1MEtT--Hh3kvUNs5oA/zh-cn_image_0000002838524985.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/KUSRKza0RdysJr8OjrYGCw/zh-cn_image_0000002815579214.png)
     
     
      []()[]()     
@@ -53,7 +53,7 @@
      
 开发者通过接入人脸核身实人验证能力，可以简便快捷的实现用户信息验证及本人操作的验证。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/EV7BsblCTaamETccvObRHg/zh-cn_image_0000002810525082.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/dyh3atZDQUSeScnlkD4uSw/zh-cn_image_0000002843858957.png)
      
       
 -        

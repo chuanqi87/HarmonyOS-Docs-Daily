@@ -39,7 +39,7 @@ AI推理框架和应用开发者也可以无需调用NNRt构图接口，直接�
  
 图1 Neural Network Runtime架构图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/V8moGNPQRQe45o_6k7aCOA/zh-cn_image_0000002810365360.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/w-1BovPeTJimgy0SXMWgTw/zh-cn_image_0000002815739458.jpg)
  
   
 []()[]()
@@ -68,7 +68,7 @@ AI推理框架和应用开发者也可以无需调用NNRt构图接口，直接�
 
 - NNRt仅能提供大多数AI硬件共有的基础AI推理能力和硬件属性配置，例如编译、执行、内存管理、优先级、性能模式等。如果希望配置某款AI硬件特有的硬件属性，可以通过NNRt提供的自定义扩展属性接口配置，具体属性名称和值需要查阅硬件厂商的文档。
 
-- NNRt目前支持常用算子56个，后续版本会逐步增加。注意NNRt的算子并没有具体实现，仅作为内部模型图的元素对接底层AI硬件，具体算子实现其实是在AI硬件驱动中。
+- 注意NNRt的算子并没有具体实现，仅作为内部模型图的元素对接底层AI硬件，具体算子实现其实是在AI硬件驱动中。
 
 - NNRt目前仅支持同步推理，计划在后续版本支持异步推理。
 

@@ -13,9 +13,9 @@ HarmonyOS版本在快速迭代更新的过程中，新增了大量的API，少�
      
 迁移阶段包含以下几个阶段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/FPgzmEFfTfOKBf9XzT8Gow/zh-cn_image_0000002699792890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/T7k9nt0bR1elMWc6F-kqQg/zh-cn_image_0000002699792890.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/bC0ECXzvSr2L7_OKS8g3WQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Vuph-NfcRSWavK6di_il8Q/note_3.0-zh-cn.png)       
        
 本升级指导适用于目标API版本为26.0.0的升级。如需升级至其他版本，也可以参考此流程。
        
@@ -73,15 +73,17 @@ DevEco Studio升级版本后，如果应用工程中未显式配置[targetSdkVer
      
       
 - 在DevEco Studio菜单栏点击“Tools > API Change Assistant”打开API变更助手，此时编辑区下方的API Change Assistant页签中，支持按模块查看API变更情况。选择需要对比的SDK版本号范围，点击Start Scan开始扫描。       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/U0s4HU6jTtiOXNs4R2X81w/zh-cn_image_0000002732068043.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/l_TiMpIzT-aVfZANwW9PiQ/zh-cn_image_0000002732068043.png)从26.0.1版本开始，本工具支持扫描工程依赖的三方库的源码，具体请参考[API变更查询](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-editor-overview#section234174215231)。
+       
+
 
       
 - 扫描完成将展示当前工程中使用的API是否在选择比较的SDK版本之间发生行为变更。点击Code Location中的代码地址，跳转到相应的代码编写位置；如需更多指导，可点击Guidance link中的链接，跳转至版本说明文档中查看详情。       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/VwPel2nDSliEqMmT_u1Drg/zh-cn_image_0000002733344967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/6Eo2eq4hRYqLOgRDxH5ftQ/zh-cn_image_0000002733344967.png)
 
       
 - 点击Export，选择API变更的存放位置后导出变更数据；点击Scan Again可重新进行扫描。通过右侧Setting按钮，可以设置在扫描API时，可使用的最大堆内存的大小，默认值为3072MB，当工程代码量较大导致扫描缓慢时，可以适当调大该参数。       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/aQPDN5XRSpmUWeHPBYfN-A/zh-cn_image_0000002729392225.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Y6dGeLfqQqi-bqPBWq8mnA/zh-cn_image_0000002729392225.png)
 
      
     

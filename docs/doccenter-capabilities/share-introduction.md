@@ -24,15 +24,15 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
     
 图1 手机分享面板效果图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/koNFgCZDR9ylcjmegZpXKw/zh-cn_image_0000002810365174.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/PYnhcCZNQY2hYXBYFxtSDg/zh-cn_image_0000002815739272.png)
     
 图2 手机碰一碰跨端发起华为分享效果图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/y_l-1lGTS226HwQ5IcrNLA/zh-cn_image_0000002838525073.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/gcv7nFYTQl2Eq2q8nF1Wxw/zh-cn_image_0000002815579302.gif)
     
 图3 手机与PC/2in1设备碰一碰分享效果图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/fGl3gRa_Thy2HbBAoqMuCg/zh-cn_image_0000002810525170.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/W6k8lPxnRoiJe29mVcVRsQ/zh-cn_image_0000002843859045.gif)
     
      []()[]()     
 #### 基本概念
@@ -93,7 +93,7 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
      
 图4 分享运行机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/FEm8W2WESKmA8ynlX2MPeg/zh-cn_image_0000002838485103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/iXDxxAdhQYC3D7d3fkrERQ/zh-cn_image_0000002843779065.png)
      
       
                

@@ -9,7 +9,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/uf9h1pFHTW2Kcv6bmja6fg/zh-cn_image_0000002838484809.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/eBu0zAahR2ONhhSOsYtOBQ/zh-cn_image_0000002815579008.png)
      
       
 -        
@@ -118,7 +118,7 @@ try {
 hdc shell hidumper -s 66006 -a "<命令参数>"
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/kWutAwO7QXKSP5QadI5clA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/qPn-iQQLQHiTGbXFIAMWeA/note_3.0-zh-cn.png)       
        
 “-a”后的命令参数需要用引号包裹。
       
@@ -228,7 +228,7 @@ hdc shell hidumper -s 66006 -a "-se keepLiveTemplate com.game.test -f config.jso
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/IzNR0TidSTCoZIf2s4w8Uw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/1QBK_niyRW67xeI_2E-ajw/note_3.0-zh-cn.png)         
          
           
 -            
@@ -322,7 +322,7 @@ hdc shell hidumper -s 66006 -a "-sr keepLiveTemplate com.game.test"
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/eYmyMAFPQfSnJjYSvRcOIg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/vlaJ170ZQj2vJN12yQc7wA/note_3.0-zh-cn.png)         
          
           
 -            

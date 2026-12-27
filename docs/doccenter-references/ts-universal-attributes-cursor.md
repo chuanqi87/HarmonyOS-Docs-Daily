@@ -6,7 +6,7 @@
     
 鼠标光标控制用于控制鼠标光标的显示样式，适用于需要根据组件状态或交互区域切换光标样式的场景，帮助提升用户的交互识别和操作反馈体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/CXkLTHwpQ6SLLv9SHWxqVA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/BvSleTtrSXqM7vB7RbotMw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -77,7 +77,7 @@ type PointerStyle = import('../api/@ohos.multimodalInput.pointer').default.Point
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/eP8FriETR_aNCVAAUokNww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/yn8nVn1QSmK9Lxtlz7nkvg/note_3.0-zh-cn.png)       
        
 直接使用cursorControl可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getCursorController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getcursorcontroller12)获取绑定实例的cursorControl。
       
@@ -135,8 +135,8 @@ struct CursorControlExample {
      
 当鼠标悬浮在蓝色区域时，显示：向西箭头光标样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/WQfyHl01TsqYV-ll3MFNcQ/zh-cn_image_0000002838525521.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/jFxL-xtST8KkcFz99VumQA/zh-cn_image_0000002815579750.jpg)
      
 当鼠标悬浮在绿色区域时，显示：向东箭头光标样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cwEOQGrYRQuouGIXAld_2w/zh-cn_image_0000002810525618.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Jes2y_O0RryNvjt__mjAIg/zh-cn_image_0000002843859493.jpg)

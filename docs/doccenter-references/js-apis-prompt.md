@@ -6,7 +6,7 @@
 
 创建并显示文本提示框、对话框和操作菜单。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/-aIMjd-eSveRbUsi6aUB6w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/PHojiJtgTruQf9oxQutHww/note_3.0-zh-cn.png) 
  
 从API version 9 开始，该接口不再维护，推荐使用新接口[@ohos.promptAction (弹窗)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction)。
   
@@ -51,7 +51,7 @@ prompt.showToast({
 });
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/onREqEl7Rqex0HRnTUSy8Q/zh-cn_image_0000002810365532.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/H7nSfqElQSaXzVAkpWj38Q/zh-cn_image_0000002815739630.gif)
  
   
 []()[]()
@@ -129,7 +129,7 @@ prompt.showDialog({
   })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/O3BTQLSnRu-hCyH0uvc3ew/zh-cn_image_0000002810525488.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/_ga0C4nvR4yUCbPQpltbEg/zh-cn_image_0000002843859363.gif)
  
   
 []()[]()
@@ -179,7 +179,7 @@ prompt.showDialog({
 });
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/E0KdR2ouRVia5-WB5zxqFg/zh-cn_image_0000002838485421.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/HgXANccLQdmrdKgLP3Le4Q/zh-cn_image_0000002843779383.gif)
  
   
 []()[]()
@@ -264,7 +264,7 @@ prompt.showActionMenu({
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/-AuhogLhTo-gG0wZ7uFSlg/zh-cn_image_0000002810525490.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/uS33xeJ3SJ-uBl6U_stGpg/zh-cn_image_0000002843859365.gif)
  
   
 []()[]()
@@ -321,7 +321,7 @@ prompt.showActionMenu({
   })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/qzmgyrCwS2K4O6Et1Z90Cg/zh-cn_image_0000002810365496.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/3VtFAx9gRHihVZele9Nvfg/zh-cn_image_0000002815739594.gif)
  
   
 []()[]()

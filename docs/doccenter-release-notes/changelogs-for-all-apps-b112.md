@@ -19,7 +19,7 @@
  
 此变更涉及应用适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ezNfSzIbSsGJ1Sbuyu6weQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/OQlgwnEeQCuZ1oFuQDK5xQ/note_3.0-zh-cn.png) 
 
 此变更已做版本隔离，变更仅在应用的targetSdkVersion设置为大于等于5.0.1(13)时生效。
  
@@ -167,21 +167,21 @@ struct Example {
  
  
 []()[]()
-#### [h2]系统对单应用最大创建UIAbility数量限制变更
+#### [h2]系统对单应用最大创建任务数量限制变更
 
 变更原因
  
-系统防护机制增强，系统会针对设备上单应用最大创建UIAbility数量进行限制，如果数量超过限制，系统可能会将最早未使用的任务删除。
+系统防护机制增强，系统会针对设备上单应用最大创建任务（一个任务对应一个UIAbility）数量进行限制，如果数量超过限制，系统会将最早未使用的任务删除。
  
 变更影响
  
 此变更需要适配。
  
-变更前：单应用最大创建UIAbility数量限制为128。
+变更前：单应用最大创建任务数量限制为128。
  
-变更后：手机及平板单应用最大创建UIAbility数量限制默认为10，具体限制数由产品配置。
+变更后：手机及平板单应用最大创建任务数量限制默认为10，具体限制数由产品配置。
  
-当单个应用创建UIAbility数量超过限制时，再次启动新的任务系统可能会将最早未使用的任务删除。
+当单个应用创建任务数量达到限制并再次启动新的任务时，系统会将最早未使用的任务删除。
  
 起始API Level
  
@@ -193,7 +193,7 @@ struct Example {
  
 适配指导
  
-系统针对单应用有最大UIAbility数量限制机制，应用开发需保证正常使用情况下任务数量不超过系统限制；如果超过，再次启动新的UIAbility任务时系统会将最早未使用的任务删除，该情况下需保证删除最早的任务不影响应用正常功能。
+系统针对单应用有最大任务数量限制机制，应用开发需保证正常使用情况下任务数量不超过系统限制；如果超过，再次启动新的任务时系统会将最早未使用的任务删除，该情况下需保证删除最早的任务不影响应用正常功能。
  
  
 []()[]()
@@ -203,7 +203,7 @@ struct Example {
  
 Video组件默认允许拖入任意视频并自动播放的行为不符合终端用户预期，故需调整该默认规格。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/-riHCREYSLCTXyQKI8f0oA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/4Xld_F88SNaTKPJ-9dUXeQ/note_3.0-zh-cn.png) 
 
 该变更在2025年1月8日更新的ROM版本引入，ROM版本号为5.0.0.123。
  
@@ -306,7 +306,7 @@ web.d.ts的onErrorReceive接口
  
 PostCardAction的router事件当前未对被拉起的Ability类型进行校验，但实际此事件应只允许拉起UIAbility，针对使用router事件拉起非UIAbility的场景，需要做安全加固。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/MG_J2AHGRaOyrzWylRGQWg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/jMA3lTK6TeyFQa2HZcWhjg/note_3.0-zh-cn.png) 
 
 该变更在2025年1月8日更新的ROM版本引入，ROM版本号为5.0.0.123。
  
@@ -344,7 +344,7 @@ PostCardAction
  
 app.json中对bundleName的正则匹配规则较简单，不符合应用包名规范，进行整改。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Ca4TIqiUQFyAPwxUd2ZkQw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/v8iI_LkaSVG6PoaE5L8DsQ/note_3.0-zh-cn.png) 
 
 该变更在2024年12月8日发布的patch版本引入，对应开发工具DevEco Studio版本为5.0.5.306。
  
@@ -382,7 +382,7 @@ Openharmony SDK目录下toolchains/modulecheck/app.json scheme文件。
  
 升级SDK版本后，如果DevEco Studio编辑器中提示如下报错，请按照新规则修改应用的bundleName。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/AyEpbpPpStulcn3HF4eA_g/zh-cn_image_0000002143569014.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/exoBOrJlTdyXOcM9ZQvoxQ/zh-cn_image_0000002143569014.png)
  
  
 []()[]()
@@ -406,7 +406,7 @@ rawheap文件解析生成heapsnapshot文件的功能由SDK中集成的rawheap_tr
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/BmIuSchqRnGrAv4e13XGDw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Rv2zmjxFQ7eZaQcCMzAa4g/note_3.0-zh-cn.png) 
 
 该变更在2024年12月8日发布的patch版本引入，对应开发工具DevEco Studio版本为5.0.5.306。
  

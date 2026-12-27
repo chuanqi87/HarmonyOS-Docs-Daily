@@ -9,7 +9,7 @@
      
 在虚拟机内启动任务队列，检查队列中是否有待处理的微任务。任务队列可由外部事件循环执行。
      
-从API版本18开始，支持通过[OH_JSVM_SetMicrotaskPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_setmicrotaskpolicy)设置虚拟机实例的微任务执行策略。
+从API版本18开始，支持通过[OH_JSVM_SetMicrotaskPolicy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_setmicrotaskpolicy)设置虚拟机实例的微任务执行策略。
     
     
      []()[]()     
@@ -43,15 +43,15 @@
      
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-process)，本文仅展示接口对应的C++相关代码。
      
-权限要求：示例中的WebAssembly.instantiate在API版本26.0.0之前需应用申请JIT权限（ohos.permission.kernel.ALLOW_EXECUTABLE_FORT_MEMORY），无该权限时Promise会被reject；API版本26.0.0起jitless场景下可经解释器执行。申请流程可参考[JSVM申请JIT权限指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-apply-jit-profile)。
+权限要求：示例中的WebAssembly.instantiate()在API版本26.0.0之前需应用申请JIT权限（ohos.permission.kernel.ALLOW_EXECUTABLE_FORT_MEMORY），无该权限时Promise会被reject；API版本26.0.0起jitless场景下可经解释器执行。申请流程可参考[JSVM申请JIT权限指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-apply-jit-profile)。
      
 运行限制：坚盾守护模式下WebAssembly的可用性随版本变化，具体技术规范详见[JSVM坚盾守护模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-secure-shield-mode)。
      
-C接口侧（OH_JSVM_CompileWasmModule 等）的版本化行为与错误码，请参见[使用JSVM-API接口进行WebAssembly模块相关开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-wasm)。
+C接口侧（OH_JSVM_CompileWasmModule() 等）的版本化行为与错误码，请参见[使用JSVM-API接口进行WebAssembly模块相关开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-wasm)。
     
     
      []()[]()     
-#### [h2]OH_JSVM_PumpMessageLoop & OH_JSVM_PerformMicrotaskCheckpoint
+#### [h2]OH_JSVM_PumpMessageLoop() & OH_JSVM_PerformMicrotaskCheckpoint()
      
 启动任务队列，执行微任务。
      
@@ -176,23 +176,24 @@ JSVM API TEST: Called Finally
     
     
      []()[]()     
-#### [h2]OH_JSVM_SetMicrotaskPolicy
+#### [h2]OH_JSVM_SetMicrotaskPolicy()
      
 设置微任务执行策略，通过该接口，用户可以将策略设置为JSVM_MicrotaskPolicy::JSVM_MICROTASK_EXPLICIT或JSVM_MicrotaskPolicy::JSVM_MICROTASK_AUTO。默认模式下，微任务的执行策略为JSVM_MicrotaskPolicy::JSVM_MICROTASK_AUTO。
      
 微任务策略：
      
       
-- JSVM_MicrotaskPolicy::JSVM_MICROTASK_EXPLICIT ： 微任务在用户调用 OH_JSVM_PerformMicrotaskCheckpoint 后执行
+- JSVM_MicrotaskPolicy::JSVM_MICROTASK_EXPLICIT： 微任务在用户调用 OH_JSVM_PerformMicrotaskCheckpoint() 后执行
       
 - JSVM_MicrotaskPolicy::JSVM_MICROTASK_AUTO： 微任务在 JS 调用栈为空时自动执行
      
      
 cpp 部分代码
      
-```cpp
+```
 // OH_JSVM_SetMicrotaskPolicy的样例方法
-static int SetMicrotaskPolicy(JSVM_VM vm, JSVM_Env env) {
+static int SetMicrotaskPolicy(JSVM_VM vm, JSVM_Env env)
+{
     // 默认或将策略设置为 JSVM_MICROTASK_AUTO 的行为
     const char *scriptEvalMicrotask = R"JS(
         evaluateMicrotask = false;
@@ -222,7 +223,8 @@ static int SetMicrotaskPolicy(JSVM_VM vm, JSVM_Env env) {
     CHECK_RET(OH_JSVM_GetValueBool(env, hasEvaluateMicrotask, &val));
     OH_LOG_INFO(
         LOG_APP,
-        "Policy: JSVM_MICROTASK_EXPLICIT, evaluateMicrotask before calling OH_JSVM_PerformMicrotaskCheckpoint: %{public}d",
+        "Policy: JSVM_MICROTASK_EXPLICIT, evaluateMicrotask before calling "
+        "OH_JSVM_PerformMicrotaskCheckpoint: %{public}d",
         val);
 
     CHECK_RET(OH_JSVM_PerformMicrotaskCheckpoint(vm));
@@ -230,19 +232,22 @@ static int SetMicrotaskPolicy(JSVM_VM vm, JSVM_Env env) {
     CHECK_RET(OH_JSVM_GetValueBool(env, hasEvaluateMicrotask, &val));
     OH_LOG_INFO(
         LOG_APP,
-        "Policy: JSVM_MICROTASK_EXPLICIT, evaluateMicrotask after calling OH_JSVM_PerformMicrotaskCheckpoint: %{public}d",
+        "Policy: JSVM_MICROTASK_EXPLICIT, evaluateMicrotask after calling "
+        "OH_JSVM_PerformMicrotaskCheckpoint: %{public}d",
         val);
 
     return 0;
 }
 
-static void RunDemo(JSVM_VM vm, JSVM_Env env) {
+static void RunDemo(JSVM_VM vm, JSVM_Env env)
+{
     if (SetMicrotaskPolicy(vm, env) != 0) {
         OH_LOG_ERROR(LOG_APP, "Run Microtask Policy failed");
     }
 }
 
-static int32_t TestJSVM() {
+static int32_t TestJSVM()
+{
     JSVM_InitOptions initOptions = {0};
     JSVM_VM vm;
     JSVM_Env env = nullptr;

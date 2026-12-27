@@ -347,7 +347,7 @@ struct ImageDemo {
  
 示例图如下，AIButton离底部300vp
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/2LNzoi1YSPCUp0QUMD-4FA/zh-cn_image_0000002810367072.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a-xA8Wj5TUWIw2k5BMSxxg/zh-cn_image_0000002815741172.png)
  
   
 []()[]()
@@ -408,7 +408,7 @@ struct ImageDemo {
  
 AIButton可见时如下图所示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/4rGMuQV4SZu6OYkBbjIyDQ/zh-cn_image_0000002838526971.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/napL4FaGSOiM98kvDz7Q5w/zh-cn_image_0000002815581202.jpg)
  
   
 []()[]()
@@ -477,7 +477,7 @@ struct ImageDemo {
  
 示例如下图所示，菜单右侧增加自定义菜单项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qpYiL1D7RYuf6xVZmhbfZA/zh-cn_image_0000002810527068.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/rdI0NUIGSo-PFYkJGpvgOA/zh-cn_image_0000002843860943.jpg)
  
   
 []()[]()

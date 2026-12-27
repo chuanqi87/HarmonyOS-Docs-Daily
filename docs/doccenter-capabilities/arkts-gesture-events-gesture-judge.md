@@ -23,7 +23,7 @@
      
 图1 自定义手势判定流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/jdAWI5MwSY6xDzWF0b7zIA/zh-cn_image_0000002838483625.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/sugNlvgZTpW3u9BlKxWzFw/zh-cn_image_0000002815577826.png)
      
 自定义手势判定涉及以下接口。
      
@@ -45,7 +45,7 @@
      
 图2 示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ZUBL-nE1STamv3ykYS6tfA/zh-cn_image_0000002810363698.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/fD_6KXPyRgqiT0eK62GxKg/zh-cn_image_0000002843857569.png)
      
       
 -        
@@ -184,7 +184,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/HgNTDc9xRGmrXsnO_bDeXw/zh-cn_image_0000002838523595.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/xkbYeZh1QReggYwWIrjtVg/zh-cn_image_0000002843777587.png)
       
      
     
@@ -196,7 +196,7 @@ struct Index {
      
 图3 手势并行动态控制流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/2hNvpLqPQ7msLzOZja1VpA/zh-cn_image_0000002810523694.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/bCXh-G_kQoOndGMARC_kww/zh-cn_image_0000002815737798.png)
      
 手势并行动态控制的前提是手势识别成功，如果手势不成功则不会产生手势回调响应。
      
@@ -739,7 +739,7 @@ struct CustomGestureControlGroup {
      
 根据具体情况组合使用这些条件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/0qK8Q_K8RlymMhtnJDzuHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/BU76hxISSdWbCTUhw3kfvQ/note_3.0-zh-cn.png)       
        
 系统由内向外执行节点上的onTouchTestDone回调。
       
@@ -1048,7 +1048,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/MTNp1N-tTd2TUpvligaQGw/zh-cn_image_0000002838483627.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/0bOiKz-hQBuW6nsMAeD7Sg/zh-cn_image_0000002815577828.gif)
     
     
      []()[]()     
@@ -1072,7 +1072,7 @@ struct Index {
      
 下面通过示例介绍如何实现自定义干预事件和手势的收集结果。示例中构建了如下组件树。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Hujnfqf1TDa5yJL3rFyG2w/zh-cn_image_0000002810363700.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/5ih1oJBITfiiTEOhuWgXtQ/zh-cn_image_0000002843857571.png)
      
 Button1未绑定点击事件，Button2绑定了点击事件。当用户点击Button2时，innerColumn上的onGestureCollectIntercept回调会对触摸识别器进行干预，阻止触摸事件继续向outerColumn透传；点击Button1时则允许正常透传。
      

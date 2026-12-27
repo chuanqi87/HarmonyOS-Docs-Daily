@@ -13,7 +13,7 @@
      []()[]()     
 #### 框架原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/yg6uFWE8REOCcTQgsbv_UQ/zh-cn_image_0000002810364158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/REAnHR29Tz2-bTGQHi8LoA/zh-cn_image_0000002843858027.png)
      
       
 - 前台应用根据应用场景，设置应用期望的沉浸模式。

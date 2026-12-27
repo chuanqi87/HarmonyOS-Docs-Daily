@@ -55,7 +55,11 @@
 []()[]()
 #### 活动形式
 
-基于不同的活动目的，您可以选择不同的活动形式。目前HarmonyOS应用支持以下三种的活动形式，您可按需选择。
+基于不同的活动目的，您可以选择不同的活动形式。目前HarmonyOS应用支持以下四种的活动形式，您可按需选择。
+ 
+
+- 抽奖活动：用户达成特定操作，可获得抽奖机会，在活动落地页参与抽奖。
+
  
 
 - 直接发奖：用户达成特定操作，奖品直接发放到账。
@@ -88,7 +92,7 @@
  
  说明： 
 
-设计图无需Logo和文字，尽量突出活动主题和元素，更详细要求可参照[活动素材规范](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261014165020.18106554985004709326936499316473:50001231000000:2800:E66C68D0EAA9A2E20347552C2CEDB13415CE214B013900508D6862CCC534CA58.zip?needInitFileName=true)。
+设计图无需Logo和文字，尽量突出活动主题和元素，更详细要求可参照[活动素材规范](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261223102622.33774581783116090436155734339320:50001231000000:2800:FC9A4D8693D2A2C380DDD7300E9572BD4EEFD532E7915D5CD76C2E60231B370E.zip?needInitFileName=true)。
  
 
   
@@ -101,7 +105,7 @@
 []()[]()
 #### 配置活动奖品
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/lvRbecUbSgO02yKerXFcuA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/sOM5ZPUTRO2rCDQigINw3Q/note_3.0-zh-cn.png) 
 
 若创建无奖品活动可跳过该步骤。
  
@@ -110,11 +114,9 @@
 通过各类运营活动，为用户提供活动奖励，以直接发奖形式向用户发放奖品，需先配置可添加至运营活动的活动奖品，配置活动奖品操作步骤如下。文中具体参数说明请参见[参数说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-setup-activities-app-param-0000002217355041)。
  
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理 > 推广运营 > 活动运营 > 奖品管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/uon2F9ExQ9KZ-QZfirhpGw/zh-cn_image_0000002725076584.png)，在弹出的筛选弹窗中选择需要新增奖品的应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理 > 推广运营 > 活动运营 > 奖品管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/cbCCvdH2SmeUzjU90aftBA/zh-cn_image_0000002725076584.png)，在弹出的筛选弹窗中选择需要新增奖品的应用。
 
-- 新增奖品。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/6hzB6MFETeKvPnX_8pt82A/zh-cn_image_0000002762547448.png)
- 
+- 点击“新增”创建新奖品。
 
 - 填写奖品信息，完成后点击右上角“提交”提交审核。
 
@@ -126,31 +128,23 @@
 配置活动奖品并提交审核后，您可按如下步骤创建活动。文中具体参数说明请参见[参数说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-setup-activities-app-param-0000002217355041)。
  
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理 > 推广运营 > 活动运营 > 活动管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/iKzNldakS1yiCoQDs505GA/zh-cn_image_0000002754525585.png)，在弹出的筛选弹窗中选择需要新增奖品的应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理 > 推广运营 > 活动运营 > 活动管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/2AaRQ_oLRECwrum3PObl0A/zh-cn_image_0000002754525585.png)，在弹出的筛选弹窗中选择需要新增奖品的应用。
 
-- 新建活动。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/TU7zxr8zTj-BAHewCQ6pdQ/zh-cn_image_0000002791897377.png)
- 
+- 点击“创建活动”。
 
 - 配置活动规则。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/cRXkD0OBQuiM0NkxQN69ew/zh-cn_image_0000002762542004.png)
- 
 
 - 下滑页面至“活动奖品配置”区域配置活动奖品（若“活动形式”选择“无奖品H5”无需配置，不展示该内容）。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/s8Un24ivT42k0rN4CdgLyg/zh-cn_image_0000002724632274.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/c9Z2WjYkShSLRrFNyPLrsQ/zh-cn_image_0000002754231937.png)
- 
 
 - 配置活动落地页及其它信息。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/LaM_qdT_Q3yxJdNL2XtRcw/zh-cn_image_0000002754621307.png)
- 
 
 - 审核与上架。
-[]()[]()点击页面右上角“提交审核”提交审核后，华为工作人员审核活动申请预计需要1~3个工作日，请耐心等待。审核结果可在状态栏查看。
+
+- 点击页面右上角“提交审核”后，华为工作人员审核活动申请预计需要1~3个工作日，请耐心等待。审核结果可在状态栏查看。
+
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/lZnfx52ARU-g1THqeHuQPg/zh-cn_image_0000002218220921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/PWs3x4VPSR-sbQVhLbYG3g/zh-cn_image_0000002218220921.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/OQGKCuuvTWefVa-jOC6dOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ScJXJYKCSiGIlPveDr73jg/note_3.0-zh-cn.png) 
 
 若想修改审核中的活动，请先撤销运营活动的申请，重新编辑活动后再提交审核。

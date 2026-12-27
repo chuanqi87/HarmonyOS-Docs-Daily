@@ -6,7 +6,7 @@
 
 页签型标题栏，用于页面之间的切换。仅一级页面适用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/kC8kM7-vT1mxoutben_Hog/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/eEIHckYYTXyA42vfzGLzxQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -63,7 +63,7 @@ TabTitleBar({tabItems: Array<TabTitleBarTabItem>, menuItems?: Array<TabTitleBarM
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/VdxF0JGKRcmNcCbcqFXIVw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/RlXtFYJ1QdaxCOMOeEuh-g/note_3.0-zh-cn.png) 
  
 入参对象不可为undefined，即TabTitleBar(undefined)。
   
@@ -286,7 +286,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/GsqfKNFERl2cCGudBSmAow/zh-cn_image_0000002838486203.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0nPgjiryQOyGKa1fcVw2Tg/zh-cn_image_0000002843780165.png)
  
   
 []()[]()
@@ -396,7 +396,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/MJkQ2_YzQnSMSuk0nrZHaA/zh-cn_image_0000002810366276.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/udHlsE5iSDaOr1F_cF5ONg/zh-cn_image_0000002815740376.png)
  
   
 []()[]()
@@ -513,4 +513,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/pAJQJgUEQHmxe6S2fGaFqQ/zh-cn_image_0000002838526175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/wxAUxUc4ROGelggsU9PtHw/zh-cn_image_0000002815580406.png)

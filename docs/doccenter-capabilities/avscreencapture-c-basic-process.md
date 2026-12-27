@@ -23,7 +23,7 @@
      
 基础流程如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/3G_fl3jsSteGFF6QKv_zpg/zh-cn_image_0000002810364544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/OJIs9XWNQiWjtVRDs3Hr8Q/zh-cn_image_0000002843858413.png)
      
 录屏采集的内容输出方式如下。
      
@@ -55,7 +55,7 @@
        
 隐私保护弹框：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Sey4-nEeTduUzmkjrzFI3g/zh-cn_image_0000002838524441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/S8miPUXuQS2iIU9YKS-BcA/zh-cn_image_0000002843778433.png)
       
      
     
@@ -184,7 +184,7 @@ AVScreenCapture实例的配置信息为[OH_AVScreenCaptureConfig](https://develo
      
 配置完成后通过[OH_AVScreenCapture_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avscreen-capture-h#oh_avscreencapture_init)将配置项设置到[OH_AVScreenCapture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avscreencapture-oh-avscreencapture)中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/mwhNotCDQoyCayvUxyC3Dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/agKZO8iDQrWi6Rbfmyz1yw/note_3.0-zh-cn.png)       
        
 根据不同的录屏场景，可选择不同的录屏模式，详情见[录屏模式说明](#录屏模式说明)。在PC/2in1设备上，不同录屏模式会有不同弹窗表现，详情见[弹窗模式说明](#弹窗模式说明)。
       
@@ -466,7 +466,7 @@ config.videoInfo.videoCapInfo.displayId = 0;
      
 如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/fDYkwwX1ROiPKT8yQQbQkg/zh-cn_image_0000002810524540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/xNQaWNvvQSuHF6QWi1Tkgw/zh-cn_image_0000002815738642.png)
     
     
      []()[]()     
@@ -530,7 +530,7 @@ config.videoInfo.videoCapInfo.missionIDsLen = static_cast<int32_t>(g_missionIds.
 // 在配置参数结束后执行"g_missionIds.clear()"。
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/2RTfN6fRQ_GXNhxIdLX7Ww/zh-cn_image_0000002838484473.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/nNrYPMnhSZSh0hthAdBYOA/zh-cn_image_0000002815578672.png)
      
 若期望同时录制多个窗口，需要传入期望录制的窗口ID列表。
      
@@ -581,7 +581,7 @@ config.captureMode = OH_CAPTURE_VIRTUAL_EXTENDED_SCREEN;
 config.videoInfo.videoCapInfo.displayId = 0;
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/XtT34aJKQyCcS1SywSusIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ZR33nItLR0mYwIb67-F2oA/note_3.0-zh-cn.png)       
        
         
 - 无论[OH_AVScreenCapture_StrategyForPickerPopUp()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avscreen-capture-h#oh_avscreencapture_strategyforpickerpopup)设置为任何值，该模式下都不会弹出Picker。
@@ -657,7 +657,7 @@ OH_AVScreenCapture_StrategyForPickerPopUp为默认值
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/gxxuEMrRSRGuo4frqUMN_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/C5iJfK7lTl2sGe8XW2BN0g/note_3.0-zh-cn.png)       
        
 从API版本26.0.1开始，当录屏模式为[OH_CaptureMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avscreen-capture-base-h#oh_capturemode).OH_CAPTURE_VIRTUAL_EXTENDED_SCREEN时，无论OH_AVScreenCapture_StrategyForPickerPopUp设置为任何值，都不会弹出Picker。
       

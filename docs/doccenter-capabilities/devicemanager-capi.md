@@ -18,11 +18,11 @@ OH_UsbManager是HarmonyOS提供的USB设备管理C接口模块，从API版本26�
 OH_UsbManager C API主要提供以下能力：
      
       
-- 设备枚举：获取当前连接到主设备的所有USB设备列表，包括设备名称、厂商信息、产品ID、配置描述符等详细信息。
+- 设备枚举：获取当前连接到主机的所有USB设备列表，包括设备名称、厂商信息、产品ID、配置描述符等详细信息。
       
 - 权限管理：检查和请求应用对USB设备的访问权限，确保设备操作的安全性。
       
-- 设备连接：建立与USB设备的通信管道（UsbPipe），获取用于底层通信的文件描述符。
+- 设备连接：建立与USB设备的设备管道（UsbPipe），获取用于底层通信的文件描述符。
       
 - 资源管理：提供设备数组和设备管道的释放接口，防止内存泄漏和资源泄漏。
      
@@ -77,7 +77,7 @@ USB服务系统包含USB API、USB Service、USB HAL三层架构。
      
 图1 USB服务运作机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/j8bSrfykRf-mVPX1X8azmg/zh-cn_image_0000002810364322.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/0sZCY0RUTeGBSX3s2j8oBA/zh-cn_image_0000002843858191.png)
      
       
 - USB API层：提供USB基础API，包含查询USB设备列表、权限控制、设备连接等接口。OH_UsbManager C接口属于该层，通过libohusb_manager.so动态链接库提供。
@@ -87,7 +87,7 @@ USB服务系统包含USB API、USB Service、USB HAL三层架构。
 - USB HAL层：提供用户态可直接调用的驱动能力接口。
      
      
-在Host模式下，当前设备作为主设备负责数据传输及端口管理，连接的USB设备为被管理的从设备。应用程序通过OH_UsbManager C接口枚举设备、获取权限、建立UsbPipe通信通道，并通过文件描述符进行底层I/O操作。
+在Host模式下，当前设备作为主机负责数据传输及端口管理，连接的USB设备为被管理的从设备。应用程序通过OH_UsbManager C接口枚举设备、获取权限、建立UsbPipe通信通道，并通过文件描述符进行底层I/O操作。
     
     
      []()[]()     
@@ -109,7 +109,7 @@ HDC配置
      
 HDC（HarmonyOS Device Connector）是为开发人员提供的用于调试的命令行工具，通过该工具可以在Windows/Linux/Mac系统上与真实设备或者模拟器进行交互，详细参考[HDC配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hdc)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/LqvkWJvTRoqFy4fQuLWvYw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/id-7IZxuSI6yQrCWUd8npg/caution_3.0-zh-cn.png)       
        
 "配置环境变量hdc_server_port"和"全局环境变量"为必须操作。
       
@@ -191,7 +191,7 @@ OH_UsbManager_ConnectDevice连接设备时仅需OH_UsbManager_UsbDevice结构体
         
           | OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char *deviceName, OH_UsbManager_PermissionCallback callback, void *userContext)          | 异步请求访问指定USB设备的权限。可能触发系统弹窗请求用户授权，函数立即返回，结果通过回调返回。        
         
-          | OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice *device, OH_UsbManager_UsbPipe *pipe)          | 连接USB设备并打开通信管道。仅需device中的busNum和devAddress字段，其他字段被忽略。返回的管道必须通过OH_UsbManager_ClosePipe关闭。        
+          | OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice *device, OH_UsbManager_UsbPipe *pipe)          | 连接USB设备并打开设备管道。仅需device中的busNum和devAddress字段，其他字段被忽略。返回的管道必须通过OH_UsbManager_ClosePipe关闭。        
         
           | OH_UsbManager_ErrorCode OH_UsbManager_GetFileDescriptor(const OH_UsbManager_UsbPipe *pipe, int32_t *fd)          | 获取已打开USB设备管道的文件描述符。该fd可用于基于ioctl的底层USB传输。        
         
@@ -343,7 +343,7 @@ if (code != OH_USBMANAGER_SUCCESS) {
      []()[]()     
 #### [h2]连接
      
-权限获取后，调用OH_UsbManager_ConnectDevice连接目标USB设备，打开通信管道。连接时仅需OH_UsbManager_UsbDevice结构体中的busNum和devAddress字段，其他字段将被忽略。返回的OH_UsbManager_UsbPipe包含设备的总线号和设备地址，用于后续所有设备操作。
+权限获取后，调用OH_UsbManager_ConnectDevice连接目标USB设备，打开设备管道。连接时仅需OH_UsbManager_UsbDevice结构体中的busNum和devAddress字段，其他字段将被忽略。返回的OH_UsbManager_UsbPipe包含设备的总线号和设备地址，用于后续所有设备操作。
      
 连接成功后，可调用OH_UsbManager_GetFileDescriptor获取设备管道的文件描述符（fd），该fd可用于基于ioctl的底层USB传输操作。
      
@@ -397,7 +397,7 @@ if (code != OH_USBMANAGER_SUCCESS) {
 - select/poll监听：通过文件描述符监听设备数据到达事件，实现异步通知。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/YSamei1YR_WvDrJDViHAbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/QOST45y1RWeocK1UtC_VCg/note_3.0-zh-cn.png)       
        
 底层通信的具体ioctl命令和数据格式取决于USB设备协议和内核驱动实现，开发者需参考相关USB协议规范。
       
@@ -437,7 +437,7 @@ if (code != OH_USBMANAGER_SUCCESS) {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/CP1s8gkWSqWApC0MFT3GXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/HdcYM0UGQkeSrxcsEnax9g/note_3.0-zh-cn.png)       
        
 完整示例代码请参考[USBManager C API Sample](https://gitcode.com/openharmony/applications_app_samples/blob/master/code/DocsSample/USB/USBManagerCApiSample/entry/src/main/cpp/napi_init.cpp)。
       

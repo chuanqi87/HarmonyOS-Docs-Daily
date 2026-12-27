@@ -41,7 +41,7 @@ reason填写内容可参考[权限使用理由的文案内容规范](#权限使�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/3ecIZuTLSKu1AC5-ZOtVWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-0dIk1qQSrqbhGqEEfN98g/note_3.0-zh-cn.png)       
        
 在多HAP场景下，已在[entry](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hap-package)模块中声明的权限，无需在[feature](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hap-package)模块中重复添加，权限将在整个应用中生效。
        
@@ -55,7 +55,7 @@ reason填写内容可参考[权限使用理由的文案内容规范](#权限使�
      
 在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)的requestPermissions标签中声明权限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/_VayNNcRSkeM9UsUWhjwMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/KiJUuoN3T36OPxEzGAbdeg/note_3.0-zh-cn.png)       
        
 下述"name"中填入的权限仅为样例示意。请开发者根据实际需要，参照上表要求填写对应属性。
       
@@ -121,8 +121,6 @@ reason填写内容可参考[权限使用理由的文案内容规范](#权限使�
 反例（未明确告知用户实际使用场景/功能）：使用相机；获取相机权限；需要权限。
        
 反例（权限使用理由和实际调用权限功能不符）：录制音频用于语音聊天；获取蓝牙权限用于多设备之间传输文件。
-       
-如需了解更多权限使用理由的案例讲解，可参考[隐私合规问题小学堂——未同步告知权限的使用目的](https://developer.huawei.com/consumer/cn/forum/topic/0208158494714878699?fid=0102104600515103427)。
       
       
 -        

@@ -121,7 +121,7 @@
      
 系统未成年人模式详细接入体验可参考Account Kit提供的[SampleCode示例工程](https://gitcode.com/HarmonyOS_Samples/accountkit-samplecode-clientdemo-arkts)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/QPGTABsSRDmfemi2P6KoKg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/V7UBrr90QWyh_x9FvcBBow/note_3.0-zh-cn.png)       
        
         
 -          
@@ -165,7 +165,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/pfERNpYLSrqNzTzb21s7UA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Tsz5maM-RXunCBW1shcAhQ/note_3.0-zh-cn.png)       
        
 针对上述场景，建议先调用[canIUse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/syscap#使用caniuse判断syscap是否可调用)接口和[supportMinorsMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-minorsprotection#supportminorsmode)接口来判断当前设备环境是否支持系统的未成年人模式，否则在不支持的设备环境上调用系统未成年人模式相关接口，可能会造成程序崩溃：
        
@@ -212,7 +212,7 @@
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ezYhrBmYQJKd6JknYPBf2Q/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/thNgx3SDSTKn4FNf4VEQiw/caution_3.0-zh-cn.png)         
          
           
 -            
@@ -242,6 +242,6 @@
      []()[]()     
 #### 用户体验设计
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/RKlAcpZOTJqk__vjkNgr9g/zh-cn_image_0000002810364730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zc-P2TBRQvqWrP6rDFr0fA/zh-cn_image_0000002843858599.png)
      
 当应用开启未成年人模式后，建议应用主页样式参考以上UX设计，保障用户体验的一致性。

@@ -10,7 +10,7 @@ request模块给应用提供上传下载文件、后台代理传输的基础功�
 - request暂不支持在Extension中调用。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Nnt_FdEYRnGFfcP969nBtQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/uEhWgeP6Sma1znAghltzVQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -29,15 +29,15 @@ import { request } from '@kit.BasicServicesKit';
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/6FMJhUGtR56h6SY05IZqzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/hdD_9Ta0SKmMpq78CDJieA/note_3.0-zh-cn.png)       
        
 网络类型：下载支持自定义网络类型，可以在[DownloadConfig](#downloadconfig)中通过networkType配置成以下网络类型。
        
-下载任务错误码：下载[on('fail')](#onfail7)事件callback的错误参数、[getTaskInfo](#gettaskinfo9)返回值的failedReason字段取值。
+下载任务错误码：下载[on('fail')](#onfail7)事件callback的错误参数、[getTaskInfo()](#gettaskinfo9)返回值的failedReason字段取值。
        
-下载任务暂停原因：下载相关[getTaskInfo](#gettaskinfo9)返回值的pausedReason字段取值。
+下载任务暂停原因：下载相关[getTaskInfo()](#gettaskinfo9)返回值的pausedReason字段取值。
        
-下载任务状态码：下载相关[getTaskInfo](#gettaskinfo9)返回值的status字段取值。
+下载任务状态码：下载相关[getTaskInfo()](#gettaskinfo9)返回值的status字段取值。
       
      
      
@@ -127,7 +127,7 @@ uploadFile(context: BaseContext, config: UploadConfig): Promise<UploadTask>
      
 系统能力：SystemCapability.MiscServices.Upload
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/vNGJkn48QiqDZ2kHxyhDjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ONCIkvWqTyyIoshkHb4kJQ/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -212,7 +212,7 @@ uploadFile(context: BaseContext, config: UploadConfig, callback: AsyncCallback<U
      
 系统能力：SystemCapability.MiscServices.Upload
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/5D_L1YizSCCTNC2TRWKzqA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/vHXBindxQgOocoHP8iGLkQ/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -293,9 +293,9 @@ upload(config: UploadConfig): Promise<UploadTask>
      
 系统能力：SystemCapability.MiscServices.Upload
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/D_HbaYPGQHOVGlUZjF7iSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/mLhWMArAQ8SGcsb2tQTPFw/note_3.0-zh-cn.png)       
        
-从API version 6开始支持，从API version 9开始废弃。建议使用[request.uploadFile](#requestuploadfile9)替代。
+从API version 6开始支持，从API version 9开始废弃。建议使用[request.uploadFile()](#requestuploadfile9)替代。
       
      
      
@@ -363,9 +363,9 @@ upload(config: UploadConfig, callback: AsyncCallback<UploadTask>): void
      
 系统能力：SystemCapability.MiscServices.Upload
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/KCGfk8V8QM6Tgkwn_zSqAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/0HAeQiCDQaqnmhYJubY-aA/note_3.0-zh-cn.png)       
        
-从API version 6开始支持，从API version 9开始废弃。建议使用[request.uploadFile](#requestuploadfile9)替代。
+从API version 6开始支持，从API version 9开始废弃。建议使用[request.uploadFile()](#requestuploadfile9)替代。
       
      
      
@@ -417,7 +417,7 @@ request.upload(uploadConfig, (err: BusinessError, data: request.UploadTask) => {
      []()[]()     
 #### UploadTask
      
-上传任务，使用下列方法前，需要先获取UploadTask对象，Promise形式通过[request.uploadFile](#requestuploadfile9)获取，callback形式通过[request.uploadFile](#requestuploadfile9-1)获取。
+上传任务，使用下列方法前，需要先获取UploadTask对象，Promise形式通过[request.uploadFile()](#requestuploadfile9)获取，callback形式通过[request.uploadFile()](#requestuploadfile9-1)获取。
     
     
      []()[]()     
@@ -429,7 +429,7 @@ on(type: 'progress', callback: (uploadedSize: number, totalSize: number) => void
      
 系统能力：SystemCapability.MiscServices.Upload
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/K0CB0rODR16RBg0HhhWjVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/s-Gt-2NYQImuxsA5Efu4rA/note_3.0-zh-cn.png)       
        
 应用处于后台时，为满足功耗性能要求，不支持调用此接口进行回调。
       
@@ -801,7 +801,7 @@ delete(): Promise<boolean>
      
 系统能力：SystemCapability.MiscServices.Upload
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/P_wxlUdDRxqfH8pIaiEKVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-gXSdr1ZQJO1K8jWbJ26RQ/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -851,7 +851,7 @@ delete(callback: AsyncCallback<boolean>): void
      
 系统能力：SystemCapability.MiscServices.Upload
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/J_SW1WFBTyO-PLPXeVsg2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/G7PcrnjPTQGlO_co1Htrog/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -903,9 +903,9 @@ remove(): Promise<boolean>
      
 系统能力：SystemCapability.MiscServices.Upload
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/zBLbNslhQauwlz_9_Uyofg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/-dwL-os8SuaEQ5eHWtT1Tw/note_3.0-zh-cn.png)       
        
-从API version 6开始支持，从API version 9开始废弃。建议使用[delete](#delete9)替代。
+从API version 6开始支持，从API version 9开始废弃。建议使用[delete()](#delete9)替代。
       
      
      
@@ -953,9 +953,9 @@ remove(callback: AsyncCallback<boolean>): void
      
 系统能力：SystemCapability.MiscServices.Upload
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/YKz81BqPRNinbB3Ys3v_QQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/jOigaC1DRMKaooVpcAzL8w/note_3.0-zh-cn.png)       
        
-从API version 6开始支持，从API version 9开始废弃。建议使用[delete](#delete9-1)替代。
+从API version 6开始支持，从API version 9开始废弃。建议使用[delete()](#delete9-1)替代。
       
      
      
@@ -1042,7 +1042,7 @@ uploadTask.remove((err: BusinessError, result: boolean) => {
           | responseCode          | number          | 否          | 否          |           
 上传任务返回码。返回0表示上传任务成功，返回其它值表示上传任务未成功完成（包括失败、暂停或停止等），具体请参见下方的返回码表及message参数中的上传任务结果描述信息。
           
-此处推荐使用[request.agent.create](#requestagentcreate10-1)创建上传任务，并获取标准错误码处理异常分支。
+此处推荐使用[request.agent.create()](#requestagentcreate10-1)创建上传任务，并获取标准错误码处理异常分支。
                  
         
           | message          | string          | 否          | 否          | 上传任务结果描述信息。        
@@ -1143,7 +1143,7 @@ downloadFile(context: BaseContext, config: DownloadConfig): Promise<DownloadTask
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/_bxfJJYnSmeUV_aGwAvTQQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/KdKOGAAHQvOOGhk_cA54Lw/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -1225,7 +1225,7 @@ downloadFile(context: BaseContext, config: DownloadConfig, callback: AsyncCallba
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/iH7UBMFiTSWuAvU5HQiH_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ftW6bRhBTDCTRyMlY-gS1A/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -1305,9 +1305,9 @@ download(config: DownloadConfig): Promise<DownloadTask>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/i5qJxLjbQdmjUu4xbuoQVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/_bE--tNyS4-OnSRiqjBf9w/note_3.0-zh-cn.png)       
        
-从API version 6开始支持，从API version 9开始废弃。建议使用[request.downloadFile](#requestdownloadfile9)替代。
+从API version 6开始支持，从API version 9开始废弃。建议使用[request.downloadFile()](#requestdownloadfile9)替代。
       
      
      
@@ -1369,9 +1369,9 @@ download(config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-L_7fKikQOG3EjUK3a8TGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nxMtVD5BQni7nSMIljN2VQ/note_3.0-zh-cn.png)       
        
-从API version 6开始支持，从API version 9开始废弃。建议使用[request.downloadFile](#requestdownloadfile9-1)替代。
+从API version 6开始支持，从API version 9开始废弃。建议使用[request.downloadFile()](#requestdownloadfile9-1)替代。
       
      
      
@@ -1418,7 +1418,7 @@ filePath: 'xxx/xxxxx.hap'}, (err: BusinessError, data: request.DownloadTask) => 
      []()[]()     
 #### DownloadTask
      
-下载任务，使用下列方法前，需要先获取DownloadTask对象，Promise形式通过[request.downloadFile](#requestdownloadfile9)获取，callback形式通过[request.downloadFile](#requestdownloadfile9-1)获取。
+下载任务，使用下列方法前，需要先获取DownloadTask对象，Promise形式通过[request.downloadFile()](#requestdownloadfile9)获取，callback形式通过[request.downloadFile()](#requestdownloadfile9-1)获取。
     
     
      []()[]()     
@@ -1430,7 +1430,7 @@ on(type: 'progress', callback: (receivedSize: number, totalSize: number) => void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/JCadEUggRcCoh-3k8tyRjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/MaxDbjcXQ86DIsw_S9ftNA/note_3.0-zh-cn.png)       
        
 应用处于后台时，为满足功耗性能要求，不支持调用此接口进行回调。
       
@@ -1914,7 +1914,7 @@ delete(): Promise<boolean>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/I3a1GcIcSd2-ch2ufWuYGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/tXJf6bDCTcGiPyX72h_WqA/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -1980,7 +1980,7 @@ delete(callback: AsyncCallback<boolean>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/g58UeGe5QR-TXVU6-0iv6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Dw0ipTH6SPSZTh1PjqwxzA/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -2049,7 +2049,7 @@ getTaskInfo(): Promise<DownloadInfo>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yuMvI3ObRXeGc1D3k57IXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/HjcpMnoiTLmJrk_dogzr_g/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -2116,7 +2116,7 @@ getTaskInfo(callback: AsyncCallback<DownloadInfo>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/NokESRTUSKKDrhzYQXlOeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Rx3Or1T0RbOcExa_mdvYfw/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -2185,7 +2185,7 @@ getTaskMimeType(): Promise<string>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/vb3Ak86KTBK6a6H9QooxaQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/RXZD9cjdQ_a4887oKhZIRw/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -2252,7 +2252,7 @@ getTaskMimeType(callback: AsyncCallback<string>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/goPExxhyT5mRs305fjHkQA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/QAb-lh4GSs2vs8umbdzAXw/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -2315,13 +2315,13 @@ try {
      
 suspend(): Promise<boolean>
      
-暂停下载正在运行中的任务，已暂停的任务可被[restore](#restore9)恢复，使用Promise异步回调。
+暂停下载正在运行中的任务，已暂停的任务可被[restore()](#restore9)恢复，使用Promise异步回调。
      
 需要权限：ohos.permission.INTERNET
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/RsC0vVy6QfOhWW67BzqayQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/djJ9D1bpSF-6OU2LLPU6fg/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -2382,13 +2382,13 @@ try {
      
 suspend(callback: AsyncCallback<boolean>): void
      
-暂停下载正在运行中的任务，已暂停的任务可被[restore](#restore9)恢复，使用callback异步回调。
+暂停下载正在运行中的任务，已暂停的任务可被[restore()](#restore9)恢复，使用callback异步回调。
      
 需要权限：ohos.permission.INTERNET
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/J3NDFkZSTOetAJ-04ojf5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Vis62om6QvqIuC2NImfSAg/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -2457,7 +2457,7 @@ restore(): Promise<boolean>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/odu3BthaToaLyl1oZ5z5rw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/5tjkaNcYTrqWvqsAI2eMWQ/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -2524,7 +2524,7 @@ restore(callback: AsyncCallback<boolean>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/qnSA-jiESZ6WhMC5oShL8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/oE35gh5rRZ29y8L3rWj8Aw/note_3.0-zh-cn.png)       
        
 由于不存在401报错场景，在API version 12中 401 the parameters check fails 这个错误码被移除。
       
@@ -2593,9 +2593,9 @@ remove(): Promise<boolean>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/hpTN9bwbTxGdma4s-ITPPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/rUNs-pr0SpST8fO0xoJa1w/note_3.0-zh-cn.png)       
        
-从API version 6开始支持，从API version 9开始废弃。建议使用[delete](#delete9-2)替代。
+从API version 6开始支持，从API version 9开始废弃。建议使用[delete()](#delete9-2)替代。
       
      
      
@@ -2643,9 +2643,9 @@ remove(callback: AsyncCallback<boolean>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/1rHW55MqS-matWNnis0_lA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/kLSB1VfsSMyAdmjgKLu3yQ/note_3.0-zh-cn.png)       
        
-从API version 6开始支持，从API version 9开始废弃。建议使用[delete](#delete9-3)替代。
+从API version 6开始支持，从API version 9开始废弃。建议使用[delete()](#delete9-3)替代。
       
      
      
@@ -2695,9 +2695,9 @@ query(): Promise<DownloadInfo>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/CzGrXt4oRquHBVY34os8Lw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/EgqRN4TSSKijYlFoB1_KBQ/note_3.0-zh-cn.png)       
        
-从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskInfo](#gettaskinfo9)替代。
+从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskInfo()](#gettaskinfo9)替代。
       
      
      
@@ -2745,9 +2745,9 @@ query(callback: AsyncCallback<DownloadInfo>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/c8361l0KSv22nFv_pwwUIg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/8MhndYmZQVaJKv_DDvCNDg/note_3.0-zh-cn.png)       
        
-从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskInfo](#gettaskinfo9-1)替代。
+从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskInfo()](#gettaskinfo9-1)替代。
       
      
      
@@ -2797,9 +2797,9 @@ queryMimeType(): Promise<string>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ZxI1JDJeSKeZMrR2480Ltg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/oTDTiZyNQlmfyVSJSHy7zQ/note_3.0-zh-cn.png)       
        
-从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskMimeType](#gettaskmimetype9)替代。
+从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskMimeType()](#gettaskmimetype9)替代。
       
      
      
@@ -2847,9 +2847,9 @@ queryMimeType(callback: AsyncCallback<string>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/VUnpIKkNTm6KjGxr2kpTMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/kNYQy5ehR9qLZwizF_AsFg/note_3.0-zh-cn.png)       
        
-从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskMimeType](#gettaskmimetype9-1)替代。
+从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskMimeType()](#gettaskmimetype9-1)替代。
       
      
      
@@ -2899,9 +2899,9 @@ pause(): Promise<void>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/KPVYpjlQTH-OA5imqPzUUQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/PGiOOz0yT3algbTdYomY1w/note_3.0-zh-cn.png)       
        
-从API version 7开始支持，从API version 9开始废弃。建议使用[suspend](#suspend9)替代。
+从API version 7开始支持，从API version 9开始废弃。建议使用[suspend()](#suspend9)替代。
       
      
      
@@ -2949,9 +2949,9 @@ pause(callback: AsyncCallback<void>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/3lv9d_VqRVO1z16bwjOifg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/CuFkZMh8TQ60Fsj1_vnGcA/note_3.0-zh-cn.png)       
        
-从API version 7开始支持，从API version 9开始废弃。建议使用[suspend](#suspend9-1)替代。
+从API version 7开始支持，从API version 9开始废弃。建议使用[suspend()](#suspend9-1)替代。
       
      
      
@@ -3001,9 +3001,9 @@ resume(): Promise<void>
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/wQiy9SWNQW-iwbE5zYyWzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/PVJUegUbTQiSaaMswBDeLA/note_3.0-zh-cn.png)       
        
-从API version 7开始支持，从API version 9开始废弃。建议使用[restore](#restore9)替代。
+从API version 7开始支持，从API version 9开始废弃。建议使用[restore()](#restore9)替代。
       
      
      
@@ -3051,9 +3051,9 @@ resume(callback: AsyncCallback<void>): void
      
 系统能力：SystemCapability.MiscServices.Download
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ooiOpbIGQKSlb71zGpnVYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/AolgsMnsRzuKT411IdAM0w/note_3.0-zh-cn.png)       
        
-从API version 7开始支持，从API version 9开始废弃。建议使用[restore](#restore9-1)替代。
+从API version 7开始支持，从API version 9开始废弃。建议使用[restore()](#restore9-1)替代。
       
      
      
@@ -3126,7 +3126,7 @@ Wi-Fi为非计费网络，数据流量为计费网络。
           | filePath7+          | string          | 否          | 是          |           
 设置下载路径。默认为调用方（即传入的context）对应的缓存路径。默认文件名从url的最后一个"/"后截取。
           
-- FA模型下使用[Context.getCacheDir](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-app-context#contextgetcachedir)方法获取应用存储路径。
+- FA模型下使用[Context.getCacheDir()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-app-context#contextgetcachedir)方法获取应用存储路径。
           
 - Stage模型下使用[Context (Stage模型的上下文基类)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-context)中AbilityContext的类获取文件路径。
                  
@@ -3153,7 +3153,7 @@ Wi-Fi为非计费网络，数据流量为计费网络。
      []()[]()     
 #### DownloadInfo7+
      
-下载任务信息，[getTaskInfo](#gettaskinfo9)接口的回调参数。
+下载任务信息，[getTaskInfo()](#gettaskinfo9)接口的回调参数。
      
 系统能力：SystemCapability.MiscServices.Download
      
@@ -3189,7 +3189,7 @@ Wi-Fi为非计费网络，数据流量为计费网络。
      []()[]()     
 #### agent10+
      
-request.agent提供基于任务的后台上传下载代理能力。开发者通过[request.agent.create](#requestagentcreate10)创建任务并排入队列，通过[Task](#requestagenttask10)对象管理任务生命周期（启动、暂停、恢复、停止、移除）。支持前台和后台两种任务模式：前台任务在应用切到后台一段时间后会显示失败或暂停，后台任务不受影响。支持断点续传、网络条件控制、自动重试、超时控制等特性。与基础的[request.uploadFile](#requestuploadfile9)/[request.downloadFile](#requestdownloadfile9)相比，request.agent提供更完善的任务管理和状态查询能力。
+request.agent提供基于任务的后台上传下载代理能力。开发者通过[request.agent.create()](#requestagentcreate10)创建任务并排入队列，通过[Task](#requestagenttask10)对象管理任务生命周期（启动、暂停、恢复、停止、移除）。支持前台和后台两种任务模式：前台任务在应用切到后台一段时间后会显示失败或暂停，后台任务不受影响。支持断点续传、网络条件控制、自动重试、超时控制等特性。与基础的[request.uploadFile()](#requestuploadfile9)/[request.downloadFile()](#requestdownloadfile9)相比，request.agent提供更完善的任务管理和状态查询能力。
     
     
      []()[]()     
@@ -3584,7 +3584,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
                  
         
           | token          | string          | 否          | 是          |           
-任务令牌。查询带有token的任务需提供token并通过[request.agent.touch](#requestagenttouch10)查询，否则无法查询到指定任务。其最小为8个字节，最大为2048个字节。默认为空。超出范围时任务创建失败并返回错误码。
+任务令牌。查询带有token的任务需提供token并通过[request.agent.touch()](#requestagenttouch10)查询，否则无法查询到指定任务。其最小为8个字节，最大为2048个字节。默认为空。超出范围时任务创建失败并返回错误码。
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
                  
@@ -3683,7 +3683,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Rb8YGA3cRkqjpyxciWbhrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/7mrB6qlKTvGo15Fr0wsrdA/note_3.0-zh-cn.png)       
        
 API version 12及以下版本，只支持串行地尝试连接域名相关IP，且不支持单个IP的连接时间控制，如果DNS返回的首个IP是阻塞的，可能会导致握手超时，进而引发TIMEOUT错误。
       
@@ -3801,7 +3801,7 @@ API version 12及以下版本，只支持串行地尝试连接域名相关IP，�
      []()[]()     
 #### request.agent.TaskInfo10+
      
-查询结果的任务信息数据结构，提供普通查询（通过request.agent.show、request.agent.touch等接口查询）和系统查询（系统应用级别的查询），两种查询方式下字段的可见范围不同。
+查询结果的任务信息数据结构，提供普通查询（通过request.agent.show()、request.agent.touch等接口查询）和系统查询（系统应用级别的查询），两种查询方式下字段的可见范围不同。
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
@@ -3812,13 +3812,13 @@ API version 12及以下版本，只支持串行地尝试连接域名相关IP，�
           | saveas          | string          | 是          | 是          |           
 保存下载文件的路径。默认值为空。
           
-通过[request.agent.show](#requestagentshow10-1)、[request.agent.touch](#requestagenttouch10-1)进行查询。
+通过[request.agent.show()](#requestagentshow10-1)、[request.agent.touch()](#requestagenttouch10-1)进行查询。
                  
         
           | url          | string          | 是          | 是          |           
 任务的url。
           
-- 通过[request.agent.show](#requestagentshow10-1)、[request.agent.touch](#requestagenttouch10-1)进行查询。
+- 通过[request.agent.show()](#requestagentshow10-1)、[request.agent.touch()](#requestagenttouch10-1)进行查询。
                  
         
           | data          | string | Array<[FormItem](#requestagentformitem10)>          | 是          | 是          |           
@@ -3828,7 +3828,7 @@ API version 12及以下版本，只支持串行地尝试连接域名相关IP，�
           
 - 上传时，data是表单项数组Array<FormItem>。
           
-- 通过[request.agent.show](#requestagentshow10-1)、[request.agent.touch](#requestagenttouch10-1)进行查询。
+- 通过[request.agent.show()](#requestagentshow10-1)、[request.agent.touch()](#requestagenttouch10-1)进行查询。
                  
         
           | tid          | string          | 是          | 否          | 任务id。        
@@ -3870,7 +3870,7 @@ API version 12及以下版本，只支持串行地尝试连接域名相关IP，�
           | ctime          | number          | 是          | 否          |           
 创建任务的Unix时间戳（毫秒），由当前设备的系统生成。
           
-说明：使用[request.agent.search](#requestagentsearch10-1)进行查询时，该值需处于[after,before]区间内才可正常查询到任务id，before和after信息详见[Filter](#requestagentfilter10)。
+说明：使用[request.agent.search()](#requestagentsearch10-1)进行查询时，该值需处于[after,before]区间内才可正常查询到任务id，before和after信息详见[Filter](#requestagentfilter10)。
                  
         
           | mtime          | number          | 是          | 否          | 任务状态改变时的Unix时间戳（毫秒），由当前设备的系统生成。        
@@ -3892,7 +3892,7 @@ API version 12及以下版本，只支持串行地尝试连接域名相关IP，�
           | extras          | object          | 是          | 是          |           
 任务的额外部分。默认值为空。
           
-通过[request.agent.show](#requestagentshow10-1)、[request.agent.touch](#requestagenttouch10-1)进行查询。
+通过[request.agent.show()](#requestagentshow10-1)、[request.agent.touch()](#requestagenttouch10-1)进行查询。
                  
              
      
@@ -4095,7 +4095,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
      []()[]()     
 #### request.agent.Task10+
      
-上传或下载任务。使用下列方法前，需要先获取Task对象，Promise形式通过[request.agent.create](#requestagentcreate10-1)获取，callback形式通过[request.agent.create](#requestagentcreate10)获取。
+上传或下载任务。使用下列方法前，需要先获取Task对象，Promise形式通过[request.agent.create()](#requestagentcreate10-1)获取，callback形式通过[request.agent.create()](#requestagentcreate10)获取。
     
     
      []()[]()     
@@ -4107,7 +4107,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/4-ZRG1GnSzS_y6EK40muTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/MCiGPVZuT_amCcO1Dy_Low/note_3.0-zh-cn.png)       
        
 Task对象及其挂载回调函数会在调用remove方法后释放并被系统自动回收。
       
@@ -4135,7 +4135,7 @@ on(event: 'progress', callback: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/1JTde9IIQYSb1dowMEVTbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/2ya0pGjaS5CF6G8VjiDIdA/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4238,7 +4238,7 @@ on(event: 'completed', callback: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/XwbRmkmmTleYuEY_ENS_IA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/opRqI9O7RTeKQU4lZfPRwA/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4335,13 +4335,13 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
      
 on(event: 'failed', callback: (progress: Progress) => void): void
      
-订阅任务失败事件，使用callback异步回调。可通过调用[request.agent.show](#requestagentshow10-1)查看错误原因。
+订阅任务失败事件，使用callback异步回调。可通过调用[request.agent.show()](#requestagentshow10-1)查看错误原因。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/1mb7wqVxS923jywEWABBHQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RwSX1VWVTF2v0HyPCjAINw/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4359,7 +4359,7 @@ on(event: 'failed', callback: (progress: Progress) => void): void
 - 取值为'failed'，表示任务失败，任务失败时触发该事件。
                  
         
-          | callback          | (progress: [Progress](#requestagentprogress10)) => void          | 是          | 回调函数，当任务失败时触发该回调方法。回调参数为progress，包含任务失败时的进度信息，可通过[request.agent.show](#requestagentshow10-1)查看错误原因，详见[Progress](#requestagentprogress10)。        
+          | callback          | (progress: [Progress](#requestagentprogress10)) => void          | 是          | 回调函数，当任务失败时触发该回调方法。回调参数为progress，包含任务失败时的进度信息，可通过[request.agent.show()](#requestagentshow10-1)查看错误原因，详见[Progress](#requestagentprogress10)。        
              
      
      
@@ -4442,7 +4442,7 @@ on(event: 'pause', callback: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/XmAbCFibTnuf0U0lwAoKrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/al5MMz9mSYanUYmsjVflYw/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4542,7 +4542,7 @@ on(event: 'resume', callback: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Dzj9vMqGR-C2SqHCqZSCDw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/sfZYgDvTTTixVvuHXxOXDg/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4647,7 +4647,7 @@ on(event: 'remove', callback: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/fvzLPKCuQSW8JA8r3iFw9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/GqXiBj7yQrq1Sv_wrqDufQ/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4749,7 +4749,7 @@ on(event: 'response', callback: Callback<HttpResponse>): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/RkSUUKPzRR2bu83l_dWSbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/_0qY41_JRjWC96LqoQWr-g/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4844,7 +4844,7 @@ on(event: 'faultOccur', callback: Callback<Faults>): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/CYZqNHDQQgWWK-XICtV4fg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/fJLrLt1TQpOFTjAqOdbRUA/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4939,7 +4939,7 @@ on(event: 'wait', callback: Callback<WaitingReason>): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/hTP0DoGITYCIIFl51dYehA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/wBnH7xpgQjyR8ilO0PKnIw/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5036,7 +5036,7 @@ off(event: 'progress', callback?: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/KPKN44xvRBOQZkqhbNgjWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/oF7LD9R_SUqS04TtOSiNJA/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5147,7 +5147,7 @@ off(event: 'completed', callback?: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/V9xVrDB0T7Svv2VSzwyvYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ccrzpcXqQpa3rSNsOLhV8Q/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5258,7 +5258,7 @@ off(event: 'failed', callback?: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/_lLnSoSRSkWzo2qZG_cfig/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/4tZ5mg46Qp-eWBsFoLqCNA/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5367,7 +5367,7 @@ off(event: 'pause', callback?: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/aHiKUOqiQYuNxDfEc-FtPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/aMzAvkQNQGyTuFpHpvrIVQ/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5470,7 +5470,7 @@ off(event: 'resume', callback?: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/RfVt5SLZTvuM7pzXK4HCdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/od_89Ub5SBa-zEUk9iDb1A/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5573,7 +5573,7 @@ off(event: 'remove', callback?: (progress: Progress) => void): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/DBjXXoqBSkq-bWXlSyFKwA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-6eOhSGNSsy0ysgjaUH_CQ/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5678,7 +5678,7 @@ off(event: 'response', callback?: Callback<HttpResponse>): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/KhdJphOzREOo5lE_dCP1fA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/rbvzjPpTRAKBARkNiQzGDQ/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5781,7 +5781,7 @@ off(event: 'faultOccur', callback?: Callback<Faults>): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/4BtGQ9Z_TEWup-33X8_IAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/qKdXyEQbTOuksmj7NsvLTA/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5884,7 +5884,7 @@ off(event: 'wait', callback?: Callback<WaitingReason>): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Hiho4FQFSX2NDwe094MGjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/yl_j1sOsSgKMp-_1CwTKQg/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5999,7 +5999,7 @@ start(callback: AsyncCallback<void>): void
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/OjceKxYpReSRhMUScQgxGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/tDtqsNXzQlmet7CNr4Qp4g/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6099,7 +6099,7 @@ start(): Promise<void>
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/TfF_xk8WRd--JhgPf2AcCg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/pKkNHxaURgKzlTnYXnChww/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6181,7 +6181,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
      
 pause(callback: AsyncCallback<void>): void
      
-暂停任务，可以暂停正在等待/正在运行/正在重试的任务，已暂停的任务可被[resume](#resume10)恢复。使用callback异步回调。
+暂停任务，可以暂停正在等待/正在运行/正在重试的任务，已暂停的任务可被[resume()](#resume10)恢复。使用callback异步回调。
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
@@ -6272,7 +6272,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
      
 pause(): Promise<void>
      
-暂停任务，可以暂停正在等待/正在运行/正在重试的任务，已暂停的任务可被[resume](#resume10)恢复。使用Promise异步回调。
+暂停任务，可以暂停正在等待/正在运行/正在重试的任务，已暂停的任务可被[resume()](#resume10)恢复。使用Promise异步回调。
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
@@ -6559,7 +6559,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
      
 stop(callback: AsyncCallback<void>): void
      
-停止任务，可以停止正在运行/正在等待/正在重试的任务，已停止的任务可被[start](#start10)恢复。使用callback异步回调。
+停止任务，可以停止正在运行/正在等待/正在重试的任务，已停止的任务可被[start()](#start10)恢复。使用callback异步回调。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -6646,7 +6646,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
      
 stop(): Promise<void>
      
-停止任务，可以停止正在运行/正在等待/正在重试的任务，已停止的任务可被[start](#start10)恢复。使用Promise异步回调。
+停止任务，可以停止正在运行/正在等待/正在重试的任务，已停止的任务可被[start()](#start10)恢复。使用Promise异步回调。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -6802,7 +6802,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
      
 create(context: BaseContext, config: Config, callback: AsyncCallback<Task>): void
      
-创建需要上传或下载的任务，并将其排入队列。支持HTTP/HTTPS协议，使用callback异步回调。创建任务后，需要调用[start](#start10)方法启动任务，任务才会开始运行。
+创建需要上传或下载的任务，并将其排入队列。支持HTTP/HTTPS协议，使用callback异步回调。创建任务后，需要调用[start()](#start10)方法启动任务，任务才会开始运行。
      
 需要权限：ohos.permission.INTERNET
      
@@ -6810,7 +6810,7 @@ create(context: BaseContext, config: Config, callback: AsyncCallback<Task>): voi
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/b5LdtKFYQ8iChGCzuyO5Pw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/8JzmcyQiQIGwYxrcpUYC2g/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6909,7 +6909,7 @@ request.agent.create(context, config, async (err: BusinessError, task: request.a
      
 create(context: BaseContext, config: Config): Promise<Task>
      
-创建需要上传或下载的任务，并将其排入队列。支持HTTP/HTTPS协议，使用Promise异步回调。创建任务后，需要调用[start](#start10)方法启动任务，任务才会开始运行。
+创建需要上传或下载的任务，并将其排入队列。支持HTTP/HTTPS协议，使用Promise异步回调。创建任务后，需要调用[start()](#start10)方法启动任务，任务才会开始运行。
      
 需要权限：ohos.permission.INTERNET
      
@@ -6917,7 +6917,7 @@ create(context: BaseContext, config: Config): Promise<Task>
      
 系统能力：SystemCapability.Request.FileTransferAgent
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/01GQpxn4SoSY-7-KjCcONw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/jI4rmsdWTWOfPg9aOZ0i2Q/note_3.0-zh-cn.png)       
        
 示例中context的获取方式请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -7734,7 +7734,7 @@ deleteGroup(gid: string): Promise<void>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | gid          | string          | 是          | 目标分组id。与创建的任务分组ID保持一致，即使用[request.agent.createGroup](#requestagentcreategroup15)接口成功创建任务分组时的返回值。        
+          | gid          | string          | 是          | 目标分组id。与创建的任务分组ID保持一致，即使用[request.agent.createGroup()](#requestagentcreategroup15)接口成功创建任务分组时的返回值。        
              
      
      

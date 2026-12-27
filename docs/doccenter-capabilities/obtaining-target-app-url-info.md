@@ -179,7 +179,7 @@ scheme://host:port/path
 appurl://www.example.com/path1
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/UU9XPlhaR3u1NAwiURcGfw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/1WVDkiiSQ6OOxG5Y8u03Dw/note_3.0-zh-cn.png)         
          
           
 - 不同应用的bundleName和URL配置可能因版本不同而有所变化。
@@ -197,7 +197,7 @@ appurl://www.example.com/path1
        
 以下为通过[UIAbilityContext.openLink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#openlink12)接口拉起目标应用的完整示例。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/A-_BwKqwRai0lSp0Pq0F6g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/N-3jrHLeTeidFsjwzXMvAQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -252,4 +252,4 @@ struct SpecifiedPage {
        
 图1 拉起目标应用演示
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/lgY8w6BoTYOwScmGautOEA/zh-cn_image_0000002810522968.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/cUdHs31yRPilDCXfmlgQZQ/zh-cn_image_0000002843856849.gif)

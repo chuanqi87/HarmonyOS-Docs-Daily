@@ -59,7 +59,7 @@ OH_Drawing_TextBlobDestroy(textBlob);
 OH_Drawing_FontDestroy(font);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/OBsK7oEASS6GCphkvrqJPw/zh-cn_image_0000002810524612.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/UcJ3RvlVSmqBMQmL1tsk9g/zh-cn_image_0000002815738714.jpg)
     
     
      []()[]()     
@@ -104,7 +104,7 @@ OH_Drawing_FontDestroy(font);
 OH_Drawing_PenDestroy(pen);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/_fNXS-DVTiqDnZStFyY2yg/zh-cn_image_0000002838484545.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/lt2KdOXhQeWgwbuNe_ML1A/zh-cn_image_0000002815578744.jpg)
     
     
      []()[]()     
@@ -156,7 +156,7 @@ OH_Drawing_PenDestroy(pen);
 OH_Drawing_BrushDestroy(brush);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/eZqIrN7fSK6yj3Uhf1fXCA/zh-cn_image_0000002810364618.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/sS-5XjUMTnePwNAbh4_3EA/zh-cn_image_0000002843858487.png)
     
     
      []()[]()     
@@ -205,7 +205,7 @@ OH_Drawing_PointDestroy(startPt);
 OH_Drawing_PointDestroy(endPt);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/yqNoJxjRTweli46RoeKSug/zh-cn_image_0000002838524515.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/8QXdqgvhQDC_dEMbuRysng/zh-cn_image_0000002843778507.jpg)
     
     
      []()[]()     
@@ -239,11 +239,11 @@ OH_Drawing_FontDestroy(font);
                
           | 未跟随主题字体的效果图          | 跟随主题字体的效果图（不同主题字体显示效果不同，此处仅示意）        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/9E9XnxXMRleQfGKFQVG31Q/zh-cn_image_0000002838524505.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/1qbzUG5cR3KqJjVcq6f9Ew/zh-cn_image_0000002810524604.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/19lpt3q9QLq3OFpEYAW1kw/zh-cn_image_0000002843778497.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0_Fbaj-2QeyamqVKxG4bXg/zh-cn_image_0000002815738706.jpg)        
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/dhm0V-eZT4mp7IolG_GwMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/MNuUzi_QSLScpdTNuo9ONw/note_3.0-zh-cn.png)       
        
 需要在应用入口文件（默认工程中为EntryAbility.ets）中重写onConfigurationUpdate函数，以响应切换主题字体的操作，确保切换后页面能够及时刷新并生效。具体实现可参考[使用主题字体（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/theme-font-c)。
       
@@ -280,7 +280,7 @@ for (int i = 0; i < strLen; ++i) {
 OH_Drawing_FontDestroy(font);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/o1IKE6r4RQKdlb9SRiQr_Q/zh-cn_image_0000002838484537.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/imEiQlxeQIy2DiWGBI7iSA/zh-cn_image_0000002815578736.jpg)
      
 进阶场景：绘制带字体特征的字符。
      
@@ -312,9 +312,9 @@ OH_Drawing_FontFeaturesDestroy(features);
 OH_Drawing_FontDestroy(font);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/m3zi14G3RzO3p8IaF0n9pw/zh-cn_image_0000002810364610.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/5M0d1OtQQWa-Z-LB49m_Iw/zh-cn_image_0000002843858479.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/fBzVH6uFQhGi1BmBjpivwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/j-7q3AccQSmBMqa8v_VnEg/note_3.0-zh-cn.png)       
        
 如果 OH_Drawing_CanvasDrawSingleCharacterWithFeatures 与 OH_Drawing_FontMeasureSingleCharacter 混合使用，或者 OH_Drawing_CanvasDrawSingleCharacter 与 OH_Drawing_FontMeasureSingleCharacterWithFeatures 混合使用，字体绘制可能会重叠。
       
@@ -328,7 +328,7 @@ OH_Drawing_FontDestroy(font);
      
 当需要注意字符覆盖范围、或需要在一段文本中混用多种语言时，即可使用本节介绍的支持字体回退的接口。[单字绘制](#单字绘制)也具备字体回退能力，适用于逐字符渲染场景；本节介绍的是字块创建、字形转换与文本测量场景下的字体回退接口。详细的API介绍请参考[drawing_text_blob.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-text-blob-h)和[drawing_font.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-font-h)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZPiQ8yceQjKBC1bjJ0TRsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/u_M5ls_tReSkbeb0yoV8Lg/note_3.0-zh-cn.png)       
        
 从API版本26.0.1开始，新增字体回退功能。
       
@@ -378,7 +378,7 @@ OH_Drawing_TypefaceDestroy(typeface);
                
           | 使用不回退接口OH_Drawing_TextBlobCreateFromString()的效果图          | 使用回退接口OH_Drawing_TextBlobCreateFromStringWithFallback()的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/u9n85TI-TKi5HkKBW7ymhw/zh-cn_image_0000002810524614.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/kF1PaJMnQzymmSqe7cDzgQ/zh-cn_image_0000002838484547.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/yTKeBH1zSh6SBEOhLJVDRA/zh-cn_image_0000002815738716.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Rv3t2sv_QzqTfHJMtmduBw/zh-cn_image_0000002815578746.png)        
              
      
      
@@ -419,7 +419,7 @@ OH_Drawing_TypefaceDestroy(typeface);
                
           | 使用不回退接口OH_Drawing_TextBlobCreateFromText()的效果图          | 使用回退接口OH_Drawing_TextBlobCreateFromTextWithFallback()的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/PuDG-8o0TEiRWg6dAPQAKw/zh-cn_image_0000002810364620.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/3bujPwy7SSif2ZBGh3NNwg/zh-cn_image_0000002838524517.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/murQtmUwTjWUvJk7JCK_kA/zh-cn_image_0000002843858489.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/f5vSrJrBS9WPsUYMgMHX5A/zh-cn_image_0000002843778509.png)        
              
      
      
@@ -479,11 +479,11 @@ OH_Drawing_TypefaceDestroy(typeface);
                
           | 使用不回退接口OH_Drawing_TextBlobCreateFromPosText()的效果图          | 使用回退接口OH_Drawing_TextBlobCreateFromPosTextWithFallback()的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/EXB3dtC0RZGdn-4ClrF0_g/zh-cn_image_0000002810524616.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/nn7fxytfRmun8X8cCMzyew/zh-cn_image_0000002838484549.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/npSBNNqnS5SNG4vMSG1f3w/zh-cn_image_0000002815738718.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/OD3GnE9OREa2R4uedfEYMA/zh-cn_image_0000002815578748.png)        
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/VXy3W3R4R_umjniaRXn96Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/TCfPfXnDQimszfwGGImIOg/note_3.0-zh-cn.png)       
        
 使用字块数组等资源后，请调用对应的销毁接口及时释放，避免内存泄漏；具体接口请参考[drawing_text_blob.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-text-blob-h)。
       
@@ -545,7 +545,7 @@ OH_Drawing_FontDestroy(font);
                
           | 使用不回退接口OH_Drawing_FontTextToGlyphs()的效果图          | 使用回退接口OH_Drawing_FontTextToGlyphsWithFallback()的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/GOSla3D6R6-_mSo7WfJaYQ/zh-cn_image_0000002810364622.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/c3H9Io0uR0CcpKPO2Vz4cw/zh-cn_image_0000002838524519.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/8MLgpSILQzmY_lqMGvxKbg/zh-cn_image_0000002843858491.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/zQMYVEe7RaWx5NyJLdEY0g/zh-cn_image_0000002843778511.png)        
              
      
      

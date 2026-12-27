@@ -49,7 +49,7 @@ struct Index {
      
 预期动画效果：绿色矩形从长宽100变为200，字符串从Hello World变为Hello ArkUI。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/TBPBcIM4Tj6icCQvgDLoHw/zh-cn_image_0000002838523077.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/f8duzWwuQLCjnsdr_TtpNA/zh-cn_image_0000002815577310.gif)
      
 V1迁移V2
      
@@ -91,7 +91,7 @@ struct Index {
      
 由于当前animateTo与V2的刷新机制不兼容，执行动画前的额外修改未生效，实际显示的动画效果如下图所示：绿色矩形从长宽50变为200，字符串从Hello变为Hello ArkUI。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/5Zkjgv5MSlOFJOGgay9u_g/zh-cn_image_0000002810363178.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/LsXJP7kpTsedF_YLhX3xWw/zh-cn_image_0000002815737280.gif)
     
     
      []()[]()     

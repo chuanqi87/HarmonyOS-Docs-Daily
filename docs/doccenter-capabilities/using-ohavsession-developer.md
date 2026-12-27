@@ -45,7 +45,7 @@ OH_AVSession_Create(SESSION_TYPE_AUDIO, "testsession", "com.example.application"
 OH_AVSession_Activate(avsession);
 ```
        
-AVSession_Type包含如下四种类型：
+AVSession_Type包含如下五种类型：
        
         
 - SESSION_TYPE_AUDIO
@@ -55,6 +55,8 @@ AVSession_Type包含如下四种类型：
 - SESSION_TYPE_VOICE_CALL
         
 - SESSION_TYPE_VIDEO_CALL
+        
+- SESSION_TYPE_PHOTO
        
       
       
@@ -132,7 +134,7 @@ delete playbackPosition;
 -        
 注册播控命令事件监听，便于响应用户通过媒体会话控制方，例如播控中心下发的播控命令。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/2ZTQR2pgTLCl4XNLMxiJSg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/l_LA0wvOSceVJjbTD8HbAQ/note_3.0-zh-cn.png)         
          
           
 -            

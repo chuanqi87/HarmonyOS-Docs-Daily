@@ -714,7 +714,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/39niaEDmSVC_CaDIUxRtbA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/kJjH7psJT_ye7ppuULIrPg/note_3.0-zh-cn.png) 
 
 
 - options.mode的默认值为normal，消息仅在网页后退或组件销毁时才送达；调用ArkTS方法并立即获取结果，必须显式指定realtime。
@@ -861,9 +861,9 @@ struct AtomicPage {
  
 方式三：通过src传递参数。
  
-在ArkTS页面执行完方法后，将结果通过src参数传递给H5页面，具体请参考[通过src传递参数](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/web-upgraded-to-atomicserviceweb#section122027399717)。
+在ArkTS页面执行完方法后，将结果通过src参数传递给H5页面，具体请参考[通过src传递参数](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/web-upgraded-to-atomicserviceweb#通过src传递参数)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/jO2-FER6RsGiB8w-2BLcqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/d-Beu0WQTL6JAMgnwfV4IA/note_3.0-zh-cn.png) 
 
 src不支持通过状态变量（例如@State）动态更新地址，参数需在AtomicServiceEnhancedWeb组件构造时一次性给定，结果变化时应重建组件。请勿在url参数中传递敏感信息，敏感信息建议通过服务端对接的方式获取。
  

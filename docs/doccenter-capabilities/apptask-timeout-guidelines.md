@@ -11,7 +11,7 @@
  
 任务超时检测主要包括主线程超时检测和任务执行超时检测，二者均可使用HiCollie实现自定义时长来对开发者选择的业务逻辑进行主动检测，主线程超时也可采用默认时长进行检测。详见：[HiCollie使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hicollie-guidelines-ndk)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KdhGIc3HRZa1XK2W_np-9Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/9iM_dB0jTdqG3mU9SaPNXQ/note_3.0-zh-cn.png) 
  
 [AppFreeze（应用冻屏）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines)相比任务超时检测，主要是由系统侧提供周期性检测逻辑，无需开发者感知和适配。
   
@@ -57,7 +57,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/1vcpte-MTxikr7YCCRsTgw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/tE3oP-LGSVWql4cRD2Qazw/caution_3.0-zh-cn.png) 
  
 边界值（主线程处理时长等于450ms）不触发任何采集流程。
   
@@ -73,15 +73,15 @@
   
 （1）第1轮检测到主线程处理超时（主线程处理时长 > 150ms），开始执行堆栈采集，每隔150ms采集1次堆栈，共采集10次堆栈，第11轮收集堆栈并上报事件，结束检测。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/8vhLaPgTS0CTznKa2C2ziA/zh-cn_image_0000002838524283.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1IQb8wANQAmJdp8QNtLZ0w/zh-cn_image_0000002843778275.png)
   
 （2）第1轮未检测到主线程处理超时（主线程处理时长 < 150ms），第2轮检测到主线程处理超时（主线程处理时长 > 150ms），开始执行堆栈采集流程，每隔150ms采集1次，共采集10次堆栈，第12轮收集堆栈并上报事件，结束检测。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/dAppkIkCT_ueeaOwpnsMYA/zh-cn_image_0000002810524382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/JOWLFDVgSrmRxbMFWzCRtA/zh-cn_image_0000002815738484.png)
   
 （3）前2轮均未检测到主线程处理超时（主线程处理时长 < 150ms），结束检测。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/sKkH94KIS-yr18mS7LhI8A/zh-cn_image_0000002838484315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ipwEBx5PTSe-E6v4jcRl1g/zh-cn_image_0000002815578514.png)
   
 
 - 
@@ -91,11 +91,11 @@ trace采集流程
   
 （1）20轮均未检测到主线程处理超时（主线程处理时长 < 150ms），无trace文件生成，结束检测。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/-xtNrJk_QxSbjVRGoiczaA/zh-cn_image_0000002810364388.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/4Az575lDRDKC2EF4Ciq3NQ/zh-cn_image_0000002843858257.png)
   
 （2）20轮检测至少有一轮检测发生主线程处理超时（主线程处理时长 > 150ms），生成trace文件并上报事件，结束检测。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/qnprkE07QuKl6TAMRYngng/zh-cn_image_0000002838524285.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/h9jBqwhgRIiJD5B7HixxrA/zh-cn_image_0000002843778277.png)
   
 
  
@@ -262,7 +262,7 @@ result结果为1203，表示触发失败，原因是触发次数超过限制。
  
 检测原理如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/thU8QHJxRem7yCkoxRWJdg/zh-cn_image_0000002810524384.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/QsgbUS1cRom4BCavAQASLA/zh-cn_image_0000002815738486.png)
  
   
 []()[]()

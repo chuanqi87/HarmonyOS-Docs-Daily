@@ -4,7 +4,7 @@
 # 使用XComponent实现画中画功能开发 (ArkTS)
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/P6Z7JDFtTZCCUoNOGwjd-w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/GkBXaZZxQoyFHYdlAeiVgA/note_3.0-zh-cn.png) 
  
 
 - 从API version 12开始，支持使用XComponent实现画中画功能开发。
@@ -377,4 +377,4 @@ stopPip() {
  
 以上示例代码对应的示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/jhIpkQyhQAm2PkxRu7Qa4Q/zh-cn_image_0000002838483885.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/kAsyoYo4TGiORy_zphzbRA/zh-cn_image_0000002815578084.gif)

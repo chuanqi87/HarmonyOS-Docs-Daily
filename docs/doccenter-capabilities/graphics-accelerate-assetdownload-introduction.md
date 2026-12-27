@@ -33,7 +33,7 @@
        
 用户在应用市场安装游戏后、或在应用市场更新游戏后，在游戏未启动状态下，若检测到该游戏有资源包需要更新，将自动触发资源包下载。用户下拉通知栏，实时查看资源包下载进度。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/ilihxbFKQDCuQV41yeElCg/zh-cn_image_0000002838484607.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/L_lkIO5zQfuvuhZnRnXzwQ/zh-cn_image_0000002815578806.gif)
       
       
 -        
@@ -41,7 +41,7 @@
        
 待用户设备满足闲时条件时，在游戏未启动状态下，若检测到上次更新资源包未完成，或该游戏有新的资源包需要更新，将自动触发资源包下载。用户下拉通知栏，实时查看资源包下载进度。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/olZDa-CvSXC5DWrj7gVtEg/zh-cn_image_0000002810364680.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/X2t4nYsHTm2PK5TBA-JneA/zh-cn_image_0000002843858549.gif)
       
      
     
@@ -51,7 +51,7 @@
      
 用户在应用市场安装游戏后、或在应用市场更新游戏后，在游戏未启动状态下，若检测到该游戏有资源包需要更新，将自动触发资源包下载。用户下拉通知栏，实时查看资源包下载进度。在下载过程中点击游戏App，游戏接管未完成的下载任务。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/iZkOLwgjRYKcp01Q3znRwQ/zh-cn_image_0000002838524577.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/xSQEOh6LSf2udxC_oflkpw/zh-cn_image_0000002843778569.gif)
     
     
      []()[]()     
@@ -59,13 +59,13 @@
      
 用户点击游戏App，若检测到上次更新资源包未完成，或该游戏有新的资源包需要更新，游戏将接续执行未完成的下载任务或提交新的下载任务。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/65zpYMBPSgyeio-Jax7x5w/zh-cn_image_0000002810524676.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/dPsd14haQZ-4YkUs_PEFAQ/zh-cn_image_0000002815738778.gif)
     
     
      []()[]()     
 #### [h2]应用前台切应用后台下载资源包
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/F-fzhTRGQFaIG34R5d2Wzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/OjbfJbXPTAim4WNjIvDsrg/note_3.0-zh-cn.png)       
        
 需要与[dataTransfer类型的长时任务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)协同使用。
       
@@ -73,7 +73,7 @@
      
 应用前台下载资源包的过程中，将游戏切至后台，资源包下载任务不中断。用户下拉通知栏，实时查看资源包下载进度。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Zh9mOMXYQ7KfONsZCfDerg/zh-cn_image_0000002838484609.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/mmMwyo6ZS0y0P8n58EoowA/zh-cn_image_0000002815578808.gif)
     
     
      []()[]()     

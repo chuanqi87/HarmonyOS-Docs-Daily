@@ -80,10 +80,10 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/f_RonVItQP2LR62KK0vZLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/T1PmIfPxT0OzwOw2EXlOyw/note_3.0-zh-cn.png) 
  
 background-position仅支持背景图片的移动，不支持背景颜色（background-color）。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/pURj2sT3Q2KRpciT_MBJtQ/zh-cn_image_0000002810363920.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/OTkuTsvyRWC6CK2_diGkXg/zh-cn_image_0000002843857789.gif)

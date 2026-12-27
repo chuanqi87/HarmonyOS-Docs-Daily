@@ -55,7 +55,7 @@ HarmonyOS SDK版本: HarmonyOS 6.0.0 Beta1 SDK及以上。
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/AUFCpGPhR8e2nlNn3cIzfQ/zh-cn_image_0000002810364256.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/UGk9wIwuRzCCLPMRM58fHA/zh-cn_image_0000002843858125.jpg)
      
 流程说明：
      
@@ -121,7 +121,7 @@ HarmonyOS SDK版本: HarmonyOS 6.0.0 Beta1 SDK及以上。
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Lg7cCYtWR6uSgMkky-8zUQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/ptAh3DWLTYa4mlJeTUbBIw/note_3.0-zh-cn.png)       
        
         
 -          

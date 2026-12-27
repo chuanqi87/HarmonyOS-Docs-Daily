@@ -4,7 +4,7 @@
 # Enums
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/zZgrFZ9eRmuZhtsoFtX3PQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/BD6BPnQ7Rbms_Jt49R5Bkw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -43,63 +43,63 @@ r : 如果4个通道（透明度、红、绿、蓝）的计算方式相同，用
 
  | 名称  | 值  | 说明  | 示意图 
   
- | CLEAR  | 0  | 清除模式，r = 0，设置为全透明。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/LurDpSALSXyTEPAb6Vj0Uw/zh-cn_image_0000002838526911.png) 
+ | CLEAR  | 0  | 清除模式，r = 0，设置为全透明。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/o6a4mXmKRdydEYpCCqReMQ/zh-cn_image_0000002815581142.png) 
  
- | SRC  | 1  | r = s，result的4个通道都等于source的4个通道，即结果等于源。使用源像素替换目标像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/ZxQhh7IvTpOElR-ac78x7A/zh-cn_image_0000002810527008.png) 
+ | SRC  | 1  | r = s，result的4个通道都等于source的4个通道，即结果等于源。使用源像素替换目标像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/t__Oh3eCQTSKdGGK-GXmSA/zh-cn_image_0000002843860883.png) 
  
- | DST  | 2  | r = d，result的4个通道都等于destination的4个通道，即结果等于目标。保持目标像素不变。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/HpiWcJJ6QNOQKxmus5lQvQ/zh-cn_image_0000002838486941.png) 
+ | DST  | 2  | r = d，result的4个通道都等于destination的4个通道，即结果等于目标。保持目标像素不变。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Lpcpje0QT7uab3N67QM8kQ/zh-cn_image_0000002843780905.png) 
  
- | SRC_OVER  | 3  | r = s + (1 - sa) * d，在目标像素上方绘制源像素，考虑源像素的透明度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/I9VdK78nSBWDmgY0ru_3lA/zh-cn_image_0000002810367014.png) 
+ | SRC_OVER  | 3  | r = s + (1 - sa) * d，在目标像素上方绘制源像素，考虑源像素的透明度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/UGTQTuWZRAuhjK7Qy-8pFw/zh-cn_image_0000002815741114.png) 
  
- | DST_OVER  | 4  | r = d + (1 - da) * s，在源像素上方绘制目标像素，考虑目标像素的透明度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/SH_RLMwSR5qjGg_hu4kY0w/zh-cn_image_0000002838526913.png) 
+ | DST_OVER  | 4  | r = d + (1 - da) * s，在源像素上方绘制目标像素，考虑目标像素的透明度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/SXiyC_MdQmqYOX_UKzpcrQ/zh-cn_image_0000002815581144.png) 
  
- | SRC_IN  | 5  | r = s * da，仅保留源像素与目标不透明部分的交集。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/KdezUwYmQWmo1pwRCNt16Q/zh-cn_image_0000002810527010.png) 
+ | SRC_IN  | 5  | r = s * da，仅保留源像素与目标不透明部分的交集。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/qVHIiB9GQAOxbVzRjG57qg/zh-cn_image_0000002843860885.png) 
  
- | DST_IN  | 6  | r = d * sa，仅保留目标像素与源不透明部分的交集。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/e7LxCh8DSOayKWj10pWoXA/zh-cn_image_0000002838486943.png) 
+ | DST_IN  | 6  | r = d * sa，仅保留目标像素与源不透明部分的交集。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/1RjkJ8E7QsOJD-cTANOmPg/zh-cn_image_0000002843780907.png) 
  
- | SRC_OUT  | 7  | r = s * (1 - da)，保留源像素中不与目标重叠的部分。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/jEiUFXDCSeWVbdcZezSS0w/zh-cn_image_0000002810367016.png) 
+ | SRC_OUT  | 7  | r = s * (1 - da)，保留源像素中不与目标重叠的部分。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Ie-51mDbTHyx0p9C1tl-IA/zh-cn_image_0000002815741116.png) 
  
- | DST_OUT  | 8  | r = d * (1 - sa)，保留目标像素中不与源重叠的部分。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/iLrIGd-pS-OgDUqNtKiM1w/zh-cn_image_0000002838526915.png) 
+ | DST_OUT  | 8  | r = d * (1 - sa)，保留目标像素中不与源重叠的部分。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/jN0eL5C4TEmqsH9xQU4HLQ/zh-cn_image_0000002815581146.png) 
  
- | SRC_ATOP  | 9  | r = s * da + d * (1 - sa)，源像素覆盖在目标像素上，仅在目标不透明部分显示源像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/3jooo098SYa8xLoNWvGNhA/zh-cn_image_0000002810527012.png) 
+ | SRC_ATOP  | 9  | r = s * da + d * (1 - sa)，源像素覆盖在目标像素上，仅在目标不透明部分显示源像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/odG4pSO2RQuKxKXT_qeqHw/zh-cn_image_0000002843860887.png) 
  
- | DST_ATOP  | 10  | r = d * sa + s * (1 - da)，目标像素覆盖在源像素上，仅在源不透明部分显示目标像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/0WVXo_gdTyO8bY7NhPRIfg/zh-cn_image_0000002838486945.png) 
+ | DST_ATOP  | 10  | r = d * sa + s * (1 - da)，目标像素覆盖在源像素上，仅在源不透明部分显示目标像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/paXEtQtgTZaCuNZz7h8kqg/zh-cn_image_0000002843780909.png) 
  
- | XOR  | 11  | r = s * (1 - da) + d * (1 - sa)，仅显示源像素和目标像素中不重叠的部分。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/xRN9pTlkRT2JBr6a-AGeRg/zh-cn_image_0000002810367018.png) 
+ | XOR  | 11  | r = s * (1 - da) + d * (1 - sa)，仅显示源像素和目标像素中不重叠的部分。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/jr6jI3eJRP-3Dyp3Bwkk-Q/zh-cn_image_0000002815741118.png) 
  
- | PLUS  | 12  | r = min(s + d, 1)，源和目标像素的颜色值相加。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/5ccroyW7Quq6vndOe30whA/zh-cn_image_0000002838526917.png) 
+ | PLUS  | 12  | r = min(s + d, 1)，源和目标像素的颜色值相加。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PlN44-UuS6eAGf4zLEuNWw/zh-cn_image_0000002815581148.png) 
  
- | MODULATE  | 13  | r = s * d，源和目标像素的颜色值相乘。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/iMvVZF9MTqKmBvJgPCmwHg/zh-cn_image_0000002810527014.png) 
+ | MODULATE  | 13  | r = s * d，源和目标像素的颜色值相乘。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Rox6JV0_R4O7ycBMhf_q7w/zh-cn_image_0000002843860889.png) 
  
- | SCREEN  | 14  | 滤色模式，r = s + d - s * d，反转源和目标像素的颜色值，相乘后再反转，结果通常更亮。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/_3-MWJ_-TCWUuX2N1hlXCA/zh-cn_image_0000002838486947.png) 
+ | SCREEN  | 14  | 滤色模式，r = s + d - s * d，反转源和目标像素的颜色值，相乘后再反转，结果通常更亮。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/RQbBoTS5QqiOd8I8QX79oA/zh-cn_image_0000002843780911.png) 
  
- | OVERLAY  | 15  | 叠加模式，根据目标像素的亮度，选择性地应用MULTIPLY或SCREEN模式，增强对比度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/uWColUr_QX2TrjIbqVmgUQ/zh-cn_image_0000002810367020.png) 
+ | OVERLAY  | 15  | 叠加模式，根据目标像素的亮度，选择性地应用MULTIPLY或SCREEN模式，增强对比度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/R2QF_qCUTLuHExm7EEQmBA/zh-cn_image_0000002815741120.png) 
  
- | DARKEN  | 16  | 变暗模式，rc = s + d - max(s * da, d * sa), ra = s + (1 - sa) * d，取源和目标像素中较暗的颜色值。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/psL81ibkQmu8k11FtePRqg/zh-cn_image_0000002838526919.png) 
+ | DARKEN  | 16  | 变暗模式，rc = s + d - max(s * da, d * sa), ra = s + (1 - sa) * d，取源和目标像素中较暗的颜色值。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/iR4F0T4SQt6GrlizYss0aQ/zh-cn_image_0000002815581150.png) 
  
- | LIGHTEN  | 17  | 变亮模式，rc = s + d - min(s * da, d * sa), ra = s + (1 - sa) * d，取源和目标像素中较亮的颜色值。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/xGiEJcNxQE-wGOClsFh8FQ/zh-cn_image_0000002810527016.png) 
+ | LIGHTEN  | 17  | 变亮模式，rc = s + d - min(s * da, d * sa), ra = s + (1 - sa) * d，取源和目标像素中较亮的颜色值。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/UrsvP-eTSfG0uWjZY0rXmg/zh-cn_image_0000002843860891.png) 
  
- | COLOR_DODGE  | 18  | 颜色减淡模式，通过减小对比度使目标像素变亮以反映源像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/jLk3LYayQVm3gx0BninypA/zh-cn_image_0000002838486949.png) 
+ | COLOR_DODGE  | 18  | 颜色减淡模式，通过减小对比度使目标像素变亮以反映源像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/NNoLxj6_SFSFEZC6KQms8Q/zh-cn_image_0000002843780913.png) 
  
- | COLOR_BURN  | 19  | 颜色加深模式，通过增加对比度使目标像素变暗以反映源像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/eHUgpz2HSh2HrAUSDkkhwg/zh-cn_image_0000002810367022.png) 
+ | COLOR_BURN  | 19  | 颜色加深模式，通过增加对比度使目标像素变暗以反映源像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/og8z-es5RlqvIhJEiry4-Q/zh-cn_image_0000002815741122.png) 
  
- | HARD_LIGHT  | 20  | 强光模式，根据源像素的亮度，选择性地应用MULTIPLY或SCREEN模式。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/v3PDmJHfRQ-NulHCOF01Pg/zh-cn_image_0000002838526921.png) 
+ | HARD_LIGHT  | 20  | 强光模式，根据源像素的亮度，选择性地应用MULTIPLY或SCREEN模式。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CuXcRu_qT_OBrakhrte4sA/zh-cn_image_0000002815581152.png) 
  
- | SOFT_LIGHT  | 21  | 柔光模式，根据源像素的亮度，柔和地变亮或变暗目标像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/LYkJu4pxQpmykejjlgwZkg/zh-cn_image_0000002810527018.png) 
+ | SOFT_LIGHT  | 21  | 柔光模式，根据源像素的亮度，柔和地变亮或变暗目标像素。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/PQ8hvCntSdar-mXcqFYxww/zh-cn_image_0000002843860893.png) 
  
- | DIFFERENCE  | 22  | 差值模式，rc = s + d - 2 * (min(s * da, d * sa)), ra = s + (1 - sa) * d，计算源和目标像素颜色值的差异。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/i11g6sQTQO-8Hhk83eM3uw/zh-cn_image_0000002838486951.png) 
+ | DIFFERENCE  | 22  | 差值模式，rc = s + d - 2 * (min(s * da, d * sa)), ra = s + (1 - sa) * d，计算源和目标像素颜色值的差异。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZblVAlInRZq7txUBFCsOEg/zh-cn_image_0000002843780915.png) 
  
- | EXCLUSION  | 23  | 排除模式，rc = s + d - 2 * (s * d), ra = s + (1 - sa) * d，类似于DIFFERENCE，但对比度较低。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/dL4-6cNNQ06gsazdaJAa3w/zh-cn_image_0000002810367024.png) 
+ | EXCLUSION  | 23  | 排除模式，rc = s + d - 2 * (s * d), ra = s + (1 - sa) * d，类似于DIFFERENCE，但对比度较低。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Y2AkHSp9SaCT3RS7FEtUuA/zh-cn_image_0000002815741124.png) 
  
- | MULTIPLY  | 24  | 正片叠底，r = s * (1 - da) + d * (1 - sa) + s * d，源和目标像素的颜色值相乘，结果通常更暗。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/P8WcMEyzT_mBhckUwfvNxA/zh-cn_image_0000002838526923.png) 
+ | MULTIPLY  | 24  | 正片叠底，r = s * (1 - da) + d * (1 - sa) + s * d，源和目标像素的颜色值相乘，结果通常更暗。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/AGxCD_aNT-qieevBMU0hQA/zh-cn_image_0000002815581154.png) 
  
- | HUE  | 25  | 色相模式，使用源像素的色相，目标像素的饱和度和亮度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/AM-bFQMiQ8iJLVaMy4Bu4Q/zh-cn_image_0000002810527020.png) 
+ | HUE  | 25  | 色相模式，使用源像素的色相，目标像素的饱和度和亮度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/rHN9XDjEQ0-4tksGSC38yg/zh-cn_image_0000002843860895.png) 
  
- | SATURATION  | 26  | 饱和度模式，使用源像素的饱和度，目标像素的色相和亮度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/VHOo6td7QlqTUN2wwk77jw/zh-cn_image_0000002838486953.png) 
+ | SATURATION  | 26  | 饱和度模式，使用源像素的饱和度，目标像素的色相和亮度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/kQyHpMjpR5ew9mo2Kr578Q/zh-cn_image_0000002843780917.png) 
  
- | COLOR  | 27  | 颜色模式，使用源像素的色相和饱和度，目标像素的亮度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/megMKb5xQj2qDGnti3vYUw/zh-cn_image_0000002810367026.png) 
+ | COLOR  | 27  | 颜色模式，使用源像素的色相和饱和度，目标像素的亮度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/YWV-7e9SS6ylRrMyhZLGoA/zh-cn_image_0000002815741126.png) 
  
- | LUMINOSITY  | 28  | 亮度模式，使用源像素的亮度，目标像素的色相和饱和度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/LzpSJ5h1QBCgydBqsYU1QQ/zh-cn_image_0000002838526925.png) 
+ | LUMINOSITY  | 28  | 亮度模式，使用源像素的亮度，目标像素的色相和饱和度。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/zmkvMjiTS3uVMm6IjF4bZA/zh-cn_image_0000002815581156.png) 
   
  
  
@@ -251,13 +251,13 @@ r : 如果4个通道（透明度、红、绿、蓝）的计算方式相同，用
 
  | 名称  | 值  | 说明  | 示意图 
   
- | DIFFERENCE  | 0  | 将指定区域裁剪（取差集）。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/bP4jETItSZOAtb4TajMZ6g/zh-cn_image_0000002810527022.png) 
+ | DIFFERENCE  | 0  | 将指定区域裁剪（取差集）。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/26OG6g8-SEmTKUGR9vQV9A/zh-cn_image_0000002843860897.png) 
  
- | INTERSECT  | 1  | 将指定区域保留（取交集）。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/NhUDD9DiQWem-2zVKOcRyQ/zh-cn_image_0000002838486955.png) 
+ | INTERSECT  | 1  | 将指定区域保留（取交集）。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/EoP6usslTWOqdIa8isLMeA/zh-cn_image_0000002843780919.png) 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/stAKKLliQgO0LRpcAxpVDw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Qrtm1hiqT0arCcLRy_cXAw/note_3.0-zh-cn.png) 
  
 示意图展示了以INTERSECT方式裁剪一个矩形后，使用不同枚举值继续裁剪一个圆形的结果，绿色区域为最终的裁剪区域。
   
@@ -321,9 +321,9 @@ r : 如果4个通道（透明度、红、绿、蓝）的计算方式相同，用
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/7vYujSDHTj6FIMHbq3b8sA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/OYsKHqFzTrinrH6dxj5gyA/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/vx7bALlLQQ2nvCnJsvsFJw/zh-cn_image_0000002810367028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/AIKswaH1SISkGA19l28GPQ/zh-cn_image_0000002815741128.png)
  
 如图所示圆环为路径，箭头指示路径的方向，p为区域内任意一点，蓝色线条为点p出发的射线，黑色箭头所指为对应填充规则下使用蓝色填充路径的结果。WINDING填充规则下，射线与路径的交点计数为2，不为0，点p被涂色；EVEN_ODD填充规则下，射线与路径的相交次数为2，是偶数，点p不被涂色。
   
@@ -355,7 +355,7 @@ r : 如果4个通道（透明度、红、绿、蓝）的计算方式相同，用
 
 字型边缘效果类型枚举。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Kx29o4F_RmGM421ZOLx-pA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/vkZew19zTqm3X33Y8_r0MA/note_3.0-zh-cn.png) 
  
 FontEdging不支持位图字体（如点阵字体、emoji等）。
   
@@ -501,11 +501,11 @@ FontEdging不支持位图字体（如点阵字体、emoji等）。
 
  | 名称  | 值  | 说明  | 示意图 
   
- | MITER_JOIN  | 0  | 转角类型为尖角，如果折线角度比较小，则尖角会很长，需要使用限制值（miter limit）进行限制。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/8gh4SvA9R8C0PqHw96OVUw/zh-cn_image_0000002838526927.png) 
+ | MITER_JOIN  | 0  | 转角类型为尖角，如果折线角度比较小，则尖角会很长，需要使用限制值（miter limit）进行限制。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/VuZ2TwlqSn6n9d_cpna9jg/zh-cn_image_0000002815581158.png) 
  
- | ROUND_JOIN  | 1  | 转角类型为圆头。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/eXqxV_FhTReNmHpDE-DT5Q/zh-cn_image_0000002810527024.png) 
+ | ROUND_JOIN  | 1  | 转角类型为圆头。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/VKp4YU0HTCqggVKOzE81OA/zh-cn_image_0000002843860899.png) 
  
- | BEVEL_JOIN  | 2  | 转角类型为平头。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/EfPha1hORx2sl8l-E4_KbQ/zh-cn_image_0000002838486957.png) 
+ | BEVEL_JOIN  | 2  | 转角类型为平头。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/AL3U_4iCTGujG7ypyMLAuQ/zh-cn_image_0000002843780921.png) 
   
  
  
@@ -521,11 +521,11 @@ FontEdging不支持位图字体（如点阵字体、emoji等）。
 
  | 名称  | 值  | 说明  | 示意图 
   
- | FLAT_CAP  | 0  | 没有线帽样式，线条头尾端点处横切。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/AhwZbW9_Qp-ze2vfaolH1Q/zh-cn_image_0000002810367030.jpg) 
+ | FLAT_CAP  | 0  | 没有线帽样式，线条头尾端点处横切。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/uk0ymJi2Qi6I3n6exRkoDA/zh-cn_image_0000002815741130.jpg) 
  
- | SQUARE_CAP  | 1  | 线帽的样式为方框，线条的头尾端点处多出一个方框，方框宽度和线段一样宽，高度是线段宽度的一半。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/2DUDs8-YRUet40P4ZvZhvg/zh-cn_image_0000002838526929.jpg) 
+ | SQUARE_CAP  | 1  | 线帽的样式为方框，线条的头尾端点处多出一个方框，方框宽度和线段一样宽，高度是线段宽度的一半。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/rrf84IUXSx6TzrADPMDIMQ/zh-cn_image_0000002815581160.jpg) 
  
- | ROUND_CAP  | 2  | 线帽的样式为圆弧，线条的头尾端点处多出一个半圆弧，半圆的直径与线段宽度一致。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/rOOGxlZOThSFfwVxmF91mA/zh-cn_image_0000002810527026.jpg) 
+ | ROUND_CAP  | 2  | 线帽的样式为圆弧，线条的头尾端点处多出一个半圆弧，半圆的直径与线段宽度一致。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/dB7Nwf-qSPCH2c_gdvmRzg/zh-cn_image_0000002843860901.jpg) 
   
  
  
@@ -541,13 +541,13 @@ FontEdging不支持位图字体（如点阵字体、emoji等）。
 
  | 名称  | 值  | 说明  | 示意图 
   
- | NORMAL  | 0  | 全面模糊，外圈边缘和内部实体一起模糊。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/6Tqcj6DdQKCw9aileN7VEQ/zh-cn_image_0000002838486959.png) 
+ | NORMAL  | 0  | 全面模糊，外圈边缘和内部实体一起模糊。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/1YdtmCo5ThaDtrIsHCoJuA/zh-cn_image_0000002843780923.png) 
  
- | SOLID  | 1  | 内部实体不变，只模糊外圈边缘部分。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ds0ImWQVS26s60bN8MTUJQ/zh-cn_image_0000002810367032.png) 
+ | SOLID  | 1  | 内部实体不变，只模糊外圈边缘部分。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/1n4AKTHTQN-N2N4Ty7gr5Q/zh-cn_image_0000002815741132.png) 
  
- | OUTER  | 2  | 只有外圈边缘模糊，内部实体完全透明。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/TQWlZ5UdRyKaQaQlOITD4A/zh-cn_image_0000002838526931.png) 
+ | OUTER  | 2  | 只有外圈边缘模糊，内部实体完全透明。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/j_ne-Qo9TwuilgX0l0jFrQ/zh-cn_image_0000002815581162.png) 
  
- | INNER  | 3  | 只有内部实体模糊，外圈边缘清晰。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/L7lf3pv8Qi2Sf5wTIHa42Q/zh-cn_image_0000002810527028.png) 
+ | INNER  | 3  | 只有内部实体模糊，外圈边缘清晰。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/1rXE_47oS1eJxYkQgmAO0w/zh-cn_image_0000002843860903.png) 
   
  
  
@@ -585,21 +585,21 @@ FontEdging不支持位图字体（如点阵字体、emoji等）。
 
  | 名称  | 值  | 说明  | 示意图 
   
- | DIFFERENCE  | 0  | 两个区域的相减操作，从第一个区域中减去第二个区域。适用于需要裁剪掉特定区域的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/LZwNQK2IRi2jsOmEn_5xWg/zh-cn_image_0000002838486961.png) 
+ | DIFFERENCE  | 0  | 两个区域的相减操作，从第一个区域中减去第二个区域。适用于需要裁剪掉特定区域的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/GoPEN-xqRmGxZQ_OC1HQSg/zh-cn_image_0000002843780925.png) 
  
- | INTERSECT  | 1  | 两个区域的相交操作，保留两个区域重叠的部分。适用于需要获取公共区域的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/p4mDNCB5StW9f6Z_a1ArPQ/zh-cn_image_0000002810367034.png) 
+ | INTERSECT  | 1  | 两个区域的相交操作，保留两个区域重叠的部分。适用于需要获取公共区域的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/jTakGhcYQHaQ_XIQdSVxug/zh-cn_image_0000002815741134.png) 
  
- | UNION  | 2  | 两个区域的联合操作，合并两个区域的所有部分。适用于需要合并区域的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/e4qSyrEoSwONDmQ13wo01Q/zh-cn_image_0000002838526933.png) 
+ | UNION  | 2  | 两个区域的联合操作，合并两个区域的所有部分。适用于需要合并区域的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/vZjYyZmJQ12D_YurRGT6bw/zh-cn_image_0000002815581164.png) 
  
- | XOR  | 3  | 两个区域的异或操作，保留两个区域不重叠的部分。适用于需要获取非重叠区域的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/2HZGgcTBRFye-9AZ_eaX5w/zh-cn_image_0000002810527030.png) 
+ | XOR  | 3  | 两个区域的异或操作，保留两个区域不重叠的部分。适用于需要获取非重叠区域的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/yc19MezzQoSzkYYpWtglhg/zh-cn_image_0000002843860905.png) 
  
- | REVERSE_DIFFERENCE  | 4  | 两个区域的反向相减操作，从第二个区域中减去第一个区域。适用于需要反向裁剪的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/RDdglROERgyLBJ2oJtmPVA/zh-cn_image_0000002838486963.png) 
+ | REVERSE_DIFFERENCE  | 4  | 两个区域的反向相减操作，从第二个区域中减去第一个区域。适用于需要反向裁剪的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/p6etqLYUSam_q6k4Pbz3QQ/zh-cn_image_0000002843780927.png) 
  
- | REPLACE  | 5  | 两个区域替换操作，用第二个区域完全替换第一个区域。适用于需要完全覆盖的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Nl4AGLelQRae2cp1McpN7w/zh-cn_image_0000002810367036.png) 
+ | REPLACE  | 5  | 两个区域替换操作，用第二个区域完全替换第一个区域。适用于需要完全覆盖的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YcKPmCCMQ5SQuy2kOoeNmA/zh-cn_image_0000002815741136.png) 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/jOPLrT_jSeKk5aMwnZORpQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/7n-Jb2WDTs2vz3pawL9UIg/note_3.0-zh-cn.png) 
  
 示意图展示了一个以红色区域为基础，使用不同枚举值与另一个蓝色区域合并后获得的结果，其中绿色区域为最终得到的区域。
   
@@ -639,8 +639,8 @@ FontEdging不支持位图字体（如点阵字体、emoji等）。
 
  | 名称  | 值  | 说明  | 示意图 
   
- | TRIANGLES_VERTEXMODE  | 0  | 顶点按顺序每三个一组，分别构成独立的三角形。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/yUft69EFQPSTF8pxnl0iXw/zh-cn_image_0000002838526935.png) 
+ | TRIANGLES_VERTEXMODE  | 0  | 顶点按顺序每三个一组，分别构成独立的三角形。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/EKJcJp_WTIm9otdWv3nzVg/zh-cn_image_0000002815581166.png) 
  
- | TRIANGLESSTRIP_VERTEXMODE  | 1  | 连续的三角形共享一条边，对于连续表面效率高。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Ecm2-p8fTCGp71mnfBNosw/zh-cn_image_0000002810527032.png) 
+ | TRIANGLESSTRIP_VERTEXMODE  | 1  | 连续的三角形共享一条边，对于连续表面效率高。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/P3v-cwwWQmi1IpmNIMArTg/zh-cn_image_0000002843860907.png) 
  
- | TRIANGLESFAN_VERTEXMODE  | 2  | 所有三角形共享一个顶点。适用于绘制圆形/扇形的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MoVqvHN1TPuMmS4P8hKmdQ/zh-cn_image_0000002838486965.png)
+ | TRIANGLESFAN_VERTEXMODE  | 2  | 所有三角形共享一个顶点。适用于绘制圆形/扇形的场景。  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/PET1yY_STxuJHtOQOnX14Q/zh-cn_image_0000002843780929.png)

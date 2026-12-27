@@ -83,13 +83,13 @@ Worker拥有独立的运行环境，每个Worker线程和主线程一样拥有�
  
 图 1 Worker工作原理
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/szxcj9F0Sh-LAysqJy1Nsg/zh-cn_image_0000002838522913.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/dKtyILbEQge9laWpU4OK5w/zh-cn_image_0000002815577146.png)
  
 在多核的情况下（下图中的CPU 1和CPU 2能同时工作），多个Worker线程（下图中的Worker thread1和Worker thread2）可以同时执行，因此Worker线程做到了真正的并发，如下图所示：
  
 图 2 多核CPU下Worker并发原理图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ReedQx8OTvaWxYD8bT4AzA/zh-cn_image_0000002810523008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/LiGWdA6TQQmMr97fnEQBpA/zh-cn_image_0000002843856889.png)
  
   
 []()[]()
@@ -99,7 +99,7 @@ TaskPool在Worker之上实现了调度器和Worker线程池，无需管理生命
  
 图 3 TaskPool工作原理图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/sM7mXJMPTayx42x95l4wHQ/zh-cn_image_0000002838482943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/p_wn_OAbS2WwxQDb3ZPLBg/zh-cn_image_0000002843776907.png)
  
   
 []()[]()
@@ -181,9 +181,9 @@ TaskPool在Worker之上实现了调度器和线程池，随着任务数的增多
  
 图 4 ArkTS图片编辑效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/oNfVA9HRQSOTWqH3sBbhjw/zh-cn_image_0000002810363016.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/WJqEg9J5S1uSDXAp2yU3-A/zh-cn_image_0000002815737118.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/crcyvMV2RKGE657Z9Cqqfg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/mlX7d0vCR7O5WomTdcnZZg/note_3.0-zh-cn.png) 
  
 
 - 本文中对TaskPool的实验均是在配置了高优先级（taskpool.Priority.HIGH）模式下进行的。
@@ -362,8 +362,8 @@ TaskPool提供了比较简洁的API接口，开发者只需把任务方法、参
 
 - 
 根据图片编辑类型分别处理。
-    
-```ts
+      
+```TypeScript
 // ImageEditTaskPool/entry/src/main/ets/view/AdjustContentView.ets
 async sliderChange(value: number, mode: SliderChangeMode) {
   // ...
@@ -380,7 +380,7 @@ async sliderChange(value: number, mode: SliderChangeMode) {
         px.writeBufferToPixelsSync(buffer);
       } catch (err) {
         let error = err as BusinessError;
-        hilog.error(0x0000, TAG, `${error.code}, ${error.message}`);
+        hilog.error(0x0000, TAG, '%{public}s', `${error.code}, ${error.message}`);
       }
     }
 
@@ -390,7 +390,7 @@ async sliderChange(value: number, mode: SliderChangeMode) {
         px.opacitySync(opacity);
       } catch (err) {
         let error = err as BusinessError;
-        hilog.error(0x0000, TAG, `${error.code}, ${error.message}`);
+        hilog.error(0x0000, TAG, '%{public}s', `${error.code}, ${error.message}`);
       }
     }
     // ...
@@ -401,7 +401,7 @@ async sliderChange(value: number, mode: SliderChangeMode) {
 
 - 
 根据任务数拆分任务，并把任务放进任务组里面，调用TaskPool的execute()接口将TaskGroup任务组中的每个任务放入线程池中，系统会根据第二个参数任务优先级进行调度执行。TaskGroup任务组内的每个任务的执行顺序会与执行结果数组中的顺序保持一致。将任务组的执行结果（数组内多个任务的处理结果）合并并返回给主线程。
-    
+      
 ```TypeScript
 private async execImageProcessing(buffer: ArrayBuffer, type: AdjustId, value: number): Promise<ArrayBuffer> {
   const buffers = splitArrayBuffer(buffer, 240);
@@ -410,12 +410,12 @@ private async execImageProcessing(buffer: ArrayBuffer, type: AdjustId, value: nu
     return mergeArrayBuffers(await taskpool.execute(group, taskpool.Priority.HIGH) as ArrayBuffer[]);
   } catch (err) {
     let error = err as BusinessError;
-    hilog.error(0x0000, TAG, `${error.code}, ${error.message}`);
+    hilog.error(0x0000, TAG, '%{public}s', `${error.code}, ${error.message}`);
     return buffer;
   }
 }
 ```
-    
+      
 ```TypeScript
 /**
  * Each task processes a portion of the pixel data and adds the task to the task group.
@@ -433,7 +433,7 @@ function splitTask(buffers: ArrayBuffer[], type: AdjustId, value: number): taskp
         type: type
       });
     } catch (err) {
-      hilog.error(0x0000, 'AdjustContentView', 'Failed to add the task: ', JSON.stringify(err) ?? '');
+      hilog.error(0x0000, TAG, 'Failed to add the task: %{public}s', JSON.stringify(err) ?? '');
     }
   }
   return group;
@@ -504,11 +504,11 @@ TaskPool与Worker都具有转移控制权、深拷贝两种方式，Worker不支
  
 图 5 中载模型下Worker与TaskPool耗时对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/lfEMUQ_1TM2wD_FAQrYU0A/zh-cn_image_0000002838522915.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/FLktKM8mTvaC_T9b9ttbiw/zh-cn_image_0000002815577148.png)
  
 图 6 重载模型下TaskPool与Worker耗时对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Y8L8GyFNRFav3CenyGD2DQ/zh-cn_image_0000002810523010.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/sp8lYft8R52DknuvvMwJmQ/zh-cn_image_0000002843856891.png)
  
 从模型实验数据可以看出：
  
@@ -542,11 +542,11 @@ TaskPool与Worker都具有转移控制权、深拷贝两种方式，Worker不支
  
 图 7 中载模型下TaskPool与Worker运行时内存占用对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/9ZvFOzUJSxeLtKwtOX8Q7w/zh-cn_image_0000002838482945.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/P5jGZ6YKSiSXTEbDnRS1PA/zh-cn_image_0000002843776909.png)
  
 图 8 重载模型下TaskPool与Worker运行时内存占用对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/OHKgYOVSSI62fIH_KkgPxw/zh-cn_image_0000002810363018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/8LTmOy5hSPOgGmIM2Ch_ng/zh-cn_image_0000002815737120.png)
  
 从以上实验数据可以看出：
  

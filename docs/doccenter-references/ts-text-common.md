@@ -4,7 +4,7 @@
 # 文本组件公共接口
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/s10JCD-8RcijFzxC-KugpA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/kZXhUf4QSkS9V34Wmfx-4Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -53,7 +53,7 @@
      
 布局管理器对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/U_yAd3ASRpegx3cIKdvTKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/D76xsrnQTcCQREfI-iJsdw/note_3.0-zh-cn.png)       
        
 文本内容变更后，需等待布局完成才可获取到最新的布局信息。
       
@@ -78,7 +78,7 @@ getLineCount(): number
      
 获取组件内容的总行数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/rvQ9At-iTyuvsCV7hI3IMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/sJIOu00eQOqOtH5BKLa9Ug/note_3.0-zh-cn.png)       
        
 文本内容变更后，需等待布局完成才可获取到最新的总行数。
       
@@ -106,7 +106,7 @@ getGlyphPositionAtCoordinate(x: number, y: number): PositionWithAffinity
      
 获取较为接近给定坐标的字符位置信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_pFqQU98R2qNrJ971uMj3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/lsqUVLf_RV6W0hurzAHMOQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -162,7 +162,7 @@ getCharacterPositionAtCoordinate(x: number, y: number): PositionWithAffinity | u
      
 获取距离指定坐标最近的字符的位置信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/q2zOz2unRkSg4Br7k8DlVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/b4WfhkYDRmOsEdiaI90f6Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -220,7 +220,7 @@ getCharacterPositionAtCoordinate(x: number, y: number, encoding?: TextEncoding):
      
 根据指定编码类型，获取距离指定坐标最近的字符位置信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/XrPrnIJJQhWc9Sci6dB_Mw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/KAnFX3SEQjuBoWrNMIDYrQ/note_3.0-zh-cn.png)       
        
 文本内容变更后，需等待布局完成才可获取到最新的位置信息。
       
@@ -278,7 +278,7 @@ getGlyphRangeForCharacterRange(charRange: [TextRange](#textrange12)): Array<[Tex
      
 根据给定的文本字符范围来获取范围内的字形范围，以及实际的字符范围。本接口的字符偏移量为UTF-8编码。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/b1b1S872QB2CehNCNXrlCg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/09BnVKeYReCiwCAbKq5O3Q/note_3.0-zh-cn.png)       
        
 文本内容变更后，需等待布局完成才可获取到最新的字形范围信息。
       
@@ -338,7 +338,7 @@ getGlyphRangeForCharacterRange(charRange: TextRange, encoding?: TextEncoding): A
      
 根据指定编码类型和文本字符范围，获取字形范围以及实际的字符范围。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/u72Nsid6S9CozJl1dzcufQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/WAJygtzgRkyGxBL_Bwd6Gw/note_3.0-zh-cn.png)       
        
 文本内容变更后，需等待布局完成才可获取到最新的字形范围信息。
       
@@ -410,7 +410,7 @@ getCharacterRangeForGlyphRange(glyphRange: [TextRange](#textrange12)): Array<[Te
      
 根据给定的文本字形范围来获取范围内的字符范围，以及实际的字形范围。本接口的字符偏移量为UTF-8编码。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/8pNbnG30TTaMRkrf0pl9lQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/GIUupeKeSJqPFNMkt3Rqqg/note_3.0-zh-cn.png)       
        
 文本内容变更后，需等待布局完成才可获取到最新的字符范围信息。
       
@@ -470,7 +470,7 @@ getCharacterRangeForGlyphRange(glyphRange: TextRange, encoding?: TextEncoding): 
      
 根据指定编码类型和文本字形范围，获取字符范围以及实际的字形范围。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/aOyqO2fZTe6laBMsF4JlWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/iht2mVawTuy5-pQJ-3TdbQ/note_3.0-zh-cn.png)       
        
 文本内容变更后，需等待布局完成才可获取到最新的字符范围信息。
       
@@ -542,7 +542,7 @@ getLineMetrics(lineNumber: number): LineMetrics
      
 获取指定行的行信息、文本样式信息、以及字体属性信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Bsf9zci1R3mR3QkmeRskvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7p_bDR6HSEqYi34KK4tWCg/note_3.0-zh-cn.png)       
        
 文本内容变更后，需等待布局完成才可获取到最新的行信息。
       
@@ -584,7 +584,7 @@ getRectsForRange(range: TextRange, widthStyle: RectWidthStyle, heightStyle: Rect
      
 根据给定的矩形区域宽度样式和高度样式，获取文本中任意区间范围内的字符或占位符所占的绘制区域信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/I0ONpUjNTtSYZyNaNeUMSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/JQ32htAfStCeMSkaiFAOIg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -780,7 +780,7 @@ getRectsForRange(range: TextRange, widthStyle: RectWidthStyle, heightStyle: Rect
     
     
      []()[]()     
-#### [h2]of
+#### [h2]of12+
      
 static of(id: ResourceStr): TextMenuItemId
      
@@ -812,7 +812,7 @@ static of(id: ResourceStr): TextMenuItemId
     
     
      []()[]()     
-#### [h2]equals
+#### [h2]equals12+
      
 equals(id: TextMenuItemId): boolean
      

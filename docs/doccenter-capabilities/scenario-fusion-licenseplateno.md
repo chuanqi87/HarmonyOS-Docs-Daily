@@ -8,7 +8,7 @@
  
 在填写车牌号表单场景时，智能填充可从用户的历史表单输入和华为账号中提供输入建议，开发者可以参考如下代码进行开发。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Uv_zZLPjSDma-Gk1lIJw-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/yO3P1mSXQ8CondB3Cgfh_w/note_3.0-zh-cn.png) 
  
 从API版本26.0.0开始，支持华为账号数据源。
   
@@ -17,7 +17,7 @@
 []()[]()
 #### 效果图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/2KOnBx_ZR8KQ3FjEk-DwMw/zh-cn_image_0000002810525152.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/GXDftub9QAqzbShmxQ3zlw/zh-cn_image_0000002843859027.png)
  
   
 []()[]()

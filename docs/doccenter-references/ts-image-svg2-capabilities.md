@@ -175,7 +175,7 @@ SVG图源颜色默认解析格式从#ARGB变更为符合SVG标准规范的#RGBA�
      
 当Image组件的SVG图源使用十六进制格式的颜色时，颜色默认解析格式从#ARGB变更为符合SVG标准规范的#RGBA，涉及的SVG属性包括fill、stroke、stopColor、stop-color。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/50H7akoCTaOaaiPPwYCHyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/67r8fsF4R5WqYC9Fl0W9HA/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置[objectFit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-movingphotoview#objectfit)参数。
       
@@ -198,13 +198,13 @@ SVG图源属性设置8位十六进制格式的颜色时，示例图源和效果�
           
 例如fill="#ff000030"的矩形显示效果。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/_fHGWtDmQV2BQsoxIGh2ag/zh-cn_image_0000002838485903.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/bExAKcbRQxSYkRG4tcJRgQ/zh-cn_image_0000002843779865.png)
                    |           
 系统会把8位的十六进制颜色当#RGBA格式解析并显示。
           
 例如fill="#ff000030"的矩形显示效果。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/P89XqlX8TtqIpwfwyHRFUA/zh-cn_image_0000002810365976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/N1wranSkSSGWkpU9HKGzqQ/zh-cn_image_0000002815740074.png)
                  
              
      
@@ -226,13 +226,13 @@ SVG图源属性设置7位十六进制格式的颜色时，示例图源和效果�
           
 例如fill="#BB88990"的矩形显示效果。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/E8cKajsPTjqspNKE-r7IbA/zh-cn_image_0000002838525875.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/qhSyYg68QIy447XYh8qj5g/zh-cn_image_0000002815580104.png)
                    |           
 系统会把7位十六进制颜色解析成默认黑色并显示。
           
 例如fill="#BB88990"的矩形显示效果。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/HgmNuYgiTZOdw9O43y0reg/zh-cn_image_0000002810525972.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/S1K3nnCSRtmfmgoxdo8S3A/zh-cn_image_0000002843859847.png)
                  
              
      
@@ -254,13 +254,13 @@ SVG图源属性设置4位十六进制格式的颜色时，示例图源和效果�
           
 例如fill="#0000"的矩形显示效果。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/4dhxgbfIQEKb92t_i0KAvg/zh-cn_image_0000002838485905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/W7Ef43C4RB2VFaiLJ9G12A/zh-cn_image_0000002843779867.png)
                    |           
 系统会把4位的十六进制颜色当#RGBA解析并显示。
           
 例如fill="#0000"的矩形显示效果（全透明）。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/hRVOvBWkQ5Os-mMPLrDv0g/zh-cn_image_0000002810365978.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/VEorjjSpSQ-zZTCianbo-w/zh-cn_image_0000002815740076.png)
                  
              
      
@@ -271,7 +271,7 @@ SVG图源属性设置4位十六进制格式的颜色时，示例图源和效果�
      
 严格校验filter滤镜/clip-path裁剪路径/mask遮罩引用的URL类型，避免引用类型不匹配。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/eiqQ3N_9QPaKd5sNAZCamA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ERH3ekmaQ1CjgUf9WwaIhg/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -314,7 +314,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 Image组件的[colorFilter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#colorfilter9)属性从只对stroke边框生效调整为对整个SVG图源生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/O-f_hBlATuKD6pyohCJ8jA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ITKw3x2KSqCqrVcmL_KBSQ/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -324,14 +324,14 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 原始图源          | 提升前          | 提升后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/iTe7CMPHRJeB34HSEN3IRw/zh-cn_image_0000002838525877.png)          |           
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/-rUF0UoMQuGob0VEyMNHAw/zh-cn_image_0000002815580106.png)          |           
 Image组件的colorFilter属性只对图源的stroke边框起作用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/_-1Yj__vRrikG1yOolnZgA/zh-cn_image_0000002810525974.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/L67c5nZvThqE-h84zH0eGg/zh-cn_image_0000002843859849.png)
                    |           
 Image组件的colorFilter属性对整个SVG图源起作用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/qPXjHKWfQwyRLqS5lslhFg/zh-cn_image_0000002838485907.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/R7jcO2ooTk-8fOMpAMqLUQ/zh-cn_image_0000002843779869.png)
                  
              
      
@@ -377,7 +377,7 @@ struct Index {
      
 当SVG图源中元素的fill属性为none时，Image组件的[fillColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#fillcolor20)属性从填充颜色变更为不填充颜色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/UYCVbY4gTE6Vc8E4J6khdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/TU5VbwfOTuKTFeCue-X0Cg/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -390,11 +390,11 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
           |           
 Image组件的fillColor属性只对SVG图源中fill='none'的元素仍然填充颜色。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/8EiTz5NxQEKb2bX3z3W12w/zh-cn_image_0000002810365980.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/39EOgkxnQ1C9wnJTJD8KNA/zh-cn_image_0000002815740078.png)
                    |           
 Image组件的fillColor属性对SVG图源中fill='none'的元素不填充颜色。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/SiWkZ8duQmOgc93fcCbQVQ/zh-cn_image_0000002838525879.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Tca7tUzLSQavI6EzjrXkvQ/zh-cn_image_0000002815580108.png)
                  
              
      
@@ -441,7 +441,7 @@ struct Index {
      
 SVG支持解析transform-origin属性来配置全局中心点的能力，前后效果对比如下表格说明：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/cx02i-XoQTKM-aIMvTS9lQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/BQ-l57deScOlE22xjhPZvg/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的[objectFit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#objectfit)参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -457,37 +457,37 @@ SVG图片最终显示效果受Image组件的[objectFit](https://developer.huawei
 transform属性设置rotate旋转功能，同时配置transform-origin属性。
           
 全局中心点值为图形元素右下角，如:'transform="rotate(30)" transform-origin="150 150"'。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/oZ1q8PMTShqhEXxLIWnJbg/zh-cn_image_0000002810525976.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ENJl8g8_TT6-rXuQP71l9Q/zh-cn_image_0000002838485909.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/wspcxMMCQIiHUGIEE1d1aA/zh-cn_image_0000002843859851.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/HvEIheJIRImcBUMuQiDn-g/zh-cn_image_0000002843779871.png)        
         
           |           
 transform属性设置scale缩放功能，同时配置transform-origin属性。
           
 全局中心点值为图形元素右下角，如:'transform="scale(0.77)" transform-origin="150 150"'。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/HtCGQd6_T0KEqAREhOUwxA/zh-cn_image_0000002810365982.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ZL-H6DvLRs-MPTkHn3JFIQ/zh-cn_image_0000002838525881.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/GpY3xIHURlWR59jNrbsjKw/zh-cn_image_0000002815740080.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/9Zu73ZqCT2iqg2qB1TClIg/zh-cn_image_0000002815580110.png)        
         
           |           
 transform属性设置skewX按x轴倾斜的功能，同时配置transform-origin属性。
           
 全局中心点值为图形元素右下角，如:'transform="skewX(30)" transform-origin="150 150"'。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/I2HiNuJfRKeK2E_Dr3IOyg/zh-cn_image_0000002810525978.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/5hlN94niTDG-17UZ4I27OQ/zh-cn_image_0000002838485911.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/S3SomChNSuWCt3bpk5kaqw/zh-cn_image_0000002843859853.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/jle4zzakSC-t232Ri4CRIA/zh-cn_image_0000002843779873.png)        
         
           |           
 transform属性设置skewY按y轴倾斜的功能，同时配置transform-origin属性。
           
 全局中心点值为图形元素右下角，如:'transform="skewY(30)" transform-origin="150 150"'。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/faDegIs2SoWzur3_laVv5A/zh-cn_image_0000002810365984.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/4dFXUpafSLStFdFnXznRjQ/zh-cn_image_0000002838525883.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jPDTvC70RzaPAdKVGHLnKA/zh-cn_image_0000002815740082.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/Ntd-1X60QnGn7qWmKys2zQ/zh-cn_image_0000002815580112.png)        
         
           |           
 transform属性设置translate平移功能，同时配置transform-origin属性。
           
 全局中心点值为图形元素右下角，如:'transform="translate(30,30)" transform-origin="150 150"'。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/0QWjSAzhRteOth9RFHtjww/zh-cn_image_0000002810525980.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Kf0EvmKkQ_i_GHniXSKOwQ/zh-cn_image_0000002838485913.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/6D7EKIgwTsqz527sPvTI8Q/zh-cn_image_0000002843859855.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/pDaLJPeaR3WXvC1ARn7nEQ/zh-cn_image_0000002843779875.png)        
         
           |           
 transform属性链式调用多个功能，同时配置transform-origin属性。
           
 全局中心点值为图形元素右下角，如:'transform="translate(10,10) rotate(10) scale(0.5) skewX(10)" transform-origin="150 150"'。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/HFaZzvYCTD-az3Iw-EcbzA/zh-cn_image_0000002810365986.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/e2AK84xeTEeaR1TjuR9dSg/zh-cn_image_0000002838525885.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/lj5Qxe1wRwaXVp7M-BB-5Q/zh-cn_image_0000002815740084.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/E0ZKXgvSTz6iv4H5qEAA_A/zh-cn_image_0000002815580114.png)        
              
      
     
@@ -497,7 +497,7 @@ transform属性链式调用多个功能，同时配置transform-origin属性。
      
 SVG支持解析rotate旋转的局部中心点功能，例如'rotate(30, -10, -10)'的'30'是旋转角度，后2个参数'-10, -10'是旋转的局部中心点坐标。支持rotate局部中心点前后效果对比如下表格说明。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/lNtcGydeTxCyBtOFS4fJGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/5KpChhz-QJ-XPfm1wdSr_w/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -514,11 +514,11 @@ SVG基本图形同时配置两个属性：
                    |           
 按照局部中心点：rotate功能的最后2个参数指定的坐标偏移(x,y)作为变换中心点进行旋转。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/LEHk-v8pQt-ywaLMc7RiWQ/zh-cn_image_0000002810525982.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/bMg8T1YqSc6E7B4q9chREA/zh-cn_image_0000002843859857.png)
                    |           
 按照全局中心点transform-origin属性指定的坐标偏移(x,y)加局部中心点坐标偏移的和作为变换中心点进行旋转。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/7IMKFGo-SXmUr6itF2TXvg/zh-cn_image_0000002838485915.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ETUz-oBBRtmK-yTZeMOKog/zh-cn_image_0000002843779877.png)
                  
              
      
@@ -529,7 +529,7 @@ SVG基本图形同时配置两个属性：
      
 SVG支持解析transform属性的matrix矩阵转换能力。matrix允许对元素进行复杂的线性变换，包括平移、旋转、缩放和倾斜等，例如matrix(a, b, c, d, e, f)。其中各个字段的元素作用如下：a‌控制元素在x方向上的缩放，b‌控制元素在y方向上的倾斜，c‌控制元素在x方向上的倾斜‌，d‌控制元素在y方向上的缩放‌，e控制元素在x方向上的平移‌，f控制元素在y方向上的平移。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/uyi7eujJRJaCv3kEI076ag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/c1izetGHRpOE9gONIJNQuQ/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -543,7 +543,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
 transform属性设置matrix矩阵变换，同时配置transform-origin属性。
           
 全局中心点值为图形元素右下角，如:'transform="matrix(0.812,0.278,0.139,0.763,5.000,5.000)" transform-origin="150 150"'。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/oT1eo8vMTx-adNNgkVIxYg/zh-cn_image_0000002810365988.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/RArlsOudSouuaNpPwMG3xA/zh-cn_image_0000002838525887.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/FmgfhL4NTEaNjHpzpu7AYg/zh-cn_image_0000002815740086.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/UiNa5PNSRr-QcoJdv-SmiA/zh-cn_image_0000002815580116.png)        
              
      
     
@@ -553,7 +553,7 @@ transform属性设置matrix矩阵变换，同时配置transform-origin属性。
      
 SVG支持校验transform属性非法值的能力。对于transform属性，当设置参数为非法值或者参数个数非法时，按如下表格说明处理：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ZX52iSKDT4qfFmBOOZWt2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/NIYjVO5FTSiQzv5ieg2a5A/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -566,41 +566,41 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
           | 当变形功能参数为非法值，如rotate旋转功能的角度参数为非法值：'transform="rotate(30deg)"'。          |           
 按照第一个参数可解析出的数值(30)作为旋转角度进行旋转。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/7yw0-tQ6TiCpvXt5BsUiMA/zh-cn_image_0000002810525984.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/PnqJ85XlRMKhRd_zi4rN_A/zh-cn_image_0000002843859859.png)
                    |           
 不做旋转。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Iz3sm9xQSDKOxibl-V3dSw/zh-cn_image_0000002838485917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/DX1NWcxFRJ2hWplGEdIeSw/zh-cn_image_0000002843779879.png)
                  
         
           | 当变形功能参数为非法值，如rotate旋转功能的局部中心点参数为非法：'transform="rotate(30,abc,abc)"'。          |           
 按照SVG的ViewPort左上角坐标点(0,0)作为变换中心点，并根据旋转角度30度进行旋转。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/x2Yqhk_KReOGiTFWolOB5g/zh-cn_image_0000002810365990.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/LfsUp5uOQruRNxgADrzNPg/zh-cn_image_0000002815740088.png)
                    |           
 不做旋转。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/9v2bT2cVQpavUFnSPA0QBg/zh-cn_image_0000002838525889.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/hff8HwQtQx6HlRMp3Gabkw/zh-cn_image_0000002815580118.png)
                  
         
           | 当变形功能参数数量为非法时，如scale功能的参数个数为非法：'transform="scale(0.5, 0.5, 0.5)"'。          |           
 取前2个合法参数作为x轴和y轴的缩放比例(0.5,0.5)缩放。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5UFE3_v3T_28oTX7NpVV6g/zh-cn_image_0000002810525986.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/WN_a3TpsQv2CZs2zIsWFtA/zh-cn_image_0000002843859861.png)
                    |           
 不做变形。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/XGq7-hezTOWW-fpZQ3uU1w/zh-cn_image_0000002838485919.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6cJQ3gGNRymGkmEIZaQAeg/zh-cn_image_0000002843779881.png)
                  
         
           | 当链式调用多个变形功能，其中某个功能参数为非法，如'transform="rotate(30) skewX(abc) scale(0.5, 0.5)"'。          |           
 不处理非法的变形功能skewX，处理合法的变形功能rotate和scale。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/hlwsIp0TSz233H_99pIXSw/zh-cn_image_0000002810365992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/_lD9Bp68Tiu7DjcJpPILAg/zh-cn_image_0000002815740090.png)
                    |           
 所有的变形功能均不处理。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/9hOvMb8ATnqeCT1iYtGrzQ/zh-cn_image_0000002838525891.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/VXCbHkS4QXeef6_fa_5MMg/zh-cn_image_0000002815580120.png)
                  
              
      
@@ -611,7 +611,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 支持clip-path裁剪路径内的transform仿射变换操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ihGaVdIaR069_0Di07VqrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/dJ2tf30oQ2uYL1EoHT4pMA/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -637,7 +637,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ejyCQ8HSQLy3DACv6MAXHQ/zh-cn_image_0000002810525988.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/9uQ4uN8TTiez8qF9H9Fa3w/zh-cn_image_0000002838485921.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/UCosIM2MRumZgl72049U1g/zh-cn_image_0000002843859863.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/TUF5thgoT-ek1XbzloE3_Q/zh-cn_image_0000002843779883.png)        
              
      
     
@@ -647,7 +647,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 支持多种元素组合场景的仿射变换操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Vrq2xPyOTPG57BmhD9TUBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UFHbaofQSXO2IJe7wdrwlw/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -672,7 +672,7 @@ transform操作在use中，use对象也在相同的mask元素内。
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/8g390qXXRtCtDShLkgfqvA/zh-cn_image_0000002810365994.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c93TzvmUSNCoEb6rCKh_VQ/zh-cn_image_0000002838525893.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/OgPDzG8VRPm3wSOxffHXkg/zh-cn_image_0000002815740092.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/5uinZryzRPGigeGvn-thgg/zh-cn_image_0000002815580122.png)        
              
      
      
@@ -696,7 +696,7 @@ transform操作在g标签中，且不包含scale操作。
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/UI2vCLjRR9GAK4sXKXxRIg/zh-cn_image_0000002810525990.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/xnV0dl3ySFG2CgByzihtYw/zh-cn_image_0000002838485923.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/TOmd4q5fTCOnPsM7EQ37_A/zh-cn_image_0000002843859865.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/9gFDJLZrSw6ELAGs6aX6Og/zh-cn_image_0000002843779885.png)        
              
      
     
@@ -712,7 +712,7 @@ transform操作在g标签中，且不包含scale操作。
      
 viewBox主要用来控制在SVG动态拉伸效果，可以通过参数preserveAspectRatio来控制内容区显示的对齐和缩放规则。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/r-2mzlzMTVCI2wH0T3Lt2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/dVZmDcEnSdiFumvRVJKhWg/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -739,11 +739,11 @@ SVG包含“preserveAspectRatio”属性且值为“none”，示例图源和行
           
 将SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/bfkVLLfpRDaly0MMHEl-YQ/zh-cn_image_0000002810365996.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/VImbzilGT-uYPC0zRVeoaw/zh-cn_image_0000002815740094.png)
                    |           
 缩放元素的图形内容，使元素的边界完全匹配视图矩形。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/vwyPkAy1QlGmMlnDl1NiSQ/zh-cn_image_0000002838525895.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/lBPSF8CuSdi4YRSasnb0ZQ/zh-cn_image_0000002815580124.png)
                  
              
      
@@ -769,7 +769,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/zhzHdMV_RDyaVmULGE_J7Q/zh-cn_image_0000002810525992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/JKIietNmRRK6SYOA2BXzVQ/zh-cn_image_0000002843859867.png)
                    |           
 按宽高比最小值进行统一缩放。
           
@@ -777,7 +777,7 @@ SVG元素的viewBox属性的X的最小值与视图的X的最小值对齐，
           
 SVG元素的viewBox属性的Y的最小值与视图的Y的最小值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/INoLXDsfQiGCnypYEUPeFQ/zh-cn_image_0000002838485925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/aFlDoDmXRKiQzs-XR92QHQ/zh-cn_image_0000002843779887.png)
                  
         
           | xMaxYMin meet          |           
@@ -787,7 +787,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/DKAAbTzHRsCFN7i8z_AKDA/zh-cn_image_0000002810365998.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/eUj80mOXRoO-zYMRnHQFKg/zh-cn_image_0000002815740096.png)
                    |           
 按宽高比最小值进行统一缩放。
           
@@ -795,7 +795,7 @@ SVG元素的viewBox属性的X的最小值+元素的宽度与视图的X的最大�
           
 SVG元素的viewBox属性的Y的最小值与视图的Y的最小值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/0nCIdohuSneH7dEeaGYzLg/zh-cn_image_0000002838525897.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/HkFOABsvQ4uqWmDkaNShMg/zh-cn_image_0000002815580126.png)
                  
         
           | xMinYMid meet          |           
@@ -805,7 +805,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3IXYiK4HQmyJw6fMe8dwSw/zh-cn_image_0000002810525994.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/F9mnbCqCQKmuOdAyaM6vWw/zh-cn_image_0000002843859869.png)
                    |           
 按宽高比最小值进行统一缩放。
           
@@ -813,7 +813,7 @@ SVG元素的viewBox属性的X的最小值与视图的X的最小值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/3ytdkth-T9yxsYBEW1PQ5g/zh-cn_image_0000002838485927.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ccIs8lKBQvKybCpPh2oZ2A/zh-cn_image_0000002843779889.png)
                  
         
           | xMaxYMid meet          |           
@@ -823,7 +823,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/-xu5oKYKRlWi35EFtqBwcw/zh-cn_image_0000002810366000.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/bUzxLpSRSuOpC0-4ya6H3A/zh-cn_image_0000002815740098.png)
                    |           
 按宽高比最小值进行统一缩放。
           
@@ -831,7 +831,7 @@ SVG元素的viewBox属性的X的最小值+元素的宽度与视图的X的最大�
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/f5OC1dTiS9OUwRKEalMWiQ/zh-cn_image_0000002838525899.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/T7goQm8SQz66mWbfyzbizQ/zh-cn_image_0000002815580128.png)
                  
         
           | xMinYMax meet          |           
@@ -841,7 +841,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Wz4iVKsDQ6u_XVYfqAnzLg/zh-cn_image_0000002810525996.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/mJc7aLJnQgSG11KXAS-98Q/zh-cn_image_0000002843859871.png)
                    |           
 按宽高比最小值进行统一缩放。
           
@@ -849,7 +849,7 @@ SVG元素的viewBox属性的X的最小值与视图的X的最小值对齐，
           
 SVG元素的viewBox属性的Y的最小值+元素的高度与视图的Y的最大值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/cfeDk_QcQdiR2JctkJJ90w/zh-cn_image_0000002838485929.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/oPRlBVbuSee3seZLU9tY0A/zh-cn_image_0000002843779891.png)
                  
         
           | xMaxYMax meet          |           
@@ -859,7 +859,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/-1NWgdsmR-qfD_CSVFkRsA/zh-cn_image_0000002810366002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/uwcIfe1dRf2q8mGDD8VrMA/zh-cn_image_0000002815740100.png)
                    |           
 按宽高比最小值进行统一缩放。
           
@@ -867,7 +867,7 @@ SVG元素的viewBox属性的X的最小值+元素的宽度与视图的X的最大�
           
 SVG元素的viewBox属性的Y的最小值+元素的高度与视图的Y的最大值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/i8WiFIwyR3GZjW-kMxQlrg/zh-cn_image_0000002838525901.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/6tdtkR6pRP64Q0Ns3KAQsA/zh-cn_image_0000002815580130.png)
                  
         
           | xMinYMin slice          |           
@@ -877,7 +877,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/_hI-bhTiS5Wtd7LotYbRcg/zh-cn_image_0000002810525998.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ie5cttNeR3eQBW2AmBSTIA/zh-cn_image_0000002843859873.png)
                    |           
 按宽高比最大值进行统一缩放。
           
@@ -885,7 +885,7 @@ SVG元素的viewBox属性的X的最小值与视图的X的最小值对齐，
           
 SVG元素的viewBox属性的Y的最小值与视图的Y的最小值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/-fvp7DDiRzC9Rz72bh1LXg/zh-cn_image_0000002838485931.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/sGmFPf8EQkaZjfW4xhzvlw/zh-cn_image_0000002843779893.png)
                  
         
           | xMidYMin slice          |           
@@ -895,7 +895,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/mlpx4bJHS9avjeiIFXgGEQ/zh-cn_image_0000002810366004.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/LZrEheO6RKqVzxfFvnitPQ/zh-cn_image_0000002815740102.png)
                    |           
 按宽高比最大值进行统一缩放。
           
@@ -903,7 +903,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的最小值与视图的Y的最小值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/kRQ9PWTmQUGQTQCgzTxSgw/zh-cn_image_0000002838525903.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/l8Y3sAzSSMOP9Vy_Q2e3ug/zh-cn_image_0000002815580132.png)
                  
         
           | xMaxYMin slice          |           
@@ -913,7 +913,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/h1vqfSrQSJGnXFxYP7ux6Q/zh-cn_image_0000002810526000.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/bbG-YdWRT2Ohtci9POINBA/zh-cn_image_0000002843859875.png)
                    |           
 按宽高比最大值进行统一缩放。
           
@@ -921,7 +921,7 @@ SVG元素的viewBox属性的X的最小值+元素的宽度与视图的X的最大�
           
 SVG元素的viewBox属性的Y的最小值与视图的Y的最小值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/p7bn-QE8QgKXsV4a9h0BFg/zh-cn_image_0000002838485933.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/6nnHbFu6QtiL3jeCpMyjvw/zh-cn_image_0000002843779895.png)
                  
         
           | xMinYMid slice          |           
@@ -931,7 +931,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/bo0i1fnDQs-b05IHHv1LrQ/zh-cn_image_0000002810366006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Jd9KcLFlQaOWoetLY_bcBQ/zh-cn_image_0000002815740104.png)
                    |           
 按宽高比最大值进行统一缩放。
           
@@ -939,7 +939,7 @@ SVG元素的viewBox属性的X的最小值与视图的X的最小值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/kH7kIAv0Qg6ewmTavoflNg/zh-cn_image_0000002838525905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/kqWRydbJTCSHCq06a0Jz7g/zh-cn_image_0000002815580134.png)
                  
         
           | xMidYMid slice          |           
@@ -949,7 +949,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/QA3QW3r7Q_WFf7tBx-jPeQ/zh-cn_image_0000002810526002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Cw_1mUcFTBypZ2bbxdlDSg/zh-cn_image_0000002843859877.png)
                    |           
 按宽高比最大值进行统一缩放。
           
@@ -957,7 +957,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/RkgNv6RJQ5eoImrp0u09MA/zh-cn_image_0000002838485935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/QJ84fpxeRZC7SChfq9EVrA/zh-cn_image_0000002843779897.png)
                  
         
           | xMaxYMid slice          |           
@@ -967,7 +967,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/IyizUxC7SmmG8wsymH-gRQ/zh-cn_image_0000002810366008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/wZalPktBSmq28mSa7H32Qg/zh-cn_image_0000002815740106.png)
                    |           
 按宽高比最大值进行统一缩放。
           
@@ -975,7 +975,7 @@ SVG元素的viewBox属性的X的最小值+元素的宽度与视图的X的最大�
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/yTky5-WlRjujRigfPACEmg/zh-cn_image_0000002838525907.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/SI9asf1DRj2mYc-trrXDAw/zh-cn_image_0000002815580136.png)
                  
         
           | xMinYMax slice          |           
@@ -985,7 +985,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/BpwWsDcCQimZsSXOXEBT6w/zh-cn_image_0000002810526004.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/eyF5nyoHTUuKP_dGvLq0aQ/zh-cn_image_0000002843859879.png)
                    |           
 按宽高比最大值进行统一缩放。
           
@@ -993,7 +993,7 @@ SVG元素的viewBox属性的X的最小值与视图的X的最小值对齐，
           
 SVG元素的viewBox属性的Y的最小值+元素的高度与视图的Y的最大值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ouJ0MjbZRHGqg4j0pAXMAg/zh-cn_image_0000002838485937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/RsEWrBtnQZe2KgHsa35s_Q/zh-cn_image_0000002843779899.png)
                  
         
           | xMidYMax slice          |           
@@ -1003,7 +1003,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/UHfY08vRRlqV9DPJic1kJg/zh-cn_image_0000002810366010.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/qSYim9hNQDiT21jSOopvtw/zh-cn_image_0000002815740108.png)
                    |           
 按宽高比最大值进行统一缩放。
           
@@ -1011,7 +1011,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的最小值+元素的高度与视图的Y的最大值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/EiDng4J2TaWXVxyQLqi2WQ/zh-cn_image_0000002838525909.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/vgLVhzq5T6OyikQl8kjMPQ/zh-cn_image_0000002815580138.png)
                  
         
           | xMaxYMax slice          |           
@@ -1021,7 +1021,7 @@ SVG元素的viewBox属性的X的中点值与视图的X的中点值对齐，
           
 SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/9lVlEsW-RfuxP4PqlrsKDQ/zh-cn_image_0000002810526006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/xFgpdq3uSRKea7lCdvB2-w/zh-cn_image_0000002843859881.png)
                    |           
 按宽高比最大值进行统一缩放。
           
@@ -1029,7 +1029,7 @@ SVG元素的viewBox属性的Y的中点值与视图的Y的中点值对齐。
           
 SVG元素的viewBox属性的Y的最小值+元素的高度与视图的Y的最大值对齐。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BVWKjVNdQrO6X5b0UDB0KA/zh-cn_image_0000002838485939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/NiQhUHClQ72tKs_JOhtIpg/zh-cn_image_0000002843779901.png)
                  
              
      
@@ -1040,7 +1040,7 @@ SVG元素的viewBox属性的Y的最小值+元素的高度与视图的Y的最大�
      
 支持裁剪路径单元值clipPathUnits的解析，增加clipPathUnits为objectBoundingBox（被应用元素的边框作为基准的坐标系）场景的处理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7vkj73S4RoGG2np2sK7THQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/g-ayzphMRfagdMka_g5h0Q/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1063,7 +1063,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/y403v_92TsWU2lHNZQ2Xew/zh-cn_image_0000002810366012.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/SyreqmAQQ5CCy82wPH9A0g/zh-cn_image_0000002838525911.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/2-2Hbe57RbKD1z-pLi8ZTg/zh-cn_image_0000002815740110.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/debGQD6fSbGhUSxIOSe0Hw/zh-cn_image_0000002815580140.png)        
              
      
     
@@ -1073,7 +1073,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 支持渐变单元值gradientUnits的解析，增加gradientUnits为objectBoundingBox（被应用元素的边框作为基准的坐标系）场景的处理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/nwjcjXEXQLSliizUO23c5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/kXlO9KHbRX2Wvr9Y7MS3mQ/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1097,7 +1097,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/dJ8tzIl2TaShn9oFITQh_w/zh-cn_image_0000002810526008.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/PsAxs-F4QWGymRsz3v1GEw/zh-cn_image_0000002838485941.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/oQx6oYVJRO-QYIrPjnpz2Q/zh-cn_image_0000002843859883.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Dub1SupJSY-EoUWpMhegJg/zh-cn_image_0000002843779903.png)        
              
      
      
@@ -1119,7 +1119,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/TLiOrqbJRH6sw6lxlS0g2w/zh-cn_image_0000002810366014.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/UIvWxRoIT7-Xxrmuo7bI9A/zh-cn_image_0000002838525913.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/tSD4j3GcRY2_rLSYItCU7w/zh-cn_image_0000002815740112.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/WRjXUgG6Shy-HYDoZmwVhg/zh-cn_image_0000002815580142.png)        
              
      
     
@@ -1129,7 +1129,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 支持遮罩单元maskUnits和遮罩内容单元maskContentUnits的解析，增加maskContentUnits和maskUnits为objectBoundingBox（被应用元素的边框作为基准的坐标系）场景的处理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Xp15goQ9Q_iziSB4iCnN-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/LipYrcYJQ3660AahZWbTuA/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1152,7 +1152,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/rZ8rGBTjRreS6hc41crw9A/zh-cn_image_0000002810526010.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-kBW4MMdSVqKd9HQWS4Csg/zh-cn_image_0000002838485943.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/YV5c1PLVS7OKhSSzk4rwBg/zh-cn_image_0000002843859885.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/_SvV_g8ATeeYTWz0XZdR_w/zh-cn_image_0000002843779905.png)        
              
      
     
@@ -1162,7 +1162,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 支持图案单元patternUnits和图案内容单元patternContentUnits的解析，增加patternUnits和patternContentUnits为objectBoundingBox（被应用元素的边框作为基准的坐标系）场景的处理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/_OlpXsGqT4yOWRjdhjDMUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/5GNDFDIrQ762SRqCbN4O5w/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1186,7 +1186,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/auCMaQaeQR-PQIkNGZiBeg/zh-cn_image_0000002810366016.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Iphxitu2RiGSyj-g2LnKtA/zh-cn_image_0000002838525915.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9ZLlXZlUTkW_-X84AuzDfA/zh-cn_image_0000002815740114.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/XCpOT2UBTg6nQ8xZdQ_nvA/zh-cn_image_0000002815580144.png)        
              
      
     
@@ -1196,7 +1196,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 支持滤镜单元filterUnits和原语单元primitiveUnits的解析，增加filterUnits和primitiveUnits为objectBoundingBox（被应用元素的边框作为基准的坐标系）场景的处理。目前支持到的原语有feFlood,feOffset,feGaussianBlur,feBlend,feColorMatrix,feComposite。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/3IbO1aV6QpabH7xuVwcf4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/MUGT1y_AQGaoQ557LTykYA/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1225,7 +1225,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/EK3MSp4JQP2tgPuLJ5njmw/zh-cn_image_0000002810526012.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/fGN733JUSaSVTAYrUrVVRA/zh-cn_image_0000002838485945.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/7hTloC3tQkS3XKcqnkRttA/zh-cn_image_0000002843859887.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/whOWTbCUSeSBaZwHXepoLA/zh-cn_image_0000002843779907.png)        
              
      
     
@@ -1241,7 +1241,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 分组标签g元素中透明度opacity从对整个分组下的一层子元素生效到对整个分组下的多层子元素生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DjMuYitpTMq_36_obKR4-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/3RS7TxjoQ3i1wifN2GtfYA/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1268,7 +1268,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/7vgQUHBtSEeA2nEbau9Czg/zh-cn_image_0000002810366018.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/VSaummwbQeKLFRR2KkWIIg/zh-cn_image_0000002838525917.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/gOViIQqXTfOwFjr6SHMljA/zh-cn_image_0000002815740116.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ybCp_t7_TWqZ_JoMd7W4hQ/zh-cn_image_0000002815580146.png)        
              
      
     
@@ -1278,7 +1278,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 增强g标签内clip-path裁剪路径规则的处理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/JI2UXHtjRkKJ-uV9-1NXGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/FuIJRTHOTKmfesiXNvIS1g/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1306,7 +1306,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/XUmqZAL0QlqEqRvnAev_zA/zh-cn_image_0000002810526014.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/6wFvMiH1QKKLjXW2DcfGGg/zh-cn_image_0000002838485947.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/AXlblwfRRzSvZ7Sg6cj2uA/zh-cn_image_0000002843859889.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/qlP73TbERdGGKqEzP2OQfA/zh-cn_image_0000002843779909.png)        
              
      
     
@@ -1316,7 +1316,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 pattern图案支持重复平铺效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/S7HIdPFtS1WDJO9cLMN5bg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/LODZkwSjQOaF1lzH0hYGxw/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1343,11 +1343,11 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
           |           
 图案不支持重复平铺。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/azrvF2u2SMC45B-i03xuLg/zh-cn_image_0000002810366020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/YGW6gmyQRDy0k5LaxrHr3A/zh-cn_image_0000002815740118.png)
                    |           
 图案支持重复平铺
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/LRWG3v51RAiltf4Q_vADtw/zh-cn_image_0000002838525919.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Dy-9ri09TTyswlAw5e2zgA/zh-cn_image_0000002815580148.png)
                  
              
      
@@ -1358,7 +1358,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 支持pattern图案在x，y参数非0时，扩展前仅显示按偏移量平移后的局部图案（部分被裁切）；扩展后完整显示平移后的图案（不再裁切），并支持重复平铺。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/inG6RI0rRIe2F89WWgTVqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Xkm6aypVRtiTskKk8um3uQ/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1380,7 +1380,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/o9n0J9BJQ7GaK_BNXcUF5A/zh-cn_image_0000002810526016.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mnGesJnkSXuQZRkhw_2ZDA/zh-cn_image_0000002838485949.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/yvPwNfOMT1aXKELK6E5A7g/zh-cn_image_0000002843859891.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/a6nFa8LhTGqEgekenzV7TA/zh-cn_image_0000002843779911.png)        
              
      
     
@@ -1390,7 +1390,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 linearGradient线性渐变支持做平移和缩放。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/9tseZ7-VRTamRQPzfZfTvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/_rAwy8EUSk2GkviFNVPdhw/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1413,7 +1413,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/jKCCyzNgQSaBVEWwmOZirQ/zh-cn_image_0000002810366022.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/kBcfn_qfTUqMoO-kmaDm6Q/zh-cn_image_0000002838525921.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/z9mvgHIqQ92LfvDccSVONg/zh-cn_image_0000002815740120.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/afuR2KrWQsqP2QnZ5EEDoA/zh-cn_image_0000002815580150.png)        
              
      
     
@@ -1423,7 +1423,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 radialGradient径向渐变支持做平移和缩放。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/L0cHEj24R1i2P0-W2KwQ7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/JbzbacwIQ66xjoxVEBIHjw/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1446,7 +1446,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/q0_5PfzBQv6rzIS2qiPQWA/zh-cn_image_0000002810526018.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/xFopn5gCTLCu-qOgPeBB1A/zh-cn_image_0000002838485951.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Cswr-SjnRxi_sb9iGNBIWg/zh-cn_image_0000002843859893.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/BjT-N6dVTauWlMinxNq_iw/zh-cn_image_0000002843779913.png)        
              
      
     
@@ -1456,7 +1456,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 mask遮罩的x、y、width、height等参数允许是数字、百分数、小数，当参数赋予错误类型时，从取0值变更为取默认值{-10%，-10%，120%，120%}。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/N-svz146RNe1upMmFbgCZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/hQfbbtCARFyfIouBxoJz4w/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1477,7 +1477,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/BLaPNE5nRzCJgXaLX5zmCQ/zh-cn_image_0000002810366024.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/TP1hidc3TciSf_MPwJ3ExQ/zh-cn_image_0000002838525923.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/MztV-uHaSYOXw12pnArQxQ/zh-cn_image_0000002815740122.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/KbZpxcriReOTsdDP3NO8Nw/zh-cn_image_0000002815580152.png)        
              
      
     
@@ -1487,7 +1487,7 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
      
 filter滤镜的x、y、width、height等参数允许是数字、百分数、小数，当参数赋予错误类型时，从取0值变更为取默认值{-10%，-10%，120%，120%}。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/jzNJQ9PTQSWIWHApLLP6ew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/4oJ9PuJnSMCn0vYww6V6Ew/note_3.0-zh-cn.png)       
        
 SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确保SVG图形完整且正确的显示，文档中用例图片都配置了objectFit(ImageFit.Contain)，开发者需要根据实际显示效果正确配置objectFit参数。
       
@@ -1508,4 +1508,4 @@ SVG图片最终显示效果受Image组件的objectFit参数值影响，为了确
                
           | 扩展前          | 扩展后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/33oKaWMCQGKtMfWP_JRQ9g/zh-cn_image_0000002810526020.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/4N8cmSmmRuK-cT2y6rYKyg/zh-cn_image_0000002838485953.png)
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/lo34hwEuR2OdAtwBPDqSXA/zh-cn_image_0000002843859895.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/EDSCtj3PRVKlBY4kX3EGCA/zh-cn_image_0000002843779915.png)

@@ -31,7 +31,7 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
  
   
 []()[]()
-#### [h2]OH_JSVM_GetVersion && OH_JSVM_GetVMInfo
+#### [h2]OH_JSVM_GetVersion() && OH_JSVM_GetVMInfo()
 
 获取当前环境支持的JSVM API的最高版本号和当前虚拟机的信息。
  

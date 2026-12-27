@@ -285,7 +285,7 @@ custom scheme的配置信息。
   
  | OH_ARKWEB_SCHEME_OPTION_NONE = 0  | 表示注册自定义scheme时不赋予它任何特殊行为或能力。 
  
- | ARKWEB_SCHEME_OPTION_STANDARD = 1 << 0  | 如果设置了ARKWEB_SCHEME_OPTION_STANDARD，那么该scheme将被视为标准scheme来处理。 
+ | ARKWEB_SCHEME_OPTION_STANDARD = 1 << 0  | 如果设置了ARKWEB_SCHEME_OPTION_STANDARD，那么该scheme将被视为标准scheme来处理。标准scheme需要遵守RFC 1738第3.1节中定义的URL规范化和解析规则，具体可参见[RFC1738](https://www.rfc-editor.org/rfc/rfc1738.txt)。 
  
  | ARKWEB_SCHEME_OPTION_LOCAL = 1 << 1  | 如果设置了ARKWEB_SCHEME_OPTION_LOCAL，则将使用与“file” URL相同的安全规则来处理该scheme。 
  
@@ -351,7 +351,7 @@ enum ArkWeb_ResourceType
  
  | XHR = 13  | XMLHttpRequest。 
  
- | PING = 14  | /sendBeacon的Ping请求。 
+ | PING = 14  | <a ping>/sendBeacon的Ping请求。 
  
  | SERVICE_WORKER = 15  | service worker的主资源。 
  
@@ -381,7 +381,7 @@ typedef void (*ArkWeb_OnRequestStart)(const ArkWeb_SchemeHandler* schemeHandler,
  
 请求开始的回调，这将在IO线程上被调用。用于在请求开始时拦截和处理指定scheme的网络请求，开发者可通过此回调实现自定义协议处理、本地资源替换、数据加密传输等功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/rnaWxubcTdaXgvMcFJx2kw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/XFUm0Z6EQRutktoXrYCsuw/note_3.0-zh-cn.png) 
  
 
 - 重定向后的URL无法单独拦截。如需拦截，必须同时对原始请求URL进行拦截。
@@ -1553,7 +1553,7 @@ bool OH_ArkWebServiceWorker_SetSchemeHandler(const char* scheme, ArkWeb_SchemeHa
  
 可以使用WebviewController.initializeWebEngine来初始化BrowserContext而无需创建ArkWeb。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/_1T8AT_kTf6IuyFEtgrSbg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/XYdhZZZbTGGNKV0V53kH_g/note_3.0-zh-cn.png) 
  
 
 - 重定向后的URL无法单独拦截。如需拦截，必须同时对原始请求URL进行拦截。
@@ -1601,7 +1601,7 @@ bool OH_ArkWeb_SetSchemeHandler(const char* scheme, const char* webTag, ArkWeb_S
  
 可以使用WebviewController.initializeWebEngine来初始化BrowserContext而无需创建ArkWeb。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/gMyJ8-QIR-ug2QgdubSWHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/P4ID4WVpRfGY08qoSTT0WA/note_3.0-zh-cn.png) 
  
 
 - 重定向后的URL无法单独拦截。如需拦截，必须同时对原始请求URL进行拦截。

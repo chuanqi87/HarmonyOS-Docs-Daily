@@ -21,7 +21,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/G_8DQlHCS9yRd-Xyns5yTA/zh-cn_image_0000002838484179.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aAk4RbTbTxC5hJ6Nq7yVSw/zh-cn_image_0000002815578378.png)
      
 流程说明：
      
@@ -31,7 +31,7 @@
        
 在调用detectFraudRisk接口时，开发者必须传入一个随机生成的nonce值。在检测结果中会包含这个nonce值，您可以通过校验这个nonce值来确定返回结果能够对应您的请求，并且没有被重放攻击。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/42ZuyVHARBOq85BXsooo0A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/aXBNsTnnR8qCsPlGSqfRRg/note_3.0-zh-cn.png)         
          
           
 -            
@@ -75,7 +75,7 @@ Device Security Kit收到请求后，首先采集当前设备涉诈风险线索�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/T82UtardQQqe4qyIAZa1NA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Z4Ddr8zATkm7xSWnc6bxQw/note_3.0-zh-cn.png)       
        
 请确保已打开“[涉诈剧本检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)”开关并[申请Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)。
       
@@ -162,7 +162,7 @@ Header字段如下：
 }
 ```
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/JMfzTwnuSeuSLejfAQIgrw/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/7SnEx10wQ1eFMkUMVcDuMA/note_3.0-zh-cn.png)           
            
             
 -              
@@ -242,7 +242,7 @@ Payload字段如下：
           
          
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/q2R9iDwfTy2ABfba1u72lA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/hCADXkYFTY2xIsdHPCAmWw/note_3.0-zh-cn.png)           
            
             
 -              

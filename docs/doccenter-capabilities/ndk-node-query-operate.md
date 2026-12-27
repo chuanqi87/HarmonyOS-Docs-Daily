@@ -261,7 +261,7 @@ napi_value DestroyNativeRoot(napi_env env, napi_callback_info info)
      
 从API版本18开始，使用[OH_ArkUI_NodeUtils_MoveTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_nodeutils_moveto)接口，可以将Native节点移动到新的父节点下，从而按需改变节点树结构。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ItoKAnd4RXSHqoNXkBUWRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/OaQAAR1LQ6Om2Sy6BNR9WA/note_3.0-zh-cn.png)       
        
 当前仅支持以下类型的[ArkUI_NodeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#arkui_nodetype)进行移动操作：ARKUI_NODE_STACK、ARKUI_NODE_XCOMPONENT、ARKUI_NODE_EMBEDDED_COMPONENT。对于其他类型的节点，移动操作不会生效。
       
@@ -508,7 +508,7 @@ napi_value DestroyNativeRoot(napi_env env, napi_callback_info info)
 -        
 运行程序，点击按钮，Stack节点会移动到目标位置。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/R1W23G-cTGSbAsg_FEo9Fg/zh-cn_image_0000002838483775.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/d1Qa3r1iQHS8mJH_vmR5gA/zh-cn_image_0000002815577974.gif)
       
      
     
@@ -715,7 +715,7 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
 -        
 运行程序，点击按钮，切换图片正常展示。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/CYwzbq_yT7yo02hv0RSG0g/zh-cn_image_0000002810363848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/6XCI4sl3QAi0O1d3yWn8SA/zh-cn_image_0000002843857717.png)
       
      
     
@@ -727,7 +727,7 @@ NDK支持通过不同的展开方式获取目标节点下的有效节点信息�
      
 从API version 20开始，使用[OH_ArkUI_NodeUtils_GetFirstChildIndexWithoutExpand](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_nodeutils_getfirstchildindexwithoutexpand)接口，可以获取目标节点的第一个存在于组件树的节点。使用[OH_ArkUI_NodeUtils_GetLastChildIndexWithoutExpand](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_nodeutils_getlastchildindexwithoutexpand)接口，可以获取目标节点的最后一个存在于组件树的节点。[OH_ArkUI_NodeUtils_GetChildWithExpandMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_nodeutils_getchildwithexpandmode)接口，可以通过不同的节点展开模式获取对应下标的子节点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/iDLuXfd4TTih3hbNuq8nXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/d6HqVG6mQP2IPLzVGy2_8A/note_3.0-zh-cn.png)       
        
 节点展开方式请参考[ArkUI_ExpandMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-type-h#arkui_expandmode)，此处推荐使用ARKUI_LAZY_EXPAND懒展开方式，智能识别对应场景。
       
@@ -1214,4 +1214,4 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void) { napi_mo
 -        
 运行程序，点击change text visibility后打印text是否在渲染树上。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/6KAXCAlaQE66Xgggd9LiGQ/zh-cn_image_0000002838523745.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QZ79bew1Rdulc06V9zHejg/zh-cn_image_0000002843777735.png)

@@ -43,6 +43,6 @@ OH_Drawing_SetTextUndefinedGlyphDisplay(TEXT_NO_GLYPH_USE_TOFU);
 
  | 是否开启显示优化  | 示意效果 
   
- | 未开启  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/rntKn7lVSWKBWLBYlysN4w/zh-cn_image_0000002810364664.png) 
+ | 未开启  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/HyqBVD3dSYuBcLjwrJQp0Q/zh-cn_image_0000002843858533.png) 
  
- | 开启  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/D5yzi8ACQcuoH0ysokmHAQ/zh-cn_image_0000002838524561.png)
+ | 开启  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ttiNL5qETvKP4_Oio_ODww/zh-cn_image_0000002843778553.png)

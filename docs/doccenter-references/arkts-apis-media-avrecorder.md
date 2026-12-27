@@ -8,7 +8,7 @@ AVRecorder是音视频录制管理类，用于音视频录制的全流程管理�
     
 音视频录制示例可参考：[音频录制开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avrecorder-for-recording)、[视频录制开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-recording)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/iVBvQn05RluC90VFysmhGQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/UcfLShUvS1C_mw4c1xs0Hw/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -232,7 +232,7 @@ addWatermark(watermark: image.PixelMap, config: WatermarkConfiguration): Promise
      
 添加自定义水印图像到录制视频中。适用于需要在录制视频中嵌入品牌标识、版权信息或时间戳等水印的场景。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/_XgZ8uAIRiGML__a5X4f-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/6xeARTLJQ_GCUhYyV1_WWw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1909,11 +1909,11 @@ on(type: 'audioCapturerChange', callback: Callback<audio.AudioCapturerChangeInfo
 ```ts
 import { audio } from '@kit.AudioKit';
 
-let capturerChangeInfo: audio.AudioCapturerChangeInfo;
+let audioCapturerChangeInfo: audio.AudioCapturerChangeInfo;
 
 avRecorder.on('audioCapturerChange', (audioCapturerChangeInfo: audio.AudioCapturerChangeInfo) => {
   console.info('audioCapturerChange called');
-  capturerChangeInfo = audioCapturerChangeInfo;
+  audioCapturerChangeInfo = audioCapturerChangeInfo;
 });
 ```
     

@@ -11,11 +11,11 @@
      
 图1 手机端获取头像昵称（请以实际效果为准）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/TAGFf7d5TNqDl9nH4tyYMQ/zh-cn_image_0000002810524718.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/jViVi7XkR2Gqg-5gVrvZ3A/zh-cn_image_0000002815738820.png)
      
 图2 Wearable设备获取头像昵称（请以实际效果为准）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Opx3cEE9SFGJ3QjNjmbjUQ/zh-cn_image_0000002838484651.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/UCsfYI0ZQvKffhdXB06yTw/zh-cn_image_0000002815578850.png)
     
     
      []()[]()     
@@ -27,7 +27,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/XOmJh2L3TnKH3pVvp3N_eQ/zh-cn_image_0000002810364724.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XBsZZ1SRR9KRZQT-KmIVMQ/zh-cn_image_0000002843858593.png)
      
 流程说明：
      
@@ -71,7 +71,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/pIhQU5roRCqsYvnbWgqcTg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/P1zfXjxDQJucH7-ZBpbuLA/caution_3.0-zh-cn.png)       
        
 1.上述接口需在页面或自定义组件生命周期内调用。
        
@@ -87,7 +87,7 @@
      
 在进行代码开发前，请确保已按照“开发准备”章节中的指导完成[配置签名和指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-sign-fingerprints)、[配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-client-id)。此场景无需申请账号权限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/mkh6RGuIR6eY7a93fDBrIQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/YxlVwG7dRAuJeAu61R8ysw/caution_3.0-zh-cn.png)       
        
 若未正确配置公钥指纹，将报错[1001500001 应用指纹证书校验失败](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-faq-1)。
       
@@ -219,7 +219,7 @@ Access Token过期处理
        
 由于Access Token的有效期仅为60分钟，当Access Token失效或者即将失效时（可通过[REST API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-user-info-get-nickname-and-avatar#错误码)判断），可以使用Refresh Token（有效期180天）通过[刷新用户级凭证接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-refresh-token#接口原型)向华为账号服务器请求获取新的Access Token。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/2_xuWPGWT-iedSZwahg9tw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_kcVlCaUSRiXuhvg-novIA/note_3.0-zh-cn.png)         
          
           
 -            

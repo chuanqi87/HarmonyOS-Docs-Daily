@@ -12,7 +12,7 @@ AppStorage是与应用进程绑定的全局UI状态存储中心，由UI框架在
     
 AppStorage提供了API接口，允许开发者在自定义组件外手动触发AppStorage对应属性的增、删、改、查操作。建议配合[AppStorage API文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management#appstorage)阅读。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/69nuuwDwTQKT_oTgQPun5A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/XL0kP2sIT8Gu5AmrQSGmmg/note_3.0-zh-cn.png)      
       
 多组件间状态共享和同步、状态管理和UI解耦，可以参考解决方案[基于StateStore的全局状态管理开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-global-state-management-state-store)。
       
@@ -35,7 +35,7 @@ AppStorage中的属性可以被双向同步，并具有不同的功能，比如�
      
 [@StorageProp](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management-storageprop#storageprop)与AppStorage中对应的属性建立单向数据同步。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/aM1FNsxgSdWPFEKF-u2ULg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/nFdc8ghjQQKVt7qD28PZQg/note_3.0-zh-cn.png)       
        
 从API version 11开始，该装饰器支持在元服务中使用。
       
@@ -99,7 +99,7 @@ API version 12及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 图1 @StorageProp初始化规则图示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/wrXx09YoRySEs-ia8LWrHg/zh-cn_image_0000002838523065.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/BZONLVemTKqmjAUZeUR42g/zh-cn_image_0000002815577298.png)
     
     
      []()[]()     
@@ -151,7 +151,7 @@ API version 12及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 [@StorageLink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management-storagelink#storagelink)与AppStorage中对应的属性建立双向数据同步。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/YL2ze_tFSreMGNXogbNDZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8TRbtT1jRRqYuFGADMAmKQ/note_3.0-zh-cn.png)       
        
 从API version 11开始，该装饰器支持在元服务中使用。
       
@@ -211,7 +211,7 @@ API version 12及以上支持Map、Set、Date、undefined和null类型以及这�
      
 图2 @StorageLink初始化规则图示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Ke7Vwdl4RzW7uF__lL-YcA/zh-cn_image_0000002810523160.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4zCRpbuOSMWaH-jZy8uNdw/zh-cn_image_0000002843857041.png)
     
     
      []()[]()     
@@ -429,7 +429,7 @@ struct TestStorageProp {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/rlw_bMwSQ_G9itKkPRybOQ/zh-cn_image_0000002838483095.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ElOfitJrQ02ips2sDYoGMg/zh-cn_image_0000002843777059.gif)
     
     
      []()[]()     
@@ -511,7 +511,7 @@ struct TestPageStorageLink {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/xpJdE0mNR1GacevAzNSL_w/zh-cn_image_0000002810363168.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/FLhI0qFeRsqZcenxr-EceQ/zh-cn_image_0000002815737270.gif)
     
     
      []()[]()     
@@ -566,13 +566,13 @@ struct ArraySample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/iGjYiE1dQ1Oix02YXV0U1Q/zh-cn_image_0000002838523067.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/yK97DPi1S4igi-lsHzXw3g/zh-cn_image_0000002815577300.gif)
     
     
      []()[]()     
 #### [h2]装饰Date类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Q3DdogJkS6uxhj_HPpp77Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/OF_TiR_-TI6JqVcylZhF0Q/note_3.0-zh-cn.png)       
        
 从API version 12开始，AppStorage支持Date类型。
       
@@ -623,13 +623,13 @@ struct DateSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/HoOa2MHFRYiHwfEQ3YDdgw/zh-cn_image_0000002810523162.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Mte-2E12QBK9eSpGmV6AUw/zh-cn_image_0000002843857043.gif)
     
     
      []()[]()     
 #### [h2]装饰Map类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gRpKvtGIR3-B_aanQPWRiw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/aRoJkSz1SpeFY1tRAkQs0A/note_3.0-zh-cn.png)       
        
 从API version 12开始，AppStorage支持Map类型。
       
@@ -694,13 +694,13 @@ struct MapSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/WLS3DnjJQEGXc6fPEnosgg/zh-cn_image_0000002838483097.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Y4U_NjnHTEOW1kyBleBkag/zh-cn_image_0000002843777061.gif)
     
     
      []()[]()     
 #### [h2]装饰Set类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/W-JGCClqTmiIuuUUoKlkiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Ov22nM3WQlC9p-xQ96t14Q/note_3.0-zh-cn.png)       
        
 从API version 12开始，AppStorage支持Set类型。
       
@@ -756,7 +756,7 @@ struct SetSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/SOuaEE3FTMK1KHHW-k1c9g/zh-cn_image_0000002810363170.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/7QkPZXRSTKC_i7MlsXllNw/zh-cn_image_0000002815737272.gif)
     
     
      []()[]()     
@@ -889,7 +889,7 @@ struct Page {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/zXzyuF-4RN6_2KNUDsyJxw/zh-cn_image_0000002838523069.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/LAcvaZaSTj2Bi0GTctJanQ/zh-cn_image_0000002815577302.gif)
     
     
      []()[]()     
@@ -990,7 +990,7 @@ export struct TapImage {
      
 相比借助@StorageLink的双向同步机制实现事件通知，开发者可以使用[emit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-emitter#emitteremit)订阅某个事件并接收事件回调的方式来减少开销，增强代码的可读性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/bvmPwtI1RbmcD7zhxsAlqA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/JdlmWXHBQriFyI2Ur1ibQg/note_3.0-zh-cn.png)       
        
 emit接口不支持在Previewer预览器中使用。
       
@@ -1227,7 +1227,7 @@ struct PageStorageProp {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Qg3Cwh-aRWKAZcKHzmobFw/zh-cn_image_0000002810523164.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/DW7MbZgASQqsoD5-9ecUXw/zh-cn_image_0000002843857045.gif)
      
 上述示例，在点击事件之前，propA的值已经在本地被更改为true，而AppStorage中存的值仍为false。当点击事件通过setOrCreate接口尝试更新propA的值为false时，由于AppStorage中的值为false，两者相等，不会触发更新同步，因此@StorageProp的值仍为true。
      

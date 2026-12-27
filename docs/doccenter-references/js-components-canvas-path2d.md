@@ -6,7 +6,7 @@
 
 路径对象，支持通过对象的接口进行路径的描述，并通过Canvas的[stroke](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-canvas-canvasrenderingcontext2d#stroke)接口进行绘制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/v5tUMXCrSEO73X2AG994PQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Miww0ce3SbeuO_M_KJ7HNw/note_3.0-zh-cn.png) 
  
  本模块首批接口从API version 4开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -52,7 +52,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/zlFvCFRtRz2oSTFhd6J1lQ/zh-cn_image_0000002810526370.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/xqrxzo0OQayFCkMcWNoAOg/zh-cn_image_0000002843860245.png)
  
   
 []()[]()
@@ -104,7 +104,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/u4owJit_Tdu6a91DwhZAnw/zh-cn_image_0000002838486303.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/o-k6CRuRR7CimJOW5KlBPA/zh-cn_image_0000002843780265.png)
  
   
 []()[]()
@@ -139,7 +139,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CPROEmOJRD2FQUSVdBYkbQ/zh-cn_image_0000002810366376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/S4jwtjzoQsWnBV0Zf-G_sw/zh-cn_image_0000002815740476.png)
  
   
 []()[]()
@@ -186,7 +186,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/heGRvpsrT6efLloCSIHBJg/zh-cn_image_0000002838526275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/jvvaohj4Q5-o7XX2FHDgWA/zh-cn_image_0000002815580506.png)
  
   
 []()[]()
@@ -234,7 +234,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/lrNwTxgxRFi8XYrMYf94ag/zh-cn_image_0000002810526372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/wpVjfwROQLqilo1NLg7Kaw/zh-cn_image_0000002843860247.png)
  
   
 []()[]()
@@ -287,7 +287,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/_GqW-pqJQ7WUm_sxEV5sZQ/zh-cn_image_0000002838486305.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/guKHQJNHS6iMZdBLgq_efQ/zh-cn_image_0000002843780267.png)
  
   
 []()[]()
@@ -336,7 +336,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Ucv7j0wJSi6-D7o9MbxDSQ/zh-cn_image_0000002810366378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/2Ne58EGfQAm90R3aibc-aA/zh-cn_image_0000002815740478.png)
  
   
 []()[]()
@@ -392,7 +392,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/cfy0YgylQ6KOPJiwGqomTA/zh-cn_image_0000002838526277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/aMWCiVE9REm8jB38PHdJFw/zh-cn_image_0000002815580508.png)
  
   
 []()[]()
@@ -442,7 +442,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/TF02G040QpqzE4lEutyJYA/zh-cn_image_0000002810526374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/7XzLhAR6S4CG9LihGzXasw/zh-cn_image_0000002843860249.png)
  
   
 []()[]()
@@ -502,7 +502,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/hEuYVAVmSBWTVX5rstxLAA/zh-cn_image_0000002838486307.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/EK-K-rbJTRuM8kAkPDCJMw/zh-cn_image_0000002843780269.png)
  
   
 []()[]()
@@ -550,4 +550,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/tUUvMbQgSgWw9kaG_LwzJg/zh-cn_image_0000002810366380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/2HWgZt26RgiTErSzkXSW8Q/zh-cn_image_0000002815740480.png)

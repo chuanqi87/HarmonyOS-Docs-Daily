@@ -8,7 +8,7 @@
     
 下列API示例中都需先使用[getLastWindow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-f#windowgetlastwindow9)、[createWindow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-f#windowcreatewindow9)、[findWindow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-f#windowfindwindow9)中的任一方法获取到Window实例（windowClass），再通过此实例调用对应方法。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/T5j0rqkeRDCxfDe-D6LAiA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/F5AHeHCIS_OSukKe2x-y2A/note_3.0-zh-cn.png)      
       
        
 -         
@@ -41,7 +41,7 @@ showWindow(callback: AsyncCallback<void>): void
      
 显示当前窗口，使用callback异步回调，支持系统窗口、应用子窗口、模态窗和全局悬浮窗，或将已显示的应用主窗口层级提升至顶部。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/PwIuXjlWR2eSnxx6Bje8YA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/WMvXZ9XBShWvOuzzBghuQA/note_3.0-zh-cn.png)       
        
 调用该接口前，建议先通过[loadContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#loadcontent9)方法或者[setUIContent](#setuicontent9-1)方法完成页面加载。如果应用主窗口没有完成页面加载，直接调用该接口，界面会一直显示启动界面；如果系统窗口、应用子窗口、模态窗和全局悬浮窗没有完成页面加载，直接调用该接口，窗口会处于前台，但不可见。
       
@@ -133,7 +133,7 @@ showWindow(): Promise<void>
      
 显示当前窗口，使用Promise异步回调，支持系统窗口、应用子窗口、模态窗和全局悬浮窗，或将已显示的应用主窗口层级提升至顶部。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Z9roPVHzSIaU2Yuhj6QZmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/KvXDcACzSee31uG9JQkvIg/note_3.0-zh-cn.png)       
        
 调用该接口前，建议优先通过[loadContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#loadcontent9)方法或者[setUIContent](#setuicontent9-1)方法完成页面加载。如果应用主窗口没有完成页面加载，直接调用该接口，界面会一直显示启动界面；如果系统窗口、应用子窗口、模态窗和全局悬浮窗没有完成页面加载，直接调用该接口，窗口会处于前台，但不可见。
       
@@ -226,7 +226,7 @@ showWindow(options: ShowWindowOptions): Promise<void>
      
 仅支持除TYPE_DIALOG类型的窗口和模态子窗口（即使用setSubWindowModal启用了子窗口的模态属性）之外的应用子窗口、应用主窗口、全局悬浮窗口以及系统窗口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Duus8hJ_RZGIjOu5x_amFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/HIeEj_o6Qre88bksvphBzA/note_3.0-zh-cn.png)       
        
 调用该接口前，建议优先通过[loadContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#loadcontent9)方法或者[setUIContent](#setuicontent9-1)方法完成页面加载。如果应用主窗口没有完成页面加载，直接调用该接口，界面会一直显示启动界面；如果系统窗口、应用子窗口和全局悬浮窗没有完成页面加载，直接调用该接口，窗口会处于前台，但不可见。
       
@@ -444,7 +444,7 @@ moveWindowTo(x: number, y: number, callback: AsyncCallback<void>): void
      
 移动窗口位置，使用callback异步回调。调用成功即返回，但返回后无法立即获取最终生效结果。如需立即获取，请使用[moveWindowToAsync()](#movewindowtoasync12)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/KwYp0B6PTh2bcJPJVP7Hxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/sweZUu7UTSaN2yuoHlsSmg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -532,7 +532,7 @@ moveWindowTo(x: number, y: number): Promise<void>
      
 移动窗口位置，使用Promise异步回调。调用成功即返回，但返回后无法立即获取最终生效结果。如需立即获取，请使用[moveWindowToAsync()](#movewindowtoasync12)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/vcVvtua8RbWtmz-irgu_Xg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/IPDuhTW5QJC_0Le-Jen7-w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -642,7 +642,7 @@ moveWindowToAsync(x: number, y: number): Promise<void>
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/8y-XLUKSSOOeAfXDkee5RA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/GiheEEFsRsKoF87unGpTOQ/note_3.0-zh-cn.png)       
        
         
 - [自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态下，若主窗口或子窗口的标题栏移出屏幕可视区域，系统将自动回弹窗口，确保标题栏保持可见。
@@ -738,7 +738,7 @@ moveWindowToAsync(x: number, y: number, moveConfiguration?: MoveConfiguration): 
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qkgKlkxWSpaxe1rSpXDIqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Q6ySVIk0Qp6hou6sRY9Rhg/note_3.0-zh-cn.png)       
        
         
 - [自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态下，若主窗口或子窗口的标题栏移出屏幕可视区域，系统将自动回弹窗口，确保标题栏保持可见。
@@ -826,7 +826,7 @@ moveWindowToGlobal(x: number, y: number): Promise<void>
      
 该接口仅在窗口为自由悬浮窗口模式（即窗口模式为window.WindowStatusType.FLOATING，窗口模式可通过[getWindowStatus()](#getwindowstatus12)获取）时调用生效，在其他窗口模式下调用返回错误码1300010。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/IHOP6kfMTTShqiXtSOL6Lg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/tsWvMHzCRx-RT7y3Wx90YQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -914,7 +914,7 @@ moveWindowToGlobal(x: number, y: number, moveConfiguration?: MoveConfiguration):
      
 该接口仅在窗口为自由悬浮窗口模式（即窗口模式为window.WindowStatusType.FLOATING，窗口模式可通过[getWindowStatus()](#getwindowstatus12)获取）时调用生效，在其他窗口模式下调用返回错误码1300010。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/ENzmEdGTSKCRfaCuPCo_vg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/KPd5C-S5S2qx7G7V9e-fBw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1008,7 +1008,7 @@ moveWindowToGlobalDisplay(x: number, y: number): Promise<void>
      
 该接口仅在窗口为自由悬浮窗口模式（即窗口模式为window.WindowStatusType.FLOATING，窗口模式可通过[getWindowStatus()](#getwindowstatus12)获取）时调用生效，在其他窗口模式下调用返回错误码1300010。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/UccyA9l-SMWuBxHpkmAlEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/w-2Fr6SDRc-pJ-db2xRBFw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1236,7 +1236,7 @@ resize(width: number, height: number, callback: AsyncCallback<void>): void
      
 该接口仅在窗口为自由悬浮窗口模式（即窗口模式为window.WindowStatusType.FLOATING，窗口模式可通过[getWindowStatus()](#getwindowstatus12)获取）时调用生效，在其他窗口模式下调用返回1300002错误码。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/e9A4rXpoQMSR3xo42a8tkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/FhYBBHD9SfyGEOPVz6gnDA/note_3.0-zh-cn.png)       
        
         
 - 主窗口处于自由悬浮窗口模式时，在非[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态下调用不报错不生效。
@@ -1318,7 +1318,7 @@ resize(width: number, height: number): Promise<void>
      
 该接口仅在窗口为自由悬浮窗口模式（即窗口模式为window.WindowStatusType.FLOATING，窗口模式可通过[getWindowStatus()](#getwindowstatus12)获取）时调用生效，在其他窗口模式下调用返回1300002错误码。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ur0wqg3jSLWoe5A8Q1EQ3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/iWgPayfgSaWFk7PG3CWC1A/note_3.0-zh-cn.png)       
        
         
 - 主窗口处于自由悬浮窗口模式时，在非[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态下调用不报错不生效。
@@ -1406,7 +1406,7 @@ resizeAsync(width: number, height: number): Promise<void>
      
 该接口仅在窗口为自由悬浮窗口模式（即窗口模式为window.WindowStatusType.FLOATING，窗口模式可通过[getWindowStatus()](#getwindowstatus12)获取）时调用生效，否则抛出错误码1300010。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ujt3dYI_Sg6Zt-BOp8p7Hw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/uCJEvzrwTTam2GIfbcG0iw/note_3.0-zh-cn.png)       
        
         
 - 主窗口处于自由悬浮窗口模式（即窗口模式为window.WindowStatusType.FLOATING）时，在非[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态下调用不生效不报错。
@@ -1820,7 +1820,7 @@ getWindowAvoidArea(type: AvoidAreaType): AvoidArea
 - 当应用内子窗需要临时显示，对显示内容做布局避让时可调用该接口。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/8Qoxg-auT76N2Q1N1zRAUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/UA3MivIRS1WT0irgsdb_Mw/note_3.0-zh-cn.png)       
        
 TV 设备不显示状态栏。若未显式设置状态栏隐藏，调用该接口仍可获取状态栏对应的避让区域。
       
@@ -1890,7 +1890,7 @@ getWindowAvoidAreaIgnoringVisibility(type: AvoidAreaType): AvoidArea
 - 仅在调用[setSystemAvoidAreaEnabled](#setsystemavoidareaenabled18)方法使能后，才能通过此接口获取避让区域。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/1RSBXSEpRCOz_mtSWuZozg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/JbpEF84eTiuTYEfekb0efA/note_3.0-zh-cn.png)       
        
 TV 设备不显示状态栏。若未显式设置状态栏隐藏，调用该接口仍可获取状态栏对应的避让区域。
       
@@ -4403,7 +4403,7 @@ on(type: 'windowSizeChange', callback: Callback<Size>): void
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/asaMc1iKSNqM83L4Fw-Iww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/dklWzzdURVSMW-PFF-SN0Q/note_3.0-zh-cn.png)       
        
 窗口拖动或窗口拖拽缩放后，无论窗口大小是否发生变化，均会通知应用windowSizeChange回调。
       
@@ -4517,7 +4517,7 @@ on(type: 'avoidAreaChange', callback: Callback<AvoidAreaOptions>): void
      
 常见的触发避让区回调的场景如下：应用窗口在全屏模式、悬浮模式、分屏模式之间的切换；应用窗口旋转；可折叠设备在屏幕折叠状态发生变化；应用窗口在多设备之间的流转。实现沉浸式布局可参考[开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-develop-apply-immersive-effects)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Z6lnWfnQQfGaImWtrTa9nQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/AeVwG6BUT2i8RXPBYNqhqQ/note_3.0-zh-cn.png)       
        
 TV 设备不显示状态栏。若未显式设置状态栏隐藏，调用该接口仍可获取状态栏对应的避让区域。
       
@@ -6425,7 +6425,7 @@ on(type: 'windowStatusChange', callback: Callback<WindowStatusType>): void
      
 使用当前接口开启监听后，在调用maximize、recover方法时会收到多次回调，如需获取去重后的回调，可使用[on('windowStatusDidChange')](#onwindowstatusdidchange20)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Nl02RuJcRaWxiOOsdLAPaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Z7nLmAYzTMiOo92jqmvKxA/note_3.0-zh-cn.png)       
        
 在[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态下，应用的[targetAPIVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)设置小于14时，在窗口最大化状态（窗口铺满整个屏幕，2in1设备会有Dock栏和状态栏，Tablet设备会有状态栏）时返回值对应为WindowStatusType::FULL_SCREEN。应用的[targetAPIVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)设置大于等于14时，在窗口最大化状态（窗口铺满整个屏幕，2in1设备会有Dock栏和状态栏，Tablet设备会有状态栏）时返回值对应为WindowStatusType::MAXIMIZE。
       
@@ -9288,7 +9288,7 @@ setAspectRatio(ratio: number): Promise<void>
      
 设置窗口内容布局（不含边框和标题栏等装饰）的比例，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/sl26quGSSRqxXrotvoKfUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/sRiGGmV4RgCQ15Nk0YoV3A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -9386,7 +9386,7 @@ setAspectRatio(ratio: number, callback: AsyncCallback<void>): void
      
 设置窗口内容布局（不含边框和标题栏等装饰）的比例，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/K5gCIcAzRcKxSULY6DfreA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/oL8fpTBASaeYyc0q7QUWOw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -9478,7 +9478,7 @@ setContentAspectRatio(ratio: number, isPersistent?: boolean, needUpdateRect?: bo
      
 设置窗口内容布局（不含边框和标题栏等装饰）的比例，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/txwPAhOdR_6iq5WEyON9GQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/pnNtdSrzRKO6GNYYHiBskg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -9749,7 +9749,7 @@ minimize(callback: AsyncCallback<void>): void
      
 该接口仅支持主窗口、子窗口或全局悬浮窗，其他窗口调用返回1300002错误码，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/lbT9hdBoSkyVQsm6MM79fA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/JMZ9AHQNT7GO6LACZ0ev8A/note_3.0-zh-cn.png)       
        
         
 - 当窗口已创建且未处于前台状态时，调用该接口不生效不报错。建议在调用该接口前确保窗口已创建并处于前台状态。
@@ -9823,7 +9823,7 @@ minimize(): Promise<void>
      
 该接口仅支持主窗口、子窗口或全局悬浮窗，其他窗口调用返回1300002错误码，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/NzsYnIMdQNCcV1lVJ2gA7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/M30OtSutRQKIe2mlcHDxhA/note_3.0-zh-cn.png)       
        
         
 - 当窗口已创建且未处于前台状态时，调用该接口不生效不报错。建议在调用该接口前确保窗口已创建并处于前台状态。
@@ -10079,7 +10079,7 @@ maximizeWithOptions(maximizeOptions?: MaximizeOptions): Promise<void>
      
 实现窗口的最大化功能。主窗口可调用此接口实现最大化功能；子窗口需在创建时设置子窗口参数maximizeSupported为true，再调用此接口可实现最大化功能。支持配置最大化布局策略、折叠屏跨屏策略以及截图动画参数。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/0qlqXQg-Tg-V9R1AsaW7jA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/zTpucMMCRISvn2hUmQT6ag/note_3.0-zh-cn.png)       
        
         
 - 不传入maximizeOptions参数时，各字段取默认值，行为等同于调用[maximize()](#maximize12)并使用默认值。
@@ -10180,7 +10180,7 @@ setResizeByDragEnabled(enable: boolean, callback: AsyncCallback<void>): void
      
 禁止/使能通过拖拽方式缩放主窗口或启用标题栏的子窗口的功能。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3YS_O_B8QVWuL0I80ofQ7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/eNWvkha0SOSlXncOttza5A/note_3.0-zh-cn.png)       
        
         
 - 针对主窗口，仅在[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态下生效，非自由窗口状态下不生效也不报错，切换到[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态后生效。
@@ -10248,7 +10248,7 @@ setResizeByDragEnabled(enable: boolean): Promise<void>
      
 禁止/使能通过拖拽方式缩放主窗口或启用标题栏的子窗口的功能。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/PE48mBPOS8aVzjYVxNV2zw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/sp3op9XyQ1yc8SvU1cGobA/note_3.0-zh-cn.png)       
        
         
 - 针对主窗口，仅在[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态下生效，非自由窗口状态下不生效不报错。
@@ -10818,7 +10818,7 @@ setWindowLimits(windowLimits: WindowLimits): Promise<WindowLimits>
      
 未调用setWindowLimits配置过WindowLimits时，使用[getWindowLimits](#getwindowlimits11)或[getWindowLimitsVP](#getwindowlimitsvp22)可获取系统限制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/HueMPWecR_GxwZUIAQW-Yw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ssveYQyqQ0meko4nkQXUsA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -10911,7 +10911,7 @@ setWindowLimits(windowLimits: WindowLimits, isForcible: boolean): Promise<Window
      
 未调用setWindowLimits配置过WindowLimits时，使用[getWindowLimits](#getwindowlimits11)或[getWindowLimitsVP](#getwindowlimitsvp22)可获取系统限制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/c2WLnanVSNqE5JHEle52Xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/iFxhgzazSX-04EGkxfasoA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -12195,7 +12195,7 @@ getWindowStatus(): WindowStatusType
      
 获取当前应用窗口的模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/poQ_cS1hTN2yz0xJ_ONcOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Y5FQq3K6SluojC_UMrMIJw/note_3.0-zh-cn.png)       
        
 在[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#freeform-window自由窗口)状态下，应用的[targetAPIVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)设置小于14时，在窗口最大化状态（窗口铺满整个屏幕，2in1设备会有Dock栏和状态栏，Tablet设备会有状态栏）时返回值对应为WindowStatusType::FULL_SCREEN。应用的[targetAPIVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)设置大于等于14时，在窗口最大化状态（窗口铺满整个屏幕，2in1设备会有Dock栏和状态栏，Tablet设备会有状态栏）时返回值对应为WindowStatusType::MAXIMIZE。
       
@@ -15343,11 +15343,11 @@ convertOrientationAndRotation(from: RotationInfoType, to: RotationInfoType, valu
      
 窗口方向指窗口所在屏幕的方向，以窗口模块对横竖屏的定义方式表示，窗口的方向分别用0、1、2和3表示竖屏、反向横屏、反向竖屏和横屏四个方向，其对横竖屏的定义与[RotationChangeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-i#rotationchangeinfo19)和枚举类[Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#orientation9)中对横竖屏的定义一致，如Orientation设置为LANDSCAPE时，窗口方向为横屏。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/5xyz3FFjQGG3p32Q1pqCRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/4_D3Yml2TOy3TCooh7-sOg/note_3.0-zh-cn.png)       
        
 示意图和表格展示了直板机窗口方向、屏幕方向和屏幕角度的关系。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/4bLUZRGBQGSnG10Q3UCj7A/zh-cn_image_0000002838525429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/cN3rDmfmQV-Ys7EBYE-7jA/zh-cn_image_0000002815579658.png)
       
      
      
@@ -15446,7 +15446,7 @@ setWindowSystemBarProperties(systemBarProperties: SystemBarProperties, callback:
      
 子窗口调用后不生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/r0rTvLNZT96uaWpayVO7tg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/KNZFBIXrRXu9LwPoYZdxvQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃，建议使用[setWindowSystemBarProperties()](#setwindowsystembarproperties9)替代。
       
@@ -15542,7 +15542,7 @@ setWindowSystemBarEnable(names: Array<'status' | 'navigation'>, callback: AsyncC
      
 调用生效后返回并不表示状态栏、导航条或者三键导航的显示或隐藏已完成。子窗口调用后不生效。非全屏模式（自由悬浮窗口模式、分屏等场景）下配置不生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ltWb7sqeRhm0IN_zzbfLfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/_bJ2b3z0S5OtavMTNy5EYA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃，建议使用[setWindowSystemBarEnable()](#setwindowsystembarenable9)替代。
       
@@ -15635,7 +15635,7 @@ setWindowLayoutFullScreen(isLayoutFullScreen: boolean, callback: AsyncCallback<v
      
 非沉浸式布局生效时，布局避让状态栏与导航条或者三键导航，组件不会与其重叠。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/CByl8apHT8G9gov4ET6B3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/tJb1leVFSC-QuS7j9zYN7A/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃，建议使用[setWindowLayoutFullScreen()](#setwindowlayoutfullscreen9)替代。
       
@@ -15727,7 +15727,7 @@ show(callback: AsyncCallback<void>): void
      
 显示当前窗口，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/6W-S_cuvTFKfVX7UO2Vzjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/45VHOV28SXSdO4n1M_m1Xg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[showWindow()](#showwindow9)替代。
       
@@ -15769,7 +15769,7 @@ show(): Promise<void>
      
 显示当前窗口，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/kW-GOhclQGaO8uwUp40DiQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/qfvDuH2zSbGzV2s6JeXc7w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[showWindow()](#showwindow9-1)替代。
       
@@ -15809,7 +15809,7 @@ destroy(callback: AsyncCallback<void>): void
      
 销毁当前窗口，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/hPG1VTjAQPClmEypluLU2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/sr_imRvNR-ahZDTmc0ECRg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[destroyWindow()](#destroywindow9)替代。
       
@@ -15851,7 +15851,7 @@ destroy(): Promise<void>
      
 销毁当前窗口，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Z0cGn5PLTGiU1g7KDZTUZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/uYsyRzvKRJerhrpfiHzYFQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[destroyWindow()](#destroywindow9-1)替代。
       
@@ -15893,7 +15893,7 @@ moveTo(x: number, y: number, callback: AsyncCallback<void>): void
      
 全屏模式窗口不支持该操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Cvm3-w9jSQOtuMpnVb3HXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/QXIA_VGkQ46zCppaGc6NWw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[moveWindowTo()](#movewindowto9)替代。
       
@@ -15941,7 +15941,7 @@ moveTo(x: number, y: number): Promise<void>
      
 全屏模式窗口不支持该操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/fGiTOjb5Rk6xPaoNwJEStA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/trkIsaqmTr-foI8nBzfIKA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[moveWindowTo()](#movewindowto9-1)替代。
       
@@ -16007,7 +16007,7 @@ resetSize(width: number, height: number, callback: AsyncCallback<void>): void
      
 全屏模式窗口不支持该操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/hE59sDXhQiWX4GRMk5kElg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/UR3ir2meQKaLJuQliYncsA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[resize()](#resize9)替代。
       
@@ -16067,7 +16067,7 @@ resetSize(width: number, height: number): Promise<void>
      
 全屏模式窗口不支持该操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/dJIF-QDiR8SWtkYFitIDdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/4BLs5FVwS1e4totQyJLhXQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[resize()](#resize9-1)替代。
       
@@ -16119,7 +16119,7 @@ getProperties(callback: AsyncCallback<WindowProperties>): void
      
 获取当前窗口的属性，使用callback异步回调，返回WindowProperties。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/y_0CXJhxQ8SyaATC2cOIaw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/UKbFq7sLS2e3IENUWm5NYw/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getWindowProperties()](#getwindowproperties9)替代。
       
@@ -16161,7 +16161,7 @@ getProperties(): Promise<WindowProperties>
      
 获取当前窗口的属性，使用Promise异步回调，返回WindowProperties。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/2MU6ELCZSQmkkNpHTRAIyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/NBZnmcFOSqqtylzNY0A8bA/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getWindowProperties()](#getwindowproperties9)替代。
       
@@ -16207,7 +16207,7 @@ getAvoidArea(type: AvoidAreaType, callback: AsyncCallback<AvoidArea>): void
 - 仅在调用[setSystemAvoidAreaEnabled](#setsystemavoidareaenabled18)方法使能后，才能通过此接口获取避让区域。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/l2Mv0b6uRvqmcbvOMJBPzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/oSEHLXEeQHy8o8FVplv5LA/note_3.0-zh-cn.png)       
        
         
 - TV 设备不显示状态栏。若未显式设置状态栏隐藏，调用该接口仍可获取状态栏对应的避让区域。
@@ -16262,7 +16262,7 @@ getAvoidArea(type: AvoidAreaType): Promise<AvoidArea>
 - 仅在调用[setSystemAvoidAreaEnabled](#setsystemavoidareaenabled18)方法使能后，才能通过此接口获取避让区域。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/PfhBiUpLSJWaDYJHjksikg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_bcK4q7eTFO48fyCL4oX5g/note_3.0-zh-cn.png)       
        
         
 - TV设备不显示状态栏。若未显式设置状态栏隐藏，调用该接口仍可获取状态栏对应的避让区域。
@@ -16321,7 +16321,7 @@ setFullScreen(isFullScreen: boolean, callback: AsyncCallback<void>): void
      
 非全屏布局生效时，布局避让状态栏与导航条或者三键导航，组件不会与其重叠。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7a6vmQI2R42ALxF2UWmvGA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/oYdEQDMMQQSN7W02VPmkoA/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowSystemBarEnable()](#setwindowsystembarenable9)和[setWindowLayoutFullScreen()](#setwindowlayoutfullscreen9)替代。
       
@@ -16387,7 +16387,7 @@ setFullScreen(isFullScreen: boolean): Promise<void>
      
 非全屏布局生效时，布局避让状态栏与导航条或者三键导航，组件不会与其重叠。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/oPrnXVNEQoSzEFpBgTOsnA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/x6hPqO_6QW2Yk7zcVf3c6A/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowSystemBarEnable()](#setwindowsystembarenable9)和[setWindowLayoutFullScreen()](#setwindowlayoutfullscreen9)替代。
       
@@ -16459,7 +16459,7 @@ setLayoutFullScreen(isLayoutFullScreen: boolean, callback: AsyncCallback<void>):
      
 非沉浸式布局生效时，布局避让状态栏与导航条或者三键导航，组件不会与其重叠。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/XGaRjO6WQaKqXKimRSRBeQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/sr6RBRqYSCejT-teCpwhWA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowLayoutFullScreen()](#setwindowlayoutfullscreen9)替代。
       
@@ -16525,7 +16525,7 @@ setLayoutFullScreen(isLayoutFullScreen: boolean): Promise<void>
      
 非沉浸式布局生效时，布局避让状态栏与导航条或者三键导航，组件不会与其重叠。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/ugGhVW3AS8Ocn-ap7vAKMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/esHd5w5_SsqSkLPvT011sA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowLayoutFullScreen()](#setwindowlayoutfullscreen9)替代。
       
@@ -16597,7 +16597,7 @@ setSystemBarEnable(names: Array<'status' | 'navigation'>, callback: AsyncCallbac
      
 调用生效后返回并不表示状态栏、导航条或者三键导航的显示或隐藏已完成。子窗口调用后不生效。非全屏模式（自由悬浮窗口模式、分屏等场景）下配置不生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/EvcuBVD4RK-cAWgioeaU3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Yn8A0bmoSgGc0nzk4czgPA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowSystemBarEnable()](#setwindowsystembarenable9)替代。
       
@@ -16668,7 +16668,7 @@ setSystemBarEnable(names: Array<'status' | 'navigation'>): Promise<void>
      
 调用生效后返回并不表示状态栏、导航条或者三键导航的显示或隐藏已完成。子窗口调用后不生效。非全屏模式（自由悬浮窗口模式、分屏等场景）下配置不生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/2q9bF_aWQ-GfwCQ_BwyBhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/5Hg-GYMJQFS0Ez0VePv0Gw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowSystemBarEnable()](#setwindowsystembarenable9)替代。
       
@@ -16743,7 +16743,7 @@ setSystemBarProperties(systemBarProperties: SystemBarProperties, callback: Async
      
 子窗口调用后不生效。非全屏模式（自由悬浮窗口模式、分屏等场景）下配置不生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/mYiREok6Rc-PvVdvZxvpCA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Nu9e1WDeRoyx6GZR1709vA/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowSystemBarProperties()](#setwindowsystembarproperties9)替代。
       
@@ -16813,7 +16813,7 @@ setSystemBarProperties(systemBarProperties: SystemBarProperties): Promise<void>
      
 子窗口调用后不生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/O_c8Og7GSbufAOcdO95oMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/iE_43Je2TU2wbLhUSTQZgQ/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowSystemBarProperties()](#setwindowsystembarproperties9)替代。
       
@@ -16891,7 +16891,7 @@ loadContent(path: string, callback: AsyncCallback<void>): void
      
 当前UI的执行上下文可能不明确，所以不建议在本接口的回调函数中做UI相关的操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/GmTuhoJzSYKYbKRbVqS17Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/kOMhxvarQlGXtuwf6tmWkQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setUIContent()](#setuicontent9)替代。
       
@@ -16939,7 +16939,7 @@ loadContent(path: string): Promise<void>
      
 当前UI的执行上下文可能不明确，所以不建议在本接口的回调函数中做UI相关的操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/9t6c-qzARIm3iJF1zS7nOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/jRLycZIZTmq2EH9yFct2cA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setUIContent()](#setuicontent9-1)替代。
       
@@ -16989,7 +16989,7 @@ isShowing(callback: AsyncCallback<boolean>): void
      
 判断当前窗口是否已显示，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/5jsUXJX3RIuwqn-rXXR_-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/of7rQG4aSUypmmTkLYw0GQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[isWindowShowing()](#iswindowshowing9)替代。
       
@@ -17031,7 +17031,7 @@ isShowing(): Promise<boolean>
      
 判断当前窗口是否已显示，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YeX8gIp2Sp-EtWYzYGp8ow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/o0w_-AbpSueQd9_tzpORcQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[isWindowShowing()](#iswindowshowing9)替代。
       
@@ -17071,7 +17071,7 @@ on(type: 'systemAvoidAreaChange', callback: Callback<AvoidArea>): void
      
 开启当前窗口系统避让区变化的监听。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/yO20VFAnQc6Jd1-k9bsmvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/aNK09l9QS1GIx3VnrjnAcw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[on('avoidAreaChange')](#onavoidareachange9)替代。
       
@@ -17108,7 +17108,7 @@ off(type: 'systemAvoidAreaChange', callback?: Callback<AvoidArea>): void
      
 关闭当前窗口系统避让区变化的监听。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Q6ccSPYaTTOpk7gkFBPApA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/qekA-gvMT-iKdDppawUmRg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[off('avoidAreaChange')](#offavoidareachange9)替代。
       
@@ -17149,7 +17149,7 @@ isSupportWideGamut(callback: AsyncCallback<boolean>): void
      
 判断当前窗口是否支持广色域模式，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/7TIoB7TuTxSizqZFbCb6XA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/A2oBfMKmQY6pROSc9ZpnYQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[isWindowSupportWideGamut()](#iswindowsupportwidegamut9)替代。
       
@@ -17191,7 +17191,7 @@ isSupportWideGamut(): Promise<boolean>
      
 判断当前窗口是否支持广色域模式，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/U3sHUWAfSXq5oRk3NIgciw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/jyTPU6rLS2yQH2xCl35iwQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[isWindowSupportWideGamut()](#iswindowsupportwidegamut9-1)替代。
       
@@ -17231,7 +17231,7 @@ setColorSpace(colorSpace:ColorSpace, callback: AsyncCallback<void>): void
      
 设置当前窗口的色域模式，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/gpEGypn2TEik15uwsdH_TQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/f_MkWa54TyOBBx7Qx4AuGw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[setWindowColorSpace()](#setwindowcolorspace9)替代。
       
@@ -17275,7 +17275,7 @@ setColorSpace(colorSpace:ColorSpace): Promise<void>
      
 设置当前窗口的色域模式，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/TpiDdgdZSWqekeaIWeCNVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/qCVmchnbS2az-A84TBMQDg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[setWindowColorSpace()](#setwindowcolorspace9-1)替代。
       
@@ -17325,7 +17325,7 @@ getColorSpace(callback: AsyncCallback<ColorSpace>): void
      
 获取当前窗口色域模式，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/lov1ueAjSwSNJcuxEKOzsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/jpdJeBYLTciyVmm4T77ksw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getWindowColorSpace()](#getwindowcolorspace9)替代。
       
@@ -17367,7 +17367,7 @@ getColorSpace(): Promise<ColorSpace>
      
 获取当前窗口色域模式，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/c6SbHVDvR1CHkvSwC5BbVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/4rOlXT6wTXCjyjzbj26ZGA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getWindowColorSpace()](#getwindowcolorspace9)替代。
       
@@ -17407,7 +17407,7 @@ setBackgroundColor(color: string, callback: AsyncCallback<void>): void
      
 设置窗口的背景色，使用callback异步回调。Stage模型下，该接口需要在[loadContent()](#loadcontent9)或[setUIContent()](#setuicontent9)调用生效后使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/K6uc3OInQu6enyt6iXblPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/hKSHWK5xRCyA3hq2bV-Q1w/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowBackgroundColor()](#setwindowbackgroundcolor9)替代。
       
@@ -17452,7 +17452,7 @@ setBackgroundColor(color: string): Promise<void>
      
 设置窗口的背景色，使用Promise异步回调。Stage模型下，该接口需要在[loadContent()](#loadcontent9)或[setUIContent()](#setuicontent9)调用生效后使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/sybrV6OpQci6CAyAthKPxA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/qQuuhgjwQGCbGg1EDQoI9Q/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowBackgroundColor()](#setwindowbackgroundcolor9)替代。
       
@@ -17505,7 +17505,7 @@ setBrightness(brightness: number, callback: AsyncCallback<void>): void
      
 当前屏幕亮度规格：窗口设置屏幕亮度生效时，控制中心不可以调整系统屏幕亮度，窗口恢复默认系统亮度之后，控制中心可以调整系统屏幕亮度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/dDzYqRTkRTWhkrccSVnYuw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Pn0rmpXcTPCaYsk4aKpFTw/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowBrightness()](#setwindowbrightness9)替代。
       
@@ -17552,7 +17552,7 @@ setBrightness(brightness: number): Promise<void>
      
 当前屏幕亮度规格：窗口设置屏幕亮度生效时，控制中心不可以调整系统屏幕亮度，窗口恢复默认系统亮度之后，控制中心可以调整系统屏幕亮度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/p6qSvPENQb2Eyyg-sg-sfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/nuPTlqAdSHCJF084SLx80g/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowBrightness()](#setwindowbrightness9-1)替代。
       
@@ -17603,7 +17603,7 @@ setDimBehind(dimBehindValue: number, callback: AsyncCallback<void>): void
      
 窗口叠加时，设备有子窗口的情况下设置靠后的窗口的暗度值，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/9NhrcfVMR_6uLTNneknNVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/CxRja888TXOggucWlsoShg/note_3.0-zh-cn.png)       
        
 该接口不支持使用。从API version 7开始支持，从API version 9开始废弃。
       
@@ -17647,7 +17647,7 @@ setDimBehind(dimBehindValue: number): Promise<void>
      
 窗口叠加时，设备有子窗口的情况下设置靠后的窗口的暗度值，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/B5N92MHKR2-pG6AhguEG1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/8asSJhiqQYquUBqB3ba5dQ/note_3.0-zh-cn.png)       
        
 该接口不支持使用。从API version 7开始支持，从API version 9开始废弃。
       
@@ -17697,7 +17697,7 @@ setFocusable(isFocusable: boolean, callback: AsyncCallback<void>): void
      
 设置使用点击或其他方式使该窗口获焦的场景时，该窗口是否支持窗口焦点从操作前的获焦窗口切换到该窗口，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/cz3CKjH8TzyRK0BytCSp4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/nz15jIFwSUacVbhrA00UYQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowFocusable()](#setwindowfocusable9)替代。
       
@@ -17742,7 +17742,7 @@ setFocusable(isFocusable: boolean): Promise<void>
      
 设置使用点击或其他方式使该窗口获焦的场景时，该窗口是否支持窗口焦点从点击前的获焦窗口切换到该窗口，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/vlGVJkfORfOhpNCovLAmKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/eXbxmEgkSNqPYG-IkDSCZA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowFocusable()](#setwindowfocusable9-1)替代。
       
@@ -17793,7 +17793,7 @@ setKeepScreenOn(isKeepScreenOn: boolean, callback: AsyncCallback<void>): void
      
 设置屏幕是否为常亮状态，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/iXUsjzO6T_e67rg2_dojXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/PAFqBgLoQfek8MKvWHMdew/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowKeepScreenOn()](#setwindowkeepscreenon9)替代。
       
@@ -17838,7 +17838,7 @@ setKeepScreenOn(isKeepScreenOn: boolean): Promise<void>
      
 设置屏幕是否为常亮状态，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/uf9VWvAyS_mV0mwOD8VqXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/vSHDcwrqS4yzNmkILPwFFA/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[setWindowKeepScreenOn()](#setwindowkeepscreenon9-1)替代。
       
@@ -17889,7 +17889,7 @@ setOutsideTouchable(touchable: boolean, callback: AsyncCallback<void>): void
      
 设置是否允许可点击子窗口之外的区域，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/fRKomLaOT-6xi1EilBpYEA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/WIakpGYFQ9GFWJMX4ueR3w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。
        
@@ -17935,7 +17935,7 @@ setOutsideTouchable(touchable: boolean): Promise<void>
      
 设置是否允许可点击子窗口之外的区域，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/jYCgpG4YSG6v7E9obgi-AA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/B79ZFivKR_qPv3U2jAbi3A/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。
        
@@ -17987,7 +17987,7 @@ setPrivacyMode(isPrivacyMode: boolean, callback: AsyncCallback<void>): void
      
 设置窗口是否为隐私模式，使用callback异步回调。设置为隐私模式的窗口，窗口内容将无法被截屏或录屏。此接口可用于禁止截屏/录屏的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/KgiPD0yXQHOpA8H8yKBbGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/u4rNjffdTMuesAN0QYTj8Q/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowPrivacyMode()](#setwindowprivacymode9)替代。
       
@@ -18032,7 +18032,7 @@ setPrivacyMode(isPrivacyMode: boolean): Promise<void>
      
 设置窗口是否为隐私模式，使用Promise异步回调。设置为隐私模式的窗口，窗口内容将无法被截屏或录屏。此接口可用于禁止截屏/录屏的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/ehl0nOseRu21-G5BMfnBAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/HjUAf7ZVRoiht7sKXIxoAw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowPrivacyMode()](#setwindowprivacymode9-1)替代。
       
@@ -18083,7 +18083,7 @@ setTouchable(isTouchable: boolean, callback: AsyncCallback<void>): void
      
 设置窗口是否为可触状态，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/yFrpHRsPRDWzHHtGPdBG4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/YeRzKb9VQ3uTuJfFMjB4kA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowTouchable()](#setwindowtouchable9)替代。
       
@@ -18128,7 +18128,7 @@ setTouchable(isTouchable: boolean): Promise<void>
      
 设置窗口是否为可触状态，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/PjaR-aPnTQeZlXIb8g9nbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/70hMlaLdSzCPbWbQqxN0FQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[setWindowTouchable()](#setwindowtouchable9-1)替代。
       

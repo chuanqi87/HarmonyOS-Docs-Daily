@@ -70,10 +70,6 @@ struct LoadingView {
  
 
  
-代码运行效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/S8Bd-ahGSFSRMsigjXcBqA/zh-cn_image_0000002759871230.png)
- 
 
 - 自定义LoadingView，供全局调用。
 []()[]()代码示例如下：
@@ -407,9 +403,3 @@ struct Index {
   }
 }
 ```
- 
-
- 
-代码运行效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Nchm072rSdeU_YdGwDqh3w/zh-cn_image_0000002789272621.png)

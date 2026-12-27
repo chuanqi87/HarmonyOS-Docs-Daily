@@ -139,7 +139,7 @@ commonEventManager.createSubscriber(subscribeInfo)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/3N6E1ddFSRGuA0L0T-yTEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ZdoFuTowRjKBbKWoPFL8zw/note_3.0-zh-cn.png)       
        
 主动开启系统未成年人模式（PC/2in1设备暂不支持从控制中心开启系统未成年人模式），当前设备会发送系统未成年人模式开启事件。
       
@@ -253,27 +253,27 @@ function dealCommonEventAllError(error: BusinessError): void {
 -        
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入“开发者管理”页面。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/krCTAqvOTCqjK8LFNct6JQ/zh-cn_image_0000002810524728.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/JElIuAdtTWiraVfVtoRAaw/zh-cn_image_0000002815738830.png)
       
       
 -        
 左侧导航栏选择“ID、证书和Profile > APP ID”，页面中选择“HarmonyOS”，点击“开放能力管理”页签；选择需要订阅用户信息变更事件的应用，找到“RISC”并勾选，点击“保存”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/mNwvNhzdToOFsg7N5938ug/zh-cn_image_0000002838484661.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/PbhQ7kjFQ7CbGwkEPx89qA/zh-cn_image_0000002815578860.png)
       
       
 -        
 点击“RISC”对应的“管理”按钮。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/SGrQMAhiTaGiUyfOR8I3uw/zh-cn_image_0000002810364734.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/St84_iS9TJ24MoKEuLQr1Q/zh-cn_image_0000002843858603.png)
       
       
 -        
 在弹窗中配置“回调地址”及“订阅范围”，然后点击“提交”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/no_WY23DS4m8gwO3l32b0A/zh-cn_image_0000002838524631.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/N02B1EvSTd6-tx1C1GrsRA/zh-cn_image_0000002843778623.png)
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/ihOmgCC9Rg2ZKfkItko8-g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/mWCSOK1rSmiMbEr9cAQAQw/note_3.0-zh-cn.png)         
          
 回调地址：在开启订阅通知后，若华为用户信息发生变更，会发送通知消息到该地址。
          

@@ -6,7 +6,7 @@
 
 SplitLayout组件提供了常用的页面布局样式，主要用于展示图片、标题和内容容器的组合布局，适用于需要自适应不同屏幕尺寸的分栏展示场景（如详情页、设置页等）。支持自适应不同屏幕宽度（小于等于600vp、大于600vp且小于等于840vp、大于840vp三种布局），解决了在不同尺寸设备上需要展示不同布局样式的需求，提升页面适配性和用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/u4dlDCUrSw-828_hAX3gnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/mi-_0KTHTvyJkMwJCgw9vQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -104,12 +104,12 @@ struct Index {
  
 小于等于600vp布局：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/2jYm4mwbT3WK0Q73Boy0ZA/zh-cn_image_0000002810526262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/lScOt614QUuc41kYZKWSuA/zh-cn_image_0000002843860137.png)
  
 大于600vp且小于等于840vp的布局：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/2sVpYtqkRvK8Vl1350gsow/zh-cn_image_0000002838486195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/N1FYh_cNStK8Nddqf3LSJg/zh-cn_image_0000002843780157.png)
  
 大于840vp布局：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ECS8vtG_QyGLqTDYgcJV4w/zh-cn_image_0000002810366268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/3qw9jUhsRK6lWIs6zcJg8Q/zh-cn_image_0000002815740368.png)

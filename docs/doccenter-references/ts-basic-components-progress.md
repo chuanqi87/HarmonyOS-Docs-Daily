@@ -6,7 +6,7 @@
 
 进度条组件，用于显示内容加载或操作处理等进度。支持线性、环形、圆形、胶囊等多种样式，可自定义颜色、渐变效果和动效，适用于文件下载、数据加载、任务处理等需要展示进度状态的场景。通过丰富的样式与动效配置，可快速实现进度可视化，提升用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/02HE43l9TQ-z-Z96Mqba5g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/VUXkGR6TRu6vZi89Oe71UA/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -189,7 +189,7 @@ Progress(options: ProgressOptions)
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)外，还支持以下属性：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/DpyThTI7RFKBLYUsLmg0yA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/PHOFCQq3QMWim4h6cAg_aA/note_3.0-zh-cn.png) 
  
 该组件重写了通用属性[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)，直接添加在Progress组件上，设置进度条的底色。如需设置整个Progress组件的背景色，需要在外层容器上添加backgroundColor，并用该容器包裹Progress组件。
   
@@ -353,7 +353,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
  
 设置隐私敏感。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/LrfuQJ31T1GW6BRmGxnUeA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/NecMai0xQHaJCK_jsKCeew/note_3.0-zh-cn.png) 
  
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -873,7 +873,7 @@ struct ProgressExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/PsMLUkxxR4WrO283c-6Ypg/zh-cn_image_0000002838485969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/NakgXXlkTG6v4GAj_hKphw/zh-cn_image_0000002843779931.png)
  
   
 []()[]()
@@ -905,7 +905,7 @@ struct ProgressExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Ggk5Fr0-TbmdTABQBZBKeA/zh-cn_image_0000002810366042.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/uNtXlTpERzanoYmQS6Hilw/zh-cn_image_0000002815740140.png)
  
   
 []()[]()
@@ -934,7 +934,7 @@ struct ProgressExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/wXi0U3aiRumQvCQbwnWzdQ/zh-cn_image_0000002838525941.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/WbjxPF8YQb-NWkt1x3xnIQ/zh-cn_image_0000002815580170.gif)
  
   
 []()[]()
@@ -966,7 +966,7 @@ struct ProgressExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/J_paWJllRNSlLUAhMFC5VQ/zh-cn_image_0000002810526038.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WnWQnQc7Sz-_lQVbqrExYw/zh-cn_image_0000002843859913.png)
  
   
 []()[]()
@@ -1010,7 +1010,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/nFU61UO0QaqR1If1vzUWrg/zh-cn_image_0000002838485971.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ltO--PEATxeYqZJqn9uBIw/zh-cn_image_0000002843779933.gif)
  
   
 []()[]()
@@ -1092,7 +1092,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/JW9L5I6PQmmkphQW41kiMg/zh-cn_image_0000002810366044.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/jFvd9QmuTzC2EP9QXzvU4w/zh-cn_image_0000002815740142.gif)
  
   
 []()[]()
@@ -1131,7 +1131,7 @@ struct ProgressExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/5OSiJkmWQ4yXG7_ZbE52nA/zh-cn_image_0000002838525943.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/fr0Ee4NkQ8GXVfrOEM7JhA/zh-cn_image_0000002815580172.gif)
  
   
 []()[]()
@@ -1170,7 +1170,7 @@ struct ProgressExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/p5uUy9krQt6ptGk_E0oR0A/zh-cn_image_0000002810526040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/rZOzxLcSQCSG6gRBdIdH4g/zh-cn_image_0000002843859915.png)
  
   
 []()[]()
@@ -1204,4 +1204,4 @@ struct ProgressExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/0z3jzIQEQDaWUFKmRKhorQ/zh-cn_image_0000002838485973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/yxTU1A-PRhGVeNRFKOV0xQ/zh-cn_image_0000002843779935.png)

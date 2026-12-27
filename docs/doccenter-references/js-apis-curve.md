@@ -6,7 +6,7 @@
 
 本模块提供设置动画插值曲线功能，用于构造阶梯曲线对象、三阶贝塞尔曲线对象、弹簧曲线对象、弹性动画曲线对象、弹性跟手动画曲线对象、插值器弹簧曲线对象和自定义曲线对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/49i6P2kET7enykH8bwr0FA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/-0cVYkOkSlqwzV3deuNlUA/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -693,7 +693,7 @@ init(curve?: Curve): string
  
 插值曲线的初始化函数，可以根据入参创建一个插值曲线对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/9hnK7WqDQ9yWksUVrYvXhA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/K8cN96NERHC3rIoPhs94Kw/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。建议使用[curves.initCurve](#curvesinitcurve9)替代。
   
@@ -733,7 +733,7 @@ steps(count: number, end: boolean): string
  
 构造阶梯曲线对象，阶梯曲线将动画时间等分为指定数量的间隔，在每个间隔内属性值保持不变，在间隔边界处发生阶跃变化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/eifL0H50T1mSbBUznHUoqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TiYkQJuPRaSUbvIqkcHknQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。建议使用[curves.stepsCurve](#curvesstepscurve9)替代。
   
@@ -785,7 +785,7 @@ cubicBezier(x1: number, y1: number, x2: number, y2: number): string
  
 构造三阶贝塞尔曲线对象，曲线的两个控制点横坐标x1、x2的取值范围限定在0到1之间。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/QKipm8WeQCih1QbO9Sc76Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/k4oAGfv6SH-ZYi-KypI2Kw/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。建议使用[curves.cubicBezierCurve](#curvescubicbeziercurve9)替代。
   
@@ -851,7 +851,7 @@ spring(velocity: number, mass: number, stiffness: number, damping: number): stri
  
 构造弹簧曲线对象，曲线形状由弹簧参数决定，动画时长受animation、animateTo中的duration参数控制。与[interpolatingSpring](#curvesinterpolatingspring10)相比，两者参数签名相同但行为不同：springCurve适用于需要固定动画时长的弹簧动画场景；interpolatingSpring适用于由弹簧参数自然决定动画时长的物理弹簧动画场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/0IOd2QkVSuKpwOhuMgkXiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/aX5Es9vKTGmgMJayac4Opg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。建议使用[curves.springCurve](#curvesspringcurve9)替代。
   
@@ -946,4 +946,4 @@ struct ImageComponent {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/jY8H1MFMQtel92Xzkfkluw/zh-cn_image_0000002838485413.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/7fAYIsQrQB2HxpYvJbSNMA/zh-cn_image_0000002843779375.gif)

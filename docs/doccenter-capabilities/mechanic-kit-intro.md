@@ -71,7 +71,7 @@ Mechanic Kit为开发者提供全面的机械体设备操控能力，核心功�
 []()[]()
 #### 运作机制
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/0EYbaF8RR_S_5Fu8cPX8SQ/zh-cn_image_0000002838484295.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/L0B6-HYlQzGcA3EXe3hVrQ/zh-cn_image_0000002815578494.png)
  
 图注：灰色代表暂未支持。
  
@@ -97,7 +97,7 @@ Mechanic Kit为开发者提供全面的机械体设备操控能力，核心功�
 - 硬件限制：操作范围受限于机械体设备的运动限位。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/RGruCK5RSnCKSf7u7kbfwg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/WxGBIW_0Soy2GPSYL8dbRQ/note_3.0-zh-cn.png) 
  
 请在调用接口前完成条件检查，避免功能异常。
   

@@ -9,7 +9,7 @@
      
 当开发者有事件想要通知到用户时，可通过应用/元服务的云侧服务器向智慧分发平台推送事件内容（意图共享）。系统通过智慧决策判断事件发生的条件，在满足条件时，向用户推荐事件提醒卡片，当用户点击卡片后，可跳转到应用/元服务的详情页查看事件详情（意图调用）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/hmwfOX6mReuSgGGORU8xzg/zh-cn_image_0000002810365316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/UYJGja7dRyivo-EQquB8vg/zh-cn_image_0000002815739414.png)
     
     
      []()[]()     
@@ -33,7 +33,7 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Axp8tMk0R8O9r5cHCPF2pQ/zh-cn_image_0000002838525215.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/IVhQTZ7SSIGt8m-z5vuURQ/zh-cn_image_0000002815579444.png)
     
     
      []()[]()     
@@ -77,7 +77,7 @@
      []()[]()     
 #### 获取SID
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/-M0B6t_DSGKAX27KCdav5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/bU84UqY6TPS0JasHwVQZ_w/note_3.0-zh-cn.png)       
        
 API文档参见：[意图框架API参考 > getSid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/intents-arkts-api-insightintent#getsid)。
       

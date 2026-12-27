@@ -119,8 +119,6 @@ struct WebComponent {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/VQWT_8wtRmSrCD1i5dMPHQ/zh-cn_image_0000002797008634.png)
- 
 以上介绍了HarmonyOS中主流富文本方案和可运行示例代码，可以总结出以下差异点，在实际使用过程中，可以根据适用场景来选择合适的方案实现加载富文本HTML。
   
 

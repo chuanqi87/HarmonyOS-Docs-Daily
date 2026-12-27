@@ -15,11 +15,11 @@
      
 图1 主题字体的切换和使用
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/s0khhdZjSLqqJfiWY2r6Mg/zh-cn_image_0000002810364624.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zzwB83f9Twyw23Mtzx7hDg/zh-cn_image_0000002843858493.jpg)
      
 针对主题字体的切换使用，应用方应确保订阅主题字体变更事件，当接收字体变更事件后，由应用方主动调用页面刷新才能实现主题字体的切换，否则主题字体只能在重启应用后才生效；主题字体的绘制需要使用OH_Drawing_GetFontCollectionGlobalInstance来获取全局字体集对象，仅该接口返回的对象拥有主题字体信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/3Vhn-EF5TH2mqDF2quB_Fg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jrYpmrOlS_We5Nb6TcUHRw/note_3.0-zh-cn.png)       
        
 由OH_Drawing_CreateSharedFontCollection创建的字体集对象不包含主题字体信息，无法用于绘制主题字体。
       
@@ -81,7 +81,7 @@ libnative_drawing.so
 -        
 创建字体管理器。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/5bf7T1_KR3KjXQI222QpFA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/aVWT7_gBTXCq1f0txDa0Bg/note_3.0-zh-cn.png)         
          
 注册主题字体作用于字体管理集全局对象，故必须使用OH_Drawing_GetFontCollectionGlobalInstance获取全局字体集对象进行绘制。如若使用OH_Drawing_CreateSharedFontCollection或OH_Drawing_CreateFontCollection创建字体集对象，无法使用主题字体。OH_Drawing_GetFontCollectionGlobalInstance获取的全局字体集不允许开发者主动释放，否则会造成字体绘制紊乱的问题。
         
@@ -134,8 +134,8 @@ OH_Drawing_Typography *typography = OH_Drawing_CreateTypography(handler);
      
 图2 主题字体1的效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/87G8miy6QHarxVMW4P2f0Q/zh-cn_image_0000002838484555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/LUVNrCzzSM-n-qZAh02qsA/zh-cn_image_0000002815578754.png)
      
 图3 主题字体2的效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/G5Z1OfNbSTupVURCM5nEqA/zh-cn_image_0000002810364628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/8xz7Dsm_SfaGT2wZQ_a-YQ/zh-cn_image_0000002843858497.png)

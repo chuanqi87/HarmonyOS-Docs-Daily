@@ -111,31 +111,31 @@ export class PurchaseMovie {
 - 
 打开CodeGenie插件：在DevEco Studio右侧边栏点击CodeGenie或输入快捷键Alt/Option+U，可以进入DevEco CodeGenie。若使用非最新版本的DevEco Studio，可通过[下载中心](https://developer.huawei.com/consumer/cn/download/deveco-codegenie)获取并使用相关功能，具体请参考[插件获取及安装](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-codegenie#section18337533718)。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/nyqUy3U4T_OpzXCxRjzZbA/zh-cn_image_0000002810525322.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/omNSg86PRZiRQw98D0AeRA/zh-cn_image_0000002843859197.png)
   
 
 - 
 框选想要接入意图框架功能的代码。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ZgaZOCiLRjqqyIHMenv3Ug/zh-cn_image_0000002838485255.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/vTSKLLW8SHKi3gTq5gPymg/zh-cn_image_0000002843779217.png)
   
 
 - 
 在选中的代码块上右键CodeGenie > Insight Intent，选择适合的装饰器。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/aMG_i4DzSAiwRQiUN_larQ/zh-cn_image_0000002810365328.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/esGbjPj5SNiMhSZtCyS0Gg/zh-cn_image_0000002815739426.png)
   
 
 - 
 在DevEco CodeGenie对话框中对意图定义，功能，参数等进行描述。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/1FrJabNST4eF0qTCDTiu5Q/zh-cn_image_0000002838525227.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/0gywjJndQCOcd7YX__TK0g/zh-cn_image_0000002815579456.png)
   
 
 - 
 回车或者点击发送按钮，即可生成对应的装饰器内容。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/M2xaHZAEQYSIYyAOO_EZ-w/zh-cn_image_0000002810525324.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/7o9sF4IKSdCLGQexilLgpw/zh-cn_image_0000002843859199.png)
   
 
 - 
@@ -145,8 +145,8 @@ export class PurchaseMovie {
   
 插入前：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/-1ZQoR_TTJKUKroXZrpzPQ/zh-cn_image_0000002838485257.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_XoyWQ4LSxC7EvHYicy2dQ/zh-cn_image_0000002843779219.png)
   
 插入后：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/NmpAJOk4RYKW8X74OiDXkA/zh-cn_image_0000002810365330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/q2K1-Sz_S3CNmmeCYyRD4g/zh-cn_image_0000002815739428.png)

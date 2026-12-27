@@ -36,7 +36,7 @@
       
 - API version 12及之后，系统为提升用户隐私安全保护能力，剪贴板读取接口增加[权限管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/get-pastedata-permission-guidelines)。
       
-- API version 12中新增的复制、粘贴接口[setUnifiedData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#setunifieddata12)/[getUnifiedData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getunifieddata12)与本文档中的复制、粘贴接口[OH_Pasteboard_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_setdata)/[OH_Pasteboard_GetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_getdata)当前相互独立，进行写入、读取操作时请使用对应配套接口。
+- API version 12中新增的复制、粘贴接口[setUnifiedData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#setunifieddata12)/[getUnifiedData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getunifieddata12)与本文档中的复制、粘贴接口[OH_Pasteboard_SetData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_setdata)/[OH_Pasteboard_GetData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h#oh_pasteboard_getdata)当前相互独立，进行写入、读取操作时请使用对应配套接口。
      
     
     

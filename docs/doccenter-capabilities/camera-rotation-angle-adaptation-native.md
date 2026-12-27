@@ -8,7 +8,7 @@
     
 屏幕处于不同的屏幕状态时，原始图像需旋转不同的角度，以确保图像在合适的方向显示，效果如图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/LHEQc3obQm-bWmj5yIJArQ/zh-cn_image_0000002810364498.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/276bEX07SS6G3aF7sOvUrg/zh-cn_image_0000002843858367.png)
     
 本开发指导将指导开发者在预览、拍照、录像等不同场景下，如何适配相机的旋转角度。
     

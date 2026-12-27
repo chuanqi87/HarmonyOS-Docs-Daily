@@ -4,7 +4,7 @@
 # 通用样式
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/G2FOo74uR6mzhAxE_MtcuA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/HxQPa8ULQvyN3tyLCT2xrA/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -520,7 +520,7 @@ border-box：设置的width和height包含内容，边框（border）和内边�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/t4l04FYNSKCoJijbRL0RYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/YklO_iW2Szu_QC2Sjnz-Yw/note_3.0-zh-cn.png) 
  
  通用样式都不是必填项。
   
@@ -544,4 +544,4 @@ border-box：设置的width和height包含内容，边框（border）和内边�
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/1amO4Oa0QnGb7SXUvBxwWA/zh-cn_image_0000002838486241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/lXL0BzaNRIaZsJczSgQPjA/zh-cn_image_0000002843780203.png)

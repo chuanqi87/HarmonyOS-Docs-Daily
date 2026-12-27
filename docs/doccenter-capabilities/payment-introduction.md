@@ -139,23 +139,23 @@ Payment Kit支持的支付能力如下：
  
 华为支付接入顺序如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/aAENhk4DRx-9oozYPUFo_g/zh-cn_image_0000002810525056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/OEt4oCyZT0ufepKH53sSRw/zh-cn_image_0000002843858931.png)
  
 [数字人民币支付](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-digital-cny-pay)接入顺序如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/oBXFi-3XQayRrVnTe7B3NQ/zh-cn_image_0000002838484989.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Cg15If34TX62N-P-33-Ynw/zh-cn_image_0000002843778951.png)
  
 通用收银台[混合支付场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-common-pay-mix)接入顺序如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/UwHYrUb-SlOaizSm4iKu3Q/zh-cn_image_0000002810365062.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/bGpdhZRASX27rtXt60vusw/zh-cn_image_0000002815739160.png)
  
 通用收银台[纯外部支付场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-common-pay-external)接入顺序如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/XYmyoMVNT7SggWg5w5FLvw/zh-cn_image_0000002838524961.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/o9RLJ6B0RXyrXNMneBO1Tg/zh-cn_image_0000002815579190.png)
  
 用户身份验证服务、人脸核身实人验证接入顺序如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/dG5I2oyAT0OlM7tWSatG_A/zh-cn_image_0000002810525058.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/GTE14q0GQ_OVVSV708s6_Q/zh-cn_image_0000002843858933.png)
  
   
 []()[]()

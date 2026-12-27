@@ -13,7 +13,7 @@
      
 此外，BuilderNode还提供了组件预创建的能力，能够自定义系统组件的创建开始的时间，在后续业务中实现动态挂载与显示。此功能尤其适用于初始化耗时较长的声明式组件，如[Web](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web)、[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)等，通过预创建，可以有效减少初始化时间，优化组件加载效率。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/WH5CEafhTOOBcgjQ_hEBQg/zh-cn_image_0000002838523671.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/hfVhcB5cTWOfC6oFMuvQ-Q/zh-cn_image_0000002843777661.png)
     
     
      []()[]()     
@@ -31,7 +31,7 @@
      
 BuilderNode仅可作为叶子节点进行使用。如有更新需要，建议通过BuilderNode中的[update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#update)方式触发更新，不建议通过BuilderNode中获取的RenderNode对节点进行修改操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/uvuwsy78Qwm7IyQRUqyCMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/K653bdVNTyOmWQZ3wpGDOw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -73,7 +73,7 @@ BuilderNode对象为一个模板类，需要在创建的时候指定类型。该
      
 通过BuilderNode的build可以实现组件树的创建。依照传入的WrappedBuilder对象创建组件树，并持有组件树的根节点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/lDY7icE3RKGaF-yYC2qiVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/l81VgbpvTOqsL5D0eEh5tg/note_3.0-zh-cn.png)       
        
 无状态的UI方法全局@Builder最多拥有一个根节点。
        
@@ -333,7 +333,7 @@ struct WrappedBuilderPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/R2uUFVwEQDepZkjXe7NvVQ/zh-cn_image_0000002810523768.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/LEDh6nvwQSGmHZuWM1Smmg/zh-cn_image_0000002815737872.gif)
     
     
      []()[]()     
@@ -341,7 +341,7 @@ struct WrappedBuilderPage {
      
 由于BuilderNode对应的是后端的实体节点，正常的内存释放依赖前端对象的回收。如果期望直接释放后端的节点对象，则可以通过调用[dispose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#dispose12)与实体节点解除引用关系，此时持有的前端BuilderNode对象不再影响实体节点的生命周期。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/CABocuvLRkmNNLGpJZWabg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/nW2M-1XEQS-nIszBUqk-Zw/note_3.0-zh-cn.png)       
        
 当BuilderNode对象调用dispose之后，不仅BuilderNode对象与后端实体节点解除引用关系，BuilderNode中的FrameNode与RenderNode也会同步和实体节点解除引用关系。
        
@@ -444,7 +444,7 @@ struct postTouchEventPage {
      
 在以下示例中，Column和Row绑定了触摸事件，同时Column设置了[hitTestBehavior](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-hit-test-behavior#hittestbehavior)属性为[HitTestMode.Transparent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-appendix-enums#hittestmode9)。然而，由于生成了BuilderProxyNode，且BuilderProxyNode无法设置属性，因此在触摸Column时，Column的触摸测试无法传递到Row上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/2H-3jifaRhq-ePwqxz-hcw/zh-cn_image_0000002838483703.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Nio1YtdVQQmMOq4nWc94Zw/zh-cn_image_0000002815577902.png)
      
 ```TypeScript
 import { BuilderNode, typeNode, NodeController, UIContext } from '@kit.ArkUI';
@@ -526,7 +526,7 @@ struct BuilderProxyNode01 {
      
 在上述场景中，若要实现触摸测试的传递，可以使用一个容器组件包裹语法节点或自定义组件，以避免生成BuilderProxyNode，并将容器组件的hitTestBehavior设置为HitTestMode.Transparent，从而向兄弟节点传递触摸测试。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/0S8vASJ_RdS1rL2anqiiKQ/zh-cn_image_0000002810363776.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/47VGV1PiQdKfQH7vnmJXUA/zh-cn_image_0000002843857645.png)
      
 ```TypeScript
 import { BuilderNode, typeNode, NodeController, UIContext } from '@kit.ArkUI';
@@ -611,7 +611,7 @@ struct Index {
      
 此外，对于自定义组件，可以直接设置属性，此时将额外生成节点__Common__，自定义组件的属性将挂载于__Common__上，同样能够实现上述效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/79yh17M4QOq5Tu_g-H1rzw/zh-cn_image_0000002838523673.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/1ZC4mo63Tn2RB_G6CpaEjg/zh-cn_image_0000002843777663.png)
      
 ```TypeScript
 import { BuilderNode, typeNode, NodeController, UIContext } from '@kit.ArkUI';
@@ -699,7 +699,7 @@ struct Index {
      
 以下面的Demo为例，被复用的自定义组件ReusableChildComponent可以传递复用和回收事件到其下的自定义组件ChildComponent3，但无法传递给自定义组件ChildComponent2，因为被BuilderNode所隔断。因此需要主动调用BuilderNode的reuse和recycle接口，将复用和回收事件传递给自定义组件ChildComponent2，以实现复用效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/KS2NcxpNQRqFWXROzxDdvQ/zh-cn_image_0000002810523770.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Gtl9D6ZvT4SSZmNJ449y_Q/zh-cn_image_0000002815737874.png)
      
 ```TypeScript
 import { FrameNode, NodeController, BuilderNode, UIContext } from '@kit.ArkUI';
@@ -889,7 +889,7 @@ BuilderNode节点的复用机制与使用[@Reusable](https://developer.huawei.co
      
 在下面的示例中，ReusableChildComponent作为BuilderNode的子自定义组件，无法标记为@Reusable。通过ChildComponent2对其包裹，ReusableChildComponent可以使用@Reusable装饰器标记。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Shrc3httRNGZaZ9gHNbD4A/zh-cn_image_0000002838483705.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/k1yl6EUuSwefocz-EXXIig/zh-cn_image_0000002815577904.png)
      
 ```TypeScript
 import { FrameNode, NodeController, BuilderNode, UIContext } from '@kit.ArkUI';
@@ -989,7 +989,7 @@ struct Index {
      
 使用[updateConfiguration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#updateconfiguration12)来监听系统环境变化事件，以触发节点的全量更新。系统环境变化详情参见[@ohos.app.ability.Configuration (环境变量)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-configuration)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/iVrG52ICTK6VMEOQn6OhRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/i77axagyRmSdjBsMVe5dfw/note_3.0-zh-cn.png)       
        
 updateConfiguration接口用于通知对象进行更新，更新所使用的系统环境取决于应用当前系统环境的变化。
       
@@ -1251,7 +1251,7 @@ struct PageTwo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SpLr6LsYRWGYJUxtJZbPNA/zh-cn_image_0000002810363778.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/8TAuJvgQSIyGvc14Z4dnbQ/zh-cn_image_0000002843857647.gif)
      
 在API version 16之前，解决该问题的方法是在页面销毁时，将页面上的BuilderNode从缓存中移除。以上述例子为例，可以在页面跳转前，通过点击事件将BuilderNode从[AppStorage](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-appstorage)中移除，以此达到预期效果。
      
@@ -1534,7 +1534,7 @@ BuilderNode节点只有通过以下方式上下树时，才会根据该节点是
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/1S_0LLH6RNSinYDfFre8_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/nlkYWzzETUaUGFyieDiX9g/note_3.0-zh-cn.png)       
        
 当BuilderNode节点设置为继承父自定义组件的冻结策略时，BuilderNode节点的冻结策略将与其上层最近的自定义组件或BuilderNode节点的冻结策略保持一致。
        
@@ -1743,7 +1743,7 @@ struct TextBuilder {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/w_9K_2rhTzyu3seNXNEbxw/zh-cn_image_0000002838523675.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/s3dyv8TDSnmYmWf1vHES1g/zh-cn_image_0000002843777665.gif)
     
     
      []()[]()     
@@ -1755,7 +1755,7 @@ struct TextBuilder {
      
 当BuilderNode节点开启冻结（即[inheritFreezeOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#inheritfreezeoptions20)设置为true）并且继承父自定义组件的冻结策略设置为开启组件冻结（即freezeWhenInactive选项设为true）时，页面1调用router.pushUrl接口跳转到页面2时，页面1为隐藏不可见状态，此时如果更新页面1中的状态变量，不会触发页面1刷新。图示如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/l-oKWFIUQt64u-4UufzUtQ/zh-cn_image_0000002838483007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/XcL0DDUUQxOjKSbPr4bbdQ/zh-cn_image_0000002843776971.png)
      
 页面1示例代码如下：
      
@@ -1857,7 +1857,7 @@ struct Page2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/sS7Vn4dvRqyYwza5hG-npQ/zh-cn_image_0000002810523772.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/OLxWhxggRt-sC5KtYjlzKg/zh-cn_image_0000002815737876.gif)
      
 在上面的示例中：
      
@@ -1873,7 +1873,7 @@ TabContent
      
 图示如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/_BxnsxJBR7CsLWV-BD8ZzA/zh-cn_image_0000002810363080.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/cMauVEYsRluFuGuS1efscw/zh-cn_image_0000002815737182.png)
      
 ```TypeScript
 import { BuilderNode, FrameNode, NodeController } from '@kit.ArkUI';
@@ -1990,7 +1990,7 @@ struct buildNodeChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Ow4Am3bwQxyYQL2Z7EJYVg/zh-cn_image_0000002838483707.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/KBdUtx7jTfuYlr3UvWnM_Q/zh-cn_image_0000002815577906.gif)
      
 在上面的示例中：
      
@@ -2204,7 +2204,7 @@ struct TextBuilder {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Tv3UtTQ6SjiTT27qpHI8JA/zh-cn_image_0000002810363780.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/IWWbjsFqSpC4SUGOHAQrow/zh-cn_image_0000002843857649.gif)
      
 在上面的示例中：
      
@@ -2361,7 +2361,7 @@ struct BuildNodeChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/4uAB1w1lShGOpigtjHd5Tw/zh-cn_image_0000002838523677.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/9AOCONctQPyaFWtCZdAU-A/zh-cn_image_0000002843777667.gif)
      
 在上面的示例中：
      
@@ -2500,7 +2500,7 @@ struct FreezeBuildNode {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/FkHAHOSbRL2dmWutMImJxw/zh-cn_image_0000002810523774.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/qNb8m_rfSjqDfsy_3Fe9BQ/zh-cn_image_0000002815737878.gif)
      
 在上面的示例中：
      
@@ -2540,7 +2540,7 @@ struct FreezeBuildNode {
      
 预渲染适用于Web页面启动与跳转等场景。通过结合BuilderNode，可以将ArkWeb组件提前进行离线预渲染，组件不会即时挂载至页面，而是在需要时通过NodeController动态挂载与显示。此举能够提高页面切换的流畅度及用户体验。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Jgd-X3RARnm57Cun0Rr6Qg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/QwqTTDSgQcWLntjSSofAeA/note_3.0-zh-cn.png)       
        
 访问在线网页时需添加网络权限：ohos.permission.INTERNET，具体申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
       

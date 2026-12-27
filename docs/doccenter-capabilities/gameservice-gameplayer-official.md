@@ -15,7 +15,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/p5ZKDCSOSN-IGIKAE25yyA/zh-cn_image_0000002810524864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/cxlZZQPgRZadhcqfFW7P3w/zh-cn_image_0000002815738966.png)
      
       
 -        
@@ -33,7 +33,7 @@
 -        
 游戏调用[unionLogin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerunionlogin)接口。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/OhzGNjmIRDWHL28lxU7JfQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/IPrTBl9qQdCjZaMKSvQwvQ/note_3.0-zh-cn.png)         
          
 建议使用session缓存登录状态，玩家下次登录进入游戏无需再调用unionLogin()接口，但仍需调用[verifyLocalPlayer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerverifylocalplayer)接口。
         
@@ -93,7 +93,7 @@
      
 接入游戏官方账号登录的接口调用流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/7LDCUspjQRe4zpTijPWixw/zh-cn_image_0000002838484797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/X8IbNGHWRKCuZWgZKtojrw/zh-cn_image_0000002815578996.png)
     
     
      []()[]()     
@@ -101,7 +101,7 @@
      
 接入游戏官方账号登录时，要求游戏开发者自行实现游戏官方账号的实名认证、未成年人防沉迷、支付合规控制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/_aSOopfuTriDTk9FUUVStg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/i236JN4cRTSETVPuecUbkw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -125,7 +125,7 @@
 -        
 建议在游戏内为玩家提供一个“切换账号”按钮。按钮常见的位置如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Lf79dphyQjW4YLNSEAX9fA/zh-cn_image_0000002810364870.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/OhZe8_fXSxax2JF97sv6jA/zh-cn_image_0000002843858739.png)
       
       
 -        

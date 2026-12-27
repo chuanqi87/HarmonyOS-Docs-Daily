@@ -6,7 +6,7 @@
 
 设置组件的不透明度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KGxjtS8wQo-kyflwAsHQHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/uBtWtTZfS0Klgo6-S707cQ/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -129,4 +129,4 @@ struct OpacityExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/hpMT5TJ_RWi6xPBhianCrQ/zh-cn_image_0000002810525576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/denUAk1xT-G3kCyljPTNeg/zh-cn_image_0000002843859451.png)

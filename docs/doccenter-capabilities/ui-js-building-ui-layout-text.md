@@ -48,4 +48,4 @@ export default {
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/6Fv5lk6pTDiLnWAurVWbGQ/zh-cn_image_0000002810523852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/XDIA0uNuTvWdBece0kCXHw/zh-cn_image_0000002815737954.png)

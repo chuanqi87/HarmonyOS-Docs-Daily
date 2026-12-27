@@ -27,7 +27,7 @@
 
 从API version 10开始，支持源码混淆功能。开启混淆需要满足以下条件：工程为Stage模型、在Release编译模式下、在模块的build-profile.json5文件中开启混淆配置。详细的开启步骤和配置方法请参考[ArkGuard混淆开启指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-guide)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/BIuE6YmaR62uy6p7aHqA3Q/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/5bmB-HgcSAGcn5Lvxs-vYg/caution_3.0-zh-cn.png) 
  
 enable默认为false，默认不开启源码混淆功能（在DevEco Studio 5.0.3.600之前，新建工程默认开启源码混淆）。
   
@@ -57,11 +57,11 @@ enable默认为false，默认不开启源码混淆功能（在DevEco Studio 5.0.
  
 图 1 DevEco Studio选择Release编译模式
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/lHxqr377QSSFGw7f_V5CEA/zh-cn_image_0000002838522939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/wS-cc2f_TGy6i-BXtNCeXw/zh-cn_image_0000002815577172.png)
  
 图 2 DevEco Studio指定模块编译
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Wdlz-DuOSzCQR1iZSKfnwA/zh-cn_image_0000002810523034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ByX78PSESJSLuhQv4hSgJg/zh-cn_image_0000002843856915.png)
  
   
 []()[]()
@@ -83,13 +83,13 @@ enable默认为false，默认不开启源码混淆功能（在DevEco Studio 5.0.
  
 图 3 编译配置文件
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/_yIYbqAIREeO00GV8gLPlQ/zh-cn_image_0000002838482969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/S7hs6HPWQ-qJUKwvFDSkgQ/zh-cn_image_0000002843776933.png)
  
 新建工程时，每个模块下都有obfuscation-rules.txt文件，用于配置混淆。
  
 图 4 混淆配置文件
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/AV82xLq-TFCiIwCG_kIu_w/zh-cn_image_0000002810363042.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zzbGh92gTraGZcgB0y8s2w/zh-cn_image_0000002815737144.png)
  
 在上图中，obfuscation-rules.txt文件中添加了-enable-property-obfuscation和-enable-toplevel-obfuscation开关，表示已启用属性混淆和顶层作用域名称混淆。
  
@@ -165,7 +165,7 @@ DevEco Studio混淆选项及功能描述如下：
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/s3RcpNqIQP24nw8abX06lg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/bfomES5SQpKonBsVrGEIhw/note_3.0-zh-cn.png) 
  
 名称类和路径类的保留选项支持通配符，详细用法请参考[保留选项支持的通配符](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#保留选项支持的通配符)。
   
@@ -213,7 +213,7 @@ DevEco Studio混淆选项及功能描述如下：
   
 图 5 DevEco Studio编译产物与缓存文件
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/OMUINmWuTYS848RDLCYZ4Q/zh-cn_image_0000002838522941.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/To8xID23SUCQDXh4QyEsqw/zh-cn_image_0000002815577174.png)
   
 
   

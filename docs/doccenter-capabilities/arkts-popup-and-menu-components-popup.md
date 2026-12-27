@@ -44,7 +44,7 @@ export struct TextPopupExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/p85gLVX0TrWSAUaLI3aQ8Q/zh-cn_image_0000002810363634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/P3_crqLFTROI2PuRkKU9eA/zh-cn_image_0000002843857507.png)
     
     
      []()[]()     
@@ -82,7 +82,7 @@ export struct StatePopupExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/vbGuGfRSQ1uD6QfdB68Wiw/zh-cn_image_0000002838523533.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/sB5qKkRjT8O9abBKzwLY0Q/zh-cn_image_0000002843777525.gif)
     
     
      []()[]()     
@@ -134,7 +134,7 @@ export struct ButtonPopupExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/JTzymTi9TdKnKMT6uBTUTg/zh-cn_image_0000002810523630.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/XrztXPRQS5uox5fwx7YKaA/zh-cn_image_0000002815737736.jpeg)
     
     
      []()[]()     
@@ -210,7 +210,7 @@ export struct AnimationPopupExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/A-pCRQLDQUec2PYi6CQsyw/zh-cn_image_0000002838483565.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/aprrvUZaT2yHt5UFo2KiaA/zh-cn_image_0000002815577766.gif)
     
     
      []()[]()     
@@ -264,7 +264,7 @@ export struct CustomPopupExample {
      
 使用者通过配置placement参数将弹出的气泡放到需要提示的位置。弹窗构造器会触发弹出提示信息，来引导使用者完成操作，也让使用者有更好的UI体验。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/KtAKCMStS2ebinkWvA658Q/zh-cn_image_0000002810363636.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/NoNQyVp2TNeHU7Wbs_rR-Q/zh-cn_image_0000002843857509.jpeg)
     
     
      []()[]()     
@@ -315,7 +315,7 @@ export struct StylePopupExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/AUcZip2tRsKJEoZCcWT-8A/zh-cn_image_0000002838523535.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/s9O4v6RSR-GJL-KLfZ01aQ/zh-cn_image_0000002843777527.gif)
     
     
      []()[]()     
@@ -365,7 +365,7 @@ export struct AvoidSoftKeyboardPopupExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/ghJYRynUR1SN-Xo8u7HJmA/zh-cn_image_0000002810523632.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/RhnaUtbaSZCdCv4_0rJhzg/zh-cn_image_0000002815737738.gif)
     
     
      []()[]()     
@@ -472,7 +472,7 @@ struct PopupItemChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/bcsU4pU4QpegaAuCldrv5Q/zh-cn_image_0000002838483567.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/u0Odtv2tQJ6ZR2PHsZ-nXQ/zh-cn_image_0000002815577768.gif)
     
     
      []()[]()     
@@ -480,7 +480,7 @@ struct PopupItemChild {
      
 从API version 18起，气泡支持中轴避让功能。从API version 20开始，在2in1设备上默认启用（仅在窗口处于瀑布模式时产生避让）。开发者可通过[PopupOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-popup#popupoptions类型说明)中的enableHoverMode属性，控制气泡是否启用中轴避让。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/oPrOkqIQRjWsR_OtQwtFWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/-GmBB0VFShKA1ua6pZ1eMw/note_3.0-zh-cn.png)       
        
         
 - 如果气泡的点击位置在中轴区域，则气泡不会避让。

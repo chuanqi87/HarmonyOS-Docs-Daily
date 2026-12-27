@@ -9,7 +9,7 @@
 
 该接口用于查询商品的详细信息，通过指定queryType查询类型，可选择获取线上生效的商品、管理态待生效商品（如草稿、审核中、审核拒绝状态）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/R18YcjS-QNyJzOB1J2-U6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/t3TXT0gkSYeaLpuh2lpcrg/note_3.0-zh-cn.png) 
 
 
 - queryType=1返回的数据为线上生效版本数据，可能与草稿版本存在差异，请勿用于编辑回显。
@@ -99,20 +99,6 @@ String
 通过[接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396)获取的鉴权令牌。
  
 Bearer后面拼接空格，再拼接获取的鉴权信息。
-  
- 
- | 
-client_id
-   | 
-否
-   | 
-String
-   | 
-服务商接入场景必传。
- 
-API客户端ID。
- 
-创建第三方平台成功后系统自动分配的客户端ID，可在第三方管理平台“开发管理资料 > 开发配置 > 开发资料设置”页面中获取，详情请参见[接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396)。
   
  
  | 

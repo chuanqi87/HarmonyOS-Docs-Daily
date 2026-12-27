@@ -11,7 +11,7 @@ JS FA应用的JS模块(entry/src/main/js/module)的典型开发目录结构如�
  
  图1 目录结构  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/CF19aKoCQtmRzU3EryX0dQ/zh-cn_image_0000002810526468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/LZbTnUiuTJO3KnF3tHhjeA/zh-cn_image_0000002843860343.png)
  
 目录结构中文件分类如下：
  
@@ -41,7 +41,7 @@ JS FA应用的JS模块(entry/src/main/js/module)的典型开发目录结构如�
 - i18n目录用于配置不同语言场景资源内容，比如应用文本词条，图片路径等资源。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ceTQVofySd2BMoDKKwDePQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/ACmvQPk7T7OU9BmpNYfJ7Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -79,7 +79,7 @@ CSS样式文件中通过url()函数创建<url>数据类型，如：url(/common/x
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/LrZMhTi2Sw-DC99CeCc8pw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Zmx_4HZcS4WeaAmM4GQHwQ/note_3.0-zh-cn.png) 
  
  当代码文件A需要引用代码文件B时：
   

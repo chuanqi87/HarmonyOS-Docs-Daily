@@ -18,7 +18,7 @@
 #### 背景知识
 
 
-- [自由多窗模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode#section151195853214)：自由多窗是一种多窗口显示模式，它允许用户在同一时间、同一屏幕上同时运行多个应用窗口。开发者可以使用"window_pcmode_switch_status"字段结合[settings.registerKeyObserver()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-settings#settingsregisterkeyobserver11)接口和[settings.getValue()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-settings#settingsgetvalue10)接口来获取并监听当前是否切换至自由多窗模式。
+- [自由多窗模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode#自由窗口模式适配)：自由多窗是一种多窗口显示模式，它允许用户在同一时间、同一屏幕上同时运行多个应用窗口。开发者可以使用"window_pcmode_switch_status"字段结合[settings.registerKeyObserver()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-settings#settingsregisterkeyobserver11)接口和[settings.getValue()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-settings#settingsgetvalue10)接口来获取并监听当前是否切换至自由多窗模式。
 
 - [isInFreeWindowMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#isinfreewindowmode22)：查询当前窗口是否为自由窗口模式，该接口支持API22及以上版本。
 

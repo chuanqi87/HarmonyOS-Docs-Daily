@@ -8,7 +8,7 @@
     
 以团结引擎URP管线为例，ABR对DrawOpaqueObjects绑定的Buffer进行分辨率调整时会引起SSAO shadow效果异常。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ZMoMvk3fQiKrbQLkB68D-A/zh-cn_image_0000002810524694.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Z4GEiULpRPe_XHbWQmvspQ/zh-cn_image_0000002815738796.png)
     
 原因分析
     
@@ -26,7 +26,7 @@
         
 在URP资产中勾选“After Opaque”：
         
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/v8thxMnaTAiiYnsf1MlQHQ/zh-cn_image_0000002838484627.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/zESoCwMeS62rWi0Gw9kLhQ/zh-cn_image_0000002815578826.png)
        
        
 -         

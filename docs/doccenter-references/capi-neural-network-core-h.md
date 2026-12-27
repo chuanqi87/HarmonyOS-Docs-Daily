@@ -342,7 +342,7 @@ deviceID表示所选设备。如果为0，则默认使用当前设备列表中�
  
 文件描述符fd对应了一块设备共享内存，可以通过[OH_NNTensor_CreateWithFd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_createwithfd)被另外一个[NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)使用。 
  
-如果tensor或fd为空指针，该接口将返回错误。
+如果tensor或fd为空指针，该接口将返回错误码。
   
  
  | [OH_NN_ReturnCode OH_NNTensor_GetSize(const NN_Tensor *tensor, size_t *size)](#oh_nntensor_getsize)  | 
@@ -352,7 +352,7 @@ size与接口[OH_NNTensor_CreateWithSize](https://developer.huawei.com/consumer/
  
 张量数据仅能使用文件描述符fd对应的共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH_NNTensor_GetOffset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH_NNTensor_GetSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getsize)获取。 
  
-如果tensor或size为空指针，该接口将返回错误。
+如果tensor或size为空指针，该接口将返回错误码。
   
  
  | [OH_NN_ReturnCode OH_NNTensor_GetOffset(const NN_Tensor *tensor, size_t *offset)](#oh_nntensor_getoffset)  | 
@@ -362,7 +362,7 @@ offset是张量数据在对应共享内存上的偏移量，可以通过[OH_NNTe
  
 张量数据仅能使用文件描述符fd对应的共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH_NNTensor_GetOffset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH_NNTensor_GetSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getsize)获取。 
  
-如果tensor或offset为空指针，该接口将返回错误。
+如果tensor或offset为空指针，该接口将返回错误码。
   
  
  | [OH_NNExecutor *OH_NNExecutor_Construct(OH_NNCompilation *compilation)](#oh_nnexecutor_construct)  | 
@@ -1069,7 +1069,7 @@ NN_TensorDesc *OH_NNTensorDesc_Create()
  
 [OH_NNTensor_CreateWithFd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_createwithfd)
  
-该接口会将[NN_TensorDesc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensordesc)实例复制到[NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)中，因此您可以创建多个[NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)个实例，并持有相同的[NN_TensorDesc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensordesc)实例。当[NN_TensorDesc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensordesc)实例不再使用时，您应该调用[OH_NNTensorDesc_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensordesc_destroy)接口销毁它。
+该接口会将[NN_TensorDesc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensordesc)实例复制到[NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)中，因此您可以创建多个[NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)实例，并持有相同的[NN_TensorDesc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensordesc)实例。当[NN_TensorDesc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensordesc)实例不再使用时，您应该调用[OH_NNTensorDesc_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensordesc_destroy)接口销毁它。
  
 起始版本： 11
  
@@ -1823,7 +1823,7 @@ OH_NN_ReturnCode OH_NNTensor_GetFd(const NN_Tensor *tensor, int *fd)
  
 文件描述符fd对应了一块设备共享内存，可以通过[OH_NNTensor_CreateWithFd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_createwithfd)被另外一个[NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)使用。
  
-如果tensor或fd为空指针，该接口将返回错误。
+如果tensor或fd为空指针，该接口将返回错误码。
  
 起始版本： 11
  
@@ -1865,7 +1865,7 @@ size与接口[OH_NNTensor_CreateWithSize](https://developer.huawei.com/consumer/
  
 张量数据仅能使用文件描述符fd对应的共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH_NNTensor_GetOffset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH_NNTensor_GetSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getsize)获取。
  
-如果tensor或size为空指针，该接口将返回错误。
+如果tensor或size为空指针，该接口将返回错误码。
  
 起始版本： 11
  
@@ -1907,7 +1907,7 @@ offset是张量数据在对应共享内存上的偏移量，可以通过[OH_NNTe
  
 张量数据仅能使用文件描述符fd对应的共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH_NNTensor_GetOffset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH_NNTensor_GetSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getsize)获取。
  
-如果tensor或offset为空指针，该接口将返回错误。
+如果tensor或offset为空指针，该接口将返回错误码。
  
 起始版本： 11
  
@@ -1983,9 +1983,9 @@ OH_NN_ReturnCode OH_NNExecutor_GetOutputShape(OH_NNExecutor *executor,uint32_t o
  
 调用[OH_NNExecutor_Run](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-runtime-h#oh_nnexecutor_run)完成单次推理后，该接口获取指定输出的维度信息和维数。在动态形状输入、输出的场景中常用。
  
-如果索引值outputIndex达到或超过输出张量的数量，接口将返回错误。输出张量的数量可以通过[OH_NNExecutor_GetOutputCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nnexecutor_getoutputcount)获取。
+如果索引值outputIndex达到或超过输出张量的数量，接口将返回错误码。输出张量的数量可以通过[OH_NNExecutor_GetOutputCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nnexecutor_getoutputcount)获取。
  
-作为输出参数，*shape不能为空指针，否则会返回错误。例如您应该定义int32_t* tensorShape = NULL，然后将&tensorShape作为参数传入。
+作为输出参数，*shape不能为空指针，否则会返回错误码。例如您应该定义int32_t* tensorShape = NULL，然后将&tensorShape作为参数传入。
  
 您无需释放shape的内存，它会随executor一起被释放。
  
@@ -2211,9 +2211,9 @@ OH_NN_ReturnCode OH_NNExecutor_GetInputDimRange(const OH_NNExecutor *executor,si
  
 例如，一个输入张量具有动态形状 [-1, -1, -1, 3]，那么当前设备上它的*minInputDims可以是[1, 10, 10, 3]，而*maxInputDims可以是[100, 1024, 1024, 3]。
  
-如果索引值index达到或超过输入张量的数量，接口将返回错误。输入张量的数量可以通过[OH_NNExecutor_GetInputCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nnexecutor_getinputcount)获取。
+如果索引值index达到或超过输入张量的数量，接口将返回错误码。输入张量的数量可以通过[OH_NNExecutor_GetInputCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nnexecutor_getinputcount)获取。
  
-作为输出参数，*minInputDims和*maxInputDims不能为空指针，否则会返回错误。例如您应该定义int32_t* minInDims = NULL，然后将&minInDims作为参数传入。
+作为输出参数，*minInputDims和*maxInputDims不能为空指针，否则会返回错误码。例如您应该定义size_t* minInDims = NULL，然后将&minInDims作为参数传入。
  
 您无需释放*minInputDims和*maxInputDims的内存，它会随executor一起被释放。
  

@@ -23,7 +23,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/NOKaLYL3S0a9BOhhtHZDxQ/zh-cn_image_0000002838524149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/gvpb58TmSiSj2821Iza2FQ/zh-cn_image_0000002843778141.png)
      
 流程说明：
      
@@ -33,7 +33,7 @@
        
 在调用detectSimulatedClickRiskEnhanced接口时，开发者必须传入一个随机生成的nonce值。在检测结果中会包含这个nonce值，您可以通过校验这个nonce值来确定返回结果能够对应您的请求，并且没有被重放攻击。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/GAQ6Ysb9RpeMHwCZtH_SPQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/oIY-VT3NQVuo7483WDRTBA/note_3.0-zh-cn.png)         
          
           
 -            
@@ -165,7 +165,7 @@ Header字段
 }
 ```
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/h_S-jeIDQYqtxBeqWg9UlA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/imU4TGiiSO-lnX-5CPO7Mg/note_3.0-zh-cn.png)           
            
             
 -              
@@ -202,7 +202,7 @@ Payload字段：
 }
 ```
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DcE8woN_TVqBRsyh1Yf1_w/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/FdZE8ZvWTnmnyythW4MHzg/note_3.0-zh-cn.png)           
            
             
 -              

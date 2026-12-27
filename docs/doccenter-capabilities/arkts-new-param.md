@@ -8,7 +8,7 @@
     
 @Param不仅可以接受组件外部输入，还可以接受@Local的同步变化。在阅读本文档前，建议提前阅读：[@Local](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-local)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AsJYkoR2SI-f9fAjkPLUnA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/PYy2SLu3RkqvlA13RPiP7A/note_3.0-zh-cn.png)      
       
 从API version 12开始，在@ComponentV2装饰的自定义组件中支持使用@Param装饰器。
       
@@ -128,7 +128,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/pXkAHVcmSDy31Z_3UgCpBg/zh-cn_image_0000002810523172.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/cHsk9MmgSaSwv1Lzyn2U-g/zh-cn_image_0000002843857053.gif)
      
 在上面的示例中，@State仅能在初始化时接收info的引用，改变info之后无法同步。@Prop虽然能够进行单向同步，但是对于较复杂的类型来说，深拷贝性能较差。@Link能够接受传入的引用进行双向同步，但它必须要求数据源也是状态变量，因此无法接受info中的成员属性region。@ObjectLink能够接受类成员属性，但是要求该属性类型必须为@Observed装饰的类。装饰器的不同限制使得父子组件之间的传值规则复杂、不易使用。因此推出@Param装饰器，表示组件从外部传入的状态。
     
@@ -240,7 +240,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Un3OxuGXQnCQghqTuaWDrQ/zh-cn_image_0000002838483107.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CdYNaAsnSfSfZNoWRs8-1A/zh-cn_image_0000002843777071.gif)
       
       
 -        
@@ -323,7 +323,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hmnmD5aZShG-bRgkMNySAA/zh-cn_image_0000002810363180.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/_bZMnX_6So-I3ahIzAtpyw/zh-cn_image_0000002815737282.gif)
       
       
 -        
@@ -408,7 +408,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ZFdB5XhNSim20N5C0RI4gQ/zh-cn_image_0000002838523079.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/eh04PZo_Sv2z3qQIkTdctQ/zh-cn_image_0000002815577312.gif)
       
       
 -        
@@ -526,7 +526,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ovAdbVnTRIaM4JZwwHiD8g/zh-cn_image_0000002810523174.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/fXjHHBH7TsuEGWdZnbCrEg/zh-cn_image_0000002843857055.gif)
       
       
 -        
@@ -754,7 +754,7 @@ struct SubComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/c5-kyri-SpeJC9E0IriCqw/zh-cn_image_0000002838483109.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/O7FjIgCHSgemPEWQYsLbFg/zh-cn_image_0000002843777073.gif)
     
     
      []()[]()     
@@ -827,7 +827,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/DAkAG5zFTsWdg4GvFO8YDQ/zh-cn_image_0000002810363182.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/xdriBGx_Q4G4aTewquHtrA/zh-cn_image_0000002815737284.gif)
     
     
      []()[]()     
@@ -896,7 +896,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/SGBOTwMGT9aPjlXm7t04Kw/zh-cn_image_0000002838523081.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/vFz_I_5-S5i0VL-7TVddEg/zh-cn_image_0000002815577314.gif)
     
     
      []()[]()     
@@ -979,7 +979,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/3GYyAmc5R4OLA0d1cMsZuA/zh-cn_image_0000002810523176.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/VwYBtc_4TN2DG2cjf5wR9g/zh-cn_image_0000002843857057.gif)
     
     
      []()[]()     
@@ -1052,7 +1052,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/6nWzAiaYRI-kzg1oCyKb5Q/zh-cn_image_0000002838483111.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/LObnw9dOQHSep1Kq0K-4bw/zh-cn_image_0000002843777075.gif)
     
     
      []()[]()     
@@ -1096,4 +1096,4 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JCD__qHERmSaPr2qj4prIg/zh-cn_image_0000002810363184.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/HDt2IjU2QQWg5GkfWY94Yg/zh-cn_image_0000002815737286.gif)

@@ -52,8 +52,8 @@ struct Index {
               formProvider.openFormManager(want);
             } catch (error) {
               promptAction.openToast({ message: (error as BusinessError).message });
-              hilog.info(DOMAIN, 'testTag', 'catch error ', 'code:', (error as BusinessError).code, 'message:',
-                (error as BusinessError).message);
+              hilog.error(DOMAIN, 'testTag',
+                `catch error, code: ${(error as BusinessError).code}, message: ${(error as BusinessError).message}`);
             }
           })
           .margin({ top: 10, bottom: 10 })
@@ -83,4 +83,4 @@ struct Index {
 -        
 用户可在卡片管理页面，点击“添加至桌面”或者“添加至负一屏”，此时在桌面或者负一屏即可看到新添加的卡片。结果示例如下。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/G7JroVJ_Swa-KwIXY7dY3g/zh-cn_image_0000002838484031.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KTfhAN3lRPGyUw_bjcJJBQ/zh-cn_image_0000002815578230.gif)

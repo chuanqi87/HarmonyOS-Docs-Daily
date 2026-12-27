@@ -13,7 +13,7 @@
      
 应用退至后台后，在后台需要长时间运行用户可感知的任务，如播放音乐、导航等。为防止应用进程被挂起，导致对应功能异常，可以申请长时任务，使应用在后台长时间运行。在长时任务中，支持同时申请多种类型的任务，也可以对任务类型进行更新。应用退至后台执行业务时，系统会做一致性校验，确保应用在执行相应的长时任务。应用在申请长时任务成功后，通知栏会显示与长时任务相关联的消息，用户删除通知栏消息时，系统会自动停止长时任务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/TjPgz0cbS9CDc30YVFCdZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vnn7bgyGRSiTrh_MYKhIsA/note_3.0-zh-cn.png)       
        
 应用退至后台后，在不同类型设备上生命周期变化存在差异，详见[不同设备UIAbility生命周期的差异化行为](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-lifecycle#不同设备uiability生命周期的差异化行为)。
       
@@ -211,7 +211,7 @@ USB业务（仅对Phone、Tablet、PC/2in1、TV设备开放）。
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/R1ea_m6DQyyLIl-5G71iuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/aiMXTS-NR3umrL2rIuOmpQ/note_3.0-zh-cn.png)       
        
 应用按需求申请长时任务，当应用无需在后台运行（任务结束）时，要及时主动取消长时任务，否则应用退至后台会被系统挂起。例如用户主动点击音乐暂停播放时，应用需及时取消对应的长时任务；用户再次点击音乐播放时，需重新申请长时任务。
        
@@ -258,10 +258,6 @@ USB业务（仅对Phone、Tablet、PC/2in1、TV设备开放）。
 点击“取消长时任务”按钮，取消长时任务，通知栏撤销相关通知。
       
      
-    
-    
-     []()[]()     
-#### [h2]Stage模型
      
       
 -        

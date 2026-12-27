@@ -10,12 +10,12 @@
  
 证书管理服务不仅限于存储证书凭据，还可以存储CA证书，用于对其他实体（设备、服务器、个人）的证书凭据进行校验。例如您的应用使用预置的CA证书对应用服务器的HTTPS证书链进行可信校验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/bdhASozWRR62eujyUnWZXg/zh-cn_image_0000002810524218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/MuHuT7huQDesJralt3XMUA/zh-cn_image_0000002815738320.png)
   
 []()[]()
 #### 功能架构
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/5jLC6QLAQpG4h4xO8QAlTQ/zh-cn_image_0000002838484151.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/EM_tpcTfQXmoKozR3ZQHUw/zh-cn_image_0000002815578350.png)
  
 证书管理服务提供了如下类型证书的管理功能：
  
@@ -43,7 +43,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/1NvbB4azT3OAsTxvEutPlw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/111aCrTtRLGLiu2yc9XrkA/note_3.0-zh-cn.png) 
  
 设备用户可进入系统设置应用的“证书与凭据”页面，查看和管理CA证书和证书凭据。
   

@@ -17,7 +17,7 @@ Live View Kit（实况窗服务）支持应用将订单或者服务的实时状�
 
  | 通知中心  | 状态栏  | 锁屏 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_81Kl6rxRSiS-QFxEMh3Ig/zh-cn_image_0000002810364928.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/Fg4W-QjuTVKizOHDCqo6gw/zh-cn_image_0000002838524827.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/aLG3ME7nRSulizShW83XhA/zh-cn_image_0000002810524924.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/F6WbV0QiTra6Y00H_Eoe9A/zh-cn_image_0000002843858797.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/iSStI7ZESoaafOzpQd15Ow/zh-cn_image_0000002843778817.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/3pfZwniqTdahFwgB8CbpHw/zh-cn_image_0000002815739026.png) 
   
  
  
@@ -262,7 +262,11 @@ Live View Kit（实况窗服务）支持应用将订单或者服务的实时状�
  | 课程提醒  | SCHEDULE  | 用户在校园学习期间，向用户展示当前正在进行或即将开始的课程信息，包括课程名称、上课地点、授课教师、上课时间段及课程状态（即将开始/进行中/已结束）等关键信息，帮助用户快速了解下一节课程安排。  | 
 适用范围：
  
-适用于中小学、高校、职业院校、培训机构的课程表提醒场景，包括单节课即将开始提醒、课程进行中状态展示、课间切换提醒等。
+适用于中小学、高校、职业院校的课程表提醒场景，包括单节课即将开始提醒、课程进行中状态展示、课间切换提醒等。
+ 
+不适用场景案例：
+ 
+直播课程、线上课程、已结束课程的历史回看、课程评价/作业提交提醒、选课推荐/课程营销推送、考试安排提醒等。
   
   
  

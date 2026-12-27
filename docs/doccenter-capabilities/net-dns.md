@@ -31,7 +31,7 @@
      
 从API version 23开始，DNS解析支持中文转码，支持中文域名与ASCII编码之间的相互转换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/IDNKci-sT8O7bE7NGzo_Cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/hZcgbaLiQtCI7mnwa3UVLQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，资源文件中hostName需修改成一个实际的中文域名。
       
@@ -161,7 +161,9 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 ```TypeScript
 connection.getAddressesByName(this.hostName).then((data: connection.NetAddress[]) => {
   hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
-})
+}).catch((error: BusinessError) => {
+  hilog.error(0x0000, 'testTag', `getAddressesByName error: ${JSON.stringify(error)}`);
+});
 ```
       
       
@@ -174,6 +176,8 @@ let options: connection.QueryOptions = {
 };
 connection.getAddressesByNameWithOptions(this.hostName, options).then((data: connection.NetAddress[]) => {
   hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
+}).catch((error: BusinessError) => {
+  hilog.error(0x0000, 'testTag', `getAddressesByNameWithOptions error: ${JSON.stringify(error)}`);
 });
 ```
       
@@ -204,7 +208,9 @@ conn.on('netAvailable', ((handle: connection.NetHandle) => {
   // 当指定网络可用时，使用该网络连接解析主机名，并仅获取IPv4类型的地址
   handle.getAddressesByNameWithOptions(this.hostName, options).then((data: connection.NetAddress[]) => {
     hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
-  })
+  }).catch((error: BusinessError) => {
+    hilog.error(0x0000, 'testTag', `getAddressesByNameWithOptions error: ${JSON.stringify(error)}`);
+  });
 }));
 // 订阅事件，如果当前指定网络不可用，通过on_netUnavailable通知用户。
 conn.on('netUnavailable', ((data: void) => {

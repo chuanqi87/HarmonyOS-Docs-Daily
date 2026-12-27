@@ -18,13 +18,13 @@
 - 
 在左侧导航栏选择“开放能力配置 > 云存储”，进入云存储页面，点击“立即开通”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/kgW-giMnT6-4guPfmsIhDQ/zh-cn_image_0000002810524810.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/a8jqTUXrQ-2pqPQvbbh2nA/zh-cn_image_0000002815738912.png)
   
 
 - 
 在引导界面输入存储实例名称并设置默认数据处理位置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/02DFXf80TtqusO7YEXn4Rw/zh-cn_image_0000002838484743.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/23aJplwuQXaK3GX9aPoH2w/zh-cn_image_0000002815578942.png)
    
 
 
@@ -54,9 +54,9 @@
 - 
 点击“下一步”，进入默认安全策略展示界面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Uc9wIr8jQZm6M1yEcNt2-g/zh-cn_image_0000002810364816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/q84JCkXrS0yVVJ0IjHgRtQ/zh-cn_image_0000002843858685.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/aT9M4No3RQCxXWGCswsl2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Xu2hfn-QQMy2evuOXFbf3A/note_3.0-zh-cn.png) 
  
 默认安全策略将允许经过身份验证的用户执行所有读写操作，开通服务时无法修改安全策略。服务开通后，开发者可制定更合适的安全策略来保护其用户数据。关于如何修改安全策略，请参见[安全规则](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-cloudstorage-securityrules-overview-0000001054966859)。
   
@@ -72,4 +72,4 @@
 - 
 如果开发者已启用多个数据处理位置，当需要在不同的数据处理位置管理云存储时，可在云存储页面选择“数据处理位置”下拉选项进行切换。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/yl_U4zvxRsyezzB8iJhVxQ/zh-cn_image_0000002838524713.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/CjcgjXdUR8Wf9y2C-9AgNA/zh-cn_image_0000002843778705.png)

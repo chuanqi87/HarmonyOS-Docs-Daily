@@ -11,7 +11,7 @@
  
 例如，下图中将“Rain tomorrow”和“Bring an umbrella”两句直接拼接在一起，造成语句大小写问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ZgLc2EUsTsKzv_68MkMNfw/zh-cn_image_0000002810364162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/6ar9j0-4QpCkD1DFNUnFRA/zh-cn_image_0000002843858031.png)
  
   
 []()[]()

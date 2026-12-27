@@ -12,7 +12,7 @@ LocalStorage是页面级的UI状态存储，通过@Entry装饰器接收的参数
     
 LocalStorage还提供了API接口，可以让开发者通过接口在自定义组件外手动触发Storage对应key的增删改查，建议配合[LocalStorage API文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management#localstorage9)阅读。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/fgFTmcUeQGOCgHJWp57Eww/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Har4Fg1pQbeaJ5ZYMtMnBA/note_3.0-zh-cn.png)      
       
 LocalStorage从API version 9开始支持。
      
@@ -63,7 +63,7 @@ LocalStorage根据与@Component装饰的组件的同步类型不同，提供了�
      
 当自定义组件初始化的时候，@LocalStorageProp(key)/@LocalStorageLink(key)装饰的变量会通过给定的key，绑定LocalStorage对应的属性，完成初始化。本地初始化是必要的，因为无法保证LocalStorage一定存在给定的key（这取决于应用逻辑是否在组件初始化之前在LocalStorage实例中存入对应的属性）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/U3HxmwGuSBmNPoKg2gE_lQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/UHLhnGaqR3-sMrHJBiyQ5g/note_3.0-zh-cn.png)       
        
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
        
@@ -117,7 +117,7 @@ API version 12及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/V3Fx1OUtS7qvybv01rEO1Q/zh-cn_image_0000002810523150.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/xu1riaQLSNebOBd-ceZOjA/zh-cn_image_0000002843857031.png)
      
 图1 @LocalStorageProp初始化规则图示
     
@@ -167,7 +167,7 @@ API version 12及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 LocalStorage与@LocalStorageProp数据同步如下图所示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/2fCf1pq1RNqQ2yR1HZRdOg/zh-cn_image_0000002838483085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_7ZogxdkSuKJ638JnNQBXQ/zh-cn_image_0000002843777049.png)
      
 图2 LocalStorage与@LocalStorageProp数据同步图示
     
@@ -175,7 +175,7 @@ LocalStorage与@LocalStorageProp数据同步如下图所示
      []()[]()     
 #### @LocalStorageLink
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/5pRD3GCBQjq_rmrH683MHQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/VIubPKFOSuiqogQOdKHgag/note_3.0-zh-cn.png)       
        
 从API version 11开始，该装饰器支持在元服务中使用。
       
@@ -239,7 +239,7 @@ API version 12及以上支持Map、Set、Date、undefined和null类型以及这�
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/wa2DLaxzTjmMcgRCapotYg/zh-cn_image_0000002810363158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/OYaZMsziRZe34cusEjnczA/zh-cn_image_0000002815737260.png)
      
 图3 @LocalStorageLink初始化规则图示
     
@@ -289,7 +289,7 @@ API version 12及以上支持Map、Set、Date、undefined和null类型以及这�
      
 LocalStorage与@LocalStorageLink数据同步如下图所示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/1SpHq9PnSEia0b5F7gjRuQ/zh-cn_image_0000002838523057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/lsICRjbVQwupL4FQbLW43g/zh-cn_image_0000002815577290.png)
      
 图4 LocalStorage与@LocalStorageLink数据同步图示
     
@@ -447,7 +447,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/9WaTRGIgQva_5TLJfIgDLg/zh-cn_image_0000002810523152.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NLeT_YFETbG6kcoRESEN5A/zh-cn_image_0000002843857033.gif)
     
     
      []()[]()     
@@ -509,7 +509,7 @@ struct ChildOne {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/BcozTq2rQyeMj--eV6tNvg/zh-cn_image_0000002838483087.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Pmb5Gi2OQNyyhRXok5MWaw/zh-cn_image_0000002843777051.gif)
     
     
      []()[]()     
@@ -550,7 +550,7 @@ struct ParentTwo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JXIvxYFsSZGrmA6kvkhFgg/zh-cn_image_0000002810363160.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/YJEBrThHQgepx9czHIOzwA/zh-cn_image_0000002815737262.gif)
     
     
      []()[]()     
@@ -659,7 +659,7 @@ struct ParentFour {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/8OTAcK0dTB60ecO6bIOtBg/zh-cn_image_0000002838523059.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/mDWypiI6REuM5TCK7eNR0A/zh-cn_image_0000002815577292.gif)
     
     
      []()[]()     
@@ -690,7 +690,7 @@ export default class EntryAbility extends UIAbility {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/YhdDIlneQgCgY2sRnXeIBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/LiUq52b1QracIFoYV908hg/note_3.0-zh-cn.png)       
        
 在UI页面通过getSharedLocalStorage获取当前stage共享的LocalStorage实例。
        
@@ -795,9 +795,9 @@ struct PageFiveShareChange {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/1RoE08QZSmabc6iTrkhtdQ/zh-cn_image_0000002810523154.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/ifROkM5aSamyKtqLeC6c7A/zh-cn_image_0000002843857035.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/6cXPSbPYRDOOxrBgSL9Sfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZqwY1ZjDTQGvFHEgIdczqQ/note_3.0-zh-cn.png)       
        
 对于开发者更建议使用这个方式来构建LocalStorage的实例，并且在创建LocalStorage实例的时候就写入默认值，因为默认值可以作为运行异常的备份，也可以用作页面的单元测试。
       
@@ -821,7 +821,7 @@ ChildSix组件中，Text绑定的propB，显示LocalStorage实例localStorageTwo
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/NKxXHyTsSs2JYSpdYSd4jw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/zQh-rFspQXGY43VKCcXDPw/note_3.0-zh-cn.png)       
        
 从API version 12开始，自定义组件支持接收LocalStorage实例。
        
@@ -881,7 +881,7 @@ struct ChildSix {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/b_cxDlc1Q3KgPcmOjFcv_g/zh-cn_image_0000002838483089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/RslT4gkeSMyZD1XkRwTqIQ/zh-cn_image_0000002843777053.png)
      
       
 -        
@@ -926,7 +926,7 @@ struct ChildOne {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/H78Ivi1ERbiL1sCUZqRx1A/zh-cn_image_0000002810363162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/NVEgD9-9SGyw3at6n5XiRA/zh-cn_image_0000002815737264.png)
       
       
 -        
@@ -975,7 +975,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/qjNYMnxuTQGsT_rkHiYjMQ/zh-cn_image_0000002838523061.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/pORGAPrpQeCwxtTyGG1crA/zh-cn_image_0000002815577294.png)
       
      
     
@@ -1162,7 +1162,7 @@ struct NavigationContentMsgStack {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/YQKCaQw-RAe14Hl9IOGUqw/zh-cn_image_0000002810523156.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/-6kwbz8rT8euf6r5cfAevg/zh-cn_image_0000002843857037.gif)
     
     
      []()[]()     
@@ -1247,7 +1247,7 @@ struct LinkIndex {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/2ohcj1wZTxW3ulfF9YIUMw/zh-cn_image_0000002838483091.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/deZOX2fdTZG_KeoCA8lvKA/zh-cn_image_0000002843777055.gif)
     
     
      []()[]()     
@@ -1302,13 +1302,13 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/9P1kjCA1QVe1YkTDzni_Ng/zh-cn_image_0000002810363164.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/HOpQgfH-RP2uI4lgeMGjxQ/zh-cn_image_0000002815737266.gif)
     
     
      []()[]()     
 #### [h2]装饰Date类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/eXwt2RQwQ5aXhoDLwLgEHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/bRiQ89YESbyvLXRm1kDIlQ/note_3.0-zh-cn.png)       
        
 从API version 12开始，LocalStorage支持Date类型。
       
@@ -1359,13 +1359,13 @@ struct LocalDateSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/R_RldrMRTa2wfGZvc_C0hg/zh-cn_image_0000002838523063.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/LcBvNSJ-TVmeDWQBh0JuSQ/zh-cn_image_0000002815577296.gif)
     
     
      []()[]()     
 #### [h2]装饰Map类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/9j7oEHx_RTG80EOglIcPdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/yVNYP-PTQTmNv2DvdWcfNA/note_3.0-zh-cn.png)       
        
 从API version 12开始，LocalStorage支持Map类型。
       
@@ -1430,13 +1430,13 @@ struct LocalMapSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/i2_4xkZAQfGu-EA2ZOdR9w/zh-cn_image_0000002810523158.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/-JYrsU1XQZGXK9KMKXCskQ/zh-cn_image_0000002843857039.gif)
     
     
      []()[]()     
 #### [h2]装饰Set类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/tujG2InZQHm0CxVnyKS-SA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/dxQGoUS4TPee9QHRAbt9xg/note_3.0-zh-cn.png)       
        
 从API version 12开始，LocalStorage支持Set类型。
       
@@ -1492,7 +1492,7 @@ struct LocalSetSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WnLqSygHQJ6c06ZINTPnsg/zh-cn_image_0000002838483093.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ba5jGU9mSDaHJcfaWlKYSQ/zh-cn_image_0000002843777057.gif)
     
     
      []()[]()     
@@ -1535,4 +1535,4 @@ struct Test {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/z-QI24cySnyHb8E4bFHrjg/zh-cn_image_0000002810363166.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0u-ooN4_RCS2Z-Vg7Q-Png/zh-cn_image_0000002815737268.gif)

@@ -93,14 +93,14 @@ installScopeFont(url: string, scope: FontScope): Promise<void>
      
 安装指定路径下的字体文件为应用级或会话级字体。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/uQgevUASSq6CkxmFzrflig/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/7lh9CGZ_SIGbvDFTKMKgVQ/note_3.0-zh-cn.png)       
        
         
 - 当安装应用级字体时，需先调用[fontManager.onFontObserver](#fontmanageronfontobserver)接口注册字体服务状态变化监听器。
         
 - 安装成功后，应用可以通过字体名称使用该字体。同一字体路径不可重复安装。
         
-- PC/2in1和Tablet支持安装的字体文件最大数量为800，其他设备支持安装的字体文件个数最大数量为200。
+- PC/2in1和Tablet支持安装的字体文件最大数量为800，其他设备支持安装的字体文件最大数量为200。
        
       
      
@@ -320,7 +320,7 @@ onFontObserver(observer: FontClientObserver): void
      
 注册字体服务状态变化监听器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/cHjawuleRPCiB5TRXHX54Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/oF9Vc94nSumlsJxcI-ERig/note_3.0-zh-cn.png)       
        
         
 - 每个应用仅可注册一个字体服务状态变化监听器，重复注册会报错。

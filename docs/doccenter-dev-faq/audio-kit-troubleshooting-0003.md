@@ -51,8 +51,6 @@ this.avPlayer.setVolume(this.playerModel.volume);
 
 应用在播放过程中，若播放的媒体数据涉及音频，存在会被其他应用打断后，该应用内与播控中心的播放状态显示异常的现象，以下图为例，播放视频时被语音助手小艺打断后，需连续点击2次后才继续播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/TRHAEO1tQC2Ll8Row-GNxA/zh-cn_image_0000002793692187.png)
- 
  
 []()[]()
 #### [h2]定位过程
@@ -85,7 +83,7 @@ this.avPlayer.setVolume(this.playerModel.volume);
 []()[]()
 #### [h2]修改建议
 
-在处理音视频打断事件时，需保持AVPlayer、AVSession和页面UI播放状态一致。以应用处理音视频播放被打断后，先暂停后恢复的场景为例（音频流状态交互可参考[音频焦点抢占流程](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-focus-management#section1747213761316)）：
+在处理音视频打断事件时，需保持AVPlayer、AVSession和页面UI播放状态一致。以应用处理音视频播放被打断后，先暂停后恢复的场景为例（音频流状态交互可参考[音频焦点抢占流程](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-focus-management#音频焦点抢占流程)）：
  
 
 - 当后台应用音频开始播放时，视频应用会监听到音频打断类型[InterruptForceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#interruptforcetype9)为INTERRUPT_FORCE（强制打断），中断提示[InterruptHint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#interrupthint)为INTERRUPT_HINT_PAUSE（音频暂停）事件，此时系统内部会自动暂停视频播放，但AVPlayer播放器的状态不会自动变为暂停，应用需要主动调用AVPlayer的暂停接口来保证状态一致。

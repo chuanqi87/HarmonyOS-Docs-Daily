@@ -16,7 +16,7 @@ userAuthIcon模块是HarmonyOS用户身份认证体系（UserIAM）的UI组件�
 - 点击图标即可触发系统级身份认证流程。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Bkfo3anMSg-g_eYkf4Xu8w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/FMXxQV3yRVuQzPIr-Cjh3w/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -49,7 +49,7 @@ UserAuthIcon是一个ArkTS自定义组件（@Component struct），封装了认�
 - onIconClick：图标点击回调。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/19rdJhUKQsGlc5WydJJGZg/zh-cn_image_0000002810526674.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/4ScsV6WzSTiv3AZ2Q5p3Vg/zh-cn_image_0000002843860549.png)
     
     
      []()[]()     
@@ -216,8 +216,8 @@ struct Index {
      
 人脸认证图例：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/_OPxHzmOTMWUxowBrLf_sQ/zh-cn_image_0000002838486607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/8dcpEe3JQbOjm6jKggc7Dg/zh-cn_image_0000002843780569.png)
      
 指纹认证图例：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/uGMp3b7bRmqfjduRLlZYNg/zh-cn_image_0000002810366680.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/HxB3LcjHRRSIxllRj9157A/zh-cn_image_0000002815740780.png)

@@ -13,7 +13,7 @@ ArkUI的弹出框焦点策略可以设定是否中断用户当前操作，并聚
      
 [openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-uicontext-custom-dialog)和[CustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-custom-dialog)支持通过focusable参数来管理弹出框是否获取焦点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/MNX2a4L5RbySQJMJSN3jzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/hWe7XT4PTTGoJjIVt44QxA/note_3.0-zh-cn.png)       
        
 只有弹出覆盖在当前窗口之上的弹出框才可以获取焦点。
       
@@ -23,7 +23,7 @@ ArkUI的弹出框焦点策略可以设定是否中断用户当前操作，并聚
      []()[]()     
 #### 创建不获取焦点的弹出框
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/M9RmMOUrSlyEXOBTTlM0Gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/9-py0hrMR_aPec2RmvW2pg/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -69,7 +69,7 @@ customDialogComponent() {
       
       
 -        
-创建一个TextInput组件，在onChange事件函数中通过调用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getPromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getpromptaction)方法获取[PromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction)对象，再通过该对象调用[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialog12)接口，并设置[focusable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction#basedialogoptions11)参数为false，以创建弹出框。
+创建一个TextInput组件，在onChange事件函数中通过调用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getPromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getpromptaction)方法获取[PromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction)对象，再通过该对象调用[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialog12-1)接口，并设置[focusable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction#basedialogoptions11)参数为false，以创建弹出框。
        
 ```TypeScript
 TextInput()
@@ -196,4 +196,4 @@ export struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/rqawTwHCT4-vPpknsTJhWQ/zh-cn_image_0000002838523525.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/UDieNB43QBWr4OAWBh_GiQ/zh-cn_image_0000002843777517.gif)

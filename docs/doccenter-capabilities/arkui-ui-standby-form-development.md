@@ -8,7 +8,7 @@
  
 本文介绍了待机屏保卡片的使用步骤、约束限制，并给出开发指导。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/_NOKefa_R8aY5mVJOsaq6g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/77RT1pWJSPaQnt2aqNKM7A/note_3.0-zh-cn.png) 
  
 在待机屏保界面下默认为深色模式不会跟随系统。
   
@@ -43,7 +43,7 @@
 
 待机屏保功能在系统上默认是开启的，功能开关路径“设置>桌面和个性化>待机屏保设置”，开关界面如下图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/wkvTwZIbTy-_xrqrAezIRg/zh-cn_image_0000002810524106.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/BEqRd8QMSTWFAFGGq1qYDA/zh-cn_image_0000002815738208.png)
  
   
 []()[]()
@@ -55,37 +55,37 @@
 - 
 进入待机屏保界面：插入充电器或开启“不充电可显示” 开关，设备横屏锁屏并与桌面夹角45°~90°稳定摆放（折叠机需切换为外屏；同时折叠机支持帐篷模式显示），即可进入待机屏保界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/3T8cGcZ8SiasZTPpjLTP9A/zh-cn_image_0000002838484039.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/FIArUsO4TZKwhby-k8HW9A/zh-cn_image_0000002815578238.png)
  
 
 - 
 进入待机屏保编辑界面：在待机屏保界面长按或双指捏合即可进入编辑界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/hHtw661mQBGVT5DCOO8k5g/zh-cn_image_0000002810364112.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/iMMN1ZUMQB6gscOQi9HlPQ/zh-cn_image_0000002843857981.png)
  
 
 - 
 进入待机屏保卡片中心界面：在待机屏保编辑界面，上滑左侧或右侧列表至最后，点击“+”弹出卡片管理页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/I6QItvL2SCCx0e1xYQ34tQ/zh-cn_image_0000002838524009.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/zbWq2ELpTwytYc5yukAGgg/zh-cn_image_0000002843777999.png)
  
 
 - 
 进入待机屏保卡片管理页面：在待机屏保卡片中心点击“建议”会显示推荐的卡片，或者点击应用列表中的应用，弹出对应的卡片。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/I_FvgkInSc-DHghw_6RosA/zh-cn_image_0000002810524108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/i_n2gsyOQFigBd1qXpR20g/zh-cn_image_0000002815738210.png)
  
 
 - 
 添加卡片：在待机屏保卡片管理页面，选择好卡片后，点击“添加”按钮即可添加到待机屏保界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/fboLVLm3Tf6HqFWI04O9Rw/zh-cn_image_0000002838484041.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pqztD8McSpyUcSkB_9sfBA/zh-cn_image_0000002815578240.png)
  
 
 - 
 移除卡片：进入待机屏保编辑界面，点击卡片右上角的“-”即可移除卡片。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/OXCEsIUHQVqUnP8iK6Hpqw/zh-cn_image_0000002810364114.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/eMcKf4yoSHaYWghdXZuUIA/zh-cn_image_0000002843857983.png)
  
 
  
@@ -105,19 +105,19 @@
 - 
 登录AppGallery Connect，选择“开发与服务”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/j_7c6ZznSLmFLeaC2fZwDg/zh-cn_image_0000002810524102.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/q4GHleGZR9GRc5BIjN22nw/zh-cn_image_0000002815738204.png)
  
 
 - 
 在项目列表中找到您的项目，并点击选择需开启开放能力的应用/元服务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/RDg-riBbQWqRTrbZzwC8mg/zh-cn_image_0000002838484035.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/5PE-cfRzQlqw_RYwXQz3TQ/zh-cn_image_0000002815578234.png)
  
 
 - 
 在“开放能力管理”页面，点击待机屏保卡片对应的申请按钮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/cW-ewM_hQm-vCInIDVMT-g/zh-cn_image_0000002838524011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Sc2ZAVi5Ri6cgvtNCDVQCA/zh-cn_image_0000002843778001.png)
  
 
 - 
@@ -127,13 +127,13 @@
  
 上传附件：选填，提供对应卡片UI设计释义材料，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/nXEC468GQw-oQ8ARIk8bmA/zh-cn_image_0000002810524110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/4vsjF00ySZG3AJVYHnAL6A/zh-cn_image_0000002815738212.png)
  
 
 - 
 返回“开放能力管理”页面，原“申请”按钮变为置灰显示的“申请”，待机屏保卡片的能力开关已勾选。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/fMuciHSQRvmmnFICW3cz8w/zh-cn_image_0000002838484043.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/UVkpFEPARim9jw_pHBeycg/zh-cn_image_0000002815578242.png)
  
 至此，您的应用已成功开通待机屏保开放能力。
  

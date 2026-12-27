@@ -4,7 +4,7 @@
 # ArkTS API错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/zS-1YgsBQSe8SOtalTF0Vw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/S7Y8DSj-Q7ypzyhfqiJgdg/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
       
@@ -1137,11 +1137,27 @@ The application does not use privacy manager service.
      
 可能原因
      
+      
+-        
 应用/元服务未接入标准化隐私声明托管服务。
+      
+      
+-        
+开发者在使用hdc工具安装debug包调试时，因设备网络状况不佳，导致隐私托管信息下发延迟。在应用/元服务调用[getAppPrivacyResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-privacymanager#privacymanagergetappprivacyresult)接口查询隐私签署记录时，无法及时获取对应的隐私政策，从而判定为查询失败。
+      
+     
      
 处理步骤
      
+      
+-        
 请先接入[标准化隐私声明托管服务](https://developer.huawei.com/consumer/cn/doc/app/agc-help-privacy-policy-0000002316794885)。
+      
+      
+-        
+若已接入服务但仍报错，请检查设备网络状态，确保在网络良好的环境下，使用hdc工具安装debug包进行调试。
+      
+     
     
     
      []()[]()     
@@ -1257,11 +1273,11 @@ System internal error. Possible cause: Read or write param error.
     
     
      []()[]()     
-#### [h2]UnKnow error
+#### [h2]UnKnown error
      
 错误信息
      
-System internal error. Possible cause: UnKnow error.
+System internal error. Possible cause: UnKnown error.
      
 错误描述
      

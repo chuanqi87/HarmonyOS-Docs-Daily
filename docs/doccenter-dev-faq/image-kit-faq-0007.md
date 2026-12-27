@@ -77,7 +77,7 @@ struct Index {
  
 
  
-更多[图像变换示例效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-transformation#示例代码)。
+更多[图像变换示例效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-transformation)。
  
 Q：获取网络图片的PixelMap，如何进行居中剪裁（center crop）？
  

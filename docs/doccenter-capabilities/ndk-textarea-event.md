@@ -223,4 +223,4 @@ void Manager::TextAreaNodeEventReceiver(ArkUI_NativeNodeAPI_1* nodeApi)
      
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/PbKHn0h3QAywWTma1ovB8w/zh-cn_image_0000002810363840.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/FufJBkrFRmCwtyaaBW0vCQ/zh-cn_image_0000002843857709.gif)

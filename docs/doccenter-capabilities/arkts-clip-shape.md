@@ -6,7 +6,7 @@
     
 可利用[clipShape](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sharp-clipping#clipshape12)接口将组件裁剪为所需的形状。调用该接口后，可以保留该形状覆盖的组件部分，同时移除组件的其余部分。裁剪形状本身是不可见的。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/6WcxOIMrT-K6ozymCHHidw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/7X_RX_KMTrC2opVqy8NjSg/note_3.0-zh-cn.png)      
       
 不同的形状支持的属性范围不同，路径是一种形状，除此之外还有椭圆、矩形等形状。
       
@@ -48,7 +48,7 @@ struct ClipShapeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/oxGnbJ9uRRagDx45rkPl7g/zh-cn_image_0000002838523563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/omk0RuPXSBSDCWLP-p3TMQ/zh-cn_image_0000002843777555.png)
     
     
      []()[]()     
@@ -81,7 +81,7 @@ struct ClipShapeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HRk4HINBRxiSf64A_yfCWA/zh-cn_image_0000002810523660.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/whVjKsdBSv-iO8cmb_0D5A/zh-cn_image_0000002815737766.png)
     
     
      []()[]()     
@@ -114,7 +114,7 @@ struct ClipShapeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/H2-t0KHvRdWTVclLDxBEiw/zh-cn_image_0000002838483595.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Rc3X4Y8CQLaIp9axYqJajQ/zh-cn_image_0000002815577796.png)
     
     
      []()[]()     
@@ -146,4 +146,4 @@ struct ClipShapeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/KwIfksm3Touc0FuFEK35yw/zh-cn_image_0000002810363668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/RE77pnbhRlGvbWOO6kJtFw/zh-cn_image_0000002843857539.png)

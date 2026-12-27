@@ -6,7 +6,7 @@
     
 状态管理模块具备应用数据存储、持久化管理以及UIAbility（包含用户界面的应用组件）数据存储能力，同时覆盖环境状态、工具和UI状态同步等场景，从而帮助开发者简化状态管理逻辑，提升应用的响应能力和数据一致性。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/zFZB0D-sTlSiW_56dTvqtA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/OAQsC_ZcRkeCgKs51kJS_w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -61,7 +61,7 @@ defaultCreator?: StorageDefaultCreator<T>
      
 将键值对数据存储在应用内存中。如果给定的key已经存在于[AppStorageV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-appstoragev2)中，返回对应的值；否则，通过获取默认值的构造器构造默认值，并返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/lAVijd9IQR6ekztgUIC_PQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/lt6-iS5mRzSud-rSL_ceaA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -141,7 +141,7 @@ static remove<T>(keyOrType: string | TypeConstructorWithArgs<T>): void
      
 将指定的键值对数据从[AppStorageV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-appstoragev2)里面删除。如果指定的键值不存在于AppStorageV2中，将删除失败。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Vgo3Gy8kRo-ZJqNpi7miIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ufhs2pmtQ6q1XB1Mvu1sFg/note_3.0-zh-cn.png)       
        
 删除AppStorageV2中不存在的key会报警告。
       
@@ -182,7 +182,7 @@ static keys(): Array<string>
      
 获取[AppStorageV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-appstoragev2)中的所有key。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/KYZPllDOQ4qreu2pnbVmeA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/bOHTITWoTki8flsXCrm2vw/note_3.0-zh-cn.png)       
        
 key在Array中的顺序是无序的，与key插入到AppStorageV2中的顺序无关。
       
@@ -223,7 +223,7 @@ static globalConnect<T extends object>(type: ConnectOptions<T>): T | undefined
      
 将键值对数据存储在应用磁盘中。如果给定的key已经存在于[PersistenceV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-persistencev2)中，返回对应的值；否则，会通过获取默认值的构造器构造默认值，并返回。如果通过globalConnect连接的对象是[@ObservedV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)对象，该对象[@Trace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)属性的变化，会触发整个关联对象的自动刷新；非@Trace属性变化则不会自动持久化，如需持久化非@Trace属性的变化，可调用[PersistenceV2.save](#save)接口手动存储。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/mMEW34aFSR6wHCEMrufr2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/mxJvBW2sTF2FaxdSuSK6Iw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -345,7 +345,7 @@ type: ConnectOptionsCollections<T, S> | ConnectOptions<T>
      
 将键值对数据存储在应用磁盘中。支持[集合类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-persistencev2#globalconnect支持的集合类型)（Array、Map、Set、collections.Array、collections.Map、collections.Set）和Date类型的持久化。注意在持久化Array<ClassA>类型的数据时，需要调用[makeObserved](#makeobserved)使返回的对象被观察到。不支持多个嵌套集合，例如不支持Array<Array<ClassA>>的持久化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/H5svFeW0T9-lgN4Qv_m-cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/XQ3aOXcAQzagpQqnaZy2Gw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -467,7 +467,7 @@ static save<T>(keyOrType: string | TypeConstructorWithArgs<T>): void
      
 将指定的键值对数据持久化一次。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/JRhx55xkRvK7q-BfCh1FZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/rlypSy-dRnuRvPN_WctszQ/note_3.0-zh-cn.png)       
        
 由于非[@Trace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)的数据改变不会触发[PersistenceV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-persistencev2)的自动持久化，当非@Trace的数据发生变化且需要持久化时，可调用该接口持久化对应key的数据。
        
@@ -1533,11 +1533,11 @@ static addMonitor(target: object, path: string | string[], monitorCallback: Moni
                
           | 错误码ID          | 错误信息        
                       
-          | 130000          | The target is not a custom component instance or V2 class instance.        
+          | 130000          | addMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2.        
         
-          | 130001          | The path is invalid.        
+          | 130001          | addMonitor failed because path must be string or Array of string.        
         
-          | 130002          | monitorCallback is not a function or an anonymous function.        
+          | 130002          | addMonitor failed because the monitorFunc is illegal, monitorFunc must be function or but cannot be an anonymous function.        
              
      
      
@@ -1641,11 +1641,11 @@ static clearMonitor(target: object, path: string | string[], monitorCallback?: M
                
           | 错误码ID          | 错误信息        
                       
-          | 130000          | The target is not a custom component instance or V2 class instance.        
+          | 130000          | clearMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2.        
         
-          | 130001          | The path is invalid.        
+          | 130001          | clearMonitor failed because path must be string or Array of string.        
         
-          | 130002          | monitorCallback is not a function or an anonymous function.        
+          | 130002          | clearMonitor failed because the monitorFunc is illegal, monitorFunc must be function or but cannot be an anonymous function.        
              
      
      
@@ -2944,7 +2944,7 @@ preRender(builder: WrappedBuilder<[]>, times: number): Promise<void>
      
 调用空闲任务以预创建可复用组件并在首次使用前将其放入复用池。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/uZaSgEqjQ0yIXDvbXM4LNQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/m_ZV1E9QSK-vLW0osTKUcA/note_3.0-zh-cn.png)       
        
         
 -          

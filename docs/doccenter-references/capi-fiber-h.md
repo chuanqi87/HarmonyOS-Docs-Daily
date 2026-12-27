@@ -33,7 +33,7 @@
   
  | [FFRT_C_API int ffrt_fiber_init(ffrt_fiber_t* fiber, void(*func)(void*), void* arg, void* stack, size_t stack_size)](#ffrt_fiber_init)  | 初始化纤程。初始化纤程结构，使其准备好被执行。调用者需负责分配stack指向的栈内存，并保证该内存在纤程整个生命周期内有效。 
  
- | [FFRT_C_API void ffrt_fiber_switch(ffrt_fiber_t* from, ffrt_fiber_t* to)](#ffrt_fiber_switch)  | 在两个纤程间切换执行上下文。将当前执行上下文保存到from指定的纤程中，并从to指定的纤程恢复执行上下文。from和to都必须指向已通过[ffrt_fiber_init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-fiber-h#ffrt_fiber_init)初始化的纤程实例；否则行为未定义。 
+ | [FFRT_C_API void ffrt_fiber_switch(ffrt_fiber_t* from, ffrt_fiber_t* to)](#ffrt_fiber_switch)  | 在两个纤程间切换执行上下文。将当前执行上下文保存到from指定的纤程中，并从to指定的纤程恢复执行上下文。from和to都必须指向已通过[ffrt_fiber_init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-fiber-h#ffrt_fiber_init)初始化的纤程实例；否则行为未定义。 
   
  
  
@@ -97,7 +97,7 @@ FFRT_C_API void ffrt_fiber_switch(ffrt_fiber_t* from, ffrt_fiber_t* to)
  
 描述
  
-在两个纤程间切换执行上下文。将当前执行上下文保存到from指定的纤程中，并从to指定的纤程恢复执行上下文。from和to都必须指向已通过[ffrt_fiber_init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-fiber-h#ffrt_fiber_init)初始化的纤程实例；否则行为未定义。
+在两个纤程间切换执行上下文。将当前执行上下文保存到from指定的纤程中，并从to指定的纤程恢复执行上下文。from和to都必须指向已通过[ffrt_fiber_init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-fiber-h#ffrt_fiber_init)初始化的纤程实例；否则行为未定义。
  
 起始版本： 20
  
@@ -115,4 +115,4 @@ FFRT_C_API void ffrt_fiber_switch(ffrt_fiber_t* from, ffrt_fiber_t* to)
  
 参考：
  
-[ffrt_fiber_init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-fiber-h#ffrt_fiber_init)
+[ffrt_fiber_init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-fiber-h#ffrt_fiber_init)

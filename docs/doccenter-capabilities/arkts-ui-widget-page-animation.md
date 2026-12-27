@@ -28,7 +28,7 @@ ArkTS卡片开放了使用动画效果的能力，支持[显式动画](https://d
            
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/1nwNCzoDTxe6dTTeI3YMoA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/3Zplq9ylQDyKdQsb1bRVhA/note_3.0-zh-cn.png)      
       
 静态卡片不支持使用动效能力。
      
@@ -39,7 +39,7 @@ ArkTS卡片开放了使用动画效果的能力，支持[显式动画](https://d
      
 以下示例代码使用[animation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-animatorproperty)接口实现了按钮旋转的动画效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/6V9bJhhVSqOnmyn1cfGOjQ/zh-cn_image_0000002810524090.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/uBLDxOObSvy9mXLN0ETx4g/zh-cn_image_0000002815738192.gif)
      
 ```TypeScript
 @Entry
@@ -73,7 +73,7 @@ struct AnimationCard {
      
 以下示例代码使用[transition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-transition-animation-component)接口实现了在卡片内图片出现与消失的动画效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/usvXnhbTTTmPtf2HoCdJew/zh-cn_image_0000002838484023.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/fGHOWBCNSTmRrwKp5PtVFw/zh-cn_image_0000002815578222.gif)
      
 ```TypeScript
 // entry/src/main/ets/widget/pages/TransitionEffectExample1.ets

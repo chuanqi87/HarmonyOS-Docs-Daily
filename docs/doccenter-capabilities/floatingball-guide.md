@@ -11,7 +11,7 @@
  
 应用可以将关键信息以闪控球模式呈现。切换为闪控球模式后，用户可以进行其他界面操作，提升使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8nmfkVt7SOeaWUuKivnf9w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/MnSbxt__QoKi40_O3j0YXQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -135,49 +135,49 @@
  
 图1 静态布局
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/OAxc9XnFTaiyIkF1O19Hvg/zh-cn_image_0000002810363948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/-MFRlfGsSNi05UVFPIaTow/zh-cn_image_0000002843857817.png)
  
 图2 静态布局-超长文本标题
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/3f92D8OjRWehUqvuuunhFA/zh-cn_image_0000002838523845.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/rVeh55tcST634QPNXofNsA/zh-cn_image_0000002843777835.png)
  
 图3 普通文本布局
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/m8zOb014Rg2ZT2LNPwouKA/zh-cn_image_0000002810523944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/vmoAy3ULSt6dfBz9W_oOhQ/zh-cn_image_0000002815738046.png)
  
 图4 普通文本布局-超长文本内容
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Rt79RsWKTfGCtanyf9XtJg/zh-cn_image_0000002838483877.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Cx9Ha5bJQbW6DWMNYlzbCg/zh-cn_image_0000002815578076.png)
  
 图5 强调文本布局
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/1UL-NVm5REOEj8h57Wy7UA/zh-cn_image_0000002810363950.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/C1vRc_aCRPOZY5IQgoQLIg/zh-cn_image_0000002843857819.png)
  
 图6 强调文本布局-超长文本内容
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/fXEm_whoReWWL7nG4B-WiA/zh-cn_image_0000002838523847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8v6JNbgQSFCFPc65IpYKMQ/zh-cn_image_0000002843777837.png)
  
 图7 强调文本布局-图标
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/GjNC0mcTQbuK4CXB5CKvKw/zh-cn_image_0000002810523946.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/2sAh-AcdRI2TU3jXDAHaeQ/zh-cn_image_0000002815738048.png)
  
 图8 强调文本布局-图标和超长文本内容
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8yhwIRk8TDyHWCdL5s9M4w/zh-cn_image_0000002838483879.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/YZoTb4TvRx28YlvHe-ng-Q/zh-cn_image_0000002815578078.png)
  
 图9 纯文本布局
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/5PlDrD50SRyoM-UOV-_lXw/zh-cn_image_0000002810363952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/yXRHCSbXRRKo2lmmaQOYGA/zh-cn_image_0000002843857821.png)
  
 图10 纯文本布局-超长文本标题
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/GoUiwAMzRU2VGuyvSPWvsg/zh-cn_image_0000002838523849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/a0yQzGUfRAa31zxPInp9pA/zh-cn_image_0000002843777839.png)
  
 当有两个应用启动了闪控球后，闪控球将合并展示，如下图所示。整体高度为76vp。
  
 图11 闪控球上下合并展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/rDnPQX9IRdOttn4X0tKEvA/zh-cn_image_0000002810523948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/tM9ivTCjRZe1blvCr4fVxQ/zh-cn_image_0000002815738050.png)
  
   
 []()[]()

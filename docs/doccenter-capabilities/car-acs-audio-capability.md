@@ -27,9 +27,19 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VVRXduVxTbGdCjsU5vaTMQ/zh-cn_image_0000002810364352.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/dD2B6dKwRRiOrwvTExN-iA/zh-cn_image_0000002843858221.png)
      
 查询音频能力：应用调用[queryAudioAbilities](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-car-service-audio-control#autoaudioqueryaudioabilities)()接口查询当前车机支持的音频能力。
+    
+    
+     []()[]()     
+#### 约束与限制
+    
+    
+     []()[]()     
+#### [h2]权限限制
+     
+需要申请权限[ohos.permission.ACCESS_CAR_AUDIO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissionaccess_car_audio)。
     
     
      []()[]()     

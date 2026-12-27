@@ -132,13 +132,13 @@ ModuleImportStack:
   
 
 - 
-确认crash文件中的versionCode与hap包中module.json的versionCode是否一致。
+确认crash文件中的versionCode与HAP包中module.json的versionCode是否一致。
   
 若不一致，则为应用版本号降级导致更新失败，应用需要更新版本号。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/qCJwMOvOS8qroY2rFJ_vsA/zh-cn_image_0000002838522933.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/8jM6hdNBTK62h4D48wTt3Q/zh-cn_image_0000002815577166.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/vba5cfqIS8eMgE7SeMkwbw/zh-cn_image_0000002810523028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/x5iWF3sIRzeifqsxe13KbQ/zh-cn_image_0000002843856909.png)
   
 
 - 
@@ -146,7 +146,7 @@ ModuleImportStack:
   
 查看反编译后的abc文件为normalized ohmurl格式。可以在文件内搜索@normalized：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ZPNe8WSWRRCQvFRujfn6gA/zh-cn_image_0000002838482963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/RJIyzuCKRp-NJn6BV6nGFw/zh-cn_image_0000002843776927.png)
   
 
 - 
@@ -174,7 +174,7 @@ ModuleImportStack:
   
 
 - 
-文件路径配置错误，导致无法在hap包中找到对应文件。
+文件路径配置错误，导致无法在HAP包中找到对应文件。
   
 
  
@@ -194,13 +194,13 @@ ModuleImportStack:
   
 情况一：搜索不到完整的文件名，但可以搜索到相似的名字。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/HoYGpgdwSRaEerSUmiuujw/zh-cn_image_0000002810363036.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/tmvdv97jTqy3_jQo5sWC_Q/zh-cn_image_0000002815737138.png)
   
  解决办法：每行的第一个和第二个分号之间会有完整的名字，报错中的文件名和编译产物中的文件名需要修改为一致。
   
 情况二：filesInfo.txt搜索不到这个文件，在编译产物区域也找不到对应产物的文件生成。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/YdDBAlAYRLGg1vPLYTc24Q/zh-cn_image_0000002838522935.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/R7TG0I7iSNy9twIYhtTYKg/zh-cn_image_0000002815577168.png)
   
  解决方法：每个被打入abc的文件都会在编译产物中生成，如entry包、har包。开发者如果在对应路径没有查到该文件，则排查是否为动态加载文件。
   

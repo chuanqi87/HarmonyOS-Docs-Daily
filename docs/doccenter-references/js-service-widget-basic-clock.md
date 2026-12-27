@@ -6,7 +6,7 @@
 
 时钟组件，用于提供时钟表盘界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/TJ8TtiKZS-mjgJTZ_Mx9kw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/cFeNmv4XQKWR2gUq4So-Pg/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -165,7 +165,7 @@ true表示由Clock组件绘制表盘数字，false表示不由Clock组件绘制�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/v7ajR7pFQZOqWOBVhyjnnA/zh-cn_image_0000002838526471.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/8uuwh6MNTmqJq9DWeVFIvQ/zh-cn_image_0000002815580702.png)
  
   
 []()[]()
@@ -181,7 +181,7 @@ true表示由Clock组件绘制表盘数字，false表示不由Clock组件绘制�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/E3JJWw79Ri2I2kNUjMNMeQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/WcwWu1ddQTWK4u6dYt4mpQ/note_3.0-zh-cn.png) 
  
  clock组件会保持显示区域的宽高比为1，最终正方形显示区域的边长为min(width, height)，在width * height的组件区域中居中显示。
   
@@ -258,4 +258,4 @@ true表示由Clock组件绘制表盘数字，false表示不由Clock组件绘制�
  
 2*4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/GSyDNEfyQbWPQ596DahC4g/zh-cn_image_0000002810526568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/6bnbE8KXTcO9ffUDc4kQAg/zh-cn_image_0000002843860443.png)

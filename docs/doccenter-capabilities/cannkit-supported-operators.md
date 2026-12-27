@@ -349,46 +349,46 @@
 
  | 算子名  | 函数公式 
   
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/h-gNs2rVT7iPucQN15dTew/zh-cn_image_0000002838525189.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/xBkIT0JrRP-g1zuW9rWMHA/zh-cn_image_0000002815579418.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zJ0We-84RCKJqRFWkeQhoA/zh-cn_image_0000002810525286.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/uOeoFyhDTr6ivQnitEc1oQ/zh-cn_image_0000002843859161.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/NglvwyqtSUaperQTyRHAow/zh-cn_image_0000002838485219.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/vlMB7OsrQtatL0OWwsYKWA/zh-cn_image_0000002843779181.png) 
  
  | Activation  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/i0ZlnuC3RuCBvLs_dRUR0w/zh-cn_image_0000002810365292.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/SmTrjJGOR0uQ29yXcEEhtQ/zh-cn_image_0000002815739390.png)
  
 说明： z默认值是20.0，float类型。
   
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kl3r61oKQxefhbpG3O5mDQ/zh-cn_image_0000002838525191.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Z7F6mMSwSuu1MiFBNq6Srw/zh-cn_image_0000002815579420.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/gipVuvRKQ5efc6hw6BwMow/zh-cn_image_0000002810525288.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/-jMT8EltQr-569a8AOT3xg/zh-cn_image_0000002843859163.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/29UFsMIGS261ws2e3C60Zw/zh-cn_image_0000002838485221.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/2ZNGrtlLRSODbQZEZmRhgA/zh-cn_image_0000002843779183.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/tPbiOQ0XRCOqV7XdqCv9Kw/zh-cn_image_0000002810365294.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/oBYwaQ3SQcurnf9Tn9JneQ/zh-cn_image_0000002815739392.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/xg4XSkf3QXWBGb2WzaUscw/zh-cn_image_0000002838525193.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/aChq10RXS5myIfnihvFRYQ/zh-cn_image_0000002815579422.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/0Khsdxc8RmO0LG_K36LwgA/zh-cn_image_0000002810525290.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ROzIdLY1QXSy4MMFanhfHw/zh-cn_image_0000002843859165.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WqJF50amTaCGYrI2cv-Ktw/zh-cn_image_0000002838485223.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/h5Mq0VlBT6OjvnltmcQsQQ/zh-cn_image_0000002843779185.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/NO-c9Q6SSmOSGDfptgf4Ow/zh-cn_image_0000002810365296.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/_pbnfIeQTyaduJw3tqwPHQ/zh-cn_image_0000002815739394.png) 
  
- | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/wDtfPigqTxunF1NjSX7J2Q/zh-cn_image_0000002838525195.png) 
+ | Activation  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ucBwmqHsQ0aZixIhPc2--w/zh-cn_image_0000002815579424.png) 
  
- | HardSwish  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/c9Nd2RzoQi6XGAeUL_cxvA/zh-cn_image_0000002810525292.png) 
+ | HardSwish  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/uql51wLAS_Wp-LS9p4T5lA/zh-cn_image_0000002843859167.png) 
  
- | LogSoftmax  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7kKVlo58TGivPu0u2e1Nug/zh-cn_image_0000002838485225.png) 
+ | LogSoftmax  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/Ks3etP7LS9muhUoB4_emMg/zh-cn_image_0000002843779187.png) 
  
- | Mish  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/IacnJIqeTy2rgvQgVB3tHQ/zh-cn_image_0000002810365298.png) 
+ | Mish  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/2KczKVpFTsSHCwNPeMMvDg/zh-cn_image_0000002815739396.png) 
  
- | PReLU  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/WMNCEeGfTa2eCd38ikPTlQ/zh-cn_image_0000002838525197.png) 
+ | PReLU  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/LtUYn-XwS_GF0bwPdH-jjQ/zh-cn_image_0000002815579426.png) 
  
- | Softmax  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/mxL5hMwgQGeOfJF37r46LQ/zh-cn_image_0000002810525294.png) 
+ | Softmax  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/2iJStt1zRaC6nsVMepNiXQ/zh-cn_image_0000002843859169.png) 
  
- | Swish  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/QLJUVDPxR1u-FtcBUWYcHA/zh-cn_image_0000002838485227.png) 
+ | Swish  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/iEHDFYhxS9i3M2zeIRLkLA/zh-cn_image_0000002843779189.png) 
  
- | Threshold  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/QQbGSIv9SDWE-6_4toRXPA/zh-cn_image_0000002810365300.png)
+ | Threshold  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/B8K466tjStCdLMOK2XPJVA/zh-cn_image_0000002815739398.png)

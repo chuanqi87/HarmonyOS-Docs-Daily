@@ -6,7 +6,7 @@
 
 下拉选择按钮，可使用下拉菜单展示并选择内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/G2jP37FuTLu8drVAhh-lBA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/kVuK_Y3QQk-I5jRmIUeHFg/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -55,7 +55,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/vBMAzGpBQCiuVVZe1MdSXQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/-aLW61S3Q-OEEFWdHV76Ew/note_3.0-zh-cn.png) 
  
  select组件不支持click事件。
   
@@ -115,4 +115,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/baGZejS-Qya_2snJ_L9O4g/zh-cn_image_0000002810526338.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/KAHxBtP6QhaZgqrXFe9JmQ/zh-cn_image_0000002843860213.png)

@@ -63,7 +63,7 @@ LoggerT *LoggerCreate(const char *filename)
         return nullptr;
     }
 
-    // 打开日志文件
+    // 日志输出到标准输出（示例未实际写文件，filename仅用于日志打印）
     logger->logFile = stdout;
     if (!logger->logFile) {
         OH_LOG_ERROR(LOG_APP, "Failed to open log file");
@@ -155,9 +155,9 @@ int SerialQueueCExec()
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/fINrldlrSo-djWTZHcnIaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/LaShNrJ2RKexFOQSAEffcA/note_3.0-zh-cn.png) 
  
-ffrt_queue_submit_h_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
+ffrt_queue_submit_f()接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)查看如何构造任务结构体。
   
 
  
@@ -183,7 +183,7 @@ ffrt_queue_submit_h_f接口可以接收裸函数指针任务作为参数，如�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/z_kSdIDwTK-qTYox6oPOTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/nlkncmOzTteyFrupK5vCkQ/note_3.0-zh-cn.png) 
  
 
 - 如何使用FFRT C++ API详见：[FFRT C++接口三方库使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-development-guideline#使用ffrt-c-api-1)。

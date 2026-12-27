@@ -8,7 +8,7 @@
     
 图1 效果图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Q1_gct5KRySh7x0n1bCK7w/zh-cn_image_0000002838482975.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/kjqIX3CPSl-GYgcUwL0t1Q/zh-cn_image_0000002843776939.gif)
     
 上面的示例中，用户与应用程序的交互触发了文本状态变更，状态变更引起了UI渲染，UI从“Hello World”变更为“Hello ArkUI”。
     
@@ -16,7 +16,7 @@
     
 自定义组件中的变量，必须使用装饰器装饰，才能成为状态变量，状态变量的改变会引起UI的渲染刷新。如果不使用状态变量，UI只能在初始化时渲染，后续将不会再刷新。下图展示了State和View（UI）之间的关系。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UnALDcSeQhKH89QDPc6SCA/zh-cn_image_0000002810523110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/V7XVPu18QEOJW9-5iyTHJg/zh-cn_image_0000002843856991.png)
     
      
 -       
@@ -30,7 +30,7 @@ State：状态，指驱动UI更新的数据。通过触发组件的事件方法�
     
 在阅读状态管理文档前，开发者需要了解UI范式基本语法。建议提前阅读[基本语法概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-basic-syntax-overview)、[声明式UI描述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-declarative-ui-description)、[状态管理术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-glossary)和[自定义组件-创建自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/M1rqGDhhTZ2qR7daVcMTGA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/7-n0hBJfQbe1dKJSmnarxw/note_3.0-zh-cn.png)      
       
 当前状态管理的功能仅支持在UI主线程使用，不能在子线程、Worker、TaskPool中使用。
      
@@ -48,6 +48,8 @@ State：状态，指驱动UI更新的数据。通过触发组件的事件方法�
       
 - 对于已经使用V1的应用，如果V1的功能和性能已能满足需求，则不必立即切换到V2。
      
+     
+有关V1向V2的迁移可参考[迁移指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-v1-v2-migration)，有关V1与V2的混用可参考[状态管理V1和V2混用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/v1v2-mixing)。
     
     
      []()[]()     
@@ -75,7 +77,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
      
 图示如下，具体装饰器的介绍，可详见[管理组件拥有的状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-v1-component-state-management)和[管理应用拥有的状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-v1-application-state-management)。开发者可以利用这些能力来实现数据和UI的联动。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/vKE4lYntTbSteU7kLBKa-Q/zh-cn_image_0000002838483045.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/rmrzRwHJSOSE2GgY44pqVg/zh-cn_image_0000002843777009.png)
      
 上图中，Components部分的装饰器为组件级别的状态管理，Application部分为应用的状态管理。开发者可以通过[@StorageLink](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-appstorage#storagelink)/[@LocalStorageLink](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-localstorage#localstoragelink)实现应用和组件状态的双向同步，通过[@StorageProp](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-appstorage#storageprop)/[@LocalStorageProp](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-localstorage#localstorageprop)实现应用和组件状态的单向同步。
      
@@ -107,7 +109,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/CFJIjtR5RYCI4fzhO5x4cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/jKah7HcpQ4SKwCkdLEJQAQ/note_3.0-zh-cn.png)       
        
 仅[@Observed/@ObjectLink](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-observed-and-objectlink)可以观察嵌套场景，其他的状态变量仅能观察第一层，详情见各个装饰器章节的“观察变化和行为表现”小节。
       
@@ -159,7 +161,7 @@ AppStorage是应用状态的“中枢”，将需要与组件（UI）交互的�
 - 装饰器间配合使用限制多，不易用。组件中没有明确状态变量的输入与输出，不利于组件化。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/2vFBlQI7TvCHPnBJoXJ1jQ/zh-cn_image_0000002810363118.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/jRJPcM59SFKX_Tpws_LvZg/zh-cn_image_0000002815737220.png)
      
 状态管理V2增强了数据的观察能力，使数据本身可观察。更改数据时，会触发相应视图的更新。相较于状态管理V1，状态管理V2有如下优点：
      
@@ -181,7 +183,7 @@ AppStorage是应用状态的“中枢”，将需要与组件（UI）交互的�
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6xfSW3S2Q1-5GpOAgLvWhA/zh-cn_image_0000002838523017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/wq0ZDQuESG-SX11bESzKQA/zh-cn_image_0000002815577250.png)
     
     
      []()[]()     

@@ -4,7 +4,7 @@
 # 游戏接入
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/uvdHlc1BT52fGb7ibyVBMQ/zh-cn_image_0000002736248069.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/2Ntv-eUPRHewjEOYkJFJOw/zh-cn_image_0000002824288725.png)
  
 []()[]()
 #### 成为开发者
@@ -50,9 +50,9 @@
 
 - 活动运营详细说明与指南请参见[活动运营指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-setup-activities-app-0000002111387918)。
 
-- 内容运营详细说明与指南请参见[内容运营指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-content-operation-app-0000002629889460)。
-
 - 用户运营详细说明与指南请参见[用户运营指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-user-operation-app-0000002630049358)。
+
+- 内容运营详细说明与指南请参见[内容运营指南](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-content-operation-app-0000002629889460)。
 
 - 游戏结算详细说明与指南请参见[自助结算指南](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/hdc-manage-revenue-0000002723176336)。
 

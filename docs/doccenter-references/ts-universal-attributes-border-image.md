@@ -6,7 +6,7 @@
     
 设置组件的图片边框样式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/jH3pUNEyS5mYBgvXNOodmA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/C_Ol9MR1Shy46_wx_yWGxg/note_3.0-zh-cn.png)      
       
 从API version 9开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -301,7 +301,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_TIh3UxgSZGhHHMu6tVeHA/zh-cn_image_0000002838485507.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/XswzTGF1TbWxdMfQSi7YJQ/zh-cn_image_0000002843779469.png)
     
     
      []()[]()     
@@ -403,7 +403,7 @@ struct BorderImage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Lq9dLEpPRjeTTH8JlaLUqg/zh-cn_image_0000002810365580.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/vlMFqxXPQSODppgVUvFm_w/zh-cn_image_0000002815739678.gif)
     
     
      []()[]()     
@@ -565,4 +565,4 @@ struct BorderImage {
      
 显示语言示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/mKqULqxjRLa72JT3uklnDA/zh-cn_image_0000002838525479.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kslAwmv0T52mxaRKZUNfvg/zh-cn_image_0000002815579708.png)

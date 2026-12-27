@@ -10,10 +10,10 @@
 #### 应用分析总览
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DINvFXN2Q6aJMm-T1LKxvw/zh-cn_image_0000002738452876.png)，选择需要分析的应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NQPRJ1q-TTOvqF2uwYmRlQ/zh-cn_image_0000002738452876.png)，选择需要分析的应用。
 
 - 选择“分析 > 概览 > 所有应用概览”，页面默认展示所有HarmonyOS应用的分析总览数据。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jZ8bs_EZQYOeunHavjoojw/zh-cn_image_0000002739902016.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KO74FZewS6uAhR8hBrMWQA/zh-cn_image_0000002825376137.png)
  
 
 - 点击应用名称，可以查看该应用的概览页面；点击指标数据，可以查看该指标所在的报表页面。
@@ -21,7 +21,7 @@
 - 指标数据的上方显示当前时间周期的数据，下方则显示与上一个时间周期相比的数据增减百分比。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/PmjO8u5GRx-jOcUhFfmjhA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-sAppbv5QL6sFDRssIv5hQ/note_3.0-zh-cn.png) 
 
 “准备提交”、“正在审核”、“待修改”、“待上架”、“已撤销上架”的应用不在“分析”总览中展示，可以在“APP与元服务”中查看。
  
@@ -41,13 +41,13 @@
 
 APP核心指标默认展示“有效曝光次数”、“详情页访问次数”、“新下载成功次数”、“详情页转化率”、“安装成功次数”、“安装失败次数”、“卸载次数”、“付费金额”的汇总数据，以及各个数据的环比值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/TuOlLefORBWuGe3vCKBzqQ/zh-cn_image_0000002660644893.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/DnV6J3tXQuCyoQuiS8MxpQ/zh-cn_image_0000002660644893.png)
  
 
 - 点击右上角选择日期范围，时间跨度不得超过180天。您可以选择预定时间段（支持“昨天”、“过去7天”、“过去14天”、“过去30天”、“本周”、“上周”、“本月”和“上月”）或输入自定义范围，界面默认展示过去7天的时间段。日期时间为“北京时间UTC+8”。
 
 - 点击“选择指标”按钮，可选择展示关键指标，必须选择8个。保存后，下次登录时，会展示上次保存的效果。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/D4Xm0ZvCRz-cTEtzG-SE5Q/zh-cn_image_0000002660524963.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/d5eggBKpQVWQ2hEvGUGyBg/zh-cn_image_0000002660524963.png)
  
 
 - 每个指标下方都会呈现对应的数据曲线图，曲线图上展示选中的时间内每天的数据，且支持展示环比值。
@@ -63,7 +63,7 @@ APP核心指标默认展示“有效曝光次数”、“详情页访问次数�
  
 下拉列表框可选择“有效曝光次数”、“详情页访问次数”、“总下载成功次数”、“新下载成功次数”、“安装成功次数”、“卸载次数”共6个指标。点击“指标说明”可跳转详细介绍各项指标的页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/xRqYm2KSReyAkMY5cbfvbw/zh-cn_image_0000002660524965.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/9FpOseIeRc2Ch2w08sc48A/zh-cn_image_0000002660524965.png)
  
  
 []()[]()
@@ -71,7 +71,7 @@ APP核心指标默认展示“有效曝光次数”、“详情页访问次数�
 
 TOP5数据支持筛选单个指标，按省份、应用版本、机型维度展示该指标TOP5名称、数据百分比（当前指标占总指标数的比例）、数据。点击“查看全部”可跳转到指标所对应的报表页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/u0OwzA7TTsKtgc8_12UXyw/zh-cn_image_0000002739745008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-Thm3hrCQYW_zlZEqiL_pA/zh-cn_image_0000002739745008.png)
  
  
 []()[]()
@@ -267,7 +267,7 @@ ARPPU（元）
  
 您也可以点击右上角选择预定时间段（例如，过去7天）或输入自定义范围（时间跨度不得超过180天），界面默认展示过去7天的时间段。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/SKR1W0RFQTGUWxD4RfH56Q/zh-cn_image_0000002630405644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/JfrA5X3ZTrC7ZxFlWxwGFg/zh-cn_image_0000002630405644.png)
   
 
 
@@ -317,7 +317,7 @@ ARPPU（元）
  
 您也可以点击右上角选择预定时间段（例如，过去7天）或输入自定义范围（时间跨度不得超过180天），界面默认展示过去7天的时间段。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iMPRJz04SOKBH1NyxAtM3w/zh-cn_image_0000002660644897.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/prGil0E4RNq1HKyijTQ6Hg/zh-cn_image_0000002660644897.png)
   
 
 
@@ -377,7 +377,7 @@ ARPPU（元）
  
 您也可以点击右上角选择预定时间段（例如，过去7天）或输入自定义范围（时间跨度不得超过180天），界面默认展示过去7天的时间段。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/8yGDsuJiTyqnC9ZbnznQIw/zh-cn_image_0000002660524967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/EhZAm6tHRq6kczBXjq3PLQ/zh-cn_image_0000002660524967.png)
   
 
 
@@ -407,7 +407,7 @@ ARPPU（元）
  
 您也可以点击右上角选择预定时间段（例如，过去7天）或输入自定义范围（时间跨度不得超过180天），界面默认展示过去7天的时间段。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/8bddYWJxRmOU3AlWCVIjSA/zh-cn_image_0000002630245736.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/IyR3KvxqSlOrSMHWFYHvrA/zh-cn_image_0000002630245736.png)
   
 
 

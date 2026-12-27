@@ -11,7 +11,7 @@
      
 以导航场景为例，用户使用地图应用导航时，通常先搜索目的地，然后开始导航。为了提升导航效率和操作便捷性，建议在地图应用中添加常去地点的快捷方式，如公司、家等。添加这些快捷方式后，用户长按应用图标，即可打开快捷方式入口，快速启动导航。详情请参见[桌面快捷方式](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-desktop-shortcuts)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/Xglcysq9ThuVsDI95YmL9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/YClmtqASSzKVi_ttKC4Nog/note_3.0-zh-cn.png)       
        
 桌面展示快捷方式的数量有上限要求，最多展示4个。
       
@@ -114,7 +114,7 @@
      
      
 安装应用后，长按桌面上的应用图标，图标上方会显示开发者配置的快捷方式：“添加收藏”和“分享好友”。点击相应标签，可启动对应的组件。应用配置的静态快捷方式在桌面上的展示效果如下图所示。
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/caRwDHRzShW_qMOO5G1jaA/zh-cn_image_0000002838522831.jpg)    
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/GViSmcYxRLyRgoum-eIgkQ/zh-cn_image_0000002815577064.jpg)    
     
      []()[]()     
 #### 隐藏快捷方式

@@ -233,7 +233,7 @@ enum ArkWeb_NetError
  
  | ARKWEB_ERR_SSL_SERVER_CERT_BAD_FORMAT = -167  | SSL服务器提供了一个无法解码的证书。这不是一个证书错误代码，因为没有可用的X509Certificate对象。这个错误是致命的。 
  
- | ARKWEB_ERR_CT_STH_PARSING_FAILED = -168  | Certificate Transparency:收到的Signed Tree Head无法解析。 
+ | ARKWEB_ERR_CT_STH_PARSING_FAILED = -168  | 证书透明度：收到的已签名树头解析失败。 
  
  | ARKWEB_ERR_CT_STH_INCOMPLETE = -169  | 证书透明度：收到的已签名树头可以成功解析为JSON，但缺少某些字段。 
  
@@ -269,9 +269,9 @@ enum ArkWeb_NetError
  
  | ARKWEB_ERR_CERT_DATE_INVALID = -201  | 服务器以证书作为响应，但根据我们的时钟，该证书似乎尚未生效或已过期。这可能是以下情况之一：1. 攻击者提供了旧的证书，并设法获取了私钥。2. 服务器配置错误，没有提供有效的证书。3. 我们的时钟错误。 
  
- | ARKWEB_ERR_CERT_AUTHORITY_INVALID = -202  | 服务器回应了一个由我们不信任的机构签名的证书。这可能意味着：1. 攻击者已经将真实的证书替换为包含其公钥并由其同伙签名的证书。 
+ | ARKWEB_ERR_CERT_AUTHORITY_INVALID = -202  | 服务器回应了一个由我们不信任的机构签名的证书。这可能意味着：1. 攻击者已经将真实的证书替换为包含其公钥并由其同伙签名的证书。2. 服务器运营商拥有一个来自我们不了解但应该信任的CA的合法证书。3. 服务器正在展示一个自签名证书，这无法抵御活跃攻击者（但可以挫败被动攻击者）。 
  
- | ARKWEB_ERR_CERT_CONTAINS_ERRORS = -203  | 服务器返回的证书包含错误。此错误无法恢复。MSDN对此错误的描述如下："SSL证书包含错误。"注意：目前尚不清楚这与ERR_CERT_INVALID有何不同。 
+ | ARKWEB_ERR_CERT_CONTAINS_ERRORS = -203  | 服务器返回的证书包含错误。此错误无法恢复。MSDN对此错误的描述如下：“SSL证书包含错误。”注意：目前尚不清楚这与ERR_CERT_INVALID有何不同。为了保持一致性，从现在开始，请使用ERR_CERT_INVALID代码代替此代码。 
  
  | ARKWEB_ERR_CERT_NO_REVOCATION_MECHANISM = -204  | 该证书没有用于确定其是否被吊销的机制。实际上，此证书无法被吊销。 
  

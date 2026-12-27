@@ -6,7 +6,7 @@
     
 本章节主要介绍如何通过应用链接跳转的方式拉起指定应用。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/tQZEpk5_TQ-nIrPOyzaW1w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/UR7CD2M0ROCzPtaT99m8Xg/note_3.0-zh-cn.png)      
       
 从API 12开始，已不再推荐三方应用使用指定Ability方式（即显式Want）拉起其他应用。关于如何从指定Ability方式切换到指定[应用链接](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-startup-overview#应用链接)方式，详见[显式Want跳转切换应用链接跳转适配指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-startup-adjust)。
      
@@ -67,7 +67,7 @@ App Linking：其限定了scheme必须为https，同时通过增加域名校验�
      
 Deep Linking与App Linking均可以使用[openLink()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#openlink12)接口实现，不同条件下的跳转效果如下。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/rThWU3nYSb6kTP-iefI3Pw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/FnKjqyBHQ3GvvHFMuXKlgw/note_3.0-zh-cn.png)       
        
 该接口中的appLinkingOnly字段表示是否必须以App Linking的方式启动UIAbility，默认为false。appLinkingOnly为true一般只用于浏览器等应用。
       
@@ -87,7 +87,7 @@ Deep Linking与App Linking均可以使用[openLink()](https://developer.huawei.c
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QaLDEuWtR72mPhWzjM5fyQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/px7bPF6XRY-DM2v0qoIK6A/note_3.0-zh-cn.png)       
        
 仅当使用Deep Linking且appLinkingOnly为false时，系统才会拉起弹窗（无论是否匹配到目标应用）；其余场景均不会拉起弹窗，系统将直接完成应用跳转、跳转浏览器或静默返回失败。
        
@@ -103,11 +103,11 @@ Deep Linking与App Linking均可以使用[openLink()](https://developer.huawei.c
      
 通过App Linking方式拉起指定应用的示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/cNxDyEivTNiQ2EA7a9FARg/zh-cn_image_0000002810362974.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/TCfE7G3JSvy3GOUCgM4Exg/zh-cn_image_0000002815737076.png)
      
 通过Deep Linking方式拉起应用时，如果存在多个符合条件的应用，需要用户选择后方可跳转到指定应用。示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/4Xw3qXHPTCevtlbT8ZALBQ/zh-cn_image_0000002838522873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/M_LWQClnTMKr0K9fX8fSXA/zh-cn_image_0000002815577106.png)
     
     
      []()[]()     
@@ -125,7 +125,7 @@ Deep Linking与App Linking均可以使用[openLink()](https://developer.huawei.c
      
 通过[openLink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#openlink12)或[startAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#startability)拉起其他应用时，为了防止应用的恶意跳转，系统会弹出“是否允许跳转”的确认弹框，由用户进行确认。不支持开发者取消该弹框。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/uB37-dHxQaCBrSf1bYjwSA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/n18pfKgjTjWoES_biP8_ew/note_3.0-zh-cn.png)       
        
 “是否允许跳转”的确认弹框实际显示的提示语由系统定义，比如“xx想要拉起xx”，此处仅为举例。
       

@@ -6,7 +6,7 @@
 
 分隔器组件，分隔不同内容块/内容元素。可用于列表或界面布局。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/cEJaB-PhQXyhBC4fMw4e3g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/b5AhC7_dTga0Wh1IcLcbxA/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -132,4 +132,4 @@
  
 4*4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/-qVbIri6Tau0fKr6NtaJYw/zh-cn_image_0000002838486501.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/BPdwFse4Qg6ekGTTQ1JH6A/zh-cn_image_0000002843780463.png)

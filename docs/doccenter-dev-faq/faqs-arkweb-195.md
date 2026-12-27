@@ -172,7 +172,7 @@ url将要加载到当前Web组件时触发（针对用户交互行为）
 
  
 
-- WebSchemeHandler用于拦截指定Scheme的请求，常用于处理代理请求、解决请求跨域问题，实现方式可参考文档：[远程请求跨域](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-cross-domain-solutions-for-web-pages#section1281615241211)。
+- WebSchemeHandler用于拦截指定Scheme的请求，常用于处理代理请求、解决请求跨域问题，实现方式可参考文档：[远程请求跨域](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-cross-domain-solutions-for-web-pages#远程请求跨域)。
 
 - onOverrideUrlLoading常用于页面内导航请求的拦截，判断是否阻止url加载。实现方式可参考接口文档中示例代码：[onOverrideUrlLoading#示例](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onoverrideurlloading12)。
 

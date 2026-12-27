@@ -79,7 +79,7 @@
         
           | [JSVM_VMScope__*](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-jsvm-vmscope--8h)          | JSVM_VMScope          | 表示JavaScript虚拟机作用域。        
         
-          | [JSVM_EnvScope__*](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-jsvm-envscope--8h)          | JSVM_EnvScope          | 表示用于控制附加到当前虚拟机实例的环境。只有当线程通过OH_JSVM_OpenEnvScope进入该环境的JSVM_EnvScope后，该环境才对线程的虚拟机实例可用。        
+          | [JSVM_EnvScope__*](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-jsvm-envscope--8h)          | JSVM_EnvScope          | 表示用于控制附加到当前虚拟机实例的环境。只有当线程通过OH_JSVM_OpenEnvScope()进入该环境的JSVM_EnvScope后，该环境才对线程的虚拟机实例可用。        
         
           | [JSVM_Script__*](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-jsvm-script--8h)          | JSVM_Script          | 表示一段JavaScript代码。        
         
@@ -93,7 +93,7 @@
         
           | [JSVM_Ref__*](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-jsvm-ref--8h)          | JSVM_Ref          | 表示JavaScript值的引用。        
         
-          | [JSVM_HandleScope__*](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-jsvm-handlescope--8h)          | JSVM_HandleScope          | 表示JavaScript值的作用域，用于控制和修改在特定范围内创建的对象的生命周期。通常，JSVM-API值是在JSVM_HandleScope的上下文中创建的。当从JavaScript调用native方法时，将存在默认JSVM_HandleScope。如果用户没有显式创建新的JSVM_HandleScope，将在默认JSVM_HandleScope中创建JSVM-API值。对于native方法执行之外的任何代码调用（例如，在libuv回调调用期间），模块需要在调用任何可能导致创建JavaScript值的函数之前创建一个作用域。JSVM_HandleScope是使用OH_JSVM_OpenHandleScope创建的，并使用OH_JSVM_CloseHandleScope销毁的。关闭作用域代表向GC指示在JSVM_HandleScope作用域的生命周期内创建的所有JSVM_Value将不再从当前堆的栈帧中引用。        
+          | [JSVM_HandleScope__*](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-jsvm-handlescope--8h)          | JSVM_HandleScope          | 表示JavaScript值的作用域，用于控制和修改在特定范围内创建的对象的生命周期。通常，JSVM-API值是在JSVM_HandleScope的上下文中创建的。当从JavaScript调用native方法时，将存在默认JSVM_HandleScope。如果用户没有显式创建新的JSVM_HandleScope，将在默认JSVM_HandleScope中创建JSVM-API值。对于native方法执行之外的任何代码调用（例如，在libuv回调调用期间），模块需要在调用任何可能导致创建JavaScript值的函数之前创建一个作用域。JSVM_HandleScope是使用OH_JSVM_OpenHandleScope()创建的，并使用OH_JSVM_CloseHandleScope()销毁的。关闭作用域代表向GC指示在JSVM_HandleScope作用域的生命周期内创建的所有JSVM_Value将不再从当前堆的栈帧中引用。        
         
           | [JSVM_EscapableHandleScope__*](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-jsvm-escapablehandlescope--8h)          | JSVM_EscapableHandleScope          | 表示一种特殊类型的handle scope，用于将在特定handle scope内创建的值返回到父作用域。        
         
@@ -177,7 +177,7 @@
                       
           | [typedef void (JSVM_CDECL* JSVM_Finalize)(JSVM_Env env,void* finalizeData,void* finalizeHint)](#jsvm_finalize)          | JSVM_CDECL* JSVM_Finalize          | 函数指针类型，当native类型对象或数据与JS对象被关联时，传入该指针。该函数将会在关联的JS对象被GC回收时被调用，用以执行native的清理动作。        
         
-          | [typedef void (JSVM_CDECL* JSVM_FinalizeArrayBuffer)(JSVM_Env env,void* finalizeData,void* finalizeHint,bool copied)](#jsvm_finalizearraybuffer)          | JSVM_CDECL* JSVM_FinalizeArrayBuffer          | 函数指针类型，在调用[OH_JSVM_CreateArrayBufferFromExternalMemory](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_createarraybufferfromexternalmemory)接口时，可传入该类型的函数调用。回调函数将会在接口创建的ArrayBuffer对象被GC回收时被调用，用以执行native的清理动作（必须先定义JSVM_EXPERIMENTAL宏才能使用此接口）。        
+          | [typedef void (JSVM_CDECL* JSVM_FinalizeArrayBuffer)(JSVM_Env env,void* finalizeData,void* finalizeHint,bool copied)](#jsvm_finalizearraybuffer)          | JSVM_CDECL* JSVM_FinalizeArrayBuffer          | 函数指针类型，在调用[OH_JSVM_CreateArrayBufferFromExternalMemory()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_createarraybufferfromexternalmemory)接口时，可传入该类型的函数调用。回调函数将会在接口创建的ArrayBuffer对象被GC回收时被调用，用以执行native的清理动作（必须先定义JSVM_EXPERIMENTAL宏才能使用此接口）。        
         
           | [typedef bool (JSVM_CDECL* JSVM_OutputStream)(const char* data,int size,void* streamData)](#jsvm_outputstream)          | JSVM_CDECL* JSVM_OutputStream          | 输出流回调的函数指针类型。参数data是指输出的数据指针。参数size是指输出的数据大小。空数据指针指示流的结尾。参数streamData是指与回调一起传递给API函数的指针，该API函数向输出流生成数据。        
         
@@ -243,7 +243,7 @@ enum JSVM_PropertyAttributes
         
           | JSVM_NO_RECEIVER_CHECK = 1 << 3          | 用于标记本地方法的接收器无需进行检查。如果未设置 JSVM_NO_RECEIVER_CHECK，则该方法仅接受定义类的实例作为接收器，否则会向 JSVM 抛出异常“类型错误：非法调用”。        
         
-          | JSVM_STATIC = 1 << 10          | 该属性将被定义为类的静态属性，而不是默认的实例属性。这仅由OH_JSVM_DefineClass使用。        
+          | JSVM_STATIC = 1 << 10          | 该属性将被定义为类的静态属性，而不是默认的实例属性。这仅由OH_JSVM_DefineClass()使用。        
         
           | JSVM_DEFAULT_METHOD = JSVM_WRITABLE | JSVM_CONFIGURABLE          | 就像JS类中的方法一样，该属性是可配置和可写的，但不可枚举。        
         
@@ -707,9 +707,9 @@ enum JSVM_CacheType
                
           | 枚举项          | 描述        
                       
-          | JSVM_CACHE_TYPE_JS          | JS 缓存，由接口 OH_JSVM_CreateCodeCache 生成。        
+          | JSVM_CACHE_TYPE_JS          | JS 缓存，由接口 OH_JSVM_CreateCodeCache() 生成。        
         
-          | JSVM_CACHE_TYPE_WASM          | WebAssembly 缓存，由接口 OH_JSVM_CreateWasmCache 生成。        
+          | JSVM_CACHE_TYPE_WASM          | WebAssembly 缓存，由接口 OH_JSVM_CreateWasmCache() 生成。        
              
      
     
@@ -731,7 +731,7 @@ JSVM 微任务执行策略。
                
           | 枚举项          | 描述        
                       
-          | JSVM_MICROTASK_EXPLICIT = 0          | 调用 OH_JSVM_PerformMicrotaskCheckpoint 方法后微任务执行。        
+          | JSVM_MICROTASK_EXPLICIT = 0          | 调用 OH_JSVM_PerformMicrotaskCheckpoint() 方法后微任务执行。        
         
           | JSVM_MICROTASK_AUTO          | JS 调用栈为 0 时自动执行微任务。默认模式。        
              
@@ -1001,17 +1001,17 @@ typedef void(JSVM_CDECL* JSVM_FinalizeArrayBuffer)(JSVM_Env env,void* finalizeDa
      
 描述
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/xLSKT9slSb-jJ9ulQGQpQQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/WH7D-tcSQyusJZK-WqvYWA/caution_3.0-zh-cn.png)       
        
 此接口是实验性接口，需定义JSVM_EXPERIMENTAL宏后方可使用。
       
      
      
-函数指针类型，在调用[OH_JSVM_CreateArrayBufferFromExternalMemory](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_createarraybufferfromexternalmemory)接口时，可传入该类型的函数调用。回调函数将会在关联的ArrayBuffer对象被回收时被调用，用以执行native的清理动作。使用JSVM_FinalizeArrayBuffer请遵循以下规则：
+函数指针类型，在调用[OH_JSVM_CreateArrayBufferFromExternalMemory()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_createarraybufferfromexternalmemory)接口时，可传入该类型的函数调用。回调函数将会在关联的ArrayBuffer对象被回收时被调用，用以执行native的清理动作。使用JSVM_FinalizeArrayBuffer()请遵循以下规则：
      
       
 -        
-由于JSVM_FinalizeArrayBuffer回调函数的调用时机具有不确定性（可能是GC期间，也可能是虚拟机销毁期间等），回调时JSVM环境可能已经销毁，因此JSVM_FinalizeArrayBuffer的env参数始终是NULL。
+由于JSVM_FinalizeArrayBuffer()回调函数的调用时机具有不确定性（可能是GC期间，也可能是虚拟机销毁期间等），回调时JSVM环境可能已经销毁，因此JSVM_FinalizeArrayBuffer()的env参数始终是NULL。
       
       
 -        

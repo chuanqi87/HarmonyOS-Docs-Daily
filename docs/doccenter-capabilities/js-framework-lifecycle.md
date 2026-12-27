@@ -65,7 +65,7 @@
  
  图1 生命周期函数调用顺序图示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/a2E-8cviTpmx9Z_cg5NKYA/zh-cn_image_0000002838483783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ILVYMbCaQG-L62vkH1d0PQ/zh-cn_image_0000002815577982.png)
  
   
 []()[]()

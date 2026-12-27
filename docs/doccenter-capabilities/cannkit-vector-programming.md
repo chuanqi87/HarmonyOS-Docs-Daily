@@ -11,7 +11,7 @@
  
 图1 矢量算子实现流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/beOz4UrNTCeSd_3gf2nzHw/zh-cn_image_0000002838485201.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/_L3P5edkTr-7GqcCjLqkKw/zh-cn_image_0000002843779163.png)
  
 
 - 
@@ -49,7 +49,7 @@ z = x + y
   
 图2 算子计算逻辑
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/AvMWk9IzQxCNTmMa6Qz15w/zh-cn_image_0000002810365274.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/LQdRtuY0QUeKXOwxmligEg/zh-cn_image_0000002815739372.png)
   
 
 - 
@@ -172,7 +172,7 @@ CopyIn，Compute任务间通过VECIN队列inQueueX，inQueueY进行通信和同�
  
 图3 Add算子实现流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/thiMUan1SkClTAgS7lPsfw/zh-cn_image_0000002838525173.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/vWGXQ4NwReuM6PI2IU85ug/zh-cn_image_0000002815579402.png)
  
 算子类中主要实现上述流程，包含对外开放的初始化Init函数和核心处理函数Process，Process函数中会对上图中的三个基本任务进行调用；同时包括一些算子实现中会用到的私有成员，比如上图中的Global Tensor和VECIN、VECOUT队列等。KernelAdd算子类具体成员如下。
  
@@ -221,7 +221,7 @@ xGm.SetGlobalBuffer((__gm__ half*)x + BLOCK_LENGTH * GetBlockIdx(), BLOCK_LENGTH
   
 图4 多核并行处理示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ZBiLIleaTp2JlLTYCIQJMw/zh-cn_image_0000002810525270.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/eNMPqwKuTS6BRAnfdmAyWw/zh-cn_image_0000002843859145.png)
   
 
 - 
@@ -239,7 +239,7 @@ pipe.InitBuffer(inQueueX, BUFFER_NUM, TILE_LENGTH * sizeof(half))
   
 图5 单核数据切分示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/U3mvgaaeRtSePTIdgf1Tzw/zh-cn_image_0000002838485203.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/2MDnv807S2-iulI0SzlR3w/zh-cn_image_0000002843779165.png)
   
 
  

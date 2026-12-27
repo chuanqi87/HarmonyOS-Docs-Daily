@@ -7,7 +7,7 @@
 []()[]()
 #### 概述
 
-定义稀疏格式多项式的数据结构。多项式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/elA1H1cfQyu0OffNYWF6ug/zh-cn_image_0000002838526589.png)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
+定义稀疏格式多项式的数据结构。多项式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/E4a8M1h4R4KuZ34Ft3q1Ow/zh-cn_image_0000002815580820.png)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
  
 系统能力： SystemCapability.FAST.Core
  

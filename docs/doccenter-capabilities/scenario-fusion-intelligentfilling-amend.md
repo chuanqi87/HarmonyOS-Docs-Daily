@@ -9,7 +9,7 @@
 []()[]()
 #### 效果图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-WTB6LI6Saq6XcslNtDQXw/zh-cn_image_0000002810365156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/vyZiTzTfTaSYcy6mCU286g/zh-cn_image_0000002815739254.png)
  
   
 []()[]()

@@ -4,9 +4,7 @@
 # ArkUI-Swiper组件滑动与切换常见问题
  
 
-Q：如何在Swiper最后一项的尾部设置一个添加按钮，并自定义按钮的大小？效果预览：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/sRAlt7wYTpu2o80gUhgrbg/zh-cn_image_0000002793586631.png)
+Q：如何在Swiper最后一项的尾部设置一个添加按钮，并自定义按钮的大小？
  
 A：在外层使用Scroll组件，内部依次排列Swiper组件和添加按钮，设置Swiper优先滑动。当Swiper滑动到末尾时，继续滑动的为外层Scroll组件，显示出添加按钮。
 
@@ -192,10 +190,6 @@ struct StageDemo {
 }
 ```
  
-效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Q0Zmqc7TTi-WGjykqPIYjg/zh-cn_image_0000002793507491.png)
- 
 Q：Swiper里嵌套不同的视频，滑动Swiper时（比如从第一个Item滑动到第二个Item），如何让之前的Item暂停视频播放？
  
 A：Swiper滑动时触发onChange事件，在onChange方法里调用VideoController的pause方法即可实现滑动过程控制视频暂停播放，代码示例如下：
@@ -253,7 +247,7 @@ A：可使用Stack堆叠Image和Video，通过状态控制Image的显示/隐藏�
  
 Q：使用Swiper组件的DotIndicator构建导航指示器，并将导航点底部相对于Swiper的位置属性bottom设置为0，该指示器无法完全贴底，具体演示如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/B_0wsaC0RjeUCYg4ZeYryw/zh-cn_image_0000002764029006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C-Br-Az1RL-c8LO1-wNeIw/zh-cn_image_0000002764029006.png)
  
 上下左右存在留白，如何实现可以去除内边距的导航指示器效果？
  
@@ -323,7 +317,7 @@ struct SwiperExample {
  
 方案二运行效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/hKwEB2pqSuy8IBZR9FxgdA/zh-cn_image_0000002793588067.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/p6x5Lf2ZQeWgrDxXkrBI1g/zh-cn_image_0000002793588067.png)
  
 
  
@@ -379,9 +373,9 @@ struct DotIndicatorDemo {
  
 方案三运行效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/jbXXHJTeQXieAShseiaUzg/zh-cn_image_0000002764190976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/PFvLn0eNTT6jiWuF9O0s0w/zh-cn_image_0000002764190976.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/zx4Au2tAQjq0I1CGfa3EIQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vZ86dmBRQr-u0w9UiO_WVg/notice_3.0-zh-cn.png) 
 
 若方案三指示器背景为透明，不使用clip裁剪也可。同时若背景颜色为透明，也可采用margin属性，设置底部为负值达成类似消除内边距的效果。
  
@@ -440,12 +434,6 @@ struct SwiperIndexDemo {
   }
 }
 ```
- 
-
- 
-效果如下：Swiper初始化显示最后一页内容，滑动Swiper会改变showIndex，改变showIndex也能滑动Swiper。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/w5MbMXBQRxu5iM_-AL5SNw/zh-cn_image_0000002764196330.png)
  
 
  

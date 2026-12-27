@@ -6,7 +6,7 @@
     
 拖拽排序用于实现列表条目或网格条目的手动排序，适用于待办列表排序、歌单管理等需要用户自定义条目顺序的场景。在List或Grid组件下使用ForEach/LazyForEach/Repeat，并设置onMove事件，每次迭代生成一个ListItem或GridItem时，可以使能拖拽排序。拖拽排序离手后，如果数据位置发生变化，将触发onMove事件，上报数据移动起始索引号和目标索引号。在onMove事件中，需要根据上报的起始索引号和目标索引号修改数据源。确保数据仅顺序发生变化，才能正常执行落位动画。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/DhnGHHBCRlq3Oh5f-J8GBA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/kd-p1c3qQEGlGKOp4K2whg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -331,7 +331,7 @@ struct GridOnMoveExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/jLCEdFn_RECGqBvJge-VpA/zh-cn_image_0000002810365618.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/buPvDu_fQgKntMMeILRjDQ/zh-cn_image_0000002815739716.gif)
     
     
      []()[]()     
@@ -477,7 +477,7 @@ struct GridOnMoveExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/EIbEAxFfTrOOQ9gUlXO-8Q/zh-cn_image_0000002838525517.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/bUK2KTM3Sgezja33jvglFA/zh-cn_image_0000002815579746.gif)
     
     
      []()[]()     
@@ -692,7 +692,7 @@ struct GridOnMoveExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/SeMwDzqMQcetuHGU0L6fLA/zh-cn_image_0000002810525614.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/uo8iB_JtQRuXO528DaT3oA/zh-cn_image_0000002843859489.gif)
     
     
      []()[]()     
@@ -855,4 +855,4 @@ struct GridOnMoveExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Qkv5ZVp8RjK_lLlb3UbiIg/zh-cn_image_0000002838485547.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Sk_iR8Y9RHKpplt89oV5zw/zh-cn_image_0000002843779509.gif)

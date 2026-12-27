@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C-tUD6MwSEaUv2JwCKz56w/zh-cn_image_0000002810364882.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/MHWAmd_XQRy1aG-PqGR1Fw/zh-cn_image_0000002843858751.png)
      
       
 -        
@@ -79,7 +79,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/rHFNYbb9TzS84Ll5IJOPxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/tEgfOmwvQe2Lu_EmeylQLQ/note_3.0-zh-cn.png)       
        
 Mali系列GPU不支持采集GPU性能信息，调用订阅和查询设备状态信息接口时无法获取设备GPU性能信息。
       
@@ -152,7 +152,7 @@ target_link_libraries(entry PUBLIC libgame_performance.z.so)
      
 导入相关模块后，需先调用[HMS_GamePerformance_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-game-performance#hms_gameperformance_init)接口对游戏场景感知进行初始化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/6Z3VlLflSyyt6_-HO2LxFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/YrZPh1ORS06bINIKE9C6Lg/note_3.0-zh-cn.png)       
        
 HMS_GamePerformance_Init接口是调用其他接口的前提，如果未初始化或初始化失败，将无法调用其他接口。
       
@@ -562,6 +562,6 @@ HMS_GamePerformance_DestroyThermalInfo(&thermalInfo);
 HMS_GamePerformance_DestroyThermalInfoQueryParameters(&parameters);
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/D10KCklmTgevu6euJmbmPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/z8yOD1nJSpC2poT6_tz4UA/note_3.0-zh-cn.png)       
        
 查询温度变化趋势需要历史数据作为计算依据，调用[HMS_GamePerformance_QueryThermalInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-game-performance#hms_gameperformance_querythermalinfo)接口时请保证设备已启动至少一分钟，否则会返回1010300003错误。

@@ -9,33 +9,33 @@
 []()[]()
 #### 前提条件
 
-游戏已[上架](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-release-sumbit-0000002630049368)。
+游戏已[上架](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/game-center-next-listing-and-reviewing-app-0000002840820161#section240175311317)。
  
  
 []()[]()
 #### 操作流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ciNfrz1kTiCDxFJEvowDiA/zh-cn_image_0000002630245768.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/XBZ0-Tb0S4yU8wUeQrJ9JQ/zh-cn_image_0000002630245768.png)
  
  
 []()[]()
 #### 创建大事件
 
 
-- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/YQoRGZmPRw-KIcSTyGHjjg/zh-cn_image_0000002754768455.png)，在筛选列表中选择需要创建游戏大事件的应用。
+- 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“应用管理”，点击应用名称右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/2bSDKRG0R8asDLD28O4C0w/zh-cn_image_0000002754768455.png)，在筛选列表中选择需要创建游戏大事件的应用。
 
 - 选择“推广运营 > 内容运营 > 游戏大事件”，进入游戏大事件页面，点击“新建大事件”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/MvVrgnvnSI-0hJ-rZY-ABA/zh-cn_image_0000002733619354.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/qCH2fxoUQ82_ZQG85GwCGw/zh-cn_image_0000002733619354.png)
  
 
 - 填写基本信息。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/wjyRYq6kT4SHNMzhp0q-1w/zh-cn_image_0000002763184173.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/6ldk2aaISi-vwsYI5Twd9g/zh-cn_image_0000002763184173.png)
  
 
 - 配置落地页。
 []()[]()落地页是大事件的详细介绍页，用户点击事件标题后会跳转至落地页。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/8McFZdOKSruz0SS0rfSiDg/zh-cn_image_0000002733784700.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/nzePcxPISkKelSexmLIjgQ/zh-cn_image_0000002733784700.png)
  
 相关参数如下表所示。 
 
@@ -101,9 +101,9 @@
 - 上传外显素材（可选）。
 []()[]()外显素材是大事件的宣传海报，会在详情页、推荐榜单等场景展示给用户。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/7wi5qauzSaOzE_MVwmYWcQ/zh-cn_image_0000002630245770.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/sNYtLtbiRpK31iwxxRcPBg/zh-cn_image_0000002630245770.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/afHqu54fSwW3zmVZPVgGAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Ha5xs2qwSlanHma9UlMyvA/note_3.0-zh-cn.png) 
 
 
 - 大事件需配置相应内容的封面图片和落地页，审核通过后可获得尝鲜专区/新游专区展示位机会。
@@ -117,9 +117,9 @@
  
 
 - 填写完成后点击“提交审核”。提交审核后，华为工作人员审核大事件申请预计需要1~3个工作日，请耐心等待。审核结果可在游戏大事件列表内“任务状态”列查看。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/1SStXwxqT-K77PBehiCqVA/zh-cn_image_0000002660525001.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/21FJ3X1WTIqc6DRbRFkoIg/zh-cn_image_0000002660525001.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/at8eGxy5TSmppQAGMJFbTQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/FPUm6Tp9SPOvDva9W5az1Q/note_3.0-zh-cn.png) 
 
 
 - 填写过程中可选择“保存草稿”，已填写信息会保存。可以在游戏大事件页面中查看草稿并继续编辑提交。

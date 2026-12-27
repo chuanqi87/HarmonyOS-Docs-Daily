@@ -8,7 +8,7 @@ TextClock组件通过文本将当前系统时间显示在设备上，支持不�
  
 组件不可见时，时间变动将停止。组件的可见状态基于[onVisibleAreaChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-visible-area-change-event#onvisibleareachange)处理，可见阈值ratios大于0即视为可见状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/eoZpqiJLQcGOhGxJeY99wg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/pjCmJKxgSJGtxBOdVBA8Dw/note_3.0-zh-cn.png) 
  
 该组件从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -47,7 +47,7 @@ TextClock(options?: TextClockOptions)
 
 用于构建TextClock组件的选项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/nHccwGISQ_-Rp2wvPA-zjQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/1hq4SfwOT9SNbK0VVo7q3A/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -677,7 +677,7 @@ struct Second {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/E64wGkwNRUWYvSnFRJmLBA/zh-cn_image_0000002810526042.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/C7NYaebdR2qb6XUg8ONfjQ/zh-cn_image_0000002843859917.gif)
  
   
 []()[]()
@@ -724,7 +724,7 @@ struct TextClockExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Hkco05o3SIyGFtjyAFe5cQ/zh-cn_image_0000002838485975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/lsowvOVWRjSEGJarY15fsw/zh-cn_image_0000002843779937.png)
  
   
 []()[]()
@@ -813,7 +813,7 @@ struct TextClockExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/6SBVdm6TTcWXrZlb1nBMUA/zh-cn_image_0000002810366048.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FRtPRtcpTp2Myun2m61LYw/zh-cn_image_0000002815740146.gif)
  
   
 []()[]()
@@ -850,7 +850,7 @@ struct TextClockExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Gjg_6Y9mQx60UIbv5TNIiw/zh-cn_image_0000002838525947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/OW8Y_eFRTb2MDsQuKyU01g/zh-cn_image_0000002815580176.png)
  
   
 []()[]()
@@ -907,4 +907,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/y3_9ZL7jRaO6EdhDldUzpg/zh-cn_image_0000002810526044.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/_IH16c9sSHOIL8ptC_nCMQ/zh-cn_image_0000002843859919.png)

@@ -6,7 +6,7 @@
     
 提供在给定范围内选择评分的组件，通常用于商品评价、内容打分等应用场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/2EhZQGjESk6zlvZJ2GgIYA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/pQDy5nTeRnOVIkCQVsbXjA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -253,7 +253,7 @@ starStyle(options: Optional<StarStyleOptions>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0ijh5wSdTg6YkeRVfkcHDw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/kN1uYt6aRku5H4A-WgA14Q/note_3.0-zh-cn.png)       
        
 当Rating组件的宽高为[width, height]时，单个图片的绘制区域为[width / stars, height]。
        
@@ -485,7 +485,7 @@ type OnRatingChangeCallback = (rating: number) => void
      
 评分组件的信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/jKII4nd9Q1ytSXwGcrqZ4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/X5BgMJQhQBeMGJOZmax7WQ/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -543,7 +543,7 @@ indicator=false时，默认组件高度height=28.0vp，组件width=height * star
      
 评分组件选中、未选中以及部分选中的星级样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/TtRUUH32QIaZv-bi7VWX2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/cRqPGzstSuqNgMQ7l7A8Ow/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -593,7 +593,7 @@ indicator=false时，默认组件高度height=28.0vp，组件width=height * star
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/4FfY4eBXTMSka5tEH2z8bA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/U97f1ASnSzGg510xmAlFLQ/note_3.0-zh-cn.png)       
        
 string格式可用于加载网络图片和本地图片，还支持Base64字符串。当使用相对路径引用本地图片时，例如Image("common/test.jpg")，其中common目录与pages同级。
       
@@ -662,7 +662,7 @@ struct RatingExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/iv37ypIHQLymkyTQnW7sKw/zh-cn_image_0000002810525820.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/u8Eb-6lOTYeQzcRbLWDmlg/zh-cn_image_0000002843859695.gif)
     
     
      []()[]()     
@@ -870,7 +870,7 @@ struct RatingExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/GDttVd3DSPG4Zt2lykXLFw/zh-cn_image_0000002838485753.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/adUYX4AsQzuWRn7ZmWYIoA/zh-cn_image_0000002843779715.gif)
     
     
      []()[]()     
@@ -910,7 +910,7 @@ struct RatingExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/AWdxpLW6SS2y0oCUPIv4GA/zh-cn_image_0000002810365826.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/1X7EQQaOQj6j9kZeV1sAIQ/zh-cn_image_0000002815739924.gif)
     
     
      []()[]()     
@@ -918,7 +918,7 @@ struct RatingExample {
      
 以下示例展示了如何通过配置starStyle实现自定义星级的图片链接。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/wooOHSDlQb61rGqWQbhQhw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/okvwHmfLT8y22VkLEeSmxw/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2开始，新建工程或者模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOptions > resOptions > copyCodeResource > enable设置为true，详见[resOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)中相关介绍。
       
@@ -955,4 +955,4 @@ struct RatingExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/9JFDBTLwR-GlFbYmkdHUWg/zh-cn_image_0000002810365826.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/CYkTCTBsSheltQAvuYdQpA/zh-cn_image_0000002815739924.gif)

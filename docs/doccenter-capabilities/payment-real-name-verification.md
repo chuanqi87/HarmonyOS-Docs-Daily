@@ -15,7 +15,7 @@
      
 实名信息验证授权页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/rJSeTsJ0Rd-Tj7Ypm5JuhA/zh-cn_image_0000002838485013.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/dPJYBQ4rQjeA7_Z8I9PgDQ/zh-cn_image_0000002843778975.png)
     
     
      []()[]()     
@@ -45,7 +45,7 @@
      
 开发者通过接入Payment Kit实名信息验证授权能力，可以简便快捷地实现用户实名信息验证或获取用户授权后的实名信息（可二选一）。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/pHkLmZtzQ0q21B6SIeK11A/zh-cn_image_0000002810365086.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/uY07aUlkTmqCa2OG-q40uw/zh-cn_image_0000002815739184.png)
     
     
      []()[]()     
@@ -245,7 +245,7 @@ private String buildPayDevAuth(HashMap<String, String> body) {
        
 请求[实名信息预验证](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-verification-preverify)接口获取预验证ID后返回给端侧拉起实名信息验证页面。参考以下示例代码：
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/fBwKjvRfRJez6ANRN47XZQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/fwyQiDqqQ-yH2c75no5exA/note_3.0-zh-cn.png)         
          
 人脸核身实人验证场景中，credentialIdNo、realName入参需要使用[SM2加密](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-real-name-preparations#sm2加密示例代码参考)。
         

@@ -35,7 +35,7 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
  
   
 []()[]()
-#### [h2]OH_JSVM_StrictEquals
+#### [h2]OH_JSVM_StrictEquals()
 
 判断给定的两个JS value是否严格相等。
  

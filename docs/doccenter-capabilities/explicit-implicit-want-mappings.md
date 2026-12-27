@@ -125,7 +125,7 @@
      
 图1 want参数的action匹配规则
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/4ZgOgUKSThOYtOoiYMxuPg/zh-cn_image_0000002838522857.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/VSErUAdvSYS3ApaUsZfFlw/zh-cn_image_0000002815577090.png)
     
     
      []()[]()     
@@ -157,7 +157,7 @@
      
 图2 want参数的entities匹配规则
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/qFOic2lpT5eknSuqhDkzlg/zh-cn_image_0000002810522952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/jFrknkWGTW-uXBf-eqn2eQ/zh-cn_image_0000002843856833.png)
     
     
      []()[]()     
@@ -217,7 +217,7 @@
      
 图3 want参数中uri和type皆不为空时的匹配规则
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/JLVuGH9TRuSrlsdBLFmf1g/zh-cn_image_0000002838482887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/FgqHFMF7TIOSR5QORr1yqg/zh-cn_image_0000002843776851.png)
      
 为了简化描述：
      
@@ -229,7 +229,7 @@
      
 图4 want参数中uri和type的具体匹配规则
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/oQ2fE9A0TamSWVSJuwTGXg/zh-cn_image_0000002810362960.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/l7uJ3Y-lRL2CATa0R97XfA/zh-cn_image_0000002815737062.png)
     
     
      []()[]()     
@@ -267,7 +267,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/n4ZIU8ykS6adMZyiwW6LYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/1dQoYTn3SZylOJF-_F_2ew/note_3.0-zh-cn.png)       
        
 待匹配应用组件的skills配置的uris中scheme、host、port、path、pathStartWith和pathRegex属性拼接，如果依次声明了path、pathStartWith和pathRegex属性时，uris将分别拼接为如下四种表达式：
        
@@ -297,13 +297,13 @@
      
 图5 want参数中uri的匹配规则示例
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KiczVBuLQ1mMw2pTi-mbdA/zh-cn_image_0000002838522859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vsmfBuSFSUeJXTuNpjHhOg/zh-cn_image_0000002815577092.png)
     
     
      []()[]()     
 #### [h2]type匹配规则
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_LoMJ6vAT5eEh5CSAJ67oA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/QFmEgdXMRzSo750hf66_8w/note_3.0-zh-cn.png)       
        
 本章节所述的type匹配规则的适用性需建立在want参数内type不为空的基础上。当want参数内type为空时请参见[want参数的uri和type匹配规则](#want参数的uri和type匹配规则)。
       
@@ -333,7 +333,7 @@
      []()[]()     
 #### [h2]linkFeature匹配规则
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/__vhnhVQR5qhh4WfAtJeQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/J1HnNZdfS7m4ZjFpXuR5rA/note_3.0-zh-cn.png)       
        
 本章节所述的linkFeature匹配规则适用于want参数中的parameters包含linkFeature键，且对应取值不为空的场景。
       
@@ -349,6 +349,6 @@
      
 图6 want参数中linkFeature具体匹配规则
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/fAYfwFswRk6SEoblVLiTig/zh-cn_image_0000002810522954.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/gzKOECCWS86gnDib1aA-yQ/zh-cn_image_0000002843856835.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ynLPAfhMTkilaJX7tL5kuA/zh-cn_image_0000002838482889.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/uGsw-NBFT8O2G5OPFXX5LA/zh-cn_image_0000002843776853.png)

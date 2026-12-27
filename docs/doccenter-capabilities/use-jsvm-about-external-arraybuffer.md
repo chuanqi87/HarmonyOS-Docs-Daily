@@ -9,7 +9,7 @@
      
 ArrayBuffer是JavaScript中的一种数据类型，用于表示通用的、固定长度的原始二进制数据缓冲区，提供了一种在JavaScript中有效地表示和操作原始二进制数据的方式。
      
-在某些场景下，如应用已有一块外部内存（如从文件映射、硬件缓冲区、或其他Native模块分配的内存），希望将其包装为JavaScript的ArrayBuffer对象，以便在JS层进行读写操作。从API版本26.0.0开始，JSVM-API提供了[OH_JSVM_CreateArrayBufferFromExternalMemory](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_createarraybufferfromexternalmemory)接口来满足这类场景。
+在某些场景下，如应用已有一块外部内存（如从文件映射、硬件缓冲区、或其他Native模块分配的内存），希望将其包装为JavaScript的ArrayBuffer对象，以便在JS层进行读写操作。从API版本26.0.0开始，JSVM-API提供了[OH_JSVM_CreateArrayBufferFromExternalMemory()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_createarraybufferfromexternalmemory)接口来满足这类场景。
     
     
      []()[]()     
@@ -18,14 +18,14 @@ ArrayBuffer是JavaScript中的一种数据类型，用于表示通用的、固�
       
 - 零拷贝与拷贝：该接口不保证零拷贝。在某些JSVM实现或版本中，外部内存可能被拷贝到引擎内部缓冲区。输出参数copied显示当前是否发生了拷贝。开发者不应依赖零拷贝行为，因为copied的值可能随JSVM版本演进而发生变化。
       
-- 内存生命周期：该接口接收可选的类型为[JSVM_FinalizeArrayBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-types-h#jsvm_finalizearraybuffer)的回调函数，回调函数中包含bool copied参数，指示数据是否被拷贝。当copied为false（零拷贝）时，ArrayBuffer直接引用外部内存，调用方必须保证在finalizeCb被调用之前不释放该内存（调用方可在回调函数中释放外部内存）；当copied为true时，调用方可在API返回后立即释放外部内存。
+- 内存生命周期：该接口接收可选的类型为[JSVM_FinalizeArrayBuffer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-types-h#jsvm_finalizearraybuffer)的回调函数，回调函数中包含bool copied参数，指示数据是否被拷贝。当copied为false（零拷贝）时，ArrayBuffer直接引用外部内存，调用方必须保证在finalizeCb被调用之前不释放该内存（调用方可在回调函数中释放外部内存）；当copied为true时，调用方可在API返回后立即释放外部内存。
      
     
     
      []()[]()     
 #### 接口说明
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/p_fc-k2SQ8aHfs5xj08vAg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/o7yxFhkLTQy56-WZjfCM_Q/caution_3.0-zh-cn.png)       
        
 此接口是实验性接口，需定义JSVM_EXPERIMENTAL宏后方可使用。
       
@@ -65,7 +65,7 @@ ArrayBuffer是JavaScript中的一种数据类型，用于表示通用的、固�
     
     
      []()[]()     
-#### [h2]JSVM_FinalizeArrayBuffer回调类型
+#### [h2]JSVM_FinalizeArrayBuffer()回调类型
      
 ```c
 typedef void (*JSVM_FinalizeArrayBuffer)(JSVM_Env env, void* finalizeData, void* finalizeHint, bool copied);
@@ -85,11 +85,11 @@ typedef void (*JSVM_FinalizeArrayBuffer)(JSVM_Env env, void* finalizeData, void*
              
      
      
-JSVM_FinalizeArrayBuffer回调函数将会在关联的ArrayBuffer对象被回收时被调用，用以执行native的清理动作。使用JSVM_FinalizeArrayBuffer请遵循以下规则：
+JSVM_FinalizeArrayBuffer()回调函数将会在关联的ArrayBuffer对象被回收时被调用，用以执行native的清理动作。使用JSVM_FinalizeArrayBuffer()请遵循以下规则：
      
       
 -        
-由于JSVM_FinalizeArrayBuffer回调函数的调用时机具有不确定性（可能是GC期间，也可能是虚拟机销毁期间等），回调时JSVM环境可能已经销毁，因此JSVM_FinalizeArrayBuffer的env参数始终是NULL。
+由于JSVM_FinalizeArrayBuffer()回调函数的调用时机具有不确定性（可能是GC期间，也可能是虚拟机销毁期间等），回调时JSVM环境可能已经销毁，因此JSVM_FinalizeArrayBuffer()的env参数始终是NULL。
       
       
 -        

@@ -23,40 +23,40 @@
 -        
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)，选择“应用管理”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-ipg0a-oQNSpfa9muhVZ3Q/zh-cn_image_0000002810365052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vA0tOsE7TQycEckj9v8Jcg/zh-cn_image_0000002815739150.png)
       
       
 -        
 切换至正确的项目，在项目下的应用列表中选择需要申请优先通知权益的应用。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ZIHna7iaRvWNuBh8IizP6g/zh-cn_image_0000002838524951.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/6pn_6WeBSaKV-rJwX2dBLA/zh-cn_image_0000002815579180.png)
       
       
 -        
 进入“开放能力管理”页面，点击“优先通知”的“申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/nOUunPGvRx635Lx88LZt-A/zh-cn_image_0000002810525048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/zrr35tRYTYS1oEwuUWtTaA/zh-cn_image_0000002843858923.png)
       
       
 -        
 在应用类型和业务场景满足后，开发者可参考“申请规则”中的要求，提供申请必须的相关功能示意图，完成声明确认勾选，然后点击“提交”按钮。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/GND-87R1RJCAc8OpA4CNmw/zh-cn_image_0000002838484981.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/NvX1LJ3QSt6SGtFsN0wwyA/zh-cn_image_0000002843778943.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/uMVYJuIXQX6eUL0akMYddg/zh-cn_image_0000002810365054.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/3NM7mLaFTlSEKDWbcKFXAQ/zh-cn_image_0000002815739152.png)
       
       
 -        
 开发者可通过互动中心的“服务申请”消息获取优先通知权益申请结果。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/HbuVUPVBRCq1PBTtTz6CYg/zh-cn_image_0000002838524953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/T0voN00tSaujgCiQGWtGBQ/zh-cn_image_0000002815579182.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ScSD1MdARACxva-CrZX8dg/zh-cn_image_0000002810525050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Me_Cz2MsQ16U1EexHMFt-w/zh-cn_image_0000002843858925.png)
       
       
 -        
 通知优先通知权益申请通过后，须在“开发者管理”页签下左侧树形菜单的“ID、证书和Profile"->“Profile”菜单，点击“添加”重新生成Profile文件，并下载Profile文件到本地，然后在“[发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app)”时，须将该Profile打包到应用包中。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/PpiFh3gDSsq0E4K5ryjX-A/zh-cn_image_0000002838484983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/vHpVDG_qRma1xhsd6zsDaw/zh-cn_image_0000002843778945.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ZPH4ZIIMRA2GXVLw7zU8Mw/zh-cn_image_0000002810365056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/duuZTKtvR5evd67TxS3LgA/zh-cn_image_0000002815739154.png)

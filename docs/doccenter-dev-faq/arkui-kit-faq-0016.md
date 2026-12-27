@@ -61,10 +61,6 @@ export struct CommonSolutionOne {
 }
 ```
  
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/BRqOskCKSUugQ1r2ECHJVQ/zh-cn_image_0000002800404480.png)
- 
 
 - 方案二：自定义标题的吸顶实现。若要实现Tabs页面切换效果，需要自定义页面切换逻辑。
 []()[]()参考上文中方案一，示例代码如下：
@@ -117,10 +113,6 @@ export struct CommonSolutionTwo {
   }
 }
 ```
- 
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/V-YVUfIMTgCCU1t5YWIkWQ/zh-cn_image_0000002800244582.png)
  
 
  
@@ -212,11 +204,7 @@ struct SingleTitleSolutionOne {
 }
 ```
  
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yoVTEJa5RtKam4hCnXFP7Q/zh-cn_image_0000002828804601.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/JX10qlRlTFmMqc0owDaq8w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/TiiTiAOjSE6n73Dkj_WmoA/note_3.0-zh-cn.png) 
 
 自定义标题的实现方式，此处主要讲解滚动组件嵌套实现方式。若是想要以自定义标题实现滚动嵌套吸顶效果，滚动组件的父组件一定要设置高度限制为100%，若不设置高度限制，父组件自适应高度会导致吸顶失效，可详见下文中"多标题滚动嵌套吸顶效果"的方案一，其内第一个标题为自定义标题，及其父组件高度注释。
  
@@ -337,10 +325,6 @@ struct SingleTitleSolutionTwo {
   }
 }
 ```
- 
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qafF9zx3RuCLFQOoHZF8PA/zh-cn_image_0000002800244792.png)
  
 
  
@@ -472,10 +456,6 @@ struct MultipleTitleSolutionOne {
 }
 ```
  
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dZodZtVtSVCsXbUp5kBXMA/zh-cn_image_0000002800244830.png)
- 
 
 
 
@@ -579,10 +559,6 @@ struct MultipleTitleSolutionOnePlus {
 }
 ```
  
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/bH4pa_qHTku6uw4suqSrgw/zh-cn_image_0000002828964669.png)
- 
 
  
 
@@ -684,10 +660,6 @@ interface TimeTable {
   projects: string[];
 }
 ```
- 
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/mufG1hQOS9WR3GleAwjQFA/zh-cn_image_0000002828964759.png)
  
 
  
@@ -805,10 +777,6 @@ interface TimeTableDynamic {
   projects: string[];
 }
 ```
- 
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ibVsUkHjSDO4ZD3w9fkB0w/zh-cn_image_0000002828804943.png)
  
 
  

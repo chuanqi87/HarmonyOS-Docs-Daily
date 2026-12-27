@@ -47,7 +47,7 @@
      
 自定义组件生命周期受状态机限制，每个生命周期回调函数仅在特定的状态转换阶段才会被调用，比如@ComponentReuse的限制条件是从CustomComponentLifecycleState.RECYCLED到CustomComponentLifecycleState.BUILT阶段触发，@ComponentAppear仅在组件处于CustomComponentLifecycleState.INIT状态时触发，流程如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Mfe0xc3fSGGEDsyHlZC-ig/zh-cn_image_0000002838482981.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/bH_ptwKlTxqdE7EssOYlhA/zh-cn_image_0000002843776945.png)
     
     
      []()[]()     
@@ -169,7 +169,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/rHkOspFWTBSSH1VwdAu_qA/zh-cn_image_0000002810363054.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/nG9QtK66QPmAYyK4xPzXIA/zh-cn_image_0000002815737156.gif)
      
 上述代码建议按以下步骤执行。
      
@@ -423,7 +423,7 @@ struct TabsComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/QsYVa1QtRLao98q962xgiw/zh-cn_image_0000002838522953.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/XbLiTUu2RrGswwY0HTaQzQ/zh-cn_image_0000002815577186.gif)
      
 场景说明与日志输出：
      
@@ -598,7 +598,7 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/mK9W2EAmQU-gkTvohFayPA/zh-cn_image_0000002810523048.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/-vqhTlRlQHub9dcadmPyNw/zh-cn_image_0000002843856929.gif)
      
 场景说明与日志输出：
      
@@ -668,7 +668,7 @@ struct MyActiveSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/iVk37mGeT6KXGp-CRJ3PCQ/zh-cn_image_0000002838482983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/3ers90htQb2c8U_n_aEvBw/zh-cn_image_0000002843776947.png)
      
 场景说明与日志输出：
      
@@ -846,7 +846,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MSz6gHXQRIyp5PplcQGigg/zh-cn_image_0000002810363056.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/-qOKH5XhQOeU6HaNoT8dVQ/zh-cn_image_0000002815737158.gif)
      
 以上示例中，Index页面包含两个自定义组件，一个是Parent，一个是Child，Parent及其子组件Child分别声明了各自的自定义组件生命周期装饰器装饰的函数（myAppear / myBuilt / myDisappear）。
      
@@ -908,7 +908,7 @@ Child myBuilt
      
 当showChild为默认值true时，该示例的生命周期流程图如下所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/S1xudaqUT_yl8BDQcUDCkw/zh-cn_image_0000002838522955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/6sC9KVHaTv-0grL47G3Fzw/zh-cn_image_0000002815577188.png)
     
     
      []()[]()     
@@ -1057,7 +1057,7 @@ struct GrandChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qeSYz8hsQ_OrnuC7acp5gw/zh-cn_image_0000002810523050.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Bg9ShLmGQyihKGfQwuV24g/zh-cn_image_0000002843856931.gif)
      
 以上示例中，Index页面包含自定义组件Child，Child组件包含自定义组件GrandChild。Child和GrandChild分别声明了各自的自定义组件生命周期装饰器装饰的函数（myInit / myAppear / myBuilt / myRecycle / myReuse / myDisappear）。
      
@@ -1178,7 +1178,7 @@ export function unRegisterObserver(lifeCycle: CustomComponentLifecycle) {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/m-7kWHA4TSalsV2_lzKRTg/zh-cn_image_0000002838482985.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/HbVH289YQJmzZrrA1JQsGQ/zh-cn_image_0000002843776949.gif)
      
 在@ComponentDisappear装饰的函数中解除注册监听，所以监听器无法监听到aboutToDisappear。
      
@@ -1361,7 +1361,7 @@ export struct SwiperExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/7xZBardOTw-1GB-z2H_hWQ/zh-cn_image_0000002810363058.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/NBpmDaOWSp-Zmex8m_E7cg/zh-cn_image_0000002815737160.gif)
      
 启动程序后，先按start按钮，此时只有Swiper缓存的五个节点开始执行aboutToAppear和myAppear，非缓存的节点未触发aboutToAppear和myAppear。
      
@@ -1491,7 +1491,7 @@ struct ReusableComp3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/c1PIRQCGTtef1wVqrnUVYQ/zh-cn_image_0000002838522957.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/2FrYvE_qSKW4X3Jay6ADkA/zh-cn_image_0000002815577190.gif)
      
 按下change flag 1按钮，此时ReusableComp2进入回收状态，再按下change flag 2按钮，此时ReusableComp3第一次被创建，此时日志输出信息如下：
      

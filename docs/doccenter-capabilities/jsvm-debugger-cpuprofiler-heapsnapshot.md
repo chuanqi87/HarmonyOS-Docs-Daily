@@ -39,7 +39,7 @@ JSVM，即标准JS引擎，是严格遵守ECMAScript规范的JavaScript代码执
     
     
      []()[]()     
-#### [h2]使用 OH_JSVM_OpenInspector
+#### [h2]使用 OH_JSVM_OpenInspector()
      
       
 -        
@@ -74,11 +74,11 @@ static napi_value RunTest(napi_env env, napi_callback_info info)
       
       
 -        
-在执行JS代码之前，调用OH_JSVM_OpenInspector在指定的主机和端口上激活inspector，创建socket。例如OH_JSVM_OpenInspector(env, "localhost", 9225)，在端侧本机端口9225创建socket。
+在执行JS代码之前，调用OH_JSVM_OpenInspector()在指定的主机和端口上激活inspector，创建socket。例如OH_JSVM_OpenInspector(env, "localhost", 9225)，在端侧本机端口9225创建socket。
       
       
 -        
-调用OH_JSVM_WaitForDebugger，等待建立socket连接。
+调用OH_JSVM_WaitForDebugger()，等待建立socket连接。
       
       
 -        
@@ -90,7 +90,7 @@ static napi_value RunTest(napi_env env, napi_callback_info info)
       
       
 -        
-推荐使用[Chrome inspect 页面](#使用-chrome-inspect-页面进行调试)进行调试。也可以获取"devtoolsFrontendUrl"字段进行调试，但该方式依赖Chrome DevTools Protocol及其WebSocket连接，不保证稳定连接，暂不支持Chrome 14x及以上版本。devtoolsFrontendUrl方式操作方法如下：在Chrome浏览器地址栏输入"localhost:9229/json"，回车获取端口连接信息；拷贝"devtoolsFrontendUrl"字段对应的url到地址栏，回车进入DevTools源码页。此时可以看到应用中通过OH_JSVM_RunScript执行的JS源码，并暂停在第一行JS源码处。(注："devtoolsFrontendUrl"字段对应的url只支持使用Chrome、Edge浏览器打开，不支持使用Firefox、Safari等浏览器打开。)
+推荐使用[Chrome inspect 页面](#使用-chrome-inspect-页面进行调试)进行调试。也可以获取"devtoolsFrontendUrl"字段进行调试，但该方式依赖Chrome DevTools Protocol及其WebSocket连接，不保证稳定连接，暂不支持Chrome 14x及以上版本。devtoolsFrontendUrl方式操作方法如下：在Chrome浏览器地址栏输入"localhost:9229/json"，回车获取端口连接信息；拷贝"devtoolsFrontendUrl"字段对应的url到地址栏，回车进入DevTools源码页。此时可以看到应用中通过OH_JSVM_RunScript()执行的JS源码，并暂停在第一行JS源码处。(注："devtoolsFrontendUrl"字段对应的url只支持使用Chrome、Edge浏览器打开，不支持使用Firefox、Safari等浏览器打开。)
       
       
 -        
@@ -98,7 +98,7 @@ static napi_value RunTest(napi_env env, napi_callback_info info)
       
       
 -        
-调用OH_JSVM_CloseInspector关闭inspector，结束socket连接。
+调用OH_JSVM_CloseInspector()关闭inspector，结束socket连接。
       
      
      
@@ -180,7 +180,7 @@ void TestJSVM() {
     
     
      []()[]()     
-#### [h2]使用 OH_JSVM_OpenInspectorWithName
+#### [h2]使用 OH_JSVM_OpenInspectorWithName()
      
       
 -        
@@ -205,11 +205,11 @@ void TestJSVM() {
       
       
 -        
-打开 inspector 端口，连接 devtools 用于调试，其流程如下：在执行JS代码之前，调用OH_JSVM_OpenInspectorWithName在指定的主机和端口上激活inspector，创建socket。例如OH_JSVM_OpenInspectorWithName(env, 123, "test")，创建 tcp socket 及其对应的 unix domain 端口。
+打开 inspector 端口，连接 devtools 用于调试，其流程如下：在执行JS代码之前，调用OH_JSVM_OpenInspectorWithName()在指定的主机和端口上激活inspector，创建socket。例如OH_JSVM_OpenInspectorWithName(env, 123, "test")，创建 tcp socket 及其对应的 unix domain 端口。
       
       
 -        
-调用OH_JSVM_WaitForDebugger，等待建立socket连接。
+调用OH_JSVM_WaitForDebugger()，等待建立socket连接。
       
       
 -        
@@ -221,7 +221,7 @@ void TestJSVM() {
       
       
 -        
-推荐使用[Chrome inspect 页面](#使用-chrome-inspect-页面进行调试)进行调试。也可以获取“devtoolsFrontendUrl”字段进行调试，但该方式依赖Chrome DevTools Protocol及其WebSocket连接，不保证稳定连接，暂不支持Chrome 14x及以上版本。devtoolsFrontendUrl操作方法如下：在Chrome浏览器地址栏输入"localhost:9229/json"，回车获取端口连接信息；打开Chrome开发者工具，拷贝"devtoolsFrontendUrl"字段对应的url到地址栏，回车进入DevTools源码页。此时可以看到应用中通过OH_JSVM_RunScript执行的JS源码，并暂停在第一行JS源码处。(注："devtoolsFrontendUrl"字段对应的url只支持使用Chrome、Edge浏览器打开，不支持使用Firefox、Safari等浏览器打开。)
+推荐使用[Chrome inspect 页面](#使用-chrome-inspect-页面进行调试)进行调试。也可以获取“devtoolsFrontendUrl”字段进行调试，但该方式依赖Chrome DevTools Protocol及其WebSocket连接，不保证稳定连接，暂不支持Chrome 14x及以上版本。devtoolsFrontendUrl操作方法如下：在Chrome浏览器地址栏输入"localhost:9229/json"，回车获取端口连接信息；打开Chrome开发者工具，拷贝"devtoolsFrontendUrl"字段对应的url到地址栏，回车进入DevTools源码页。此时可以看到应用中通过OH_JSVM_RunScript()执行的JS源码，并暂停在第一行JS源码处。(注："devtoolsFrontendUrl"字段对应的url只支持使用Chrome、Edge浏览器打开，不支持使用Firefox、Safari等浏览器打开。)
       
       
 -        
@@ -229,7 +229,7 @@ void TestJSVM() {
       
       
 -        
-调用OH_JSVM_CloseInspector关闭inspector，结束socket连接。
+调用OH_JSVM_CloseInspector()关闭inspector，结束socket连接。
       
      
      
@@ -257,7 +257,7 @@ static void EnableInspector(JSVM_Env env) {
 -        
 Chrome浏览器中打开 chrome://inspect/#devices，勾选以下内容：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-oOLjis0Qo6l3jRPbfQb5Q/zh-cn_image_0000002810365390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/vqllJj3JRh6I39V59mZ1Rg/zh-cn_image_0000002815739488.png)
       
       
 -        
@@ -269,19 +269,19 @@ Chrome浏览器中打开 chrome://inspect/#devices，勾选以下内容：
 -        
 点击Port forwarding按钮，左侧输入开发者个人计算机侧端口，右侧输入端侧端口号，点击done。如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vR1XeySkRaa1sLV-M99fzA/zh-cn_image_0000002838525289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/NH_kL88gSSOUd_oSzek3yA/zh-cn_image_0000002815579518.png)
       
       
 -        
 点击Configure按钮，输入开发者个人计算机侧的端口号，如localhost:9227。如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/eS2ruuQ1TXWDw9Cx9pv3Ww/zh-cn_image_0000002810525386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/WN7avbPnQw-mIJhHTmzZqQ/zh-cn_image_0000002843859261.png)
       
       
 -        
 稍等片刻，会在target下出现调试的内容，点击inspect即可调试。如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ygOKbitETqCMiFt3_a_mkA/zh-cn_image_0000002838485319.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/la4mBwLwRxSvOpUC9wILAg/zh-cn_image_0000002843779281.png)
       
      
     
@@ -304,9 +304,9 @@ CDP 协议可以参考 chrome 的[官方文档](https://chromedevtools.github.io
 #### [h2]CPU Profiler接口使用方法
      
       
-- 在执行JS代码之前，调用OH_JSVM_StartCpuProfiler开始采样并返回JSVM_CpuProfiler。
+- 在执行JS代码之前，调用OH_JSVM_StartCpuProfiler()开始采样并返回JSVM_CpuProfiler。
       
-- 在执行JS代码后，调用OH_JSVM_StopCpuProfiler，传入1中返回的JSVM_CpuProfiler，传入输出流回调及输出流指针。数据将会写入指定的输出流中。
+- 在执行JS代码后，调用OH_JSVM_StopCpuProfiler()，传入1中返回的JSVM_CpuProfiler，传入输出流回调及输出流指针。数据将会写入指定的输出流中。
       
 - 输出数据为JSON字符串。可存入.cpuprofile文件中。该文件类型可导入Chrome浏览器-DevTools-JavaScript Profiler工具中解析成性能分析视图。
      
@@ -316,7 +316,7 @@ CDP 协议可以参考 chrome 的[官方文档](https://chromedevtools.github.io
 #### [h2]Heap Snapshot接口使用方法
      
       
-- 为分析某段JS代码的堆对象创建情况，可在执行JS代码前后，分别调用一次OH_JSVM_TakeHeapSnapshot。传入输出流回调及输出流指针。数据将会写入指定的输出流中。
+- 为分析某段JS代码的堆对象创建情况，可在执行JS代码前后，分别调用一次OH_JSVM_TakeHeapSnapshot()。传入输出流回调及输出流指针。数据将会写入指定的输出流中。
       
 - 输出数据可存入.heapsnapshot文件中。该文件类型可导入Chrome浏览器-DevTools-Memory工具中解析成内存分析视图。
      

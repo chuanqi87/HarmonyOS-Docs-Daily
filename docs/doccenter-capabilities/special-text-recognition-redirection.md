@@ -41,15 +41,15 @@
 
  | 类型  | 标准HTTP/HTTPS链接  | App Linking链接  | 日期 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/U3WZoPRzQBePO6JmzTlUQA/zh-cn_image_0000002810362990.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/IpVfwOR4TRGi970_peboHA/zh-cn_image_0000002838522889.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/jSxizaEgTSKJhsAz9_9uag/zh-cn_image_0000002810522984.gif) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/GiFxN0qnTTSuvJWlTPeqsg/zh-cn_image_0000002815737092.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/AfvE-Ih4TUi8ZuPCH_vXAw/zh-cn_image_0000002815577122.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/X10PkWMpSUGWQ7y-N1DCmQ/zh-cn_image_0000002843856865.gif) 
  
  | 类型  | 电话号码  | 地址  | 邮箱 
  
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/IaguzOHqTeCcRJ9xo21eaw/zh-cn_image_0000002838482919.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/0JeVHNDLTvmKDyhEwFzxBQ/zh-cn_image_0000002810362992.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/9dpZ1exPQKWlF0qPDU_vZQ/zh-cn_image_0000002838522891.gif) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/9RRpIEzURKyjFDBiD8Vbuw/zh-cn_image_0000002843776883.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qGPdcES2S-y3AsvriiUhQw/zh-cn_image_0000002815737094.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/PLpVic6fSzKEiQQxmCmPGw/zh-cn_image_0000002815577124.gif) 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ouqV6JLUTIy6glfAGRQsJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/iHJ3rSJuSRehAYjyLCY47A/note_3.0-zh-cn.png) 
  
 本文中所有电话号码均为示例用途，非真实可用号码。
   
@@ -147,7 +147,7 @@ Row() {
   
  实现效果如下图所示。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ReaEqV15QS-yut5mlmq50g/zh-cn_image_0000002810522986.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/H5-MjbwSQ02sN_No1KYKeA/zh-cn_image_0000002843856867.png)
   
 
 - 
@@ -166,7 +166,7 @@ Text(this.text)
   
  分别传入包含标准HTTP/HTTPS链接、App Linking链接、日期、电话号码、地址、邮箱等文字内容到TextLink组件中，均以可交互形式显示。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/aPyryxTZSiuCOuzA6lVkIw/zh-cn_image_0000002838482921.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/oqwo6d6BQtuhNRBjUwna4Q/zh-cn_image_0000002843776885.png)
   
 
  

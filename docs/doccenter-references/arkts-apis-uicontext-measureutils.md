@@ -6,7 +6,7 @@
     
 MeasureUtils提供文本宽度、高度等相关计算能力，适用于文本自适应布局、多行文本截断、动态UI适配等场景。通过该类可精确计算文本尺寸，帮助开发者在布局前预判文本显示效果，避免文本溢出或布局错乱等问题。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/I5_k5n7qRMmM2HVrP7BXjg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/1-VzJPT6Q_2NCG_oM3JoQQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -43,7 +43,7 @@ measureText(options: MeasureOptions): number
      
 计算指定文本作为单行文本显示时的宽度，如果文本包含多行（由换行符\n分隔），则返回其中最长的行的宽度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/CwvFz5SHQ9emWUyYqGfYaQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/HaqoY-w1RjOMWggEqrv8tw/note_3.0-zh-cn.png)       
        
         
 - 调用此接口时，应避免同时使用[ApplicationContext.setFontSizeScale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-applicationcontext#applicationcontextsetfontsizescale13)设置应用字体大小缩放比例。为了确保时序正确性，建议开发者自行监听字体缩放变化，以保证测算结果的准确性。
@@ -127,7 +127,7 @@ measureTextSize(options: MeasureOptions): SizeOptions
      
 计算指定文本的宽度和高度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/PfHiHoRTRJSQwVC2FiwVkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/nrV17X8mS8WNP2Y-KH9lZg/note_3.0-zh-cn.png)       
        
 调用此接口时，应避免同时使用[ApplicationContext.setFontSizeScale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-applicationcontext#applicationcontextsetfontsizescale13)设置应用字体大小缩放比例。为了确保时序正确性，建议开发者自行监听字体缩放变化，以保证测算结果的准确性。
       
@@ -315,7 +315,7 @@ struct TextDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Rn1fQmGPQjuu-SgSQk1pmQ/zh-cn_image_0000002838485387.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/HRTOrmQ0Rpag1Vo66bmxKA/zh-cn_image_0000002843779349.png)
     
     
      []()[]()     
@@ -566,4 +566,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/P_DkyUpWTVW2Nib0XeRJAA/zh-cn_image_0000002810365460.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/-69IUUI6R2Sn854ynxFcHA/zh-cn_image_0000002815739558.png)

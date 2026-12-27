@@ -108,7 +108,7 @@ export struct ShowActionMenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/OAazWzjYQcWdGnRUL_ipvQ/zh-cn_image_0000002810363620.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vZeZRhpfSYimQ-qhRTp6tw/zh-cn_image_0000002843857493.gif)
     
     
      []()[]()     
@@ -174,7 +174,7 @@ export struct ShowDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/QsEIHYsfTVWU-m0-lLty0A/zh-cn_image_0000002838523519.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/YdYMF7KLTTCH8iNZr3xIWA/zh-cn_image_0000002843777511.gif)
     
     
      []()[]()     
@@ -243,7 +243,7 @@ export struct CalendarDialog {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/T2PY3Nf-Rh-4DCHvP-pFvg/zh-cn_image_0000002810523616.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/bP40rgfdQdeC9VncPt1ooQ/zh-cn_image_0000002815737722.gif)
     
     
      []()[]()     
@@ -293,7 +293,7 @@ export struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/VKEJRW5TSCGoPTr5q3kp0A/zh-cn_image_0000002838483549.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/pUYImV-8TGqkaamgt3tvgQ/zh-cn_image_0000002815577752.gif)
      
 该示例通过配置textStyle、selectedTextStyle、acceptButtonStyle、cancelButtonStyle实现了自定义文本以及按钮样式。
      
@@ -336,7 +336,7 @@ export struct DatePickerCustomDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Ndk7YEhgRtOYeoWnxCkv6w/zh-cn_image_0000002810363622.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/oQqPJ4zbR9SpGqi9gdsmQA/zh-cn_image_0000002843857495.gif)
     
     
      []()[]()     
@@ -391,7 +391,7 @@ export struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/GOccF8qETVeoVgVNkOC3UA/zh-cn_image_0000002838523521.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/bIWC2XXYS4OmNk4jqUZc4w/zh-cn_image_0000002843777513.gif)
     
     
      []()[]()     
@@ -447,7 +447,7 @@ export struct TextPickerCNDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/T0YbLxhVQGyrX88znKu5Hg/zh-cn_image_0000002810523618.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/US4wsIeiQn2Em3W-vsNdiw/zh-cn_image_0000002815737724.gif)
     
     
      []()[]()     
@@ -464,7 +464,7 @@ export struct TextPickerCNDialogExample {
 ```TypeScript
 @Entry
 @Component
-export struct showActionSheetExample {
+export struct ShowActionSheetExample {
 
   build() {
     NavDestination() {
@@ -533,7 +533,7 @@ export struct showActionSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/eNw1usN5RtSFyYsVgSxz1A/zh-cn_image_0000002838483551.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/BLHgtDuDSymopoRGBW9Ocg/zh-cn_image_0000002815577754.gif)
     
     
      []()[]()     
@@ -556,7 +556,7 @@ export struct showActionSheetExample {
 ```TypeScript
 @Entry
 @Component
-export struct showAlertDialogExample {
+export struct ShowAlertDialogExample {
   build() {
     NavDestination() {
       Column({ space: 12 }) {
@@ -612,4 +612,4 @@ export struct showAlertDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/-RPf9m75SM2xmYepacz-eQ/zh-cn_image_0000002810363624.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ZIB1-xOvTyGDjBUg6I4lHA/zh-cn_image_0000002843857497.gif)

@@ -19,7 +19,7 @@
  
 图1 趣味交互类型互动卡片激活态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/fBnPKhluTl6EV-DRy4rJ_g/zh-cn_image_0000002838524013.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/iJ9jC97cTtmOxeMZg72VyA/zh-cn_image_0000002843778003.gif)
  
   
 []()[]()
@@ -29,7 +29,7 @@
  
 图2 趣味交互类型互动卡片暂停态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/yTSYXjHVRK-BpgS_7f5yUA/zh-cn_image_0000002810524112.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/qq0a9W0QSFylngOKuOA60Q/zh-cn_image_0000002815738214.jpg)
  
   
 []()[]()
@@ -39,7 +39,7 @@
  
 图3 趣味交互类型互动卡片非激活态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/uUOaQ_skSNy_L1Dw2L6Qzg/zh-cn_image_0000002838484045.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/gokP5muuS9ivXRGqtcdJfw/zh-cn_image_0000002815578244.jpg)
  
   
 []()[]()

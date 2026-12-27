@@ -6,7 +6,7 @@
     
 提供统一的密码算法库加解密接口，以屏蔽底层硬件和算法库。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/AQPB3c6QTpOW2nw7K3ygxw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/r3KYHJMoTja1lNHMjcYu5w/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API版本9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -139,7 +139,7 @@ API版本9-11：此接口仅可在Stage模型下使用。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/McuXp6yXTVOJEtgKDKcaDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/NO5fIsynSNSAXCXO3Uob5Q/note_3.0-zh-cn.png)       
        
 Uint8Array类型数据表示8位无符号整数的数组。
       
@@ -153,7 +153,7 @@ Uint8Array类型数据表示8位无符号整数的数组。
      
 适用于需要iv等参数的对称加解密模式（对于无iv等参数的模式如ECB模式，无需构造，在[init()](#init-1)中传入null即可）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/-pGfLNVFSIOm_N2pzlLt2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4COX0farS6ipcgLeoKGH0Q/note_3.0-zh-cn.png)       
        
 iv（Initialization Vector，初始化向量）是用于对称加密模式（如 CBC/CTR/OFB/CFB/GCM/CCM/ChaCha20-Poly1305）中引入随机性或唯一性的字节序列，保证相同明文在相同密钥下产生不同密文。
       
@@ -187,7 +187,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/CBY35qCbS4qglTkK1Ej9QQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/w2fufWeKRw6AYSr2UcOx4A/note_3.0-zh-cn.png)       
        
 由于[init()](#init-1)的params参数是ParamsSpec类型（父类），而实际需要传入具体的子类对象（如[IvParamsSpec](#ivparamsspec)），因此在构造子类对象时应设置其父类ParamsSpec的algName参数，使算法库在init()时知道传入的是哪种子类对象。
       
@@ -227,7 +227,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/qk85HwoPQlCgE0J-2DiQKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9igs_1lPRw-yHBYfZfEiOw/note_3.0-zh-cn.png)       
        
 传入[init()](#init-1)方法前需要指定其algName属性（来源于父类[ParamsSpec](#paramsspec)）。
       
@@ -237,7 +237,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
      []()[]()     
 #### GcmParamsSpec
      
-加解密参数[ParamsSpec](#paramsspec)的子类，封装使用GCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签。它是[ParamsSpec](#paramsspec)的子类，用于在对称加解密时作为[init()](#init-1)方法的参数。
+加解密参数[ParamsSpec](#paramsspec)的子类，封装使用GCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签，用于在对称加解密时作为[init()](#init-1)方法的参数。
      
 适用于GCM模式。
      
@@ -267,7 +267,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/e2vNQ5ktT2qzyYM5IBDTYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/pO4VU8tnRYmKrZlGZTACnQ/note_3.0-zh-cn.png)       
        
         
 - 传入[init()](#init-1)方法前需要指定其algName属性（来源于父类[ParamsSpec](#paramsspec)）。
@@ -281,7 +281,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
      []()[]()     
 #### CcmParamsSpec
      
-加解密参数[ParamsSpec](#paramsspec)的子类，封装使用CCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签。它是[ParamsSpec](#paramsspec)的子类，用于在对称加解密时作为[init()](#init-1)方法的参数。
+加解密参数[ParamsSpec](#paramsspec)的子类，封装使用CCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签，用于在对称加解密时作为[init()](#init-1)方法的参数。
      
 适用于CCM模式。
      
@@ -311,7 +311,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/awgjNmu-Qqiapjx858nX0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/MSzGxiH9QIqOZxVp6eegpw/note_3.0-zh-cn.png)       
        
 传入[init()](#init-1)方法前需要指定其algName属性（来源于父类[ParamsSpec](#paramsspec)）。
       
@@ -321,9 +321,9 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
      []()[]()     
 #### Poly1305ParamsSpec22+
      
-加解密参数[ParamsSpec](#paramsspec)的子类，封装使用ChaCha20-Poly1305 AEAD模式进行加密或解密的参数，需要nonce、AAD和认证标签。它是[ParamsSpec](#paramsspec)的子类，用于在对称加解密时作为[init()](#init-1)方法的参数。
+加解密参数[ParamsSpec](#paramsspec)的子类，封装使用ChaCha20-Poly1305 AEAD模式进行加密或解密的参数，需要nonce、AAD和认证标签，用于在对称加解密时作为[init()](#init-1)方法的参数。
      
-适用于[ChaCha20算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-encryption-decryption#chacha20)Poly1305模式。
+适用于[ChaCha20算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-encryption-decryption#chacha20)的Poly1305模式。
      
 元服务API： 从API版本22开始，该接口支持在元服务中使用。
      
@@ -341,7 +341,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/MQkszoEIQEGHTX_BWSSP6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/5IHg4YY4S_KjVVEDHjiDgg/note_3.0-zh-cn.png)       
        
 传入[init()](#init-1)方法前需要指定其algName属性（来源于父类[ParamsSpec](#paramsspec)）。
        
@@ -357,7 +357,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
      
 适用于[AES算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-encryption-decryption#aes)的CCM/GCM分组模式、SM4算法的GCM模式和ChaCha20算法的Poly1305模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Ctqbbw_FT5ODcPZRV_8eRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3Pm6am3sQTWkdbytiKXOsg/note_3.0-zh-cn.png)       
        
 在使用AeadParamsSpec加密时：
        
@@ -1761,7 +1761,7 @@ SystemCapability.Security.CryptoFramework.Signature
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/AZG5sPivSkGrxbprZlF2jw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/0YabJ8GxTvSf9_YK3GJ24A/note_3.0-zh-cn.png)       
        
 password是原始密码。如果使用string类型，需直接传入用于密钥派生的数据，而不是HexString或Base64等字符串类型，并确保该字符串为UTF-8编码，否则派生结果会有差异。
       
@@ -1791,9 +1791,9 @@ password是原始密码。如果使用string类型，需直接传入用于密钥
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Lurydzu3RVqXKhDq4nbnfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/rOmbHIIETZSGwsz_93zdmw/note_3.0-zh-cn.png)       
        
-key指的是用户输入的最初的密钥材料。根据模式的不同info与salt可以传空，但是不可不传。
+key指的是用户输入的最初的密钥材料。根据模式的不同，info与salt可以传空，但必须传入。
        
 例如：EXTRACT_AND_EXPAND模式需要输入全部的值，EXTRACT_ONLY模式info可以为空，在构建HKDFSpec的时候，info传入null值。
        
@@ -1831,7 +1831,7 @@ key指的是用户输入的最初的密钥材料。根据模式的不同info与s
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/RnZXqQOMQtOepwAkX0JbMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/6BR_1SCBSruGN3eSTfB46A/note_3.0-zh-cn.png)       
        
 passphrase指的是原始密码，如果使用string类型，需要直接传入用于密钥派生的数据，而不是HexString、Base64等字符串类型，同时需要确保该字符串为UTF-8编码，否则派生结果会有差异。
       
@@ -1859,7 +1859,7 @@ passphrase指的是原始密码，如果使用string类型，需要直接传入�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mf6lheT_RL2hWVi5BUDZVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Aq2hp-WvSvShnd3dAvRaPA/note_3.0-zh-cn.png)       
        
 key指的是用户输入的最初的密钥材料。
       
@@ -1889,7 +1889,7 @@ SM2密文参数，使用SM2密文格式转换函数进行格式转换时，需�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Mgtk-Q6uRdGXEPHOYKYc1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/p37M4pRuSX2FkrPR_D9t4g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1927,7 +1927,7 @@ RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/B2J7FGiTTPeM-D7OT4ibOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/GCsb3GTmRP-LJAxIrSpgog/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1959,7 +1959,7 @@ cipherName是必选参数，指定编码用到的算法。当前仅支持AES-128
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/iGJyToYRRAKIwSlnwobjGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/s1aqwd-qQju5T4vDV2-MAg/note_3.0-zh-cn.png)       
        
 algName是必选参数，表示消息认证码算法。
       
@@ -1983,7 +1983,7 @@ algName是必选参数，表示消息认证码算法。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/HU9nH99pTrykTTOn_nZycQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/YgSZ_N2gRLqDmayO0XFtVg/note_3.0-zh-cn.png)       
        
 mdName是必选参数，表示HMAC摘要算法。
       
@@ -2007,7 +2007,7 @@ mdName是必选参数，表示HMAC摘要算法。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/r6EljbdZReSKmLqzZB6WJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/fPdDWx_9Re-Kz7KIoAtLCg/note_3.0-zh-cn.png)       
        
 cipherName是必选参数，表示CMAC对称加密算法。
       
@@ -2019,7 +2019,7 @@ cipherName是必选参数，表示CMAC对称加密算法。
      
 包含（r、s）的ECC/SM2签名数据的对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/CSZEkDXoTgmNnXgrjZIWNA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/US3-RRQHRpyEOxK7u5poCw/note_3.0-zh-cn.png)       
        
 r和s的长度各为256位。
       
@@ -2079,7 +2079,7 @@ getEncoded(): DataBlob
      
 同步方法，获取密钥数据的字节流。密钥可以是对称密钥、公钥或私钥。公钥格式需符合ASN.1语法、X.509规范和DER编码；私钥格式需符合ASN.1语法、PKCS #8规范和DER编码。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Gxv8-hDBSfmGmxeV8LaWwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/aL3EOkb4SJivghvn0PtqOA/note_3.0-zh-cn.png)       
        
 RSA算法使用密钥参数生成私钥时，私钥对象支持getEncoded。
       
@@ -2343,7 +2343,7 @@ function genEccCommonSpec(): cryptoFramework.ECCCommonParamsSpec {
     fieldType: 'Fp',
     p: BigInt('0xffffffffffffffffffffffffffffffff000000000000000000000001')
   }
-  let G: cryptoFramework.Point = {
+  let basePoint: cryptoFramework.Point = {
     x: BigInt('0xb70e0cbd6bb4bf7f321390b94a03c1d356c21122343280d6115c1d21'),
     y: BigInt('0xbd376388b5f723fb4c22dfe6cd4375a05a07476444d5819985007e34')
   }
@@ -2353,7 +2353,7 @@ function genEccCommonSpec(): cryptoFramework.ECCCommonParamsSpec {
     field: fieldFp,
     a: BigInt('0xfffffffffffffffffffffffffffffffefffffffffffffffffffffffe'),
     b: BigInt('0xb4050a850c04b3abf54132565044b0b7d7bfd8ba270b39432355ffb4'),
-    g: G,
+    g: basePoint,
     n: BigInt('0xffffffffffffffffffffffffffff16a2e0b8f03e13dd29455c5c2a3d'),
     h: 1
   }
@@ -2383,7 +2383,7 @@ getEncodedDer(format: string): DataBlob
      
 支持根据指定的密钥格式（如规范、压缩状态等），获取符合ASN.1语法和DER编码的公钥数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/FbOTwW7yQFGEchqhQprg0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vGFXO0_5TYWVWwXkZ3I12g/note_3.0-zh-cn.png)       
        
 本接口和[Key.getEncoded()](#getencoded)的区别是：
        
@@ -2844,7 +2844,7 @@ function genEccCommonSpec(): cryptoFramework.ECCCommonParamsSpec {
     fieldType: 'Fp',
     p: BigInt('0xffffffffffffffffffffffffffffffff000000000000000000000001')
   }
-  let G: cryptoFramework.Point = {
+  let basePoint: cryptoFramework.Point = {
     x: BigInt('0xb70e0cbd6bb4bf7f321390b94a03c1d356c21122343280d6115c1d21'),
     y: BigInt('0xbd376388b5f723fb4c22dfe6cd4375a05a07476444d5819985007e34')
   }
@@ -2854,7 +2854,7 @@ function genEccCommonSpec(): cryptoFramework.ECCCommonParamsSpec {
     field: fieldFp,
     a: BigInt('0xfffffffffffffffffffffffffffffffefffffffffffffffffffffffe'),
     b: BigInt('0xb4050a850c04b3abf54132565044b0b7d7bfd8ba270b39432355ffb4'),
-    g: G,
+    g: basePoint,
     n: BigInt('0xffffffffffffffffffffffffffff16a2e0b8f03e13dd29455c5c2a3d'),
     h: 1
   }
@@ -2884,7 +2884,7 @@ getEncodedDer(format: string): DataBlob
      
 支持根据指定的密钥格式（如采用哪个规范），获取满足ASN.1语法、DER编码的私钥数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/jcEj4Z8tTuSbStKVZGCQrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/rMDpu5-rTBqZ56NUDCWNuA/note_3.0-zh-cn.png)       
        
 本接口和[Key.getEncoded()](#getencoded)的区别是：
        
@@ -3227,10 +3227,10 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-function compareUint8Array(a: Uint8Array, b: Uint8Array): boolean {
-  let buf1 = buffer.from(a);
-  let buf2 = buffer.from(b);
-  if (buf1.compare(buf2, 0, b.length, 0, a.length) == 0) {
+function compareUint8Array(firstArray: Uint8Array, secondArray: Uint8Array): boolean {
+  let buf1 = buffer.from(firstArray);
+  let buf2 = buffer.from(secondArray);
+  if (buf1.compare(buf2, 0, secondArray.length, 0, firstArray.length) == 0) {
     return true;
   } else {
     return false;
@@ -3266,7 +3266,7 @@ async function generateAsyKey() {
       69, 232, 10, 56, 232, 63, 59, 148, 254, 101, 63, 146, 66, 96, 25, 31, 37, 154, 77, 145, 201, 213, 122, 245, 90,
       251, 219, 42, 131, 248, 148, 151
   ])
-  let expectPkdata =
+  let expectPkData =
     new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129, 137,
       2, 129, 129, 0, 199, 32, 218, 8, 4, 63, 103, 229, 64, 128, 83, 31, 23, 156, 30, 168, 101, 22, 80, 100, 197, 243,
       217, 60, 127, 110, 127, 242, 8, 251, 87, 127, 235, 38, 226, 149, 149, 108, 54, 202, 53, 1, 21, 91, 118, 246, 97,
@@ -3280,10 +3280,10 @@ async function generateAsyKey() {
   try {
     let keyPair = rsaGenerator.convertKeySync(null, skDataBlob);
     let priKey = keyPair.priKey;
-    let pubkey = await priKey.getPubKey();
-    let pkBlob = pubkey.getEncoded();
+    let pubKey = await priKey.getPubKey();
+    let pkBlob = pubKey.getEncoded();
     console.info('pk1 bin data ' + pkBlob.data);
-    let ret: boolean = compareUint8Array(pkBlob.data, expectPkdata);
+    let ret: boolean = compareUint8Array(pkBlob.data, expectPkData);
     console.info('result = ' + ret);
   } catch (err) {
     let e: BusinessError = err as BusinessError;
@@ -3337,10 +3337,10 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-function compareUint8Array(a: Uint8Array, b: Uint8Array): boolean {
-  let buf1 = buffer.from(a);
-  let buf2 = buffer.from(b);
-  if (buf1.compare(buf2, 0, b.length, 0, a.length) == 0) {
+function compareUint8Array(firstArray: Uint8Array, secondArray: Uint8Array): boolean {
+  let buf1 = buffer.from(firstArray);
+  let buf2 = buffer.from(secondArray);
+  if (buf1.compare(buf2, 0, secondArray.length, 0, firstArray.length) == 0) {
     return true;
   } else {
     return false;
@@ -3376,7 +3376,7 @@ function generateAsyKey() {
       69, 232, 10, 56, 232, 63, 59, 148, 254, 101, 63, 146, 66, 96, 25, 31, 37, 154, 77, 145, 201, 213, 122, 245, 90,
       251, 219, 42, 131, 248, 148, 151
     ])
-  let expectPkdata =
+  let expectPkData =
     new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129, 137,
       2, 129, 129, 0, 199, 32, 218, 8, 4, 63, 103, 229, 64, 128, 83, 31, 23, 156, 30, 168, 101, 22, 80, 100, 197, 243,
       217, 60, 127, 110, 127, 242, 8, 251, 87, 127, 235, 38, 226, 149, 149, 108, 54, 202, 53, 1, 21, 91, 118, 246, 97,
@@ -3390,10 +3390,10 @@ function generateAsyKey() {
   try {
     let keyPair = rsaGenerator.convertKeySync(null, skDataBlob);
     let priKey = keyPair.priKey;
-    let pubkey = priKey.getPubKeySync();
-    let pkBlob = pubkey.getEncoded();
+    let pubKey = priKey.getPubKeySync();
+    let pkBlob = pubKey.getEncoded();
     console.info('pk1 bin data' + pkBlob.data);
-    let ret: boolean = compareUint8Array(pkBlob.data, expectPkdata);
+    let ret: boolean = compareUint8Array(pkBlob.data, expectPkData);
     console.info('result = ' + ret);
   } catch (err) {
     let e: BusinessError = err as BusinessError;
@@ -3556,7 +3556,7 @@ function eccGetKeyDataTest() {
      
 可以通过非对称密钥生成器[AsyKeyGenerator](#asykeygenerator)、[AsyKeyGeneratorBySpec](#asykeygeneratorbyspec10)来生成。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/CP66-EjbQmKMe9NiX_2G1g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/kVyOawX6QeK-t13BUIrpUQ/note_3.0-zh-cn.png)       
        
 KeyPair对象中的pubKey对象和priKey对象是KeyPair对象的成员。当KeyPair对象超出作用域时，其内部的pubKey对象和priKey对象将被析构。
        
@@ -3706,7 +3706,7 @@ generateSymKey(callback: AsyncCallback<SymKey>): void
      
 目前使用OpenSSL的RAND_priv_bytes()作为底层能力生成随机密钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/kIjN7a1TRAO-r27LMWDBlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/16h4Bfw-RdS5eM8ZUwfhbg/note_3.0-zh-cn.png)       
        
 对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如256位的密钥数据）。如果未指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKey()](#convertkey)方式生成对称密钥数据。
       
@@ -3775,6 +3775,12 @@ generateSymKey(): Promise<SymKey>
      
 目前使用OpenSSL的RAND_priv_bytes()作为底层能力生成随机密钥。
      
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Q38YgFklQZqjmvEHtmlomw/note_3.0-zh-cn.png)       
+       
+对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如256位的密钥数据）。如果未指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKey()](#convertkey-1)方式生成对称密钥数据。
+      
+     
+     
 元服务API： 从API版本12开始，该接口支持在元服务中使用。
      
 系统能力：
@@ -3838,7 +3844,7 @@ generateSymKeySync(): SymKey
      
 目前使用OpenSSL的RAND_priv_bytes()作为底层能力生成随机密钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Txd7ScPmRaCxCWDDLkJ5TA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/U30KsYhxTmCoMKm4i_-KPA/note_3.0-zh-cn.png)       
        
 对于HMAC算法的对称密钥，如果已经在创建对称密钥生成器时指定了具体哈希算法（如指定"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如指定"HMAC|SHA256"会随机生成256位的密钥数据）。
        
@@ -3907,7 +3913,7 @@ convertKey(key: DataBlob, callback: AsyncCallback<SymKey>): void
      
 将指定数据转换为对称密钥。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/xSfrjc0DS1mTaPerLTB3ng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/5m6sCoHbR-GNUFffR9oD0g/note_3.0-zh-cn.png)       
        
 对于HMAC算法的对称密钥，如果已经在创建对称密钥生成器时指定了具体哈希算法（如指定"HMAC|SHA256"），则需要传入与哈希长度一致的二进制密钥数据（如传入SHA256对应256位的密钥数据）。
        
@@ -4093,7 +4099,7 @@ convertKeySync(key: DataBlob): SymKey
      
 将指定数据转换为对称密钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/f9yKrhIpQoaHUZKKAOBJhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/RqxjYoRlQ5iee1bNh-oRpQ/note_3.0-zh-cn.png)       
        
 对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则需要传入与哈希长度一致的二进制密钥数据（如SHA256对应的256位密钥数据）。如果在创建对称密钥生成器时未指定具体哈希算法，如仅指定"HMAC"，则支持传入长度在1到4096字节范围内的任意二进制密钥数据。
       
@@ -4894,7 +4900,7 @@ convertPemKey(pubKey: string | null, priKey: string | null): Promise<KeyPair>
      
 解析密钥数据，生成非对称密钥对象。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/b31UQv8HSRGCoToTpbI6Nw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/U4l0QE8kROiPFyZMMAbJrg/note_3.0-zh-cn.png)       
        
         
 - 当调用convertPemKey方法将外来字符串数据转换为算法库非对称密钥对象时，公钥应满足ASN.1语法、X.509规范、PEM编码格式，私钥应满足ASN.1语法、PKCS #8规范、PEM编码格式。
@@ -5014,7 +5020,7 @@ convertPemKey(pubKey: string | null, priKey: string | null, password: string): P
      
 解析密钥数据，生成非对称密钥对象。支持加密的私钥，同步传入私钥口令解密私钥。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/VKyiOrUBTLi1vb6az3hUdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/iToNVi29Q9SUk8Fwm641kw/note_3.0-zh-cn.png)       
        
         
 - 当调用convertPemKey方法将外来字符串数据转换为算法库非对称密钥对象时，公钥应满足ASN.1语法、X.509规范、PEM编码格式，私钥应满足ASN.1语法、PKCS #8规范、PEM编码格式。
@@ -5128,7 +5134,7 @@ convertPemKeySync(pubKey: string | null, priKey: string | null): KeyPair
      
 同步获取指定数据，生成非对称密钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/C7AHlwNbTlGueIgd2fZZRA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/PMvKN90eSmmQIS5ASgX76A/note_3.0-zh-cn.png)       
        
 convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey()](#convertpemkey12)接口说明。
       
@@ -5247,7 +5253,7 @@ convertPemKeySync(pubKey: string | null, priKey: string | null, password: string
      
 解析密钥数据，生成非对称密钥对象。支持加密的私钥，同步传入私钥口令解密私钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/9Lyr_q70TtCqDnp6-cq3YA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/DDFCgWVJSC6BCSp5Sl_1LQ/note_3.0-zh-cn.png)       
        
 convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey()](#convertpemkey18)接口说明。
       
@@ -6412,7 +6418,7 @@ static genECCCommonParamsSpec(curveName: string): ECCCommonParamsSpec
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-  let ECCCommonParamsSpec = cryptoFramework.ECCKeyUtil.genECCCommonParamsSpec('NID_brainpoolP160r1');
+  let eccCommonParamsSpec = cryptoFramework.ECCKeyUtil.genECCCommonParamsSpec('NID_brainpoolP160r1');
   console.info('genECCCommonParamsSpec result: success.');
 } catch (err) {
   let e: BusinessError = err as BusinessError;
@@ -6428,7 +6434,7 @@ static convertPoint(curveName: string, encodedPoint: Uint8Array): Point
      
 根据椭圆曲线的曲线名，即相应的NID（Name Identifier），将指定的点数据转换为Point对象。当前支持压缩/非压缩格式的点数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Jk7MgHJBTjO0s0ZCW4-Ofw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/1Q2hdh6vQCymgNdbp_lPWg/note_3.0-zh-cn.png)       
        
 根据RFC5480规范中第2.2节的描述：
        
@@ -6896,7 +6902,7 @@ createCipher(transformation: string): Cipher
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/CTEzFrlvRH-hYRaepAaLvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/wMj8E44zQQ2qKkXMiBMpAA/note_3.0-zh-cn.png)       
        
 目前对称加解密中，PKCS #5和PKCS #7的实现相同，其padding长度和分组长度保持一致。在3DES中均按8字节填充，在AES中均按16字节填充。另有NoPadding表示不填充。
        
@@ -7380,11 +7386,11 @@ update(data: DataBlob, callback: AsyncCallback<DataBlob>): void
      
 必须在对[Cipher](#cipher)实例使用[init()](#init-1)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/SxL-vuGWTnWT00XK2FQr2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/PFLzBDPdSRSnS60qCUzvtA/note_3.0-zh-cn.png)       
        
         
 -          
-在进行对称加解密操作时，如果开发者对各个分组模式不够熟悉，建议对每次update和doFinal的结果进行判断，确保其不为null，并在结果不为null时取出数据进行拼接，形成完整的密文或明文。这是因选择的分组模式等各项规格可能对update和doFinal的结果产生影响。
+在进行对称加解密操作时，如果开发者对各个分组模式不够熟悉，建议对每次update和doFinal的结果进行判断，确保其不为null，并在结果不为null时取出数据进行拼接，形成完整的密文或明文。这是因为选择的分组模式等各项规格可能对update和doFinal的结果产生影响。
          
 例如，对于ECB和CBC模式，不论update传入的数据是否为分组长度的整数倍，都会以分组为单位进行加解密，并输出本次update新产生的加解密分组结果。
          
@@ -7480,7 +7486,7 @@ update(data: DataBlob): Promise<DataBlob>
      
 必须在对[Cipher](#cipher)实例使用[init()](#init-1)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/_Mu-auvxSq20BrJgQ_qb_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/mX-pIvRJRDuOmXGSkorHDw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -7724,7 +7730,7 @@ doFinal(data: DataBlob | null, callback: AsyncCallback<DataBlob>): void
      
 （2）在RSA、SM2非对称加解密中，doFinal加/解密本次传入的数据，使用callback异步回调函数获取加密或者解密数据。如果数据量较大，可以多次调用doFinal，拼接结果得到完整的明文/密文。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Ka6yRcOhS_qJKCaH34R1og/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/VYzEfVC0Q2-3UtY5BBpcEg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -7975,7 +7981,7 @@ authTag需要填入解密时的[GcmParamsSpec](#gcmparamsspec)或[CcmParamsSpec]
      
 （2）在RSA和SM2非对称加解密中，使用doFinal方法加解密传入的数据，并使用Promise异步回调获取加密或解密结果。如果数据量较大，可以多次调用doFinal，拼接结果以获得完整的明文或密文。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/TgABtXAxRuyi-EK14927oQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/EF6WpRzWQHKFKuSTjGNLsg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -8258,7 +8264,7 @@ async function cipherBySync() {
     let symKeyGenerator = cryptoFramework.createSymKeyGenerator('AES128');
     let cipher = cryptoFramework.createCipher('AES128|GCM|PKCS7');
     let symKey = await symKeyGenerator.generateSymKey();
-    await cipher.init(cryptoFramework.CryptoMode.ENCRYPT_MODE, symKey, gcmParams);
+    cipher.initSync(cryptoFramework.CryptoMode.ENCRYPT_MODE, symKey, gcmParams);
     let message = 'This is a test';
     let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
     let encryptUpdate = cipher.updateSync(plainText);
@@ -8277,7 +8283,7 @@ async function cipherBySync() {
      
 setCipherSpec(itemType: CipherSpecItem, itemValue: Uint8Array): void
      
-设置加解密参数。常用的加解密参数直接通过[createCipher()](#cryptoframeworkcreatecipher) 来指定，剩余参数通过本接口指定。当前只支持RSA算法。
+设置加解密参数。常用的加解密参数通过[createCipher()](#cryptoframeworkcreatecipher)指定，剩余参数通过本接口指定。当前只支持RSA算法。
      
 元服务API： 从API版本12开始，该接口支持在元服务中使用。
      
@@ -8468,7 +8474,7 @@ createSign(algName: string): Sign
           | 参数名          | 类型          | 必填          | 说明        
                       
           | algName          | string          | 是          |           
-指定签名算法：RSA、ECC、DSA、SM210+、Ed2551911+和ML-DSA26.0.0+。使用RSA PKCS #1模式时需设置摘要；使用RSA PSS模式时需设置摘要和掩码摘要。签名时，通过设置OnlySign参数可传入数据摘要仅作签名。
+指定签名算法：RSA、ECC、DSA、SM210+、Ed2551911+和ML-DSA（起始版本：26.0.0）。使用RSA PKCS #1模式时需设置摘要；使用RSA PSS模式时需设置摘要和掩码摘要。签名时，通过设置OnlySign参数可传入数据摘要仅作签名。
           
 支持的规格详见[签名验签规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-sign-sig-verify-overview)。
                  
@@ -8775,7 +8781,7 @@ update(data: DataBlob, callback: AsyncCallback<void>): void
      
 必须在对[Sign](#sign)实例使用[init()](#init-2)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/I2ExZJnNTsqcGGPqrsZ0gQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/hAWEPfG4TQaZR5SQorUYCw/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用update（即[init()](#init-2)完成后直接调用[sign()](#sign-1)）或多次调用update。
        
@@ -8853,7 +8859,7 @@ update(data: DataBlob): Promise<void>
      
 在使用本函数前，必须先使用[init()](#init-3)方法对[Sign](#sign)实例进行初始化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/YpH3yZ0kS02LyaHxdLrxmA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/RnBUHb0yQYihWAhKqgDZ7Q/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用update（即[init()](#init-3)完成后直接调用[sign()](#sign-2)）或多次调用update。
        
@@ -8939,7 +8945,7 @@ updateSync(data: DataBlob): void
      
 必须在对[Sign](#sign)实例使用[initSync()](#initsync12-1)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/deSFQyseSZCqM0OPn-cS2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/jdISH6viRkqzCJ8sbNhedw/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用updateSync（即[initSync()](#initsync12-1)完成后直接调用[signSync()](#signsync12)）或多次调用updateSync。
        
@@ -9890,7 +9896,7 @@ createVerify(algName: string): Verify
           | 参数名          | 类型          | 必填          | 说明        
                       
           | algName          | string          | 是          |           
-指定验签算法：RSA、ECC、DSA、SM210+、Ed2551911+和ML-DSA26.0.0+。使用RSA PKCS #1模式时需设置摘要；使用RSA PSS模式时需设置摘要和掩码摘要。使用RSA算法验签时，设置Recover参数可支持验签恢复。
+指定验签算法：RSA、ECC、DSA、SM210+、Ed2551911+和ML-DSA（起始版本：26.0.0）。使用RSA PKCS #1模式时需设置摘要；使用RSA PSS模式时需设置摘要和掩码摘要。使用RSA算法验签时，设置Recover参数可支持验签恢复。
           
 支持的规格详见[签名验签规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-sign-sig-verify-overview)。
                  
@@ -10187,7 +10193,7 @@ update(data: DataBlob, callback: AsyncCallback<void>): void
      
 必须在对[Verify](#verify)实例使用[init()](#init-4)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/OJ253PbkT-2JFlyY2GO16g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7ZawBg1gRXOgqyRuCwV4aA/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用update（即[init()](#init-4)完成后直接调用[verify()](#verify-1)）或多次调用update。
        
@@ -10265,7 +10271,7 @@ update(data: DataBlob): Promise<void>
      
 必须在对[Verify](#verify)实例使用[init()](#init-5)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/9doTirBmSDSg_SwkoqkhNQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/q6__jL0bRAm99Ebr9TVfjA/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用update（即[init()](#init-5)完成后直接调用[verify()](#verify-2)）或多次调用update。
        
@@ -10351,7 +10357,7 @@ updateSync(data: DataBlob): void
      
 必须在对[Verify](#verify)实例使用[initSync()](#initsync12-2)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/vRaQVhcpR6qo2JvxO5ofJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/DbStIwtVTeCWFSedbDAKCQ/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用updateSync（即[initSync()](#initsync12-2)完成后直接调用[verifySync()](#verifysync12)）或多次调用updateSync。
        
@@ -11011,7 +11017,7 @@ recover(signatureData: DataBlob): Promise<DataBlob | null>
      
 对数据进行签名恢复原始数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/19mKLekOTMGK5KsrwZ62Og/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Lq5o-g9JSZyFgkMmbsNIBg/note_3.0-zh-cn.png)       
        
         
 - 目前仅RSA支持。
@@ -11161,7 +11167,7 @@ recoverSync(signatureData: DataBlob): DataBlob | null
      
 对数据进行签名恢复原始数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/reEz7vvHTOCoMCal3CSfaw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Uw_7wy63SQ2ryAMRMACJsQ/note_3.0-zh-cn.png)       
        
         
 - 目前仅RSA支持。
@@ -11231,7 +11237,7 @@ Invalid function call.
      
 setVerifySpec(itemType: SignSpecItem, itemValue: number): void
      
-设置验签参数。常用的验签参数直接通过[createVerify()](#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
+设置验签参数。常用的验签参数通过[createVerify()](#cryptoframeworkcreateverify)指定，剩余参数通过本接口指定。
      
 支持RSA算法和SM2算法，从API版本11开始，支持SM2算法设置验签参数。
      
@@ -11297,7 +11303,7 @@ Parameter check failed.
      
 setVerifySpec(itemType: SignSpecItem, itemValue: number | Uint8Array): void
      
-设置验签参数。常用的验签参数直接通过[createVerify()](#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
+设置验签参数。常用的验签参数通过[createVerify()](#cryptoframeworkcreateverify)指定，剩余参数通过本接口指定。
      
 支持RSA算法和SM2算法，从API版本11开始，支持SM2算法设置验签参数。
      
@@ -11570,7 +11576,7 @@ createKeyAgreement(algName: string): KeyAgreement
           | 参数名          | 类型          | 必填          | 说明        
                       
           | algName          | string          | 是          |           
-指定密钥协商算法：目前仅支持ECDH，从API版本11开始，增加支持X25519和DH。
+指定密钥协商算法：支持ECDH密钥协商（字符串参数如"ECC256"等），自API版本11起还支持基于Curve25519的X25519密钥协商（字符串参数"X25519"）以及DH密钥协商（字符串参数如"DH_modp1536"、"DH"等）。
           
 支持的规格详见[密钥协商规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-agreement-overview)。
                  
@@ -12028,7 +12034,7 @@ update(input: DataBlob, callback: AsyncCallback<void>): void
      
 传入消息进行Md更新摘要状态。使用callback异步回调。update和digest为两段式接口，需要成组使用。其中digest必选，update可选。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/WZo0GenJSYCKGGYp4qUvYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/xfc9NCHaQD-f6E7bktmjgQ/note_3.0-zh-cn.png)       
        
 Md算法多次调用update更新的代码示例详见开发指导[分段摘要算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-message-digest#分段摘要算法)。
       
@@ -12096,7 +12102,7 @@ update(input: DataBlob): Promise<void>
      
 传入消息进行Md更新摘要状态。使用Promise异步回调。update和digest为两段式接口，需要成组使用。其中digest必选，update可选。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/B4i-EKWkQI2JXUbiF5wgVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/TFtlV75UTKGIo46gEzVH_A/note_3.0-zh-cn.png)       
        
 Md算法多次调用update更新的代码示例详见开发指导[分段摘要算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-message-digest#分段摘要算法)。
       
@@ -12168,7 +12174,7 @@ updateSync(input: DataBlob): void
      
 传入消息进行Md更新摘要状态，通过同步方式更新。updateSync和digestSync为两段式接口，需要成组使用。其中digestSync必选，updateSync可选。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/wN23TTa9TYG9PKMVRkut1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/W3j3wQLMRn20FtFl6iYdKg/note_3.0-zh-cn.png)       
        
 Md算法多次调用updateSync更新的代码示例详见开发指导[分段摘要算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-message-digest#分段摘要算法)。
       
@@ -12400,7 +12406,7 @@ JS示例：
 ```js
 import cryptoFramework from '@ohos.security.cryptoFramework';
 
-function StringToUint8Array(str) {
+function stringToUint8Array(str) {
     let arr = [];
     for (let i = 0, j = str.length; i < j; ++i) {
         arr.push(str.charCodeAt(i));
@@ -12408,27 +12414,25 @@ function StringToUint8Array(str) {
     return new Uint8Array(arr);
 }
 
-let plainText = "123456";
+let plainText = '123456';
 
 function mdTest() {
-    let inData = StringToUint8Array(plainText);
+    let inData = stringToUint8Array(plainText);
     let md = cryptoFramework.createMd('SHA256');
     console.info('createMd ' + typeof md);
 
     md.update({data: inData}, function (finishErr) {
         if (finishErr) {
-            console.error('Digest update failed. Code: ' + finishErr.code + " : " + finishErr.message);
-        } else {
-            console.info('Digest update successfully.');
+            console.error(`Digest update failed. Code: ${finishErr.code}, message: ${finishErr.message}`);
+            return;
         }
-    })
-
-    md.digest(function (finishErr, digestOutput){
-        if (finishErr) {
-            console.error('Digest failed. Code: ' + finishErr.code + " : " + finishErr.message);
-        } else {
-            console.info('Digest successfully:' + digestOutput);
-        }
+        md.digest(function (finishErr, digestOutput) {
+            if (finishErr) {
+                console.error(`Digest failed. Code: ${finishErr.code}, message: ${finishErr.message}`);
+            } else {
+                console.info('Digest successfully:' + digestOutput);
+            }
+        })
     })
 }
 
@@ -12557,7 +12561,7 @@ JS示例：
 ```js
 import cryptoFramework from '@ohos.security.cryptoFramework';
 
-function StringToUint8Array(str) {
+function stringToUint8Array(str) {
     let arr = [];
     for (let i = 0, j = str.length; i < j; ++i) {
         arr.push(str.charCodeAt(i));
@@ -12570,7 +12574,7 @@ function mdTestSync() {
     let message = 'mdTestMessage';
     try {
         let md = cryptoFramework.createMd(mdAlgName);
-        md.updateSync({ data: StringToUint8Array(message) });
+        md.updateSync({ data: stringToUint8Array(message) });
         let mdResult = md.digestSync();
         console.info('Digest successfully. result:' + mdResult.data);
         let mdLen = md.getMdLength();
@@ -12847,7 +12851,7 @@ init(key: SymKey, callback: AsyncCallback<void>): void
      
 使用对称密钥初始化Mac计算。使用callback异步回调。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Ceig0QyLTm6OQvtEOB4F2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/JvFK5tHMQ7-JCDtwUZyGAg/note_3.0-zh-cn.png)       
        
 建议通过[HMAC密钥生成规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#hmac)创建对称密钥生成器，调用[generateSymKey()](#generatesymkey)随机生成对称密钥或调用[convertKey()](#convertkey)传入与密钥规格长度一致的二进制密钥数据生成密钥。
        
@@ -13017,7 +13021,7 @@ update(input: DataBlob, callback: AsyncCallback<void>): void
      
 传入消息进行Mac更新消息认证码状态。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ZwCTEuwuTb6xGq9pcHJzrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hdo-ugP3SBW9wemn9YB4hg/note_3.0-zh-cn.png)       
        
 HMAC算法多次调用update更新的代码示例详见[消息认证码计算](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-compute-hmac#分段hmac)。
       
@@ -13077,7 +13081,7 @@ update(input: DataBlob): Promise<void>
      
 传入消息进行Mac更新消息认证码状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/MmhmePCdRtytDJIKtFT6ew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/um2lme4rSza6wkxGdNMW5w/note_3.0-zh-cn.png)       
        
 HMAC算法多次调用update更新的代码示例详见[消息认证码计算](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-compute-hmac#分段hmac)。
       
@@ -13145,7 +13149,7 @@ updateSync(input: DataBlob): void
      
 传入消息进行Mac更新消息认证码状态，通过同步方式获取结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/144PRgnATaafpwqEvX5TjA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/qkXw6ZTVRXuiKQN1dACoyw/note_3.0-zh-cn.png)       
        
 HMAC算法多次调用updateSync更新的代码示例详见[消息认证码计算](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-compute-hmac#分段hmac)。
       
@@ -13195,7 +13199,7 @@ HMAC算法多次调用updateSync更新的代码示例详见[消息认证码计�
      
 doFinal(callback: AsyncCallback<DataBlob>): void
      
-完成MAC计算并获取MAC计算结果。使用callback异步回调。
+完成MAC计算并获取结果。使用callback异步回调。
      
 元服务API： 从API版本12开始，该接口支持在元服务中使用。
      
@@ -13278,7 +13282,7 @@ function hmacByCallback() {
      
 doFinal(): Promise<DataBlob>
      
-完成MAC计算并获取MAC计算结果。使用Promise异步回调。
+完成MAC计算并获取结果。使用Promise异步回调。
      
 元服务API： 从API版本12开始，该接口支持在元服务中使用。
      
@@ -13347,7 +13351,7 @@ async function hmacByPromise() {
      
 doFinalSync(): DataBlob
      
-通过同步方式完成MAC计算并获取MAC计算结果。
+通过同步方式完成MAC计算并获取结果。
      
 元服务API： 从API版本12开始，该接口支持在元服务中使用。
      
@@ -13794,7 +13798,7 @@ function randTest() {
 
     rand.generateRandom(12, function (finishErr, randData) {
         if (finishErr) {
-            console.error('GenerateRandom failed. Code:' + finishErr.code + ' : ' + finishErr.message);
+            console.error(`GenerateRandom failed. Code: ${finishErr.code}, message: ${finishErr.message}`);
         } else {
             console.info('GenerateRandom successfully: ' + randData);
         }
@@ -14940,7 +14944,7 @@ encapsulateSync(pubKey: PubKey, ikme: Uint8Array | null): KemEncapResult
      
 以同步方式基于传入的公钥进行密钥封装。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/lbcrwA4RRIC4PJuFQTqHEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/iDcdXtaVQb21XBc2AqbRvg/note_3.0-zh-cn.png)       
        
 建议优先使用异步接口[encapsulate()](#encapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
       
@@ -15102,7 +15106,7 @@ decapsulateSync(priKey: PriKey, wrappedKey: Uint8Array): Uint8Array
      
 以同步方式基于传入的私钥和封装的密钥进行密钥解封装。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/A_fex9qQSpev2xVzdNPnZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Gk9pBt_QSvi15aUuH2NmBg/note_3.0-zh-cn.png)       
        
 建议优先使用异步接口[decapsulate()](#decapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
       

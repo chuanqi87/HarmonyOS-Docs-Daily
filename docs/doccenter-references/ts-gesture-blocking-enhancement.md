@@ -6,7 +6,7 @@
     
 为组件提供手势拦截能力，适用于嵌套滚动、父子组件手势协同、手势冲突处理等场景。开发者可根据需要，将系统内置手势和比其优先级高的手势做并行化处理，并动态控制手势事件的触发，从而更精细地管理手势响应顺序和交互行为。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/ouk2WZ3zSCSKke9XsoNy_Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/WFZEof6rTd2hpRBA6FkdVQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -610,7 +610,7 @@ struct FatherControlChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/d6M6U-P3T8-bFihnxO436g/zh-cn_image_0000002838485601.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FLH8QNYiRjauWUIUzpsmkw/zh-cn_image_0000002843779563.gif)
     
     
      []()[]()     
@@ -704,7 +704,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/EAWvSe35QIe4BOfy7J85Dw/zh-cn_image_0000002810365674.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/h5_Hy3ZHQVa9XALp3LOQQQ/zh-cn_image_0000002815739772.gif)
     
     
      []()[]()     
@@ -790,7 +790,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/G1Ba6wJKSg2TUSXZr4kdcw/zh-cn_image_0000002838525573.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/qD4vKfe2ToS7Rl8vp8T0XQ/zh-cn_image_0000002815579802.gif)
     
     
      []()[]()     
@@ -991,7 +991,7 @@ struct FatherControlChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/4N98LsfdSKu1USQ-j18moA/zh-cn_image_0000002810525670.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/2_soZJaZQkasqJCd4YMh-A/zh-cn_image_0000002843859545.gif)
     
     
      []()[]()     
@@ -1082,7 +1082,7 @@ struct TouchTestDoneExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/iF9d-rp1Sy2Q1gKbI6wCnQ/zh-cn_image_0000002838485603.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/syIV2vOKQPGvw2iOidU-qg/zh-cn_image_0000002843779565.gif)
     
     
      []()[]()     
@@ -1167,11 +1167,11 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/pDn7-yEERvq-_75yJMCt1g/zh-cn_image_0000002810365676.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fyHAoDEFSke774H3apH9Ig/zh-cn_image_0000002815739774.gif)
      
 示例对应的组件树如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/8kUh3pgLQvesvUc5S0kzEA/zh-cn_image_0000002838525575.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/RxF-A-3nTSuIY9fhLcEc7A/zh-cn_image_0000002815579804.png)
     
     
      []()[]()     
@@ -1312,4 +1312,4 @@ struct FatherControlChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/xjyvCaP5RJuHGhvjjl1Ayg/zh-cn_image_0000002838485601.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/L_acsEs3SBiPu8cm0wmItQ/zh-cn_image_0000002843779563.gif)

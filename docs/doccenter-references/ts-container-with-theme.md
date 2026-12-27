@@ -6,7 +6,7 @@
     
 WithTheme组件用于设置应用局部页面自定义主题风格，可设置子组件深浅色模式和自定义配色。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/tRLsbrxSTZy9z09ENnPW2A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/017asd9lSVaTRbpHPGRBTA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -125,7 +125,7 @@ type CustomTheme = import('../api/@ohos.arkui.theme').CustomTheme
      
 设置局部深浅色时，需要添加dark.json资源文件，深浅色模式才会生效。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/cKt7w1P1TpawIlMkiIWBtA/zh-cn_image_0000002810366192.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/7HNaqThKSDqCyh67VQRYnw/zh-cn_image_0000002815740290.png)
      
 dark.json数据示例：
      
@@ -198,7 +198,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/iV9aP_EsR4efb9lBIw4hFw/zh-cn_image_0000002838526091.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ZdQnA_QbTUCneiFGE0DWqw/zh-cn_image_0000002815580320.png)
     
     
      []()[]()     
@@ -286,4 +286,4 @@ struct IndexPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/flD8p-Q_SZStvfKEfxWNmw/zh-cn_image_0000002810526188.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/wEn87R32TlSEzu0RkW5zFw/zh-cn_image_0000002843860063.gif)

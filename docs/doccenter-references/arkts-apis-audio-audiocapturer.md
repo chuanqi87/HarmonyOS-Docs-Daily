@@ -8,7 +8,7 @@
     
 在使用AudioCapturer的接口之前，需先通过[createAudioCapturer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-f#audiocreateaudiocapturer8)获取AudioCapturer实例。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/1fAq_H1VQOmKYCjrO4uUFw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/hwgfeNxgSQSWsUGx2_JnCg/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -983,15 +983,25 @@ console.info(`Info streamId: ${info.streamId}`);
 console.info(`Info source: ${info.capturerInfo.source}`);
 console.info(`Info capturerFlags: ${info.capturerInfo.capturerFlags}`);
 console.info(`Info muted: ${info.muted}`);
-console.info(`Info type: ${info.deviceDescriptors[0].deviceType}`);
-console.info(`Info role: ${info.deviceDescriptors[0].deviceRole}`);
-console.info(`Info name: ${info.deviceDescriptors[0].name}`);
-console.info(`Info address: ${info.deviceDescriptors[0].address}`);
-console.info(`Info samplerates: ${info.deviceDescriptors[0].sampleRates[0]}`);
-console.info(`Info channelcounts: ${info.deviceDescriptors[0].channelCounts[0]}`);
-console.info(`Info channelmask: ${info.deviceDescriptors[0].channelMasks[0]}`);
-if (info.deviceDescriptors[0].encodingTypes) {
-  console.info(`Device encodingTypes: ${info.deviceDescriptors[0].encodingTypes[0]}`);
+if (info.deviceDescriptors.length > 0) {
+  console.info(`Info type: ${info.deviceDescriptors[0].deviceType}`);
+  console.info(`Info role: ${info.deviceDescriptors[0].deviceRole}`);
+  console.info(`Info name: ${info.deviceDescriptors[0].name}`);
+  console.info(`Info address: ${info.deviceDescriptors[0].address}`);
+  if (info.deviceDescriptors[0].sampleRates?.length) {
+    console.info(`Info samplerates: ${info.deviceDescriptors[0].sampleRates[0]}`);
+  }
+  if (info.deviceDescriptors[0].channelCounts?.length) {
+    console.info(`Info channelcounts: ${info.deviceDescriptors[0].channelCounts[0]}`);
+  }
+  if (info.deviceDescriptors[0].channelMasks?.length) {
+    console.info(`Info channelmask: ${info.deviceDescriptors[0].channelMasks[0]}`);
+  }
+  if (info.deviceDescriptors[0].encodingTypes?.length) {
+    console.info(`Device encodingTypes: ${info.deviceDescriptors[0].encodingTypes[0]}`);
+  }
+} else {
+  console.error('getCurrentAudioCapturerChangeInfo: no device descriptors');
 }
 ```
     
@@ -1817,7 +1827,7 @@ setMuteHint(mute: boolean): Promise<void>
      
 应用将当前录音流的自身静音状态传递给系统音频模块。该接口不会触发录音流静音，当前仅在部分PC/2in1设备上用于优化设备功耗。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/In0K8pjTRjC_xnj7q3hqSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/2ZAJvjCrT4yrzP4LK9TzzQ/note_3.0-zh-cn.png)       
        
         
 - 该接口用于向系统音频模块上报应用自身的静音状态，不会改变录音流的实际静音状态。
@@ -1885,7 +1895,7 @@ read(size: number, isBlockingRead: boolean, callback: AsyncCallback<ArrayBuffer>
      
 读入缓冲区。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/3LCZKc6gQdeVihTAbc1QAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/jNGBKbQ7SyWUH3X84kDFrA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 11开始废弃，建议使用[on('readData')](#onreaddata11)替代。
       
@@ -1934,7 +1944,7 @@ read(size: number, isBlockingRead: boolean): Promise<ArrayBuffer>
      
 读入缓冲区。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/aBCVnN-MRTe3EYQhIy-03g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/RHwiE8wBTYCYYeNflcD9Pg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 11开始废弃，建议使用[on('readData')](#onreaddata11)替代。
       
@@ -1989,7 +1999,7 @@ setIndependentAudioSessionStrategy(strategy: AudioSessionStrategy, behavior: num
      
 设置独立的音频会话策略和行为参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/vADXDYgiSTGyGEsHGg1pBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/PKTvGzh1R4-bYB56dx7Euw/note_3.0-zh-cn.png)       
        
 当音频采集器在运行状态时调用此接口后，必须重新调用接口[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiocapturer#start8)使其生效。
       
@@ -2049,7 +2059,7 @@ setNoiseReductionMode(noiseReductionMode: NoiseReductionMode): void
      
 设置当前录音流的降噪模式。建议先调用[getSupportedNoiseReductionModes](#getsupportednoisereductionmodes)获取当前录音流支持的降噪模式后，再通过本接口进行设置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/aOPr1wAZSlWqwXaHV1wu5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/NgCGLsCES6-0PwToTllSRA/note_3.0-zh-cn.png)       
        
         
 - 当前仅支持使用[SourceType.SOURCE_TYPE_VOICE_MESSAGE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#sourcetype8)创建的录音流进行降噪模式设置，其他录音流默认仅支持[NoiseReductionMode.FIDELITY](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#noisereductionmode)。
@@ -2153,7 +2163,7 @@ getSupportedNoiseReductionModes(): Array<NoiseReductionMode>
      
 获取当前设备支持的录音降噪模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/0UrOKqoJRPGsbxG-3sJ52g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ug2HR6veQ3SB6TgA_9B4nw/note_3.0-zh-cn.png)       
        
         
 - 当前仅使用[SourceType.SOURCE_TYPE_VOICE_MESSAGE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#sourcetype8)创建的录音流会根据设备平台查询支持的降噪模式，其他录音流默认仅返回[NoiseReductionMode.FIDELITY](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#noisereductionmode)。

@@ -13,7 +13,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/poX8X-keRZWIKnuvbnkRaw/zh-cn_image_0000002810524854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/BOT55KxYSj-4EG0c2NaXGg/zh-cn_image_0000002815738956.png)
      
       
 -        
@@ -21,7 +21,7 @@
       
       
 -        
-游戏调用[OH_GameDevice_RegisterDeviceMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_registerdevicemonitor)接口注册设备状态变化事件监听。
+游戏调用[OH_GameDevice_RegisterDeviceMonitor()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_registerdevicemonitor)接口注册设备状态变化事件监听。
       
       
 -        
@@ -37,7 +37,7 @@ Game Controller Kit向游戏反馈设备状态变化。
       
       
 -        
-游戏调用[OH_GameDevice_GetAllDeviceInfos](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_getalldeviceinfos)接口向Game Controller Kit查询所有在线的游戏设备信息。
+游戏调用[OH_GameDevice_GetAllDeviceInfos()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_getalldeviceinfos)接口向Game Controller Kit查询所有在线的游戏设备信息。
       
       
 -        
@@ -45,7 +45,7 @@ Game Controller Kit从终端系统获取所有在线的游戏设备信息。
       
       
 -        
-如果不再需要订阅，游戏可以调用[OH_GameDevice_UnregisterDeviceMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_unregisterdevicemonitor)接口取消设备状态变化事件监听。
+如果不再需要订阅，游戏可以调用[OH_GameDevice_UnregisterDeviceMonitor()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_unregisterdevicemonitor)接口取消设备状态变化事件监听。
       
      
     
@@ -91,7 +91,7 @@ target_link_libraries(entry PUBLIC libohgame_controller.z.so)
      []()[]()     
 #### [h2]注册设备上下线监听
      
-调用[OH_GameDevice_RegisterDeviceMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_registerdevicemonitor)接口注册设备状态变化监听，获取设备上下线的回调通知。
+调用[OH_GameDevice_RegisterDeviceMonitor()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_registerdevicemonitor)接口注册设备状态变化监听，获取设备上下线的回调通知。
      
 ```
 int32_t DeviceApi::RegisterDeviceMonitor()
@@ -122,7 +122,7 @@ void DeviceApi::OnDeviceChanged(const struct GameDevice_DeviceEvent *deviceEvent
      []()[]()     
 #### [h2]取消注册设备上下线监听
      
-如果不再需要订阅，可以调用[OH_GameDevice_UnregisterDeviceMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_unregisterdevicemonitor)接口取消设备状态变化事件的监听。
+如果不再需要订阅，可以调用[OH_GameDevice_UnregisterDeviceMonitor()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_unregisterdevicemonitor)接口取消设备状态变化事件的监听。
      
 ```
 int32_t DeviceApi::UnregisterDeviceMonitor()
@@ -141,7 +141,7 @@ int32_t DeviceApi::UnregisterDeviceMonitor()
      []()[]()     
 #### [h2]查询所有在线设备
      
-调用[OH_GameDevice_GetAllDeviceInfos](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_getalldeviceinfos)接口，查询所有在线游戏设备的信息。
+调用[OH_GameDevice_GetAllDeviceInfos()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_getalldeviceinfos)接口，查询所有在线游戏设备的信息。
      
 ```
 GameController_ErrorCode DeviceApi::DoQueryAllDeviceInfos()

@@ -95,4 +95,4 @@ cloudFunction.call({
 -        
 打开entry的“Run/Debug Configurations”窗口，勾选“Allow multiple instances”。若未勾选，启动entry调试任务时，系统会终止云函数调试进程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/VuIOz3CQT36jXTtvr2Za9Q/zh-cn_image_0000002838484763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/zHswst03S6WUVdN7RLvzIA/zh-cn_image_0000002815578962.png)

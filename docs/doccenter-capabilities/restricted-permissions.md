@@ -9,7 +9,7 @@
      
 当前仅少量符合特殊场景的应用可在通过审批后，使用受限权限，其申请方式请参考：[申请使用受限权限（ACL权限）](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section109611630104318)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rNJekNzNRP-Fzv_Y2LL5LQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/dVctUuAaQmWDS-4a9UH3BQ/note_3.0-zh-cn.png)       
        
 受限权限（ACL权限）的不当使用会严重影响消费者使用体验，请在申请阶段如实填写业务使用场景并按要求提交相关举证材料。
        
@@ -33,7 +33,7 @@
 - 当前仅PC/2in1设备应用可申请此权限。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/4H7a6yDcTNqmDoIhekcdRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/qEAcS7kRRB2UjaNWHQS1RQ/note_3.0-zh-cn.png)       
        
 应用基于悬浮窗提供的窗口界面，必须向用户提供退出窗口的方式。
       
@@ -337,7 +337,7 @@
 -        
 PC/2in1设备上的应用均可申请。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/eXZ0mIYYQDeIXbQTqhQb9A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/iWdv-FWRS8uqeo8g3_ZFHw/note_3.0-zh-cn.png)         
          
           
 - 在PC/2in1设备上，应用首次申请剪贴板权限时，不会向用户弹窗申请，系统将默认授予“允许”。但用户可以在“设置 > 隐私与安全”的页面中修改授权方式。
@@ -397,7 +397,7 @@ PC/2in1设备上的应用均可申请。
      
 允许应用支持持久化访问文件Uri。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/E_H5V-LhR4ayxM7Mjnm9wQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/w4SWeOAlRfWM5xpwtI2hPA/note_3.0-zh-cn.png)       
        
 在API版本12，该权限等级变更为normal。
        
@@ -641,7 +641,7 @@ PC/2in1设备上的应用均可申请。
      
 以上两种场景因性能原因需要启用即时编译（JIT）提升脚本执行效率时，可申请此权限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/IhAGdiHORAm9uu9VJ2gGPw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/e7s2hcAOTcCOXMgqnXdf-w/caution_3.0-zh-cn.png)       
        
 使用该权限时，如果用户开启了坚盾守护模式，系统将禁止应用申请匿名可写可执行内存；应用需考虑该情况的适配，确保应用稳定运行、不会闪退。
       
@@ -815,7 +815,21 @@ PC/2in1设备上的应用均可申请。
      
 可申请此权限的特殊场景与功能：
      
-仅当应用为UAD（User as Developer）应用可申请此权限。
+      
+-        
+仅用于 BYOD（Bring Your Own Device）场景下对员工个人设备进行有限管控：应用对个人手机、平板、PC/2in1执行企业安全限制策略，例如禁用相机、禁止 USB 拷贝，BYOD项目申请流程参考：[如何使用BYOD项目管理](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-osnext-byod-0000002502386967)。
+      
+      
+-        
+申请本权限前需先申请并获取[ohos.permission.START_PROVISIONING_MESSAGE](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionstart_provisioning_message)权限。
+      
+      
+-        
+针对使用MDM应用管理单位配发设备的场景，请申请[ohos.permission.ENTERPRISE_MANAGE_RESTRICTIONS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-mdm-apps#ohospermissionenterprise_manage_restrictions)权限。
+      
+     
+     
+申请主体要求： 仅限中国大陆地区已完成实名认证的企业开发者账号。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
@@ -837,7 +851,9 @@ PC/2in1设备上的应用均可申请。
      
 可申请此权限的特殊场景与功能：
      
-仅当应用为UAD（User as Developer）应用可申请此权限。
+仅用于 BYOD（Bring Your Own Device）场景下管理设备的应用，BYOD项目申请流程参考：[如何使用BYOD项目管理](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-osnext-byod-0000002502386967)。
+     
+申请主体要求： 仅限中国大陆地区已完成实名认证的企业开发者账号。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
@@ -1071,7 +1087,7 @@ PC/2in1设备上的应用均可申请。
      
 面向非标外设扩展增强能力开放场景。 申请要求：绑定应用和驱动应用所属必须是同一个主体； 场景举例：厂商私有非标HID外设增强能力开放场景。如：手写板快捷键定制、压感/绘图区域设置、扩展增强能力设置、鼠标灯光效果设置、鼠标扩展按键定制、DPI及X/Y轴等高阶能力设置，或Ukey等私有外设。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/UitsgzfCTV6F5dtA2AhCMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/PBEaQDd1Quqp7281ZTScMw/note_3.0-zh-cn.png)       
        
 申请方式请参考：[外设驱动访问权限申请指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/driverextensin-permission-request)。
       
@@ -1173,7 +1189,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 当元服务小游戏需要调整存储空间大小时可申请。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/jmu9-nr_TSWkeeDAog0I0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/eD7Ld1tLTtO67TC4n-QLYA/note_3.0-zh-cn.png)       
        
 仅元服务小游戏可申请，申请方式请参考：[存储空间管理服务](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-minigame-acl-and-ability-0000002425276004#section17374114165216)。
       
@@ -2663,7 +2679,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
 - 应用需要在开发者模式下且本地调试时，需要通过aa工具调测应用。
      
      
-申请主体要求： 仅限中国大陆地区完成实名认证的个人开发者帐号、企业开发者帐号。
+申请主体要求： 仅限中国大陆地区完成实名认证的个人开发者账号、企业开发者账号。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      

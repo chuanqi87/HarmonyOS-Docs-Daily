@@ -76,7 +76,7 @@
           | [ContentEmbed_ErrorCode OH_ContentEmbed_CreateContentEmbedInfo(ContentEmbed_Info **info)](#oh_contentembed_createcontentembedinfo)          | -          |           
 创建[ContentEmbed_Info](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-info)实例。
           
-开发者可通过[OH_ContentEmbed_DestroyContentEmbedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroycontentembedinfo)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyContentEmbedInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroycontentembedinfo)销毁实例，以避免内存泄漏。
                  
         
           | [ContentEmbed_ErrorCode OH_ContentEmbed_DestroyContentEmbedInfo(ContentEmbed_Info *info)](#oh_contentembed_destroycontentembedinfo)          | -          | 销毁[ContentEmbed_Info](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-info)实例。        
@@ -90,7 +90,7 @@
           | [ContentEmbed_ErrorCode OH_ContentEmbed_CreateContentEmbedFormat(ContentEmbed_Format **format)](#oh_contentembed_createcontentembedformat)          | -          |           
 创建[ContentEmbed_Format](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-format)实例。
           
-开发者可通过[OH_ContentEmbed_DestroyContentEmbedFormat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroycontentembedformat)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyContentEmbedFormat()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroycontentembedformat)销毁实例，以避免内存泄漏。
                  
         
           | [ContentEmbed_ErrorCode OH_ContentEmbed_DestroyContentEmbedFormat(ContentEmbed_Format *format)](#oh_contentembed_destroycontentembedformat)          | -          | 销毁[ContentEmbed_Format](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-format)实例。        
@@ -108,7 +108,7 @@
           | [ContentEmbed_ErrorCode OH_ContentEmbed_CreateExtensionProxy(ContentEmbed_Document *document, ContentEmbed_ExtensionProxy **proxy, void *contextPtr)](#oh_contentembed_createextensionproxy)          | -          |           
 创建[ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy)实例。
           
-开发者可通过[OH_ContentEmbed_DestroyExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroyextensionproxy)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyExtensionProxy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroyextensionproxy)销毁实例，以避免内存泄漏。
                  
         
           | [ContentEmbed_ErrorCode OH_ContentEmbed_DestroyExtensionProxy(ContentEmbed_ExtensionProxy *proxy)](#oh_contentembed_destroyextensionproxy)          | -          | 销毁[ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy)实例。        
@@ -116,25 +116,25 @@
           | [typedef void (*OH_ContentEmbed_ClientCallbackOnUpdateFunc)(ContentEmbed_ExtensionProxy *proxy)](#oh_contentembed_clientcallbackonupdatefunc)          | OH_ContentEmbed_ClientCallbackOnUpdateFunc          |           
 OE文档更新时通知客户端的回调函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnUpdateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronupdatefunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnUpdateFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronupdatefunc)将此函数注册到客户端OE对象。
                  
         
           | [typedef void (*OH_ContentEmbed_ClientCallbackOnErrorFunc)(ContentEmbed_ExtensionProxy *proxy, ContentEmbed_ErrorCode error)](#oh_contentembed_clientcallbackonerrorfunc)          | OH_ContentEmbed_ClientCallbackOnErrorFunc          |           
 OE文档错误时通知客户端的回调函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnErrorFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronerrorfunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnErrorFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronerrorfunc)将此函数注册到客户端OE对象。
                  
         
           | [typedef void (*OH_ContentEmbed_ClientCallbackOnEditingFinishedFunc)(ContentEmbed_ExtensionProxy *proxy, bool dataModified)](#oh_contentembed_clientcallbackoneditingfinishedfunc)          | OH_ContentEmbed_ClientCallbackOnEditingFinishedFunc          |           
 OE文档编辑完成时通知客户端的回调函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeroneditingfinishedfunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeroneditingfinishedfunc)将此函数注册到客户端OE对象。
                  
         
           | [typedef void (*OH_ContentEmbed_ClientCallbackOnExtensionStoppedFunc)(ContentEmbed_ExtensionProxy *proxy)](#oh_contentembed_clientcallbackonextensionstoppedfunc)          | OH_ContentEmbed_ClientCallbackOnExtensionStoppedFunc          |           
 OE Extension停止时回调函数类型。
           
-开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronextensionstoppedfunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronextensionstoppedfunc)将此函数注册到客户端OE对象。
                  
         
           | [ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_RegisterOnUpdateFunc(ContentEmbed_ExtensionProxy *proxy, OH_ContentEmbed_ClientCallbackOnUpdateFunc onUpdateFunc)](#oh_contentembed_proxy_registeronupdatefunc)          | -          | 向客户端OE对象注册OE文档更新时的回调函数。        
@@ -160,9 +160,9 @@ OE Extension停止时回调函数类型。
           | [ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_GetDocument(ContentEmbed_ExtensionProxy *proxy, ContentEmbed_Document **ceDocument)](#oh_contentembed_proxy_getdocument)          | -          |           
 从客户端OE对象获取其关联的OE文档对象。
           
-该OE文档对象通过[OH_ContentEmbed_CreateDocumentByOEid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyoeid)、[OH_ContentEmbed_CreateDocumentByFile](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyfile)或[OH_ContentEmbed_LoadDocumentFromFile](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_loaddocumentfromfile)方式创建。
+该OE文档对象通过[OH_ContentEmbed_CreateDocumentByOEid()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyoeid)、[OH_ContentEmbed_CreateDocumentByFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyfile)或[OH_ContentEmbed_LoadDocumentFromFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_loaddocumentfromfile)方式创建。
           
-当该OE文档不再需要时，应调用[OH_ContentEmbed_DestroyDocument](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_destroydocument)将其销毁。
+当该OE文档不再需要时，应调用[OH_ContentEmbed_DestroyDocument()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_destroydocument)将其销毁。
                  
              
      
@@ -183,7 +183,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateContentEmbedInfo(ContentEmbed_Info 
      
 创建[ContentEmbed_Info](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-info)实例。
      
-开发者可通过[OH_ContentEmbed_DestroyContentEmbedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroycontentembedinfo)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyContentEmbedInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroycontentembedinfo)销毁实例，以避免内存泄漏。
      
 起始版本： 24
      
@@ -411,7 +411,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateContentEmbedFormat(ContentEmbed_For
      
 创建[ContentEmbed_Format](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-format)实例。
      
-开发者可通过[OH_ContentEmbed_DestroyContentEmbedFormat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroycontentembedformat)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyContentEmbedFormat()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroycontentembedformat)销毁实例，以避免内存泄漏。
      
 起始版本： 24
      
@@ -654,7 +654,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_GetIconFromFormat(const ContentEmbed_Form
           | [OH_PixelmapNative](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-oh-pixelmapnative) **icon          |           
 输出参数。用于存储图标的[OH_PixelmapNative](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-oh-pixelmapnative)实例指针。
           
-开发者需要调用[OH_PixelmapNative_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapnative_destroy)销毁，以避免内存泄漏。
+开发者需要调用[OH_PixelmapNative_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapnative_destroy)销毁，以避免内存泄漏。
                  
              
      
@@ -727,7 +727,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateExtensionProxy(ContentEmbed_Documen
      
 创建[ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy)实例。
      
-开发者可通过[OH_ContentEmbed_DestroyExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroyextensionproxy)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyExtensionProxy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_destroyextensionproxy)销毁实例，以避免内存泄漏。
      
 起始版本： 24
      
@@ -823,7 +823,7 @@ typedef void (*OH_ContentEmbed_ClientCallbackOnUpdateFunc)(ContentEmbed_Extensio
      
 OE文档更新时通知客户端的回调函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnUpdateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronupdatefunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnUpdateFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronupdatefunc)将此函数注册到客户端OE对象。
      
 起始版本： 24
      
@@ -849,7 +849,7 @@ typedef void (*OH_ContentEmbed_ClientCallbackOnErrorFunc)(ContentEmbed_Extension
      
 OE文档错误时通知客户端的回调函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnErrorFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronerrorfunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnErrorFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronerrorfunc)将此函数注册到客户端OE对象。
      
 起始版本： 24
      
@@ -877,7 +877,7 @@ typedef void (*OH_ContentEmbed_ClientCallbackOnEditingFinishedFunc)(ContentEmbed
      
 OE文档编辑完成时通知客户端的回调函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeroneditingfinishedfunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeroneditingfinishedfunc)将此函数注册到客户端OE对象。
      
 起始版本： 24
      
@@ -905,7 +905,7 @@ typedef void (*OH_ContentEmbed_ClientCallbackOnExtensionStoppedFunc)(ContentEmbe
      
 OE Extension停止时回调函数类型。
      
-开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronextensionstoppedfunc)将此函数注册到客户端OE对象。
+开发者需要实现此函数并通过[OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_proxy_registeronextensionstoppedfunc)将此函数注册到客户端OE对象。
      
 起始版本： 24
      
@@ -941,7 +941,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_RegisterOnUpdateFunc(ContentEmbed_E
                       
           | [ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy) *proxy          | 指向[ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy)对象的指针。        
         
-          | [OH_ContentEmbed_ClientCallbackOnUpdateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonupdatefunc) onUpdateFunc          | 要注册的[OH_ContentEmbed_ClientCallbackOnUpdateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonupdatefunc)回调函数。        
+          | [OH_ContentEmbed_ClientCallbackOnUpdateFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonupdatefunc) onUpdateFunc          | 要注册的[OH_ContentEmbed_ClientCallbackOnUpdateFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonupdatefunc)回调函数。        
              
      
      
@@ -987,7 +987,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_RegisterOnErrorFunc(ContentEmbed_Ex
                       
           | [ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy) *proxy          | 指向[ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy)对象的指针。        
         
-          | [OH_ContentEmbed_ClientCallbackOnErrorFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonerrorfunc) onErrorFunc          | 要注册的[OH_ContentEmbed_ClientCallbackOnErrorFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonerrorfunc)回调函数。        
+          | [OH_ContentEmbed_ClientCallbackOnErrorFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonerrorfunc) onErrorFunc          | 要注册的[OH_ContentEmbed_ClientCallbackOnErrorFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonerrorfunc)回调函数。        
              
      
      
@@ -1033,7 +1033,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc(Conte
                       
           | [ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy) *proxy          | 指向[ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy)对象的指针。        
         
-          | [OH_ContentEmbed_ClientCallbackOnEditingFinishedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackoneditingfinishedfunc) onEditingFinishedFunc          | 要注册的[OH_ContentEmbed_ClientCallbackOnEditingFinishedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackoneditingfinishedfunc)回调函数。        
+          | [OH_ContentEmbed_ClientCallbackOnEditingFinishedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackoneditingfinishedfunc) onEditingFinishedFunc          | 要注册的[OH_ContentEmbed_ClientCallbackOnEditingFinishedFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackoneditingfinishedfunc)回调函数。        
              
      
      
@@ -1079,7 +1079,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc(Cont
                       
           | [ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy) *proxy          | 指向[ContentEmbed_ExtensionProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-contentembed-contentembed-extensionproxy)对象的指针。        
         
-          | [OH_ContentEmbed_ClientCallbackOnExtensionStoppedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonextensionstoppedfunc) onExtensionStoppedFunc          | 要注册的[OH_ContentEmbed_ClientCallbackOnExtensionStoppedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonextensionstoppedfunc)回调函数。        
+          | [OH_ContentEmbed_ClientCallbackOnExtensionStoppedFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonextensionstoppedfunc) onExtensionStoppedFunc          | 要注册的[OH_ContentEmbed_ClientCallbackOnExtensionStoppedFunc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-proxy-h#oh_contentembed_clientcallbackonextensionstoppedfunc)回调函数。        
              
      
      
@@ -1236,7 +1236,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_GetSnapshot(ContentEmbed_ExtensionP
           | [OH_PixelmapNative](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-oh-pixelmapnative) **snapshot          |           
 输出参数。用于存储文档快照的[OH_PixelmapNative](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-oh-pixelmapnative)实例指针。
           
-开发者需要调用[OH_PixelmapNative_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapnative_destroy)销毁，以避免内存泄漏。
+开发者需要调用[OH_PixelmapNative_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapnative_destroy)销毁，以避免内存泄漏。
                  
              
      
@@ -1425,9 +1425,9 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Proxy_GetDocument(ContentEmbed_ExtensionP
      
 从客户端OE对象获取其关联的OE文档对象。
      
-该OE文档对象通过[OH_ContentEmbed_CreateDocumentByOEid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyoeid)、[OH_ContentEmbed_CreateDocumentByFile](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyfile)或[OH_ContentEmbed_LoadDocumentFromFile](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_loaddocumentfromfile)方式创建。
+该OE文档对象通过[OH_ContentEmbed_CreateDocumentByOEid()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyoeid)、[OH_ContentEmbed_CreateDocumentByFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_createdocumentbyfile)或[OH_ContentEmbed_LoadDocumentFromFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_loaddocumentfromfile)方式创建。
      
-当该OE文档不再需要时，应调用[OH_ContentEmbed_DestroyDocument](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_destroydocument)将其销毁。
+当该OE文档不再需要时，应调用[OH_ContentEmbed_DestroyDocument()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-content-embed-document-h#oh_contentembed_destroydocument)将其销毁。
      
 起始版本： 24
      

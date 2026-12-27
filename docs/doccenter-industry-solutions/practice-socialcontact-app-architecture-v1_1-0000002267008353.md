@@ -7,9 +7,6 @@
  
  
  
-- [通讯录管理解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/contracts-0000002289306481)
- 
- 
 - [消息对话解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/chat_unread_reminder-0000002282675266)
  
  

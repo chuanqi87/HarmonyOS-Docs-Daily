@@ -9,11 +9,7 @@
 
 实现标题栏颜色渐变，导致标题栏内部的控件不展示。
  
-如下所示，页面上滑过程中，标题栏会逐渐透明，导致标题栏组件中头像图片和扫一扫图片也不显示。
- 
-问题效果预览：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/x_92uGjBSh2Xod-JUTwv7g/zh-cn_image_0000002793380211.png)
+即页面上滑过程中，标题栏会逐渐透明，导致标题栏组件中头像图片和扫一扫图片也不显示。
  
 问题代码示例参考如下：
  
@@ -248,7 +244,3 @@ struct tabTopScroll {
   }
 }
 ```
- 
-解决后效果如图：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qibzkmbcRZmhu6RWRqLDHQ/zh-cn_image_0000002764141826.png)

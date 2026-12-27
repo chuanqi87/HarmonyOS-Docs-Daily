@@ -9,7 +9,7 @@ Q：实况窗有哪些支持对接的场景？以及如何申请？
 A：具体说明如下：
  
 
-- [Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-introduction)支持应用将订单或者服务的实时状态信息变化在设备的关键界面展示，并对展示信息的生命周期、用户界面UI效果等进行管理。实况窗目前为Beta阶段，优先对满足场景准入原则和适用范围的应用开放申请。[实况窗支持对接的场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-introduction#实况窗支持对接的场景)主要有出行打车、即时配送、运动锻炼、导航等。
+- [Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-introduction)支持应用将订单或者服务的实时状态信息变化在设备的关键界面展示，并对展示信息的生命周期、用户界面UI效果等进行管理。实况窗目前为Beta阶段，优先对满足场景准入原则和适用范围的应用开放申请。[实况窗支持对接的场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-introduction#实况窗支持对接的场景)主要有出行打车、即时配送、运动锻炼、导航、课程提醒等。
 
 - 实况窗权益需要开发者根据业务场景，同时满足[实况窗设计规范](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-design-formula)，在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)申请，具体申请方法参考[申请实况窗正式权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-formal-authority)。
 

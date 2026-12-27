@@ -6,7 +6,7 @@
 
 通过不同的uri访问不同的页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/gWbGV0LBTkanQrZou3K5BA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/tXHRlCmrTO2CyDdUIdfcQw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -81,7 +81,7 @@ class B{
 export default new B()
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/hOh3gDMaTXGcGA1ey_XtAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Uj73rUVDT_K2A5UiD5lW1w/note_3.0-zh-cn.png) 
  
 页面路由栈支持的最大Page数量为32。
   
@@ -217,7 +217,7 @@ class H{
 export default new H()
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/YdSmu-pOScS1JIONeRmoTA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/wFga6IklRMGOO4CScrCTiQ/note_3.0-zh-cn.png) 
  
 示例中的uri字段是页面路由，由配置文件中的pages列表指定。
   
@@ -723,4 +723,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/DKt-E-iaTuail07LaBEg4g/zh-cn_image_0000002838525431.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6M-Pu4KTSCezaxnIc33VUg/zh-cn_image_0000002815579660.gif)

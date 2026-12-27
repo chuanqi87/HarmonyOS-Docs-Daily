@@ -6,7 +6,7 @@
     
 本文档汇总ArkUI开发中的公共枚举，供开发者查询枚举值的含义和适用场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Qgx9O-Y1SPOygmpHkSWMWQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/R-FuI6_nR3696dzIGCo9mw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持，后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -489,27 +489,27 @@
                
           | 名称          | 值          | 说明        
                       
-          | Black          | 0x000000          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/FK_MRIzCRnuiV0Gdz5hLlw/zh-cn_image_0000002810526282.png)        
+          | Black          | 0x000000          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/mgMPovWgSW6EWhGjfCUtVQ/zh-cn_image_0000002843860157.png)        
         
-          | Blue          | 0x0000ff          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/J9QtBbpnRGSrgE2_VhSwLQ/zh-cn_image_0000002838486215.png)        
+          | Blue          | 0x0000ff          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/IeRboblVRcSVNqikhlH7NQ/zh-cn_image_0000002843780177.png)        
         
-          | Brown          | 0xa52a2a          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/fqXP7ThUSbmjtI-4mjHC9Q/zh-cn_image_0000002810366288.png)        
+          | Brown          | 0xa52a2a          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/86I0PhLLRUmR0VbQvuZjiA/zh-cn_image_0000002815740388.png)        
         
-          | Gray          | 0x808080          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Kfrvf7MBSZC9i8SloiSPtg/zh-cn_image_0000002838526187.png)        
+          | Gray          | 0x808080          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/4YDZq8kpRrCcjKLyST6xzg/zh-cn_image_0000002815580418.png)        
         
-          | Grey          | 0x808080          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/CxqekwPwRwm6JiOV-ueTpw/zh-cn_image_0000002838526187.png)        
+          | Grey          | 0x808080          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/W7X-UqyMQC27_zXx-k6zrw/zh-cn_image_0000002815580418.png)        
         
-          | Green          | 0x008000          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/s5X9UbLlQLedhj9q19TkbA/zh-cn_image_0000002810526284.png)        
+          | Green          | 0x008000          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/zY_bh1sORE6FxOnb-_cOjw/zh-cn_image_0000002843860159.png)        
         
-          | Orange          | 0xffa500          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/zLc3zlfXR1GI-ukLOvAiww/zh-cn_image_0000002838486217.png)        
+          | Orange          | 0xffa500          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/NvG1DN2OSzOhwPDEXsFsNg/zh-cn_image_0000002843780179.png)        
         
-          | Pink          | 0xffc0cb          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/amOAiAfTS1G5aeaCOdWrsA/zh-cn_image_0000002810366290.png)        
+          | Pink          | 0xffc0cb          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/53XAc0vfQ8yLh1DPXJ3J9A/zh-cn_image_0000002815740390.png)        
         
-          | Red          | 0xff0000          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/61JzQa2tTkKWvpZGOdXAnw/zh-cn_image_0000002838526189.png)        
+          | Red          | 0xff0000          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/valT3e1qRWWyqRS4ahxiYw/zh-cn_image_0000002815580420.png)        
         
-          | White          | 0xffffff          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/1nHbODlGRfKQCDsgwNm-dA/zh-cn_image_0000002810526286.png)        
+          | White          | 0xffffff          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3RjZDYUjQ_mnzN49apm06w/zh-cn_image_0000002843860161.png)        
         
-          | Yellow          | 0xffff00          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/3peKHGoUSyKW_R9JzWis0w/zh-cn_image_0000002838486219.png)        
+          | Yellow          | 0xffff00          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/vjObkB-QT8CWzu3SnHfjDQ/zh-cn_image_0000002843780181.png)        
         
           | Transparent9+          | rgba(0,0,0,0)          | 透明色        
              
@@ -1405,13 +1405,13 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
         
           | Bottom          | 3          | 从上向下。        
         
-          | LeftTop          | 4          | 从左上向右下。        
+          | LeftTop          | 4          | 从右下向左上。        
         
-          | LeftBottom          | 5          | 从左下向右上。        
+          | LeftBottom          | 5          | 从右上向左下。        
         
-          | RightTop          | 6          | 从右上向左下。        
+          | RightTop          | 6          | 从左下向右上。        
         
-          | RightBottom          | 7          | 从右下向左上。        
+          | RightBottom          | 7          | 从左上向右下。        
         
           | None          | 8          | 无。        
              
@@ -1581,7 +1581,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
      
 定义触摸测试的响应逻辑及节点阻塞规则。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/LZlHe17rQRGoCwxmFjrGow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ItNCBqOtReGn25FaUUR_pw/note_3.0-zh-cn.png)       
        
 当Stack组件中有多个节点触摸区域重叠时，如果最上层节点的子组件命中，则默认只会对显示在最上层的节点做触摸测试。此时只有给显示在最上层的节点设置[hitTestBehavior](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-hit-test-behavior#hittestbehavior)为HitTestMode.Transparent时，才能使显示在下层的节点触发触摸测试。
       
@@ -1692,7 +1692,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/2Tr332n_T4mMgAsoRdK_DQ/zh-cn_image_0000002810366292.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/4PMR5vZvRc-aQjcMys_4_Q/zh-cn_image_0000002815740392.png)
                  
         
           | Contain          | 1          |           
@@ -1702,7 +1702,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/gl2I7dmwRoCDhl0ltjjHJw/zh-cn_image_0000002838526191.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ZRt3bQAhTgilZspdnvf1cg/zh-cn_image_0000002815580422.png)
                  
         
           | Cover          | 2          |           
@@ -1712,7 +1712,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/8BJBY0qMT2e3miKL0GgDtQ/zh-cn_image_0000002810526288.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/GImY6RIISpaY3nFFEsW5MA/zh-cn_image_0000002843860163.png)
                  
         
           | Auto          | 3          |           
@@ -1722,7 +1722,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/F-FvUvGbTgG2MhSYW4fwXw/zh-cn_image_0000002838486221.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/1niqAyGST1-d6H4So1lprQ/zh-cn_image_0000002843780183.png)
                  
         
           | None          | 5          |           
@@ -1732,7 +1732,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/awmzQcnURHCEwFi0TIHjSg/zh-cn_image_0000002810366294.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/m_b92VmGSRS9WJGmkvgEGQ/zh-cn_image_0000002815740394.png)
                  
         
           | ScaleDown          | 6          |           
@@ -1742,7 +1742,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/f_VeaOLKTuK_BfwR9FmJsA/zh-cn_image_0000002838526193.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/A7iMCgBpQAGXYGVosOln1w/zh-cn_image_0000002815580424.png)
                  
         
           | TOP_START12+          | 7          |           
@@ -1754,7 +1754,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/vj91K9wjR02fGk8nSn7ZvQ/zh-cn_image_0000002810526290.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/_QbcvJ_mTX27FLd5qO3ugQ/zh-cn_image_0000002843860165.png)
                  
         
           | TOP12+          | 8          |           
@@ -1766,7 +1766,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/E7didpK2SeuKd6b-NnL_4Q/zh-cn_image_0000002838486223.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/JCCNO-AeSICbL6mo92Hq9g/zh-cn_image_0000002843780185.png)
                  
         
           | TOP_END12+          | 9          |           
@@ -1778,7 +1778,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/YA-2x0YXTcuCiAhCuD9nHQ/zh-cn_image_0000002810366296.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/i0XxGBhaTwGYDpUyzZ9J3A/zh-cn_image_0000002815740396.png)
                  
         
           | START12+          | 10          |           
@@ -1790,7 +1790,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/-RC3VxpBRyK2jIHN_G_bhQ/zh-cn_image_0000002838526195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/l7lDdi0PQE-0paQ1zsHebA/zh-cn_image_0000002815580426.png)
                  
         
           | CENTER12+          | 11          |           
@@ -1802,7 +1802,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/mpnkZx8qSH6Cvpih6rxiYw/zh-cn_image_0000002810526292.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/45DF5ruIQGaF_xgGw2gQrg/zh-cn_image_0000002843860167.png)
                  
         
           | END12+          | 12          |           
@@ -1814,7 +1814,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Eu4qnwbzTyWOTUNn682DIg/zh-cn_image_0000002838486225.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/B-_IVumzQWy2ajGzprbQvg/zh-cn_image_0000002843780187.png)
                  
         
           | BOTTOM_START12+          | 13          |           
@@ -1826,7 +1826,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/eeXUQJzqRF2YLTFikGiuyg/zh-cn_image_0000002810366298.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/DXGLJqCiRHOZGdqrP2-xDA/zh-cn_image_0000002815740398.png)
                  
         
           | BOTTOM12+          | 14          |           
@@ -1838,7 +1838,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/bGzB9ZNgRAOMqimhuGvpuA/zh-cn_image_0000002838526197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/xemJ1mdPSN61xO1A3lUvmw/zh-cn_image_0000002815580428.png)
                  
         
           | BOTTOM_END12+          | 15          |           
@@ -1850,7 +1850,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/doc
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Z6ARmahhQQ-Aa5r3r9ivJg/zh-cn_image_0000002810526294.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/LaaCsSN5TrODC8mKSx040A/zh-cn_image_0000002843860169.png)
                  
         
           | MATRIX15+          | 16          |           
@@ -2697,41 +2697,41 @@ type Nullable<T> = T | undefined
                
           | 名称          | 值          | 说明        
                       
-          | CENTER          | 0          | 保持动画终态的内容大小，并且内容始终与组件保持中心对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/DppnJWDKQl-YtYmqG9yw1g/zh-cn_image_0000002838486227.png)        
+          | CENTER          | 0          | 保持动画终态的内容大小，并且内容始终与组件保持中心对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/7qmosFbVSS20V8ZzvN1YHw/zh-cn_image_0000002843780189.png)        
         
-          | TOP          | 1          | 保持动画终态的内容大小，并且内容始终与组件保持顶部中心对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/VQUopkpsRACGgsv530QfSQ/zh-cn_image_0000002810366300.png)        
+          | TOP          | 1          | 保持动画终态的内容大小，并且内容始终与组件保持顶部中心对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/N1WSaERfS2uUk-GHA8M9TA/zh-cn_image_0000002815740400.png)        
         
-          | BOTTOM          | 2          | 保持动画终态的内容大小，并且内容始终与组件保持底部中心对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/jYCp0x7_Tf2Qw_mw2V_a1A/zh-cn_image_0000002838526199.png)        
+          | BOTTOM          | 2          | 保持动画终态的内容大小，并且内容始终与组件保持底部中心对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/B0SoG9ZVQNySzjvrUDifSw/zh-cn_image_0000002815580430.png)        
         
-          | LEFT          | 3          | 保持动画终态的内容大小，并且内容始终与组件保持左侧对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/g17VwZJCSyyq4bNgHOlGsA/zh-cn_image_0000002810526296.png)        
+          | LEFT          | 3          | 保持动画终态的内容大小，并且内容始终与组件保持左侧对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/MNPT8yPpRie8SL_GiT0WNg/zh-cn_image_0000002843860171.png)        
         
-          | RIGHT          | 4          | 保持动画终态的内容大小，并且内容始终与组件保持右侧对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Xzpm826lQQOfgSTBdojeFg/zh-cn_image_0000002838486229.png)        
+          | RIGHT          | 4          | 保持动画终态的内容大小，并且内容始终与组件保持右侧对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/FQkuYigSTlqNGbtcrgnCIQ/zh-cn_image_0000002843780191.png)        
         
-          | TOP_LEFT          | 5          | 保持动画终态的内容大小，并且内容始终与组件保持左上角对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/I-psYsLeS6KVT7yRODHm7g/zh-cn_image_0000002810366302.png)        
+          | TOP_LEFT          | 5          | 保持动画终态的内容大小，并且内容始终与组件保持左上角对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/I-j6UrhRQqO486fVJsGtNg/zh-cn_image_0000002815740402.png)        
         
-          | TOP_RIGHT          | 6          | 保持动画终态的内容大小，并且内容始终与组件保持右上角对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/igIbnyGmQlSPwGr_HGK4-g/zh-cn_image_0000002838526201.png)        
+          | TOP_RIGHT          | 6          | 保持动画终态的内容大小，并且内容始终与组件保持右上角对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/SoR32eYuRZ20o8H3X2_3hw/zh-cn_image_0000002815580432.png)        
         
-          | BOTTOM_LEFT          | 7          | 保持动画终态的内容大小，并且内容始终与组件保持左下角对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0RDv5_nEQ0-S28DFRiiiiA/zh-cn_image_0000002810526298.png)        
+          | BOTTOM_LEFT          | 7          | 保持动画终态的内容大小，并且内容始终与组件保持左下角对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/oGc2H-q_QleIaEEFhBfZBw/zh-cn_image_0000002843860173.png)        
         
-          | BOTTOM_RIGHT          | 8          | 保持动画终态的内容大小，并且内容始终与组件保持右下角对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/fDBXrIpcQMioTU8wBG75aw/zh-cn_image_0000002838486231.png)        
+          | BOTTOM_RIGHT          | 8          | 保持动画终态的内容大小，并且内容始终与组件保持右下角对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/bXif-3InSpWD3GLagFmXfw/zh-cn_image_0000002843780193.png)        
         
-          | RESIZE_FILL          | 9          | 不考虑动画终态内容的宽高比，并且内容始终缩放到组件的大小。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/4p0Fau6wRUSgmhigHH1d4w/zh-cn_image_0000002810366304.png)        
+          | RESIZE_FILL          | 9          | 不考虑动画终态内容的宽高比，并且内容始终缩放到组件的大小。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3HKNCCsDQ--DtLM-1r0qtg/zh-cn_image_0000002815740404.png)        
         
-          | RESIZE_CONTAIN          | 10          | 保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内，且与组件保持中心对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Jz3tYJ9mQo2QCi4vq-5pzg/zh-cn_image_0000002838526203.png)        
+          | RESIZE_CONTAIN          | 10          | 保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内，且与组件保持中心对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/1r0Zq372SZSpHAp3KS6H7g/zh-cn_image_0000002815580434.png)        
         
-          | RESIZE_CONTAIN_TOP_LEFT          | 11          | 保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内。当组件宽方向有剩余时，内容与组件保持左侧对齐，当组件高方向有剩余时，内容与组件保持顶部对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ktbxcbOnR_WyzVgeOyOSWQ/zh-cn_image_0000002810526300.png)        
+          | RESIZE_CONTAIN_TOP_LEFT          | 11          | 保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内。当组件宽方向有剩余时，内容与组件保持左侧对齐，当组件高方向有剩余时，内容与组件保持顶部对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/CV0uZyttTAW9aIfyE2xl0Q/zh-cn_image_0000002843860175.png)        
         
-          | RESIZE_CONTAIN_BOTTOM_RIGHT          | 12          | 保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内。当组件宽方向有剩余时，内容与组件保持右侧对齐，当组件高方向有剩余时，内容与组件保持底部对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QlbQlR1hTsa8_Cny4341yA/zh-cn_image_0000002838486233.png)        
+          | RESIZE_CONTAIN_BOTTOM_RIGHT          | 12          | 保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内。当组件宽方向有剩余时，内容与组件保持右侧对齐，当组件高方向有剩余时，内容与组件保持底部对齐。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/8Adm26WXQaC67nCQJua19w/zh-cn_image_0000002843780195.png)        
         
-          | RESIZE_COVER          | 13          | 保持动画终态内容的宽高比进行缩小或放大，使内容两边都大于或等于组件两边，且与组件保持中心对齐，显示内容的中间部分。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/zBVQxObcSRmk4ZYzWy4ymw/zh-cn_image_0000002810366306.png)        
+          | RESIZE_COVER          | 13          | 保持动画终态内容的宽高比进行缩小或放大，使内容两边都大于或等于组件两边，且与组件保持中心对齐，显示内容的中间部分。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/QBbWKEF-SAWq90Lv5A1mCA/zh-cn_image_0000002815740406.png)        
         
-          | RESIZE_COVER_TOP_LEFT          | 14          | 保持动画终态内容的宽高比进行缩小或放大，使内容的两边都恰好大于或等于组件两边。当内容宽方向有剩余时，内容与组件保持左侧对齐，显示内容的左侧部分。当内容高方向有剩余时，内容与组件保持顶部对齐，显示内容的顶侧部分。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/96VnyCsUQGuu7dcc9io91w/zh-cn_image_0000002838526205.png)        
+          | RESIZE_COVER_TOP_LEFT          | 14          | 保持动画终态内容的宽高比进行缩小或放大，使内容的两边都恰好大于或等于组件两边。当内容宽方向有剩余时，内容与组件保持左侧对齐，显示内容的左侧部分。当内容高方向有剩余时，内容与组件保持顶部对齐，显示内容的顶侧部分。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/k7YUVnnrQNyWDpIyKE2HxQ/zh-cn_image_0000002815580436.png)        
         
-          | RESIZE_COVER_BOTTOM_RIGHT          | 15          | 保持动画终态内容的宽高比进行缩小或放大，使内容的两边都恰好大于或等于组件两边。当内容宽方向有剩余时，内容与组件保持右侧对齐，显示内容的右侧部分。当内容高方向有剩余时，内容与组件保持底部对齐，显示内容的底侧部分。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/8VmhqvaPQ8-pVXsSnfLs6Q/zh-cn_image_0000002810526302.png)        
+          | RESIZE_COVER_BOTTOM_RIGHT          | 15          | 保持动画终态内容的宽高比进行缩小或放大，使内容的两边都恰好大于或等于组件两边。当内容宽方向有剩余时，内容与组件保持右侧对齐，显示内容的右侧部分。当内容高方向有剩余时，内容与组件保持底部对齐，显示内容的底侧部分。 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/CTYzAL7DSjCJkG6xDBfG0A/zh-cn_image_0000002843860177.png)        
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/vkIa9-zDRYCPdKhiu6Gs7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/svlG-DAFSkqAx7mXrKwQtw/note_3.0-zh-cn.png)       
        
         
 - 示意图中，蓝色区域表示内容，橙黄色区域表示节点大小。

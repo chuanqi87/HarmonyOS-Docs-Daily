@@ -15,7 +15,7 @@
 - 应用流量管控：对特定进程的网络行为进行审计或限制。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Vyv67SV7RCG6p0sBJXk7jA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/QreNjpLbQge4ntErunXnLQ/note_3.0-zh-cn.png)       
        
 从API版本26.0.1开始支持网络报文过滤能力。
        
@@ -71,6 +71,8 @@ libnet_trafficfilter.so
      
 头文件
      
+在C++源文件中引入以下头文件：
+     
 ```
 #include "napi/native_api.h"
 #include <cstdint>
@@ -83,8 +85,6 @@ libnet_trafficfilter.so
 #include "hilog/log.h"
 #include "network/netmanager_ext/net_trafficfilter.h"
 ```
-     
-在C++源文件中引入以下头文件：
     
     
      []()[]()     

@@ -11,7 +11,7 @@
  
 效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/RcxPoj8kQqqxL0W3PLzG_A/zh-cn_image_0000002838524449.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/QPtyVohwTla9EhZgU4PVfA/zh-cn_image_0000002843778441.gif)
  
   
 []()[]()
@@ -56,7 +56,7 @@ this.pickerController.replacePhotoPickerPreview(this.originUrl, this.replaceUrl,
  
 效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/2RJf8mTNT321qsoQSVi9Yg/zh-cn_image_0000002810524548.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/1enU3Sc-RJm2nMe9ROEyFw/zh-cn_image_0000002815738650.gif)
  
   
 []()[]()

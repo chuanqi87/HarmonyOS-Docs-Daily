@@ -31,7 +31,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/iVRnYweFQxOxzv7HleomaQ/zh-cn_image_0000002838524249.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/btlSC45sQhq1OskUZ8TpgQ/zh-cn_image_0000002843778241.png)
      
       
 - 获取KaraokeManager：调用[getKaraokeManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-car-service-audio-control#autoaudiogetkaraokemanager)()方法获取到KaraokeManager对象。
@@ -42,6 +42,16 @@
       
 - （可选）处理开关状态回调： 应用如果订阅了K歌开关状态变化的回调，当K歌开关状态发生变化时，音频控制服务会执行相应的回调函数。应用需要处理回调函数，进行界面同步或者执行其他操作。
      
+    
+    
+     []()[]()     
+#### 约束与限制
+    
+    
+     []()[]()     
+#### [h2]权限限制
+     
+需要申请权限[ohos.permission.ACCESS_CAR_AUDIO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissionaccess_car_audio)。
     
     
      []()[]()     

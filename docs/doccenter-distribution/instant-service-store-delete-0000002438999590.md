@@ -9,7 +9,7 @@
 
 本接口用于商家删除指定门店。调用成功后，门店将即时从平台下线，用户端不可见。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/hrzuW81DR8ebYXe6bS7gIA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/e9BEQQCcSfGheC6Expuf5A/note_3.0-zh-cn.png) 
 
 
 - 无需平台审核，删除操作即时生效。
@@ -101,20 +101,6 @@ String
 通过[接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396)获取的鉴权令牌。
  
 Bearer后面拼接空格，再拼接获取的鉴权信息。
-  
- 
- | 
-client_id
-   | 
-否
-   | 
-String
-   | 
-服务商接入场景必传。
- 
-API客户端ID。
- 
-创建第三方平台成功后系统自动分配的客户端ID，可在第三方管理平台“开发管理资料 > 开发配置 > 开发资料设置”页面中获取，详情请参见[接口访问凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-access-credentials-0000002438476396)。
   
  
  | 

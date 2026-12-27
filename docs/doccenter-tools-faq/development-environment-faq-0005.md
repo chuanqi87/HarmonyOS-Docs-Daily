@@ -8,7 +8,7 @@ Q：环境检查时显示ohpm registry access不通过，registry地址校验连
  
 A：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1OUfJHxCRoK48PkQVci00g/zh-cn_image_0000002802143089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/f7Bp3AJ5Swi0JBWYrtizAg/zh-cn_image_0000002802143089.png)
  
 ohpm registry access不通过可能有以下几种情况：
  
@@ -30,7 +30,7 @@ http_proxy=http://user:password@proxy.server.com:80
 https_proxy=http://user:password@proxy.server.com:80
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/VqiiGpJXSjWwpIYag_qiPw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/tjc4MeM5Tdyvpy9RoqhR8g/note_3.0-zh-cn.png) 
 
 如果password中存在特殊字符，如@、#、*等符号，可能导致配置不生效，建议将特殊字符替换为ASCII码，并在ASCII码前加百分号%。常用符号替换为ASCII码对照表如下：
  
@@ -56,10 +56,6 @@ https_proxy=http://user:password@proxy.server.com:80
 ohpm info @ohos/lottie
 ```
  
-执行结果如下图所示，则说明代理设置成功。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EXb1Uf57T3aRMaMJH_ogDg/zh-cn_image_0000002772863250.png)
- 
 
  
  
@@ -69,7 +65,7 @@ Q：环境检查时显示ohpm registry access不通过，registry证书地址校
  
 A：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FuvZ8Su8SvS6-vsFJC13zA/zh-cn_image_0000002772863252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/9qsG_s3_TWWTWnfbReX-1A/zh-cn_image_0000002772863252.png)
  
 该问题可能是校验registry证书时出现问题。
  
@@ -87,6 +83,6 @@ ca_files=your_ca_files_path
 strict_ssl=false
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/n8l12mE4TL6FMQ8ZjCH5Yw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Ry1g4tH_RcaZPCVm5PzlJg/note_3.0-zh-cn.png) 
 
 屏蔽证书校验，可能会带来安全风险，请确认屏蔽证书校验风险后再修改配置，建议使用完成后及时开启。开启方法：将该配置中的false修改为true即可。

@@ -35,7 +35,7 @@
      
 以下示例展示了单击、双击和长按输入框时，软键盘弹出效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Hr74C492SQ6c7OiaKgJKGA/zh-cn_image_0000002838483467.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Vqsw6UjPRJaH-m_FmNvVXw/zh-cn_image_0000002815577670.gif)
     
     
      []()[]()     
@@ -68,7 +68,7 @@ struct RequestFocusShowKeyboard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/IvMb7qp8TYSyuA-5ATF4rQ/zh-cn_image_0000002810363540.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/5mnaJA-8Q0KYNyY5vENF4Q/zh-cn_image_0000002843857413.gif)
     
     
      []()[]()     
@@ -99,7 +99,7 @@ struct TabKeyFocusShowKeyboard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/R9M39lZlRy-c7iylih2_qg/zh-cn_image_0000002838523439.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/CLWKc6ygS3KPha9mUMkZDg/zh-cn_image_0000002843777431.gif)
     
     
      []()[]()     
@@ -163,7 +163,7 @@ struct CloseButtonClickKeyboard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/eqlt0oPXTRKchXZ84QmW9Q/zh-cn_image_0000002810523536.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/vYUREXE0T7CxamBj-00VNA/zh-cn_image_0000002815737642.gif)
     
     
      []()[]()     
@@ -195,7 +195,7 @@ struct DragTextCloseKeyboard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/RB0NMWppSLaXEelKAD34HA/zh-cn_image_0000002838483469.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/9Z9Covi-QDWtXgLCWNKUBw/zh-cn_image_0000002815577672.gif)
     
     
      []()[]()     
@@ -203,7 +203,7 @@ struct DragTextCloseKeyboard {
      
 下面的动图展示了“用户侧滑时软键盘收起”的场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/cDmfuXodSOy4S21ktG5GtA/zh-cn_image_0000002810363542.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ow-g5wZETt25GXm-3vdTjA/zh-cn_image_0000002843857415.gif)
     
     
      []()[]()     
@@ -299,7 +299,7 @@ struct PageChangeDestination {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/y1r1nTwlStqIaUHVgSTgYQ/zh-cn_image_0000002838523441.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/oe9jF41JQMmvc6TwU_Pl4Q/zh-cn_image_0000002843777433.gif)
     
     
      []()[]()     
@@ -332,7 +332,7 @@ struct TextInputControllerCloseKeyboard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/h0A7FagHRJa6Ie5WD_96_Q/zh-cn_image_0000002810523538.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/IwpLa__USB6K0fF96gy0XQ/zh-cn_image_0000002815737644.gif)
     
     
      []()[]()     
@@ -369,7 +369,7 @@ struct RequestFocusCloseKeyBoard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/lz7o9DFpRXe61cZmNgioRQ/zh-cn_image_0000002838483471.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/3FyVb5NWQXG8uICk4unZkQ/zh-cn_image_0000002815577674.gif)
      
 以下示例展示了滚动容器在开始滚动时收起键盘的场景。[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)开始滚动时，调用[clearFocus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-focuscontroller#clearfocus12)方法清理焦点，焦点转移到页面根容器节点，页面根容器节点不需要软键盘，从而收起软键盘。
      
@@ -406,7 +406,7 @@ struct ListScrollClearFocus {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/fSwbtEN2R3i1tNjE9BEetw/zh-cn_image_0000002810363544.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/RTA3bTjQTv6c6nzXqh3Xew/zh-cn_image_0000002843857417.gif)
     
     
      []()[]()     
@@ -459,7 +459,7 @@ struct EmptyCustomKeyboard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/FCpsa52zScO2PWeClWi-yA/zh-cn_image_0000002838523443.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/YIaaVt2yTRm9n_iSjC6OVA/zh-cn_image_0000002843777435.gif)
     
     
      []()[]()     
@@ -503,4 +503,4 @@ struct KeepEditableStateOnSubmit {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/cUnTgd7_SDCG_0JBsmuTLg/zh-cn_image_0000002810523540.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Oo3rD34JRDOD_R66FIV8MA/zh-cn_image_0000002815737646.gif)

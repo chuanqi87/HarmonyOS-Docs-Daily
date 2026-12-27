@@ -97,11 +97,11 @@
 
 
 - 当收到资讯营销类消息时，由于静默通知仅在通知中心展示，并不会弹框提示，需要去通知中心查看。通知中心如下图，可以查看对应消息。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/iLBfZ3PUQwScHGD3XohV6g/zh-cn_image_0000002794653837.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-p-TdS4GTlq73qjgkCUNzA/zh-cn_image_0000002794653837.png)
  
 
 - 若终端上的app手动关闭了消息提醒方式，终端收到消息不会有提醒，需要打开所需的提醒方式。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/mhyVAoSnSLm78eQRagXFJg/zh-cn_image_0000002794653841.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/WW3387G6TLyIFYv7p-fRLg/zh-cn_image_0000002794653841.png)
  
 
 - 消息横幅不显示时，需引导用户开启横幅通知开关。横幅通知开关系统默认关闭，且不支持应用代码配置开启，只能由用户在设备的设置中手动开启。
@@ -112,8 +112,6 @@
 
 - 打开[HarmonyOS 开发者中心平台](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，按查询路径：“开发与服务>增长>推送服务>自助分析”，在自助分析里面输入requestId和token，系统会自动分析消息推送失败的可能原因，注意requestId有效期为三天。
 也可能是Push token不是有效的token，建议您在应用启动时调用getToken()接口，若设备的Push Token发生变化，及时上报到您的应用服务器更新Push Token，以防由于Push Token失效导致收不到消息。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/m8qLdGTuS2C_VbvFhX8KrA/zh-cn_image_0000002794573613.png)
  
 
 - 检查服务端发送请求时是否正确携带Authorization请求头，value为JWT格式字符串，是基于服务账号生成鉴权令牌。可参考：[请求体结构说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-struct)。

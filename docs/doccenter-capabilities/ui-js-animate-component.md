@@ -62,9 +62,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Mc7pSBxZQG6hAkHVChB2YA/zh-cn_image_0000002810363922.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/QN3CDwB4SmyV1J8pCZzxag/zh-cn_image_0000002843857791.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/rAMsH0qmTC2mHMrhKVW7Tg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ZJTCJEB7TTSmAcCkqdZ5KQ/note_3.0-zh-cn.png)       
        
         
 - 使用animate方法时必须传入Keyframes和Options参数。
@@ -148,9 +148,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Z-9HrrOQT0aqRFFm0QmwtQ/zh-cn_image_0000002838523819.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/yRq9okhsQxqjtWfCLt3-HA/zh-cn_image_0000002843777809.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/XRhaeOr9THatmogvwQCNCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/GULIMlwZQxGuSVe099nmNQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -225,9 +225,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/FG-TAJi6QeiJhleU6NeXtQ/zh-cn_image_0000002810523918.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Cmjhv8FoSp2TviAUiqcBZA/zh-cn_image_0000002815738020.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/HX4x7S0ZSYqKdYvnkClBwA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/rs4Z3vh8Tw-cAGs-pJ1Ikw/note_3.0-zh-cn.png)       
        
 direction：指定动画的播放模式。
        

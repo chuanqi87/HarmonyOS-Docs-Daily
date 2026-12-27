@@ -6,7 +6,7 @@
 
 开关选择器，通过开关，开启或关闭某个功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/qgr2ussKQziYMdenA2H4Rg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/WwkTBli2TU6e5Q9fhn4GyQ/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -179,4 +179,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/QyxbCm2FTWK7hPJFl9QPjg/zh-cn_image_0000002810366556.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tPPNqBGUQMuHdz1lWmNH3w/zh-cn_image_0000002815740656.gif)

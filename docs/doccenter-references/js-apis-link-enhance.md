@@ -6,7 +6,7 @@
     
 linkEnhance模块提供高效的蓝牙连接和数据传输功能，增强设备间连接的稳定性。使用多通道合并算法解决传统蓝牙连接不稳定、连接数量受限等问题，提升跨设备数据传输能力，改善用户使用体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/2GpNsf6dTuO1FRX-4lECPg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/qPPAioS1T96t14vR4Acycg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -105,7 +105,7 @@ try {
      
 createConnection(deviceId: string, name: string): Connection
      
-作为客户端的设备创建连接对象。创建Connection对象后，订阅on('connectResult')，然后调用connect()方法向服务端设备发起连接，连接成功后，可通过sendData()发送数据，当连接不需要使用，可调用close()销毁连接对象释放资源。
+作为客户端的设备创建连接对象。创建Connection对象后，订阅connectResult事件，然后调用connect()方法向服务端设备发起连接，连接成功后，可通过sendData()发送数据，当连接不需要使用，可调用close()销毁连接对象释放资源。
      
 需要权限：ohos.permission.DISTRIBUTED_DATASYNC
      
@@ -248,7 +248,7 @@ try {
      
 stop(): void
      
-使用完服务时，调用stop停止服务，停止后可以调用start重新开启服务。
+使用完服务时，调用stop()停止服务，停止后可以调用start()重新开启服务。
      
 需要权限：ohos.permission.DISTRIBUTED_DATASYNC
      
@@ -362,9 +362,9 @@ on(type: 'connectionAccepted', callback: Callback<Connection>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'connectionAccepted'，收到对端连接，触发该事件。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为connectionAccepted，收到对端连接，触发该事件。        
         
-          | callback          | Callback<[Connection](#connection)>          | 是          | 回调函数，用于接收服务端连接事件。回调参数connection为建立连接的连接对象，类型为[Connection](#connection)。        
+          | callback          | Callback<[Connection](#connection)>          | 是          | 注册的回调函数，参数为连接对象[Connection](#connection)。收到对端连接，触发该事件。        
              
      
      
@@ -431,9 +431,9 @@ off(type: 'connectionAccepted', callback?: Callback<Connection>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'connectionAccepted'，收到对端连接，触发该事件。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为connectionAccepted，收到对端连接，触发该事件。        
         
-          | callback          | Callback<[Connection](#connection)>          | 否          | 注册的回调函数，参数为连接对象[Connection](#connection)。 需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。        
+          | callback          | Callback<[Connection](#connection)>          | 否          | 注册的回调函数，参数为连接对象[Connection](#connection)。收到对端连接，触发该事件。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。        
              
      
      
@@ -500,7 +500,7 @@ on(type: 'serverStopped', callback: Callback<number>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'serverStopped'，底层服务异常时触发。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为serverStopped，底层服务异常时触发。        
         
           | callback          | Callback<number>          | 是          | 注册的回调函数，当底层服务异常停止时触发，number为返回的错误码。        
              
@@ -569,7 +569,7 @@ off(type: 'serverStopped', callback?: Callback<number>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'serverStopped'，底层服务异常时触发。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为serverStopped，底层服务异常时触发。        
         
           | callback          | Callback<number>          | 否          | 注册的回调函数，当底层服务异常停止时触发，number为返回的错误码。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。        
              
@@ -666,7 +666,7 @@ try {
      
 connect(): void
      
-创建Connection对象成功后，在客户端执行，向服务端设备发起连接，最大连接个数限制为10。建议先通过on('connectResult')注册回调监听，再调用本方法获取连接结果，连接成功后，可通过sendData()发送数据，当连接不再使用时调用disconnect() 断开连接。
+创建Connection对象成功后，在客户端执行，向服务端设备发起连接，最大连接个数限制为10。建议先注册connectResult事件的回调监听，再调用本方法获取连接结果，连接成功后，可通过sendData()发送数据，当连接不再使用时调用disconnect() 断开连接。
      
 需要权限：ohos.permission.DISTRIBUTED_DATASYNC
      
@@ -686,7 +686,7 @@ connect(): void
                       
           | 201          | Permission denied.        
         
-          | 32390204          | The number of connection exceeds the limit.        
+          | 32390204          | The number of connections exceeds the limit.        
         
           | 32390300          | Internal error.        
              
@@ -981,9 +981,9 @@ on(type: 'connectResult', callback: Callback<ConnectResult>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'connectResult'，完成connect()调用，触发该事件。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为connectResult，完成connect()调用，触发该事件。        
         
-          | callback          | Callback<[ConnectResult](#connectresult)>          | 是          | 注册的回调函数。        
+          | callback          | Callback<[ConnectResult](#connectresult)>          | 是          | 注册的回调函数。完成connect()调用，触发该事件。        
              
      
      
@@ -1049,9 +1049,9 @@ off(type: 'connectResult', callback?: Callback<ConnectResult>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'connectResult'，完成connect()调用，触发该事件。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为connectResult，完成connect()调用，触发该事件。        
         
-          | callback          | Callback<[ConnectResult](#connectresult)>          | 否          | 注册的回调函数。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。        
+          | callback          | Callback<[ConnectResult](#connectresult)>          | 否          | 注册的回调函数。完成connect()调用，触发该事件。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。        
              
      
      
@@ -1117,7 +1117,7 @@ on(type: 'disconnected', callback: Callback<number>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'disconnected'，连接被动断开或底层异常断开时，触发该事件。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为disconnected，连接被动断开或底层异常断开时，触发该事件。        
         
           | callback          | Callback<number>          | 是          | 注册的回调函数，连接被动断开或底层异常断开时触发，number为返回的错误码。        
              
@@ -1182,7 +1182,7 @@ off(type: 'disconnected', callback?: Callback<number>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'disconnected'，连接被动断开或底层异常断开时，触发该事件。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为disconnected，连接被动断开或底层异常断开时，触发该事件。        
         
           | callback          | Callback<number>          | 否          | 注册的回调函数，连接被动断开或底层异常断开时触发，number为返回的错误码。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。        
              
@@ -1250,9 +1250,9 @@ on(type: 'dataReceived', callback: Callback<ArrayBuffer>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'dataReceived'，收到数据时，触发该事件。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为dataReceived，收到数据时，触发该事件。        
         
-          | callback          | Callback<[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arraybuffer-object)>          | 是          | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。        
+          | callback          | Callback<[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arraybuffer-object)>          | 是          | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。收到数据时，触发该事件。        
              
      
      
@@ -1317,9 +1317,9 @@ off(type: 'dataReceived', callback?: Callback<ArrayBuffer>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 事件回调类型，支持的事件为'dataReceived'，收到数据时，触发该事件。        
+          | type          | string          | 是          | 事件回调类型，支持的事件为dataReceived，收到数据时，触发该事件。        
         
-          | callback          | Callback<[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arraybuffer-object)>          | 否          | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。        
+          | callback          | Callback<[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arraybuffer-object)>          | 否          | 回调函数，用于接收对端设备发送的数据。回调参数data为接收到的数据，类型为ArrayBuffer。收到数据时，触发该事件。需传入对应on方法最后一次注册的回调函数，用于取消该回调的订阅，默认缺省效果与传入行为一致。        
              
      
      

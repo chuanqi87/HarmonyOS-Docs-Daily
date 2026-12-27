@@ -9,11 +9,11 @@
      
 当用户通过健康使用设备的授权列表页开启或关闭应用的授权开关时，系统会执行[TimeGuardExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-timeguardextensionability)中的回调方法，以此支持管控应用感知用户授权状态的变化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/cJGatKMRQjmE3Ml1ZbeGmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/jhSkXWS3SoKE873Gn-2AlA/note_3.0-zh-cn.png)       
        
         
 -          
-健康使用设备授权列表页（访问入口为：设置-健康使用设备-右上角四点设置![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/HA37DcFcTYybjxtXWdkyEQ/zh-cn_image_0000002810365164.png)-可访问健康使用设备的应用），用于统一管理所有管控应用的用户授权。
+健康使用设备授权列表页（访问入口为：设置-健康使用设备-右上角四点设置![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/wcuUkSfTTdi-NXDTxu9FWA/zh-cn_image_0000002815739262.png)-可访问健康使用设备的应用），用于统一管理所有管控应用的用户授权。
         
         
 -          
@@ -27,13 +27,13 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/L-02FOW5QQyNxZqrfdlINw/zh-cn_image_0000002838525063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/9Nr70HDkRh2pxrJ--LOwNg/zh-cn_image_0000002815579292.png)
     
     
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/TANM-mCbTgeeVkeu6KZ25g/zh-cn_image_0000002810525160.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Dtxvv8MeTtW2VhwmhdVJwg/zh-cn_image_0000002843859035.png)
      
 流程说明（以关闭授权开关为例）：
      
@@ -67,7 +67,7 @@ onUserAuthSwitchOff回调执行，应用可以在该回调中执行特定逻辑�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/VKH_hZjUSxGd8uApepPdvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/GAw1gvS5SgaUeqkAsAs4dA/note_3.0-zh-cn.png)       
        
         
 -          

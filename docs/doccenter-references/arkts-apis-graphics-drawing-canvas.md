@@ -6,7 +6,7 @@
     
 承载绘制内容与绘制状态的载体。Canvas提供矩形、圆形、椭圆、弧线、路径、文字、图片等多种图形的绘制能力，支持通过画笔和画刷设置绘制样式，支持画布裁剪、矩阵变换、画布状态保存与恢复等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/6C5j8JAuRlOZYO0NyNeCIQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/INbbPnviQeSaGYSmHja8NA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -1675,7 +1675,7 @@ drawTextBlob(blob: TextBlob, x: number, y: number): void
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/UAfvvGExRjmfjxBme9Y6Tw/zh-cn_image_0000002810367008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/sarA_WDYSzGlSDEpZNG4-g/zh-cn_image_0000002815741108.png)
      
 错误码：
      
@@ -1830,7 +1830,7 @@ drawSingleCharacter(text: string, font: Font, x: number, y: number): void
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ApIu2b9MR2KlueWNdWLemQ/zh-cn_image_0000002810367008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/2gKz_9nzShyNEfdfr5mS6Q/zh-cn_image_0000002815741108.png)
      
 错误码：
      
@@ -1989,7 +1989,7 @@ attachPen(pen: Pen): void
      
 绑定画笔到画布上，在画布上进行绘制时，将使用画笔的样式去绘制图形形状的轮廓。调用本方法后，画笔将持续生效于后续所有绘制操作，直至调用[detachPen](#detachpen)解除绑定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/a-AT1Iz-R6WjAHAC2Vjvpg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/TBfuJ0dQQgGEUfi719dH8Q/note_3.0-zh-cn.png)       
        
 执行该方法后，若pen的效果发生改变并且开发者希望该变化在接下来的绘制动作中生效，需要再次调用本方法。
       
@@ -2046,7 +2046,7 @@ attachBrush(brush: Brush): void
      
 绑定画刷到画布上，在画布上进行绘制时，将使用画刷的样式对绘制图形形状的内部进行填充。调用本方法后，画刷将持续生效于后续所有绘制操作，直至调用[detachBrush](#detachbrush)解除绑定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/wrvkjlr-SZuOlr5FtYi6qQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CAUKbVyGSIW37SRARmhsuA/note_3.0-zh-cn.png)       
        
 执行该方法后，若brush的效果发生改变并且开发者希望该变化在接下来的绘制动作中生效，需要再次调用本方法。
       

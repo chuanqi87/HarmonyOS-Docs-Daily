@@ -39,7 +39,7 @@
 target_link_libraries(sample PUBLIC libnative_avscreen_capture.so libnative_display_manager.so libability_runtime.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/KkxF9M_UR1W5JD4J15lxEw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/dt6on3hHTaSmFY7c_tk1Cg/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
       
@@ -74,16 +74,14 @@ target_link_libraries(sample PUBLIC libnative_avscreen_capture.so libnative_disp
         
 - x、y分别为矩形区域起点的横坐标、纵坐标位置。
         
-- width、height分别为矩形区域的宽度和高度。
-        
-- 多个参数之间通过";"连接，所有参数均为非负整数。
+- width、height分别为矩形区域的宽度和高度，所有参数均为非负整数。
         
 - 使用前请确保传入参数有效，避免坐标和宽高为负数。
        
 
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/jvsY-j2hSkmlksT_Uk3q-w/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/q1vcftc9QuaGISep-Qx0bQ/caution_3.0-zh-cn.png)       
        
 录制区域限制：
        

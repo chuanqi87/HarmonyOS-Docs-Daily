@@ -63,7 +63,7 @@ function drawRenderNode(canvas: drawing.Canvas) {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/nV1cJOs4QmSpJdMU4hLczg/zh-cn_image_0000002810364590.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/mEupFqlIQsiVvbrghLP5Jg/zh-cn_image_0000002843858459.png)
     
     
      []()[]()     
@@ -116,7 +116,7 @@ canvas.detachPen();
                
           | 原始图          | 设置虚线效果后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/_MAWHiPPTFuxOzlNDq-BfA/zh-cn_image_0000002838524487.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/k0aHOlGJQ9ebo-fi7SEO3Q/zh-cn_image_0000002810524586.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/IeJzbUkORpqBPcLLSLTgoA/zh-cn_image_0000002843778479.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/3yum-GsgQeWroERD7ZmuSQ/zh-cn_image_0000002815738688.jpg)        
              
      
     
@@ -192,7 +192,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/pHqYhwYcTA6ud8TpBRsaTg/zh-cn_image_0000002838484519.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/_fMLNDJfTIO0OjbmQfNf8w/zh-cn_image_0000002815578718.png)
     
     
      []()[]()     
@@ -227,7 +227,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/9H63p9jtTTud92ItpdTn8g/zh-cn_image_0000002810364592.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/DKyZTFTqTlK8bAhvbM6n0Q/zh-cn_image_0000002843858461.jpg)
     
     
      []()[]()     
@@ -262,7 +262,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aOpvyR0mT0Co9mbky94Pkw/zh-cn_image_0000002838524489.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/t6NXTvPGRCWMnbzVuzWMlg/zh-cn_image_0000002843778481.jpg)
     
     
      []()[]()     
@@ -364,7 +364,7 @@ canvas.detachBrush();
                
           | 原始图          | 设置5x4颜色矩阵的颜色滤波器后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/NJC1WmX1QxmZB-1bpnvBog/zh-cn_image_0000002810524588.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/kpG6tMxgToSasUxLPt4iYQ/zh-cn_image_0000002838484521.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/Pw3MWSSWRTmsbcBoH9UIpA/zh-cn_image_0000002815738690.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/d4z1NwgMRymbFgiAjiOFlw/zh-cn_image_0000002815578720.jpg)        
              
      
     
@@ -423,7 +423,7 @@ canvas.detachPen();
                
           | 原始图          | 设置模糊效果后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/9SfHZndGQp2wN5QhQHuqdw/zh-cn_image_0000002810364594.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Bpe-S3xbRwO8oEcwBebdnw/zh-cn_image_0000002838524491.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ib_EnehHQI24WnBbc4rGCQ/zh-cn_image_0000002843858463.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/lkdgVa_URJiTdeRZdmWSag/zh-cn_image_0000002843778483.jpg)        
              
      
     
@@ -478,7 +478,7 @@ canvas.detachPen();
                
           | 原始图          | 设置模糊效果后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/qkx1fIsfQIiLY-NdkhMRjw/zh-cn_image_0000002810364594.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/JZLIEsPOQQGiKV7V7vUmxA/zh-cn_image_0000002838524491.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/u4hcUhw5QC-dpCH5J4kqTA/zh-cn_image_0000002843858463.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/TInTwKi3SDq59zMWxAYqmw/zh-cn_image_0000002843778483.jpg)        
              
      
     

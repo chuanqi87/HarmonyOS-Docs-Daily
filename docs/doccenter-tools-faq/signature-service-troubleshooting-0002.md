@@ -245,7 +245,7 @@ hvigor ERROR: BUILD FAILED in 12 s 170 ms
 - 检查证书文件和调试Profile文件是否配套使用。
 
 - 检查调试证书和调试Profile文件的文件名是否包含中文。参考内容：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/GP7sDq7eREWRQ37sAa5VvQ/zh-cn_image_0000002774463322.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/FR20DylvRdedqB1CsV6qcQ/zh-cn_image_0000002774463322.png)
  
 
  
@@ -325,7 +325,7 @@ hvigor ERROR: BUILD FAILED in 12 s 170 ms
 []()[]()
 #### [h2]问题现象
 
-在HarmonyOS 开发者中心上配置项目的SHA256指纹，其中在[手动生成签名证书指纹](https://developer.huawei.com/consumer/cn/doc/hiai-Guides/signature-information-harmonyos-0000001246159273#section819817413167)时报错：
+在HarmonyOS 开发者中心上配置项目的SHA256指纹，其中在手动生成签名证书指纹时报错：
  
 ```txt
 C:\Program Files\Huawei\jdk1.8.0_242\bin>keytool -list -v -keystore D:\myProject\cer1\.p12
@@ -349,13 +349,9 @@ at sun security.tools.keytool.Main.main(Main.java:359)
 
 - 查资料可知这个错误有可能是因为不同jdk版本间不兼容。
 
-- 查看DevEco Studio的jdk版本为17.0.12：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/B8J2fPNMSQKH7V9sS9BVRQ/zh-cn_image_0000002803623261.png)
- 
+- 查看DevEco Studio的jdk版本为17.0.12。
 
-- 查看本地jdk版本为1.8.0：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/G7uZD13OSG69xbOu8F1JAQ/zh-cn_image_0000002803783177.png)
- 
+- 查看本地jdk版本为1.8.0。
 
 - 将本地的jdk升级到与IDE一致的版本后，再手动获取证书指纹，可以获取到。
 

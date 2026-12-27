@@ -6,7 +6,7 @@
 
 集成态HSP是应用内HSP的中间编译产物，用于解决使用方的bundleName和签名之间的强耦合问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/7bDI9aLNTkeC9cWBv3PJIQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Eyh7a2wbRBKW5a33a8YSEQ/note_3.0-zh-cn.png) 
  
 HSP只能给bundleName一样的工程使用，集成态HSP可以给不同的bundleName的工程集成使用。
   
@@ -100,7 +100,7 @@ HSP只能给bundleName一样的工程使用，集成态HSP可以给不同的bund
   
  (2) 配置release模式。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/p6Tiq-NTQkCm7cTVi-Eg4g/zh-cn_image_0000002810362936.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9CmisSOvTtWw6IhVZqe5Tg/zh-cn_image_0000002815737038.png)
   
  (3) 选择library目录，执行Build -> Make Module 'library'。
   

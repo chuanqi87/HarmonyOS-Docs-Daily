@@ -165,7 +165,7 @@ struct Child {
 -        
 ArkUI State泳道没有状态变量变化的上报信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/G-O7WMnvQWCoURHUATXMag/zh-cn_image_0000002810523264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/IxBO2PVuRV6e9N12gWIzeg/zh-cn_image_0000002843857143.png)
       
      
      
@@ -242,7 +242,7 @@ struct InnerDisplay {
 -        
 ArkUI State泳道有状态变量变化的上报信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/XLWcUO9JSk2CpcrfEcvpAw/zh-cn_image_0000002838483197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/qBSBMu_xStGcFC0_D_nt1g/zh-cn_image_0000002843777161.png)
       
      
      
@@ -322,7 +322,7 @@ struct ObservabilityV2Page {
      
 基于上面的示例，观察ArkUI State泳道，有两次状态变量的变化上报，即this.info.value和this.info.numberArr。count不是@Trace装饰的，所以不会被观察到变化，也不会在Profiler上报状态变量的变化。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/KVy4cqzEQMqGLYdCxJnzaw/zh-cn_image_0000002810363270.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/cvlj1traSBeuwvCFjTZ38g/zh-cn_image_0000002815737372.png)
     
     
      []()[]()     

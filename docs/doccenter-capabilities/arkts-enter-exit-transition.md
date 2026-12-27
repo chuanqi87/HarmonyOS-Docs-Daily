@@ -170,7 +170,7 @@ struct TransitionEffectDemo {
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/iSpUwAG_R5OUBJdcmiHXDQ/zh-cn_image_0000002810523714.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/iRy_ZKkDQh2xidbHOG5M0Q/zh-cn_image_0000002815737818.gif)
     
 对多个组件添加转场效果时，可以在[animation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-animatorproperty#animation)动画参数中配置不同的delay值，实现组件渐次出现消失的效果：
     
@@ -235,4 +235,4 @@ struct Index1 {
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/jU-x98DkSFuwR2OPOAvItg/zh-cn_image_0000002838483647.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/vbkddevwTwmTPi-SRMRnNw/zh-cn_image_0000002815577848.gif)

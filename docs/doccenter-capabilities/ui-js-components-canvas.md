@@ -34,9 +34,9 @@ canvas {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/uoLNv0-hTDyB9aCh5bU0Bw/zh-cn_image_0000002810523900.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oP95R_N8SgOqOt4REabj1Q/zh-cn_image_0000002815738002.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Ac7x3qkuQnyHjKhfvhmRRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/bDW-DdxiQly979SgshPBQg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -82,7 +82,7 @@ canvas {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/s_Ay0qhGQtu7wueWfdpHEQ/zh-cn_image_0000002838483833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/AXyaYvFjQEarilhqX_PSbA/zh-cn_image_0000002815578032.png)
     
     
      []()[]()     
@@ -90,7 +90,7 @@ canvas {
      
 Canvas添加长按事件，长按后可获取Canvas组件的dataUrl值（toDataURL方法返回的图片信息），打印在下方文本区域内。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/qXvDWhDfTgmZkkcm1Vjm7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uWNBASVoRwmcsRXsECo99A/note_3.0-zh-cn.png)       
        
 promptAction相关接口参考[弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction)。
       
@@ -155,8 +155,8 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/84nQAhAaSPyla0JwLcbHCA/zh-cn_image_0000002810363906.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/9jhHqX_8R2C6_P7HQF2MBA/zh-cn_image_0000002843857775.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/KI4Zb-S_S5GHfZVZU534Lw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/EYeo6CzPTZq0bjiUNARxzw/note_3.0-zh-cn.png)       
        
 画布不支持在onInit和onReady中进行创建。

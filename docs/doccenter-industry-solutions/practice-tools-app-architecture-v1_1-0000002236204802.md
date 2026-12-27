@@ -10,9 +10,6 @@
 - [文件解压缩解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/unzip_compressed_file_demo-0000002331316561)
  
  
-- [读写NFC标签解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/nfc_read_write-0000002299096544)
- 
- 
 - [文件上传下载解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/pc_upload_image-0000002459568386)
  
  

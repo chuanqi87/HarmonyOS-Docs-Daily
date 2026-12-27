@@ -6,7 +6,7 @@
     
 卡片相关的配置文件包括[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability)配置和卡片配置。如果是[独立卡片包](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-creation#方式二独立包方式创建卡片)，还会包含[独立卡片包配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#独立卡片包配置)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/5jwn0EkNRTGR5b6cB-z1Mg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/WdESIje8Q4C42tODffbhww/note_3.0-zh-cn.png)      
       
        
 - 卡片五元组是确认卡片唯一的要素信息。五元组分别为bundleName、moduleName、abilityName、formName、formDimension。其中bundleName是[app.json5配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中bundleName配置项、moduleName是[module.json5配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#配置文件标签)中的name配置项、abilityName是[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)中的name配置项、formName是[配置文件字段说明](#配置文件字段说明)中的name配置项、formDimension对应的是[配置文件字段说明](#配置文件字段说明)中的supportDimensions配置项。
@@ -173,7 +173,11 @@
           
 - 6 * 4：表示6行4列的二十四宫格。
           
-说明：具体设备支持情况参考[supportDimensions字段与设备支持关系表](#supportdimensions字段与设备支持关系表)。
+- 2 * 1：表示2行1列的二宫格。
+          
+- 4 * 2：表示4行2列的八宫格。
+          
+说明： 2 * 1和 4 * 2从API版本26.1.0开始支持。具体设备支持情况参考[supportDimensions字段与设备支持关系表](#supportdimensions字段与设备支持关系表)。
                    | 字符串数组          | 否        
         
           | defaultDimension          | 表示卡片的默认尺寸，取值必须在该卡片supportDimensions配置的列表中。          | 字符串          | 否        
@@ -217,7 +221,7 @@ updateDuration参数优先级高于scheduledUpdateTime，两者同时配置时�
           
 - false：表示不支持代理刷新。
           
-设置为true时，[定时刷新和下次刷新](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-passive-refresh#卡片定时刷新)不生效，但不影响[定点刷新](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-passive-refresh#卡片定点刷新)。
+设置为true时，在API版本26.0.0之前，[定时刷新](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-passive-refresh#卡片定时刷新)和使用[formProvider.setFormNextRefreshTime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formprovidersetformnextrefreshtime)指定下次刷新不生效。从API版本26.0.0开始，卡片代理刷新、定时刷新和下次刷新可以同时生效。
           
 说明：
           

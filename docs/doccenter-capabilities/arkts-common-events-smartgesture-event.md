@@ -8,7 +8,7 @@
     
 智慧手势交互依赖组件的[id](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#id)标识和[smartGestureShortcut](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-smart-gesture-shortcut#smartgestureshortcut)属性配置，系统据此识别可响应手势的组件。开发者通过[SmartGestureController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-smartgesturecontroller)获取控制器实例，使能手势、注册监听回调，并根据系统推断的手势意图动态决策最终执行的动作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ZWdvxCfiReKXoI8Qt8gRdg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/pFZEtaDhTXaTkUemnqqx6w/note_3.0-zh-cn.png)      
       
        
 - 智慧手势的敲一敲和划一划操作需通过[enableSmartTapAndSlideGestures](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-smartgesturecontroller#enablesmarttapandslidegestures)接口显式启用，关闭后组件侧的smartGestureShortcut配置仍会保留，但不会响应敲一敲和划一划手势。
@@ -109,7 +109,7 @@
        
 在组件的[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)生命周期中获取[SmartGestureController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-smartgesturecontroller)实例，并启用敲一敲和划一划手势。在[aboutToDisappear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttodisappear)中清空监听回调并关闭手势。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/bHzy3XjYRp-Eq7PTfo2r1w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/5mMde89zSB69ek8sqWRG6g/note_3.0-zh-cn.png)         
          
 [clearMonitors](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-smartgesturecontroller#clearmonitors)会清空所有已注册的监听回调。如需仅取消某个特定回调而保留其他回调，可使用[unregisterMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-smartgesturecontroller#unregistermonitor)注销指定回调，传入的参数必须与[registerMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-smartgesturecontroller#registermonitor)注册时传入的回调引用一致。
         
@@ -160,7 +160,7 @@ Button(`按钮A / 点击=${this.btn0Count}`)
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rSa2O82URwez9UXjgeHd-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/JLfWeioXQDSHJL763kvEQA/note_3.0-zh-cn.png)       
        
 多个监听回调按后注册先执行的顺序触发，某个回调消费手势后后续回调不再执行。
        
@@ -235,7 +235,7 @@ import {
 - 在监听回调中，当action为CLICK时执行点击、为SELECT时执行选中、为SCROLL_FORWARD时会使当前页面向下滚动200vp。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/r65uXpZURcqHAV5mW9Lrtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/0_nQzMV2RGuLuo2xXEU1yg/note_3.0-zh-cn.png)       
        
 ClickActionProposal遵循“先选中，再点击”语义，当节点尚未被选中时不会立即触发点击。
       
@@ -404,7 +404,7 @@ struct Demo1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/leQLpV-8QheMmppwyyJoFg/zh-cn_image_0000002810523684.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/cHNJ_qtDTaOy6GHsbKALSg/zh-cn_image_0000002815737788.png)
     
     
      []()[]()     
@@ -412,7 +412,7 @@ struct Demo1 {
      
 当页面使用[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)组件展示大量可选中列表项时，划一划手势可选中列表项，敲一敲手势可触发列表项的点击。滚动动作需要指定List组件作为滚动目标。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/02fHRgfXR4ykG5Fk8xG9Zw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/RrxzaxLtSoGlEmGNKilR8g/note_3.0-zh-cn.png)       
        
 长列表场景中ScrollActionProposal的distance参数应根据列表项高度合理设置，通常设为单个列表项的高度（如100vp），避免滚动过大导致用户错过内容。
       
@@ -554,7 +554,7 @@ struct Demo2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/JYU6UTuOQWGj2VkHKvmspg/zh-cn_image_0000002838483617.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/qJr9c9x6TpKFpQ2pThhu0w/zh-cn_image_0000002815577818.png)
     
     
      []()[]()     
@@ -572,7 +572,7 @@ struct Demo2 {
 - 通过“清空选中”按钮调用clearSelected清除当前选中态。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/eLrTmQ8kQWGkPMeopM6AGA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/VS17iZo2QC2zJoFFilgSrg/note_3.0-zh-cn.png)       
        
 requestSelected仅当目标组件满足以下全部条件时请求才会生效：组件可以响应智慧手势（smartGestureShortcut中enabled为true）、组件在屏幕内可见、且组件绑定了onClick或绑定了单击手势[TapGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-tapgesture)。
       
@@ -746,7 +746,7 @@ struct Demo3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/AlaGAnjPQlSbic9rCPKMiw/zh-cn_image_0000002810363690.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/NQ1KugvPQd6sYFhgwGjTAA/zh-cn_image_0000002843857561.png)
     
     
      []()[]()     
@@ -764,7 +764,7 @@ struct Demo3 {
 - Swiper需设置loop为false以避免循环翻页导致手势意图混乱。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/VSFs_RP7SYmlrOR_Fqv-YQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/O9tdE9XxSEuCgoU-_LLrog/note_3.0-zh-cn.png)       
        
 PageSwitchActionProposal的pageCount参数取值范围为[0, +∞)，单位为页，小于0时按0处理。默认方向为向前翻页（包括向右和向下）。
       
@@ -956,4 +956,4 @@ struct Demo4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/iFFDmSYNRIeHEjLnk8DNFQ/zh-cn_image_0000002838523587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/t25jwyFvQqSE2Z26oQYE0g/zh-cn_image_0000002843777579.png)

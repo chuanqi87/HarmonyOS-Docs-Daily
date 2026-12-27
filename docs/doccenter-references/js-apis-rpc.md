@@ -6,7 +6,7 @@
     
 本模块提供进程间通信能力，包括设备内的进程间通信（IPC）和设备间的进程间通信（RPC），前者基于Binder驱动，后者基于软总线驱动。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/94qaLEj-TyOhpBJ0DnUnqg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/167k3qjtREWDpm3VeEEtaw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -410,7 +410,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 try {
   let data = rpc.MessageSequence.create();
   // 将接口描述符写入MessageSequence对象
-  data.writeInterfaceToken('aaa');
+  data.writeInterfaceToken('com.example.test.IRemoteObject');
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -467,7 +467,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 try {
   let data = rpc.MessageSequence.create();
-  data.writeInterfaceToken('aaa');
+  data.writeInterfaceToken('com.example.test.IRemoteObject');
   let interfaceToken = data.readInterfaceToken();
   hilog.info(0x0000, 'testTag', 'RpcServer: interfaceToken is ' + interfaceToken);
 } catch (error) {
@@ -501,7 +501,7 @@ getSize(): number
                
           | 类型          | 说明        
                       
-          | number          | 获取的MessageSequence实例的数据大小。以字节为单位。用于调整数据读取范围，建议设置为实际写入数据的大小。        
+          | number          | 获取的MessageSequence实例的数据大小。以字节为单位。        
              
      
      
@@ -708,8 +708,8 @@ import { BusinessError } from '@kit.BasicServicesKit';
 try {
   let data = rpc.MessageSequence.create();
   data.setCapacity(100);
-  let getWritableBytes = data.getWritableBytes();
-  hilog.info(0x0000, 'testTag', 'RpcServer: getWritableBytes is ' + getWritableBytes);
+  let result = data.getWritableBytes();
+  hilog.info(0x0000, 'testTag', 'result is ' + result);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -3991,7 +3991,7 @@ readException(): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/AjmqV4g8RQCwAQrXCSzjhw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/BVfXXfikRE6bVoOOwHeC1g/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4026,7 +4026,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -4151,9 +4150,9 @@ try {
   let parcelable = new MyParcelable(1, 'aaa');
   let parcelable2 = new MyParcelable(2, 'bbb');
   let parcelable3 = new MyParcelable(3, 'ccc');
-  let a = [parcelable, parcelable2, parcelable3];
+  let writeArray = [parcelable, parcelable2, parcelable3];
   let data = rpc.MessageSequence.create();
-  data.writeParcelableArray(a);
+  data.writeParcelableArray(writeArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'rpc write parcelable array fail, errorCode ' + e.code);
@@ -4239,11 +4238,11 @@ try {
   let parcelable = new MyParcelable(1, 'aaa');
   let parcelable2 = new MyParcelable(2, 'bbb');
   let parcelable3 = new MyParcelable(3, 'ccc');
-  let a = [parcelable, parcelable2, parcelable3];
+  let writeArray = [parcelable, parcelable2, parcelable3];
   let data = rpc.MessageSequence.create();
-  data.writeParcelableArray(a);
-  let b = [new MyParcelable(0, ''), new MyParcelable(0, ''), new MyParcelable(0, '')];
-  data.readParcelableArray(b);
+  data.writeParcelableArray(writeArray);
+  let readArray = [new MyParcelable(0, ''), new MyParcelable(0, ''), new MyParcelable(0, '')];
+  data.readParcelableArray(readArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'rpc write parcelable array fail, errorCode ' + e.code);
@@ -4322,9 +4321,9 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
   let data = rpc.MessageSequence.create();
-  data.writeRemoteObjectArray(a);
+  data.writeRemoteObjectArray(writeArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -4401,12 +4400,12 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
   let data = rpc.MessageSequence.create();
-  data.writeRemoteObjectArray(a);
-  let b: Array<rpc.IRemoteObject> = new Array(3);
-  data.readRemoteObjectArray(b);
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + b);
+  data.writeRemoteObjectArray(writeArray);
+  let readArray: Array<rpc.IRemoteObject> = new Array(3);
+  data.readRemoteObjectArray(readArray);
+  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + readArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -4465,10 +4464,11 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
   let data = rpc.MessageSequence.create();
-  let b = data.readRemoteObjectArray();
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + b);
+  data.writeRemoteObjectArray(writeArray);
+  let readArray = data.readRemoteObjectArray();
+  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + readArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -5037,7 +5037,7 @@ writeRawData(rawData: number[], size: number): void
      
 将原始数据写入MessageSequence对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/CUSqjgqVTbO_rpuJJcOa3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/qP4l8iOoR2-aENA8G6hyDA/note_3.0-zh-cn.png)       
        
 从API version 9 开始支持，API version 11 开始废弃，建议使用[writeRawDataBuffer](#writerawdatabuffer11)替代。
        
@@ -5121,7 +5121,7 @@ writeRawDataBuffer(rawData: ArrayBuffer, size: number): void
      
 将原始数据写入MessageSequence对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Z7mPKR11Toe81oI5VpyOww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/nuBMK6blT0KdgEcFVKYIrw/note_3.0-zh-cn.png)       
        
 该接口是一次性接口，不允许在一次parcel通信中多次调用该接口。
        
@@ -5202,7 +5202,7 @@ readRawData(size: number): number[]
      
 从MessageSequence读取原始数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/R1WRBXA5TXiP_8Yo_OzjYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/wbU9YQP8Sq-jdqZoiGWO_w/note_3.0-zh-cn.png)       
        
 从API version 9 开始支持，API version 11 开始废弃，建议使用[readRawDataBuffer](#readrawdatabuffer11)替代。
       
@@ -5534,7 +5534,7 @@ try {
      
 在RPC过程中，发送方可以使用MessageParcel提供的写方法，将待发送的数据以特定格式写入该对象。接收方可以使用MessageParcel提供的读方法从该对象中读取特定格式的数据。数据格式包括：基础类型及数组、IPC对象、接口描述符和自定义序列化对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/UudzbZ5jQ9CUY2ffyqHfww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/POqRuWCKSvKJCF1JXEQYCA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[MessageSequence](#messagesequence9)替代。
       
@@ -5550,7 +5550,7 @@ static create(): MessageParcel
      
 静态方法，创建MessageParcel对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/WKCJiKQuTNeYvDuECfdMAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/qr5lmbuOSryao09VH5YhNg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[create](#create9)替代。
       
@@ -5593,7 +5593,7 @@ reclaim(): void
      
 释放不再使用的MessageParcel对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3SScJSRZSdKsLpBJ-X2rXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/YeMLAGuCTxKO49TbW6-wcQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[reclaim](#reclaim9)替代。
       
@@ -5623,7 +5623,7 @@ writeRemoteObject(object: IRemoteObject): boolean
      
 序列化远程对象并将其写入MessageParcel对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/uDNTiQOWQQq_Ckh0waiahg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/XQfTjTJeR--LeIY3AzdyBw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeRemoteObject](#writeremoteobject9)替代。
       
@@ -5684,7 +5684,7 @@ readRemoteObject(): IRemoteObject
      
 从MessageParcel读取远程对象。此方法用于反序列化MessageParcel对象以生成IRemoteObject。远程对象按写入MessageParcel的顺序读取。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/CbuNOQZGS42qiy80aepS6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/9_NKyVGdQn263HlT_Nvo2g/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readRemoteObject](#readremoteobject9)替代。
       
@@ -5738,7 +5738,7 @@ writeInterfaceToken(token: string): boolean
      
 将接口描述符写入MessageParcel对象，远端对象可使用该信息校验本次通信。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/S3OKf7IIQS2w_n_2UHJxmA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/XfwYUe4LQXK90Wbg0A2Msg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeInterfaceToken](#writeinterfacetoken9)替代。
       
@@ -5774,7 +5774,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 
 try {
   let data = rpc.MessageParcel.create();
-  let result = data.writeInterfaceToken('aaa');
+  let result = data.writeInterfaceToken('com.example.test.IRemoteObject');
   hilog.info(0x0000, 'testTag', 'RpcServer: writeInterfaceToken is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
@@ -5789,7 +5789,7 @@ readInterfaceToken(): string
      
 从MessageParcel中读取接口描述符，接口描述符按写入MessageParcel的顺序读取，本地对象可使用该信息检验本次通信。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/JU92LpSNTfGryJeurfw0Zw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/IWwe7WzmTYK4MSQR_oOd6g/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readInterfaceToken](#readinterfacetoken9)替代。
       
@@ -5815,7 +5815,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 
 try {
   let data = rpc.MessageParcel.create();
-  let result = data.writeInterfaceToken('aaa');
+  data.writeInterfaceToken('com.example.test.IRemoteObject');
   let interfaceToken = data.readInterfaceToken();
   hilog.info(0x0000, 'testTag', 'RpcServer: interfaceToken is ' + interfaceToken);
 } catch (error) {
@@ -5831,7 +5831,7 @@ getSize(): number
      
 获取当前MessageParcel的数据大小。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/vGjN80SsTS2ID_MPtcfVOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/eMwQl6FLSAOLJrg3KJu78w/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getSize](#getsize9)替代。
       
@@ -5873,7 +5873,7 @@ getCapacity(): number
      
 获取当前MessageParcel的容量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/hAFFEAdsRq6QPvXH7Ts8aA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/5Rz51rhJSRi8T2zTcVl-2g/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getCapacity](#getcapacity9)替代。
       
@@ -5914,7 +5914,7 @@ setSize(size: number): boolean
      
 设置MessageParcel实例中包含的数据大小。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gc0ZCnS8Rdm9bC-wG8-gwA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/XIPKEH_3T7yPpraASlTCOA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[setSize](#setsize9)替代。
       
@@ -5950,8 +5950,8 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 
 try {
   let data = rpc.MessageParcel.create();
-  let setSize = data.setSize(16);
-  hilog.info(0x0000, 'testTag', 'setSize is ' + setSize);
+  let result = data.setSize(16);
+  hilog.info(0x0000, 'testTag', 'result is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -5965,7 +5965,7 @@ setCapacity(size: number): boolean
      
 设置MessageParcel实例的存储容量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/OfL3ohmiSJWkmaWQ8XPZvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Uptp0tYSQxK4MmqiK6AHJQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[setCapacity](#setcapacity9)替代。
       
@@ -6016,7 +6016,7 @@ getWritableBytes(): number
      
 获取MessageParcel的可写字节空间。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/W45Viw47RWe2t5Eo1jMwRA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/j6g3piARTt-q8qE4Pa9B3g/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getWritableBytes](#getwritablebytes9)替代。
       
@@ -6043,8 +6043,8 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 try {
   let data = rpc.MessageParcel.create();
   data.writeInt(1);
-  let getWritableBytes = data.getWritableBytes();
-  hilog.info(0x0000, 'testTag', 'RpcServer: getWritableBytes is ' + getWritableBytes);
+  let result = data.getWritableBytes();
+  hilog.info(0x0000, 'testTag', 'result is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -6058,7 +6058,7 @@ getReadableBytes(): number
      
 获取MessageParcel的可读字节空间。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/_JB2Z5w_SlC77-ApTMCYlQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/zYNv97pOT3Wx36R0ZDO6bg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getReadableBytes](#getreadablebytes9)替代。
       
@@ -6100,7 +6100,7 @@ getReadPosition(): number
      
 获取MessageParcel的读位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/sUbdlhfaSua-8Na_b9Pq9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8lgZZUjyTTWFduz7W1KHDg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getReadPosition](#getreadposition9)替代。
       
@@ -6141,7 +6141,7 @@ getWritePosition(): number
      
 获取MessageParcel的写位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/XuSfalphTJObinDNsXnGJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/PYmpRD9LRvyToUs8_5U8Qw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getWritePosition](#getwriteposition9)替代。
       
@@ -6183,7 +6183,7 @@ rewindRead(pos: number): boolean
      
 重新偏移读取位置到指定的位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/eEwHu3YqQTOLKG8mTc_wZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/iYa7-a1XT06BcQUMHrgiSQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[rewindRead](#rewindread9)替代。
       
@@ -6239,7 +6239,7 @@ rewindWrite(pos: number): boolean
      
 重新偏移写位置到指定的位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/fPZT0o7MRoaCSwxIBdEBwg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Ob20YvCSSkaLaZ9NxgldrQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[rewindWrite](#rewindwrite9)替代。
       
@@ -6293,7 +6293,7 @@ writeByte(val: number): boolean
      
 将字节值写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Sqd6PZJvTXWJuoQcBuI_-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/RtpOvhtZRSya7f4Sx_8hjA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeByte](#writebyte9)替代。
       
@@ -6344,7 +6344,7 @@ readByte(): number
      
 从MessageParcel实例中读取字节值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/HCw1x8CYQq6hBoyu2zBCeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/NDTDVs_qTpOWf_9xBxjTow/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readByte](#readbyte9)替代。
       
@@ -6387,7 +6387,7 @@ writeShort(val: number): boolean
      
 将短整数值写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/EjIJJVbiSCGOakJnG7iobQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/YTi9TUFfRgW9Wh5Ko3Dz1w/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeShort](#writeshort9)替代。
       
@@ -6438,7 +6438,7 @@ readShort(): number
      
 从MessageParcel实例中读取短整数值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/NFOpXRuGTT6qBuwzqMADxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Pgc2IY_jTBuRMZhtlQD4Ww/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readShort](#readshort9)替代。
       
@@ -6481,7 +6481,7 @@ writeInt(val: number): boolean
      
 将整数值写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/jiR3TtmgQn-0-miUWEH0Zg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ihl-KWyQRpam5_ha_O-BXw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeInt](#writeint9)替代。
       
@@ -6532,7 +6532,7 @@ readInt(): number
      
 从MessageParcel实例中读取整数值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/s-7QUldQQUq7UAb4J9B5RQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/jdURa_OnTXKyr17xBjtgbA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readInt](#readint9)替代。
       
@@ -6575,7 +6575,7 @@ writeLong(val: number): boolean
      
 将长整数值写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/nd1wpQF9Rl6jOYN5QbSfeA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/4RFN-UleSmeHTUKxHnzUaw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeLong](#writelong9)替代。
       
@@ -6626,7 +6626,7 @@ readLong(): number
      
 从MessageParcel实例中读取长整数值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/XJHstRIOR_GMaQR62r9V6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ECAmC8eIR_WopRP8wykzqg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readLong](#readlong9)替代。
       
@@ -6669,7 +6669,7 @@ writeFloat(val: number): boolean
      
 将双精度浮点值写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/IpsExa3wTnWjIgT2oatgGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/4qD1Pf4XSYan19iQ3R7ohw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeFloat](#writefloat9)替代。
       
@@ -6720,7 +6720,7 @@ readFloat(): number
      
 从MessageParcel实例中读取双精度浮点值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/1F704pMZT_W6sh7-TFmoWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/N3Hhw4yNQsSeMWH4uoi6oQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readFloat](#readfloat9)替代。
       
@@ -6763,7 +6763,7 @@ writeDouble(val: number): boolean
      
 将双精度浮点值写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-69903toRByqzweJzieUtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Ot-HNfrzR2W30vXR6-206A/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeDouble](#writedouble9)替代。
       
@@ -6814,7 +6814,7 @@ readDouble(): number
      
 从MessageParcel实例中读取双精度浮点值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/yW79aHwnSKuz_frhGr_iqw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/XM3sx356Q0Gq56eZPJm4dg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readDouble](#readdouble9)替代。
       
@@ -6857,7 +6857,7 @@ writeBoolean(val: boolean): boolean
      
 将布尔值写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/dC_sibb2QoOhb3P-adC5Lw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/sUrtKG5mR1Gt0VCT_kIYyg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeBoolean](#writeboolean9)替代。
       
@@ -6908,7 +6908,7 @@ readBoolean(): boolean
      
 从MessageParcel实例中读取布尔值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/yLxAGrg4QNe7x-U8CHISdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/dGsTEcNmRFOaLeaHVaRzqg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readBoolean](#readboolean9)替代。
       
@@ -6951,7 +6951,7 @@ writeChar(val: number): boolean
      
 将单个字符值写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/aGjhACuhRL2mpnCBcHppJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/GqHb-LbxRRi7x5NGdf-S1Q/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeChar](#writechar9)替代。
       
@@ -7002,7 +7002,7 @@ readChar(): number
      
 从MessageParcel实例中读取单个字符值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/UWM1V-iIQT-Xik6IcX8DWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/boHO2yRiRNWRhuate0JQPQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readChar](#readchar9)替代。
       
@@ -7045,7 +7045,7 @@ writeString(val: string): boolean
      
 将字符串值写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/4qzLsarWTvqFOCXlRrz5AQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/DphKvIMsQ4S8yZZnu_Hp1g/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeString](#writestring9)替代。
       
@@ -7096,7 +7096,7 @@ readString(): string
      
 从MessageParcel实例中读取字符串值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/1Tn4KkTWThu59FRAVErUFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/PyHwYwVySwCFKO0dscX0Bw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readString](#readstring9)替代。
       
@@ -7139,7 +7139,7 @@ writeSequenceable(val: Sequenceable): boolean
      
 将自定义序列化对象写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/INhl_iQlSYedGldLtE1yZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/hmx_PNScQXKfrzL3uVxvVQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeParcelable](#writeparcelable9)替代。
       
@@ -7210,7 +7210,7 @@ readSequenceable(dataIn: Sequenceable): boolean
      
 从MessageParcel实例中读取成员变量到指定的对象（dataIn）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/I-FoJz1aR9OoERgAJEoHAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/-A6RZidNTx66S6JyeGI1xg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readParcelable](#readparcelable9)替代。
       
@@ -7284,7 +7284,7 @@ writeByteArray(byteArray: number[]): boolean
      
 将字节数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/bINVr6PKS3Ov979QJK32bQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/4hfyQbrbT9OopX2RvfWN0A/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeByteArray](#writebytearray9)替代。
       
@@ -7336,7 +7336,7 @@ readByteArray(dataIn: number[]): void
      
 从MessageParcel实例中读取字节数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/y8jVu1ggQTSEQ-cMcbmUeA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/oFHfZGpbRs6DaZLe-N_5Lw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readByteArray](#readbytearray9)替代。
       
@@ -7380,7 +7380,7 @@ readByteArray(): number[]
      
 从MessageParcel实例中读取字节数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/CxnXcacwSgWX9FDha3rjYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/FilKwslnTm6EShXBDLSczg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readByteArray](#readbytearray9-1)替代。
       
@@ -7424,7 +7424,7 @@ writeShortArray(shortArray: number[]): boolean
      
 将短整数数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6-4t_Dl3RmGnJJOeP3kgPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/29qZxESJQfO4-XHAq9oAKA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeShortArray](#writeshortarray9)替代。
       
@@ -7475,7 +7475,7 @@ readShortArray(dataIn: number[]): void
      
 从MessageParcel实例中读取短整数数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/awagqHseShiR6jOI2FQYXQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/mJwSGtsKRSCgsg9wtHtWmA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readShortArray](#readshortarray9)替代。
       
@@ -7519,7 +7519,7 @@ readShortArray(): number[]
      
 从MessageParcel实例中读取短整数数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/h3nx4hH1QSyFiWBs_T3KGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/MG8qdk-oSBa3vKcq1r1zRA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readShortArray](#readshortarray9-1)替代。
       
@@ -7562,7 +7562,7 @@ writeIntArray(intArray: number[]): boolean
      
 将整数数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/4tysMtNZSCybcVM2pSDj3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/gGe-yB3_Rci648F8zlf2_Q/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeIntArray](#writeintarray9)替代。
       
@@ -7613,7 +7613,7 @@ readIntArray(dataIn: number[]): void
      
 从MessageParcel实例中读取整数数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/bOxHulq2Q8-uAYoFeFkyiQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/G8X3BgLRS7yOPQ8RoEG3YQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readIntArray](#readintarray9)替代。
       
@@ -7657,7 +7657,7 @@ readIntArray(): number[]
      
 从MessageParcel实例中读取整数数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ySEXK1g4Rgeb0955JKXsYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/AocjNXWfTNONXwAoEVMCeQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readIntArray](#readintarray9-1)替代。
       
@@ -7700,7 +7700,7 @@ writeLongArray(longArray: number[]): boolean
      
 将长整数数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/l1JXFaovSO-T-JU3b9AYWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/clVB-ZTbTzWnmsEsqjjbPQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeLongArray](#writelongarray9)替代。
       
@@ -7751,7 +7751,7 @@ readLongArray(dataIn: number[]): void
      
 从MessageParcel实例中读取长整数数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/U0oFxq3bRzao5KpM6gGOSg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ZrQqHNiHRASzCM66y4-vRw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readLongArray](#readlongarray9)替代。
       
@@ -7795,7 +7795,7 @@ readLongArray(): number[]
      
 从MessageParcel实例中读取长整数数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/e0ahZrdbSvyQp3SIq_6b3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/tQrr8WTcTdmgW5egsPsaMg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readLongArray](#readlongarray9-1)替代。
       
@@ -7838,7 +7838,7 @@ writeFloatArray(floatArray: number[]): boolean
      
 将双精度浮点数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Vlm-fSIlTPuWgvif1cL_BQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/XRh1W2pcRNKR0CzQWA79kg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeFloatArray](#writefloatarray9)替代。
       
@@ -7889,7 +7889,7 @@ readFloatArray(dataIn: number[]): void
      
 从MessageParcel实例中读取双精度浮点数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/31Bqrq3fQhuj9PHb4QeGKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/No6OLo0JSjCXclSWwUAUgQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readFloatArray](#readfloatarray9)替代。
       
@@ -7933,7 +7933,7 @@ readFloatArray(): number[]
      
 从MessageParcel实例中读取双精度浮点数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/ulIwTDJ_QkCbE6k6z0Ev-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/hAkPSfKcTaSIYErpWUpbKA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readFloatArray](#readfloatarray9-1)替代。
       
@@ -7976,7 +7976,7 @@ writeDoubleArray(doubleArray: number[]): boolean
      
 将双精度浮点数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/PSs1fn4aR8WM0uq5_tLfFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/N5rtTLcTTdaU4PT8h4KmWQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeDoubleArray](#writedoublearray9)替代。
       
@@ -8027,7 +8027,7 @@ readDoubleArray(dataIn: number[]): void
      
 从MessageParcel实例中读取双精度浮点数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Hswfe4ayQ3GamILciJp8gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/0XIZDUTjS9Wm35v0AYCI8A/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readDoubleArray](#readdoublearray9)替代。
       
@@ -8071,7 +8071,7 @@ readDoubleArray(): number[]
      
 从MessageParcel实例中读取双精度浮点数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/gIUAzaHWQpq9w8q9EJPi1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/d6epVr-1SxGmorlmjKF1lQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readDoubleArray](#readdoublearray9-1)替代。
       
@@ -8114,7 +8114,7 @@ writeBooleanArray(booleanArray: boolean[]): boolean
      
 将布尔数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/vkoL7VBCSiqnBCuCwrRLxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/EBjeFsGwRw-w1cUVSnGUKw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeBooleanArray](#writebooleanarray9)替代。
       
@@ -8165,7 +8165,7 @@ readBooleanArray(dataIn: boolean[]): void
      
 从MessageParcel实例中读取布尔数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/GLcBkQoQS8iCFsVoP4WffQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/sQfLfq1KScKzs0NUj_rqkA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readBooleanArray](#readbooleanarray9)替代。
       
@@ -8209,7 +8209,7 @@ readBooleanArray(): boolean[]
      
 从MessageParcel实例中读取布尔数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/UeHT1SEYRgGZOuVUuAZi_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/7sErJYz0RZC0V5lFn3QoUw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readBooleanArray](#readbooleanarray9-1)替代。
       
@@ -8252,7 +8252,7 @@ writeCharArray(charArray: number[]): boolean
      
 将单个字符数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/eZwEIBKrRHW5v5-AVsARvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/nBtE6-UkS5mDjer0YsO5Hw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeCharArray](#writechararray9)替代。
       
@@ -8303,7 +8303,7 @@ readCharArray(dataIn: number[]): void
      
 从MessageParcel实例中读取单个字符数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/elmxEVi5S7qNiJzn1bvN7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ydYUWFbNT729U0Y3soVJYQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readCharArray](#readchararray9)替代。
       
@@ -8347,7 +8347,7 @@ readCharArray(): number[]
      
 从MessageParcel实例中读取单个字符数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/d4hMLViLTTGGkdleIMk7TQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/1X8kTFtSTG6i9cNyDaHlUg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readCharArray](#readchararray9-1)替代。
       
@@ -8390,7 +8390,7 @@ writeStringArray(stringArray: string[]): boolean
      
 将字符串数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vRG4e5ykTYqkFVGWai9DAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/WumZDzg-TtigXCAX4PA8Dg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeStringArray](#writestringarray9)替代。
       
@@ -8441,7 +8441,7 @@ readStringArray(dataIn: string[]): void
      
 从MessageParcel实例中读取字符串数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ZbWP9eY9R9K-XD4s1a4P5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/gcBalyzVRWSNfXc_cxmHoQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readStringArray](#readstringarray9)替代。
       
@@ -8485,7 +8485,7 @@ readStringArray(): string[]
      
 从MessageParcel实例中读取字符串数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/XhO0ug5zSDWDobT72nYNFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/AQmflU-XQ0mYJKT7YnrYNg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[readStringArray](#readstringarray9-1)替代。
       
@@ -8528,7 +8528,7 @@ writeNoException(): void
      
 向MessageParcel写入“指示未发生异常”的信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kpB0sN87Sie9qBPKibC4pg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/XOkmatwCS86jsIpc-9UqQA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[writeNoException](#writenoexception9)替代。
       
@@ -8542,11 +8542,6 @@ writeNoException(): void
 import { rpc } from '@kit.IPCKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
-class MyDeathRecipient implements rpc.DeathRecipient {
-  onRemoteDied() {
-    hilog.info(0x0000, 'testTag', 'server died');
-  }
-}
 class TestRemoteObject extends rpc.RemoteObject {
   constructor(descriptor: string) {
     super(descriptor);
@@ -8573,7 +8568,7 @@ readException(): void
      
 从MessageParcel中读取异常。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/dEIXjo21Tv6zmBIXGDvSbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/j5P5xcSQQ6aM5MuDdJksgw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[readException](#readexception9)替代。
       
@@ -8583,7 +8578,7 @@ readException(): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/z1-F_scuTjOrtRxLJefy5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/T1HZkSjSR2O_LV1snGwt_Q/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -8618,7 +8613,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -8669,7 +8663,7 @@ writeSequenceableArray(sequenceableArray: Sequenceable[]): boolean
      
 将可序列化对象数组写入MessageParcel实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/OLe3Jc9xRF6QJgrXS2ajQQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hWnyzafqR6GF4LFQvM1sBA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[writeParcelableArray](#writeparcelablearray9)替代。
       
@@ -8726,9 +8720,9 @@ try {
   let sequenceable = new MySequenceable(1, 'aaa');
   let sequenceable2 = new MySequenceable(2, 'bbb');
   let sequenceable3 = new MySequenceable(3, 'ccc');
-  let a = [sequenceable, sequenceable2, sequenceable3];
+  let writeArray = [sequenceable, sequenceable2, sequenceable3];
   let data = rpc.MessageParcel.create();
-  let result = data.writeSequenceableArray(a);
+  let result = data.writeSequenceableArray(writeArray);
   hilog.info(0x0000, 'testTag', 'writeSequenceableArray is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
@@ -8743,7 +8737,7 @@ readSequenceableArray(sequenceableArray: Sequenceable[]): void
      
 从MessageParcel实例中读取可序列化对象数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/DD8Z4F4wRBCBzetcJ-PToQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/SHldpNoyRsKrYizHO5TPnA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[readParcelableArray](#readparcelablearray9)替代。
       
@@ -8790,12 +8784,12 @@ try {
   let sequenceable = new MySequenceable(1, 'aaa');
   let sequenceable2 = new MySequenceable(2, 'bbb');
   let sequenceable3 = new MySequenceable(3, 'ccc');
-  let a = [sequenceable, sequenceable2, sequenceable3];
+  let writeArray = [sequenceable, sequenceable2, sequenceable3];
   let data = rpc.MessageParcel.create();
-  let result = data.writeSequenceableArray(a);
+  let result = data.writeSequenceableArray(writeArray);
   hilog.info(0x0000, 'testTag', 'writeSequenceableArray is ' + result);
-  let b = [new MySequenceable(0, ''), new MySequenceable(0, ''), new MySequenceable(0, '')];
-  data.readSequenceableArray(b);
+  let readArray = [new MySequenceable(0, ''), new MySequenceable(0, ''), new MySequenceable(0, '')];
+  data.readSequenceableArray(readArray);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -8809,7 +8803,7 @@ writeRemoteObjectArray(objectArray: IRemoteObject[]): boolean
      
 将IRemoteObject对象数组写入MessageParcel。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/lAy1Hv_TTo2fKazb5Ba1Xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/arvlEq8ITlar-s7m2ZUptw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[writeRemoteObjectArray](#writeremoteobjectarray9)替代。
       
@@ -8855,9 +8849,9 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
   let data = rpc.MessageParcel.create();
-  let result = data.writeRemoteObjectArray(a);
+  let result = data.writeRemoteObjectArray(writeArray);
   hilog.info(0x0000, 'testTag', 'writeRemoteObjectArray is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
@@ -8872,7 +8866,7 @@ readRemoteObjectArray(objects: IRemoteObject[]): void
      
 从MessageParcel读取IRemoteObject对象数组，并将其写入到创建的空数组中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/cZbemDTKQCuT0U-UO_bD-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/vJYxrtzWQtKiPDSD0HjI7g/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[readRemoteObjectArray](#readremoteobjectarray9)替代。
       
@@ -8908,13 +8902,13 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'),
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'),
     new TestRemoteObject('testObject3')];
   let data = rpc.MessageParcel.create();
-  data.writeRemoteObjectArray(a);
-  let b: Array<rpc.IRemoteObject> = new Array(3);
-  data.readRemoteObjectArray(b);
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + b);
+  data.writeRemoteObjectArray(writeArray);
+  let readArray: Array<rpc.IRemoteObject> = new Array(3);
+  data.readRemoteObjectArray(readArray);
+  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + readArray);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -8928,7 +8922,7 @@ readRemoteObjectArray(): IRemoteObject[]
      
 从MessageParcel读取IRemoteObject对象数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/n9ftIgDdQ2GaIsitIfCRBA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/lDRORZkJT9Opgrk-Nax2Yw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[readRemoteObjectArray](#readremoteobjectarray9)替代。
       
@@ -8964,13 +8958,13 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'),
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'),
     new TestRemoteObject('testObject3')];
   let data = rpc.MessageParcel.create();
-  let result = data.writeRemoteObjectArray(a);
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + result);
-  let b = data.readRemoteObjectArray();
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + b);
+  let result = data.writeRemoteObjectArray(writeArray);
+  hilog.info(0x0000, 'testTag', 'writeRemoteObjectArray is ' + result);
+  let readArray = data.readRemoteObjectArray();
+  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + readArray);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -8984,7 +8978,7 @@ static closeFileDescriptor(fd: number): void
      
 静态方法，关闭给定的文件描述符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/fqs9frL4S9GwySAnNL6qtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/jwIjOZapSaKwbU9PSFn9bQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[closeFileDescriptor](#closefiledescriptor9)替代。
       
@@ -9026,7 +9020,7 @@ static dupFileDescriptor(fd: number) :number
      
 静态方法，复制给定的文件描述符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/1fc8cJm5QFKRDCiiG9QjFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/47SaO6HtQeuG23kILKVvGA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[dupFileDescriptor](#dupfiledescriptor9)替代。
       
@@ -9078,7 +9072,7 @@ containFileDescriptors(): boolean
      
 检查此MessageParcel对象是否包含文件描述符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/MmNRN8eWRG-uVtiHlRWptw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/355mlk7TSl271gaCtc5q1A/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[containFileDescriptors](#containfiledescriptors9)替代。
       
@@ -9124,7 +9118,7 @@ writeFileDescriptor(fd: number): boolean
      
 写入文件描述符到MessageParcel。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/lSlpISJDQ2yD8u0anxU5tA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/lSrrtfvDT8S-Xhx7mBHcYA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[writeFileDescriptor](#writefiledescriptor9)替代。
       
@@ -9178,7 +9172,7 @@ readFileDescriptor(): number
      
 从MessageParcel中读取文件描述符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/dfIE4qmsSyqLW2ZB6AT7Sg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/AxwdR8cuTPCuqoenGVDbAQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[readFileDescriptor](#readfiledescriptor9)替代。
       
@@ -9223,7 +9217,7 @@ writeAshmem(ashmem: Ashmem): boolean
      
 将指定的匿名共享对象写入此MessageParcel。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Fvw4r2P-RsCv-J0ZD1n-Jw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/9gcqn7zTT869VkwgN11kvg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[writeAshmem](#writeashmem9)替代。
       
@@ -9275,7 +9269,7 @@ readAshmem(): Ashmem
      
 从MessageParcel读取匿名共享对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/9Z8f4dv4TbOKL7dwpl05wA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/s63e6qyqSbWvTnHELFKBmw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[readAshmem](#readashmem9)替代。
       
@@ -9319,7 +9313,7 @@ getRawDataCapacity(): number
      
 获取MessageParcel可以容纳的最大原始数据量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/PHSszrppTR2oo2RA4p7hqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ecfWlaEmTGKnpjL69o9NNg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[getRawDataCapacity](#getrawdatacapacity9)替代。
       
@@ -9360,7 +9354,7 @@ writeRawData(rawData: number[], size: number): boolean
      
 将原始数据写入MessageParcel对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/XXSl2zbkTH6Nb2AHtb--gA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/5YrklRdiQxC-ARQihXkcXQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[writeRawDataBuffer](#writerawdatabuffer11)替代。
       
@@ -9414,7 +9408,7 @@ readRawData(size: number): number[]
      
 从MessageParcel读取原始数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/3U9SjLpNSf-wlWPfoRQZrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/jSto2t32QMCVNLstbrnLjg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[readRawDataBuffer](#readrawdatabuffer11)替代。
       
@@ -9608,7 +9602,7 @@ try {
      
 在进程间通信（IPC）期间，将类的对象写入MessageParcel并从MessageParcel中恢复它们。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/MdMvqORRSFOCp02THLKHhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/E7bK1ejERe6NgLPLk3J80Q/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[Parcelable](#parcelable9)替代。
       
@@ -9624,7 +9618,7 @@ marshalling(dataOut: MessageParcel): boolean
      
 将此可序列对象封送到MessageParcel中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/z9cvQf91TYiBD3-VMFospg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/atOfiON-RdCQcQaRhCD1oQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[marshalling](#marshalling9)替代。
       
@@ -9698,7 +9692,7 @@ unmarshalling(dataIn: MessageParcel): boolean
      
 从MessageParcel中解封此可序列对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/4hEmNorrSoGN9xSh-NZ0qQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/A6MYreAZSPyf6DC9QxB_QQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[unmarshalling](#unmarshalling9)替代。
       
@@ -9807,7 +9801,7 @@ let remoteObject = new TestAbility('testObject').asObject();
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Tl3Ll8pbRieb1oLkf8RZuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/QkD0bEwiTkCXDPuJ821hmA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -9842,7 +9836,6 @@ let want: Want  = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -9926,7 +9919,7 @@ class MyDeathRecipient implements rpc.DeathRecipient {
      
 发送请求的响应结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/4DbiJDrRS2O9gvf5GJgwsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/AK1EnbFwQSCKpI8X5f30OA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[RequestResult](#requestresult9)替代。
       
@@ -10042,7 +10035,7 @@ queryLocalInterface(descriptor: string): IRemoteBroker
      
 查询接口描述符的字符串。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/y2I74SAdRYqq32Ecub6ZJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ofWi11tGR_K57Bc_USxU0A/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getLocalInterface](#getlocalinterface9)替代。
       
@@ -10078,7 +10071,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 以同步或异步方式向对端进程发送MessageParcel消息。如果为选项设置了异步模式，则立即返回，reply报文里没有内容。如果为选项设置了同步模式，则将在sendRequest返回时收到回复，回复内容在reply报文里。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/gmYt_x38T_CbxOm1phKo0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/0XFwJJFGQJmuSPZk9d3Edw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[sendMessageRequest](#sendmessagerequest9)替代。
       
@@ -10176,7 +10169,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 以同步或异步方式向对端进程发送MessageParcel消息。如果为选项设置了异步模式，则发送请求的响应结果立即返回，reply报文里没有内容，具体回复需要在业务侧的回调中获取。如果为选项设置了同步模式，则发送请求的响应结果将在sendRequest返回时返回，回复内容在reply报文里。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/09kmg8xxRGuXu7fWgUcXAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/b_mcf-huQoONAGi9KM5Oew/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[sendMessageRequest](#sendmessagerequest9)替代。
       
@@ -10266,7 +10259,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 以同步或异步方式向对端进程发送MessageParcel消息。使用callback异步回调。如果为选项设置了异步模式，则立即收到回调，reply报文里没有内容，具体回复需要在业务侧的回调中获取。如果为选项设置了同步模式，则将在sendRequest返回时收到回调，回复内容在reply报文里。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/5uup-garTU-LqpDjJJ36aA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/3UbFc-TITw6l9yZB5ZuBDg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[sendMessageRequest](#sendmessagerequest9-1)替代。
       
@@ -10346,7 +10339,7 @@ addDeathRecipient(recipient: DeathRecipient, flags: number): boolean
      
 注册用于接收远程对象死亡通知的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/SktYLgNDTS251BTWtraxAg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/bpPqTeqkTACi4v2uM2z44w/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[registerDeathRecipient](#registerdeathrecipient9)替代。
       
@@ -10430,7 +10423,7 @@ removeDeathRecipient(recipient: DeathRecipient, flags: number): boolean
      
 注销用于接收远程对象死亡通知的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/H5N2VVhxSKO95hAkgbjIPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/PnEJZx2sRzKlxb-GmR8KHw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[unregisterDeathRecipient](#unregisterdeathrecipient9)替代。
       
@@ -10500,7 +10493,7 @@ getInterfaceDescriptor(): string
      
 获取对象的接口描述符，接口描述符为字符串。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/LyMIaxmvRba2IhXb-ro0CA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/nLbfSeNQRI-GGsalbBDnzw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getDescriptor](#getdescriptor9)替代。
       
@@ -10576,7 +10569,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 以同步或异步方式向对端进程发送MessageParcel消息。如果为选项设置了异步模式，则立即返回，reply报文里没有内容，具体回复需要在业务侧的回调中获取。如果为选项设置了同步模式，则将在sendRequest返回时收到回复，回复内容在reply报文里。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/T8f2vVKcRB6uImu4B88Crw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/tXKgdEDpQyWylDEmDpq0Qg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 8 开始废弃，建议使用[sendMessageRequest](#sendmessagerequest9-2)替代。
       
@@ -10612,7 +10605,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/IRB-2JWSR3udQ_fBvaludQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/IGOIASaWRjSOWg_Q4KTJZg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -10647,7 +10640,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -10741,7 +10733,7 @@ Parameter error. Possible causes:
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6aLqA2F4Qj2EBBj5qxpQyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/7nPNbv8bRRWt-NaRWuU9Dw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -10776,7 +10768,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -10827,7 +10818,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 以同步或异步方式向对端进程发送MessageParcel消息。如果为选项设置了异步模式，则发送请求的响应结果立即返回，reply报文里没有内容，具体回复需要在业务侧的回调中获取。如果为选项设置了同步模式，则发送请求的响应结果将在sendRequest返回时返回，回复内容在reply报文里。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Oiw11rpQS7CD35QiVCY30Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/sKSM7JdCTVeluIMoin4M-w/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[sendMessageRequest](#sendmessagerequest9-2)替代。
       
@@ -10863,7 +10854,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/jwNblWlkQ3qIyoYDGXH7ZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/cDUvIOL3QO2V3CkhVHXKXg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -10898,7 +10889,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -10998,7 +10988,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 以同步或异步方式向对端进程发送MessageParcel消息。如果为选项设置了异步模式，则立即收到回调，reply报文里没有内容，具体回复需要在业务侧的回调中获取。如果为选项设置了同步模式，则将在sendRequest返回时收到回调，回复内容在reply报文里。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ofEgsTQqTu-rbtekne9IfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XqmlPgBaS8eWihchm35KGA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[sendMessageRequest](#sendmessagerequest9-3)替代。
       
@@ -11070,7 +11060,7 @@ getLocalInterface(interfaceDes: string): IRemoteBroker
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/I-0xzYX7T1WB1Fv8SXgcFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/V3TLRfLhTQ6HvmTAOnJ_tQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -11105,7 +11095,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -11138,7 +11127,7 @@ queryLocalInterface(interface: string): IRemoteBroker
      
 查询并获取当前接口描述符对应的本地接口对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/KhFnWD5QQlOT3AsOsptw8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/q5xw1GhCQ06L_-ipfXC-eQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getLocalInterface](#getlocalinterface9-1)替代。
       
@@ -11168,7 +11157,7 @@ queryLocalInterface(interface: string): IRemoteBroker
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/zfsNL8LURUKUTSL7OZ-sDw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/xDnxdZK2SEG0lOsldaWNtw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -11203,7 +11192,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -11267,7 +11255,7 @@ Parameter error. Possible causes:
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/JbEb0yDxQuGamPFJWVParg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/GYCrB-iqRnu71BHn5Y7jwQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -11302,7 +11290,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -11340,7 +11327,7 @@ addDeathRecipient(recipient: DeathRecipient, flags: number): boolean
      
 注册用于接收远程对象死亡通知的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/DHZmUlCWTtivJHLiuz-SZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/PmNPp0TbR6KsJJE85QVawQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[registerDeathRecipient](#registerdeathrecipient9-1)类替代。
       
@@ -11372,7 +11359,7 @@ addDeathRecipient(recipient: DeathRecipient, flags: number): boolean
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/J4_L1Y2nSqySZko9FC1fHQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pvQ6S2izRhaflFSZOEqExg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -11407,7 +11394,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -11476,7 +11462,7 @@ Parameter error. Possible causes:
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/KErqDJjoStmUkHwzlj-K7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/i1ok8begSGW2whvI2_agHQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -11511,7 +11497,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -11550,7 +11535,7 @@ removeDeathRecipient(recipient: DeathRecipient, flags: number): boolean
      
 注销用于接收远程对象死亡通知的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/pYb-I3ymQbC_QbzrKiNMlg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IrU6UtynRBuQLHAaOYDpiA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[unregisterDeathRecipient](#unregisterdeathrecipient9-1)替代。
       
@@ -11582,7 +11567,7 @@ removeDeathRecipient(recipient: DeathRecipient, flags: number): boolean
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/oxejV9JhQC2T2_Y-tAn4tw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/lNytN9MfQ2qPN1jwvWhcJw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -11617,7 +11602,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -11677,7 +11661,7 @@ getDescriptor(): string
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/i-sGUup9R7KiCYVAPd6OKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/k_-rgdHKTdm85Wj2PYEJLA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -11712,7 +11696,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -11745,7 +11728,7 @@ getInterfaceDescriptor(): string
      
 查询当前代理对象接口的描述符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/uir_tbNlQvGAE9lOuXnvpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/R8xYNT7ETOaeLHG1l7Spww/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getDescriptor](#getdescriptor9-1)替代。
       
@@ -11765,7 +11748,7 @@ getInterfaceDescriptor(): string
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/NNprrEOUR0CuipzOc8_qZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/9Nw1qLUFSQGYLbpkrxwE4g/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -11800,7 +11783,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -11840,7 +11822,7 @@ isObjectDead(): boolean
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Divy9aeGQ3yZZUwaVD_KmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/AsogpKdiTUi84FS8qpUDew/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -11875,7 +11857,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -11964,7 +11945,7 @@ MessageOption构造函数。
 ```ts
 import { rpc } from '@kit.IPCKit';
 
-class TestRemoteObject extends rpc.MessageOption {
+class MyMessageOption extends rpc.MessageOption {
   constructor(async: boolean) {
     super(async);
   }
@@ -12006,7 +11987,7 @@ MessageOption构造函数。
 ```ts
 import { rpc } from '@kit.IPCKit';
 
-class TestRemoteObject extends rpc.MessageOption {
+class MyMessageOption extends rpc.MessageOption {
   constructor(syncFlags?: number,waitTime?: number) {
     super(syncFlags,waitTime);
   }
@@ -12599,7 +12580,7 @@ static flushCommands(object: IRemoteObject): number
      
 静态方法，将所有挂起的命令从指定的RemoteProxy刷新到相应的RemoteObject。建议在任何时间执行敏感操作之前调用此方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/kPBpVn33QsWWOlKCSAWJYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/AVLR9B-nQ9KiPvwan0wftQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[flushCmdBuffer](#flushcmdbuffer9)替代。
       
@@ -12763,7 +12744,7 @@ static setCallingIdentity(identity: string): boolean
      
 静态方法，将UID和PID恢复为远程用户的UID和PID。它通常在使用resetCallingIdentity后调用，需要resetCallingIdentity返回的远程用户的UID和PID。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/g7oL2rRbSkimZT9wvPjKXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/OadRRKkpTUmVjtT6QhMw8A/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[restoreCallingIdentity](#restorecallingidentity9)替代。
       
@@ -12861,7 +12842,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 以同步或异步方式向对端进程发送MessageParcel消息。如果为选项设置了异步模式，则立即返回，reply报文里没有内容，具体回复需要在业务侧的回调中获取。如果为选项设置了同步模式，则将在sendRequest返回时收到回复，回复内容在reply报文里。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/O4xdfN-jRGaWcj9fxofCUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/WR3GuTdfR2CZPK1rU8zgbA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 8 开始废弃，建议使用[sendMessageRequest](#sendmessagerequest9-4)替代。
       
@@ -13041,7 +13022,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 以同步或异步方式向对端进程发送MessageParcel消息。如果为选项设置了异步模式，则发送请求的响应结果立即返回，reply报文里没有内容，具体回复需要在业务侧的回调中获取。如果为选项设置了同步模式，则发送请求的响应结果将在sendRequest返回时返回，回复内容在reply报文里。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cgWoGuvzQBep0N8AGYXf3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/NzQUvrt2R4aFUDtC-LlJgw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[sendMessageRequest](#sendmessagerequest9-4)替代。
       
@@ -13177,7 +13158,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
      
 以同步或异步方式向对端进程发送MessageParcel消息。使用callback异步回调。如果为选项设置了异步模式，则立即收到回调，reply报文里没有内容，具体回复需要在业务侧的回调中获取。如果为选项设置了同步模式，则将在sendRequest返回时收到回调，回复内容在reply报文里。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/mToTYfLtQWeWD-niF4Iv1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/sTDQvDS_SdCS2xqCCSUtug/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[sendMessageRequest](#sendmessagerequest9-5)替代。
       
@@ -13211,7 +13192,7 @@ onRemoteMessageRequest(code: number, data: MessageSequence, reply: MessageSequen
      
 sendMessageRequest请求的响应处理函数，服务端在该函数里同步或异步地处理请求，回复结果，该接口可从入参callingInfo中获取IPC上下文信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/JYbgJ_trR5qhjSXYr0EPQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/M81P3mMiQXueJdRHMv_x7A/note_3.0-zh-cn.png)       
        
 开发者应优先选择重写带有CallingInfo参数的onRemoteMessageRequest方法，其中可以自由实现同步和异步的消息处理。
        
@@ -13354,7 +13335,7 @@ sendMessageRequest请求的响应处理函数，服务端在该函数里同步�
      
 元服务API： 从API版本26.0.0开始，该接口支持在元服务中使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/NLWAJhx0TCK-jGCg1OOpsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ybrV8yrORASUfvLCnW8jpg/note_3.0-zh-cn.png)       
        
 开发者应优先选择重写onRemoteMessageRequest方法，其中可以自由实现同步和异步的消息处理。
        
@@ -13490,7 +13471,7 @@ onRemoteRequest(code: number, data: MessageParcel, reply: MessageParcel, options
      
 sendRequest请求的响应处理函数，服务端在该函数里处理请求，回复结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/KD3MkgEkRZ2Rc5CowwtPxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/vbie2i4IR_aSqpsw2bwZKg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[onRemoteMessageRequest](#onremotemessagerequest9)替代。
       
@@ -13721,7 +13702,7 @@ queryLocalInterface(descriptor: string): IRemoteBroker
      
 查询并获取当前接口描述符对应的远端对象是否已经存在。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/qtkkuPafQA6je-Itbxwnzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/0-LRpmgJSC2mvaWvWmNqTQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getLocalInterface](#getlocalinterface9-2)替代。
       
@@ -13841,7 +13822,7 @@ getInterfaceDescriptor(): string
      
 查询接口描述符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/sxYndSQORpSewfk7QMFmXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/T0DgNyaNTbKySlsvB3Ajfw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[getDescriptor](#getdescriptor9-2)替代。
       
@@ -13970,7 +13951,7 @@ attachLocalInterface(localInterface: IRemoteBroker, descriptor: string): void
      
 此接口用于把接口描述符和IRemoteBroker对象绑定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/8gIET0GlQ_2tdOFjPX4LtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/NQw-lD7rRm-uexpdQh7gkQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，API version 9 开始废弃，建议使用[modifyLocalInterface](#modifylocalinterface9)替代。
       
@@ -14143,7 +14124,7 @@ static createAshmem(name: string, size: number): Ashmem
      
 静态方法，根据指定的名称和大小创建Ashmem对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Cr70lpCMTgm4kU8C68UpLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/SooCy2XEQkecKmGlyVA8sg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[create](#create9)替代。
       
@@ -14266,7 +14247,7 @@ static createAshmemFromExisting(ashmem: Ashmem): Ashmem
      
 静态方法，通过复制现有Ashmem对象的文件描述符(fd)来创建Ashmem对象。两个Ashmem对象指向同一个共享内存区域。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/KAFixhXWQlysxacV03p8SA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Vt3oGOQMQ2ePpjv3TQD7lg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[create](#create9-1)替代。
       
@@ -14318,7 +14299,7 @@ closeAshmem(): void
      
 关闭这个Ashmem。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bhpWczfSQDy7ihuyG12rAg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/BAx4bTUDTlmIKJH0V1izrQ/note_3.0-zh-cn.png)       
        
 关闭Ashmem对象前需要先解除地址映射。
       
@@ -14466,7 +14447,7 @@ mapAshmem(mapType: number): boolean
      
 在此进程的虚拟地址空间上创建共享文件映射，映射区域大小由此Ashmem对象指定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/B2gjP384Rhm7PEoP5UVw2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/C6EUn9MvQ6-7lE6_M-sx8w/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[mapTypedAshmem](#maptypedashmem9)替代。
       
@@ -14556,7 +14537,7 @@ mapReadAndWriteAshmem(): boolean
      
 在此进程虚拟地址空间上创建可读写的共享文件映射。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/szWnjBMaRTG-zn4zQ1UMMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/WKGkc-nLRiaeKQ7kSfHWCA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[mapReadWriteAshmem](#mapreadwriteashmem9)替代。
       
@@ -14636,7 +14617,7 @@ mapReadOnlyAshmem(): boolean
      
 在此进程虚拟地址空间上创建只读的共享文件映射。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/qdhWZ5YCT1u9QQ1pnHAYJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/nISxg-9-Rt6L0WfekLT09A/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[mapReadonlyAshmem](#mapreadonlyashmem9)替代。
       
@@ -14734,7 +14715,7 @@ setProtection(protectionType: number): boolean
      
 设置映射内存区域的保护等级。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/WRadQxhGQbG0ObuWX1ISOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Qb950VFzSg6rTVI7wlPbPQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[setProtectionType](#setprotectiontype9)替代。
       
@@ -14785,7 +14766,7 @@ writeDataToAshmem(buf: ArrayBuffer, size: number, offset: number): void
      
 将数据写入此Ashmem对象关联的共享文件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/vGcWpetTTiOW89fWgZ4CmA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/mapjeLYfSj-SMa3EPdOQxg/note_3.0-zh-cn.png)       
        
 对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem9)进行映射。
       
@@ -14861,7 +14842,7 @@ writeAshmem(buf: number[], size: number, offset: number): void
      
 将数据写入此Ashmem对象关联的共享文件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/RQe7RxaeTS6DXXwpg0tuDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Fi9C_bqtTjCqwaiVjlZ7xA/note_3.0-zh-cn.png)       
        
 从API version 9 开始支持，API version 11 开始废弃，建议使用[writeDataToAshmem](#writedatatoashmem11)替代。
        
@@ -14934,7 +14915,7 @@ writeToAshmem(buf: number[], size: number, offset: number): boolean
      
 将数据写入此Ashmem对象关联的共享文件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/TOym-1jDQwavzlDYpeZNfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Rz6MqZhJR96ctIvXm7X-Vw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[writeDataToAshmem](#writedatatoashmem11)替代。
        
@@ -14994,9 +14975,9 @@ readDataFromAshmem(size: number, offset: number): ArrayBuffer
      
 从此Ashmem对象关联的共享文件中读取数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/OwkyRA-ZQ5GCzvd7Vl7Xsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RA2LpTAJTsWO390GXXPsXA/note_3.0-zh-cn.png)       
        
-对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem9)进行映射。
+对Ashmem对象进行读操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem9)进行映射。
       
      
      
@@ -15079,11 +15060,11 @@ readAshmem(size: number, offset: number): number[]
      
 从此Ashmem对象关联的共享文件中读取数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/b8yztpmMR5Omu2jU-0UpGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/QmghHQGTTSuMtaojtRFTBA/note_3.0-zh-cn.png)       
        
 从API version 9 开始支持，API version 11 开始废弃，建议使用[readDataFromAshmem](#readdatafromashmem11)替代。
        
-对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem9)进行映射。
+对Ashmem对象进行读操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem9)进行映射。
       
      
      
@@ -15160,11 +15141,11 @@ readFromAshmem(size: number, offset: number): number[]
      
 从此Ashmem对象关联的共享文件中读取数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/NpaNGQdST7-2Tj0pm5D-Ww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kEwsvKRZTOGDVhkUbE8UQw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，API version 9 开始废弃，建议使用[readDataFromAshmem](#readdatafromashmem11)替代。
        
-对Ashmem对象进行写操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem9)进行映射。
+对Ashmem对象进行读操作时，需要先调用[mapReadWriteAshmem](#mapreadwriteashmem9)进行映射。
       
      
      

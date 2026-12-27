@@ -4,7 +4,7 @@
 # Interfaces (其他)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/8sNK4rg6QDuP2s8BN2W6ow/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/TIte4mbgTvOngttgOZ9GVg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -255,7 +255,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
      
 [createPdf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#createpdf14)函数输入参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/SJ4iez4MQNG4V-3BtJqxLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Kwd97fBoSJml3xe3Fr8YHQ/note_3.0-zh-cn.png)       
        
 英寸与像素之间转换公式：像素 = 96 * 英寸。
       
@@ -501,7 +501,7 @@ true表示启用，false表示不启用。
      []()[]()     
 #### MediaInfo12+
      
-[CreateNativeMediaPlayerCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-t#createnativemediaplayercallback12)回调函数的一个参数。包含了网页中媒体的信息。应用可以根据这些信息来创建接管网页媒体播放的播放器。
+[CreateNativeMediaPlayerCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-t#createnativemediaplayercallback12)回调函数的一个参数，包含了网页中媒体的信息。应用可以根据这些信息来创建接管网页媒体播放的播放器。
      
 系统能力： SystemCapability.Web.Webview.Core
      

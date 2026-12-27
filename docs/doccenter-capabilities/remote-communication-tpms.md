@@ -100,7 +100,7 @@ session.get('https://www.example.com').then((response) => {
      
 下面，我们将通过图片、时间线及一段示例代码，详细解析请求过程中的关键时间点。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ycuOsqmKTGSXge1H4oVYBw/zh-cn_image_0000002838484233.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/eWQnffkzSmOAAf_1v4JrkA/zh-cn_image_0000002815578432.png)
      
 从图中可以看到HTTP请求过程的基本过程，并且有一些关键的时间点，下面将以时间线的方式对其进行说明：
     
@@ -110,7 +110,7 @@ session.get('https://www.example.com').then((response) => {
      
 请求开始 （0时刻） -> nameLookupTimeMs（DNS解析）-> connectTimeMs（建立连接）-> tlsHandshakeTimeMs（TLS握手）-> preTransferTimeMs（请求业务数据发送到服务器的时间点） -> startTransferTimeMs（从服务器接收到首包数据的时间点）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/wDYQEbJJSpeqDMsYDERbxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/eQoX29d1S56JWAcL31MV2g/note_3.0-zh-cn.png)       
        
 各时间节点所显示的时间均相对于0时刻，即从0时刻开始计时的时间。例如tlsHandshakeTimeMs为150.1ms，指从发起请求时间0开始，直到TLS握手结束所花费的时间为150.1ms。
        

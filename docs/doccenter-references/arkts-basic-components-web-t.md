@@ -6,7 +6,7 @@
 
 本文档提供 ArkWeb 组件中使用的类型定义，包括 Web 控制器及各类事件回调函数类型。其中，WebviewController 用于控制 Web 组件的行为；各类回调函数类型为开发者提供 Web 组件运行过程中多种事件场景的事件监听和处理能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/aLi_IAnjRR-KjkZa6JBbMA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/tHC4pVjRTBa67CDz1Fa7zQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -493,7 +493,7 @@ type OnMonitorBlankScreenCallback = (event: MonitoredBlankScreenEventInfo) => vo
 
 type OnCameraCaptureStateChangeCallback = (event: CameraCaptureStateChangeInfo) => void
  
-当页面摄像设备状态发生改变时触发此回调。
+当网页摄像头状态发生改变时触发此回调。
  
 系统能力： SystemCapability.Web.Webview.Core
  
@@ -513,7 +513,7 @@ type OnCameraCaptureStateChangeCallback = (event: CameraCaptureStateChangeInfo) 
 
 type OnMicrophoneCaptureStateChangeCallback = (event: MicrophoneCaptureStateChangeInfo) => void
  
-当页面麦克风状态发生改变时触发此回调。
+当网页麦克风状态发生改变时触发此回调。
  
 系统能力： SystemCapability.Web.Webview.Core
  

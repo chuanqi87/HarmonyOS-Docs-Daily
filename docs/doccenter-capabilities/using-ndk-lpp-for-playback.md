@@ -6,7 +6,7 @@
     
 从API version 20开始，使用LPP（low power player）播放器可以通过低功耗实现从媒体源到渲染的视频通路能力。本指南通过播放本地视频的示例，讲解如何使用LowPowerPlayer播放视频。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/JXBsL8OVR1Sy-NJmyEipLQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/VE2u4d9xT-ms3rRGAA2hYA/note_3.0-zh-cn.png)      
       
 LowPowerPlayer播放器不支持纯视频和纯音频播放。纯音频低功耗播放请参考[低功耗音频播放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/power-saving-for-playback)。
      
@@ -16,7 +16,7 @@ LowPowerPlayer播放器不支持纯视频和纯音频播放。纯音频低功耗
     
 图1 播放状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/LlakdXQuRo2IJ3l73af7BA/zh-cn_image_0000002838484471.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/wEvV66roRq633TGnipR3Mw/zh-cn_image_0000002815578670.png)
     
 播放流程包含：创建（created）、初始化（initialized）、就绪（ready）、解码（decoding）和渲染（rendering）五个阶段。
     

@@ -269,15 +269,15 @@ DevEco Studio的Profiler工具可抓取状态变量的变化打点。在Profiler
      
 图1 录制ArkUI State泳道流程示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/LFWaWaOLQwShkHJwLs7v8w/zh-cn_image_0000002838483863.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/sd88D2ZfQBSmsUNNSC9fww/zh-cn_image_0000002815578062.gif)
      
 步骤3：选中状态变量变化的打点，将显示当前状态变量更新触发了哪些组件的刷新，以及对应组件的创建、测量和布局的耗时。
      
 图2 ArkUI State泳道图示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/l22GX4qcQ6-Q2XKKE72i4g/zh-cn_image_0000002810363936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/yseuDJHET8y40BXKsq8ZXg/zh-cn_image_0000002843857805.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/aAG8knvhRXKJY6h5jc6bpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ux1na77FTJOqpObNyfKrLw/note_3.0-zh-cn.png)       
        
 由于隐私安全政策，已上架应用市场的应用不支持录制ArkUI State泳道。
       
@@ -323,9 +323,9 @@ V2：状态管理V2状态变量。
      
 图3 ArkUI Inspector显示状态变量相关信息
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/pmv9REHtSY2lajGVeh9kHg/zh-cn_image_0000002838523833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/TjV_fSzZQFe19Hc-akcM-g/zh-cn_image_0000002843777823.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/jW3BlprAQEyVdwsLM8K38Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/qoqU5sxwTq2kpdeTXyBLEg/note_3.0-zh-cn.png)       
        
 由于隐私安全政策，已上架应用市场的应用不支持使用ArkUI Inspector。
       

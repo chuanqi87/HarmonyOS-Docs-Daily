@@ -98,9 +98,9 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3Zbu9VsLRX6RF7mq9pU42Q/zh-cn_image_0000002838523821.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/T5ZsbPiFSi-VpAbq-SdZnw/zh-cn_image_0000002843777811.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/32EFAW0wR4CxfsC3K3c3cA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/NNdBYURSQR2suPXIMtv6CA/note_3.0-zh-cn.png) 
  
 requestAnimationFrame函数在调用回调函数时在第一个参数位置传入timestamp时间戳，表示requestAnimationFrame开始去执行回调函数的时刻。
   
@@ -191,8 +191,8 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/BebzW35IRf-N3ip5J2cIGw/zh-cn_image_0000002810523920.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/YGBHaxUBSdaw05egpirsRg/zh-cn_image_0000002815738022.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/tEcgayz7RMKERMHfhUd6Lg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/sP22pTr7THKbNRQCQarQWw/note_3.0-zh-cn.png) 
  
 在调用该函数时需传入一个具有标识id的参数。

@@ -9,7 +9,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/9DYkr140T_Cz48okipyjLg/zh-cn_image_0000002838524775.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/gnokSJcUQqy3x9nVkFLe9w/zh-cn_image_0000002843778765.png)
      
       
 -        
@@ -63,7 +63,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
      
 导入相关模块后，需先调用[init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance#gameperformanceinit)接口对游戏场景感知进行初始化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/mSkLf-xBTTydWCuLHpGxBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/0C-1LqZkR_qqmrSwEqo8sQ/note_3.0-zh-cn.png)       
        
 init接口是调用其他接口的前提，如果未初始化或初始化失败，将无法调用其他接口。
       
@@ -118,7 +118,7 @@ try {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/CIjZXcB3TyOwVJjiqgNn6w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/yKgspFBjQFWy4VjApFi7Fw/note_3.0-zh-cn.png)       
        
 如果发生折叠屏幕切换/屏幕旋转等事件，需要重新设置热区。
       
@@ -138,40 +138,40 @@ try {
 -        
 点击“游戏性能分析 > CPU Trace”，进入CPU Trace页面设置trace采集配置。设置完成后点击“开始采集”，分别采集设置触控区域前后，在游戏内点击相同区域时的trace信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/cUXZMtjBROKLb8xhNLUS3g/zh-cn_image_0000002810524872.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/vDwBWPvrQjC9wp-W7EA5uA/zh-cn_image_0000002815738974.png)
       
       
 -        
 采集结束后，点击“查看Trace”查看采集的trace文件。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/3AHBCJ7QTWOlqUiXgSjTaA/zh-cn_image_0000002838484805.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/DG6ZTTDoRni7zEVpYZmvnA/zh-cn_image_0000002815579004.png)
       
       
 -        
-在trace文件内搜索“thp”，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/g_RPKaF0TWGuNROA0QOszw/zh-cn_image_0000002810364878.png)打开对应的进程，并点击thp旁的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/YTHit3f2RcuR3wkz4RKyYw/zh-cn_image_0000002838524777.png)进行标记。
+在trace文件内搜索“thp”，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/8lnN7c6zTgeJC1veoPyzwA/zh-cn_image_0000002843858747.png)打开对应的进程，并点击thp旁的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/L6aru8_pSIulKLoKPVMZXQ/zh-cn_image_0000002843778767.png)进行标记。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/yGa_Gbp7QIumeh-4DeEYzQ/zh-cn_image_0000002810524874.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/MPH9RCdXR3-aRGdJi0Ofcw/zh-cn_image_0000002815738976.png)
       
       
 -        
-在trace文件内搜索“aptouch_daemon”，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-Jk-LCDuQQGxwH8fRbjCvQ/zh-cn_image_0000002810364878.png)打开对应的进程，并点击aptouch_daemon旁的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/2kGCKm5cRuWqMqhQuhDq_w/zh-cn_image_0000002838524777.png)进行标记。
+在trace文件内搜索“aptouch_daemon”，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/V4Ixy8FURGCTzqJyvvQ3PA/zh-cn_image_0000002843858747.png)打开对应的进程，并点击aptouch_daemon旁的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/mXnwQzYOTbKNqRNAbTUoCw/zh-cn_image_0000002843778767.png)进行标记。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/vwCgcpBASDqvzKmEIT2viw/zh-cn_image_0000002838484807.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/uamy2u0MTIWWA9q6tpazfQ/zh-cn_image_0000002815579006.png)
       
       
 -        
-在trace文件内搜索“mmi_service”，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Jlhu4iucQ_Ky9q3sDhhSrQ/zh-cn_image_0000002810364878.png)打开对应的进程，并点击mmi_service旁的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/6Y9M8Q2vTrO-OihAXSdz2A/zh-cn_image_0000002838524777.png)进行标记。
+在trace文件内搜索“mmi_service”，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/WEkcqGhEQRiMbYuobhiMbg/zh-cn_image_0000002843858747.png)打开对应的进程，并点击mmi_service旁的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rWey2L_ARyS2J1ZdSM850Q/zh-cn_image_0000002843778767.png)进行标记。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/e-Tc6j8qTx-3y5adoC0z2A/zh-cn_image_0000002810364880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Fh_7VAWoTbOEJtCRMm1h-Q/zh-cn_image_0000002843858749.png)
       
       
 -        
-展开测试游戏的包名，并点击游戏包名和touchEventDispatch旁的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/iatvmM1PQSK9uZhva8yvww/zh-cn_image_0000002838524777.png)进行标记。
+展开测试游戏的包名，并点击游戏包名和touchEventDispatch旁的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/HYb8mcbcT_W63YCrifSs1g/zh-cn_image_0000002843778767.png)进行标记。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Vpq6j849QwmF2AxmlvipGw/zh-cn_image_0000002838524779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/sBn2_u8iQW6AcglRzFNbgQ/zh-cn_image_0000002843778769.png)
       
       
 -        
 通过对比设置触控区域前后从出现thp信号到mmi响应的时间，即可验证设置触控区域的效果。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/hWeH6FvvSHabDSMeqbakug/zh-cn_image_0000002810524876.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/JSoI1aBaSV-bRGUzl1RTDg/zh-cn_image_0000002815738978.png)

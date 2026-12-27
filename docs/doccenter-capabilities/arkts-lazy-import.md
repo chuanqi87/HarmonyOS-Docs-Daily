@@ -6,7 +6,7 @@
     
 随着应用程序功能的扩展，冷启动时间显著增加，主要是因为启动初期加载了大量未实际执行的模块。这不仅延长了应用的初始化时间，还浪费了资源。需要精简加载流程，剔除非必需的文件执行，优化冷启动性能，确保用户体验流畅。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/H3CMi_HIThaL-2dmatMQXQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/GHXOvUysS1iu6LaCG9MPRw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -35,7 +35,7 @@
      
 开发者可以参考[Launch模板基本操作](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-launch)、[可延迟加载文件检测](#可延迟加载文件检测)、常用Trace使用指导，利用工具或日志记录等手段，识别冷启动期间未被实际调用的文件。通过对这些数据的分析，开发者可以精准定位启动阶段不必预先加载的文件列表，并在这些文件的调用点增加lazy标识。但需要注意，后续执行的加载是同步加载，可能阻塞任务执行（如单击任务，触发了延迟加载，那么运行时会去执行冷启动未加载的文件，从而增加耗时），因此是否使用lazy需要开发者自行评估。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/nBFAYTLiQdimhhqEAy2LlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/M11yTWyNS6OFHwao0mkLnA/note_3.0-zh-cn.png)       
        
 不建议盲目增加lazy，这会增加编译和运行时的识别开销。
       
@@ -275,7 +275,7 @@ import { b } from "./mod1";         // 再次获取"mod1"内属性，未标记la
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/evanKpk-SROQnvh_B9ftFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0fUmLhiGSQ61gyBCo6f0-Q/note_3.0-zh-cn.png)       
        
         
 - 针对以下场景，编译时是否进行拦截报错：使用lazy import导入的变量，在同文件中被再次导出。
@@ -363,7 +363,7 @@ ReferenceError: module environment is undefined
      
 本工具用于本地检测应用冷启动时的文件加载情况，可打印应用启动后固定时间段内使用和未使用的文件名，帮助开发者筛选可延迟加载的文件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/XW1RNqfTTTinjaplgT2yrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/FZh7oyftQw2Aikuk6hvMOw/note_3.0-zh-cn.png)       
        
 可延迟加载文件检测从API 20版本开始支持。
       
@@ -393,7 +393,7 @@ hdc shell param set persist.ark.importDuration 1000
 -        
 清除应用后台进程后，重新启动应用进程，等待抓取时间结束，会在应用沙箱下（data/app/el2/100/base/${bundleName}/files/）生成主/子线程对应的文件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9S49t3XyQYiiBlySydqyZg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/aBuNfujuTTe5IVpxvMTXxg/caution_3.0-zh-cn.png)         
          
           
 - 该工具仅支持本地安装的应用。
@@ -431,7 +431,7 @@ hdc shell param set persist.ark.properties 0x000105c
      
 子线程文件名：${bundleName}_${tId}_redundant_file.txt
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/XCBZU4XPRL-aY7H8a1X5Dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/JsWj0FTBQ0aqfRj5_GACEg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -455,7 +455,7 @@ hdc shell param set persist.ark.properties 0x000105c
      
 子线程文件名：data/app/el2/100/base/com.example.myapplication/files/com.example.myapplication_18089_redundant_file.txt
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/gZa1-OzqQA-K9dFRxmuWgw/zh-cn_image_0000002838482957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Yp1gBeC9RvGFBCJUmoipmg/zh-cn_image_0000002843776921.png)
     
     
      []()[]()     
@@ -692,7 +692,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/HL_GGhoYQSuvNQX9U3OcGA/zh-cn_image_0000002810363030.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/AN62SrJ6R02wpFOeTfG4Wg/zh-cn_image_0000002815737132.png)
      
 通过抓取Trace图查看调用栈，可以发现应用在冷启动时加载了A文件。
      
@@ -722,7 +722,7 @@ hdc file recv data/app/el2/100/base/${bundleName}/files/${bundleName}_redundant_
 -        
 对上述示例代码获取到的文件进行分析。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/IrLzZxmYRFWtBo-MWHXevw/zh-cn_image_0000002838522929.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/_GDdOGPNQ3edQWd2AWKRTA/zh-cn_image_0000002815577162.png)
       
      
      
@@ -755,7 +755,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/TuE7iOyoR1qb0HL6edeTdQ/zh-cn_image_0000002810523024.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/mUhsPJvbRtue2WSva2wceA/zh-cn_image_0000002843856905.png)
      
 通过抓取Trace图查看调用栈可以发现，使用lazy-import标识后，应用在冷启动时不再加载A文件。
      

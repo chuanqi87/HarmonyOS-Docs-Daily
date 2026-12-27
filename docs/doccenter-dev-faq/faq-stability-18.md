@@ -18,7 +18,7 @@
 
 - 线程泄漏日志规格可以参考[线程泄漏日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-guidelines#线程泄漏日志规格)说明。
 
-- 详细分析方法可见[线程泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#section282262074411)。
+- 详细分析方法可见[线程泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#线程泄漏分析方法)。
 
  
  
@@ -81,6 +81,6 @@ Tid:2478, Name:com.hx.example
 []()[]()
 #### 修改建议
 
-降低线程池大小，避免大量线程同时存在，更多参考[线程泄漏问题优化建议](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-opt#section10137113593613)。
+降低线程池大小，避免大量线程同时存在，更多参考[线程泄漏问题优化建议](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-opt#线程泄漏问题优化建议)。
  
-确保锁得到正确的管理，在异常分支提前返回时释放互斥锁。更多参考[优化建议1：多线程操作锁时，需要合理使用lock_guard这类自动控制持锁和释放锁的管理方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-opt#section395763916392)。
+确保锁得到正确的管理，在异常分支提前返回时释放互斥锁。更多参考[优化建议1：多线程操作锁时，需要合理使用lock_guard这类自动控制持锁和释放锁的管理方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-opt#优化建议1多线程操作锁时需要合理使用lock_guard这类自动控制持锁和释放锁的管理方式)。

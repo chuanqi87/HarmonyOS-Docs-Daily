@@ -31,4 +31,4 @@ typedef struct {...} ffrt_mutexattr_t
 
  | 名称  | 描述 
   
- | long storage  | 互斥锁属性的内部存储。请勿直接访问，通过[ffrt_mutexattr_init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-mutex-h#ffrt_mutexattr_init)初始化。
+ | long storage  | 互斥锁属性的内部存储。请勿直接访问，通过[ffrt_mutexattr_init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-mutex-h#ffrt_mutexattr_init)初始化。

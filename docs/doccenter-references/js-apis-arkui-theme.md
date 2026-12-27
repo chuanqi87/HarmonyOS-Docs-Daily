@@ -6,7 +6,7 @@
     
 支持自定义主题风格，实现App组件风格跟随Theme切换。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/nSldJuz8Rhy87hYFADhMng/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/F0QaDWN7QN6EPcF51Eq44w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -53,7 +53,7 @@ import { Theme, ThemeControl, CustomColors, Colors, CustomTheme, CustomDarkColor
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/w0w36iV9Sz28GR1rqbpSaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/11mUOXoFTqiI47MaUolZUQ/note_3.0-zh-cn.png)       
        
 颜色对应的组件可参考[文本色与图标色](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/color-0000001776857164#section137153164914)。
       
@@ -763,9 +763,9 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Nubs1W1CQyOP8KrOLBTl0A/zh-cn_image_0000002810525446.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/VABG0sTXThmiXjgMcFLgnQ/zh-cn_image_0000002843859321.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/e0xk-gJWR0OF9t72eQdOpQ/zh-cn_image_0000002838485379.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/JpaE-JnoR9S-hDi3Px4nbw/zh-cn_image_0000002843779341.png)
     
     
      []()[]()     
@@ -829,4 +829,4 @@ struct TextPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Zrm3E7C7SHiukvWEQCcugQ/zh-cn_image_0000002810365452.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/8AVIux06QhiRBNJHJusBWw/zh-cn_image_0000002815739550.png)

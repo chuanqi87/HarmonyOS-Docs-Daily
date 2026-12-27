@@ -47,7 +47,7 @@ HdsListItemCard列表项组件。
 
 当前仅支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/7-RKDU57SyCHklEVFe293g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/XVx5ZaWXQ_W3bIUxwqYLUg/note_3.0-zh-cn.png) 
  
 
 - 该通用属性针对的是HdsListItemCard组件，无法通过其设置组件内部的左侧元素，中间元素，右侧元素的属性。
@@ -1447,7 +1447,7 @@ false：列表项被禁用。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/c4S0eL86Rje1RZDrPAJ38Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Y1DaN1DjRCegrvPEHmg8NQ/note_3.0-zh-cn.png) 
  
 从6.1.0(23)开始，若同时满足如下两个条件，焦点将默认组合聚焦播报：
   
@@ -1517,7 +1517,7 @@ B区（列表中间）元素的无障碍播放能力选项。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hqba-fjmQdujr2pS0jmXuA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/F7VNAMAyTUe0R-D2b2bkxw/note_3.0-zh-cn.png) 
  
 TextItemOptions中customBuilder优先级高于其它接口。
   
@@ -1615,7 +1615,7 @@ undefined：由组件自行确定选中状态。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/dxv4GUiJRcCpL0YFZ41kwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/_N6iRP2fTgGIHBKIY2HhIQ/note_3.0-zh-cn.png) 
  
 accessibilityChecked属性代表组件是多选模式，accessibilitySelected属性代表组件是单选模式。组件不能同时存在两种选择模式，会造成无障碍状态冲突，导致屏幕朗读等无障碍辅助应用无法正确识别选中状态。如使用accessibilityChecked设置组件为多选模式（设置为true、false），需要保证未设置accessibilitySelected属性，或已将accessibilitySelected属性值重置为undefined，反之亦然。
   
@@ -2397,7 +2397,7 @@ PrefixIcon图标大小枚举。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/sDesZ4uCRf-G-REisUKH9g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/suPx0G2xRb2WSozLlwjKJw/note_3.0-zh-cn.png) 
  
 上述描述中所有左侧、中间、右侧均是在LTR模式下。
   
@@ -2653,4 +2653,4 @@ struct HdsListItemCardExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/GmhZXwtURneHJp3o7S91WQ/zh-cn_image_0000002838486603.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/fZmMfkW1So2I_SOVyVu-gg/zh-cn_image_0000002843780565.jpg)

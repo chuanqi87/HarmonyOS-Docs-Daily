@@ -72,7 +72,7 @@ Kill Reason:ResourceLeak:Fd Leak
    | 
 应用进程fd句柄总数超标
    | 
-参考[句柄泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#section9594173320417)。
+参考[句柄泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#句柄泄漏分析方法)。
   
  
  | 
@@ -80,7 +80,7 @@ Kill Reason:ResourceLeak:Ion Leak
    | 
 应用占用的ION内存超标
    | 
-参考[ION泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#section5493141412410)。
+参考[ION泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#dmaion泄漏)。
   
   
  

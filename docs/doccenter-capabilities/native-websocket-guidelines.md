@@ -368,7 +368,7 @@ struct Index {
        
 注意：如图所示，在add_library中的entry是工程自动生成的modename，若要做修改，需和步骤3中.nm_modname保持一致。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/6BE4m_emRAWYSbH6Az_2Kw/zh-cn_image_0000002810364284.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/EkEOfWx2RK6Sw7lyUF7j2g/zh-cn_image_0000002843858153.png)
       
       
 -        
@@ -390,7 +390,7 @@ struct Index {
 -        
 运行工程，设备上会弹出以下图片所示界面：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/GwzS5nzgQ6uv95iFhx_pKQ/zh-cn_image_0000002838524181.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/bHVtnt5NR-2CHInxxHCYmg/zh-cn_image_0000002843778173.jpg)
        
 简要说明：
        
@@ -412,6 +412,6 @@ struct Index {
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/1qhJ3MDkRcuKhI0Zx3ONTQ/zh-cn_image_0000002810524280.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/hqDTicDGQ5-3j90VB0ROsA/zh-cn_image_0000002815738382.jpg)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/qS1XidPgSIaFtYU__lRVHA/zh-cn_image_0000002838484213.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/5AtADHZySzanqXu4bGKHDA/zh-cn_image_0000002815578412.png)

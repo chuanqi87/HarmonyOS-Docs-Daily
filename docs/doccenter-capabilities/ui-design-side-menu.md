@@ -11,7 +11,7 @@
      
 [HdsSideMenu (侧边菜单)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdssidemenu)提供一种菜单栏样式组件。设置侧边栏对应的一级菜单和二级菜单，并显示其新消息数量。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Rt_8sfjWTBiOzUIOROepvg/zh-cn_image_0000002838524077.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/qbZQ_3yGQd-Br7i9rRfHiw/zh-cn_image_0000002843778069.png)
     
     
      []()[]()     

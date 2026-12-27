@@ -6,7 +6,7 @@
 
 按钮组件，包括胶囊按钮、圆形按钮和文本按钮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Y9dqEagETmavUl2cFDCTnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/-miV4nKRTLqFflz9qjGpxQ/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -99,7 +99,7 @@ icon使用svg图源时必须设置该样式。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/i4PUdssrTJSkGNANHRd1oQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/-dZ1pJIuRYi90I1Y_nEHJQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -156,4 +156,4 @@ icon使用svg图源时必须设置该样式。
  
 4*4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MsFxjMz0RdqfO2kbzMFzzg/zh-cn_image_0000002810366570.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/U8FYodiXQie_L81B64rf-Q/zh-cn_image_0000002815740670.jpg)

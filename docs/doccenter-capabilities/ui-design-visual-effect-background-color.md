@@ -72,4 +72,4 @@ struct PressShadowExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/7LRFK8-KTEec2wqrRpMBEw/zh-cn_image_0000002810364192.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/3M_d9OiPSxaA4FPQf12H-g/zh-cn_image_0000002843858061.gif)

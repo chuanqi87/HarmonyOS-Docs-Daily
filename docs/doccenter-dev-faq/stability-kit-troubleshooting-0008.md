@@ -120,7 +120,7 @@ Tid:1773, Name:Chrome_IOThread
  
 
 - 异常信息是：SIGSEGV(SEGV_ACCERR)@0x0000000000000000 current thread stack low address = 0x0000000000000000, probably caused by stack-buffer-overflow。
-[]()[]()[使用Asan检测内存错误](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection)，修复引起内存错误的代码，参考文档[stack-buffer-overflow](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection#section1842052044614)。
+[]()[]()[使用Asan检测内存错误](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection)，修复引起内存错误的代码，参考文档[stack-buffer-overflow](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection#stack-buffer-overflow)。
  
 
  
@@ -333,7 +333,7 @@ Tid:56980, Name:OS_TaskWorker
  
 
 - 异常信息是：ecma_vm cannot run in multi-thread! thread:XXXX currentThread:XXXX。
-[]()[]()启用[方舟多线程检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ark-runtime-detection#section7199344111510)，运行或调试当前应用，当程序出现多线程安全问题时，会弹出Crash log信息。点击信息中的链接，可以跳转至引起多线程安全问题的代码处。
+[]()[]()启用[方舟多线程检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ark-runtime-detection)，运行或调试当前应用，当程序出现多线程安全问题时，会弹出Crash log信息。点击信息中的链接，可以跳转至引起多线程安全问题的代码处。
  
 
 - 异常信息是：resolveBufferCallback get hsp buffer failed, hsp path:/data/storage/el1/bundle/com.huawei.hmos.walletkit/walletKit/walletKit/ets/modules.abc, errorMsg:hap path error: /data/storage/el1/bundle/com.huawei.hmos.walletkit/walletKit/walletKit.hsp。

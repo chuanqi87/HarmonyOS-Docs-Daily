@@ -10,7 +10,7 @@
  
 界面效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Lzf0q6gfSiqD5IWJMQfajQ/zh-cn_image_0000002838484479.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/r9H3Bo69QAy9cpBfLpFk2g/zh-cn_image_0000002815578678.png)
   
 []()[]()
 #### 开发步骤

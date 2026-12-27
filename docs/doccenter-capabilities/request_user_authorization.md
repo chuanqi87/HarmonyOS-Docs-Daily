@@ -11,7 +11,7 @@
      
 应用拉起华为账号登录和授权界面，由用户授权相应的数据访问权限。用户可以自主选择授权的数据类型，可以只授权部分数据权限。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/e0PEz-ZsSWGoP4-3ZR3pPA/zh-cn_image_0000002810364372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Xe9fPWGWTheLQXzkLHTG4A/zh-cn_image_0000002843858241.png)
      
       
 -        
@@ -25,7 +25,7 @@
 -        
 调用[requestAuthorization](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#requestauthorization)方法，向用户请求权限。执行成功后，会弹出授权界面，让用户选择授予权限（若未登录华为账号则会先弹出登录界面）。当用户允许后才能正常使用接口，否则会遇到错误码为201的提示。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8QYFx9flTUuITQR95Lc6Kg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/7huIF-lWQUu3MdqjxcFvEA/note_3.0-zh-cn.png)         
          
           
 -            
@@ -76,7 +76,7 @@ authClient.requestAuthorization(request).then(result => {
      
 用于查询已被用户授予的应用权限。如果所需权限用户未授权，请参见上一节[申请用户穿戴设备权限](#申请用户穿戴设备权限)向用户请求权限。建议在请求用户授权前，先使用该接口查询应用是否已有相关权限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ungHIXk5TAy34rJHSlmoGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/AmRS6ezvQ2yu90zdsDy0-g/note_3.0-zh-cn.png)       
        
 请确保权限已在[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)中审批通过，否则会遇到错误码为1008500004的提示。
       

@@ -43,7 +43,7 @@
 - 
 删除卡片：在锁屏编辑态，点击卡片右上角的减号即可删除卡片。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/wwcHCtn4QAqI_QOHo0PFVQ/zh-cn_image_0000002810364104.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ahrlO8pvQVKUrTK7ZJePQA/zh-cn_image_0000002843857973.png)
   
 
  
@@ -154,28 +154,28 @@
 - 
 在“开放能力接入”页面，点击锁屏卡片对应的申请按钮。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/SzIv7tIQTpiPAxT0u36GcA/zh-cn_image_0000002838524001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_Nl58PbbTb-YHn5c4sQNFg/zh-cn_image_0000002843777991.png)
   
 
 - 
 在“新建业务申请”窗口填写申请信息，然后点击“提交”。申请原因：必填，不超过256个字符。上传附件：选填，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7jB50KbuRhq1cXLHBPjtjw/zh-cn_image_0000002810524100.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/mWr91QrhQhyFbg49-jC6ug/zh-cn_image_0000002815738202.png)
   
 
 - 
 返回“开放能力接入”页面，原“申请”按钮变为“申请中”，1-3个工作日反馈申请结果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/FLxUFFoOSOK3BujEgOPX7g/zh-cn_image_0000002838484033.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/y2pbnbCAR2ODL5gA-gM30g/zh-cn_image_0000002815578232.png)
   
 
 - 
 申请审批通过后，互动中心会发送通知给您，同时“申请中”按钮会变为置灰显示的“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/P4egBZIZSqmiMVvFf6yzXA/zh-cn_image_0000002810364106.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Ntk5XmsyRO6wF3OQi29e6w/zh-cn_image_0000002843857975.png)
   
 
 - 
 能力申请通过后，勾选锁屏卡片的能力开关，点击右上角“保存”。至此，您的应用已成功接入开放能力。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/xryCRPZ0SzaI8QZAGiK-nA/zh-cn_image_0000002838524003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/DoAzGiWqTPa3ogoFGJJNgw/zh-cn_image_0000002843777993.png)

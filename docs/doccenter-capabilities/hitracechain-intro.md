@@ -41,7 +41,7 @@ parentSpanId：父分支标识，属于HiTraceId的一部分，用于标识当�
 -        
 信息记录：对于启用HiTraceChain的业务流程，其输出的各类信息中（包括HiTraceMeter打点、应用事件、hilog日志等）都会记录该跟踪标识，开发者可以通过HiTraceId将这些信息关联起来，从而实现端到端的调用链跟踪。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/iETwtuRNTki4zK0nlQX7UA/zh-cn_image_0000002838484321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/QyRVxMCVRgWc112c4QK3vA/zh-cn_image_0000002815578520.png)
       
      
     
@@ -69,7 +69,7 @@ parentSpanId：父分支标识，属于HiTraceId的一部分，用于标识当�
 [FFRT](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-overview)
                    | [IPC](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ipc-rpc-overview)          | [RPC](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ipc-rpc-overview)        
         
-          | 不支持HiTraceChain自动传递的机制          | 宏任务及其异步任务（例如[setTimeout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-timer#settimeout)、[setInterval](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-timer#setinterval)等）          |           
+          | 不支持HiTraceChain自动传递的机制          | 宏任务及其异步任务（例如[setTimeout()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-timer#settimeout)、[setInterval()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-timer#setinterval)等）          |           
 [TaskPool](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-introduction)
           
 [Worker](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)

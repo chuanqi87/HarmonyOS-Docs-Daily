@@ -12,7 +12,7 @@
   
 以指定图片类型为二维码为例，PhotoPicker界面上将出现“二维码”的Tab页，展示图库中的二维码图片。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/b2tBcsEmTo2yT8Zn2yX1fQ/zh-cn_image_0000002838484481.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/BUNlOLgoTfW_R-a0ZQ4aHA/zh-cn_image_0000002815578680.jpg)
   
 
 - 
@@ -22,7 +22,7 @@
   
 而且手机中有相应的图片，图片分析完成时，会在“推荐”的Tab页中展示出时间是国庆节，地点是上海野生动物园的大熊猫、火烈鸟、大象的图片。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zRtGdk0MQcm-yehEsLQ_rA/zh-cn_image_0000002810364554.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/YFl61TmPSv61k6leFx96zQ/zh-cn_image_0000002843858423.jpg)
   
 
   
@@ -65,7 +65,7 @@ PhotoPicker推荐图片的功能依赖于图片分析的结果，只有在媒体
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/8Icj0cFpTfeeBqIz7J6slg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3ZYBkFslTXKWuWtjiLs3aw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -94,7 +94,7 @@ let recommendationOptions: photoAccessHelper.RecommendationOptions = {
 this.pickerOptions.recommendationOptions = recommendationOptions;// 将推荐参数赋值给 pickerOptions.recommendationOptions
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/dqpVYm8VR72efSeMuqJ6UA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/wCU6KdwdTPeM6-qNFb6fSw/note_3.0-zh-cn.png) 
  
 当前示例以通过Picker组件实现推荐图片为例。
   
@@ -108,7 +108,7 @@ this.pickerOptions.recommendationOptions = recommendationOptions;// 将推荐参
 
 当需要在图文编辑时，根据文本信息推荐图片，可通过配置[RecommendationOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-class#recommendationoptions11).textContextInfo。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/fP1qnphDTfyepjPv1XjTZQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/z_i4ejj_S2GgAIWJ-8YtOw/note_3.0-zh-cn.png) 
  
 如果RecommendationOptions同时配置了recommendationType和textContextInfo，仅textContextInfo生效。
   
@@ -124,7 +124,7 @@ let recommendationOptions: photoAccessHelper.RecommendationOptions = {
 this.pickerOptions.recommendationOptions = recommendationOptions;// 将推荐参数赋值给 pickerOptions.recommendationOptions
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/qvAsjeueRsKayoGAF1Ohww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/5xNUD04QSpuGbIW698p3jA/note_3.0-zh-cn.png) 
  
 当前示例以通过Picker组件实现推荐图片为例。
   

@@ -38,7 +38,7 @@ Q：应用内支付可以通过主动调用接口的方式给用户取消连续�
  
 A：取消订阅或者退款是用户的行为，交易双方是用户和华为，从交易的合规性来说，付款方想退订需要交易付款方主动发起。
  
-开发者不能主动把app内支付用户的订阅取消，应用可以通过[iap.showManagedSubscriptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapshowmanagedsubscriptions)接口跳转到订阅页或订阅详情页，让用户管理订阅。用户亦可通过"设置-华为账号-付款与账单-订阅"路径进入订阅页管理订阅。包括查看订阅、取消订阅、切换订阅、恢复订阅等。
+开发者不能主动把app内支付用户的订阅取消，应用可以通过[iap.showManagedSubscriptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapshowmanagedsubscriptions)接口跳转到订阅页或订阅详情页，让用户管理订阅。用户亦可通过“设置-华为账号-付款与账单-订阅”路径进入订阅页管理订阅。包括查看订阅、取消订阅、切换订阅、恢复订阅等。
  
 Q：应用内支付服务中的自动续期商品，有对应接口能返回商品的到期时间吗？
  
@@ -84,7 +84,7 @@ A：这是因为上一次续期未确认发货，导致订阅过期后也无法�
  
 Q：应用内支付的交易中，是否提供类似其他平台transactionReason的字段用于区分自动续订和主动购买？
  
-A：目前IAP订单数据模型中没有类似其他平台transactionReason来标识"自动续订"或"主动购买"来源的字段。开发者可以通过客户端打点来统计，主动购买必然通过客户端调用[iap.createPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapcreatepurchase)发起，因此凡是客户端回调上报的交易一定是主动触发；自动续费交易只会出现在服务端关键事件通知中。
+A：目前IAP订单数据模型中没有类似其他平台transactionReason来标识“自动续订”或“主动购买”来源的字段。开发者可以通过客户端打点来统计，主动购买必然通过客户端调用[iap.createPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapcreatepurchase)发起，因此凡是客户端回调上报的交易一定是主动触发；自动续费交易只会出现在服务端关键事件通知中。
  
 Q：应用内提供自动续费服务时，退订路径有哪些合规要求？
  
@@ -105,3 +105,12 @@ A：退订自动续费时的操作步骤应简单便捷，且不应设置不合�
 Q：自动续期订阅的续费通知中，orderId、lastOrderId、payOrderId与首次购买时不同，且developerPayload被脱敏，如何关联到平台用户？
  
 A：续费通知中的orderId、lastOrderId、payOrderId是当前续订周期的订单号，每次续订都会重新生成，与首次购买时的值不同。developerPayload在续费通知中被脱敏处理，无法直接读取用户标识。[subscriptionId](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-faq-20)在订阅生命周期内不变，建议以subscriptionId为核心键建立用户关联表。首次购买通知（[NotificationType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-key-event-notifications#notificationtype)为DID_NEW_TRANSACTION）到达时将subscriptionId与用户ID绑定，后续所有续订通知均通过subscriptionId匹配用户。若需追溯历史续费通知对应的用户，可通过服务端调用[订阅状态查询](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-query-subscription-status)接口获取历史订阅列表，或检查首次购买时间前后的通知日志获取完整的developerPayload用于关联。
+ 
+Q：应用内支付自动续期订阅商品下架或删除后有什么影响，应如何处理？
+ 
+A：参考[处理自动续期订阅商品下架](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-subscription-functions#处理自动续期订阅商品下架)，当前规格如下：
+ 
+
+- 商品管理中下架商品后，可防止新用户订阅商品，但仍需对存量用户提供订阅权益。
+
+- 商品管理中删除商品后，可防止新用户订阅以及存量用户续期。建议删除数字商品一段时间后再正式停止提供订阅权益，该时间需与其续费周期一致，保障存量用户体验到完整时限的商品服务。

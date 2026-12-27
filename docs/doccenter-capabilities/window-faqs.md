@@ -98,7 +98,7 @@ export default class EntryAbility extends UIAbility {
      
 固定态软键盘为一种特定的避让区域类型，[AvoidAreaType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#avoidareatype7)中对应为固定态软键盘（TYPE_KEYBOARD）类型，可以通过[getWindowAvoidArea()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#getwindowavoidarea9)和[on('avoidAreaChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onavoidareachange9)动态监听软键盘避让区高度的变化。
      
-另外，开发者也可以通过[on('keyboardHeightChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onkeyboardheightchange7)接口监听软键盘的占用高度。与避让区域不同的是，此接口回调仅返回软键盘的高度数值（number），而[on('avoidAreaChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onavoidareachange9)回调会返回整个软键盘区域（[Rect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-i#rect7)）。
+另外，开发者也可以通过[on('keyboardHeightChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onkeyboardheightchange7)接口监听软键盘的占用高度。与避让区域不同的是，此接口回调仅返回软键盘的高度数值（number），而[on('avoidAreaChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onavoidareachange9)的回调参数为[AvoidAreaOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-i#avoidareaoptions12)，包含避让区域类型和对应的避让区域信息。
      
 ```ts
 import { UIAbility } from '@kit.AbilityKit';
@@ -271,7 +271,7 @@ export default class EntryAbility extends UIAbility {
      
 可以通过调用[setWindowBackgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowbackgroundcolor9)接口，传入'#00XXXXXX'（其中X代表任意十六进制数字）或者透明的[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-graphics#colormetrics12)实现窗口背景透明。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/W5Wv21jlRjiRM8pChKw99A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/4ed2eBIUS22oWIHW6QB3VQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -380,7 +380,7 @@ struct OrientationTestView {
      
 先通过[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetdefaultdisplaysync9)获取当前默认的Display实例对象。
      
-再通过该实例对象获取对应的[Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10)属性，以判断当前设备的横竖屏状态。
+再通过该实例对象获取对应的[orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性)属性，以判断当前设备的横竖屏状态。
      
 Orientation是显示设备当前显示的方向枚举，具体包括以下四种类型：
      
@@ -398,9 +398,9 @@ Orientation是显示设备当前显示的方向枚举，具体包括以下四种
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/3FlGBvIQSw2-0-i2BBPu8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/F3vgkgDGTYOWT7-54uOtVw/note_3.0-zh-cn.png)       
        
-通过[setPreferredOrientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9-1)接口设置旋转策略为LANDSCAPE，此时通过以上步骤获取到的[Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10)属性为反向横屏（即LANDSCAPE_INVERTED），这是因为窗口的方向与屏幕的方向定义不一致。开发者也可以通过[convertOrientationAndRotation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#convertorientationandrotation23)来获取转换结果。
+通过[setPreferredOrientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9-1)接口设置旋转策略为LANDSCAPE，此时通过以上步骤获取到的[orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性)属性为反向横屏（即LANDSCAPE_INVERTED），这是因为窗口的方向与屏幕的方向定义不一致。开发者也可以通过[convertOrientationAndRotation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#convertorientationandrotation23)来获取转换结果。
       
      
      
@@ -412,7 +412,7 @@ import { display } from '@kit.ArkUI';
 let displayClass: display.Display | null = null;
 try {
   displayClass = display.getDefaultDisplaySync();
-  let orientation = displayClass.Orientation;
+  let orientation = displayClass.orientation;
 } catch (exception) {
   console.error(`Failed to get default display. Code: ${exception.code}, message: ${exception.message}`);
 }
@@ -424,7 +424,7 @@ try {
      
 应用开发中，推荐使用[setContentAspectRatio()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setcontentaspectratio21)设置窗口内容布局的比例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/aslp_pbMQvuEDFmh7v2f7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/gteQwcLMReyN-PdgPKZSbg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -497,7 +497,7 @@ supportWindowMode支持的取值如下：
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/PVQFK6VGRwqBZW2a9ibF6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/7lQjTJYeR0KXM_i4lCsQEg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -552,7 +552,7 @@ module.json5配置示例如下：
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/f8GMIESoR9GIHoptqh5JCw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/kCPTKwDiSzKjiiS-p7o-KA/note_3.0-zh-cn.png)       
        
 自由多窗下的可支持窗口模式可以采用多种方法进行配置，配置优先级为：
        
@@ -653,7 +653,7 @@ try {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/LbwLdnfgSvGzdikoLtxSZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/LrCxD4G1TgOoOLHQdWFTYA/note_3.0-zh-cn.png)       
        
 [on('windowStatusChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowstatuschange11)和[on('windowStatusDidChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowstatusdidchange20)均在窗口windowStatus发生变化时进行通知，[on('windowStatusChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowstatuschange11)不保证回调发生时窗口属性更新完成，应用若需要在收到windowStatus变化通知时能够立即获取到变化后的窗口大小、位置，建议使用[on('windowStatusDidChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowstatusdidchange20)。
       
@@ -776,7 +776,7 @@ struct Index {
      
 调用[moveWindowTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#movewindowto9-1)接口调整窗口位置对窗口位置无限制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Zmb8Jf5dR5GVarPHCkztoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/fMRi6PKKRnSbsQx-in-Pmg/note_3.0-zh-cn.png)       
        
 resize接口其他限制：
        

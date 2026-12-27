@@ -12,7 +12,7 @@ API版本26.0.0之前，其父组件支持[WaterFlow](https://developer.huawei.c
     
 更多关于懒加载布局的使用场景和完整示例，可参考[创建懒加载布局](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-lazy-layout)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/egDGjWZMTVmDZK6NrUBuNg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/91utWLZpR3K7mgOsix91Pw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -199,7 +199,7 @@ header(builder: CustomBuilder | undefined): T
      
 设置当前LazyVGridLayout的头部组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/mshO_YpwTP-TkZLDH7tA8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/jDNiXUKJRCiHPGwhIE2h0A/note_3.0-zh-cn.png)       
        
 头部组件位于容器顶部区域，通常用于展示标题、分组说明或其他固定在内容前方的元素。
        
@@ -247,7 +247,7 @@ footer(builder: CustomBuilder | undefined): T
      
 设置当前LazyVGridLayout的尾部组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/R2WZLUffRi2xcSx2riSmkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/pJbeM2hASYq4rpV4zEjLyQ/note_3.0-zh-cn.png)       
        
 尾部组件位于容器底部区域，通常用于展示补充信息、加载状态或其他固定在内容后方的元素。
        
@@ -297,7 +297,7 @@ sticky(sticky: StickyStyle | undefined): T
      
 当本组件随滚动容器滚动至可视区域内，且通过sticky设置header吸顶或footer吸底时，header会吸附在滚动容器可视区域顶部，footer会吸附在滚动容器可视区域底部。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/VUrsFyGVTr6udU9aOWyFvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/FyCxbSy8SDWt1fR5yT-s2w/note_3.0-zh-cn.png)       
        
 由于浮点数计算精度问题，设置sticky后，在滚动过程中可能产生缝隙，可以通过[pixelRound](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-pixelroundforcomponent#pixelround)指定当前组件向下像素取整解决该问题。
       
@@ -351,7 +351,7 @@ onVisibleIndexesChange(callback: OnVisibleIndexesChangeCallback | undefined): T
      
 设置onVisibleIndexesChange回调函数。当LazyVGridLayout在可视区域内的子组件的索引值发生变化时触发回调，返回可视区域内子组件的起始索引值和结束索引值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/X3YwmP11TQGJZXRM0otx1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/W4Mg7EdWQVezbTgNYLZqtA/note_3.0-zh-cn.png)       
        
 当父组件设置主轴方向尺寸时，LazyVGridLayout按照父组件可视区域进行懒加载。此时onVisibleIndexesChange回调中start返回当前可视区域起始位置子组件的索引值，end返回当前可视区域结束位置子组件的索引值。
        
@@ -559,7 +559,7 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/3fMVklhwSECKKpSeHEHm1g/zh-cn_image_0000002810365744.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/u8x4G3ACQDeGO9JN_aSdcA/zh-cn_image_0000002815739842.gif)
     
     
      []()[]()     
@@ -641,7 +641,7 @@ struct LazyVGridLayoutStickyDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/8AOzxGCrRYm9Qz7ExWCZ5w/zh-cn_image_0000002838525643.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/T0GTWZ7uSwiji6yJ4X7oxg/zh-cn_image_0000002815579872.gif)
     
     
      []()[]()     
@@ -777,4 +777,4 @@ struct LazyVGridLayoutColumnsTemplateDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/wrWEQVw6R0e-ccx-rBt6TA/zh-cn_image_0000002810525740.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/-PflB_2LTLOQBm0eW7TzdA/zh-cn_image_0000002843859615.gif)

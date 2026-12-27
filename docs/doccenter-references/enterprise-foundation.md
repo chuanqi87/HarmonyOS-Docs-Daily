@@ -133,6 +133,12 @@ backupUserData(dest: string, progressCallback: BackupRestoreProgressCallback):Pr
  
 备份用户数据。使用Promise异步回调。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/3FWVronyRBWS13RAjkQ_kA/note_3.0-zh-cn.png) 
+ 
+调用该接口前，需要确保企业批量部署还原服务已开启。
+  
+
+ 
 模型约束： 此接口仅可在Stage模型下使用。
  
 需要权限： ohos.permission.ENTERPRISE_MANAGE_BACKUP
@@ -147,7 +153,7 @@ backupUserData(dest: string, progressCallback: BackupRestoreProgressCallback):Pr
 
  | 参数名  | 类型  | 必填  | 说明 
   
- | dest  | string  | 是  | 目标目录的应用沙箱路径。 
+ | dest  | string  | 是  | 目标目录的应用沙箱路径。目录字符串长度范围：[1,256]，单位：字节。 
  
  | progressCallback  | [BackupRestoreProgressCallback](#backuprestoreprogresscallback)  | 是  | 备份进度的回调。注意：回调接口中不能处理耗时业务。 
   
@@ -191,8 +197,11 @@ backupUserData(dest: string, progressCallback: BackupRestoreProgressCallback):Pr
  
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
 import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
+// 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
+let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
 // “/userData”为示例目标目录，根据实际情况进行替换
 let destPath = context.filesDir + "/userData";
 let progressCallback: enterpriseDeployRestore.BackupRestoreProgressCallback =
@@ -215,6 +224,12 @@ restoreUserData(src: string, progressCallback: BackupRestoreProgressCallback, op
  
 还原用户数据。使用Promise异步回调。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/cvtZwLkYTFOYFgyFi2hgoA/note_3.0-zh-cn.png) 
+ 
+调用该接口前，需要确保企业批量部署还原服务已开启。
+  
+
+ 
 模型约束： 此接口仅可在Stage模型下使用。
  
 需要权限： ohos.permission.ENTERPRISE_MANAGE_BACKUP
@@ -229,11 +244,11 @@ restoreUserData(src: string, progressCallback: BackupRestoreProgressCallback, op
 
  | 参数名  | 类型  | 必填  | 说明 
   
- | src  | string  | 是  | 源目录的应用沙箱路径。 
+ | src  | string  | 是  | 源目录的应用沙箱路径。目录字符串长度范围：[1,256]，单位：字节。 
  
  | progressCallback  | [BackupRestoreProgressCallback](#backuprestoreprogresscallback)  | 是  | 还原进度的回调。注意：回调接口中不能处理耗时业务。 
  
- | options  | [RestoreUserDataOptions](#restoreuserdataoptions)  | 否  | 还原用户数据的可选配置项。 
+ | options  | [RestoreUserDataOptions](#restoreuserdataoptions)  | 否  | 还原用户数据的可选配置项。不填该参数则默认所有用户数据都将被还原；如果填充该参数则指定目录下的用户数据将不被还原。可配置目录参考[DirectoryIdentifier](#directoryidentifier)。 
   
  
  
@@ -275,7 +290,11 @@ restoreUserData(src: string, progressCallback: BackupRestoreProgressCallback, op
  
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
 import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
+
+// 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
+let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
 
 // “/userData”为示例源目录，根据实际情况进行替换
 let srcPath = context.filesDir + "/userData";
@@ -306,6 +325,12 @@ enterpriseDeployRestore.restoreUserData(srcPath, progressCallback, options).then
 getUserBackupDataSize():Promise<number>
  
 获取待备份用户的数据量大小。使用Promise异步回调。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/tLIArwSTSqmJ0lrbuK5vHQ/note_3.0-zh-cn.png) 
+ 
+调用该接口前，需要确保企业批量部署还原服务已开启。
+  
+
  
 模型约束： 此接口仅可在Stage模型下使用。
  
@@ -364,6 +389,12 @@ getAllowedBackupAndRestoreBundleList():Promise<BundleInfo[]>
  
 获取可备份或还原的应用信息列表。使用Promise异步回调。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/CKRDGTKOQ4GCDMdCP0SlTg/note_3.0-zh-cn.png) 
+ 
+调用该接口前，需要确保企业批量部署还原服务已开启。
+  
+
+ 
 模型约束： 此接口仅可在Stage模型下使用。
  
 需要权限： ohos.permission.ENTERPRISE_MANAGE_BACKUP
@@ -419,6 +450,12 @@ backupBundles(bundleList: string[], dest: string, progressCallback: BackupRestor
  
 备份应用沙箱数据。使用Promise异步回调。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Iq97t54zTkm4y-Qt3oXoLw/note_3.0-zh-cn.png) 
+ 
+调用该接口前，需要确保企业批量部署还原服务已开启。
+  
+
+ 
 模型约束： 此接口仅可在Stage模型下使用。
  
 需要权限： ohos.permission.ENTERPRISE_MANAGE_BACKUP
@@ -433,9 +470,9 @@ backupBundles(bundleList: string[], dest: string, progressCallback: BackupRestor
 
  | 参数名  | 类型  | 必填  | 说明 
   
- | bundleList  | string[]  | 是  | 待备份的应用包列表。 
+ | bundleList  | string[]  | 是  | 待备份的应用包列表。待备份应用包数量最少为1个，最大为100个。 
  
- | dest  | string  | 是  | 目标目录的应用沙箱路径。 
+ | dest  | string  | 是  | 目标目录的应用沙箱路径。目录字符串长度范围：[1,256]，单位：字节。 
  
  | progressCallback  | [BackupRestoreProgressCallback](#backuprestoreprogresscallback)  | 是  | 备份进度的回调。注意：回调接口中不能处理耗时业务。 
   
@@ -479,6 +516,7 @@ backupBundles(bundleList: string[], dest: string, progressCallback: BackupRestor
  
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
 import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
 let bundleInfoList: enterpriseDeployRestore.BundleInfo[] =
@@ -487,6 +525,9 @@ let bundleNameList: string[] = [];
 bundleInfoList.forEach((bundleInfo: enterpriseDeployRestore.BundleInfo) => {
   bundleNameList.push(bundleInfo.bundleName);
 })
+
+// 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
+let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
 
 // “/appData”为示例目标目录，根据实际情况进行替换
 let destPath = context.filesDir + "/appData";
@@ -510,6 +551,12 @@ restoreBundles(bundleList: string[], src: string, progressCallback: BackupRestor
  
 还原应用沙箱数据。使用Promise异步回调。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/yShuoQ78Rc26FUSM8kWpng/note_3.0-zh-cn.png) 
+ 
+调用该接口前，需要确保企业批量部署还原服务已开启。
+  
+
+ 
 模型约束： 此接口仅可在Stage模型下使用。
  
 需要权限： ohos.permission.ENTERPRISE_MANAGE_BACKUP
@@ -524,9 +571,9 @@ restoreBundles(bundleList: string[], src: string, progressCallback: BackupRestor
 
  | 参数名  | 类型  | 必填  | 说明 
   
- | bundleList  | string[]  | 是  | 待还原的应用包列表。 
+ | bundleList  | string[]  | 是  | 待还原的应用包列表。待还原应用包数量最少为1个，最大为100个。 
  
- | src  | string  | 是  | 源目录的应用沙箱路径。 
+ | src  | string  | 是  | 源目录的应用沙箱路径。目录字符串长度范围：[1,256]，单位：字节。 
  
  | progressCallback  | [BackupRestoreProgressCallback](#backuprestoreprogresscallback)  | 是  | 还原进度的回调。注意：回调接口中不能处理耗时业务。 
   
@@ -570,6 +617,7 @@ restoreBundles(bundleList: string[], src: string, progressCallback: BackupRestor
  
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
 import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
 let bundleInfoList: enterpriseDeployRestore.BundleInfo[] =
@@ -578,6 +626,9 @@ let bundleNameList: string[] = [];
 bundleInfoList.forEach((bundleInfo: enterpriseDeployRestore.BundleInfo) => {
   bundleNameList.push(bundleInfo.bundleName);
 })
+
+// 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
+let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
 
 // “/appData”为示例源目录，根据实际情况进行替换
 let srcPath = context.filesDir + "/appData";
@@ -601,6 +652,12 @@ getBundlesBackupDataSize(bundleList: string[]):Promise<number>
  
 获取待备份的应用沙箱数据量大小。使用Promise异步回调。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/8-L6QkOgSNuRw5tiG4-iwQ/note_3.0-zh-cn.png) 
+ 
+调用该接口前，需要确保企业批量部署还原服务已开启。
+  
+
+ 
 模型约束： 此接口仅可在Stage模型下使用。
  
 需要权限： ohos.permission.ENTERPRISE_MANAGE_BACKUP
@@ -615,7 +672,7 @@ getBundlesBackupDataSize(bundleList: string[]):Promise<number>
 
  | 参数名  | 类型  | 必填  | 说明 
   
- | bundleList  | string[]  | 是  | 待备份的应用包列表。 
+ | bundleList  | string[]  | 是  | 待备份的应用包列表。待备份应用包数量最少为1个，最大为100个。 
   
  
  
@@ -674,6 +731,12 @@ enterpriseDeployRestore.getBundlesBackupDataSize(bundleNameList).then((totalSize
 cancelBackupRestore():Promise<void>
  
 取消备份或还原操作。使用Promise异步回调。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/9tjEo416Q6iUuS_Z2q9Jfw/note_3.0-zh-cn.png) 
+ 
+调用该接口前，需要确保企业批量部署还原服务已开启。
+  
+
  
 模型约束： 此接口仅可在Stage模型下使用。
  

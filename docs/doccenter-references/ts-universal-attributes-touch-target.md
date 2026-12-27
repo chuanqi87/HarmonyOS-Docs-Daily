@@ -6,7 +6,7 @@
     
 设置组件的触摸热区。在ArkUI开发框架中，处理触屏事件和鼠标事件时，会在事件触发前进行按压点与组件响应热区的[触摸测试](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-interaction-basic-principles#触摸测试)，以收集需响应事件的组件。基于测试结果，框架会分发相应的事件。影响[点击事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click)、[触摸事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch)、[拖拽事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop)、[鼠标事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-mouse-key)、[轴事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-axis)、[悬浮事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-hover)、[无障碍悬浮事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-accessibility-hover-event)和[手势事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-gesture-settings)的分发。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/CXhxcmFtQaaYkbmfSWeHwQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Xfm443_qTpmJw22c2llwVA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -217,7 +217,7 @@ height：LengthMetrics.percent(1)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/umpL2iOpRdSLou6vVDG3Vw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Rfg6bZXPSZ6mNSXhUBWtFw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -249,7 +249,7 @@ width和height不支持calc()的动态计算。
      
 由输入工具类型、触摸位置和大小组成的触摸热区。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/saVxTfSySbWhAFHQ_RMiIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/VSrb50UzRTaea94OEAktMg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -385,7 +385,7 @@ struct TouchTargetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/hVezZOgQSUuFS6L0ZAsnBA/zh-cn_image_0000002838525519.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/gboNmjQBROuVwNlHZC5zNQ/zh-cn_image_0000002815579748.gif)
     
     
      []()[]()     
@@ -445,7 +445,7 @@ struct TouchTargetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/AHqWTBJxRF-n5Zcq7GkAQA/zh-cn_image_0000002810525616.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/T82zL1JpR1mI9qTBBeC9zQ/zh-cn_image_0000002843859491.gif)
     
     
      []()[]()     
@@ -539,4 +539,4 @@ struct MouseResponseRegionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/vEweTtv7TkKDVD_CwcSviQ/zh-cn_image_0000002838485549.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/vQBB-IFbT_KhRhxPpj7SpA/zh-cn_image_0000002843779511.gif)

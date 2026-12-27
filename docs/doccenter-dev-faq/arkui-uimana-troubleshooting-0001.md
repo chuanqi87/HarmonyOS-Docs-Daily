@@ -672,11 +672,11 @@ HarmonyOS页面：
 
 - 如果页面布局错乱，建议排查是否采用响应式布局。
 
-- 建议检查代码在UIAbility的onWindowStageCreate生命周期回调中，是否通过窗口对象获取启动时的应用窗口宽度并注册回调函数监听窗口尺寸变化。可参考官网响应式布局[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)案例。
+- 建议检查代码在UIAbility的onWindowStageCreate生命周期回调中，是否通过窗口对象获取启动时的应用窗口宽度并注册回调函数监听窗口尺寸变化。可参考官网响应式布局[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#断点)案例。
 
-- 由于监听窗口尺寸变化有多种方式，需进一步确认代码中是否已实现[媒体查询](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1950102518311)来进行监听应用窗口尺寸变化。
+- 由于监听窗口尺寸变化有多种方式，需进一步确认代码中是否已实现[媒体查询](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#媒体查询)来进行监听应用窗口尺寸变化。
 
-- 建议再进一步确认代码中是否已实现[栅格](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1061332817545)布局来进行布局适配。
+- 建议再进一步确认代码中是否已实现[栅格](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#栅格)布局来进行布局适配。
 
  
 
@@ -686,9 +686,9 @@ Web页面：
 
 - Web页面在平板布局错乱，建议检查Web页面有没有采用相对单位、媒体查询、监听窗口变化事件等多设备适配能力进行页面开发。可以通过[使用DevTools工具调试前端页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-debugging-with-devtools)来进行相关设置的定位。
 
-- [相对单位](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-web-adaptation#section13791174412139)：依赖其他值或元素属性来确定元素尺寸。当依赖的元素值变化时，相对单位定义的值也会随之变化。由于其动态特性，相对单位常用于前端页面的响应式开发。
+- [相对单位](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-web-adaptation#相对单位)：依赖其他值或元素属性来确定元素尺寸。当依赖的元素值变化时，相对单位定义的值也会随之变化。由于其动态特性，相对单位常用于前端页面的响应式开发。
 
-- [媒体查询](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-web-adaptation#section767285571317)：媒体查询允许开发者根据设备特性（如屏幕尺寸、分辨率、方向等）应用不同的样式规则。这确保了网页在不同设备和屏幕尺寸下都能有良好的显示效果，从而提升用户体验。在Web页面适配HarmonyOS侧一多时，横纵向断点对应的尺寸范围与HarmonyOS侧推荐的断点划分范围保持一致。
+- [媒体查询](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-web-adaptation#媒体查询)：媒体查询允许开发者根据设备特性（如屏幕尺寸、分辨率、方向等）应用不同的样式规则。这确保了网页在不同设备和屏幕尺寸下都能有良好的显示效果，从而提升用户体验。在Web页面适配HarmonyOS侧一多时，横纵向断点对应的尺寸范围与HarmonyOS侧推荐的断点划分范围保持一致。
 
  
 
@@ -723,7 +723,7 @@ Web页面：
  
 
 - Web页面：
-[]()[]()Web页面推荐采用相对单位（%、em、rem、vw/vh），媒体查询（同HarmonyOS侧一样，断点查询）。具体示例可参考：[基于Web响应式能力实现一多布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-web-adaptation#section16635204594211)。
+[]()[]()Web页面推荐采用相对单位（%、em、rem、vw/vh），媒体查询（同HarmonyOS侧一样，断点查询）。具体示例可参考：[基于Web响应式能力实现一多布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-web-adaptation#示例代码)。
  
 
  
@@ -750,11 +750,11 @@ Web页面：
 
  
 
-- 建议检查代码在UIAbility的onWindowStageCreate生命周期回调中，是否通过窗口对象获取启动时的应用窗口宽度并注册回调函数监听窗口尺寸变化。[可参考官网响应式布局断点案例](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)。
+- 建议检查代码在UIAbility的onWindowStageCreate生命周期回调中，是否通过窗口对象获取启动时的应用窗口宽度并注册回调函数监听窗口尺寸变化。[可参考官网响应式布局断点案例](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#断点)。
 
-- 由于监听窗口尺寸变化有多种方式，我们还需要确认代码中是否有采用[媒体查询](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1950102518311)来进行监听应用窗口尺寸变化。
+- 由于监听窗口尺寸变化有多种方式，我们还需要确认代码中是否有采用[媒体查询](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#媒体查询)来进行监听应用窗口尺寸变化。
 
-- 还需确定的是，代码是否采用了[栅格布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1061332817545)来进行布局适配。
+- 还需确定的是，代码是否采用了[栅格布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#栅格)来进行布局适配。
 
  
  

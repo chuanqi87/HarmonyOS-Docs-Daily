@@ -13,7 +13,7 @@
      
 图1 Want用法示意
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Nh37rB7qRl6gaGzIfkd5aw/zh-cn_image_0000002810362958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/xfEu68MbRCur1d6EaV8SmQ/zh-cn_image_0000002815737060.png)
     
     
      []()[]()     
@@ -25,7 +25,7 @@
        
 显式Want通常用于应用内组件启动，通过在Want对象内指定本应用Bundle名称信息（bundleName）和abilityName来启动应用内目标组件。当有明确处理请求的对象时，显式Want是一种简单有效的启动目标应用组件的方式。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/uMaGrNr2SGifyOiQ8ydHbA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/EWw6y2MFTd2BiNxD9rxPDQ/note_3.0-zh-cn.png)         
          
 从API 12开始，已不再推荐三方应用使用指定Ability方式（即显式Want）拉起其他应用，推荐通过指定[应用链接](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-startup-overview#应用链接)的方式来实现。
         
@@ -63,7 +63,7 @@ let wantInfo: Want = {
 };
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/O1JAbhoFRse3d676KWHO7g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/yBMJadkJQPKC74mlXqtgFA/note_3.0-zh-cn.png)         
          
           
 - 根据系统中待匹配应用组件的匹配情况不同，使用隐式Want启动应用组件时会出现以下三种情况。           

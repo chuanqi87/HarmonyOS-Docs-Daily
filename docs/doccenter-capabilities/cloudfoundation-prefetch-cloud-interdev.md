@@ -11,7 +11,7 @@
 
 开发者需要先按照云函数接口规范开发函数，然后在HarmonyOS 开发者中心创建函数，并可测试函数运行是否正常。流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/MlYuUsqbTXKgkmNnWsS9Fg/zh-cn_image_0000002810364846.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/hT-hNFzCSO-HivuYoscYiA/zh-cn_image_0000002843858715.png)
  
 
 - 

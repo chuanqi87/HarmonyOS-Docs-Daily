@@ -8,7 +8,7 @@ ArkWeb Enums模块是ArkWeb（Web子系统）的枚举类型定义集合，为We
     
 开发者在使用[模块描述](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview)中的WebviewController、WebMessagePort、WebDownloadItem、NativeMediaPlayerHandler、NativeMediaPlayerBridge、WebSchemeHandlerRequest等核心类时，均需依赖本模块中的枚举类型来配置行为参数或解析返回结果。当开发者需要精细控制Web组件的运行模式、查询页面状态、处理下载任务、接入原生媒体播控或优化加载体验时，应查阅本模块中对应的枚举定义。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/jm4wEVx-Rf27PyVTk7R4mQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/6XVP37suR9axCVpyjERvtg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持，后续版本的新增接口，则采用上角标单独标记接口的起始版本。
      
@@ -483,7 +483,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
                
           | 名称          | 值          | 说明        
                       
-          | ENTER_BACK_FORWARD_CACHE          | 0          | 页面进入BFCache。        
+          | ENTER_BACK_FORWARD_CACHE          | 0          | 页面进入BFCache（Back/Forward Cache，前进/后退缓存）。        
         
           | ENTER_BACKGROUND          | 1          | 页面进入后台。        
         

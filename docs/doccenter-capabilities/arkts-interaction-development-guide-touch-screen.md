@@ -4,7 +4,7 @@
 # 支持触屏输入事件
    
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/rfAamvHbTFyWGMmlFbWdSA/zh-cn_image_0000002838523573.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NJEvK9lvRjq7nVbeqKYmpg/zh-cn_image_0000002843777565.png)
     
 触屏设备是最常见的输入设备，几乎所有手持类终端设备都支持用户通过触控操作。触摸事件也是应用开发者最常处理的事件类型之一。
     
@@ -67,7 +67,7 @@ struct PreventBubbling {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/gf8NlTt7R56u-VUyjGgfpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/662WDP8ERQeQtiLnoxDycQ/note_3.0-zh-cn.png)       
        
 对事件的冒泡进行控制不会影响手势对触摸事件的接收与处理，因此需要分别考虑这两者。
       
@@ -79,7 +79,7 @@ struct PreventBubbling {
      
 基础事件的上报频率与具体的输入设备类型有关，但一般频率都是非常高的，如触屏一般每5~7ms即上报一个点，而对于一些高精度鼠标，上报频率最高可达到每1ms上报一次。由于对输入事件的响应是为了UI界面的变化来产生对用户操作的响应，因此将如此之高的基础事件上报给应用，多数情况下是冗余的。为此系统会对两帧之间所收到的基础事件进行重采样，只在帧内上报一次给应用。重采样是针对每个触点单独进行的，不同触点会单独进行重采样。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/0_TM4OdARs6fc7ik__BMqg/zh-cn_image_0000002810523670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/7d83C45yQwKQiLZMLDCvhw/zh-cn_image_0000002815737776.png)
      
       
 - 按下时产生的事件会立即上报给应用；
@@ -189,7 +189,7 @@ struct MultipleFingerInformation {
      
 以下是上面的示例在如下操作序列时产生的日志输出情况：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/P0jgLqcuTRaSSqEqoalNIw/zh-cn_image_0000002838483605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Gf7MeWAqQpyhefIoqUozbw/zh-cn_image_0000002815577806.png)
      
 按下手指① -> 按下手指② -> 按下手指③ -> 抬起手指② -> 抬起手指③ -> 按下手指③ -> 抬起手指① -> 抬起手指③
      

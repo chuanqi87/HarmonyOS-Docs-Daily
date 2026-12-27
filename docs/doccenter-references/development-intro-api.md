@@ -23,7 +23,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
      
 建议开发者同步勾选"只看筛选内容"，查阅当前使用的SDK支持的API接口。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/twE72_2zT16sf35AUZUNaQ/zh-cn_image_0000002810525426.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/bd-L1xkhQmm3u8J6Mb6NnA/zh-cn_image_0000002843859301.gif)
     
     
      []()[]()     
@@ -41,7 +41,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
      
 建议开发者同步勾选"只看筛选内容"，查阅对应设备支持的API接口。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/62J6SbsLQZa1wi3ntXdF7A/zh-cn_image_0000002838485359.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/14NNmofsTF-JuOOJ3lsE1w/zh-cn_image_0000002843779321.gif)
     
     
      []()[]()     
@@ -51,7 +51,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
      
 标记示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/i2Mw5iHGRuagtaFJqtynHA/zh-cn_image_0000002810365432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/TiilkdNtRgidnpCi6zPKJQ/zh-cn_image_0000002815739530.png)
      
 标记适用范围说明：
      

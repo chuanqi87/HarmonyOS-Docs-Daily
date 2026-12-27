@@ -6,7 +6,7 @@
 
 日历选择器组件，提供下拉日历弹窗，用户可快速选择日期。适用于需要用户选择具体日期的场景，如预订系统、日程安排、日期筛选等，提供直观的日历视图，提升用户日期输入体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/umLcmuOJRBq9IWag4SioYw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/uLZF6-DGTyKBVlU_qwGYrA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -299,7 +299,7 @@ onChange(callback: Optional<Callback<Date>>)
  
 选择日期时触发该事件。不能通过双向绑定的状态变量触发。与[onChange](#onchange)相比，callback参数新增了对undefined类型的支持。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/5UGqmWIUQL-Lc1aJtCPTLg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/gXK8UIQ_SWKlodoFGsM2_g/note_3.0-zh-cn.png) 
  
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -492,7 +492,7 @@ struct CalendarPickerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wTz5R5ORT1OJF5aGCyDEcQ/zh-cn_image_0000002810525806.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/kVPRVI1vQvWE4U9T9pDqhg/zh-cn_image_0000002843859681.gif)
  
   
 []()[]()
@@ -527,7 +527,7 @@ struct CalendarPickerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Lob2dC_YTJeyZp3ts7B8oA/zh-cn_image_0000002838485739.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/j0MCHOnxRbmPgJ2gZRQyDA/zh-cn_image_0000002843779701.png)
  
   
 []()[]()
@@ -563,4 +563,4 @@ struct CalendarPickerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/9NlqWFfXQtWohbKUI-yeHw/zh-cn_image_0000002810365812.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/2dOxCPJHQL6ETxdn4Vuikg/zh-cn_image_0000002815739910.gif)

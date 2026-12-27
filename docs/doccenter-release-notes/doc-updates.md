@@ -25,7 +25,7 @@
      
 标记示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zKUhBYZYT4yyxK7QL4ujpQ/zh-cn_image_0000002701820520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/jHb5_HVMQS2WnEXTNiBZgQ/zh-cn_image_0000002701820520.png)
     
     
      []()[]()     
@@ -384,12 +384,12 @@
 在文档中，选中“ExtensionAbility组件”，单击“AI提问”。
      
       图1 AI提问      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/13i8gPevRwGvRIYMs1QyhA/zh-cn_image_0000002505654451.png)     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tcmSn6iwTsiea0xcGgUjlA/zh-cn_image_0000002505654451.png)     
      
 在“智能客服”窗口中，可看到相关内容的生成总结。
      
       图2 智能客服      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JjlRhnssT3yS12o5jJUnfQ/zh-cn_image_0000002473335124.png)     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/4DsAXsTISMSeu_RExfTuvQ/zh-cn_image_0000002473335124.png)     
     
     
      []()[]()     
@@ -458,7 +458,7 @@
 将[UI开发 (基于NDK构建UI）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-use-ndk)调整至“开发”-“应用框架”-“ArkUI（方舟UI框架）”目录下，调整后的目录结构更符合基于NDK接口开发UI界面的学习历程。目录结构调整不影响原页面URL链接地址，原地址可正常访问。
      
       图3 UI开发 (基于NDK构建UI）目录调整后结构      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/pexTx0OHTvWlsnB4KuTUsA/zh-cn_image_0000002505033787.png)     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ANySw99OReev6cS52Kpe3w/zh-cn_image_0000002505033787.png)     
     
     
      []()[]()     
@@ -594,7 +594,7 @@ Longque JS Engine 提供了一批[Longque JS API指导指南](https://developer.
 - [变更后路径](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)：“最佳实践”-“多设备开发”-“一次开发，多端部署”
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/TqXBmISeTlmRBVMBjH51Dw/zh-cn_image_0000002327075390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6LTzR2aVT6GMEi9aUIlxHA/zh-cn_image_0000002327075390.png)
     
     
      []()[]()     
@@ -638,7 +638,7 @@ API参考文档架构试点优化的范围如下：
 - 支持搜索接口名称，查询API变更。
       
 - 支持单击接口名称，一键跳转API参考文档详情。       
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/tlFO5XXJRMWFLnb4Cji62Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/JPv629JqSdee-7eSK12JuA/note_3.0-zh-cn.png)         
          
 HarmonyOS SDK API变更查询功能为Beta体验特性，不同版本路径的变更信息持续上线中。
         
@@ -646,7 +646,7 @@ HarmonyOS SDK API变更查询功能为Beta体验特性，不同版本路径的�
        
         
          图4 API变更查询         
-         ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/YAxAIpRZRQOc6CYhNjnwxA/zh-cn_image_0000002324639544.png)        
+         ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/5eOft1F2Ta6h5PSj556M0w/zh-cn_image_0000002324639544.png)        
        
 
      
@@ -660,14 +660,14 @@ HarmonyOS SDK API变更查询功能为Beta体验特性，不同版本路径的�
 使用HarmonyOS开发者官网账号登录网站，在示例代码区域单击“代码解读”即可召出。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/pT-YU7s6RrKrX3E0VWk4tg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/usUixl15QwuiflS7C0z7gQ/note_3.0-zh-cn.png)      
       
 “代码解读”功能为Beta体验特性。
      
     
     
      图5 代码解读     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/UI0jRZ7gTcCNeVXheyi3nQ/zh-cn_image_0000002358677413.png)    
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/DvHuUPkXTMWk1Re-bGlggw/zh-cn_image_0000002358677413.png)    
     
      []()[]()     
 #### [h2]新增示例代码自动换行功能
@@ -675,7 +675,7 @@ HarmonyOS SDK API变更查询功能为Beta体验特性，不同版本路径的�
 官网上线文档示例代码“自动换行”功能，提升的示例代码阅读体验，避免由于示例代码或注释过长显示不全的问题。
      
       图6 示例代码自动换行      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/XOWvir8DS1KYhBDqNMDnsQ/zh-cn_image_0000002324894130.png)     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/OqrJ4kRlSs-XIP7qmMczRA/zh-cn_image_0000002324894130.png)     
     
     
      []()[]()     
@@ -687,22 +687,22 @@ HarmonyOS SDK API变更查询功能为Beta体验特性，不同版本路径的�
      
 为便于快速查看不同设备品类适用的API范围，API参考新增支持按设备品类筛选能力：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/E9ThPrtTQ86w-avO345LvA/zh-cn_image_0000002316486920.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/dTWBtQ6PQMqW7U7IDbL_6g/zh-cn_image_0000002316486920.png)
      
 同时，每个接口下也会显示其支持的设备（默认开启，可一键隐藏）：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/rKfCUUbER8uP8B1eEGGQ5Q/zh-cn_image_0000002350405365.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ztvjE4QmSAeSHlHH_cIa9Q/zh-cn_image_0000002350405365.png)
     
     
      []()[]()     
 #### [h2]版本说明新增信息
      
       
-- 在“[所有HarmonyOS版本](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-allversion)”中新增版本定位和新开发应用、升级应用的使用建议。
+- 在“[所有HarmonyOS版本](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-allversion-allversion)”中新增版本定位和新开发应用、升级应用的使用建议。
       
 - 新增“[各版本支持设备型号清单](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/support-device)”，提供各版本开发者可使用的设备型号说明。部分版本或设备型号并非公开可获取，详见清单说明。
       
-- 新增“[应用兼容性说明](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/app-compatibility)”，详细解释了应用工程中配置的SDK版本相关字段的含义、用法，以及这些字段对于应用在不同系统版本运行时的兼容性影响。同时，在各版本的版本概述章节，给出该版本的SDK版本相关字段配置建议，例如[5.0.5(17)版本的应用工程版本信息配置建议](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-505-release#section89454563569)。
+- 新增“[应用兼容性说明](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/app-compatibility)”，详细解释了应用工程中配置的SDK版本相关字段的含义、用法，以及这些字段对于应用在不同系统版本运行时的兼容性影响。同时，在各版本的版本概述章节，给出该版本的SDK版本相关字段配置建议，例如[5.0.5(17)版本的应用工程版本信息配置建议](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-allversion-505-release#section89454563569)。
      
     
     
@@ -733,7 +733,7 @@ Media Kit
      
       图7 学习ArkTS语言章节目录结构变更对比     
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/ub_C_rXuSn6HwaQUI1Jygw/zh-cn_image_0000002247957730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/N7Al0rf5Sae6OyXXOUWC0w/zh-cn_image_0000002247957730.png)
     
     
      []()[]()     
@@ -768,7 +768,7 @@ ArkGraphics 2D
 变更前：全站搜索提供多个版本搜索筛选项。
      
       图8 官网搜索版本筛选      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Ni9LUYhBSjarHlatQFZUMw/zh-cn_image_0000002251337993.png)     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/XGM0bUghSg2rfS1he6GlOQ/zh-cn_image_0000002251337993.png)     
      
 变更后：
      
@@ -793,17 +793,17 @@ ArkGraphics 2D
       
 - 打开API参考文档，在左侧导航栏“高级筛选”下拉选项中设置“API version”版本号。       
         图9 “API version”筛选        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/mJ5u4PNDQGiUu6EyFDa5qg/zh-cn_image_0000002238136637.png)       
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/_vewjPU-QySCtQhBoL7bDg/zh-cn_image_0000002238136637.png)       
 
       
 - 设置目标API version后，默认显示支持的API范围，不支持的接口在导航栏中置灰。       
         图10 导航栏筛选后效果        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/BC8qURdSQTOSC6jkbk_YTw/zh-cn_image_0000002238138549.png)       
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Nyj5xQv6SwK61R4umTs7lA/zh-cn_image_0000002238138549.png)       
 
       
 - 选择“只看筛选内容”，导航中不支持接口将被隐藏。       
         图11 只看筛选内容效果        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/LpNc8vZ-TM2QmGKjLY_e0w/zh-cn_image_0000002203059966.png)       
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/3oPCCHh-SEq8KuuIfuxwlQ/zh-cn_image_0000002203059966.png)       
 
      
      
@@ -816,12 +816,12 @@ ArkGraphics 2D
       
 - 入口1：官网 ->开发->开发文档       
         图12 开发文档入口        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/lmRL-ODUR9uFfA9n0ColKQ/zh-cn_image_0000002238234973.png)       
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Mq5t05DNTjyNKmzsHuysyw/zh-cn_image_0000002238234973.png)       
 
       
 - 入口2：官网->文档->文档中心       
         图13 文档中心入口        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/dLgwa1E7R7as3skK6PUUUg/zh-cn_image_0000002238159785.png)       
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/EPEpdr7jS82yR6EGuT_45A/zh-cn_image_0000002238159785.png)       
 
      
      
@@ -841,7 +841,7 @@ HarmonyOS文档针对不同API version(如API 12/API 13/API 14等)提供多个�
      
 自API 15版本起HarmonyOS开发者文档官网版本合一，参考业界仅提供一套文档同时配套不同API version。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/waiMPkIMTR2nU8eMJd5_RA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/z00r0dE9RbC4AJ6gKCkQFw/note_3.0-zh-cn.png)       
        
 通过API version筛选支持接口范围可便捷了解不同API version支持接口范围，请参考[获取体验增强](#section1810915471038)。
       
@@ -954,7 +954,7 @@ XEngine Kit
 NDK
      
       
-- [Native与Sendable ArkTS对象绑定](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/use-sendable-napi-V5)：为开发者介绍如何通过napi_wrap_sendable的接口将sendable ArkTS对象与Native的C++对象绑定，后续操作时再通过napi_unwrap_sendable将ArkTS对象绑定的C++对象取出，并对其进行操作的使用。
+- [Native与Sendable ArkTS对象绑定](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-sendable-napi)：为开发者介绍如何通过napi_wrap_sendable的接口将sendable ArkTS对象与Native的C++对象绑定，后续操作时再通过napi_unwrap_sendable将ArkTS对象绑定的C++对象取出，并对其进行操作的使用。
      
     
     
@@ -1030,52 +1030,52 @@ NDK
 ArkUI
      
       
-- [Stage模型下ArkUI全局接口开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-global-interface-V5)：介绍在Stage模型下，如何获取当前组件所在的[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V5/js-apis-arkui-uicontext-V5#uicontext)，并使用UIContext中对应的接口获取与实例绑定的对象。解决FA模型下开放的ArkUI全局接口，在调用时无法明确运行在哪个实例里，语义不明确的问题。
+- [Stage模型下ArkUI全局接口开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface)：介绍在Stage模型下，如何获取当前组件所在的[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-uicontext#uicontext)，并使用UIContext中对应的接口获取与实例绑定的对象。解决FA模型下开放的ArkUI全局接口，在调用时无法明确运行在哪个实例里，语义不明确的问题。
      
     
     
 ArkWeb
     
      
-- [Web渲染模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/web-render-mode-V5)：介绍异步渲染模式和同步渲染模式的适用场景和相关规格约束。
+- [Web渲染模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-render-mode)：介绍异步渲染模式和同步渲染模式的适用场景和相关规格约束。
      
-- [使用Web组件大小自适应页面内容布局](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/web-fit-content-V5)：介绍如何使用Web组件大小自适应页面内容的布局模式，使Web组件的大小根据页面内容自适应变化。适用于Web组件需要根据网页高度撑开，与其他原生组件一起滚动的场景。
+- [使用Web组件大小自适应页面内容布局](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-fit-content)：介绍如何使用Web组件大小自适应页面内容的布局模式，使Web组件的大小根据页面内容自适应变化。适用于Web组件需要根据网页高度撑开，与其他原生组件一起滚动的场景。
     
     
 ArkTS
     
      
-- [Buffer](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/buffer-V5)：提供二进制Buffer的指导，说明了Buffer的核心功能和主要应用场景。
+- [Buffer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/buffer)：提供二进制Buffer的指导，说明了Buffer的核心功能和主要应用场景。
      
-- [Sendable对象](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-sendable-V5)：ArkTS针对支持并发实例间引用传递的Sendable对象、共享容器、异步锁、Buffer、ASON等的使用提供了具体的原理规则和开发指导。
+- [Sendable对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)：ArkTS针对支持并发实例间引用传递的Sendable对象、共享容器、异步锁、Buffer、ASON等的使用提供了具体的原理规则和开发指导。
      
-- [线程间通信场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/interthead-communication-guide-V5)：补充介绍线程间通信的典型场景，包括使用TaskPool执行独立的耗时任务、使用TaskPool执行多个耗时任务、TaskPool任务与主线程通信、Worker和主线程的即时通信、Worker同步调用主线程接口等。
+- [线程间通信场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/interthead-communication-guide)：补充介绍线程间通信的典型场景，包括使用TaskPool执行独立的耗时任务、使用TaskPool执行多个耗时任务、TaskPool任务与主线程通信、Worker和主线程的即时通信、Worker同步调用主线程接口等。
      
-- [应用多线程开发实践案例](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/multithread-develop-case-V5)：介绍应用多线程开发过程中遇到的常见场景，提供了对应的实践案例指导。
+- [应用多线程开发实践案例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multithread-develop-case)：介绍应用多线程开发过程中遇到的常见场景，提供了对应的实践案例指导。
      
-- [ArkTS运行时](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-runtime-overview-V5)：介绍ArkTS运行时的主要组成模块和相关能力，针对GC垃圾回收和ArkTS模块化展开了具体介绍，便于开发者高效进行开发。
+- [ArkTS运行时](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-runtime-overview)：介绍ArkTS运行时的主要组成模块和相关能力，针对GC垃圾回收和ArkTS模块化展开了具体介绍，便于开发者高效进行开发。
      
-- [ArkTS编译工具链](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-compilation-tool-chain-V5)：介绍ArkTS编译的基本阶段和实现流程，介绍方舟字节码的基础原理，同时提供了源码混淆、反汇编等工具的使用说明，以确保开发者了解语言编译运行过程中不同阶段、不同模块的重点作用和实现能力，便于开发者在编译运行相关期间更好地进行自定义修改或优化。
+- [ArkTS编译工具链](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-compilation-tool-chain)：介绍ArkTS编译的基本阶段和实现流程，介绍方舟字节码的基础原理，同时提供了源码混淆、反汇编等工具的使用说明，以确保开发者了解语言编译运行过程中不同阶段、不同模块的重点作用和实现能力，便于开发者在编译运行相关期间更好地进行自定义修改或优化。
     
     
 Camera Kit
     
      
-- [相机基础动效](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-animation-V5)：介绍如何使用预览流截图，并通过ArkUI提供的显示动画能力实现模式切换、前后置切换、拍照闪黑三种核心场景动效。
+- [相机基础动效](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-animation)：介绍如何使用预览流截图，并通过ArkUI提供的显示动画能力实现模式切换、前后置切换、拍照闪黑三种核心场景动效。
      
-- 使用相机预配置：提供了相机预配置的[ArkTS](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-preconfig-V5)、[C/C++](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-preconfig-native-V5)开发指导，相机预配置功能对常用的场景和分辨率进行了预配置集成，可简化开发相机应用流程，提高应用的开发效率。
+- 使用相机预配置：提供了相机预配置的[ArkTS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-preconfig)、[C/C++](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-preconfig-native)开发指导，相机预配置功能对常用的场景和分辨率进行了预配置集成，可简化开发相机应用流程，提高应用的开发效率。
      
-- [HDR拍照](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-hdr-shooting-V5)：提供完整的HDR拍照开发步骤及示例，方便开发者实现HDR拍照的功能。
+- [HDR拍照](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-hdr-shooting)：提供完整的HDR拍照开发步骤及示例，方便开发者实现HDR拍照的功能。
      
-- [HDR录像](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-hdr-recording-V5)：提供完整的HDR录像开发步骤及示例，方便开发者实现HDR录像的功能。
+- [HDR录像](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-hdr-recording)：提供完整的HDR录像开发步骤及示例，方便开发者实现HDR录像的功能。
     
     
 Share Kit
     
      
-- [手机应用发起华为分享](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/share-mobilephone-harmony-share-V5)：介绍手机应用如何通过一碰发起跨端分享。
+- [手机应用发起华为分享](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-between-phones-overview)：介绍手机应用如何通过一碰发起跨端分享。
      
-- [共享联系人信息到分享推荐区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/share-intents-share-V5)：介绍目标应用如何通过Intents Kit将联系人信息共享到分享推荐区。
+- [共享联系人信息到分享推荐区](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-intents-share)：介绍目标应用如何通过Intents Kit将联系人信息共享到分享推荐区。
     
     
      []()[]()     
@@ -1099,7 +1099,7 @@ Scenario Fusion Kit
      
 HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release继承自HarmonyOS NEXT Release，隶属于HarmonyOS NEXT，标志着HarmonyOS NEXT经过概念阶段、开发者体验阶段、消费者体验阶段的打磨后，正式面向消费者发布。
      
-详情请参见[HarmonyOS 5.0.0 Release版本概览](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases-V5/overview-V5)。
+详情请参见[HarmonyOS 5.0.0 Release版本概览](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-allversion)。
     
     
      []()[]()     
@@ -1108,7 +1108,7 @@ HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release
 Camera Kit
      
       
-- 动态调整预览帧率：提供了[ArkTS](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-framerate-V5)、[C/C++](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-setframerate-native-V5)开发指导，介绍在直播、视频等场景下如何动态调整预览帧率，保证预览效果。
+- 动态调整预览帧率：提供了[ArkTS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-framerate)、[C/C++](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-setframerate-native)开发指导，介绍在直播、视频等场景下如何动态调整预览帧率，保证预览效果。
      
     
     
@@ -1122,34 +1122,34 @@ Camera Kit
 Ability Kit
      
       
-- 典型场景的开发指导：[配置分层图标](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/layered-image-V5)。
+- 典型场景的开发指导：[配置分层图标](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/layered-image)。
      
      
 Camera Kit
      
       
-- [适配不同折叠状态的摄像头变更](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-foldable-display-V5)：介绍在设备折叠状态变更时，如何获取状态变化并切换到当前状态可用摄像头，保证拍摄的用户体验。
+- [适配不同折叠状态的摄像头变更](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-foldable-display)：介绍在设备折叠状态变更时，如何获取状态变化并切换到当前状态可用摄像头，保证拍摄的用户体验。
       
-- [适配相机旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-rotation-angle-adaptation-V5)：介绍屏幕处于不同状态时，图像如何适配以确保图像在合适的方向显示。
+- [适配相机旋转角度](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-rotation-angle-adaptation)：介绍屏幕处于不同状态时，图像如何适配以确保图像在合适的方向显示。
       
-- [使用安全相机](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-secure-photo-V5)：介绍通过安全相机获取安全设备序列号的方式，与[Device Security Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-taas-securecamera-V5)配合使用，可完成对安全摄像头捕捉到的图像数据进行签名，确保图像数据的真实性和完整性。
+- [使用安全相机](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-secure-photo)：介绍通过安全相机获取安全设备序列号的方式，与[Device Security Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-taas-securecamera)配合使用，可完成对安全摄像头捕捉到的图像数据进行签名，确保图像数据的真实性和完整性。
       
-- [通过系统相机拍照和摄像](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/camera-picker-V5)：介绍通过CameraPicker拉起系统相机完成拍摄照片或录制视频的方式，此方式由用户主动确认，无需申请相机权限，可轻松获取即时拍摄的照片或者视频。
+- [通过系统相机拍照和摄像](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-picker)：介绍通过CameraPicker拉起系统相机完成拍摄照片或录制视频的方式，此方式由用户主动确认，无需申请相机权限，可轻松获取即时拍摄的照片或者视频。
      
      
 Media Kit
      
       
-- [视频缩放](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/generate-super-resolution-video-V5)：介绍如何完成视频细节增强，可实现视频流图像内容的清晰度增强及缩放。
+- [视频缩放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/generate-super-resolution-video)：介绍如何完成视频细节增强，可实现视频流图像内容的清晰度增强及缩放。
       
-- [视频动态元数据生成](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/generate-video-dynamic-metadata-V5)：介绍如何实现HDRVivid标准动态元数据生成。
+- [视频动态元数据生成](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/generate-video-dynamic-metadata)：介绍如何实现HDRVivid标准动态元数据生成。
       
-- [视频色彩空间转换](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/video-csc-V5)：介绍如何实现HDR2SDR、HDR2HDR、SDR2SDR的色彩空间转换。
+- [视频色彩空间转换](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-csc)：介绍如何实现HDR2SDR、HDR2HDR、SDR2SDR的色彩空间转换。
      
      
 ArkUI
      
-[不依赖UI组件的全局自定义弹窗](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-uicontext-custom-dialog-V5)：介绍如何使用UIContext中获取到的PromptAction对象提供的[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V5/js-apis-arkui-uicontext-V5#opencustomdialog12)接口来实现自定义弹窗。
+[不依赖UI组件的全局自定义弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-uicontext-custom-dialog)：介绍如何使用UIContext中获取到的PromptAction对象提供的[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-uicontext#opencustomdialog12)接口来实现自定义弹窗。
     
     
      []()[]()     
@@ -1171,7 +1171,7 @@ Account Kit
      []()[]()     
 #### [h2]优化文档
      
-[获取支持与帮助](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases-V13/support-V13)：详细介绍官方面向公共开发者提供的支持与帮助渠道、官网文档“意见反馈”功能。
+[获取支持与帮助](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/support)：详细介绍官方面向公共开发者提供的支持与帮助渠道、官网文档“意见反馈”功能。
     
     
      []()[]()     
@@ -1184,35 +1184,35 @@ Account Kit
 Ability Kit
      
       
-- [拉起指定类型的应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/start-intent-panel-V5)：优化章节结构。按照被拉起的应用类型，拆分为独立节点。
+- [拉起指定类型的应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/start-intent-panel)：优化章节结构。按照被拉起的应用类型，拆分为独立节点。
       
-- [拉起系统应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/system-app-startup-V5)：优化文档结构。简要介绍跳转系统应用的方式，并提供了不同系统应用支持的跳转能力的清单。
+- [拉起系统应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/system-app-startup)：优化文档结构。简要介绍跳转系统应用的方式，并提供了不同系统应用支持的跳转能力的清单。
      
      
 ArkUI
      
       
-- [开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-develop-apply-immersive-effects-V5)：优化补充文档，提供窗口全屏显示且不隐藏避让区的方式下，如何通过注册监听函数、动态获取避让区、避让状态栏和导航条，最终避免UI元素重叠，实现沉浸式效果的开发过程和示例。
+- [开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-develop-apply-immersive-effects)：优化补充文档，提供窗口全屏显示且不隐藏避让区的方式下，如何通过注册监听函数、动态获取避让区、避让状态栏和导航条，最终避免UI元素重叠，实现沉浸式效果的开发过程和示例。
       
-- [自定义渲染 (XComponent)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/napi-xcomponent-guidelines-V5)：优化文档结构，从适用场景出发，分别介绍Native XComponent和ArkTS XComponent的使用方法，并提供相关生命周期的说明。
+- [自定义渲染 (XComponent)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-xcomponent-guidelines)：优化文档结构，从适用场景出发，分别介绍Native XComponent和ArkTS XComponent的使用方法，并提供相关生命周期的说明。
       
-- [共享元素转场 (一镜到底)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-shared-element-transition-V5)：丰富一镜到底动效的场景，提供与Stack、Navigation等组件结合实现动效的方法。
+- [共享元素转场 (一镜到底)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-shared-element-transition)：丰富一镜到底动效的场景，提供与Stack、Navigation等组件结合实现动效的方法。
       
-- [焦点事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-common-events-focus-event-V5)：进一步补充焦点相关概念与规范、走焦/失焦逻辑、获焦方法等。
+- [焦点事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-events-focus-event)：进一步补充焦点相关概念与规范、走焦/失焦逻辑、获焦方法等。
      
      
 ArkData
      
       
-- [数据库备份与恢复](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/data-backup-and-restore-V5)：优化补充文档，提供关系型数据库损坏重建对应的场景指导和示例。
+- [数据库备份与恢复](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/data-backup-and-restore)：优化补充文档，提供关系型数据库损坏重建对应的场景指导和示例。
      
      
 ArkWeb
      
       
-- [ArkWeb简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/web-component-overview-V5)：优化ArkWeb在应用集成Web页面、浏览器网页、小程序等使用场景下提供的能力，同时说明ArkWeb内核的相关规格。
+- [ArkWeb简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-component-overview)：优化ArkWeb在应用集成Web页面、浏览器网页、小程序等使用场景下提供的能力，同时说明ArkWeb内核的相关规格。
       
-- [同层渲染](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/web-same-layer-V5)：优化同层渲染在Web网页和三方UI框架下的使用介绍，补充整体架构逻辑与相关规格约束，并提供更丰富的场景示例。
+- [同层渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-same-layer)：优化同层渲染在Web网页和三方UI框架下的使用介绍，补充整体架构逻辑与相关规格约束，并提供更丰富的场景示例。
      
     
     
@@ -1222,62 +1222,62 @@ ArkWeb
 Ability Kit
      
       
-- [拉起金融类应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/start-finance-apps-V5)：介绍如何拉起金融类应用扩展面板。
+- [拉起金融类应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/start-finance-apps)：介绍如何拉起金融类应用扩展面板。
       
-- [应用链接说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/app-uri-config-V5)：提供了uri标签和linkFeature标签的配置说明和配置示例。
+- [应用链接说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-uri-config)：提供了uri标签和linkFeature标签的配置说明和配置示例。
       
-- 典型场景的开发指导：[集成态HSP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/integrated-hsp-V5)、[HAR转HSP指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/har-to-hsp-V5)、[HSP转HAR指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/hsp-to-har-V5)、[创建应用静态快捷方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/typical-scenario-configuration-V5)、[创建应用分身](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/app-clone-V5)。
+- 典型场景的开发指导：[集成态HSP](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/integrated-hsp)、[HAR转HSP指导](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/har-to-hsp)、[HSP转HAR指导](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hsp-to-har)、[创建应用静态快捷方式](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/typical-scenario-configuration)、[创建应用分身](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)。
      
      
 ArkUI
      
       
-- [属性字符串](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-styled-string-V5)：介绍属性字符串StyledString/MutableStyledString多样化更改文本的方式。
+- [属性字符串](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-styled-string)：介绍属性字符串StyledString/MutableStyledString多样化更改文本的方式。
       
 - [使用弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-dialog-overview?catalogVersion=V13)：介绍各类弹窗的适用场景与实现方法。
       
-- [自定义扩展](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-user-defined-modifier-V5)：介绍Modifier的自定义扩展能力，通过与UI分离的方式，对已有UI组件的属性、手势、内容进行扩展修改。       
+- [自定义扩展](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-modifier)：介绍Modifier的自定义扩展能力，通过与UI分离的方式，对已有UI组件的属性、手势、内容进行扩展修改。       
         
-- [AttributeModifier](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-user-defined-extension-attributemodifier-V5)：介绍如何通过Modifier对象动态修改属性。
+- [AttributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-extension-attributemodifier)：介绍如何通过Modifier对象动态修改属性。
         
-- [AttributeUpdater](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-user-defined-extension-attributeupdater-V5)：介绍该属性对象不经过状态变量，直接更新对应属性的方法。
+- [AttributeUpdater](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-extension-attributeupdater)：介绍该属性对象不经过状态变量，直接更新对应属性的方法。
        
 
       
-- [使用镜像能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-mirroring-display-V5)：介绍镜像能力的使用场景与默认支持的组件。
+- [使用镜像能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-relative-layout)：介绍镜像能力的使用场景与默认支持的组件。
       
-- [支持适老化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkui-support-for-aging-adaptation-V5)：说明适老化的使用约束与触发方式等。
+- [支持适老化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-support-for-aging-adaptation)：说明适老化的使用约束与触发方式等。
       
-- [粒子动画](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-particle-animation-V5)：介绍粒子动画的概念，说明粒子在颜色、透明度、大小等维度变化的实现方法。
+- [粒子动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-particle-animation)：介绍粒子动画的概念，说明粒子在颜色、透明度、大小等维度变化的实现方法。
       
-- [帧动画](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-animator-V5)：说明如何使用animator实现动画效果。
+- [帧动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-animator)：说明如何使用animator实现动画效果。
       
-- [在应用程序中使用画中画功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pipwindow-overview-V5)：新增支持[使用typeNode实现画中画功能开发](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pipwindow-typenode-V5)的方式，提供了对应的指导内容，同时优化了文档结构。
+- [在应用程序中使用画中画功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pipwindow-overview)：新增支持[使用typeNode实现画中画功能开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pipwindow-typenode)的方式，提供了对应的指导内容，同时优化了文档结构。
      
      
 ArkWeb
      
       
-- [使用运动和方向传感器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/web-sensor-V5)：介绍Web组件如何通过W3C标准协议接口对接运动和方向相关的传感器。
+- [使用运动和方向传感器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-sensor)：介绍Web组件如何通过W3C标准协议接口对接运动和方向相关的传感器。
       
-- [应用侧与前端页面的相互调用(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkweb-ndk-jsbridge-V5)：介绍ArkWeb使用native接口实现JSBridge通信的适用场景与实现方法。
+- [应用侧与前端页面的相互调用(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkweb-ndk-jsbridge)：介绍ArkWeb使用native接口实现JSBridge通信的适用场景与实现方法。
       
-- [建立应用侧与前端页面数据通道(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkweb-ndk-page-data-channel-V5)：介绍前端页面和应用侧之间如何使用native方法实现两端通信。
+- [建立应用侧与前端页面数据通道(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkweb-ndk-page-data-channel)：介绍前端页面和应用侧之间如何使用native方法实现两端通信。
       
-- [使用Web组件的广告过滤功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/web-adsblock-V5)：说明Web组件如何开启网页广告过滤，收集过滤信息等。
+- [使用Web组件的广告过滤功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-adsblock)：说明Web组件如何开启网页广告过滤，收集过滤信息等。
       
-- [Web前进后退缓存](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/web-set-back-forward-cache-V5)：说明Web组件开启前进后退缓存的方法，如何设置缓存的页面数量和页面留存的时间。
+- [Web前进后退缓存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-set-back-forward-cache)：说明Web组件开启前进后退缓存的方法，如何设置缓存的页面数量和页面留存的时间。
       
-- [Web组件在不同的窗口间迁移](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/web-component-migrate-V5)：介绍Web组件在不同窗口的页面上进行挂载或移除操作的方法，实现同一个Web组件在不同窗口间的迁移。
+- [Web组件在不同的窗口间迁移](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-component-migrate)：介绍Web组件在不同窗口的页面上进行挂载或移除操作的方法，实现同一个Web组件在不同窗口间的迁移。
       
-- [网页中安全区域计算和避让适配](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/web-safe-area-insets-V5)：介绍Web组件如何进行安全区域计算并避让适配，支持相关设备在沉浸式效果下页面的正常显示。
+- [网页中安全区域计算和避让适配](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-safe-area-insets)：介绍Web组件如何进行安全区域计算并避让适配，支持相关设备在沉浸式效果下页面的正常显示。
      
     
     
 NDK
     
      
-- Node-API使用指导：介绍当前[已从Node-API标准库导出的接口](https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V5/napi-V5#已从node-api组件标准库中导出的符号列表)的使用指导，包含[生命周期](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/use-napi-life-cycle-V5)、[buffer](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/use-napi-about-buffer-V5)、[class](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/use-napi-about-class-V5)等开发。此外将HarmonyOS中[扩展接口](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/use-napi-about-extension-V5)，由Node-API典型使用场景调整至Node-API使用指导。详见文档[Node-API使用指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/napi-use-V5)。
+- Node-API使用指导：介绍当前[已从Node-API标准库导出的接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/napi#已从node-api组件标准库中导出的符号列表)的使用指导，包含[生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-life-cycle)、[buffer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-buffer)、[class](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-class)等开发。此外将HarmonyOS中[扩展接口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-extension)，由Node-API典型使用场景调整至Node-API使用指导。详见文档[Node-API使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-use)。
     
     
      []()[]()     
@@ -1290,34 +1290,34 @@ NDK
 Car Kit
      
       
-- 管理应用与系统的连接状态：介绍如何实现[注册出行业务事件监听](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/car-register-events-listener-V5)、[取消注册出行业务事件监听](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/car-unregister-events-listener-V5)、[获取出行业务事件信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/car-check-sys-events-detail-V5)。
+- 管理应用与系统的连接状态：介绍如何实现[注册出行业务事件监听](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-smartmobilitycommon#onsmartmobilityevent)、[取消注册出行业务事件监听](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-smartmobilitycommon#offsmartmobilityevent)、[获取出行业务事件信息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-smartmobilitycommon#getsmartmobilityevent)。
       
-- 管理应用与系统的事件通知：介绍如何实现[注册智慧出行连接状态的监听](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/car-register-connection-listener-V5)、[取消注册智慧出行连接状态的监听](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/car-unregister-connection-listener-V5)、[获取智慧出行连接状态](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/car-get-connection-status-V5)。
+- 管理应用与系统的事件通知：介绍如何实现[注册智慧出行连接状态的监听](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-smartmobilitycommon#onsmartmobilitystatus)、[取消注册智慧出行连接状态的监听](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-smartmobilitycommon#offsmartmobilitystatus)、[获取智慧出行连接状态](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-smartmobilitycommon#getsmartmobilitystatus)。
      
      
 Device Security Kit
      
-[安全审计](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-securityaudit-V5)：介绍安全审计的使用场景、约束和限制以及接入步骤等，助力应用实现审计相关业务。
+[安全审计](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-audit)：介绍安全审计的使用场景、约束和限制以及接入步骤等，助力应用实现审计相关业务。
      
-HiAI Foundation Kit
+CANN Kit
      
-[单算子应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/hiaifoundation-single-operator-application-V5)：介绍单算子应用场景以及接入步骤，助力三方框架性能提升。
+[单算子应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-single-operator-application)：介绍单算子应用场景以及接入步骤，助力三方框架性能提升。
      
 Map Kit
      
-[设置地图元素压盖顺序](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-display-order-V5)：介绍如何设置地图和各种覆盖物元素的层级压盖关系。
+[设置地图元素压盖顺序](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-display-order)：介绍如何设置地图和各种覆盖物元素的层级压盖关系。
      
 Network Boost Kit
      
       
-- [连接迁移通知](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/networkboost-nethandovercallback-V5)：介绍如何实现在弱网环境下，系统发起多网迁移（WiFi<->蜂窝，主卡<->副卡等）时，给应用提供连接迁移开始和完成通知应用提供连接迁移开始和完成通知。
+- [连接迁移通知](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/networkboost-nethandovercallback)：介绍如何实现在弱网环境下，系统发起多网迁移（WiFi<->蜂窝，主卡<->副卡等）时，给应用提供连接迁移开始和完成通知应用提供连接迁移开始和完成通知。
       
-- [迁移模式设置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/networkboost-reporthandovermode-V5)：介绍如何变更连接迁移模式。
+- [迁移模式设置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/networkboost-reporthandovermode)：介绍如何变更连接迁移模式。
      
      
 Online Authentication Kit
      
-[SOTER免密身份认证](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/onlineauthentication-soter-V5)：介绍SOTER免密身份认证应用场景以及接入步骤，助力应用通过用户的生物特征来代替传统的密码验证，实现免密身份认证能力。
+[SOTER免密身份认证](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/onlineauthentication-soter)：介绍SOTER免密身份认证应用场景以及接入步骤，助力应用通过用户的生物特征来代替传统的密码验证，实现免密身份认证能力。
     
     
      []()[]()     
@@ -1332,7 +1332,7 @@ Online Authentication Kit
       
 - 版本筛选入口优化，通过左侧版本筛选区域下拉方式进行版本切换。       
         图14 文档中心版本筛选入口优化        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/vyqcD9LRROCn7uNJdD0z8g/zh-cn_image_0000002097856469.png)       
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/m2m-kC3AR9OWOpzICXxQ_Q/zh-cn_image_0000002097856469.png)       
 
      
     
@@ -1346,7 +1346,7 @@ Online Authentication Kit
      
 Pen Kit
      
-[全局取色](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pen-image-feature-picker-V5)：介绍全局取色能力的使用场景以及接入步骤，助力应用获取手写笔/手指目标位置的图像颜色信息。
+[全局取色](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pen-image-feature-picker)：介绍全局取色能力的使用场景以及接入步骤，助力应用获取手写笔/手指目标位置的图像颜色信息。
     
     
      []()[]()     
@@ -1356,7 +1356,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
      
       图15 ArkUI组件参考目录变更对比     
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/TYArjK8lST-ZWro4OQ9K_g/zh-cn_image_0000002070732800.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/T4pwpxfvRpqNHT2uk9h0ZA/zh-cn_image_0000002070732800.png)
     
     
      []()[]()     
@@ -1368,7 +1368,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
      
 Device Security Kit
      
-[涉诈剧本检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-fraudriskdetection-V5)：介绍涉诈剧本检测的使用场景以及接入步骤，助力应用实现对用户支付或转账时存在欺诈威胁，给出有效提示或拦截。
+[涉诈剧本检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-fraudriskdetection)：介绍涉诈剧本检测的使用场景以及接入步骤，助力应用实现对用户支付或转账时存在欺诈威胁，给出有效提示或拦截。
     
     
      []()[]()     
@@ -1384,14 +1384,14 @@ Device Security Kit
      
 变更后：文档包内搜索框位于导航栏上方。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/53Uan4esQBCKrHUhmjTcBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/SJjoP-gHSpCpFRkqiECQ7A/note_3.0-zh-cn.png)       
        
 文档包内搜索：支持在当前阅读的文档类型内全量搜索，如支持在版本说明书、指南、API参考等不同文档类型内全量搜索。
       
      
      
       图16 文档包内搜索框入口优化效果      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/llZSXxT_SZ-1I2Oa1RorrA/zh-cn_image_0000002062016246.png)     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/lATq9OiVS4qSmIZWyS3O6A/zh-cn_image_0000002062016246.png)     
     
     
      []()[]()     
@@ -1403,27 +1403,27 @@ Device Security Kit
      
 Intents Kit
      
-[本地搜索方案](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/intents-search-rec-V5)：介绍本地搜索的场景以及接入步骤，助力开发者快速实现“一步搜索，内容直达”。
+[本地搜索方案](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-search-rec)：介绍本地搜索的场景以及接入步骤，助力开发者快速实现“一步搜索，内容直达”。
      
 Map Kit
      
-[弧线](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-arc-V5)：介绍如何在地图上绘制弧线，包括设置弧线的位置、宽度、颜色等参数。
+[弧线](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-arc)：介绍如何在地图上绘制弧线，包括设置弧线的位置、宽度、颜色等参数。
      
 Network Boost Kit
      
-[网络场景识别](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/networkboost-scenecallback-V5)：介绍如何实现网络场景识别。
+[网络场景识别](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/networkboost-scenecallback)：介绍如何实现网络场景识别。
      
 PDF Kit
      
-介绍[通过PdfView组件实现](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pdf-pdfservice-implements-V5)打开PDF文档、PDF文档与图片格式互转、添加页眉页脚、添加水印、添加背景、添加批注、添加书签。
+介绍[通过PdfView组件实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-pdfservice-implements)打开PDF文档、PDF文档与图片格式互转、添加页眉页脚、添加水印、添加背景、添加批注、添加书签。
      
 Ringtone Kit
      
-介绍Ringtone Kit（铃声服务）的场景以及如何[设置铃声](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ringtone-preparations-V5)。
+介绍Ringtone Kit（铃声服务）的场景以及如何[设置铃声](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ringtone-preparations)。
      
 Vision Kit
      
-[AI识图](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/vision-imageanalyzer-V5)：介绍如何实现AI识图。
+[AI识图](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/vision-imageanalyzer)：介绍如何实现AI识图。
     
     
      []()[]()     
@@ -1435,19 +1435,19 @@ Vision Kit
      
 UI Design Kit
      
-从[UI Design Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ui-design-introduction-V5)、[分层图标处理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ui-design-layered-process-V5)、[单层图标处理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ui-design-normal-process-V5)，全面介绍应用如何实现跟随HarmonyOS Design System高端精致设计效果UI界面。
+从[UI Design Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-introduction)、[分层图标处理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-layered-process)、[单层图标处理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-normal-process)，全面介绍应用如何实现跟随HarmonyOS Design System高端精致设计效果UI界面。
      
 Weather Service Kit
      
-介绍如何[查询天气数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/weather-service-introduction-V5)，用于支撑应用的天气预报、分钟级降水预报、天气预警、天气指数、天文数据等场景的实现。
+介绍如何[查询天气数据](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/weather-service-introduction)，用于支撑应用的天气预报、分钟级降水预报、天气预警、天气指数、天文数据等场景的实现。
      
 Wear Engine Kit
      
-从[Wear Engine简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wearengine_introduction-V5)、[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wearengine_preparation-V5)、[手机侧应用开发](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wearengine_phonedev-V5)、[手表侧应用开发](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wearengine_watchdev-V5)、[调测验证](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wearengine_verification-V5)，全面介绍如何获取穿戴设备基础信息、应用间消息通信、发送模板化的通知到穿戴设备、获取穿戴用户状态等，实现手机与穿戴设备能力共享。
+从[Wear Engine简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_introduction)、[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_preparation)、[手机侧应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_phonedev)、[手表侧应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_watchdev)、[调测验证](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_verification)，全面介绍如何获取穿戴设备基础信息、应用间消息通信、发送模板化的通知到穿戴设备、获取穿戴用户状态等，实现手机与穿戴设备能力共享。
      
 Network Boost Kit
      
-[网络场景识别](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/networkboost-scenecallback-V5)：介绍应用如何订阅络场景识别，网络场景信息包括数据传输的链路类型、网络场景类型、数传策略建议、弱信号信息等。
+[网络场景识别](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/networkboost-scenecallback)：介绍应用如何订阅络场景识别，网络场景信息包括数据传输的链路类型、网络场景类型、数传策略建议、弱信号信息等。
     
     
      []()[]()     
@@ -1459,7 +1459,7 @@ Network Boost Kit
      
 Core File Kit
      
-文件授权访问(ArkTS)：文档下线，其中获取并使用公共目录，调整至[获取并使用公共目录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/request-dir-permission-V5)；通过FilePicker设置永久授权获取调整至[授权持久化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/file-persistpermission-V5)。
+文件授权访问(ArkTS)：文档下线，其中获取并使用公共目录，调整至[获取并使用公共目录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-dir-permission)；通过FilePicker设置永久授权获取调整至[授权持久化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/file-persistpermission)。
     
     
      []()[]()     
@@ -1482,47 +1482,47 @@ Core File Kit
 AR Engine Kit
      
       
-- [识别平面语义](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arengine-get-plane-target-V5)：介绍支持识别的平面类型以及如何实现识别平面语义。
+- [识别平面语义](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/get-semantics)：介绍支持识别的平面类型以及如何实现识别平面语义。
       
-- [识别目标形状](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arengine-get-plane-shape-V5)：介绍支持识别的形状以及如何实现识别目标物体。
+- [识别目标形状](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-c-get-plane-shape)：介绍支持识别的形状以及如何实现识别目标物体。
      
     
     
 Core Vision Kit
     
      
-- [多目标识别](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/core-vision-object-detection-V5)：介绍如何检测出给定图片中的各种物体。
+- [多目标识别](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/core-vision-object-detection)：介绍如何检测出给定图片中的各种物体。
      
-- [人体骨骼点检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/core-vision-skeleton-detection-V5)：介绍人体骨骼的检测点以及如何实现人体骨骼点检测。
+- [人体骨骼点检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/core-vision-skeleton-detection)：介绍人体骨骼的检测点以及如何实现人体骨骼点检测。
     
     
 Core File Kit
     
-[应用数据迁移适配指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/app-data-migration-guidelines-V5)：更新了“迁移调试”工具的获取方式，HarmonyOS NEXT Developer Beta1及之后版本，开发者需要联系华为方技术支持人员申请“迁移调试”工具，模拟进行数据迁移验证。或通过“华为开发者联盟官网”->“支持”，[在线提单](https://developer.huawei.com/consumer/cn/support/)方式获取。
+[应用数据迁移适配指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-data-migration-guidelines)：更新了“迁移调试”工具的获取方式，HarmonyOS NEXT Developer Beta1及之后版本，开发者需要联系华为方技术支持人员申请“迁移调试”工具，模拟进行数据迁移验证。或通过“华为开发者联盟官网”->“支持”，[在线提单](https://developer.huawei.com/consumer/cn/support/)方式获取。
     
 Graphics Accelerate Kit
     
-介绍如何在Vulkan图形API平台开启[超帧内插模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/graphics-accelerate-fg-interpolation-vulkan-V5)和[超帧外插模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/graphics-accelerate-fg-extrapolation-vulkan-V5)。
+介绍如何在Vulkan图形API平台开启[超帧内插模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-fg-interpolation-vulkan)和[超帧外插模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-fg-extrapolation-vulkan)。
     
 Map Kit
     
      
-- [绘制3D建筑物](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-3dbuilding-V5)：介绍如何在地图上绘制3D建筑物。
+- [绘制3D建筑物](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-3dbuilding)：介绍如何在地图上绘制3D建筑物。
      
-- [绘制动态轨迹](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-dyntrajectories-V5)：介绍如何在地图上绘制动态轨迹。
+- [绘制动态轨迹](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-dyntrajectories)：介绍如何在地图上绘制动态轨迹。
     
     
 Network Boost Kit
     
      
-- [系统Qos信息实时反馈](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/networkboost-qoscallback-V5)：介绍应用如何订阅网络质量QoS评估信息，以便应用针对弱网等环境下实现网络自适应，包括缓存、码率、帧率、分辨率等策略的调整。
+- [系统Qos信息实时反馈](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/networkboost-qoscallback)：介绍应用如何订阅网络质量QoS评估信息，以便应用针对弱网等环境下实现网络自适应，包括缓存、码率、帧率、分辨率等策略的调整。
      
-- [应用实时反馈Qoe信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/networkboost-appreportqoe-V5)：介绍应用如何将传输体验信息通过实时反馈接口传输给网络业务模块，网络业务模块进行精细化调度，实现网络加速。
+- [应用实时反馈Qoe信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/networkboost-appreportqoe)：介绍应用如何将传输体验信息通过实时反馈接口传输给网络业务模块，网络业务模块进行精细化调度，实现网络加速。
     
     
 Scan Kit
     
-[字节数组生成码图](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/scan-generatearray-V5)：介绍如何将字节数组转换为自定义格式的码图。
+[字节数组生成码图](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scan-generatearray)：介绍如何将字节数组转换为自定义格式的码图。
     
 Scenario Fusion Kit
     
@@ -1534,22 +1534,22 @@ Scenario Fusion Kit
     
 Service Collaboration Kit
     
-[跨设备互通能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/servicecollaboration-servicendk-description-V5)：介绍如何通过NDK接口实现跨设备的相机、扫描、图库访问能力。
+[跨设备互通能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/servicecollaboration-servicendk-description)：介绍如何通过NDK接口实现跨设备的相机、扫描、图库访问能力。
     
 Speech Kit
     
-[AI字幕控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/speech-aicaption-guide-V5)：介绍如何实现AI字幕的展示。
+[AI字幕控件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/speech-aicaption-guide)：介绍如何实现AI字幕的展示。
     
-Store Kit
+AppGallery Kit
     
-[隐私管理服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/store-privacy-V5)：介绍如何实现隐私链接查询、隐私签署状态查询、停止隐私协议和未上架应用接入隐私托管服务。
+[隐私管理服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-privacy)：介绍如何实现隐私链接查询、隐私签署状态查询、停止隐私协议和未上架应用接入隐私托管服务。
     
      []()[]()     
 #### [h2]优化文档
      
 AR Engine Kit
      
-优化文档结构，从介绍管理AR会话、获取设备位姿、检测环境中的平面、识别平面语义、识别目标形状等原子化场景如何实现，由部分到整体，引导开发者开发AR场景的应用（[AR物体摆放](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arengine-plane-detection-V5)）。
+优化文档结构，从介绍管理AR会话、获取设备位姿、检测环境中的平面、识别平面语义、识别目标形状等原子化场景如何实现，由部分到整体，引导开发者开发AR场景的应用（[AR物体摆放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arworld)）。
     
     
      []()[]()     
@@ -1610,7 +1610,7 @@ AR Engine Kit
      
      
       图17 FAQ目录结构变更      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/2E2xUHlOTFuIld1-R0Qmmw/zh-cn_image_0000002062016250.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/5YOXxfnRSBSeVt64qpWUWw/zh-cn_image_0000002062016250.png)
      
     
     
@@ -1640,56 +1640,56 @@ Ability Kit
 新增应用间跳转章节。
      
       
-- [应用间跳转概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/link-between-apps-overview-V5)：介绍应用间跳转的两种类型（指向性跳转和通用意图跳转），并重点针对指向性跳转中的应用链接跳转，展开介绍的运行机制和两种方式（Deep Linking和App Linking）的对比。
+- [应用间跳转概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/link-between-apps-overview)：介绍应用间跳转的两种类型（指向性跳转和通用意图跳转），并重点针对指向性跳转中的应用链接跳转，展开介绍的运行机制和两种方式（Deep Linking和App Linking）的对比。
       
 - 指向性跳转：       
         
-- [（可选）使用canOpenLink判断应用是否可访问](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/canopenlink-V5)：介绍如何使用canOpenLink接口判断目标应用是否可访问。
+- [（可选）使用canOpenLink判断应用是否可访问](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/canopenlink)：介绍如何使用canOpenLink接口判断目标应用是否可访问。
         
-- [使用Deep Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/deep-linking-startup-V5)：介绍使用Deep Linking进行应用间跳转的实现原理和开发指导。
+- [使用Deep Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/deep-linking-startup)：介绍使用Deep Linking进行应用间跳转的实现原理和开发指导。
         
-- [使用App Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/app-linking-startup-V5)：介绍使用App Linking进行应用间跳转的适用场景、实现原理和开发指导。
+- [使用App Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startup)：介绍使用App Linking进行应用间跳转的适用场景、实现原理和开发指导。
         
-- [应用间显式跳转切换link跳转适配指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/uiability-startup-adjust-V5)：提供从显式跳转到link跳转（即应用链接跳转）的适配指导。
+- [应用间显式跳转切换link跳转适配指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-startup-adjust)：提供从显式跳转到link跳转（即应用链接跳转）的适配指导。
        
 
       
 - 通用意图跳转       
         
-- [通过startAbility拉起文件处理类应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/file-processing-apps-startup-V5)：介绍如何使用startAbility接口拉起文件处理类应用，来打开特定类型的文件。
+- [通过startAbility拉起文件处理类应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/file-processing-apps-startup)：介绍如何使用startAbility接口拉起文件处理类应用，来打开特定类型的文件。
        
 
       
-- [拉起系统应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/system-app-startup-V5)：介绍拉起系统应用的方式，提供当前已支持的系统应用跳转能力清单。
+- [拉起系统应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/system-app-startup)：介绍拉起系统应用的方式，提供当前已支持的系统应用跳转能力清单。
      
      
 ArkUI
      
       
-- [使用NDK接口构建UI](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ndk-build-ui-overview-V5)：介绍ArkUI NDK接口提供的能力，以及如何通过NDK接口创建UI界面。       
+- [使用NDK接口构建UI](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-build-ui-overview)：介绍ArkUI NDK接口提供的能力，以及如何通过NDK接口创建UI界面。       
         
-- [接入ArkTS界面](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ndk-access-the-arkts-page-V5)：说明如何通过占位组件（ContentSlot）和NDK提供的UI组件接入ArkTS界面。
+- [接入ArkTS界面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-access-the-arkts-page)：说明如何通过占位组件（ContentSlot）和NDK提供的UI组件接入ArkTS界面。
         
-- [添加交互事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-add-event-V5)：介绍如何监听组件事件和绑定手势事件。
+- [添加交互事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-interaction-development-guide-overview)：介绍如何监听组件事件和绑定手势事件。
         
-- [使用动画](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ndk-use-animation-V5)：介绍属性动画实现组件出现/消失转场的方法。
+- [使用动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-use-animation)：介绍属性动画实现组件出现/消失转场的方法。
         
-- [开发长列表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ndk-loading-long-list-V5)：介绍如何通过懒加载（NodeAdapter）按需生成子组件，开发长列表界面。
+- [开发长列表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-loading-long-list)：介绍如何通过懒加载（NodeAdapter）按需生成子组件，开发长列表界面。
         
-- [构建弹窗](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ndk-build-pop-up-window-V5)：说明如何通过弹窗控制器显示自定义弹窗，设置自定义弹窗的样式和内容。
+- [构建弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-build-pop-up-window)：说明如何通过弹窗控制器显示自定义弹窗，设置自定义弹窗的样式和内容。
         
-- [构建自定义组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ndk-build-custom-components-V5)：介绍自定义测算、自定义布局和自定义绘制的实现方法。
+- [构建自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-build-custom-components)：介绍自定义测算、自定义布局和自定义绘制的实现方法。
         
-- [嵌入ArkTS组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ndk-embed-arkts-components-V5)：介绍如何通过ComponentContent完成对ArkTS组件的封装，将封装对象转递到Native侧。
+- [嵌入ArkTS组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-embed-arkts-components)：介绍如何通过ComponentContent完成对ArkTS组件的封装，将封装对象转递到Native侧。
        
 
       
-- [Router切换Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-router-to-navigation-V5)：介绍两种路由跳转方式的架构差异，说明各个业务场景下两种方式的能力对比，同时提供Router各个模块切换Navigation的方法。
+- [Router切换Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-router-to-navigation)：介绍两种路由跳转方式的架构差异，说明各个业务场景下两种方式的能力对比，同时提供Router各个模块切换Navigation的方法。
      
      
 Graphics Accelerate Kit
      
-[OpenGTX功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/graphics-accelerate-opengtx-V5)：介绍如何通过LTPO（动态帧率/刷新率）方案，动态调整游戏的帧率/刷新率以及设备的SOC/DDR频率。
+[OpenGTX功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-opengtx)：介绍如何通过LTPO（动态帧率/刷新率）方案，动态调整游戏的帧率/刷新率以及设备的SOC/DDR频率。
     
     
      []()[]()     
@@ -1699,7 +1699,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
      
       图18 ArkWeb开发指南目录变更对比     
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-USaCBMHQ_-XlDsvHlL5gQ/zh-cn_image_0000002061857922.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/JwtMNXhgQd2PE-KXXsJL7A/zh-cn_image_0000002061857922.png)
      
 
     
@@ -1728,7 +1728,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 仅导航结构变更，页面URL地址无变化。
      
       图19 开发指南导航变更对比      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/MLDQ9u6FTyqkC6mRVatZrw/zh-cn_image_0000002061857918.png)     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/_DeSYQjWSRusKg-OZ6SQqw/zh-cn_image_0000002061857918.png)     
     
     
      []()[]()     
@@ -1745,9 +1745,9 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 本次优化仅涉及Section标题URL地址中携带以ZH-CN_TOPIC_XXX开头的文档页面。
      
       图20 页面内Section标题URL地址变更对比      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/U1SzhQQNR-2-qumlgEGyHQ/zh-cn_image_0000002097974957.png)     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/XLEydzMRRLa8kakYiqpppQ/zh-cn_image_0000002097974957.png)     
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Kr0bK3aOTAeOc1wnApLxAg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/nRJu0WS-QOCcGCGtC_Py9w/note_3.0-zh-cn.png)       
        
 存在部分存量页面中链接出现：跳转到Section标题URL地址跳转不精准，重定向至页面链接的问题。
        
@@ -1766,152 +1766,152 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 ArkUI
      
       
-- [自定义节点](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-user-defined-node-V5)：介绍ArkUI框架提供底层实体节点部分基础能力。       
+- [自定义节点](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-node)：介绍ArkUI框架提供底层实体节点部分基础能力。       
         
-- [自定义占位节点](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-user-defined-place-hoder-V5)：可以将自定义节点挂载在占位节点上，实现自定义节点与原生组件的混合显示。
+- [自定义占位节点](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-place-holder)：可以将自定义节点挂载在占位节点上，实现自定义节点与原生组件的混合显示。
         
-- [FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-user-defined-arktsnode-framenode-V5)：表示组件的实体节点，提供完全自定义节点和原生组件节点代理两个能力。
+- [FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-framenode)：表示组件的实体节点，提供完全自定义节点和原生组件节点代理两个能力。
         
-- [RenderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-user-defined-arktsnode-rendernode-V5)：仅提供了设置渲染相关属性、自定义绘制内容以及节点操作的能力。
+- [RenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-rendernode)：仅提供了设置渲染相关属性、自定义绘制内容以及节点操作的能力。
         
-- [BuilderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-user-defined-arktsnode-buildernode-V5)：通过无状态的UI方法生成组件树，可以控制开始创建的时间。
+- [BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode)：通过无状态的UI方法生成组件树，可以控制开始创建的时间。
        
 
       
-- [旋转屏动画增强](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-rotation-transition-animation-V5)：介绍在原旋转屏动画基础上，如何配置渐隐和渐现的转场效果。
+- [旋转屏动画增强](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rotation-transition-animation)：介绍在原旋转屏动画基础上，如何配置渐隐和渐现的转场效果。
       
-- [粒子动画](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-particle-animation-V5)：介绍粒子在颜色、透明度、大小、速度、加速度、自旋角度等维度变化做动画的实现方法。
+- [粒子动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-particle-animation)：介绍粒子在颜色、透明度、大小、速度、加速度、自旋角度等维度变化做动画的实现方法。
       
-- [事件分发](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-common-events-distribute-V5)：介绍触控事件的分发机制和事件响应链的收集方法。
+- [事件分发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-interaction-basic-principles)：介绍触控事件的分发机制和事件响应链的收集方法。
       
-- [设置主题换肤](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/theme_skinning-V5)：介绍应用级和页面级的主题设置能力，并提供局部深浅色模式设置、动态换肤等功能描述。
+- [设置主题换肤](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/theme-skinning)：介绍应用级和页面级的主题设置能力，并提供局部深浅色模式设置、动态换肤等功能描述。
      
      
 ArkTS
      
       
-- [共享模块开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-sendable-module-V5)：支持共享模块，提供共享模块的使用规格与示例。
+- [共享模块开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable-module)：支持共享模块，提供共享模块的使用规格与示例。
       
 - [已接入Sendable的系统对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable#sendable支持的数据类型)：目前ArkTS已支持多线程Sendable，具体可见对应支持Sendable的对象清单。
      
      
 Account Kit
      
-[应用跟随系统未成年人模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/account-get-minorsprotection-V5)：介绍应用如何实现跟随系统未成年人模式。
+[应用跟随系统未成年人模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-system-minorsprotection)：介绍应用如何实现跟随系统未成年人模式。
      
 AR Engine
      
-[命中检测与运动跟踪](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arengine-hitresult-and-tracking-V5)：介绍如何实现命中检测与运动跟踪。
+[命中检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arworld)与[运动跟踪](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/get-pose)：介绍如何实现命中检测与运动跟踪。
      
 ArkGraphics 3D
      
 新增提供ArkGraphics 3D各模块，为开发者提供基础3D场景绘制能力，供开发者便捷、高效地构建3D场景并完成渲染。
      
       
-- [ArkGraphics 3D场景搭建以及管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkgraphics3d-scene-V5)：介绍3D场景中光源、相机、模型三个关键部分的创建及管理。
+- [ArkGraphics 3D场景搭建以及管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkgraphics3d-scene)：介绍3D场景中光源、相机、模型三个关键部分的创建及管理。
       
-- [ArkGraphics 3D资源创建以及使用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkgraphics3d-resource-V5)：介绍3D场景中材质、着色器、图片资源及环境资源等的创建及使用。
+- [ArkGraphics 3D资源创建以及使用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkgraphics3d-resource)：介绍3D场景中材质、着色器、图片资源及环境资源等的创建及使用。
       
-- [ArkGraphics 3D场景动画控制以及管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkgraphics3d-animation-V5)：介绍3D场景中动画的创建、控制及使用。
+- [ArkGraphics 3D场景动画控制以及管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkgraphics3d-animation)：介绍3D场景中动画的创建、控制及使用。
      
      
 Cloud Foundation Kit
      
-介绍如何使用Cloud Foundation Kit在应用中[开发云函数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/cloudfoundation-function-service-V5)、[开发云数据库](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/cloudfoundation-database-service-V5)、[开发云存储](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/cloudfoundation-storage-service-V5)。
+介绍如何使用Cloud Foundation Kit在应用中[开发云函数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-function-service)、[开发云数据库](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-database-service)、[开发云存储](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-storage-service)。
      
 Core Vision Kit
      
-[主体分割](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/core-vision-subject-segmentation-V5)：介绍如何检测出图片中区别于背景的的前景物体或区域（即“显著主体”），并将其从背景中分离出来。
+[主体分割](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/core-vision-subject-segmentation)：介绍如何检测出图片中区别于背景的的前景物体或区域（即“显著主体”），并将其从背景中分离出来。
      
 Connectivity Kit
      
-[WLAN服务开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wlan-overview-V5)：介绍WLAN服务的实现原理、模式，以及P2P模块的开发指导。
+[WLAN服务开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wlan-overview)：介绍WLAN服务的实现原理、模式，以及P2P模块的开发指导。
      
 Device Certificate Kit
      
-[设备真实性证明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/device-attestation-intro-V5)：介绍系统提供的设备真实性证明和应用身份证明的能力。应用可校验业务请求是否来自真实设备和合法应用，帮助开发者识别黑灰产的攻击行为。
+[设备真实性证明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device-attestation-intro)：介绍系统提供的设备真实性证明和应用身份证明的能力。应用可校验业务请求是否来自真实设备和合法应用，帮助开发者识别黑灰产的攻击行为。
      
 Device Security Kit
      
-从[Device Security Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-introduction-V5)、[服务配额](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-quota-V5)、[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-deviceverify-activateservice-V5)、[应用设备状态检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-deviceverify-develop-V5)、[系统完整性检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-sysintegrity-check-V5)、[URL检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-urlthreat-check-V5)、（该特性在6月11日补丁版本带入）[可信应用服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/devicesecurity-taas-dev-V5)，全面介绍应用如何实现对某台设备上的使用状态、设备环境进行管理和检测。
+从[Device Security Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-introduction)、[服务配额](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-quota)、[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)、[应用设备状态检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-develop)、[系统完整性检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-sysintegrity-check)、[URL检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-urlthreat-check)、（该特性在6月11日补丁版本带入）[可信应用服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-taas-dev)，全面介绍应用如何实现对某台设备上的使用状态、设备环境进行管理和检测。
      
 Graphics Accelerate Kit
      
-[顶点标记](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/graphics-accelerate-fg-mv-V5)：介绍增强模式的运动估计原理及顶点标记方法。
+[顶点标记](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-fg-mv)：介绍增强模式的运动估计原理及顶点标记方法。
      
 Map Kit
      
       
-- [区划选择控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-location-division-V5)：介绍如何集成区划选择控件，实现指定国家的区划信息的加载。
+- [区划选择控件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-location-division)：介绍如何集成区划选择控件，实现指定国家的区划信息的加载。
       
-- [地图截图](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-screenshots-V5)：介绍如何实现地图截图，将当前屏幕显示区域进行截屏。
+- [地图截图](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-screenshots)：介绍如何实现地图截图，将当前屏幕显示区域进行截屏。
      
      
 Natural Language Kit
      
       
-- [分词](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/natural-language-getwordsegmentation-V5)：介绍如何实现将一段文本切分成独立的词语单元，识别出句子中的每个词汇。
+- [分词](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/natural-language-getwordsegmentation)：介绍如何实现将一段文本切分成独立的词语单元，识别出句子中的每个词汇。
       
-- [实体抽取](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/natural-language-getentity-V5)：介绍如何实现从文本中识别出具有特定意义的实体，例如人名、地名、时间日期、数字、电话号码、邮箱地址等。
+- [实体抽取](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/natural-language-getentity)：介绍如何实现从文本中识别出具有特定意义的实体，例如人名、地名、时间日期、数字、电话号码、邮箱地址等。
      
      
 Payment Kit
      
       
-- [支付并签约](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/payment-pay-and-sign-V5)：介绍如何接入支付并签约能力，让用户在支付完成后快速与商户建立签约代扣的关系。
+- [支付并签约](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-pay-and-sign)：介绍如何接入支付并签约能力，让用户在支付完成后快速与商户建立签约代扣的关系。
       
-- [签约代扣](https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V5/payment-partner-withhold-V5)：介绍如何实现服务商模式签约代扣。
+- [签约代扣](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-partner-withhold)：介绍如何实现服务商模式签约代扣。
      
      
 Pen Kit
      
-介绍如何实现接入[手写套件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pen-suite-V5)、[报点预测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pen-point-prediction-V5)、[一笔成形](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pen-instant-shape-V5)，助力应用创造更多的手写应用场景。
+介绍如何实现接入[手写套件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pen-suite)、[报点预测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pen-point-prediction)、[一笔成形](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pen-instant-shape)，助力应用创造更多的手写应用场景。
      
 PDF Kit
      
-介绍如何实现[打开PDF文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pdf-open-docunent-V5)、以及如何在PDF文档中[添加页眉页脚](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pdf-add-headerfooter-V5)、[添加水印](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pdf-add-watermark-V5)、[添加背景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pdf-add-background-V5)、添加批注、[添加书签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/pdf-add-bookmark-V5)。
+介绍如何实现[打开PDF文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-open-document)、以及如何在PDF文档中[添加页眉页脚](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-headerfooter)、[添加水印](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-watermark)、[添加背景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-background)、添加批注、[添加书签](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-bookmark)。
      
 Scan Kit
      
-[“扫码直达”服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/scan-directservice-V5)：介绍如何接入“扫码直达”服务，确保用户可通过锁屏、控制中心等系统级的常驻入口，扫应用的二维码、条形码并跳转到应用对应服务页面。
+[“扫码直达”服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scan-directservice)：介绍如何接入“扫码直达”服务，确保用户可通过锁屏、控制中心等系统级的常驻入口，扫应用的二维码、条形码并跳转到应用对应服务页面。
      
 Share Kit
      
       
-- [宿主应用配置操作区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/share-app-actions-V5)：介绍如何通过配置移除系统操作区能力。
+- [宿主应用配置操作区](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-actions)：介绍如何通过配置移除系统操作区能力。
       
-- [应用内处理分享内容](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/share-interface-description-V5)：介绍目标应用如何通过UIAbility处理分享内容。
+- [应用内处理分享内容](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-interface-description)：介绍目标应用如何通过UIAbility处理分享内容。
       
-- [二级面板关闭分享面板](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/share-sec-panel-back-V5)：介绍二级面板如何直接关闭分享面板。
+- [二级面板关闭分享面板](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-sec-panel-back)：介绍二级面板如何直接关闭分享面板。
      
      
 Remote Communication Kit
      
       
-- [上传下载文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-updownload-V5)：介绍如何将文件上传到服务器或者从服务器下载文件。
+- [上传下载文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/remote-communication-filetransfer)：介绍如何将文件上传到服务器或者从服务器下载文件。
       
-- [设置TLS版本和加密套件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-settls-V5)：介绍如何设置TLS版本号以及指定加密套件。
+- 设置TLS版本和加密套件：介绍如何设置TLS版本号以及指定加密套件。
       
-- 介绍如何[使用fetch发送异步网络请求 (C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-fetchsyncnetworkrequests-c-V5)、[使用fetchsync发起同步网络请求 (C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-fetchnetworkrequests-c-V5)等，实现[获取服务器资源](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-getserverresources-c-V5)、[发送数据到服务器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-senddatatoserver-c-V5)、[断点续传](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-httpresume-c-V5)、[双向证书校验](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-certificateverification-c-V5)、[拦截器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-interceptor-c-V5)。
+- 介绍如何[使用fetch发送异步网络请求 (C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/remote-communication-netsend-c#如何使用fetch发起异步网络请求)、[使用fetchsync发起同步网络请求 (C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/remote-communication-netsend-c#如何使用fetchsync发起网络请求)等，实现获取服务器资源、发送数据到服务器、断点续传、双向证书校验、拦截器。
      
      
-Store kit
+AppGallery Kit
      
-[支持应用归因服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/store-attribution-introduction-V5)：介绍如何实现[登记归因来源及转化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/store-attribution-developmentguide-V5)、[归因结果回传](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/store-attribution-receive-V5)。
+[支持应用归因服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-attribution-introduction)：介绍如何实现[登记归因来源及转化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-attribution-developmentguide)、[归因结果回传](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-attribution-receive)。
      
 Wallet Kit
      
-从[Wallet Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wallet-introduction-V5)、[创建Wallet Kit服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wallet-preparations-V5)、[数字车钥匙](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wallet-carkey-overview-V5)、[接入交通卡](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/wallet-transport-overview-V5)，全面介绍如何使用Wallet Kit在应用中接入数字车钥匙和交通卡。
+从[Wallet Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wallet-introduction)、[创建Wallet Kit服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wallet-carkey-prepare#创建wallet-kit服务)、[数字车钥匙](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wallet-carkey-overview)、[接入交通卡](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wallet-transitcard-overview)，全面介绍如何使用Wallet Kit在应用中接入数字车钥匙和交通卡。
     
     
      []()[]()     
 #### [h2]优化文档
      
-《DevEco Studio使用指南》中将Code Linter支持的检查规则，从表格升级为单页面的形式展示规则详情，提供正反例、配置方法、选项等信息，方便用户查阅与使用。具体请参考[Code Linter代码检查规则](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-codelinter-rule-V5)。
+《DevEco Studio使用指南》中将Code Linter支持的检查规则，从表格升级为单页面的形式展示规则详情，提供正反例、配置方法、选项等信息，方便用户查阅与使用。具体请参考[Code Linter代码检查规则](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-codelinter-rule)。
      
 ArkUI
      
-[组件导航 (Navigation)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-navigation-navigation-V5)：补充页面跳转、页面返回等路由操作方法，说明页面生命周期原理与页面转场动效实现逻辑，提供系统路由表和自定义路由表定义机制与实践步骤。
+[组件导航 (Navigation)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-navigation)：补充页面跳转、页面返回等路由操作方法，说明页面生命周期原理与页面转场动效实现逻辑，提供系统路由表和自定义路由表定义机制与实践步骤。
     
     
      []()[]()     
@@ -1923,100 +1923,100 @@ ArkUI
      
 标准
      
-[应用安全隐私体验建议](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/security-privacy-overview-V5)：介绍应用设计、开发及检测阶段需关注的应用全生命周期的安全、隐私行为。
+[应用安全隐私体验建议](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/security-privacy-experience-standards)：介绍应用设计、开发及检测阶段需关注的应用全生命周期的安全、隐私行为。
      
-[应用功耗体验建议](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/app-power-experience-standards-overview-V5)：介绍提升应用功耗热体验，如何合理使用应用全生命周期软硬件资源规范建议。
+[应用功耗体验建议](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/app-power-experience-standards-overview)：介绍提升应用功耗热体验，如何合理使用应用全生命周期软硬件资源规范建议。
      
 Ability Kit
      
-[应用启动框架AppStartup](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/app-startup-V5)：介绍如何使用AppStartup来设置组件的初始化顺序以及之间的依赖关系，加速应用启动。
+[应用启动框架AppStartup](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-startup)：介绍如何使用AppStartup来设置组件的初始化顺序以及之间的依赖关系，加速应用启动。
      
-[密码自动填充服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/passwordvault-overview-V5)：介绍如何在应用中快速集成自动填充等功能，完成在登录、注册等场景下自动保存或填充用户密码。
+[密码自动填充服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/passwordvault-overview)：介绍如何在应用中快速集成自动填充等功能，完成在登录、注册等场景下自动保存或填充用户密码。
      
 Account Kit
      
-[获取发票抬头](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/account-select-invoice-title-V5)：介绍如何使用获取发票抬头能力，帮助应用快速打开用户发票抬头选择页或管理页，并返回用户选择的发票抬头信息。
+[获取发票抬头](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-select-invoice-title)：介绍如何使用获取发票抬头能力，帮助应用快速打开用户发票抬头选择页或管理页，并返回用户选择的发票抬头信息。
      
 AR Engine
      
-从[AR Engine](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arengine-introduction-V5)、[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arengine-preparations-V5)、[平面检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arengine-plane-detection-V5)，介绍如何实现运动跟踪、环境跟踪和命中检测等空间计算能力。
+从[AR Engine](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ar-engine-guide)、[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-preparations)、[平面识别](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/get-plane)，介绍如何实现运动跟踪、环境跟踪和命中检测等空间计算能力。
      
-Call kit
+Call Service Kit
      
-[向系统通知去电消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/call-notify-outgoing-calls-V5)：介绍如何实现向系统通知去电消息，实现来电横幅通知的展示。
+[向系统通知去电消息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/outgoing-calls)：介绍如何实现向系统通知去电消息，实现来电横幅通知的展示。
      
-[应用上报通话中的静音、扬声器事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/call-report-audio-event-V5)：介绍如何实现应用上报通话中的静音、扬声器事件。
+[应用上报通话中的静音、扬声器事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/incoming-calls#开发步骤)：介绍如何实现应用上报通话中的静音、扬声器事件。
      
 Game Service Kit
      
-[游戏场景感知功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/gameservice-gameperformance-dev-V5)：介绍游戏场景感知功能的使用场景、业务流程，以及如何订阅设备状态变化、上报游戏信息、取消订阅设备状态，帮助游戏应用感知游戏场景和运行状态的不同，使用不同策略调度系统资源以达到更精细化的优化效果。
+[游戏场景感知功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gameservice-gameperformance-dev)：介绍游戏场景感知功能的使用场景、业务流程，以及如何订阅设备状态变化、上报游戏信息、取消订阅设备状态，帮助游戏应用感知游戏场景和运行状态的不同，使用不同策略调度系统资源以达到更精细化的优化效果。
      
 Graphics Accelerate Kit
      
-从[Graphics Accelerate Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/graphics-accelerate-introduction-V5)、超帧功能（[内插模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/graphics-accelerate-fg-interpolation-V5)、[外插模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/graphics-accelerate-fg-extrapolation-V5)）、[ABR功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/graphics-accelerate-abr-V5)，全面介绍游戏应用如何快速构建超帧、ABR（自适应稳态渲染）等游戏渲染加速能力，实现游戏帧率和运行流畅度的提升、系统负载和功耗的降低等。
+从[Graphics Accelerate Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-introduction)、超帧功能（[内插模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-fg-interpolation)、[外插模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-fg-extrapolation)）、[ABR功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-abr)，全面介绍游戏应用如何快速构建超帧、ABR（自适应稳态渲染）等游戏渲染加速能力，实现游戏帧率和运行流畅度的提升、系统负载和功耗的降低等。
      
 IAP Kit
      
-[沙盒测试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/iap-sandbox-V5)：介绍如何接入IAP Kit实现在应用调测过程中，无需真实支付即可实现支付测试。
+[沙盒测试](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-sandbox)：介绍如何接入IAP Kit实现在应用调测过程中，无需真实支付即可实现支付测试。
      
 Intent Kit
      
 优化章节组织结构，按照特性类别展示具体特性，提升开发者阅读体验。
      
-[事件推荐方案](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/intents-event-rec-introduction-V5)：从典型场景、卡片展示效果、接入方案，介绍接入事件推荐的步骤，助力应用将新动态主动推荐给用户。
+[事件推荐方案](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-event-rec-introduction)：从典型场景、卡片展示效果、接入方案，介绍接入事件推荐的步骤，助力应用将新动态主动推荐给用户。
      
 Map kit
      
-[覆盖物](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-coverings-V5)：介绍如何为地图增加覆盖物。
+[覆盖物](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-coverings)：介绍如何为地图增加覆盖物。
      
 Preview Kit
      
-[文件预览](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/preview-filepreview-V5)：新增多文件预览，用户打开文件预览可以一次性传入多个文件，可在预览窗口选择对应文件进行查看。
+[文件预览](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-filepreview)：新增多文件预览，用户打开文件预览可以一次性传入多个文件，可在预览窗口选择对应文件进行查看。
     
     
 Remote Communication Kit
     
-[自定义证书校验](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-validation-V5)：介绍如何实现自定义服务器证书的验证。
+自定义证书校验：介绍如何实现自定义服务器证书的验证。
     
 Scan Kit
     
      
-- [识别图像数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/scan-decodeimage-V5)：介绍应用如何对相机预览流数据中的码图进行扫描识别，并获取信息。
+- [识别图像数据](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scan-decodeimage)：介绍应用如何对相机预览流数据中的码图进行扫描识别，并获取信息。
     
     
 Scenario Fusion Kit
     
      
-- [选择收货地址场景化button](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/scenario-fusion-button-ship-to-V5)：介绍如何使用选择收货地址Button，快速拉起地址选择页面，并返回用户选择的收货地址。
+- [选择收货地址场景化button](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-button-ship-to)：介绍如何使用选择收货地址Button，快速拉起地址选择页面，并返回用户选择的收货地址。
      
-- [选择发票抬头场景化button](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/scenario-fusion-button-invoice-title-V5)：介绍如何使用选择发票抬头Button，跳转发票抬头选择页面，供用户完成已保存发票抬头的选择。
+- [选择发票抬头场景化button](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-button-invoice-title)：介绍如何使用选择发票抬头Button，跳转发票抬头选择页面，供用户完成已保存发票抬头的选择。
      
-- [地图选点场景化button](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/scenario-fusion-button-selecting-point-V5)：介绍如何使用地图选点Button，拉起Map Kit的地图选点页面，实现用户在地图中选择位置后，位置相关信息返回Button界面。
+- [地图选点场景化button](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-button-selecting-point)：介绍如何使用地图选点Button，拉起Map Kit的地图选点页面，实现用户在地图中选择位置后，位置相关信息返回Button界面。
      
-- [智能填充](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/scenario-fusion-intelligent-filling-V5)：介绍智能填充的使用场景以及如何实现复杂表单一键填充，帮助用户轻松地完成表单填写。
+- [智能填充](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-intelligent-filling)：介绍智能填充的使用场景以及如何实现复杂表单一键填充，帮助用户轻松地完成表单填写。
     
     
-Status Bar Extension Kit
+Desktop Extension Kit
     
-[应用接入状态栏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/statusbar-extension-guide-V5)：介绍应用如何接入状态栏，在状态栏中添加应用图标以及管理图标。
+[应用接入状态栏](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/statusbar-extension-guide)：介绍应用如何接入状态栏，在状态栏中添加应用图标以及管理图标。
     
 XEngine Kit
     
      
-- [空域AI超分功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/xengine-kit-ai-spatial-upscaling-V5)：介绍空域AI超分的使用场景、业务流程，以及接入步骤，助力应用基于单帧图像使用AI推理生成滤波参数进行超采样，实现比空域GPU超分更好的画质。
+- [空域AI超分功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-ai-spatial-upscaling)：介绍空域AI超分的使用场景、业务流程，以及接入步骤，助力应用基于单帧图像使用AI推理生成滤波参数进行超采样，实现比空域GPU超分更好的画质。
      
-- [自适应VRS功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/xengine-kit-adaptive-vrs-V5)：介绍自适应VRS的使用场景、业务流程，以及接入步骤，助力应用合理分配画面的计算资源，视觉无损降低渲染频次，不同的渲染图像使用不同的渲染速率，有效提高渲染性能。
+- [自适应VRS功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-adaptive-vrs)：介绍自适应VRS的使用场景、业务流程，以及接入步骤，助力应用合理分配画面的计算资源，视觉无损降低渲染频次，不同的渲染图像使用不同的渲染速率，有效提高渲染性能。
      
-- [Subpass](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/xengine-kit-subpass-shading-V5)：介绍Subpass Shading功能的使用场景、业务流程，以及接入步骤，助力应用减少计算过程中的读写从而减少带宽的占用。
+- [Subpass](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-subpass-shading)：介绍Subpass Shading功能的使用场景、业务流程，以及接入步骤，助力应用减少计算过程中的读写从而减少带宽的占用。
     
     
      []()[]()     
 #### [h2]优化文档
      
       
-- 提高了《DevEco Studio使用指南》中《命令行工具》章节的层级，调整后[《命令行工具使用指南》](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-commandline-get-V5)层级与《DevEco Studio使用指南》并列，并将原有《编译构建》章节下的[《搭建流水线》](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-command-line-building-app-V5)移至《命令行工具使用指南》下。便于流水线场景的开发者快速、集中地查看命令行工具使用与流水线搭建的操作指导。
+- 提高了《DevEco Studio使用指南》中《命令行工具》章节的层级，调整后[《命令行工具使用指南》](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commandline-get)层级与《DevEco Studio使用指南》并列，并将原有《编译构建》章节下的[《搭建流水线》](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-building-app)移至《命令行工具使用指南》下。便于流水线场景的开发者快速、集中地查看命令行工具使用与流水线搭建的操作指导。
       
-- 由于一体化变更，hvigor和hvigor-ohos-plugin已内置进DevEco Studio，[《编译构建》](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-build-V5)章节不再按hvigor和hvigor-ohos-plugin两个维度分别介绍，调整为按编译构建场景展开介绍编译构建各项能力，分为编译构建概述（包括构建生命周期、配置文件、构建任务）、配置构建、定制构建、优化构建、扩展构建、加固构建及编译构建问题排查。
+- 由于一体化变更，hvigor和hvigor-ohos-plugin已内置进DevEco Studio，[《编译构建》](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build)章节不再按hvigor和hvigor-ohos-plugin两个维度分别介绍，调整为按编译构建场景展开介绍编译构建各项能力，分为编译构建概述（包括构建生命周期、配置文件、构建任务）、配置构建、定制构建、优化构建、扩展构建、加固构建及编译构建问题排查。
      
     
     
@@ -2029,9 +2029,9 @@ XEngine Kit
      
 优化后：页面URL地址去掉随机数字，且支持优化前页面URL重定向至优化后页面URL地址。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NX7hQZkxQLalRdUzPLc32Q/zh-cn_image_0000002097856473.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/aYTsx1OHQSqtwLpF0Yrv4g/zh-cn_image_0000002097856473.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/JBRLVsX2RZe48Xv799UGBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/8PW2CcfySUmN20L4QUnB7g/note_3.0-zh-cn.png)       
        
 为解决去掉随机数字过程中产生的页面URL地址重复问题，文档修改少量重名URL地址，如果您发现已收藏文档页面不可访问，请重新搜索并收藏新地址。
       
@@ -2047,51 +2047,51 @@ XEngine Kit
      
 ArkTS
      
-[代码混淆](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/source-obfuscation-V5)：介绍如何使用代码混淆，降低工程被破解攻击的风险，缩短代码的类与成员的名称，减小应用的大小。
+[代码混淆](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation)：介绍如何使用代码混淆，降低工程被破解攻击的风险，缩短代码的类与成员的名称，减小应用的大小。
      
 Account Kit
      
       
-- [华为账号一键登录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/account-phone-unionid-login-V5)：介绍如何使用华为账号[LoginPanel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V5/account-api-loginpanel-V5)组件，通过华为账号绑定的手机号实现一键登录和注册。
+- [华为账号一键登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-phone-unionid-login)：介绍如何使用华为账号[LoginPanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-loginpanel)组件，通过华为账号绑定的手机号实现一键登录和注册。
       
-- [获取收货地址](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/account-choose-adress-V5)：介绍如何使用收货地址开放能力，帮忙应用快速打开用户收货地址管理页面，并获取用户的收货地址。
+- [获取收货地址](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-choose-address-dev)：介绍如何使用收货地址开放能力，帮忙应用快速打开用户收货地址管理页面，并获取用户的收货地址。
       
-- [未成年人模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/account-minorsprotection-V5)：介绍应用如何实现获取未成年人模式的开启状态，以及年龄段信息。
+- [未成年人模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-minorsprotection)：介绍应用如何实现获取未成年人模式的开启状态，以及年龄段信息。
       
-- [获取华为账号登录状态](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/account-login-state-V5)：介绍应用如何实现快速检测系统账号的状态，同时判断应用登录的账号和系统账号是否一致。
+- [获取华为账号登录状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-notification-events#华为账号登录登出事件)：介绍应用如何实现快速检测系统账号的状态，同时判断应用登录的账号和系统账号是否一致。
      
      
 Game Service Kit
      
-[防沉迷](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/gameservice-anti-indulgence-V5)：介绍防沉迷的场景以及未成年人游戏时间自动检测功能。
+[防沉迷](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gameservice-gameplayer-huawei)：介绍防沉迷的场景以及未成年人游戏时间自动检测功能。
      
 Map Kit
      
       
-- [UI控件和手势](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-controls-and-gestures-V5)：介绍如何实现设置比例尺位置及获取当前层级的比例尺大小、指南针控件的位置、地图手势控制开关。
+- [UI控件和手势](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-controls-and-gestures)：介绍如何实现设置比例尺位置及获取当前层级的比例尺大小、指南针控件的位置、地图手势控制开关。
       
-- [设置地图类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-type-V5)：介绍如何设置三种地图类型，包括标准地图、空地图、地形图。
+- [设置地图类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-type)：介绍如何设置三种地图类型，包括标准地图、空地图、地形图。
       
-- [标记点聚合](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-aggregate-V5)：介绍如何根据地图数据实现聚合效果。
+- [标记点聚合](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-aggregate)：介绍如何根据地图数据实现聚合效果。
       
-- [标记](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-marker-V5)：介绍如何在地图的指定位置添加标记，实现自定义信息窗。
+- [标记](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-marker)：介绍如何在地图的指定位置添加标记，实现自定义信息窗。
      
      
 Remote Communication Kit
      
-[拦截器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/remote-communication-interceptor-V5)：介绍如何实现拦截HTTP请求和响应，并修改响应、请求内容。
+拦截器：介绍如何实现拦截HTTP请求和响应，并修改响应、请求内容。
      
 Speech Kit
      
-[朗读控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/speech-textreader-guide-V5)：介绍应用如何实现将文本实时转化成语音并进行朗读。
+[朗读控件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/speech-textreader-guide)：介绍应用如何实现将文本实时转化成语音并进行朗读。
      
 Vision Kit
      
-[文档扫描](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/vision-documentscanner-V5)：介绍应用如何实现拍摄文档并将其转换为高清扫描件。
+[文档扫描](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/vision-documentscanner)：介绍应用如何实现拍摄文档并将其转换为高清扫描件。
      
 XEngine Kit
      
-[空域GPU超分](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/xengine-kit-gpu-spatial-upscaling-V5)：介绍如何基于单帧输入图像，使用空间邻域信息实现超采样，并提供了示例代码。
+[空域GPU超分](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-gpu-spatial-upscaling)：介绍如何基于单帧输入图像，使用空间邻域信息实现超采样，并提供了示例代码。
     
     
      []()[]()     
@@ -2099,7 +2099,7 @@ XEngine Kit
      
 Push Kit
      
-根据开发旅程，优化开发指导文档结构，从[Push Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/push-introduction-V5)、[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/push-preparations-V5)、[发送场景化消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/push-scenes-V5)到[端云调试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/push-server-intro-V5)等逐步展开，提升开发者阅读体验。
+根据开发旅程，优化开发指导文档结构，从[Push Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-kit-introduction)、[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-preparations)、[发送场景化消息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-scenes)到[端云调试](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-server-intro)等逐步展开，提升开发者阅读体验。
     
     
      []()[]()     
@@ -2112,34 +2112,34 @@ Push Kit
 Core Vision Kit
      
       
-- [人脸检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/core-vision-face-detector-V5)：介绍如何实现人脸检测能力，即通过识别图片，检测是否有人脸。
+- [人脸检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/core-vision-face-detector)：介绍如何实现人脸检测能力，即通过识别图片，检测是否有人脸。
       
-- [人脸对比](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/core-vision-face-comparator-V5)：介绍人脸对比能力，即通过对比两张图片中的单个人脸的相似度，判断是否为同一个人。
+- [人脸对比](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/core-vision-face-comparator)：介绍人脸对比能力，即通过对比两张图片中的单个人脸的相似度，判断是否为同一个人。
      
      
 Health Service Kit
      
-从[Health Service](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/health-service-kit-ability-V5)、[接入流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/health-application-access-V5)、[应用开发者申请资质说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/health-application-qualifications-V5)、[开发接入](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/health-data-overview-V5)，全面介绍如何实现管理用户运动健康采样数据、锻炼记录、健康记录以及读取实时三环数据。
+从[Health Service简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-service-kit-ability)、[接入流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-application-access)、[应用开发者申请资质说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-application-qualifications)、[开发接入](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-harmonyos)，全面介绍如何实现管理用户运动健康采样数据、锻炼记录、健康记录以及读取实时三环数据。
      
 Map Kit
      
       
-- [自定义地图样式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-style-V5)：介绍通过[Petal Maps Studio](https://developer.petalmaps.com/console/studio/StyleEditor)中定义的样式管理地图样式和传入自定义JSON管理地图样式两种方式，如何实现自定义地图样式。
+- [自定义地图样式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-style)：介绍通过[Petal Maps Studio](https://developer.petalmaps.com/console/studio/StyleEditor)中定义的样式管理地图样式和传入自定义JSON管理地图样式两种方式，如何实现自定义地图样式。
       
-- [深色模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/map-presenting-V5#section511983811718)：介绍如何实现地图的夜间模式。
+- [深色模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-presenting#深色模式)：介绍如何实现地图的夜间模式。
      
      
 Payment Kit
      
-[签约代扣](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/payment-withhold-process-V5)：介绍如何实现直连商户通过预签约、申请免密代扣。
+[签约代扣](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-withhold-process)：介绍如何实现直连商户通过预签约、申请免密代扣。
      
-Store Kit
+AppGallery Kit
      
-[应用市场更新](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/store-update-V5)：介绍应用市场升级检测、显示升级对话框接口，以及如何实现检测应用是否有待更新版本，并升级弹框提示用户更新。
+[应用市场更新](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-update)：介绍应用市场升级检测、显示升级对话框接口，以及如何实现检测应用是否有待更新版本，并升级弹框提示用户更新。
      
 Vision Kit
      
       
-- [人脸活体检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/vision-interactiveliveness-V5)：介绍如何验证用户是否为真实活体。
+- [人脸活体检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/vision-interactiveliveness)：介绍如何验证用户是否为真实活体。
       
-- [卡证识别](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/vision-cardrecognition-V5)：介绍如何实现卡证识别，包括身份证、行驶证、驾驶证、护照、银行卡等证件的结构化识别。
+- [卡证识别](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/vision-cardrecognition)：介绍如何实现卡证识别，包括身份证、行驶证、驾驶证、护照、银行卡等证件的结构化识别。

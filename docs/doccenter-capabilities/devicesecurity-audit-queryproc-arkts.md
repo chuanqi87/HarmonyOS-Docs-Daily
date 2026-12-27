@@ -27,7 +27,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Z6jUfiDXSeO15Msuy4BFhQ/zh-cn_image_0000002838484177.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/IRtbndr0Tlq0N1PIyTUC8w/zh-cn_image_0000002815578376.png)
      
 流程说明：
      
@@ -61,7 +61,7 @@ Device Security Kit接口同步返回应用进程信息给开发者应用，开�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/QdV-x4M2S06N0ApAE3r-Vw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/BGjJ6y3MRmSqm57xUcMBxA/note_3.0-zh-cn.png)       
        
         
 -          

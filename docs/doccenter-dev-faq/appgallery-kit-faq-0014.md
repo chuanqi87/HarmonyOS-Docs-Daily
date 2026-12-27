@@ -10,7 +10,7 @@ A：具体操作步骤如下：
  
 
 - 完成账号的注册和实名认证，获取分发资格。详细的操作步骤可参考[准备工作](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-inhouse-0000002281532696#section6267104872410)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9MFsLZ8HS3-z6wyId2xAKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/sRcJSXEaRcy4M2LmFSmckQ/note_3.0-zh-cn.png) 
 
 为避免权限冲突，需要重新申请In-house账号，不可与用于上架应用市场的普通开发者账号混用。
  
@@ -22,7 +22,7 @@ In-house账号用于调试或发布In-house应用，不可用于调试或发布�
 - 申请[In-house发布证书](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-inhouse-cert-0000002248337770)和[In-house发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-inhouse-profile-0000002283340021)。
 
 - [编译打包应用](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-inhouse-0000002281532696#section16967123194110)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/FMvxlCrtT8WIjnq4oH67aw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/WYAxp8YbTSmoTydlnyBPUw/note_3.0-zh-cn.png) 
 
 In-house应用仅支持编译HAP和应用内HSP包。
  
@@ -40,7 +40,7 @@ In-house应用仅支持编译HAP和应用内HSP包。
 - 将生成的应用描述文件上传至您的服务器或第三方云上，并获取该文件的下载URL。
 
 - 将应用描述文件URL构建成Deeplink用于下载应用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ca499iw_Qki8DeOYWM-6hQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/fZkz0gJgQbam5ZCXGBIV8g/note_3.0-zh-cn.png) 
 
 Deeplink仅支持页面点击行为触发拉起，不支持地址栏输入Deeplink拉起或HTML头文件自动拉起。
  
@@ -122,7 +122,7 @@ A：企业应用仅支持在搭载了HarmonyOS电脑专业版、企业版的擎�
  
 Q：In-house应用通过Deeplink在PC端安装报错10009，如何处理？
  
-A：在应用描述文件的deviceType字段中添加2in1设备类型，然后重新上传描述文件即可。安装报错可参考[下载错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-inhouse-0000002281532696#section13508931122415)进行排查。
+A：错误码10009表示modules字段值不符合规则，即实际安装设备与描述文件不符。可先排查问题设备是否为PC，而不是MatePad Edge类二合一平板（deviceType为tablet而非2in1）或其他非PC设备。排查时可让用户提供“设置>关于本机”页面的截图，根据截图中的型号名称等信息确认设备类型。若问题设备为PC，在应用描述文件的deviceType字段中添加2in1设备类型，然后重新上传描述文件即可；如需支持手机、平板设备，需在modules配置文件的deviceTypes字段中进行添加。安装报错可参考[下载错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-inhouse-0000002281532696#section13508931122415)进行排查。
  
 Q：In-house账号能否用于定向应用发布？
  
@@ -145,7 +145,7 @@ A：需要废除旧证书并重新申请新的发布证书和Profile，具体步
 - 在DevEco Studio中配置新的签名信息（包括新证书和Profile），然后重新编译生成应用包。
 
 - 使用新生成的应用包在HarmonyOS 开发者中心提交新版本上架。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/erNycEogT8G6muYMRqL_Aw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/u2I45UI5SfO1yCDw6-zGzA/note_3.0-zh-cn.png) 
 
 旧证书废除后，之前安装的应用将无法更新，需要卸载后重新安装使用新证书签名的应用。
  
@@ -170,3 +170,25 @@ A：不需要。企业内部应用通过MDM（EMM控制台）分发时，无需�
 - In-house发布（企业内部分发）：应用包上传至企业自有服务器或第三方云，员工通过Deeplink下载安装。该路径需要提前完成In-house发布资格申请（专用开发者账号+权限审核），使用“[组织内部发布证书](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-inhouse-cert-0000002248337770)+[组织内部发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-inhouse-profile-0000002283340021)”签名。
 
 - MDM分发（企业管理分发）：通过EMM控制台向受管设备推送应用（可按设备SN指定，支持设备重置后自动下载部署）。该路径使用“[企业MDM应用发布证书](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-enterprise-mdm-cert-0000002283256801)+[企业MDM应用发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-enterprise-mdm-profile-0000002248341094)”签名，无需In-house发布资格。应用选择MDM分发方式时，按企业MDM发布证书体系签名即可，与In-house发布资格无关。
+
+ 
+Q：In-house应用通过Deeplink下载报错10006，如何处理？
+ 
+A：该问题由应用描述文件中的字段名称及取值格式不符合规格导致，可按以下方式处理：
+ 
+
+- 将应用描述文件中的compatibleSdkVersion写成minAPIVersion，两者基本等同，key值变化后原字段无法被识别，正确配置示例：
+```json
+"minAPIVersion": "5.0.5(17)",
+"targetAPIVersion": "26.0.0"
+```
+ 
+
+- 自动生成的targetAPIVersion字段值格式为"26.0.0(26)"，不符合规格要求，需去掉其中的(26)，写成"26.0.0"。
+
+- 上述修改需在基于应用信息生成的应用描述文件中进行，而不是直接修改build-profile.json5文件中的参数，具体可参考[构建Deeplink实现下载应用](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-internal-test-release-app-0000002260691994)。更多错误码信息可参考[下载错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-inhouse-0000002281532696#section13508931122415)。
+
+ 
+Q：In-house发布安装时经常出现安装失败报错10020，但是重试就可以成功安装，是什么原因？
+ 
+A：该问题由云侧服务器在处理In-house分发下载安装请求时出现瞬时异常导致，并非应用包本身问题（如签名、Profile、包格式等）。重试即可恢复。若重试仍失败且packageHash配置正确，则可能是网络问题导致安装包下载不完整，可再次重试下载安装。详细的错误码描述可参考[安装错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-inhouse-0000002281532696#section1569344319598)。

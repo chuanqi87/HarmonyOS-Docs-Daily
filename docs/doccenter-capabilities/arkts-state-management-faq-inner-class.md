@@ -318,7 +318,7 @@ struct Index {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/nAlDwYP9QciZoNzBFiFUxw/zh-cn_image_0000002810523258.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/e9B5OuRnTl--lfo0SFE-Sw/zh-cn_image_0000002843857139.gif)
      
 页面内通过ForEach显示了20条信息，当点击某一条信息中age的Text组件时，可以通过日志发现其他的19条信息中age的Text组件也进行了刷新(这体现在日志上，所有的age的Text组件都打出了日志)，但实际上其他19条信息的age的数值并没有改变，也就是说其他19个Text组件并不需要刷新。
      
@@ -439,7 +439,7 @@ struct Page {
      
 上述代码的运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/glxCK-wXTgGzmxUuhIpdvA/zh-cn_image_0000002838483193.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/RZRr3tVJT_W35DxihEALyw/zh-cn_image_0000002843777157.gif)
      
 修改后的代码使用对象数组代替了原有的多个属性数组，能够避免数组的“冗余刷新”的情况。这是因为对于数组来说，对象内的变化是无法感知的，数组只能观测数组项层级的变化，例如新增数据项，修改数据项（普通数组是直接修改数据项的值，在对象数组的场景下是整个对象被重新赋值，改变某个数据项对象中的属性不会被观测到）、删除数据项等。这意味着当改变对象内的某个属性时，对于数组来说，对象是没有变化的，也就不会去刷新。在当前状态管理的观测能力中，除了数组嵌套对象的场景外，对象嵌套对象的场景也是无法观测到变化的，这一部分内容将在[使用多属性类对象导致冗余刷新](#使用多属性类对象导致冗余刷新)中讲到。同时修改代码时使用了自定义组件与ForEach的结合，这一部分内容将在[ForEach和对象数组结合使用导致UI不刷新](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq-inner-component#foreach和对象数组结合使用导致ui不刷新)讲到。
     
@@ -447,7 +447,7 @@ struct Page {
      []()[]()     
 #### [h2]使用多属性类对象导致冗余刷新
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/L2PMS_9OSOyZDfsQm8iuKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/b4_-N5MbQ7quWwm655_toQ/note_3.0-zh-cn.png)       
        
 从API version 11开始，推荐优先使用[@Track装饰器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-track)解决该场景的问题。
       
@@ -630,11 +630,11 @@ struct Page {
      
 上述代码的运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/2jC4SLUVTKWS-E1yAciw7w/zh-cn_image_0000002810363266.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/6caXK8KsTIa6DagcO2Aomw/zh-cn_image_0000002815737368.gif)
      
 优化前点击move按钮的脏节点更新[耗时](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-inspector-profiler#trace调试能力)如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/DAwMf1iKRAyCeEcKOXkAHg/zh-cn_image_0000002838523165.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/pm_U60FmReiBjC3ap99L4A/zh-cn_image_0000002815577398.png)
      
 在上面的示例中，UiStyle定义了多个属性，并且这些属性分别被多个组件关联。当点击任意一个按钮更改其中的某些属性时，会导致所有这些关联uiStyle的组件进行刷新，虽然它们其实并不需要进行刷新（因为组件的属性都没有改变）。通过定义的一系列isRender函数，可以观察到这些组件的刷新。当点击“move”按钮进行平移动画时，由于translateY的值的多次改变，会导致每一次都存在“冗余刷新”的问题，这对应用的性能有着很大的负面影响。
      
@@ -880,11 +880,11 @@ struct Page {
 }
 ```
      
-上述代码的运行效果如下。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/J9TCtZuDTCCSP4_U1cEuBQ/zh-cn_image_0000002810523262.gif)
+上述代码的运行效果如下。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/D8eqtu0TRTWUb64NP472oA/zh-cn_image_0000002843857141.gif)
      
 优化后点击move按钮的脏节点更新耗时如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/TahnBmxRRaeu9wbGXFcaQA/zh-cn_image_0000002838483195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Xvc0ICdiQ0CpYyR9Erk5gg/zh-cn_image_0000002843777159.png)
      
 修改后的代码将原来的大类中的十五个属性拆成了八个小类，并且在绑定的组件上也做了相应的适配。属性拆分遵循以下几点原则：
      
@@ -1230,7 +1230,7 @@ struct Page {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/fxnAXbkMRxS73nZ8cnN-hw/zh-cn_image_0000002810363268.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/zQLhWSs6SAWDyfn9jWpoyg/zh-cn_image_0000002815737370.gif)
      
 上述代码维护了一个ChildList类型的数据源，点击“X”按钮删除一些数据后再点击Recover进行恢复ChildList，发现再次点击“X”按钮进行删除时，UI并没有刷新，同时也没有打印出“CompList ChildList change”的日志。
      
@@ -1411,7 +1411,7 @@ struct Page {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/mIM7JJ5bROaufbutx_7b-A/zh-cn_image_0000002838523167.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/m239Sf0_RSOMf6UVPIvsVQ/zh-cn_image_0000002815577400.gif)
      
 核心的修改点是将原本Child[]类型的tempList修改为具有被观测能力的ChildList类。
      

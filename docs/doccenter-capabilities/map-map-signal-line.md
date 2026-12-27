@@ -11,7 +11,7 @@
      
 信号路线是一条能够动态反映地图上信号强度的彩色折线。信号路线可预测路线中的弱信号或无信号路段，提前提醒用户下载离线地图、提升户外安全性。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ELxxX90TTp-J9VOcn9GshQ/zh-cn_image_0000002838484947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/RdIMIS6dQsmlHJS8dSWmrQ/zh-cn_image_0000002843778909.png)
     
     
      []()[]()     
@@ -85,7 +85,7 @@
      
 使用信号路线功能需要先开通信号预测能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/f7sXGpY6REGLbNtpj6o3Xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/wdotcLzWTzSpcZfikZLZRQ/note_3.0-zh-cn.png)       
        
 权限申请入口目前仅针对企业开发者开放，个人开发者不可见。
       
@@ -95,25 +95,25 @@
 -        
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)网站，在项目列表中找到需要开通“信号预测能力”的应用。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/fJO8WqA_StisL1QOyjZXpg/zh-cn_image_0000002810365020.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/5NqDqGvaRBWYrOPbL8uk8A/zh-cn_image_0000002815739118.jpg)
       
       
 -        
 进入“开放能力管理”页签，找到“地图服务”开关下的“信号预测能力”，点击“申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/88vxIdOvTb-MRnVsCL6SXA/zh-cn_image_0000002838524919.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/GjBnl2EFSdO4zVCrKe5Y3g/zh-cn_image_0000002815579148.jpg)
       
       
 -        
 确认您已满足开通信号预测能力的所有条件后，点击“下一步”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/pW4JDd2uRS6OjLovUl7DVA/zh-cn_image_0000002810525016.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/t28iXXcQQ0qas4jt-1kdaw/zh-cn_image_0000002843858891.jpg)
       
       
 -        
 填写申请原因。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ygnuk5vPRpKGHGdtJh7Rug/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/AzHugLvbRE2kXSQUAnDj9w/note_3.0-zh-cn.png)         
          
 申请原因填写模板：
          
@@ -127,7 +127,7 @@
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7yy5FWv1Q_GdXo9XScJbzg/zh-cn_image_0000002838484949.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/8hH9JGt-TmSA8J32ycFrcw/zh-cn_image_0000002843778911.jpg)
       
       
 -        
@@ -137,7 +137,7 @@
 -        
 审核通过后，勾选“地图服务”和“信号预测能力”以完成配置。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/HSZ8RB4sSbSYaJo2DszDEA/zh-cn_image_0000002810365022.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/uMVKrMuxST-ewyenxTkckw/zh-cn_image_0000002815739120.jpg)
       
      
     

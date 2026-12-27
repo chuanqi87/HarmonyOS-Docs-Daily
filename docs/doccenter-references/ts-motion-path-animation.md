@@ -6,7 +6,7 @@
     
 设置组件进行路径动画时的运动路径。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/xXoNj3IJSUahYqzb-gJF5Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/woqClH2LTnaPAM8YMoMU_A/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -127,4 +127,4 @@ struct MotionPathExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/59xjpeWrQoyzInXP_HEQPQ/zh-cn_image_0000002838526037.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/CLKb8YFPTGqHeRs2ryqdQw/zh-cn_image_0000002815580266.gif)

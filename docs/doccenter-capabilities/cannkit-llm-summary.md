@@ -11,7 +11,7 @@ LLM Engine是其在大语言模型场景下的具体应用，提供的LLM计算�
      []()[]()     
 #### CANN LM Engine 组件
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zWka3IlESheeMQ4_0e19og/zh-cn_image_0000002810525284.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/LJa33T6mRs-wu4-6ZgE09Q/zh-cn_image_0000002843859159.png)
      
       
 -        
@@ -47,7 +47,7 @@ CANN LLM Engine基于CANN硬件加速能力，提供高性能，低功耗的运�
      
 开发者可通过本指南按照如下pipeline的顺序完成LLM模型在CANN硬件环境上的集成：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Sht26zn2ThCSe1wtez3Rwg/zh-cn_image_0000002838485217.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Bt2na5dFRieqjcvahIKOwg/zh-cn_image_0000002843779179.png)
      
       
 -        

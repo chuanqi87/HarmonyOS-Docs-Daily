@@ -22,7 +22,7 @@
   
 应用运行的HarmonyOS系统版本为HarmonyOS 6.0.0(20)及以上时，所有接口均支持使用自动签名方式进行配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/XkNTyZrNRcyJkbyLnFuKbw/zh-cn_image_0000002810524708.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/rJddo_5wQRui64qKBkI9aQ/zh-cn_image_0000002815738810.png)
   
 
 - 
@@ -36,7 +36,7 @@
 - 
 添加公钥指纹。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/BArjztOGS9uv3eHTTN83_g/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/djF0zmk-RkeqaV4bWnWTFA/caution_3.0-zh-cn.png) 
  
  发布阶段，请参考[发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app)，重新配置用于应用发布的签名信息、添加公钥指纹（必选）。
   
@@ -46,13 +46,13 @@
 - 
 检查是否需要配置公钥指纹：应用仅接入未成年人模式或compatibleSdkVersion>=20不需要配置公钥指纹，其他场景均需配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LLbLsIEcQzKlZ_VMmw7c3Q/zh-cn_image_0000002838484641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/GxLP16acTTqsyAUYRRNAbw/zh-cn_image_0000002815578840.png)
   
 
 - 
 检查公钥指纹是否配置成功：请在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，检查是否已成功配置该应用的公钥指纹。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6YU1bGRkS2iEo7lP2pPydw/zh-cn_image_0000002810364714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/fMt3tC1USDeV6FJtzQSUXg/zh-cn_image_0000002843858583.png)
   
 
 - 
@@ -62,8 +62,8 @@
   
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Yp4TYdz8Tr21fYUmYkaSog/zh-cn_image_0000002838484639.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ctN242wVRFS2ANzVELo7IA/zh-cn_image_0000002815578838.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ixQXydZVSruE5nZ6qBjMIQ/zh-cn_image_0000002810364712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/z8HAsNAFT-itDJPpFtbQaw/zh-cn_image_0000002843858581.png)

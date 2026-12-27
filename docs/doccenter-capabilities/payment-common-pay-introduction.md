@@ -4,7 +4,7 @@
 # 业务规则说明
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/SPesNuelQ5qJ_PJe7OZtDQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/uKK7V9MvR4aDjglHuZPpxg/note_3.0-zh-cn.png)      
       
 接入通用收银台需先开通对应的产品，参见[产品开通操作](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-product-configuration#场景一产品开通操作)。
      
@@ -95,7 +95,7 @@ Payment Kit通用收银台上可以包含多种支付方式，支持自由组合
      
 可参考如下表格格式填写配置提供：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/7x8htKSzSGeQJ1UZRce3yA/zh-cn_image_0000002810365082.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/2aMKJ2CjRymD7vGMdZ-PoA/zh-cn_image_0000002815739180.png)
     
     
      []()[]()     

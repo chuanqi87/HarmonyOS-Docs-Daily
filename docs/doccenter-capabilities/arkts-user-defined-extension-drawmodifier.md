@@ -32,11 +32,11 @@ declare class DrawModifier {
      
 DrawModifier可设置遮罩层前景（[drawOverlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawoverlay23)）、前景（[drawForeground](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawforeground20)）、内容前景（[drawFront](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawfront)）、内容（[drawContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawcontent)）和内容背景（[drawBehind](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawbehind)）的绘制方法，开发者需要重载这些方法，并通过[Canvas](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-drawing-customization-on-canvas)的接口进行自定义绘制。自定义绘制层级图如下所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/IiQW3kWuSdOyt52x83bodw/zh-cn_image_0000002810523786.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/6gsKMlojQzOZ2SD-Ne1vkA/zh-cn_image_0000002815737890.png)
      
 DrawModifier还提供主动触发重绘的方法[invalidate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#invalidate)，该接口开发者无需也无法重载，调用会触发所绑定组件的重绘。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/0nARB9DPSOCTN7xqx0se4g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/HVBS1iaWQkSE8tD-wChJ6g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -269,7 +269,7 @@ struct DrawModifierExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/hg_tDTqoTjqUhW_QymdWjg/zh-cn_image_0000002838483721.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/R-ZcyAySTGixU_gWgxymPQ/zh-cn_image_0000002815577920.gif)
     
     
      []()[]()     
@@ -336,7 +336,7 @@ struct DrawModifierExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/rfjANcB8TqOuIqQnoWBKXw/zh-cn_image_0000002810363794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/x9KeWwhuROmu39MJpgX_jw/zh-cn_image_0000002843857663.png)
     
     
      []()[]()     
@@ -346,7 +346,7 @@ struct DrawModifierExample {
      
 通过[concatMatrix](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#concatmatrix12)可以调整自定义绘制画布的变换矩阵。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/GtTRMpyBR6CFm9PRNJRl4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_lfc9OBtSJGlrOxoEnf3aQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -470,4 +470,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/YnHC7X9BTqiQpmS1mCG-yg/zh-cn_image_0000002838523691.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mi8DMSxzSHOJ2LdbbP8Y5Q/zh-cn_image_0000002843777681.png)

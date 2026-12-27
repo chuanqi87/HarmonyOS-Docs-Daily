@@ -41,7 +41,7 @@ struct Index {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/cg3DEdjuR9KSAC9D0SXVtQ/zh-cn_image_0000002793760225.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/-ifd03PMSaGFgUhGxFwQQQ/zh-cn_image_0000002793760225.png)
  
 可以观察到，当第二个子组件为长文本时，后面的其他子组件都无法显示出来。
  
@@ -265,10 +265,6 @@ struct PageOne {
 }
 ```
  
-问题效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/m4RR6BBeTK67khHOJk7Pjg/zh-cn_image_0000002793680765.png)
- 
 A：针对padding属性未生效问题，给TextInput组件设置layoutWeight(1)属性即可。详情请参考如下示例代码：
  
 ```ts
@@ -296,7 +292,3 @@ struct PageTwo {
   }
 }
 ```
- 
-效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/EV49kK-zRqm1QSP4N0ElSQ/zh-cn_image_0000002764442424.png)

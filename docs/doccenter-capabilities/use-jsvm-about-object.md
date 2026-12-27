@@ -51,7 +51,7 @@
  
  | OH_JSVM_CreateExternal  | 创建一个包装了外部指针的JavaScript对象。 
  
- | OH_JSVM_GetValueExternal  | 获取先前传递给OH_JSVM_CreateExternal的外部数据指针。 
+ | OH_JSVM_GetValueExternal  | 获取先前传递给OH_JSVM_CreateExternal()的外部数据指针。 
   
  
  
@@ -63,7 +63,7 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
  
   
 []()[]()
-#### [h2]OH_JSVM_GetPrototype
+#### [h2]OH_JSVM_GetPrototype()
 
 该函数用于获取给定JavaScript对象的原型。
  
@@ -113,7 +113,7 @@ JSVM GetPrototype success
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateObject
+#### [h2]OH_JSVM_CreateObject()
 
 该函数创建一个默认的JavaScript Object对象。
  
@@ -168,7 +168,7 @@ JSVM CreateObject success
  
   
 []()[]()
-#### [h2]OH_JSVM_ObjectFreeze
+#### [h2]OH_JSVM_ObjectFreeze()
 
 冻结给定的对象，防止向其添加新属性，移除现有属性，防止更改现有属性的可枚举性、可配置性或可写性，并防止更改现有属性的值。
  
@@ -197,7 +197,7 @@ static JSVM_Value ObjectFreeze(JSVM_Env env, JSVM_CallbackInfo info)
     JSVM_Value value = nullptr;
     OH_JSVM_CreateInt32(env, FREEZE_TEST_VALUE, &value);
     OH_JSVM_SetNamedProperty(env, argv[0], "data", value);
-    // 将冻结后修改过的属性返回JavaScript侧
+    // 将冻结后的属性返回JavaScript侧
     return argv[0];
 }
 // ObjectFreeze注册回调
@@ -222,7 +222,7 @@ Test JSVM OH_JSVM_ObjectFreeze success
  
   
 []()[]()
-#### [h2]OH_JSVM_ObjectSeal
+#### [h2]OH_JSVM_ObjectSeal()
 
 密封给定的对象。这可以防止向该对象添加新属性，以及将所有现有属性标记为不可配置。
  
@@ -289,7 +289,7 @@ Test JSVM OH_JSVM_ObjectSeal success
  
   
 []()[]()
-#### [h2]OH_JSVM_Typeof
+#### [h2]OH_JSVM_Typeof()
 
 返回JavaScript对象的类型。
  
@@ -379,7 +379,7 @@ JSVM Input type is boolean
  
   
 []()[]()
-#### [h2]OH_JSVM_Instanceof
+#### [h2]OH_JSVM_Instanceof()
 
 判断一个对象是否是某个构造函数的实例。
  
@@ -439,13 +439,13 @@ JSVM InstanceOf：1
  
   
 []()[]()
-#### [h2]OH_JSVM_TypeTagObject
+#### [h2]OH_JSVM_TypeTagObject()
 
 使用类型标签type_tag来标记JavaScript对象，这样在后续操作中可以更精确地识别JavaScript对象。
  
   
 []()[]()
-#### [h2]OH_JSVM_CheckObjectTypeTag
+#### [h2]OH_JSVM_CheckObjectTypeTag()
 
 检查给定的类型标签是否与对象上的类型标签匹配。
  
@@ -541,11 +541,11 @@ JSVM CheckObjectTypeTag:1
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateExternal
+#### [h2]OH_JSVM_CreateExternal()
 
 创建一个包装了外部指针的JavaScript对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/-O9nIsjYSky8LhWivNBdaA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/VUC3FZ64RgGMgpqoUqVLpQ/caution_3.0-zh-cn.png) 
  
 JavaScript对象被垃圾回收时，包装的外部指针指向的内容不被GC直接管理，仅调用传入的第三个参数对应的函数（如果传入时不为nullptr）。
   
@@ -606,9 +606,9 @@ JSVM CreateExternal success
  
   
 []()[]()
-#### [h2]OH_JSVM_GetValueExternal
+#### [h2]OH_JSVM_GetValueExternal()
 
-OH_JSVM_CreateExternal可以创建并包装自定义的C/C++对象，并将其公开给JavaScript代码，而OH_JSVM_GetValueExternal则用于获取OH_JSVM_CreateExternal所包装的外部对象的指针。
+OH_JSVM_CreateExternal()可以创建并包装自定义的C/C++对象，并将其公开给JavaScript代码，而OH_JSVM_GetValueExternal()则用于获取OH_JSVM_CreateExternal()所包装的外部对象的指针。
  
 cpp部分代码：
  
@@ -636,7 +636,7 @@ static JSVM_Value GetValueExternal(JSVM_Env env, JSVM_CallbackInfo info)
     } else {
         OH_LOG_INFO(LOG_APP, "JSVM GetValueExternal success");
     }
-    // 将符号位转化为int类型传出去
+    // 将外部对象包装的数据指针转换为int指针并取出数据值，转化为int类型传出去
     JSVM_Value returnValue = nullptr;
     int retData = *static_cast<int *>(dataValue);
     OH_JSVM_CreateInt32(env, retData, &returnValue);
@@ -664,7 +664,7 @@ JSVM GetValueExternal success
  
   
 []()[]()
-#### [h2]OH_JSVM_CreateSymbol
+#### [h2]OH_JSVM_CreateSymbol()
 
 用于创建一个新的Symbol。Symbol是一种特殊的数据类型，用于表示唯一的标识符。与字符串或数字不同，符号的值是唯一的，即使两个符号具有相同的描述，它们也是不相等的。符号通常用作对象属性的键，以确保属性的唯一性。
  
@@ -714,7 +714,7 @@ JSVM CreateSymbol Success
  
   
 []()[]()
-#### [h2]OH_JSVM_SymbolFor
+#### [h2]OH_JSVM_SymbolFor()
 
 在全局注册表中搜索具有给定描述的现有Symbol，如果该Symbol已经存在，它将被返回，否则将在注册表中创建一个新Symbol。
  

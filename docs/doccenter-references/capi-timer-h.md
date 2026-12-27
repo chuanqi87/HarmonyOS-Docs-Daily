@@ -31,7 +31,7 @@
 
  | 名称  | 描述 
   
- | [FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void* data, ffrt_timer_cb cb, bool repeat)](#ffrt_timer_start)  | 在FFRT工作线程上启动定时器。避免在cb中调用exit或[ffrt_timer_stop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_stop)，以防止未定义行为或死锁。 
+ | [FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void* data, ffrt_timer_cb cb, bool repeat)](#ffrt_timer_start)  | 在FFRT工作线程上启动定时器。避免在cb中调用exit()或[ffrt_timer_stop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_stop)，以防止未定义行为或死锁。 
  
  | [FFRT_C_API int ffrt_timer_stop(ffrt_qos_t qos, ffrt_timer_t handle)](#ffrt_timer_stop)  | 停止FFRT工作线程上的定时器。该接口为阻塞接口。请避免在回调函数内调用该接口，以防止死锁或同步问题。当handle对应的回调正在执行时，该函数会等待回调完成后再返回。 
   
@@ -51,7 +51,7 @@ FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void*
  
 描述
  
-在FFRT工作线程上启动定时器。避免在cb中调用exit或[ffrt_timer_stop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_stop)，以防止未定义行为或死锁。
+在FFRT工作线程上启动定时器。避免在cb中调用exit()或[ffrt_timer_stop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_stop)，以防止未定义行为或死锁。
  
 起始版本： 12
  
@@ -85,7 +85,7 @@ FFRT_C_API ffrt_timer_t ffrt_timer_start(ffrt_qos_t qos, uint64_t timeout, void*
  
 参考：
  
-[ffrt_timer_stop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_stop)
+[ffrt_timer_stop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_stop)
  
   
 []()[]()
@@ -107,9 +107,9 @@ FFRT_C_API int ffrt_timer_stop(ffrt_qos_t qos, ffrt_timer_t handle)
 
  | 参数项  | 描述 
   
- | [ffrt_qos_t](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-type-def-h#变量) qos  | 运行定时器的工作线程的QoS等级。必须与[ffrt_timer_start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_start)中使用的QoS等级一致。 
+ | [ffrt_qos_t](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-type-def-h#变量) qos  | 运行定时器的工作线程的QoS等级。必须与[ffrt_timer_start()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_start)中使用的QoS等级一致。 
  
- | [ffrt_timer_t](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-type-def-h#变量) handle  | 目标定时器句柄，由[ffrt_timer_start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_start)返回。 
+ | [ffrt_timer_t](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-type-def-h#变量) handle  | 目标定时器句柄，由[ffrt_timer_start()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_start)返回。 
   
  
  
@@ -129,4 +129,4 @@ FFRT_C_API int ffrt_timer_stop(ffrt_qos_t qos, ffrt_timer_t handle)
  
 参考：
  
-[ffrt_timer_start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_start)
+[ffrt_timer_start()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-timer-h#ffrt_timer_start)

@@ -9,7 +9,7 @@
      
 使用JSVM-API接口进行class相关开发，处理JavaScript中的类，例如定义类、构造实例等。
      
-从API版本18开始，支持通过[OH_JSVM_DefineClassWithOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_defineclasswithoptions)定义带选项的JavaScript类。
+从API版本18开始，支持通过[OH_JSVM_DefineClassWithOptions()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_defineclasswithoptions)定义带选项的JavaScript类。
     
     
      []()[]()     
@@ -55,7 +55,7 @@ JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开�
     
     
      []()[]()     
-#### [h2]OH_JSVM_NewInstance
+#### [h2]OH_JSVM_NewInstance()
      
 通过给定的构造函数，构建一个实例。
      
@@ -129,13 +129,13 @@ NewInstance:{"name":"apple"}
     
     
      []()[]()     
-#### [h2]OH_JSVM_GetNewTarget
+#### [h2]OH_JSVM_GetNewTarget()
      
 用于获取函数的元属性new.target值。在JavaScript中，new.target是一个特殊的元属性，用于检测函数或构造函数是否是通过 'new' 运算符被调用的。
     
     
      []()[]()     
-#### [h2]OH_JSVM_DefineClass
+#### [h2]OH_JSVM_DefineClass()
      
 用于在JavaScript中定义一个类，并与对应的C类进行封装和交互。它提供了创建类的构造函数、定义属性和方法的能力，以及在C和JavaScript之间进行数据交互的支持。
      
@@ -247,19 +247,19 @@ NewInstance:{"name":"lilei"}
     
     
      []()[]()     
-#### [h2]OH_JSVM_Wrap
+#### [h2]OH_JSVM_Wrap()
      
 在JavaScript对象中封装原生实例。稍后可以使用OH_JSVM_Unwrap()解包原生实例。
     
     
      []()[]()     
-#### [h2]OH_JSVM_Unwrap
+#### [h2]OH_JSVM_Unwrap()
      
 解包JavaScript对象中先前封装的原生实例
     
     
      []()[]()     
-#### [h2]OH_JSVM_RemoveWrap
+#### [h2]OH_JSVM_RemoveWrap()
      
 解包先前封装在JavaScript对象中的原生实例并释放封装
      
@@ -375,11 +375,11 @@ JSVM deref_item
     
     
      []()[]()     
-#### [h2]OH_JSVM_DefineClassWithOptions
+#### [h2]OH_JSVM_DefineClassWithOptions()
      
 Note:
      
-传入的父类class必须是通过OH_JSVM_DefineClass系列接口创建出来的，否则被视为无效参数，返回JSVM_INVALID_ARG错误码。
+传入的父类class必须是通过OH_JSVM_DefineClass()系列接口创建出来的，否则被视为无效参数，返回JSVM_INVALID_ARG错误码。
      
 目前支持以下的DefineClassOptions：
      

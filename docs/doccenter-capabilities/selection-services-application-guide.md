@@ -59,7 +59,7 @@
 ├── module.json5                             # 配置文件
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nv-SHEeQRtOnzb3JpkNY2Q/zh-cn_image_0000002810364324.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/gAihFkTrRBeimf2Tn7Jhog/zh-cn_image_0000002843858193.png)
       
       
 -        

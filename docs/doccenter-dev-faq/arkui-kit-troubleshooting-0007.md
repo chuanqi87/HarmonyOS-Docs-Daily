@@ -47,10 +47,6 @@ struct ListDisplay {
 }
 ```
  
-问题效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/MT3QiHomQMmtLfzoLWZHbA/zh-cn_image_0000002797593510.png)
- 
  
 []()[]()
 #### [h2]定位过程
@@ -59,13 +55,13 @@ struct ListDisplay {
 - 首先观察到List组件未设置高度，根据height属性说明：height缺省时使用元素自身内容需要的高度。所以List组件高度为子组件之和200vp*7。
 
 - 之后根据官网List指南的[约束](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-list#约束)得知，当子组件主轴方向总尺寸超过List父组件尺寸时，List主轴方向尺寸适应List的父组件尺寸，而200vp*7>父组件高度100%，所以List组件高度为屏幕高度，示意图如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/n9IKM2NSTrO4cvqHb2j7zQ/zh-cn_image_0000002826113689.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/UoNlilzrSQCYJPISzudlpw/zh-cn_image_0000002826113689.png)
  
 
 - 再然后根据layoutWeight布局说明：不设置layoutWeight属性或者layoutWeight属性生效值为0的元素优先占位。所以List组件会在剩余空间内占位，导致List组件被下压，下压后List组件就有部分区域会超过当前屏幕高度，所以造成List展示不全现象。
 
 - 最后可以利用ArkUI Inspector可以看到List组件超出屏幕范围，超出的距离刚好是上面Text组件占据高度200vp：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/cS81o_tCRISsAR5k1m7JIg/zh-cn_image_0000002797753684.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Vd4Om3KOS_GTXLSwe-v-mQ/zh-cn_image_0000002797753684.png)
  
 
  
@@ -117,7 +113,7 @@ struct ListDisplayOne {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/g8g7pKrhT5ipKs5VQqO_Ew/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/zUvaHfehSf6nYhQFV1V4SA/notice_3.0-zh-cn.png) 
 
 上文300vp只是演示效果，具体数值看业务需要；若height值超过剩余屏幕高度，比如1000vp，则设置无效。
  
@@ -159,7 +155,7 @@ struct ListDisplayTwo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/bMg__xaZThitoviR_51YvQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/toUKNMTkRXO-nyj9ILVzUA/note_3.0-zh-cn.png) 
 
 calc公式中200vp的高度为List上面Text组件的高度。
  
@@ -206,7 +202,7 @@ struct ListDisplayThree {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xc8dS7MlTnK3fxYzqGzAYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/yVGuXPVqSgSligFrMawnxQ/note_3.0-zh-cn.png) 
 
 以上场景Text组件后面只有List组件，故layoutWeight设置无论何值都行，不过一般都会设置成layoutWeight(1)。
  
@@ -329,11 +325,7 @@ struct ListDisplaySix {
 }
 ```
  
-
- 
 以上方案均可修复List展示不全问题，修正效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_QK29EheSz2sThp6TAd0Dw/zh-cn_image_0000002826119135.png)
  
 
  
@@ -347,11 +339,11 @@ struct ListDisplaySix {
 
 在滑动组件中，会出现不规则分隔线的情况，例如Grid组件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CTIWo6R2QTuOQXP6zEWvhg/zh-cn_image_0000002797599576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/qGrtcyQURmGSv368fFx36Q/zh-cn_image_0000002797599576.png)
  
 或者List组件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/5Cr27ihkRmexUZrI68BFtQ/zh-cn_image_0000002826199473.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e4D4e3iWR6WkTSth1DtWhQ/zh-cn_image_0000002826199473.png)
  
 以List列表为例，其中ListItem的height属性交替设置成162lpx以及163lpx，滚动时会出现闪烁的分隔线。问题代码如下：
  
@@ -423,7 +415,7 @@ export struct TestList {
  
 修正效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ilc6myOWRMWn9DSUgCU5TQ/zh-cn_image_0000002826200727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JuNdDs_6QVmdLZZTgePXNw/zh-cn_image_0000002826200727.png)
  
 
  
@@ -478,7 +470,7 @@ export struct ListDivideLineOne {
  
 修复效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/TeTizO7ESzSgM5MHXVewrA/zh-cn_image_0000002826121187.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/C3_RhFziS4GGHuSBOwFIUQ/zh-cn_image_0000002826121187.png)
  
 
 - 方案三：更换lpx单位。
@@ -597,9 +589,7 @@ export struct ListDivideLineThree {
 []()[]()
 #### [h2]问题现象
 
-滚动条ScrollBar配合List，通过懒加载实现子组件ListItem按需加载。但是滑动ScrollBar时，若持续加载ListItem，ScrollBar组件滑动距离会骤变。问题现象图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/AWN5kp_4SVque-vLaRfguw/zh-cn_image_0000002797762092.png)
+滚动条ScrollBar配合List，通过懒加载实现子组件ListItem按需加载。但是滑动ScrollBar时，若持续加载ListItem，ScrollBar组件滑动距离会骤变。
  
 问题代码如下：
  
@@ -1079,12 +1069,6 @@ struct ReusableChildComponent {
   }
 }
 ```
- 
-
- 
-效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/hnjxuYAARUCGs-qer0DmQQ/zh-cn_image_0000002797762736.png)
  
  
 []()[]()

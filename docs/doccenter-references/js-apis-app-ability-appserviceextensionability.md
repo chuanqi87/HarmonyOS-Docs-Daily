@@ -6,7 +6,7 @@
     
 AppServiceExtensionAbility模块提供后台服务相关扩展能力，包括后台服务的创建、销毁、连接、断开等生命周期回调。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/kzyXE7hKSZesEmvf7f8MAQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Pr4Lqm9ORDaYL2P7KyRRuA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -31,7 +31,7 @@ AppServiceExtensionAbility模块提供后台服务相关扩展能力，包括后
      
 AppServiceExtensionAbility提供了[onCreate()](#oncreate)、[onRequest()](#onrequest)、[onConnect()](#onconnect)、[onDisconnect()](#ondisconnect)和[onDestroy()](#ondestroy)生命周期回调，开发者可根据需要重写对应的回调方法。下图展示了AppServiceExtensionAbility的生命周期。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nDMQeLHYSZC0Ama_7b9Zcg/zh-cn_image_0000002810525432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/L4slPwebTZqblYvjg8rpJg/zh-cn_image_0000002843859307.png)
      
       
 -        
@@ -103,7 +103,7 @@ onCreate(want: Want): void
      
 在AppServiceExtensionAbility实例创建时，系统会触发该回调。应用可以在该接口中执行业务逻辑初始化操作，例如注册公共事件监听等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/_fJHxptMSwmr7E0UuEZ7Tg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/7lGeo7o9SH-TACtxATGJ8Q/note_3.0-zh-cn.png)       
        
 如果AppServiceExtensionAbility实例已创建，再次启动或连接该实例时不会触发onCreate()回调。
       

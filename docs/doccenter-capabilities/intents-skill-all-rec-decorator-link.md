@@ -147,31 +147,31 @@ LinkIntentParamMapping结构如下表：
 - 
 打开CodeGenie插件：在DevEco Studio右侧边栏点击CodeGenie或输入快捷键Alt/Option+U，可以进入DevEco CodeGenie。若使用非最新版本的DevEco Studio，可通过[下载中心](https://developer.huawei.com/consumer/cn/download/deveco-codegenie)获取并使用相关功能，具体请参考[插件获取及安装](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-codegenie#section18337533718)。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/nKi9siQcQyW14fUMTnppwQ/zh-cn_image_0000002810365320.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Yg56GlRTRAytIXFfgu99-g/zh-cn_image_0000002815739418.png)
   
 
 - 
 框选想要接入意图框架功能的代码。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/KxSxJvqNSYqlokANpQAZww/zh-cn_image_0000002838525219.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4k-9BczNRce8h5d6d4S0aA/zh-cn_image_0000002815579448.png)
   
 
 - 
 在选中的代码块上右键CodeGenie > Insight Intent，选择适合的装饰器。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/pUGJuFclSnO5r6a5uUx4tw/zh-cn_image_0000002810525316.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/5EgMhQHJQeWoSr1O2gcMpg/zh-cn_image_0000002843859191.png)
   
 
 - 
 在DevEco CodeGenie对话框中对意图定义、功能和参数等进行描述。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/99gHZlVcQcqU8BrL8uUxCQ/zh-cn_image_0000002838485249.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/YsG4bzCuQ1i38rYOigKNYw/zh-cn_image_0000002843779211.png)
   
 
 - 
 回车或者点击发送按钮，即可生成对应的装饰器内容。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/-F9-LeboQ0yetlQoNYaydQ/zh-cn_image_0000002810365322.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/XlDHPa-BRU6UGclg7Vic9Q/zh-cn_image_0000002815739420.png)
   
 
 - 
@@ -181,8 +181,8 @@ LinkIntentParamMapping结构如下表：
   
 插入前：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hndYl-GeRQi42qYu7YlRiA/zh-cn_image_0000002838525221.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/plmtvvj5T8aemfCNG4zuIg/zh-cn_image_0000002815579450.png)
   
 插入后：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/HAKCL6BxSqucgWjck3D7sg/zh-cn_image_0000002810525318.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7plg5QmkQZOWCXUrZnoqdQ/zh-cn_image_0000002843859193.png)

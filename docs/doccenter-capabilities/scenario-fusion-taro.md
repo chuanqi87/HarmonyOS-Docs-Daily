@@ -4,7 +4,7 @@
 # Taro框架+H5接入智能填充
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/O0fXfy6pT4GDLYf--VKKNA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/pse6GMdJQWCYGyL7_-trZA/note_3.0-zh-cn.png) 
  
 目前仅支持已适配HarmonyOS的三方框架应用使用。
   
@@ -43,7 +43,7 @@ Taro及HarmonyOS版工程的搭建请参考官方文档[Harmony Hybrid | Taro �
 []()[]()
 #### 效果图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/4qMXabCfT22BlQ0OcZqgRw/zh-cn_image_0000002810525154.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/r5h6CiYQQSOB9pO05sh0BQ/zh-cn_image_0000002843859029.png)
  
   
 []()[]()

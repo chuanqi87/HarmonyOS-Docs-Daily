@@ -23,7 +23,7 @@ Push Kit根据消息内容，将通知消息分类为服务与通讯、资讯营
      
 两种类型的通知消息在提醒方式、消息展示位置、推送数量上皆存在差异。更多说明与权益申请详情参见[申请通知消息自分类权益](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-apply-right#申请通知消息自分类权益)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/DuhEHyDeRDS2i1dDG_UToA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/7aEgpV0pRIiLYZ7jHgMcfQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -104,7 +104,7 @@ export default class EntryAbility extends UIAbility {
 -        
 应用服务端调用Push Kit服务端的REST API推送通知消息。若未[开通权益](#开通权益)，或开通的权益类型与[调用REST API推送场景化消息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-scenes-send)时，请求体中携带的[category](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#notification)字段值不一致，消息将会默认归为资讯营销类消息，则会受到“单个应用每日每设备推送数量为2条或5条”的[频控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-apply-right#通知消息推送数量管理规则)限制。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/DvOAjZVJQCSbMnp8ueD31Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/obWrobp6RJWvkZWRNooqNA/note_3.0-zh-cn.png)         
          
           
 -            
@@ -216,7 +216,7 @@ foregroundShow：（选填）通知消息是否在应用在前台时候展示。
 -        
 检查项目模块级别下的src/main/module.json5中的[skills标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#skills标签)配置，其中用于标识应用首页的skill（即配置了"entity.system.home"和"ohos.want.action.home"的skill）中不要配置uris，否则消息会接收不到。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/d_GXnLlIRkqqJ89tlSiFwQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/C5CxIoxCTXKh0Bpcv8Oeow/note_3.0-zh-cn.png)         
          
 module.json5文件中的skills标签下可以同时存在多个skill对象，每个对象对应一种能力。
          
@@ -298,7 +298,7 @@ push-type: 0
        
         
 - actionType：点击消息的动作，0表示点击消息后进入首页（即入口Ability当前所在页面，入口Ability通常为EntryAbility）。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/aNTdMJp9SVGrckOocWga_Q/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/L2Reb1FnQW2W5IAuzqZx_g/note_3.0-zh-cn.png)           
            
 场景化消息[请求体](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-struct)中，接口URL版本为V3（https://push-api.cloud.huawei.com/v3/[projectId]/messages:send）时，仅支持给HarmonyOS Next/5.x及之后的系统版本推送通知；接口URL版本为V2（https://push-api.cloud.huawei.com/v2/[projectId]/messages:send）时，仅支持给HarmonyOS 3.x/4.x的系统版本推送通知。
           
@@ -378,7 +378,7 @@ push-type: 0
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/PJLhsr4JSQasykKly7_MMg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/uvgGGv7ESiC_QauVTs4AWg/note_3.0-zh-cn.png)         
          
 module.json5文件中的skills标签下可以同时存在多个skill对象，每个对象对应一种能力。
          
@@ -431,7 +431,7 @@ push-type: 0
 - uri：表示与[Want](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-ability-want)中uris相匹配的集合，uris规则请参见[skills标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#skills标签)。
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/4v2TK268QJqMKk1sn8kW8g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/crv5EMH3TKW7H7UCm7vyzw/note_3.0-zh-cn.png)         
          
           
 -            
@@ -529,7 +529,7 @@ export default class InnerUrisAbility extends UIAbility {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/MvDdjhQkSSaFLbVUDBVMkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/JTErlZzhQ_yA3RbbyyUs0A/note_3.0-zh-cn.png)       
        
 onNewWant()方法仅在单例（singleton）模式下可用。
       
@@ -547,7 +547,7 @@ Push Kit提供了多种通知消息样式，您可以自定义其中内容来吸
      
 您在发送通知消息时[notification](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#notification)参数中必须携带title与body字段，来设置应用收到通知消息后展示在通知中心的标题与内容。文本内容最多显示3行，超出3行以“...”截断。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/UZHfhgvfSc-neryu1FKYIg/zh-cn_image_0000002838525013.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/-XdN6jyVTWuqWP0sHJxnzw/zh-cn_image_0000002815579242.png)
      
 消息体示例：
      
@@ -576,7 +576,7 @@ Push Kit提供了多种通知消息样式，您可以自定义其中内容来吸
      []()[]()     
 #### [h2]通知角标
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/lL17YTaBR7ygsZulRCIWlw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XEQaapjxQAmlTqIAluE_-g/note_3.0-zh-cn.png)       
        
 Wearable、TV不支持此通知样式。
       
@@ -584,7 +584,7 @@ Wearable、TV不支持此通知样式。
      
 您可以发送通知消息时携带[badge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#badge)字段来设置应用收到通知消息后以数字的形式展示角标，提醒用户查看消息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/CYp1XgbeSyG6At8R3a9DIg/zh-cn_image_0000002810525110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/6InWODfgRqetN1TYvrgLYg/zh-cn_image_0000002843858985.png)
      
 消息体示例：
      
@@ -613,7 +613,7 @@ Wearable、TV不支持此通知样式。
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/NDbg3PBATA6Q_JWlYH5_mw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/7YReP2SAQfWLQATumUnG_Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -639,7 +639,7 @@ setNum设置后为应用角标实际显示数字。setNum优先级高于addNum�
      []()[]()     
 #### [h2]通知大图标
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/2Y933RH_TDeKwIJhD_291w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/tKCmpXZvQ7K2selN00UwTQ/note_3.0-zh-cn.png)       
        
 Wearable、Car不支持此通知样式。
        
@@ -649,7 +649,7 @@ Push Kit禁止推送包含敏感信息的图片。
      
 您可以发送通知消息时携带[image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#notification)字段设置消息大图标内容，提醒用户查看消息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/bjTM5cB4SmykMt3BtHZUTQ/zh-cn_image_0000002838485043.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/OIl9OFsQT9isM7UTpLwWwg/zh-cn_image_0000002843779005.png)
      
 消息体示例：
      
@@ -679,7 +679,7 @@ Push Kit禁止推送包含敏感信息的图片。
      []()[]()     
 #### [h2]多行文本样式
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/aL39IgTCRUiN4jyxXBSLeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/4TxZSEgpT8-GObdtI3zO7w/note_3.0-zh-cn.png)       
        
 Wearable不支持此通知样式。
       
@@ -687,7 +687,7 @@ Wearable不支持此通知样式。
      
 您可以发送通知消息时在[notification](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#notification)中携带inboxContent和style字段设置通知消息为多行文本样式。最多可展示3行内容，每行内容无法完全展示时以“...”截断。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/22x9RTrbQFCuBc6fq2QzUw/zh-cn_image_0000002810365116.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/8WTCyzvzQ6OiCefhrTxIXg/zh-cn_image_0000002815739214.png)
      
 消息体示例：
      
@@ -718,7 +718,7 @@ Wearable不支持此通知样式。
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Hk3zl5PXRACzATj7E76QDw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rPlwe1RyQPeqKhgkrr1Wrg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -744,7 +744,7 @@ Push Kit提供了账号校验功能，该功能支持您根据终端设备上不
      
 举例：华为手机上某个应用存在账号A和账号B，若当前登录的账号A切换至账号B后，发送给账号A的通知消息在到达设备后不会进行展示，以避免账号B看到账号A的消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/tGrgjkVzTxuBL7zJ0d1aGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ve0vKxaDRhSVzNuB71c-Ow/note_3.0-zh-cn.png)       
        
         
 -          
@@ -806,7 +806,7 @@ Push Kit支持华为账号和应用账号两种账号类型：
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8W41l5n0Tt-QgdOqe7gE5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/qxhrwx9GRuGUz4PESybVtQ/note_3.0-zh-cn.png)       
        
 若在账号登出时未做[unbindAppProfileId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-pushservice#pushserviceunbindappprofileid-1)()解绑，或者在账号切换时未做[bindAppProfileId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-pushservice#pushservicebindappprofileid-1)()重新绑定，则会导致应用依然能接收到原账号的通知消息。
       
@@ -911,7 +911,7 @@ push-type: 0
 -          
 若绑定应用账号则校验下发消息中携带的profileId和之前应用绑定的profileId是否一致，若满足则展示消息，否则不展示消息。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/evC48z6mTMOmCZ5jCGZIoA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/0NIz0-QoSzyS9L9ngk9R8w/note_3.0-zh-cn.png)           
            
 场景化消息[请求体](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-struct)中，接口URL版本为V3（https://push-api.cloud.huawei.com/v3/[projectId]/messages:send）时，仅支持给HarmonyOS Next/5.x及之后的系统版本推送通知；接口URL版本为V2（https://push-api.cloud.huawei.com/v2/[projectId]/messages:send）时，仅支持给HarmonyOS 3.x/4.x的系统版本推送通知。
           

@@ -6,7 +6,7 @@
     
 CustomDialog是自定义弹出框，可用于广告、中奖、警告、软件更新等与用户交互响应操作。开发者可以通过CustomDialogController类显示自定义弹出框。具体用法请参考[自定义弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/mPicP1_QRAmE5V_oZ2c45Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/xRhDXQFWT3irg2YswOwL0Q/note_3.0-zh-cn.png)      
       
 当前，ArkUI弹出框默认为非页面级弹出框，在页面路由跳转时，如果开发者未调用close方法将其关闭，弹出框将不会自动关闭。若需实现在跳转页面时覆盖弹出框的场景，可以使用[组件导航子页面显示类型的弹窗类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-navdestination#页面显示类型)或者[页面级弹出框](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-embedded-dialog)。
      
@@ -97,7 +97,7 @@ export struct CreateCustomDialogNew {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/JLWrsaE0Q7W6FNS4GOxdsQ/zh-cn_image_0000002810363616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Th0Y7uRRRyu73WBzUdqrKw/zh-cn_image_0000002843857489.png)
       
      
     
@@ -181,7 +181,7 @@ export struct DialogInteractionUseConstructor {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Om9jDmCbShyh0L9m7EwRjQ/zh-cn_image_0000002838523515.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Nt91e5SaSC-LX2Pk6v819A/zh-cn_image_0000002843777507.png)
       
       
 -        
@@ -294,7 +294,7 @@ export struct DialogInteractionUseButton {
 @Component
 struct IndexNew {
   // 请将$r('app.string.click_and_return')替换为实际资源文件，在本示例中该资源文件的value值为"点击返回"
-  @State message: string = $r('app.string.click_and_return');
+  @State message: ResourceStr = $r('app.string.click_and_return');
 
   build() {
     NavDestination() {
@@ -315,7 +315,7 @@ struct IndexNew {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/sLFW0vtfRLWuiwj6EjT16g/zh-cn_image_0000002810523612.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/eE5aHdHhQWuovrTO5NZzIg/zh-cn_image_0000002815737718.gif)
       
      
     
@@ -383,7 +383,7 @@ export struct DialogAnimationNew {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/v2c2puLCQiiIsUmkGktz7g/zh-cn_image_0000002838483545.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vSLlAy4lRXaaIrgK17gHKA/zh-cn_image_0000002815577748.gif)
     
     
      []()[]()     
@@ -450,7 +450,7 @@ export struct DialogStyleNew {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Xsl-BpnrSEGttiB883noRQ/zh-cn_image_0000002810363618.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/WnSWKUa-RpaE0QToEcWX9A/zh-cn_image_0000002843857491.gif)
     
     
      []()[]()     
@@ -564,7 +564,7 @@ export struct NestDialogNew {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/8d4KUPa7QYisoj9ArvWq0g/zh-cn_image_0000002838523517.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/mE0pI3cSRvuPBjo9Wywi9Q/zh-cn_image_0000002843777509.gif)
      
 由于自定义弹出框在状态管理侧有父子关系，如果将第二个弹出框定义在第一个弹出框内，那么当父组件（第一个弹出框）被销毁（关闭）时，子组件（第二个弹出框）内无法再继续创建新的组件。
     
@@ -673,7 +673,7 @@ export struct DialogWithPhysicalBack {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/IKI_b-YJS3usQaVMqFz0ZQ/zh-cn_image_0000002810523614.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Y9bsk_H1SGm3Czbg-jdM7A/zh-cn_image_0000002815737720.gif)
     
     
      []()[]()     
@@ -740,7 +740,7 @@ export struct DialogAvoidSoftKeyboard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/2JV3SES_RYeSNwJwHgEYzQ/zh-cn_image_0000002810523610.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BZMk2vbuSPSqmoE3YKiBdQ/zh-cn_image_0000002815737716.gif)
     
     
      []()[]()     
@@ -810,4 +810,4 @@ export struct GetDialogStatus {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/3imc7Xj2T-KZHIC4dEFvQw/zh-cn_image_0000002838483547.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/tDpVCNcCQC2SiRjSQpS2Mg/zh-cn_image_0000002815577750.gif)

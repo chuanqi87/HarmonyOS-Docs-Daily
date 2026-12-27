@@ -8,7 +8,7 @@
  
 该能力常用于视频编辑中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/76QSQUihS-6uQvprwTHcPg/zh-cn_image_0000002838524445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/gFdQDr3_RCCoRA8XqM4MQw/zh-cn_image_0000002843778437.png)
   
 []()[]()
 #### 规格说明
@@ -323,7 +323,7 @@ ret = OH_VideoProcessing_GetSurface(videoProcessor, &inWindow);
 - 
 设置Surface。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/4pyRsA9GRCqb5PoVCCGO8w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/FTQVRk26QC-dW4W75yftRg/note_3.0-zh-cn.png) 
   
 可以通过XComponent等其他方式获取OHNativeWindow实例，具体参见[NativeWindows开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-window-guidelines)。
   

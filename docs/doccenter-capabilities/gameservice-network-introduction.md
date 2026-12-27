@@ -8,9 +8,9 @@
  
 接入基础游戏服务后，网络游戏支持用户在联合登录面板选择华为账号登录或游戏官方账号登录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/3fLTwz_cRCCTPIKpny-IAw/zh-cn_image_0000002810364860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/vlD8NPE_RuaOu1Tm69wusQ/zh-cn_image_0000002843858729.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/X7_sdzGCQQytSV-Y7vUY1Q/zh-cn_image_0000002838524757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/0cXGwDRhQzCi1nJlqqW-Kg/zh-cn_image_0000002843778749.png)
   
 []()[]()
 #### 网络游戏登录场景介绍
@@ -33,7 +33,7 @@
  
 游戏官方账号的实名认证、未成年人防沉迷、支付合规控制需要游戏开发者自行实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/xFbiVqjVT_Kk3ncNYyX4zg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/y0rUR-LfTri-IwZ_g_SrfA/note_3.0-zh-cn.png) 
  
 用户使用游戏官方账号登录游戏时，设备上基础游戏服务也会基于设备上登录的华为账号实现实名认证、未成年人防沉迷，这属于HarmonyOS 5.0及以上设备的额外要求。游戏官方账号登录游戏时，开发者仍需要基于游戏官方账号实现实名认证、未成年人防沉迷、支付合规控制。
   
@@ -43,7 +43,7 @@
 []()[]()
 #### [h2]账号关系总览
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ZO505C_aSGeiA8um2ds3vA/zh-cn_image_0000002810524856.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ku725o2pQDeU8aN25s_Cwg/zh-cn_image_0000002815738958.png)
  
   
 []()[]()
@@ -57,7 +57,7 @@
 
 首次启动游戏时，向用户展示联合登录面板。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ZfLxfhGJT8y73znAn-kYRw/zh-cn_image_0000002838524757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/rGJbC19BSu-ZgSPwbB4ZOQ/zh-cn_image_0000002843778749.png)
  
 
 - 

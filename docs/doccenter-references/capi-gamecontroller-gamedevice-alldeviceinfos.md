@@ -11,7 +11,7 @@ typedef struct GameDevice_AllDeviceInfos GameDevice_AllDeviceInfos
 []()[]()
 #### 概述
 
-定义[OH_GameDevice_GetAllDeviceInfos](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_getalldeviceinfos)接口的调用结果。
+定义[OH_GameDevice_GetAllDeviceInfos()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-device-h#oh_gamedevice_getalldeviceinfos)接口的调用结果。
  
 起始版本： 21
  

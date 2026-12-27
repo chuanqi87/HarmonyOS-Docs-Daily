@@ -4,7 +4,7 @@
 # 代理通道管理错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/LP6LaqbZQfikglgXioLAmQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bGiR-uaiR2KapPBEDvR0SA/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -235,15 +235,15 @@ Data too long.
      
 错误描述
      
-通过代理通道发送的数据长度超过最大限制（4096字节），导致发送失败。
+通过代理通道发送的数据长度超过最大限制（4194304字节），导致发送失败。
      
 可能原因
      
-发送的数据长度超过了4096个字节。
+发送的数据长度超过了4194304个字节。
      
 处理步骤
      
-确保发送的数据长度不超过4096字节，如数据过长请分段发送。
+确保发送的数据长度不超过4194304字节，如数据过长请分段发送。
     
     
      []()[]()     

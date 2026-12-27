@@ -6,7 +6,7 @@
 
 滑动容器，提供切换子组件显示的能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/H1GVUTtDTp2SaJZIduaA0A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ghupF8cKTUOMrOICl76Njg/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -125,4 +125,4 @@
  
 4×4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/cg5d72D0S3yArbVh_a-mtg/zh-cn_image_0000002838486497.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ylLGkKxZQbaHYTjHprcwMw/zh-cn_image_0000002843780459.png)

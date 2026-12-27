@@ -10,7 +10,7 @@ Matrix4的使用场景包括：
  
 [图形变换](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation)中的[transform](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#transform18)接口通过使用图形变换矩阵Matrix4对象设置组件的二维变换矩阵，[transform3D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#transform3d20)接口通过使用图形变换矩阵Matrix4对象设置组件的三维变换矩阵。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/BL2W1mrxSfGUHPUKvtP5sg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cssHz3dURNi8iBSKljrEbQ/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -206,7 +206,7 @@ struct Tests {
 
 矩阵对象。支持通过链式调用translate、scale、rotate、skew等方法组合多种变换效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/rIV-4yWeRciNl05E1ufUnA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/bxu1th1VRsigMQRSh0jcvg/note_3.0-zh-cn.png) 
  
 多个变换方法链式调用时，变换的顺序会影响最终结果。例如，先translate后scale与先scale后translate会产生不同的变换效果，需根据预期效果选择正确的调用顺序。
   
@@ -277,7 +277,7 @@ struct Test {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/3zYFY8ULSb2w9F0ExenPLw/zh-cn_image_0000002810365486.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/tSJ6AkBjSjyfAngjlUTDCQ/zh-cn_image_0000002815739584.png)
  
   
 []()[]()
@@ -343,7 +343,7 @@ struct Test {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/SYIbwvJgR_yLUMfG4kWo7A/zh-cn_image_0000002838525385.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Lfsmb1QARmORY_OyAF0g6g/zh-cn_image_0000002815579614.png)
  
   
 []()[]()
@@ -452,7 +452,7 @@ struct Test {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/pKsUBWqyTyOB727N3wGiqQ/zh-cn_image_0000002810525482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/idNU1VPjRCW7V9aqHOj4VA/zh-cn_image_0000002843859357.png)
  
   
 []()[]()
@@ -515,7 +515,7 @@ struct Test {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/6NLkxA0wSGSev_Dz3zTozA/zh-cn_image_0000002838485415.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/6Q580r_6RU2z5CKUegPUhw/zh-cn_image_0000002843779377.png)
  
   
 []()[]()
@@ -587,7 +587,7 @@ struct Test {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/W3x17EpOSi683pgYIOxpHg/zh-cn_image_0000002810365488.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/OaPF8luITzuX7PuHb3aKDA/zh-cn_image_0000002815739586.jpeg)
  
   
 []()[]()
@@ -649,7 +649,7 @@ struct Test {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/9a9i70OiQ5icUli0IGEx5g/zh-cn_image_0000002838525387.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/H7R4oEBiQ6Sgl5eqq7-TMA/zh-cn_image_0000002815579616.png)
  
   
 []()[]()
@@ -720,7 +720,7 @@ struct Test {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/g2xlG8vkRO2qh5rA4czmOQ/zh-cn_image_0000002810525484.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/kskyC_x-SkCi4iZVToXEvA/zh-cn_image_0000002843859359.png)
  
   
 []()[]()
@@ -756,7 +756,7 @@ setPolyToPoly(options: PolyToPolyOptions): Matrix4Transit
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7Un3dBfYREOTKl7I84Zu1w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/dKrc52QcTna_TS4RSJZaIA/note_3.0-zh-cn.png) 
  
 需要配合组件的scale({centerX:0,centerY:0,x:1})接口使用，将变换中心点设置为组件左上角。默认情况下变换中心点为组件中心点，不配合使用时setPolyToPoly的映射效果将以组件中心点为基准，可能导致变换结果不符合预期。此处scale()应在组件上调用（如Image.scale()），与transform()配合使用，而非矩阵对象的变换方法。
   
@@ -791,7 +791,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/CapIuxFMR7mr3zehkjtTvw/zh-cn_image_0000002838485417.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/9_HSgY26QRedW-5RS8IjAg/zh-cn_image_0000002843779379.png)
  
   
 []()[]()
@@ -1065,7 +1065,7 @@ copy(): Matrix4Transit
  
 Matrix的拷贝函数，可以拷贝一份当前的矩阵对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/PQimvgIMTo-lXc4OnwOZgg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/hJJWCunUQPmHEGL6MBnzpw/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 10开始废弃，建议使用[Matrix4Transit.copy](#copy)替代。
   
@@ -1115,7 +1115,7 @@ struct Test {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/i07NVKTSTXK_h-sS_sDcGg/zh-cn_image_0000002810365490.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/3OeQbk4xQm-ZWnrJjXjI2Q/zh-cn_image_0000002815739588.png)
  
   
 []()[]()
@@ -1125,7 +1125,7 @@ invert(): Matrix4Transit
  
 Matrix的逆函数，可以返回一个当前矩阵对象的逆矩阵，即效果正好相反。会改变调用该函数的原始矩阵。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Mpz-wjrlRmOgzu4--99rhw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/JwPiWXUvSPSBwUVvfozpwg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 10开始废弃，建议使用[Matrix4Transit.invert](#invert)替代。
   
@@ -1151,13 +1151,13 @@ combine(options: Matrix4Transit): Matrix4Transit
  
 Matrix的叠加函数，可以将两个矩阵的效果叠加起来作用于当前矩阵。会改变调用该函数的原始矩阵。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/EiMUQ5tDRUS__gIUAlRQTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/qbg5-DYHQcGLVfS7Z9uz9g/note_3.0-zh-cn.png) 
  
 matrixA.combine(matrixB)与matrixB.combine(matrixA)的变换结果不同。combine()的调用顺序决定了变换的叠加顺序，例如先平移后缩放与先缩放后平移的变换效果不同。使用时需根据预期的变换效果选择正确的调用顺序。如需保留原始矩阵不被修改，应先调用copy()再调用combine()，例如：matrixA.copy().combine(matrixB)。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/nCSU5zgDSk-l05aR-aTcQg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/BX6KZVchSDOVuooxXRXr0g/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 10开始废弃，建议使用[Matrix4Transit.combine](#combine)替代。
   
@@ -1193,7 +1193,7 @@ translate(options: TranslateOption): Matrix4Transit
  
 Matrix的平移函数，可以为当前矩阵增加x轴/y轴/z轴平移效果。会改变调用该函数的原始矩阵。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/wWWb_aikQKOHORyLP33RHg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/kv8--t1eRdqNcuUvem6evg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 10开始废弃，建议使用[Matrix4Transit.translate](#translate)替代。
   
@@ -1229,7 +1229,7 @@ scale(options: ScaleOption): Matrix4Transit
  
 Matrix的缩放函数，可以为当前矩阵增加x轴/y轴/z轴缩放效果。会改变调用该函数的原始矩阵。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/4UwyL1pfSW2cumd6D1b6mQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/yMvzwq18RuuDwxPmqrZf6A/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 10开始废弃，建议使用[Matrix4Transit.scale](#scale)替代。
   
@@ -1265,7 +1265,7 @@ rotate(options: RotateOption): Matrix4Transit
  
 Matrix的旋转函数，可以为当前矩阵增加x轴/y轴/z轴旋转效果。会改变调用该函数的原始矩阵。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/IkKCZYAATIamEUUh7jFmtA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/VaQFrb8MRS2QV1Wy7wFkWA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 10开始废弃，建议使用[Matrix4Transit.rotate](#rotate)替代。
   
@@ -1301,7 +1301,7 @@ transformPoint(options: [number, number]): [number, number]
  
 Matrix的坐标点转换函数，可以将当前的变换效果作用到一个坐标点上。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/lwVzuYMaRNav6oqbtRnfRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/NVWQeZ7FT8-5BzIq-6LypA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 10开始废弃，建议使用[Matrix4Transit.transformPoint](#transformpoint)替代。
   

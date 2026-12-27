@@ -15,7 +15,7 @@
 - [订阅启动耗时事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-app-launch-arkts)
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/kfdxhmS6TBmBsX4WdSCE0w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/elQHBWWsQ8KC9swm0zFD9A/note_3.0-zh-cn.png) 
  
 启动耗时事件支持在[元服务场景](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/agc-harmonyos-create-faproject)下使用HiAppEvent进行订阅。不支持在[应用分身场景](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)或[输入法应用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/inputmethod-application-guide)下使用HiAppEvent进行订阅。
   
@@ -67,7 +67,7 @@
  
  | process_name  | string  | 应用进程名称。 
  
- | start_type  | number  | 启动类型。0：[冷启动](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#section1235404851116)，1：[热启动](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#section1235404851116)，4：温启动（[预加载](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preload-application)后启动应用）。 
+ | start_type  | number  | 启动类型。0：[冷启动](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#概述)，1：[热启动](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#概述)，4：温启动（[预加载](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preload-application)后启动应用）。 
  
  | icon_input_time  | number  | 点击桌面应用图标离手时间戳，若无法获取（如语音唤醒）则表示系统开始启动应用的时间戳，单位为ms。 
  
@@ -96,7 +96,7 @@
   
  
  | startability_processstart_dur  | number  | 
-[冷启动过程](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#section196451814101216)中系统开始启动Ability到完成应用进程创建的耗时，单位为ms。
+[冷启动过程](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#应用冷启动流程)中系统开始启动Ability到完成应用进程创建的耗时，单位为ms。
  
 仅在冷启动中存在该值，若依赖的系统内部事件打点次数超限或在非冷启动类型中，该值为 0。从API version 22开始提供。
   

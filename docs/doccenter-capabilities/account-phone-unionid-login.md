@@ -33,7 +33,7 @@
      
 若应用需同时获取手机号和UnionID完成用户登录，Account Kit提供了同时获取手机号和UnionID的华为账号一键登录按钮。应用可以将华为账号一键登录按钮嵌入自有的登录页，使用登录按钮获取手机号和UnionID，实现用户登录。设备登录华为账号（该账号已绑定手机号）后，一键登录获取手机号可不依赖设备插SIM卡。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/8EZkl9EwRWywPIekag4chg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/d8GDPAmOTgSeOkWBWFuhMQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -85,15 +85,15 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
      []()[]()     
 #### 用户体验设计
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/R5_gCUuaSeObIrUR_0AFzw/zh-cn_image_0000002810524710.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Tqa0rVY-QoCkZ3tQbd5CLg/zh-cn_image_0000002815738812.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/luv2wp8KTKC7yq3IEk-aPw/zh-cn_image_0000002838484643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ykL7Pvo0SdurjKMRD_tMXQ/zh-cn_image_0000002815578842.png)
     
     
      []()[]()     
 #### 登录页面UX设计规范
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Shjye8k9QomqEBvd3Za_Gw/zh-cn_image_0000002810364716.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/tDcNbDeAQQ2HL0plDkgkiA/zh-cn_image_0000002843858585.png)
      
 一键登录按钮的用户体验和UX设计需符合[【华为账号一键登录】按钮](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/id-0000001880001344#section41792374210)规范，用户体验设计图2中的华为标志按钮可参考[华为账号登录视觉规范](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/id-0000001880001344#section61791745172816)中的样式三。不符合规范的UX设计可能会对应用上架和用户体验带来影响。一键登录按钮的样式设计具体可以参考[华为账号登录按钮类型](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-component-manager#style)。
     
@@ -103,9 +103,9 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
      
 用户使用华为账号一键登录能力，注册/登录应用时，可能存在多种场景，应用可参照以下流程，根据自身业务场景进行设计。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/f_OySUNaTb2mkDBXj_Wzyw/zh-cn_image_0000002838524613.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/StVZ2YarRhSine0ypqY4Pg/zh-cn_image_0000002843778605.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/WTiKoIfzSKGi3kB4N6qy4g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/h4BfNG_BQ2Kg_K7_pBatjA/note_3.0-zh-cn.png)       
        
 将UnionID/OpenID和手机号同时与应用账号建立关联，可以为用户带来更多便利的功能。如：实现[静默登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-silent-login)、[获取华为账号用户信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-user-info-overview)、[获取华为账号风险等级](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-risklevel-byquicklogin)等。实现免用户操作登录，获得安全快捷的应用登录体验。
       
@@ -123,7 +123,7 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
      
 图1 华为账号一键登录（用户首次登录应用）流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/7VqOLsWZRUKv-GNfrWvXuQ/zh-cn_image_0000002810524712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/gZTMWgNcTD2rEH_QbbGejA/zh-cn_image_0000002815738814.png)
      
 流程说明：
      
@@ -133,7 +133,7 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
        
         
 - 用户打开应用后，应用scope传quickLoginAnonymousPhone调用[AuthorizationWithHuaweiIDRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#authorizationwithhuaweiidrequest)授权请求获取匿名手机号。如果获取到匿名手机号为空，应用需要展示其他登录方式。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/rgcDS2jiTKuftyUXwpPocg/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/e6W77T_fR2WgpHFaP1ZbGw/note_3.0-zh-cn.png)           
            
             
 -              
@@ -185,7 +185,7 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
      
 图2 华为账号一键登录（用户非首次登录应用）流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Rnn4ouURRpGctJH0WlGqVg/zh-cn_image_0000002838484645.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/s_LPqO4XSIu78tx6d_MEBw/zh-cn_image_0000002815578844.png)
      
 流程说明：
      
@@ -235,7 +235,7 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/gmC0iw9hR9SoTqus12Ru3g/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/X50brJvgSYqhX9856wcxsw/caution_3.0-zh-cn.png)       
        
 上述接口需在页面或自定义组件生命周期内调用。
       
@@ -295,7 +295,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
        
 调用[authentication](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication)模块的[AuthorizationWithHuaweiIDRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#authorizationwithhuaweiidrequest)请求获取华为账号用户的匿名手机号。匿名手机号用于登录页面展示。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/njpHqiFRR8S6tzm3ZBebOA/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/hnQd5GyXTRu18GNXmaPBhw/caution_3.0-zh-cn.png)         
          
 该场景下forceAuthorization参数需设置为false。
         
@@ -1117,7 +1117,7 @@ struct WebPage {
 -        
 在左侧目录中点击选中AccountKit > QuickLoginButton，并拖拽至新创建的容器中。即可在当前位置插入相应的代码片段。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/058nRHXIQ0af-nZb4SuLgw/zh-cn_image_0000002810364718.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/7YJcJfaHRuaDx5tnVNmIsw/zh-cn_image_0000002843858587.png)
        
 若代码片段插入失败，可查询[快速插入场景化代码片段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-kit-assistant)的说明排查原因。
       
@@ -1179,7 +1179,7 @@ struct WebPage {
      
 业务流程：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/blMbDO5eT8KKzLkOdNypRg/zh-cn_image_0000002838524615.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/nagtYk21QiiHk3KNAMucSw/zh-cn_image_0000002843778607.png)
      
       
 - 准备：
@@ -1197,7 +1197,7 @@ struct WebPage {
 -          
 在应用客户端调用应用服务端提供的接口，将Authorization Code传输给应用的服务端。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/VSHOeXK7ROed8mBuhzb6zw/caution_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/UV4GFak7RCy1FxQm_uw7XA/caution_3.0-zh-cn.png)           
            
 应用客户端与应用服务端的交互安全需要应用自行保证。
           
@@ -1288,7 +1288,7 @@ export function rcpRequest(authCode: string) {
 -        
 在客户端获取到Authorization Code之后，传送给服务端接口；在服务端使用Authorization Code获取华为账号绑定的手机号、UnionID、OpenID。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/V4npo2QPT2edK8t-J3ZgmA/zh-cn_image_0000002810524714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/3Q_TnD-GTcWmrzY0UDsvig/zh-cn_image_0000002815738816.png)
       
       
 -        
@@ -1300,7 +1300,7 @@ export function rcpRequest(authCode: string) {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/zOHbaAJCR2KrcTz0iFDuqQ/zh-cn_image_0000002838484647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/OdNBj0a9Qny5wq6qO7Ew0A/zh-cn_image_0000002815578846.png)
     
     
      []()[]()     

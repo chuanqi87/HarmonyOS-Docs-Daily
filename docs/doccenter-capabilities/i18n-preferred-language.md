@@ -13,7 +13,7 @@
      []()[]()     
 #### 开发步骤
      
-接口具体使用方法和说明请参考[getAppPreferredLanguage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#getapppreferredlanguage9)的API文档。示例代码如下：
+接口具体使用方法和说明请参考[getAppPreferredLanguage()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-i18n#getapppreferredlanguage9)的API文档。示例代码如下：
      
       
 -        

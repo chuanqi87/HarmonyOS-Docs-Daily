@@ -79,7 +79,7 @@ xmlCleanupParser();
 例如以下场景：
      
 ```ts
-export class testClass {
+export class TestClass {
     // 初始值设置为0
     private timeoutId: number = 0;
     private intervalId: number = 0;
@@ -96,7 +96,7 @@ export class testClass {
      
 重写globalThis.clearTimeout函数，实现在调用clearTimeout函数时打印调用栈，快速定位定时器是在哪里被删除的。
      
-调用顺序为先调用clearTimeout.ts文件中的test()函数，再调用TimerTest.ets文件中testClass类的clearAnimation()函数。
+调用顺序为先调用clearTimeout.ts文件中的test()函数，再调用TimerTest.ets文件中TestClass类的clearAnimation()函数。
      
 示例代码：
      
@@ -126,7 +126,7 @@ export function test() {
 ```ts
 // 自定义ets文件TimerTest.ets
 
-export class testClass {
+export class TestClass {
     // 初始值设置为0
     private timeoutId: number = 0;
     private intervalId: number = 0;
@@ -141,7 +141,7 @@ export class testClass {
      
 ```ts
 import { test } from './clearTimeout';
-import { testClass } from './TimerTest';
+import { TestClass } from './TimerTest';
 
 @Entry
 @Component
@@ -156,7 +156,7 @@ struct Index {
             .fontWeight(FontWeight.Bold)
             .onClick(() => {
                 test();
-                let testCase = new testClass();
+                let testCase = new TestClass();
                 testCase.clearAnimation();
                 this.message = 'success';
             })
@@ -264,7 +264,7 @@ Base64编码表如下：
      
 [HashSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hashset)和[TreeSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-treeset)的add方法在API参考中的返回值描述为：成功添加新元素至容器返回true，当元素已存在时返回false。当前代码实现中，添加已存在的元素时返回值同样为true，与API参考中的返回值描述存在差异。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/9HuJmpqBRUWMiBtd6Sq6MQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/hxQXN6hPTzycdkfR3pyvyw/note_3.0-zh-cn.png)       
        
 该差异仅体现在返回值上，不影响集合功能。已存在的元素不会重复添加，容器的length保持不变，集合元素的唯一性不受影响。
       

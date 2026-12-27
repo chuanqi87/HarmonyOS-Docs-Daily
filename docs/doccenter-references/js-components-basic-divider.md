@@ -4,7 +4,7 @@
 # divider
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/kiZwNoipR2mZSGKuSWKH-Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/IsuDEs1DRiutxjpeUSpppg/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -37,7 +37,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/eN30kNRbQ5WBVuT5ELESMQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/au7qZOuwQvWDfg23bKTR1g/note_3.0-zh-cn.png) 
  
  不支持focusable、disabled属性。
   
@@ -151,4 +151,4 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/z5EpPaoSRomQ1m9efBlp0w/zh-cn_image_0000002838526231.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/MvDvDvgCSHGVpfrGllWdQA/zh-cn_image_0000002815580462.jpg)

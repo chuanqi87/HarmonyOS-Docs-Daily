@@ -12,7 +12,7 @@
 - 框架字符串：由[Unicode日期字段符号](https://www.unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table)自由组合而成的字符串，不支持自定义文本。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/gYFJuC_nQamAcLBELIx6CQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ciWItTeLTyK5vhT2MSoc1A/note_3.0-zh-cn.png)      
       
        
 -         
@@ -97,7 +97,7 @@ static getDisplayCountry(country: string, locale: string, sentenceCase?: boolean
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/4zLffnUZQymIhglVgLNn9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/J3EQ0JQnReWYGb7IrjVwtQ/note_3.0-zh-cn.png)       
        
 890001的报错信息请以接口的实际报错为准。
       
@@ -259,7 +259,7 @@ static getSystemCountries(language: string): Array<string>
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/FIWUjMLcQkysUzxuLiVtZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Y5rBMfvARZeGRnIvFKkg2g/note_3.0-zh-cn.png)       
        
 890001的报错信息请以接口的实际报错为准。
       
@@ -332,7 +332,7 @@ static isSuggested(language: string, region?: string): boolean
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Ea7-PojpSw28T5FA1RzNsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/4S8svVYyS6eH5tptyyR4Sw/note_3.0-zh-cn.png)       
        
 890001的报错信息请以接口的实际报错为准。
       
@@ -421,7 +421,7 @@ let systemRegion: string = i18n.System.getSystemRegion(); // 如果系统地区�
      
 static getSystemLocale(): string
      
-从API version 9开始支持，从API version 20开始废弃，建议使用[System.getSystemLocaleInstance](#getsystemlocaleinstance20)代替。
+从API version 9开始支持，从API version 20开始废弃，建议使用[System.getSystemLocaleInstance()](#getsystemlocaleinstance20)代替。
      
 获取系统当前设置的区域。
      
@@ -820,7 +820,7 @@ static getTemperatureName(type: TemperatureType): string
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/jHryv4xrRaSrjnlbl1s4jA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/3DPBVM_PQ1en-a_vz0SXLQ/note_3.0-zh-cn.png)       
        
 890001的报错信息请以接口的实际报错为准。
       
@@ -1675,7 +1675,7 @@ add(field: string, amount: number): void
           | field          | string          | 是          |           
 指定的日历属性，目前支持的属性值有 year, month, week_of_year, week_of_month, date, day_of_year, day_of_week, day_of_week_in_month, hour, hour_of_day, minute, second, millisecond。
           
-各取值代表的含义请参考[get](#get8)。
+各取值代表的含义请参考[get()](#get8)。
                  
         
           | amount          | number          | 是          | 进行加减操作的具体数值。        
@@ -2122,7 +2122,7 @@ format(phoneNumber: string): string
      
 对电话号码进行格式化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/USniMnsVQzun4f4PWLm7hA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/3IPIknhVQ0iMp3LQCblY_g/note_3.0-zh-cn.png)       
        
 从API version 12开始，支持对拨号中的电话号码进行格式化。
       
@@ -2180,7 +2180,7 @@ getLocationName(phoneNumber: string, locale: string): string
      
 获取电话号码归属地。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Mjrl8OxERZGbNIaj0UNB6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Kk60DYXHTo6x7v3K-1HkyA/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持对拨号中的电话号码实时获取归属地。
       
@@ -2218,9 +2218,9 @@ getLocationName(phoneNumber: string, locale: string): string
 import { i18n } from '@kit.LocalizationKit';
 
 // 完整电话号码的归属地获取
-let phonenumberFormat: i18n.PhoneNumberFormat = new i18n.PhoneNumberFormat('CN');
-let locationName: string = phonenumberFormat.getLocationName('158****2345', 'zh-CN'); // locationName = '广东省湛江市'
-let locName: string = phonenumberFormat.getLocationName('0039312****789', 'zh-CN'); // locName = '意大利'
+let formatter: i18n.PhoneNumberFormat = new i18n.PhoneNumberFormat('CN');
+let locationName: string = formatter.getLocationName('158****2345', 'zh-CN'); // locationName = '广东省湛江市'
+let locName: string = formatter.getLocationName('0039312****789', 'zh-CN'); // locName = '意大利'
 
 // 拨号中的电话号码归属地获取
 let option: i18n.PhoneNumberFormatOptions = { type: 'TYPING' };
@@ -3224,7 +3224,7 @@ static getTimezonesByLocation(longitude: number, latitude: number): Array<TimeZo
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ARQ2v89_RLe78a2Htv3y-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/bPjXeFVPSwugGUA5KeyXkg/note_3.0-zh-cn.png)       
        
 890001的报错信息请以接口的实际报错为准。
       
@@ -3348,7 +3348,7 @@ static setAppDefaultTimeZoneById(zoneID: string): void
      
 设置当前应用的默认时区，在应用运行时生命周期内有效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/-wXVfwx-QOaXFYywMUtK8w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/JuCyX5mZT_WR8fjzW0bHjA/note_3.0-zh-cn.png)       
        
 进行日期时间格式化时，若未指定时区，会优先使用应用设置的默认时区。
       
@@ -3406,7 +3406,7 @@ try {
      
 static getAppDefaultTimeZone(): TimeZone
      
-获取应用使用的默认时区对象。若调用[setAppDefaultTimeZoneById](#setappdefaulttimezonebyid)设置了默认时区，则返回设置的默认时区对象；否则，返回系统时区对象。
+获取应用使用的默认时区对象。若调用[setAppDefaultTimeZoneById()](#setappdefaulttimezonebyid)设置了默认时区，则返回设置的默认时区对象；否则，返回系统时区对象。
      
 起始版本： 26.0.0
      
@@ -4694,7 +4694,7 @@ static setUnicodeWrappedBidiDirection(text: string, direction: 'RTL' | 'LTR'): s
      
 设置整段文本中部分文本方向，包括RTL、LTR。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/QC2lvY03RQW6Q_ow-n5wkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/fahP2cXyQKaus9nH6zwCjA/note_3.0-zh-cn.png)       
        
 在强字符（指具有明确书写方向的字符）中不生效。
       
@@ -4794,7 +4794,7 @@ let result: string = i18n.I18NUtil.convertCanonicalLocaleIdentifier('zh-cn'); //
      
 static getUnicodeWrappedFilePath(path: string, delimiter?: string, locale?: intl.Locale): string
      
-从API version 18开始支持，从API version 20开始废弃，建议使用[getUnicodeWrappedFilePath](#getunicodewrappedfilepath20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[getUnicodeWrappedFilePath()](#getunicodewrappedfilepath20)替代。
      
 对文件路径进行本地化处理。
      
@@ -5257,7 +5257,7 @@ try {
      
 getSimpleDateTimeFormatByPattern(pattern: string, locale?: Intl.Locale): SimpleDateTimeFormat
      
-通过模式字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatBySkeleton](#i18ngetsimpledatetimeformatbyskeleton20)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format](#format18)的示例。
+通过模式字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatBySkeleton()](#i18ngetsimpledatetimeformatbyskeleton20)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format()](#format18)的示例。
      
 元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
@@ -5318,9 +5318,9 @@ try {
      
 getSimpleDateTimeFormatByPattern(pattern: string, locale?: intl.Locale): SimpleDateTimeFormat
      
-从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleDateTimeFormatByPattern](#i18ngetsimpledatetimeformatbypattern20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleDateTimeFormatByPattern()](#i18ngetsimpledatetimeformatbypattern20)替代。
      
-通过模式字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatBySkeleton](#i18ngetsimpledatetimeformatbyskeletondeprecated)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format](#format18)的示例。
+通过模式字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatBySkeleton()](#i18ngetsimpledatetimeformatbyskeletondeprecated)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format()](#format18)的示例。
      
 元服务API： 从API version 18开始，该接口支持在元服务中使用。
      
@@ -5381,7 +5381,7 @@ try {
      
 getSimpleDateTimeFormatBySkeleton(skeleton: string, locale?: Intl.Locale): SimpleDateTimeFormat
      
-通过框架字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatByPattern](#i18ngetsimpledatetimeformatbypattern20)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format](#format18)的示例。
+通过框架字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatByPattern()](#i18ngetsimpledatetimeformatbypattern20)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format()](#format18)的示例。
      
 元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
@@ -5442,9 +5442,9 @@ try {
      
 getSimpleDateTimeFormatBySkeleton(skeleton: string, locale?: intl.Locale): SimpleDateTimeFormat
      
-从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleDateTimeFormatBySkeleton](#i18ngetsimpledatetimeformatbyskeleton20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleDateTimeFormatBySkeleton()](#i18ngetsimpledatetimeformatbyskeleton20)替代。
      
-通过框架字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatByPattern](#i18ngetsimpledatetimeformatbypatterndeprecated)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format](#format18)的示例。
+通过框架字符串获取SimpleDateTimeFormat对象。与[getSimpleDateTimeFormatByPattern()](#i18ngetsimpledatetimeformatbypatterndeprecated)接口获取的对象在格式化后显示差异请参考[SimpleDateTimeFormat.format()](#format18)的示例。
      
 元服务API： 从API version 18开始，该接口支持在元服务中使用。
      
@@ -6387,7 +6387,7 @@ try {
      
 getSimpleNumberFormatBySkeleton(skeleton: string, locale?: intl.Locale): SimpleNumberFormat
      
-从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleNumberFormatBySkeleton](#i18ngetsimplenumberformatbyskeleton20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[getSimpleNumberFormatBySkeleton()](#i18ngetsimplenumberformatbyskeleton20)替代。
      
 通过框架字符串获取SimpleNumberFormat对象。
      
@@ -6937,7 +6937,7 @@ let result = formatter.resolvedOptions(); // result.style = 'unit', result.unit 
      
 constructor(numberFormat: intl.NumberFormat | SimpleNumberFormat, options?: StyledNumberFormatOptions)
      
-从API version 18开始支持，从API version 20开始废弃，建议使用[constructor](#constructor20)替代。
+从API version 18开始支持，从API version 20开始废弃，建议使用[constructor()](#constructor20)替代。
      
 创建需要富文本显示的数字格式化的对象。
      
@@ -7334,7 +7334,7 @@ let result = advancedMeasureFormat.format(100); // result = '37.778°C'
      
 getDisplayCountry(country: string, locale: string, sentenceCase?: boolean): string
      
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getDisplayCountry](#getdisplaycountry9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getDisplayCountry()](#getdisplaycountry9)替代。
      
 获取指定国家的本地化名称。
      
@@ -7379,7 +7379,7 @@ countryName = i18n.getDisplayCountry('zh-CN', 'en-GB'); // countryName = 'China'
      
 getDisplayLanguage(language: string, locale: string, sentenceCase?: boolean): string
      
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getDisplayLanguage](#getdisplaylanguage9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getDisplayLanguage()](#getdisplaylanguage9)替代。
      
 获取指定语言的本地化显示文本。
      
@@ -7424,7 +7424,7 @@ languageName = i18n.getDisplayLanguage('zh', 'en-GB'); // languageName = 'Chines
      
 getSystemLanguage(): string
      
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemLanguage](#getsystemlanguage9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemLanguage()](#getsystemlanguage9)替代。
      
 获取系统语言。
      
@@ -7454,7 +7454,7 @@ let systemLanguage: string = i18n.getSystemLanguage();
      
 getSystemRegion(): string
      
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemRegion](#getsystemregion9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemRegion()](#getsystemregion9)替代。
      
 获取系统地区。
      
@@ -7484,7 +7484,7 @@ let region: string = i18n.getSystemRegion();
      
 getSystemLocale(): string
      
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemLocale](#getsystemlocaleinstance20)代替。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.getSystemLocale()](#getsystemlocaleinstance20)代替。
      
 获取系统区域ID。
      
@@ -7514,7 +7514,7 @@ let locale: string = i18n.getSystemLocale();
      
 is24HourClock(): boolean
      
-从API version 7开始支持，从API version 9开始废弃，建议使用[System.is24HourClock](#is24hourclock9)替代。
+从API version 7开始支持，从API version 9开始废弃，建议使用[System.is24HourClock()](#is24hourclock9)替代。
      
 判断系统时间是否为24小时制。
      
@@ -7678,7 +7678,7 @@ let success: boolean = i18n.removePreferredLanguage(index);
      
 getPreferredLanguageList(): Array<string>
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[System.getPreferredLanguageList](#getpreferredlanguagelist9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[System.getPreferredLanguageList()](#getpreferredlanguagelist9)替代。
      
 获取系统偏好语言列表。
      
@@ -7708,7 +7708,7 @@ let preferredLanguageList: Array<string> = i18n.getPreferredLanguageList();
      
 getFirstPreferredLanguage(): string
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[System.getFirstPreferredLanguage](#getfirstpreferredlanguage9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[System.getFirstPreferredLanguage()](#getfirstpreferredlanguage9)替代。
      
 获取偏好语言列表中的第一个语言。
      
@@ -7742,7 +7742,7 @@ let firstPreferredLanguage: string = i18n.getFirstPreferredLanguage();
      
 unitConvert(fromUnit: UnitInfo, toUnit: UnitInfo, value: number, locale: string, style?: string): string
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[unitConvert](#unitconvert9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[unitConvert()](#unitconvert9)替代。
      
 将fromUnit的单位转换为toUnit的单位，并根据区域与风格进行格式化。
      
@@ -7786,7 +7786,7 @@ unitConvert(fromUnit: UnitInfo, toUnit: UnitInfo, value: number, locale: string,
      
 isDigit(ch: string): boolean
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[isDigit](#isdigit9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isDigit()](#isdigit9)替代。
      
 判断输入的字符是否是数字。
      
@@ -7818,7 +7818,7 @@ isDigit(ch: string): boolean
      
 isSpaceChar(ch: string): boolean
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[isSpaceChar](#isspacechar9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isSpaceChar()](#isspacechar9)替代。
      
 判断输入的字符是否是空格符。
      
@@ -7850,7 +7850,7 @@ isSpaceChar(ch: string): boolean
      
 isWhitespace(ch: string): boolean
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[isWhitespace](#iswhitespace9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isWhitespace()](#iswhitespace9)替代。
      
 判断输入的字符是否是空白符。
      
@@ -7882,7 +7882,7 @@ isWhitespace(ch: string): boolean
      
 isRTL(ch: string): boolean
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[isRTL](#isrtl9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isRTL()](#isrtl9)替代。
      
 判断输入的字符是否是从右到左语言的字符。
      
@@ -7914,7 +7914,7 @@ isRTL(ch: string): boolean
      
 isIdeograph(ch: string): boolean
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[isIdeograph](#isideograph9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isIdeograph()](#isideograph9)替代。
      
 判断输入的字符是否是表意文字。
      
@@ -7946,7 +7946,7 @@ isIdeograph(ch: string): boolean
      
 isLetter(ch: string): boolean
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[isLetter](#isletter9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isLetter()](#isletter9)替代。
      
 判断输入的字符是否是字母。
      
@@ -7978,7 +7978,7 @@ isLetter(ch: string): boolean
      
 isLowerCase(ch: string): boolean
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[isLowerCase](#islowercase9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isLowerCase()](#islowercase9)替代。
      
 判断输入的字符是否是小写字母。
      
@@ -8010,7 +8010,7 @@ isLowerCase(ch: string): boolean
      
 isUpperCase(ch: string): boolean
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[isUpperCase](#isuppercase9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[isUpperCase()](#isuppercase9)替代。
      
 判断输入的字符是否是大写字母。
      
@@ -8042,7 +8042,7 @@ isUpperCase(ch: string): boolean
      
 getType(ch: string): string
      
-从API version 8开始支持，从API version 9开始废弃，建议使用[getType](#gettype9)替代。
+从API version 8开始支持，从API version 9开始废弃，建议使用[getType()](#gettype9)替代。
      
 获取输入的字符的一般类别值。
      

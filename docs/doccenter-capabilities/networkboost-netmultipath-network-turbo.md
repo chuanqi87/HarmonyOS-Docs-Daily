@@ -85,7 +85,7 @@ Socket发起网络传输任务。
      []()[]()     
 #### [h2]开发步骤
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/hFslj6dhRfOa2HkT0qnwcg/zh-cn_image_0000002810364304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/1q8uNMVTSPGBW51cy_XnXg/zh-cn_image_0000002843858173.png)
     
     
      []()[]()     
@@ -616,7 +616,7 @@ export function setOffMultiPathStateChange() {
      []()[]()     
 #### [h2]开发步骤
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/MmD0WCnLRrmqdZewtixGcA/zh-cn_image_0000002838524201.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Y6vQtP_-Q5Gw8AkZz8RHKg/zh-cn_image_0000002843778193.png)
     
     
      []()[]()     

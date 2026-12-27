@@ -6,7 +6,7 @@
     
 网格容器中单项内容容器。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/aqZj07xNR1-GMXQp4JtYpg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/zMeMN0joT62TqI7NHz-qEw/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -229,7 +229,7 @@ forceRebuild(value: boolean)
      
 设置在触发组件build时是否重新创建此节点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/iLu-bAMsQ7ypctOG38ADDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/UOk0kFnNQbGtyx3pudKnaw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。GridItem会根据自身属性和子组件变化自行决定是否需要重新创建，无需设置。
       
@@ -359,7 +359,7 @@ GridItem样式枚举，用于定义GridItem的交互态样式。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/NWoOqIcKTQWeDEPK__St4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/E7C0wpqhTaqOmjZF3ytEhg/note_3.0-zh-cn.png)       
        
 GridItem焦点态样式设置：Grid组件需要设置4vp规格以上的内边距，用于显示GridItem的焦点框。
       
@@ -448,7 +448,7 @@ struct GridItemExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/hI-VHNeSTJiFm_AWsDbtSg/zh-cn_image_0000002810365724.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/llZBZY4fThylEIdx0REJ6g/zh-cn_image_0000002815739822.gif)
     
     
      []()[]()     
@@ -517,4 +517,4 @@ struct GridItemExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/NMOOKyK2SWuj2OO6KWWvxg/zh-cn_image_0000002838525623.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/x0dnd0-ERluNol_xYe0q5g/zh-cn_image_0000002815579852.png)

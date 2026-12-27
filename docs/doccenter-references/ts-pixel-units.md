@@ -6,7 +6,7 @@
     
 ArkUI为开发者提供4种像素单位，采用vp为基准数据单位。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/b-2ZIKj2Sm64lfA6pYYeqQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/MX6IiQCzQEiTIkWqzC3ZBw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -55,7 +55,7 @@ vp2px(value: number): number
      
 将vp单位的数值转换为以px为单位的数值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/a19tWCBSSF2MABtHOoGpxA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/bYgLZgK9Qc-UFm1MOSqXXA/note_3.0-zh-cn.png)       
        
 默认使用当前UI实例所在屏幕的虚拟像素比进行转换，UI实例不明确时，使用默认屏幕的虚拟像素比进行转换，可能导致转换后结果与预期不一致的情况。
        
@@ -105,7 +105,7 @@ px2vp(value: number): number
      
 将px单位的数值转换为以vp为单位的数值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/AvE1Ei6oQzmAgiZTf5JuhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/xrNgkdY5S8ys4GS1odv6Yg/note_3.0-zh-cn.png)       
        
 默认使用当前UI实例所在屏幕的虚拟像素比进行转换，UI实例不明确时，使用默认屏幕的虚拟像素比进行转换，可能导致转换后结果与预期不一致的情况。
        
@@ -155,7 +155,7 @@ fp2px(value: number): number
      
 将fp单位的数值转换为以px为单位的数值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/dTF9CzRLQyy6ncbCcyMjZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/NM5MLNCLRoS5z3IoPwoQRA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 18开始废弃，建议使用[fp2px](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#fp2px12)替代。
       
@@ -203,7 +203,7 @@ px2fp(value: number): number
      
 将px单位的数值转换为以fp为单位的数值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/kik-tyP7QOiKrRawKiL1PQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/tGuS2hm6T_WD1Fvmb5d8vQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 18开始废弃，建议使用[px2fp](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#px2fp12)替代。
       
@@ -251,7 +251,7 @@ lpx2px(value: number): number
      
 将lpx单位的数值转换为以px为单位的数值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/puo52y3yRuGZEp2kWHW_eA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/xx13cjhEQni3pB06PKM2Hg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 18开始废弃，建议使用[lpx2px](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#lpx2px12)替代。
       
@@ -299,7 +299,7 @@ px2lpx(value: number): number
      
 将px单位的数值转换为以lpx为单位的数值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/UBjP0ZfbQ_e9s1iCiTeQcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EFGj9613TsS4wbF_IVeUiQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 18开始废弃，建议使用[px2lpx](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#px2lpx12)替代。
       
@@ -425,4 +425,4 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/HmnCZAB6RxK8mCkHdF4m4g/zh-cn_image_0000002838526185.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/n1LOG4MITqa_oTYWeIYeew/zh-cn_image_0000002815580416.png)

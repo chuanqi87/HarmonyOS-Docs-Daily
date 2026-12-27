@@ -17,13 +17,13 @@
  
 时域可分层视频编码，是指能编码出时域分层码流的视频编码，下图展示了通过参考关系构建的4层时域分层码流结构。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/2BFPAqPaQXqfOMwgYor6uA/zh-cn_image_0000002838484373.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/B1X_GeiqRlGjA3mOob3nhA/zh-cn_image_0000002815578572.png)
  
 从高到低逐层丢弃部分层级的码流（丢弃顺序L3->L2->L1），能实现不同程度的帧率伸缩，以满足传输和解码能力的变化需求。
  
 如下图所示，这是上述4层时域分层码流结构丢弃L3后组成的新的码流结构，能在解码正常的情况下实现帧率减半的效果。其他层的丢弃同理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/5KIPdhzDTPu5o-TM58uewg/zh-cn_image_0000002810364446.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/wgp-oSSkQ--etHgYZkCl_A/zh-cn_image_0000002843858315.png)
  
   
 []()[]()
@@ -149,7 +149,7 @@
 - 
 全局时域可分层编码TGOP参考模式参数： 可选配置，影响非关键帧参考模式。包括相邻参考ADJACENT_REFERENCE、跨帧参考JUMP_REFERENCE和均匀分层UNIFORMLY_SCALED_REFERENCE。相邻参考相对跨帧参考拥有更好的压缩性能，跨帧参考相对相邻参考拥有更好的丢帧自由度，均匀分层模式丢帧后的码流分布更均匀，如不配置则使用默认值。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/dj1udQSUQGWxOG4Yahucnw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/OdmXr0H0S-GSIo3z1aEo0w/note_3.0-zh-cn.png) 
  
 均匀分层模式当前只支持TGOP为2或4。
   
@@ -159,15 +159,15 @@
  
 使用举例1：TGOP=4时的相邻参考模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/CorHnrjITOqjaBwyeA6KHw/zh-cn_image_0000002838524343.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/rqWPBl7ZQ7a2fj78G4mOYg/zh-cn_image_0000002843778335.png)
  
 使用举例2：TGOP=4时的跨帧参考模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/bl46rrlfQVeCi_kd1u0akA/zh-cn_image_0000002810524442.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/QxXKHOICRcSsC1Ffe3-87w/zh-cn_image_0000002815738544.png)
  
 使用举例3：TGOP=4时的均匀分层模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/m9Rs0SrpQOa3DA0f0SKt0A/zh-cn_image_0000002838484375.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/9GcZP8phRu-u-uxK2CQinw/zh-cn_image_0000002815578574.png)
  
   
 []()[]()

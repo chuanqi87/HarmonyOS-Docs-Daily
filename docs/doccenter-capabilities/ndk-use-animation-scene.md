@@ -11,7 +11,7 @@
      
 该示例主要演示了如何通过全局[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativeanimateapi-1#animateto)接口添加属性动画。NDK接口开发的UI界面挂载到ArkTS主页面的完整流程可参考[接入ArkTS页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-access-the-arkts-page)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/oz0v8A-vTzeMm8gHMo4KKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/HlV-lF8gTu-8XjRjoYAjdw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -140,7 +140,7 @@ update->callback = [](void *user) {
 animateApi->animateTo(context, option, update, completeCallback);
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/TQAt2NrrRAqiRqjAAIWCMw/zh-cn_image_0000002838483769.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/i2c6os_OR7Wqgp6WqfUvWQ/zh-cn_image_0000002815577968.gif)
       
      
     
@@ -290,7 +290,7 @@ void OnButtonShowClicked(ArkUI_NodeEvent *event)
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WBYVGOAuSJWiYpf-iFsw7Q/zh-cn_image_0000002810363842.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/FnEIZ3BKRyO1zp7tn1ey_g/zh-cn_image_0000002843857711.gif)
       
      
     
@@ -450,7 +450,7 @@ void OnImageTransitionClicked(ArkUI_NodeEvent *event)
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/y4MyE81GSpqM01I8ZUOIjg/zh-cn_image_0000002838523739.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/3fkWj2JyTFOEsm-wjBvclw/zh-cn_image_0000002843777729.gif)
       
      
     
@@ -569,7 +569,7 @@ column->AddChild(textNode);
 column->AddChild(button);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/2K6CHGJKSKiS31MdTdfdMQ/zh-cn_image_0000002810523838.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wfu8Q38KSFGylnjk107mDw/zh-cn_image_0000002815737940.gif)
     
     
      []()[]()     
@@ -789,4 +789,4 @@ std::shared_ptr<ArkUIBaseNode> CreateAnimator()
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/1J142gsLRdKXPhWNcwt8eQ/zh-cn_image_0000002838483771.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/DjOu-fVbR7u8XDyCLrHdJg/zh-cn_image_0000002815577970.gif)

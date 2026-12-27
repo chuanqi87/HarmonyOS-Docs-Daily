@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/tWFFZau2T6ezArfXrJfqdA/zh-cn_image_0000002810364242.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/SCFiSs0KTZ2rL4UaPl1E2Q/zh-cn_image_0000002843858111.jpg)
     
     
      []()[]()     
@@ -53,15 +53,15 @@
      
 图1 无翻页密码认证
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_wkDT2BARxyxNtWriKPYgw/zh-cn_image_0000002838524139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/lLefWhY7QJOzHhLehhAZ5g/zh-cn_image_0000002843778131.png)
      
 图2 翻页密码认证-1
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ISJ1v8kDSESq2DnYy-Wb0g/zh-cn_image_0000002810524238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3iam8ySfSWWlWBiF7COeZQ/zh-cn_image_0000002815738340.png)
      
 图3 翻页密码认证-2
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QAP3RK9iSJmpTRWDm_FG3A/zh-cn_image_0000002838484171.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/BjTxcE62QKWlliDUJV4P_w/zh-cn_image_0000002815578370.png)
      
 交易信息格式说明如下：
      
@@ -79,7 +79,7 @@
        
 如当交易信息为“收款户名：王**|1”，表示key为“收款户名”， value为“王**”，flag为1，该内容若超过一行则截断显示。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/eNW4XCZZQba1dBWPMLI-og/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bl_fpMPwRG-TonrOxETJZg/note_3.0-zh-cn.png)         
          
           
 -            
@@ -115,7 +115,7 @@
      
 如图为PC端使用数字盾密码进行交易认证时对应的TUI界面示例。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/5sh4J4b2QI6FhF4pnLlrxA/zh-cn_image_0000002810364244.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/xpe3hcNOQfmDs6GPLT0pBw/zh-cn_image_0000002843858113.png)
      
 PC场景数字盾规格说明如下：
      
@@ -178,7 +178,7 @@ import { util } from '@kit.ArkTS';
 -        
 参考密钥管理服务提供的[签名/验签指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification-arkts)，初始化签名会话。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/pP7U4WxMSb-qj1vo4Io3Tg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Jd4m4N40Rqy5kLa3owaO_w/note_3.0-zh-cn.png)         
          
           
 - 设置签名密钥时密钥属性集合中需要指定tag: huks.HuksTag.HUKS_TAG_KEY_SECURE_SIGN_TYPE值为huks.HuksSecureSignType.HUKS_SECURE_SIGN_WITH_AUTHINFO，即可对附加的交易信息做签名认证。
@@ -245,7 +245,7 @@ async ContentVerifyByPwd(indata: string, challenge: Uint8Array,
 -        
 参考密钥管理服务提供的[针对携带认证信息的签名/验签指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification-arkts#eccsha256携带认证信息的签名类型), 对交易信息authToken数据进行签名验证，并结束会话。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/LZ7acYfFRx-PMhla3ElxDg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/GDQC8ndYTeOihDdrX4I3HQ/note_3.0-zh-cn.png)         
          
 需要注意的是，在交易认证过程中输入的交易信息格式如下：
          

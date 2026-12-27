@@ -8,7 +8,7 @@ ChipGroupV2组件提供操作块群组容器，支持单选或多选、自定义
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以更灵活地控制组件的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/xoXs57_UTPm6LXi32IjYlw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/K9oRza2LRwe0XBS58PF7MA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -333,7 +333,7 @@ ChipV2文本属性。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/YWTgajlmT7qTHVykXQJArA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/_7XpXevgSbiWniQ3OLUROw/note_3.0-zh-cn.png)       
        
         
 - 如果需要在显示后缀图标（suffixIcon或suffixSymbolIcon）的同时支持关闭功能，建议在suffixIcon或suffixSymbolIcon的点击事件中实现删除逻辑，或使用其他交互方式替代。
@@ -1307,7 +1307,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/HDS3CAvITFqOyfFmMTYYgg/zh-cn_image_0000002810366220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/n0dnd7SyTQyHX9KCGWoDiA/zh-cn_image_0000002815740320.png)
     
     
      []()[]()     
@@ -1407,7 +1407,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/R5fdX-Y-QSyNFYzV0alWkA/zh-cn_image_0000002838526119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VyKQ5MePSAepMAnfpEIFwQ/zh-cn_image_0000002815580348.png)
     
     
      []()[]()     
@@ -1511,7 +1511,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/_oLgWCUgQk-VLf38H3LAiA/zh-cn_image_0000002810526216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/QF68sTFKQQuiKACMAKFmhg/zh-cn_image_0000002843860091.png)
     
     
      []()[]()     
@@ -1590,7 +1590,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/u5JdUQFMS7e7z6zbKz2ERQ/zh-cn_image_0000002838486149.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/gD7RGTD4TOq38tCQZq70BQ/zh-cn_image_0000002843780111.gif)
     
     
      []()[]()     
@@ -1683,4 +1683,4 @@ struct Index {
      
 该示例配图为高算力设备强档效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/sVV6_iywSTqZ-aD8j8hWYg/zh-cn_image_0000002810366222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/7sE0LLofQAeDxqGqqSxtDg/zh-cn_image_0000002815740322.png)

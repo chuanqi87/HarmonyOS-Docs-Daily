@@ -9,7 +9,7 @@
 []()[]()
 #### 展示效果
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/oqMcpFj7T1y_Rgz38G6hVQ/zh-cn_image_0000002763167871.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Zv7DG5s8R76btQFPyJ6ZLg/zh-cn_image_0000002763167871.png)
  
  
 []()[]()
@@ -31,13 +31,13 @@
 - 进入“内容创作管理”页面后，点击“内容创作管理 > 内容管理”。
 
 - 点击右上角“发布”，进入内容编辑页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/lr40qb_rT0Cylqzto1WArQ/zh-cn_image_0000002739735972.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/bGORJ2pRQWWBP9pZiz805g/zh-cn_image_0000002739735972.png)
  
 
 - 在内容编辑界面进行内容创作。
 
 - 发文章
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-PTAJpTLTKCCkr7b_tu24w/zh-cn_image_0000002697101262.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/KgEncuc9SDKB8yiOs-sz4g/zh-cn_image_0000002697101262.png)
   
 
 
@@ -65,15 +65,15 @@ Harmony 4.0及以下版本游戏中心客户端暂不支持展示以下功能：
 使用编辑器进行内容主体撰写。最多10000个字符。右侧可预览查看内容展示效果。支持如下功能组件：
  
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/foFQ8Jy0Tt6vJbnKTQ4ShA/zh-cn_image_0000002726860597.png) 游戏组件：支持通过AppId搜索游戏插入正文。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/SW6Br7zcSaOV_NytFl-u2g/zh-cn_image_0000002726860597.png) 游戏组件：支持通过AppId搜索游戏插入正文。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/DZ-pvcpEQTO9EAFDzbYEew/zh-cn_image_0000002697261158.png) 插入活动：支持通过活动ID在正文中插入活动。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/BskOwjafQB-sD2DXQTpOEQ/zh-cn_image_0000002697261158.png) 插入活动：支持通过活动ID在正文中插入活动。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/I8e9zNljTkqoUoMnNIgwng/zh-cn_image_0000002726980557.png) 插入投票：支持添加文字类型、图片类型或帖子类型投票。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/EXvdGf7eS_G9ezXR8bBvnA/zh-cn_image_0000002726980557.png) 插入投票：支持添加文字类型、图片类型或帖子类型投票。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/fdg_MCulQwaWzshs41P6Wg/zh-cn_image_0000002697101268.png) 插入话题：支持搜索已有话题或新建话题插入正文。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/qVziDVRSRleo_bdQyv3EGA/zh-cn_image_0000002697101268.png) 插入话题：支持搜索已有话题或新建话题插入正文。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/nx4j2Pz7SBqUWjPCj9Iy_w/zh-cn_image_0000002726860601.png) 导入：支持选择docx类型文档导入内容到正文中。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Vy7CWNFVQyatxe3d9stDaw/zh-cn_image_0000002726860601.png) 导入：支持选择docx类型文档导入内容到正文中。
 
  
  说明： 
@@ -131,7 +131,7 @@ Harmony 4.0及以下版本游戏中心客户端暂不支持展示以下功能：
  
 
 - 发视频
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ij1aCkLbS720Az3iHzzGLA/zh-cn_image_0000002697261164.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/prfxvuAPTMWrvX658TVDxg/zh-cn_image_0000002697261164.png)
   
 
 
@@ -225,7 +225,7 @@ Harmony 4.0及以下版本游戏中心客户端暂不支持展示以下功能：
  
 
 - 发动态
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/U8sPVlQcT2O79-4dTqmRsA/zh-cn_image_0000002726980563.png) 
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/XZ3j1jSLSUGLAAH3MTC_3g/zh-cn_image_0000002726980563.png) 
 
 
  | 
@@ -305,4 +305,4 @@ Harmony 4.0及以下版本游戏中心客户端暂不支持展示以下功能：
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击首页上方的搜索按钮，在搜索栏中搜索“内容管理”，点击进入“内容创作管理 > 内容管理”页面。
 
 - 页面展示已创建的内容列表，可切换页签查看动态、文章和视频内容。点击操作列的“编辑”和“删除”可对内容进行二次编辑或删除操作。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/bQorwscJTSG3y0mVjC8Sbw/zh-cn_image_0000002739895872.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/11lTtcawSCeGSetH6LshQQ/zh-cn_image_0000002796307894.png)

@@ -65,7 +65,7 @@ try {
      
 应用需要为用户创建数字身份时，可以使用数字身份服务创建及使用与用户DID关联的密钥、导入用户DID文档等信息至设备。创建数字身份后，应用可基于用户DID标识为用户颁发凭证，并使用用户DID密钥对数据签名授权。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/CjpQ1VEATI-BIWTDFoITGw/zh-cn_image_0000002810524258.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/AKXQlJAeSZyFq8V8tFT81w/zh-cn_image_0000002815738360.png)
      
 流程说明：
      
@@ -87,7 +87,7 @@ try {
      
 应用为用户颁发数字身份凭证（例如教师凭证等），可以使用数字身份服务将数字身份凭证导入至设备安全存储，用于后续便携出示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/M-yZuQ1mRFy8-2gY1YXN_w/zh-cn_image_0000002838484191.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/99XgkpOhQVeJlE1UjLvJjw/zh-cn_image_0000002815578390.png)
      
 流程说明：
      
@@ -105,7 +105,7 @@ try {
      
 应用作为验证方，需要请求用户的数字身份凭证用于验证用户身份或者发放相应权益时，可以使用数字身份服务请求获取用户凭证，用户确认出示的凭证及披露的属性字段后，数字身份服务会将凭证出示到验证方应用。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/dMEYZWItTL6kqh8XbYNMnQ/zh-cn_image_0000002810364264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/3z2K2-N9SLqQg-_ysBVWxQ/zh-cn_image_0000002843858133.png)
      
 流程说明：
      

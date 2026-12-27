@@ -6,7 +6,7 @@
     
 在投播建立后，调用[avSession.getAVCastController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#getavcastcontroller10)后，返回会话控制器实例。控制器可查看会话ID，并可完成对会话发送命令及事件，获取会话元数据，播放状态信息等操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PzQRPkB_Tcelf5s6XijK_Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/onv0GXr5Q6CkglcCX7-eNA/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -214,9 +214,9 @@ getRecommendedResolutionLevel(decoderType: DecoderType): Promise<ResolutionLevel
 示例：
      
 ```ts
-let decoderType = avSession.DecoderType.OH_AVCODEC_MIMETYPE_VIDEO_AVC;
+let decoderType: avSession.DecoderType = avSession.DecoderType.OH_AVCODEC_MIMETYPE_VIDEO_AVC;
 avCastController.getRecommendedResolutionLevel(decoderType).then((resolutionLevel: avSession.ResolutionLevel) => {
-  console.info('Succeeded in getting recommended resolution level.');
+  console.info(`Succeeded in getting recommended resolution level, resolutionLevel: ${resolutionLevel}`);
 }).catch((err: BusinessError) => {
   console.error(`Failed to get recommended resolution level, code: ${err.code}, message: ${err.message}`);
 });
@@ -642,7 +642,7 @@ start(item: AVQueueItem, callback: AsyncCallback<void>): void
      
 启动播放某个媒体资源。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/NnnlDIBQTZSY3eU3B_ny_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/1eOl6IHHSQCog_i2wIKD3g/note_3.0-zh-cn.png)       
        
 在音视频投播场景下，当应用程序顺序调用[prepare](#prepare10)和start接口，且assetId不变时，如果prepare已经传入有效的mediaUri或fdSrc，则start接口将复用prepare阶段的完整的AVMediaDescription对象信息。
       
@@ -717,7 +717,7 @@ start(item: AVQueueItem): Promise<void>
      
 启动播放某个媒体资源。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/GFeMoMfaTfCyBB7vZBq8yA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/vOSpxY4eRIa1BQNZmK3D8w/note_3.0-zh-cn.png)       
        
 在音视频投播场景下，当应用程序顺序调用[prepare](#prepare10)和start接口，且assetId不变时，如果prepare已经传入有效的mediaUri或fdSrc，则start接口将复用prepare阶段的完整的AVMediaDescription对象信息。
       
@@ -1269,7 +1269,7 @@ on(type: 'mediaItemChange', callback: Callback<AVQueueItem>): void
      
 ```ts
 avCastController.on('mediaItemChange', (item: avSession.AVQueueItem) => {
-  console.info(`on mediaItemChange state : ${item.itemId}`);
+  console.info(`on mediaItemChange, itemId : ${item.itemId}`);
 });
 ```
     
@@ -1537,7 +1537,7 @@ on(type: 'requestPlay', callback: Callback<AVQueueItem>): void
      
 ```ts
 avCastController.on('requestPlay', (item: avSession.AVQueueItem) => {
-  console.info(`on requestPlay state : ${item.itemId}`);
+  console.info(`on requestPlay, itemId : ${item.itemId}`);
 });
 ```
     
@@ -2002,8 +2002,8 @@ on(type: 'error', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('error', (error: BusinessError) => {
-  console.error(`error happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`error happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
     
     
@@ -2225,8 +2225,8 @@ on(type: 'castControlGenericError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlGenericError', (error: BusinessError) => {
-  console.error(`castControlGenericError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlGenericError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
     
     
@@ -2349,8 +2349,8 @@ on(type: 'castControlIoError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlIoError', (error: BusinessError) => {
-  console.error(`castControlIoError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlIoError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
     
     
@@ -2449,8 +2449,8 @@ on(type: 'castControlParsingError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlParsingError', (error: BusinessError) => {
-  console.error(`castControlParsingError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlParsingError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
     
     
@@ -2551,8 +2551,8 @@ on(type: 'castControlDecodingError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlDecodingError', (error: BusinessError) => {
-  console.error(`castControlDecodingError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlDecodingError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
     
     
@@ -2647,8 +2647,8 @@ on(type: 'castControlAudioRendererError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlAudioRendererError', (error: BusinessError) => {
-  console.error(`castControlAudioRendererError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlAudioRendererError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
     
     
@@ -2757,8 +2757,8 @@ on(type: 'castControlDrmError', callback: ErrorCallback): void
 import { BusinessError } from '@kit.BasicServicesKit';
 
 avCastController.on('castControlDrmError', (error: BusinessError) => {
-  console.error(`castControlDrmError happened, error code: ${error.code}, error message : ${error.message}.`)
-})
+  console.error(`castControlDrmError happened, error code: ${error.code}, error message : ${error.message}.`);
+});
 ```
     
     

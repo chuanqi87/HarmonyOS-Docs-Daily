@@ -6,7 +6,7 @@
     
 ListItem用于展示列表中的具体列表项，支持设置划出菜单、选中状态、鼠标框选和卡片样式等能力，必须配合List组件使用，适用于需要在列表中展示内容并对单个列表项进行交互操作（如滑动删除、选中标记）的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/DzQKeN60TzGr1B21pAARxA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/p2J-QZ4tT7SV7qCkLuZJYQ/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -65,7 +65,7 @@ ListItem(value?: string)
      
 创建ListItem组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/VCkRoWrMR-asoY26plU5bg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/68zYOUjrTvm63NiQbXq5Fw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 10开始废弃。建议使用[ListItem10+](#listitem10)替代。
       
@@ -99,7 +99,7 @@ sticky(value: Sticky)
      
 设置ListItem吸顶效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Nd6X8hqXSUWnvSpZlBrTWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/icthVlUnRgCtADmuTpoccA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[sticky](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#sticky9)替代。
       
@@ -129,7 +129,7 @@ editable(value: boolean | EditMode)
      
 设置当前ListItem元素是否可编辑，进入编辑模式后可删除或移动列表项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/3ZopJxXhRH-3kwIfiL0yIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/tleK3KXHQTWy1i-7LMuRcg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。无替代接口。
       
@@ -241,7 +241,7 @@ swipeAction(value: SwipeActionOptions)
      
 ListItem吸顶效果枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/V7rf5KSaRCqx2RsD4jLpCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/fj1IxAgdQRWtQd0UxZqyng/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用List组件的[StickyStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#stickystyle9枚举说明)替代。
       
@@ -267,7 +267,7 @@ ListItem吸顶效果枚举。
      
 ListItem元素编辑模式枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/9pnBSJYKTfWxsmO1A61ONg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/e-lU1_YWRIuELC5EmGr-Yw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。无替代接口。
       
@@ -615,7 +615,7 @@ expand(node: FrameNode, direction: ListItemSwipeActionDirection): void
      
 展开指定ListItem的划出菜单。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/JFldyIvJRySyeUqNkTToig/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/gGLW3Yw_S3qRcMQm0QsCkg/note_3.0-zh-cn.png)       
        
         
 - 如果List组件cachedCount属性show参数设置为true，List显示区域外已预加载完成的ListItem支持展开，否则List显示区域外节点不支持展开。
@@ -775,7 +775,7 @@ struct ListItemExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/vNLWaF-ZRGaVICRi7msfBQ/zh-cn_image_0000002838525603.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/WNFKZp5MQmSkLaVa4CCjGg/zh-cn_image_0000002815579832.gif)
     
     
      []()[]()     
@@ -859,7 +859,7 @@ struct ListItemExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Eebr3MFSSxi2-uNUSCsejA/zh-cn_image_0000002810525700.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FkD3C28KR3i1u_wVatr0RQ/zh-cn_image_0000002843859575.gif)
     
     
      []()[]()     
@@ -903,7 +903,7 @@ struct ListItemExample3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Gs69qZhBQtWnX-WgdKJ9Zg/zh-cn_image_0000002838485633.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/_tTcGIrLQ4S-7bDtlJDWGw/zh-cn_image_0000002843779595.jpeg)
     
     
      []()[]()     
@@ -1026,7 +1026,7 @@ struct ListItemExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gN3qfdZXQI2r7gBA0v9Wzg/zh-cn_image_0000002810365706.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/3O6dIBgDRjep8FgMDvjJlA/zh-cn_image_0000002815739804.gif)
     
     
      []()[]()     
@@ -1127,4 +1127,4 @@ struct ListItemExample5 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/5ykhdEpDRNqOJPcKkVtzgA/zh-cn_image_0000002838525605.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/GOhew1BgQ3ic1pe8etcS5g/zh-cn_image_0000002815579834.gif)

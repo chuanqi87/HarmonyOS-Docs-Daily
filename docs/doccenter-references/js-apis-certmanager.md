@@ -8,7 +8,7 @@
     
 可用于校验应用服务器的HTTPS证书链、通过双向HTTPS登录网站或应用服务器。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/1siUtkELQmKIhDiu5tXO4A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/5Gq5M3PCTnWOHUBGdO6wVg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -1013,7 +1013,7 @@ installUserTrustedCertificate(certificate: CertBlob): Promise<CMResult>
      
 起始版本： 26.0.0
      
-需要权限： ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT
+需要权限： ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT或ohos.permission.ACCESS_USER_TRUSTED_CERT（该权限仅系统应用可申请）
      
 系统能力： SystemCapability.Security.CertificateManager
      
@@ -1097,7 +1097,7 @@ installUserTrustedCertificateSync(cert: Uint8Array, certScope: CertScope): CMRes
      
 安装用户CA证书。
      
-需要权限： ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT
+需要权限： ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT或ohos.permission.ACCESS_USER_TRUSTED_CERT（该权限仅系统应用可申请）
      
 系统能力： SystemCapability.Security.CertificateManager
      
@@ -1176,7 +1176,7 @@ uninstallUserTrustedCertificateSync(certUri: string) : void
      
 卸载用户CA证书。
      
-需要权限： ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT
+需要权限： ohos.permission.ACCESS_ENTERPRISE_USER_TRUSTED_CERT或ohos.permission.ACCESS_USER_TRUSTED_CERT（该权限仅系统应用可申请）
      
 系统能力： SystemCapability.Security.CertificateManager
      

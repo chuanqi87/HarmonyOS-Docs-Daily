@@ -6,7 +6,7 @@
     
 设置组件在不同状态下的样式，适用于需要根据各种交互状态动态切换组件样式的场景，帮助开发者统一管理组件状态样式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Ercmd1r1RQ2m3IDWvAD65Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/MlRzFrOoRHSh9QR1vs6zlA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -43,7 +43,7 @@ stateStyles(value: StateStyles): T
      
 设置组件不同状态的样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/BOtskvRMQoKYu10vraMsAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/1fOsG7CKRMKXMyVC2nzCmg/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -328,7 +328,7 @@ struct StyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/64TtsIxlQlWxdSXOtgHigg/zh-cn_image_0000002838485551.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rOENFZkbRQeNiZDZRGPTjg/zh-cn_image_0000002843779513.gif)
     
     
      []()[]()     
@@ -396,7 +396,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8MLj62P1QnCzoRlEGyWQqQ/zh-cn_image_0000002810365624.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/8k3254tWQee9t3jEYPiAhA/zh-cn_image_0000002815739722.gif)
     
     
      []()[]()     
@@ -459,4 +459,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Bjr670IRRVeTyr7btE6UEw/zh-cn_image_0000002838525523.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Lo4y7XniSiSTlCVan5R3yg/zh-cn_image_0000002815579752.gif)

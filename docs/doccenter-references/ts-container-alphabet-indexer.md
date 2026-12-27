@@ -6,7 +6,7 @@
     
 可以与容器组件联动用于按逻辑结构快速定位容器显示区域的组件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/c1pL6ldnRc-uQ_zwVUFClQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/gVzQ4NxRTLuf5GnrBgGcpA/note_3.0-zh-cn.png)      
       
 该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -45,7 +45,7 @@ AlphabetIndexer(options: AlphabetIndexerOptions)
      
 用于设置索引条参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/OfgFb-sUSCyHEH0UMYYR0A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Cg9YlOYZR2KrOUGZ8OC2Pw/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -655,7 +655,7 @@ autoCollapse(value: boolean)
      
 如果索引项第一项不为“#”，当所有索引项数量 <= 9时，选择全显示模式；9 < 所有索引项数量 <= 13时，根据索引条高度自适应选择全显示模式或者短折叠模式；所有索引项数量 > 13时，根据索引条高度自适应选择短折叠模式或者长折叠模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/OZ___02nQ9WNdSFTxfKQYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Yppzsk2QSRGCxhpazyj5BQ/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -905,7 +905,7 @@ onSelected(callback: (index: number) => void)
      
 索引项选中事件，回调参数为当前选中项索引。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Efk3F6erTU2RuXuT0zR9hw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/z9piOi48RrG7C-1pR_3j1w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 8开始废弃，建议使用[onSelect](#onselect8)替代。
       
@@ -1191,7 +1191,7 @@ struct AlphabetIndexerSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/tKpJo-yzQXmtdiATrqHOtw/zh-cn_image_0000002810366026.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/_XjVaKdHSjWeNeIkwH3RaQ/zh-cn_image_0000002815740124.gif)
     
     
      []()[]()     
@@ -1335,7 +1335,7 @@ struct AlphabetIndexerSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/WFHYlBNySSCl5V-pM0wndg/zh-cn_image_0000002838525925.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/dj6l3o4tSNuc2ItETjyk4A/zh-cn_image_0000002815580154.gif)
     
     
      []()[]()     
@@ -1468,7 +1468,7 @@ struct AlphabetIndexerSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/pBJ_tUVkSFCg36DdpUstWA/zh-cn_image_0000002810526022.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/wjITwEIaRMCDrfi9GkI6Qw/zh-cn_image_0000002843859897.gif)
     
     
      []()[]()     
@@ -1588,4 +1588,4 @@ struct AlphabetIndexerSample {
                
           | 效果对比          | 未设置系统材质时          | 设置系统材质后        
                       
-          | 示例图          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/XUQPvz0rRU25yEqe31oDTA/zh-cn_image_0000002838485955.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/vqqm-6atQ2yWJMzDBSrMtQ/zh-cn_image_0000002810366028.gif)
+          | 示例图          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ZIWqBxK_QIS_V5Msl_zviA/zh-cn_image_0000002843779917.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/CaTzH5miS9q2-w9EeThQaA/zh-cn_image_0000002815740126.gif)

@@ -156,7 +156,7 @@ OH_UdsPlainText_Destroy(plainText2);
       
 - 创建fileUri类型的数据结构。
       
-- 设置fileUri中的URL和描述信息。
+- 设置fileUri中的URL和文件类型信息。
       
 - 创建OH_UdmfRecord对象，并向OH_UdmfRecord中添加fileUri类型数据。
       

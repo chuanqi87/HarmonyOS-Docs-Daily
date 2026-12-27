@@ -19,7 +19,7 @@
      
 在应用中创建手写功能界面，效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kJ3ZIW4aQN25Zk3gp-aFmA/zh-cn_image_0000002810524356.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Ogic4NKtQTGvynO27wRmoA/zh-cn_image_0000002815738458.png)
      
       
 -        
@@ -39,7 +39,7 @@ Pen Kit手写套件仅支持上下滑动，不支持左右滑动。
      []()[]()     
 #### 开发流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/a9S6QUd_RxSL7slRYTTxhQ/zh-cn_image_0000002838484289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/YkFVknddSQ6PsTBTQZWBTg/zh-cn_image_0000002815578488.png)
     
     
      []()[]()     

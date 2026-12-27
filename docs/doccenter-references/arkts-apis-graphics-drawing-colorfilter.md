@@ -6,7 +6,7 @@
     
 颜色滤波器。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/vtG6nqCSTY6UB-KMq-TC4A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/lS7OD3XnTEmwWUkbuPb7RA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -367,7 +367,7 @@ static createLightingColorFilter(mutColor: common2D.Color | number, addColor: co
      
 ```ts
 import { common2D, drawing } from '@kit.ArkGraphics2D';
-let mulColor : common2D.Color = { alpha: 0, red: 0, green: 0, blue: 20 };
+let mutColor : common2D.Color = { alpha: 0, red: 0, green: 0, blue: 20 };
 let addColor : common2D.Color = { alpha: 0, red: 0, green: 0, blue: 125 };
-let colorFilter = drawing.ColorFilter.createLightingColorFilter(mulColor, addColor);
+let colorFilter = drawing.ColorFilter.createLightingColorFilter(mutColor, addColor);
 ```

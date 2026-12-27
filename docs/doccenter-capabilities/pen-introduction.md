@@ -37,7 +37,7 @@ Pen Kit（手写笔服务）是华为提供的一套手写套件，提供笔刷�
 - 其他功能：撤销、重做、禁止手指书写。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/RO887ry1T_e532uLwrZKAA/zh-cn_image_0000002810524354.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/yovyEmC-T3m8a0NAIIGTBw/zh-cn_image_0000002815738456.png)
   
 
  
@@ -47,7 +47,7 @@ Pen Kit（手写笔服务）是华为提供的一套手写套件，提供笔刷�
 
 根据书写轨迹预测报点提前进行绘制，提高手写跟手性，手写套件已默认开启报点预测，您也可以在应用中单独集成报点预测功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/QTYFoc18Ruq3muarpKIzaw/zh-cn_image_0000002838484287.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/KeRNj2BISPm2KW2vFcQhNQ/zh-cn_image_0000002815578486.png)
  
   
 []()[]()
@@ -69,7 +69,7 @@ Pen Kit（手写笔服务）是华为提供的一套手写套件，提供笔刷�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/eV__IAXdR_WIbXeaLDuXRA/zh-cn_image_0000002810364360.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/O4mHBTCpTZ2HCWu0-C5hZA/zh-cn_image_0000002843858229.png)
  
   
 []()[]()
@@ -77,7 +77,7 @@ Pen Kit（手写笔服务）是华为提供的一套手写套件，提供笔刷�
 
 提供全屏取色基础能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2HFyj7r0TC-JkrXmyEnevA/zh-cn_image_0000002838524257.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9QpwqSFpQBGKEhFZ-rtNVw/zh-cn_image_0000002843778249.png)
  
   
 []()[]()

@@ -11,13 +11,13 @@
      
 当应用启动完成或用户在应用中主动检查应用新版本时，开发者可以通过本服务，来查询应用是否有可更新的版本。如果存在可更新版本，您可以通过本服务为用户显示更新提醒。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/rgR-lmV-T_G1Y5I044iqQg/zh-cn_image_0000002810524748.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/NSqBtj9oSXektT-IOi-Fsg/zh-cn_image_0000002815738850.png)
     
     
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/TUj2FDOqTl23vTC5TQkTyQ/zh-cn_image_0000002838484681.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/mgv-NNVzSIev6oMJqbbOeg/zh-cn_image_0000002815578880.png)
      
       
 -        
@@ -117,7 +117,7 @@ try {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Lo3ttLTCQBuiFRUtZ60L3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/LHehObTpRAinTGtWZWHNxw/note_3.0-zh-cn.png)       
        
         
 -          

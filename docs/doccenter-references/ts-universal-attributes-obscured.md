@@ -6,7 +6,7 @@
 
 用于对组件内容进行隐私遮罩处理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/O1KiDEe7TNySbsFLNaK81Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/VLun3TH2SfG7PrlncOx8GQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -109,4 +109,4 @@ struct ObscuredExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/RACrnhoJRLOMa5QZVsIAOg/zh-cn_image_0000002838525459.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/nILCcAsMS3K-BSc6qGctBw/zh-cn_image_0000002815579688.png)

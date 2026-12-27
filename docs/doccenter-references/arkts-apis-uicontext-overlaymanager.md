@@ -6,7 +6,7 @@
 
 提供绘制浮层的能力。OverlayManager支持通过配置浮层层级、显示顺序、显示模式等方式管理浮层节点，适用于需要在Page页面之上但Dialog、Popup、Menu等之下的长时间显示的浮层场景，为开发者提供灵活的浮层管理能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/TnPdSwnCR_-Dp8e_GiVsGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/WIG3DGR5Rv2bn-R7cMhHyA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -328,7 +328,7 @@ struct OverlayExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/dFbtbA8ySkK5UlmCIjF0qA/zh-cn_image_0000002838525359.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/e05z51usQQuvOikdwKCn2Q/zh-cn_image_0000002815579588.gif)
  
   
 []()[]()
@@ -449,7 +449,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/JIeSiy6TSEu2Tdxorq1QDg/zh-cn_image_0000002810525456.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/eRmehu2aTU2CupOL3OASvw/zh-cn_image_0000002843859331.gif)
  
   
 []()[]()

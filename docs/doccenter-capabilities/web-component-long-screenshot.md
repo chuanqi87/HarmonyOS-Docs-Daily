@@ -15,7 +15,7 @@ Web组件的长截图功能可以对网页内容进行截图，旨在为用户�
 
 点击“一键截图”按钮即可完成整个网页的长截图，并可将截图保存至相册。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/KPBCD8NRQxObRnzSevTM-g/zh-cn_image_0000002810364032.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/wG8VIpE0QkGyuZi56mknTA/zh-cn_image_0000002843857901.gif)
  
   
 []()[]()
@@ -121,7 +121,7 @@ async webSnapshot() {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-ffxNqWESkaPe6jLJuO4xg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/pSsAbHhVTsm2LEUkro8irQ/note_3.0-zh-cn.png) 
  
 加载网络html文件时，需要在entry/src/main路径下的module.json5中配置网络权限。示例代码如下所示：
   

@@ -6,7 +6,7 @@
 
 请参考“[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)”章节，创建应用、使用DevEco Studio创建应用工程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/NaXDIK29TSKBSM1RH8U6_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/kSqJXarESbmp5VFCv35rAg/note_3.0-zh-cn.png) 
  
 如需申请华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表、获取用户风险等级权限，则需按照以下步骤完成权限申请，否则可跳过本章节。
   
@@ -17,7 +17,7 @@
 
 申请权限前请参考表1，了解账号权限支持的能力和使用条件，并根据表2、表3、表4、表5、表6、表7完成自检，确认您的应用类型、设备类型、开发者类型等是否符合申请条件，不符合条件的申请将被驳回。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/CMRczn7pRhaahLONyNl0Ew/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/sYFDQcGHTNiptKfiiVy-qQ/note_3.0-zh-cn.png) 
  
 华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表、获取用户风险等级权限，仅支持企业开发者申请，不支持个人开发者申请。个人开发者可使用[华为账号登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-unionid-login-button)或[静默登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-silent-login)实现登录，无需申请权限。
   
@@ -157,13 +157,13 @@
 - 
 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择需要申请对应权限的 HarmonyOS 应用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/a3wawEruRSijhdwsJIUbSw/zh-cn_image_0000002810364710.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/e9FaZPq3TESDZ5tfozq9XQ/zh-cn_image_0000002843858579.png)
   
 
 - 
 在“开放能力管理”中，选择想要申请的账号权限，并点击“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/0JUg1i3CTxSM5I9ZMXTpZw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/DK2ZSUAVQRmbC5N-uo5qMA/note_3.0-zh-cn.png) 
  
 权限申请入口目前仅对企业开发者开放，个人开发者不可见。个人开发者可使用[华为账号登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-unionid-login-button)或[静默登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-silent-login)实现登录，无需申请权限。
   
@@ -171,15 +171,15 @@
   
 图示仅为示例，不同应用类型展示不同权限，请以实际页面显示为准。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/vB-l3OjiQbmRJ5wncfd10Q/zh-cn_image_0000002838524607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/4tSlyRbfT3GAUVIVaD2aqQ/zh-cn_image_0000002843778599.png)
   
 
 - 
 点击申请后，请根据应用实际情况填写“申请原因”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/XctHMwTaSXmv_iqLN5mcKQ/zh-cn_image_0000002810524706.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Q9L15LKSRlyBdO9q-JaReQ/zh-cn_image_0000002815738808.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/pYeqqTA2RRCB5l-8vldryg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/UmMyIusFQiWcTGLEfFDvlA/note_3.0-zh-cn.png) 
  
 申请原因填写模板：
   
@@ -263,7 +263,7 @@
 - 
 提交申请成功后，自动跳转到互动中心，提示等待审核。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/tyd_DJR6QF-l9KfS5IOVgw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/z_eSi7aXTJmmYQHK-HizPw/note_3.0-zh-cn.png) 
  
 3个工作日内审核结果会通过站内消息的形式发送到[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)，请注意查收。
   
@@ -277,14 +277,14 @@
   
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8ScibTWMQvCeH4vmYQWmSg/zh-cn_image_0000002838484639.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/AiI4YStpTnuWIsSq0jrP9Q/zh-cn_image_0000002815578838.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/uKwy3HWlSs-6SCCEsLNC2w/zh-cn_image_0000002810364712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/HzSX3e3YRjibn-dN3aXGBA/zh-cn_image_0000002843858581.png)
   
 
 - 
 权限申请结果及失败原因请在HarmonyOS 开发者中心的[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage/application)中查看。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/CDcvatWGSda30QP3TmTPIw/zh-cn_image_0000002838524609.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/NseDaOVlS4eaq7zIN88XLQ/zh-cn_image_0000002843778601.png)
