@@ -19,7 +19,7 @@
  
 ④ 元素排布对齐、文本排版对齐
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619225235.49244709996873521887405030347995:50001231000000:2800:A149795DE3CC87E0B144212E711062DF53CBE1BDCF0951AA020A88268D7A6B68.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/aBje6-n4SOWJP151pvMu9Q/zh-cn_image_0000002096793277.png)
  
 
  
@@ -29,7 +29,7 @@
  
 平面层级：通过文本字号、色彩饱和度差异、元素大小差异，来构造平面层级。界面中的文字层级对比清晰，色彩重点突出，元素重点突出。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619225236.91046251696246848039247942467200:50001231000000:2800:8E669E86F95894D8F831D3E203F45659939343B35692C1ABF739C53F3695FCDE.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/k9wZVPaaTbutrkEllBacdA/zh-cn_image_0000002096795433.png)
  
 
  
@@ -41,7 +41,7 @@
  
 界面设计时，应根据内容和操作的重要程度进行合理的视觉元素排布，确保突出界面中最重要的任务或关键操作。避免过多冗余信息干扰，影响用户操作。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619225237.26296674709247883741887179233947:50001231000000:2800:BCCD53B6C4E27464B28B2A3B9EE5D4AF44CAF17C1268975F74BF0F208168479B.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/n2MbZ2hSSsqj8aHLlV8WeA/zh-cn_image_0000002060836902.png)
  
 
  
@@ -55,7 +55,7 @@
  
 ③　适当留白，关键操作的交互控件在界面上足够明显，界面内合理的留白，让界面更加清晰明了。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619225237.53012257035370481491243701942533:50001231000000:2800:6B32C752C2A53E40A759C38751B75E748BB7EEFFA9FE2F633B035D7CE46963D9.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/UOji0BDMRW-rXlJP288G-Q/zh-cn_image_0000002060678714.png)
  
 
  
@@ -67,11 +67,11 @@
  
 · 分心适度：避免视觉设计引起过渡凸显，维护用户注意力聚焦。
  
-· 中断适时：降低广告组件中断用户任务所带来的的用户成本，且时机得当。
+· 中断适时：降低广告组件中断用户任务所带来的用户成本，且时机得当。
  
 · 数量适中：控制整体数量，保持适度平衡，不过多打扰。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619225238.28606807310382963518747499391477:50001231000000:2800:6A421B0E8EC73472CD2E91BCFEF0D2222AE453C0EEAA2F04475F20B6BC1F70F6.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/gdtlWeuESY65v0YbEDxK3w/zh-cn_image_0000002096795977.png)
  
 
  
@@ -89,7 +89,7 @@
  
 图标质量：图标表意清晰；图标线条粗细、风格一致；使用一种图标风格，单个界面最多两种图标风格。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619225238.56845567068434635271154080285213:50001231000000:2800:3CE869EBCB3323DD921AA6FFB4B4F30C64AD8DEC6BACBF1805520DD5C623E896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/682yYWb7TtaVXxWWnHR_pg/zh-cn_image_0000002060679566.png)
  
 
  
@@ -99,7 +99,7 @@
 
 每个界面相同场景处理方式保持一致，包括布局、颜色、材质、字体。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619225239.23268208172080769281068241802517:50001231000000:2800:2B864AA5EA79D4AAD7ED050FFB9E7A3764539D04098664ADD7CBFDB8B05D43D0.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/alxKaKYtQI6RDTocx6UKDQ/zh-cn_image_0000002096878413.png)
  
 
  
@@ -111,4 +111,4 @@
  
 元服务可以使用符合品牌特色的特征色作为界面主色，所有界面操作元素统一一种颜色。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619225239.18633702134849438043438764463780:50001231000000:2800:3242CB4DD2BD07F6728B8C518E49273391EA25B2E1F9F2A6355478FBC9CDBEB4.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/EbSMuBwNS_m4FKr8P8Rrvg/zh-cn_image_0000002096878601.png)

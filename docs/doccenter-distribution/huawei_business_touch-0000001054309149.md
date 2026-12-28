@@ -15,7 +15,7 @@
  
  
 []()[]()
-#### [h2]服务号会话页
+#### [h2]服务号主页
 
  
 服务号主页：作为品牌形象的“门面”，主页是一个高度可定制的经营空间。通过视觉沉浸区等[五个核心模块](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/portal_rules-0000001057117474)，系统化地构建从品牌感知到商业引导的全链路体验。
@@ -45,9 +45,9 @@
  | 
 示意
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/KRNLcBwtR56DBIsAmxKLPQ/zh-cn_image_0000002762755252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/wAv-Ii4OQ92fnnnu88f36A/zh-cn_image_0000002762755252.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/S9A-5G6WSUiTGk87IFqPQA/zh-cn_image_0000002792274015.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/rSIMpPXqQFK3YtTNRv2GcQ/zh-cn_image_0000002792274015.png)
   
   
  
@@ -62,7 +62,7 @@
  
 会话页图示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/iRXcXlk3QmmQzRGJHM4USg/zh-cn_image_0000002589074819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/FY-7U8X0QNeWPLUi_I0cKQ/zh-cn_image_0000002589074819.png)
  
 []()[]()
 #### [h2]服务号文章
@@ -70,7 +70,7 @@
  
 服务号文章是指由封面图、标题、摘要、正文等内容组成的内容形式。您可以通过群发功能将文章推送给关注您服务号的用户，也可以将文章详情链接放置在菜单、自动回复或其他推广渠道中，可参考[发布文章](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/article-0000002508827071)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/20hWR44mSYyCYJ-31psIwQ/zh-cn_image_0000002792153817.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-aJM_YpZQ3KM6SBESS0Z4Q/zh-cn_image_0000002792153817.png)
  
 []()[]()
 #### 华为服务号触达场景
@@ -99,11 +99,11 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/4iqh7LpgTFGV5xizp9OnCg/zh-cn_image_0000002762915178.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ccLBwWKLSSW8zih656Hc0A/zh-cn_image_0000002762915178.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/QKTpFKpnRNyam1oRtdckzw/zh-cn_image_0000002762755254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/LE4UOyJ1QB-Li78APxp-Rg/zh-cn_image_0000002762755254.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/A4ln03GHTtKUA8jOECUg0w/zh-cn_image_0000002792274017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/vvEYVQLOSk2Bz2OMRLuM0Q/zh-cn_image_0000002792274017.png)
   
   
  
@@ -127,13 +127,13 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/vWOsm-eiRbifGvy_01-vrg/zh-cn_image_0000002792153819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/dR0Qs6UTTPemswEYANGK8g/zh-cn_image_0000002792153819.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/GY9NnURJRuGaHLuImqxyLg/zh-cn_image_0000002762915180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gecO4asXRJSZMSCt6Gxr9w/zh-cn_image_0000002762915180.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/I5_IO8YETaGi8AptUf_65Q/zh-cn_image_0000002762755256.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/El-bR07GRJSA8ZWOpYjGTw/zh-cn_image_0000002762755256.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/_ZXuQmhbQ3CdyUtknhOC4g/zh-cn_image_0000002792274019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/j0-rQu4OTqyjL7_KzAzPpg/zh-cn_image_0000002792274019.png)
   
   
  
@@ -150,7 +150,7 @@
  
 用户通过点击负一屏头像区域，可以打开消息盒子。用户点击“服务通知”下的服务号模板消息卡片可进入服务号会话页或主页。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/JjD0ahP0SY2aXUea6Z-QXQ/zh-cn_image_0000002792153821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/qmBez2JEQe2lU7z1JUFklw/zh-cn_image_0000002792153821.png)
  
 []()[]()
 #### 服务消息中心
@@ -158,9 +158,9 @@
  
 服务消息中心是聚合服务号消息的统一平台，支持一站式查看服务号信息和管理服务号关注，帮助用户便捷获取优质服务，目前提供最近使用列表“最近”、用户关注列表“我的关注”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/C84MFvDOTpWypzflFvJSWw/zh-cn_image_0000002762915182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/3MWstYHcRaqXKgohIOIcww/zh-cn_image_0000002762915182.png)
  
-(Harmony 5.0及以上手机支持扫码查看)
+(HarmonyOS 5.0及以上手机支持扫码查看)
  
 []()[]()
 #### [h2]最近
@@ -178,11 +178,11 @@
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/0LAp61-xTx6bpoT-hfncWA/zh-cn_image_0000002762755258.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/uOnT6lBGQ-mVdmISBroUzA/zh-cn_image_0000002762755258.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/qpyhajObQoe-H5mL8GYh8w/zh-cn_image_0000002792274021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/PUO8Hu04RZCc5aPe9yoLrA/zh-cn_image_0000002792274021.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/YfMRQlIjQlKa5axIuYEUOw/zh-cn_image_0000002792153823.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Z38x10k1TZuaoHBwfYq6tA/zh-cn_image_0000002792153823.png)
   
  
  
@@ -191,4 +191,4 @@
 
 “我的关注”列表是用户所有已关注服务号的完整集合，用户可以在此快速找到并进入任意服务号的会话页，以进行查看历史消息、会话等深度操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/fDPXZ75RSW2INZtm1SexwQ/zh-cn_image_0000002762915184.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/EGSyBAyUReSBMzzKf8GvHA/zh-cn_image_0000002762915184.png)

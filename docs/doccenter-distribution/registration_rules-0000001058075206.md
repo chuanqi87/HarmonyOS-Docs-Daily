@@ -57,7 +57,7 @@
  
 您上传的Logo图片将会被展示在服务号主页等任何使用到服务号LOGO的区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/e1Ctpm_QR4WLRXaAreGJtA/zh-cn_image_0000002558665172.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/AnyATbYQQ7WDDW5OUxfbfA/zh-cn_image_0000002558665172.png)
  
 尺寸： 240*240（1:1）
  
@@ -79,7 +79,7 @@
 - 图片不能有透明度，会导致深色主题显示异常。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/0q5xChnRQQurr0n_0QdU1w/zh-cn_image_0000002558505520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/qA8n124XTBaoRSxjhn5MLA/zh-cn_image_0000002809934368.png)
  
  
 []()[]()
@@ -89,7 +89,7 @@
  
 您上传的宣传图将会被展示在欢迎消息卡片等区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/MRfy7fDhQoG4iTvh4Q55nA/zh-cn_image_0000002589065063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/PRDNfq6hSo2frAjcbK0a2g/zh-cn_image_0000002589065063.png)
  
 图片规范
  
@@ -119,7 +119,7 @@
  
 您上传的宣传语将会被展示在欢迎消息卡片、一键关注组件等区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/xnKBixCtR9mf90xbF1h2Iw/zh-cn_image_0000002589145003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/tBCimFyZQ8-50m1stjI1MQ/zh-cn_image_0000002589145003.png)
  
 标题规范
  
@@ -151,7 +151,7 @@
  
 服务号简介将展示在服务号主页等区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/tIpw985VTeau5myqpxfqqQ/zh-cn_image_0000002558665180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/j0-HMqn-QJys8ccIaMrm2A/zh-cn_image_0000002558665180.png)
  
 简介规范
  
@@ -215,7 +215,7 @@
  
 服务号客服信息将展示在服务号档案页等区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/No9e_BsfSJmsNnvQI6HQkg/zh-cn_image_0000002558505526.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/4JIAo7AJSmmrOcfGJKZoyw/zh-cn_image_0000002558505526.png)
  
 
 - 企业客服电话仅支持录入固定电话、企业短号、400的企业电话，不允许填写个人手机号。

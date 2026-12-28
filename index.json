@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "documents": {
     "24-hour-battery-usage-event": {
       "title": "24h功耗器件分解统计事件",
@@ -15229,7 +15229,7 @@
     "article-0000002508827071": {
       "title": "发布文章",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/article-0000002508827071",
-      "hash": "c84943bfe322e8869cde0a094a932900ac9c702e0e04410b4c92220539808a0c"
+      "hash": "84ef4e435190ea850856c5aee3e0c241cf178bf8c7672f40d64e4bc549eb00c0"
     },
     "arworld": {
       "title": "命中检测",
@@ -16389,7 +16389,7 @@
     "atomicservice-0000002650275250": {
       "title": "元服务管理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/atomicservice-0000002650275250",
-      "hash": "84138ccb9611ea895bdfd520a920f7255e3b6388639ae753723defe5b574fff3"
+      "hash": "25583d14b80dd4ba143a7a22b58622dbaec85bb43ece1c0f15f05748faa48ed9"
     },
     "atomicserviceenhancedweb-problem": {
       "title": "常见问题",
@@ -32421,10 +32421,15 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/content-moderation-service-prep-enable",
       "hash": "8d2c411234f0913e7f75abb50bb2c14d438382d5fde05d8f4ce8faadcbdf37e1"
     },
+    "content_import-0000002810156834": {
+      "title": "内容源导入",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/content_import-0000002810156834",
+      "hash": "6da157061d816ab2ae43cbae5708b8f4c311848192999130679987456cc63ec8"
+    },
     "content_mgt-0000002651749734": {
       "title": "内容管理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/content_mgt-0000002651749734",
-      "hash": "36357db7149541216f95f4b7a1d665812d9c26841f993878f081484b3206f90d"
+      "hash": "99706449748016d7cf14f64829fa7ca423b9ea7f04202c31eb57ffd99919b32e"
     },
     "content_specification-0000001053325353": {
       "title": "服务号入驻规范",
@@ -32460,6 +32465,11 @@
       "title": "咨询与合作",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/cooperation-0000001053724051",
       "hash": "041eec499a592f5057ec87d1532e242c9f36ac83ff3f7c425a7cf7753d2c9a58"
+    },
+    "cooperation-0000002771857936": {
+      "title": "开发者申请与服务商合作",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/cooperation-0000002771857936",
+      "hash": "2298ca872c2483359ac598a2ef4cbe4b638e7f5443a957b9441000164f4a922b"
     },
     "copy-to-clipboard-0000002733287148": {
       "title": "复制到剪切板",
@@ -35564,7 +35574,7 @@
     "discovery_follow-0000001053724049": {
       "title": "服务号的发现与关注",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/discovery_follow-0000001053724049",
-      "hash": "d8d388d763917bc4b50492afcc45cb97906d55dcf742385b0136742f05354f05"
+      "hash": "f4754972af95de49c6f46f7edcbd216af231bbf5787591ca88a68af713eadd27"
     },
     "display-manager": {
       "title": "屏幕管理",
@@ -37564,7 +37574,7 @@
     "faq-0000001053844042": {
       "title": "FAQ",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/faq-0000001053844042",
-      "hash": "fbe7ab1903cc9a59c12337381f26f638d3e1a0909f1194b69ba3d780530253c6"
+      "hash": "a3fbd23c47b2a20e57a591641d5c547b12d8f20d6c4dc86fb84fdf3a1cbda699"
     },
     "faq-0000002105172802": {
       "title": "FAQ",
@@ -58964,7 +58974,7 @@
     "follow_component-0000002508827073": {
       "title": "APP/元服务内接入一键关注组件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/follow_component-0000002508827073",
-      "hash": "5c0b0fa677f5b53d070303459a2ff9f6a30b966de550711eed1c8ee32f132a02"
+      "hash": "a38bf599882ea43dd975c73741211f096489a315a45d0eca7e4c8de08a423cee"
     },
     "font-0000001828772001": {
       "title": "鸿蒙黑体",
@@ -67209,7 +67219,7 @@
     "huawei_business_touch-0000001054309149": {
       "title": "华为服务号介绍",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/huawei_business_touch-0000001054309149",
-      "hash": "74e52278a5342da3e21252899310c1789fd394c5b9fbc9362772ae21308b8460"
+      "hash": "2d9309a761a69c19e6017314f07a887718cb17d95dcec6b9dafa5b3fc86c460d"
     },
     "huaweipay-0000002054558905": {
       "title": "华为支付",
@@ -86551,6 +86561,11 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/manage-application-account",
       "hash": "20d7574e5e19a49bad006efb3749b86837fc28d60a64ea82a64a9dffb4e708f9"
     },
+    "management_hbm-0000002799424159": {
+      "title": "管理已授权服务号",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/management_hbm-0000002799424159",
+      "hash": "00cac8d39530213523c7aa9e3c8bfd75dcdd1f9c4c6372cc69da7a39d3df9d43"
+    },
     "many-to-many-data-share": {
       "title": "多对多跨应用数据共享",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/many-to-many-data-share",
@@ -89871,6 +89886,11 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/obtain-user-recognition-result",
       "hash": "2ed5ebac539d63cdb5b33ab722c6a33b32c4350919eff3d6f7cd0831fc4f0589"
     },
+    "obtain_authorization-0000002799304157": {
+      "title": "获取服务号授权",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/obtain_authorization-0000002799304157",
+      "hash": "00da86f3c1d312057856b04acabdfbc8e2ce3569f7cc382fd4c6959a17184c74"
+    },
     "obtaining-target-app-url-info": {
       "title": "获取目标应用的URL信息",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/obtaining-target-app-url-info",
@@ -90494,7 +90514,7 @@
     "operationguide-0000001263024771": {
       "title": "华为服务号商家经营指南",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/operationguide-0000001263024771",
-      "hash": "ae49bbd95824378b5183ddf32ddbc0b7a05470067d46f96a73c1676a5aaae40a"
+      "hash": "b5358b148e34ff80797928187985a5675be251040e1db6a6390e8e350dc70f40"
     },
     "operations-dashboard-0000002552835075": {
       "title": "运营看板",
@@ -95089,7 +95109,7 @@
     "real_name_authentication-0000002476702796": {
       "title": "开通服务号",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/real_name_authentication-0000002476702796",
-      "hash": "dac4640280ae743c2f9fe38dfbba2dcebb160a2a314ce1be4e02f092e6be42f3"
+      "hash": "a085cfdf8ade58fcbd282cfc91b13a4b8d22ae07c9c9bcdc301fff78d6ce4a4a"
     },
     "realtime-monitor": {
       "title": "性能问题定界：实时监控",
@@ -95159,12 +95179,12 @@
     "register_account-0000002508822779": {
       "title": "注册开发者账号",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/register_account-0000002508822779",
-      "hash": "1cbb274acd74146801880a536268897d9ab643bc3094dcc4d472acf5b1124849"
+      "hash": "412a9df65be87c17bb76fd54e330ca88124818997002d7680651038054104e38"
     },
     "registration_rules-0000001058075206": {
       "title": "服务号基本信息规范",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/registration_rules-0000001058075206",
-      "hash": "156ead15c27b784e6b2d036f4b8244c5288f2521aea816e251047c3d66a28fe9"
+      "hash": "6ee1542e423874a3902ed6056b7ed68ef3a59e55037121353cc5dea9043bc2cb"
     },
     "related-applications-0000002735939528": {
       "title": "关联应用",
@@ -97396,6 +97416,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-celia/service_assurance-0000001193316036",
       "hash": "4c0eb4457842010742f8262c21fd4d38d5c2bf318193344553b4432c95c5555e"
     },
+    "service_provider_apply-0000002770024262": {
+      "title": "开通服务商",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service_provider_apply-0000002770024262",
+      "hash": "95b7b7a3d524af2a52c12dec327b03a404ce11f25edbdf4adfcc92d53e4d590a"
+    },
+    "service_provider_guide-0000002770021980": {
+      "title": "服务商接入指南",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/service_provider_guide-0000002770021980",
+      "hash": "b52b52e1ace08c5f5154672085cd5808f3b5193ae306efba8a7058e942459514"
+    },
     "servicecollaboration-arkts": {
       "title": "ArkTS组件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-arkts",
@@ -97564,7 +97594,7 @@
     "serviceterms-0000002518840813": {
       "title": "服务条款",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/serviceterms-0000002518840813",
-      "hash": "e01859ffe684cc2a43a1670435d819ccbe3389765ee234d8b4ebe0214aa50253"
+      "hash": "cd92d987615be49050e53a6ce7e9dd2506cdabeab1caeb2cdb6da0300a7c0084"
     },
     "set-0000001931995712": {
       "title": "设置促销价格",
@@ -98132,9 +98162,9 @@
       "hash": "e64d2c705e7cfc7dc38ec12b6fc9755fd76d5310305bc8a9e4e696181d295753"
     },
     "sms_subscribe-0000002762849300": {
-      "title": "短信信息贴尾增加关注服务号入口",
+      "title": "短信贴尾增加关注服务号入口",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/sms_subscribe-0000002762849300",
-      "hash": "3f9d1e2b021ac84ab01602334eaff533108c5b9d9f8503e70c8ece2a8b57df22"
+      "hash": "4ccadec35720b04b333db65f92b4151adeb520549cb3dcfd80d50eab98fe3a07"
     },
     "social-sharing-redirection": {
       "title": "社交分享跳转",
@@ -99744,7 +99774,7 @@
     "template_message-0000002684115189": {
       "title": "模板消息",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/template_message-0000002684115189",
-      "hash": "54ca7d6f9c9e5b396d31c7c33218f3cf253b7ed9f25edbc2803feea4594c4895"
+      "hash": "3a9eff1996769a0440756cbf3c346bb965699fb7aca2bc7b7a092601a814f348"
     },
     "tencent-video-a2a-device-0000002774869432": {
       "title": "腾讯视频：端A2A Agent协同最佳实践",
@@ -103339,7 +103369,7 @@
     "ux-guidelines-overview-0000001900424082": {
       "title": "简洁高级",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/ux-guidelines-overview-0000001900424082",
-      "hash": "4690d3122a2f56d0dbbd6231df08465d9bfecf6797c528dff70803297de9f052"
+      "hash": "449635303f77441321345c0d4f0417602449b644fa0faa7ad75787e467a58b8d"
     },
     "ux-guidelines-overview-0000001900584166": {
       "title": "安全可靠",
