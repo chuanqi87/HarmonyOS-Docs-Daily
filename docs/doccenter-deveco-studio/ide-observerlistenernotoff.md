@@ -6,7 +6,7 @@
 
 [@ohos.telephony.observer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-observer)电话服务状态监听提供订阅管理功能，可订阅网络状态、信号状态、通话状态等变化事件，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/S7E7v55KT3uMsDD-9mPniQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/ASvwkn8ySDW3A1AFqfSbtg/note_3.0-zh-cn.png) 
 
 调用.on()监听接口后，只要存在对应的.off()调用（即取消全部或部分监听），不产生告警；仅当代码中不存在任何.off()调用时，才产生告警。
  
@@ -90,4 +90,4 @@ export class TestNotRelease extends Ability {
 ```
  
  
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-codescanner)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-codescanner)。

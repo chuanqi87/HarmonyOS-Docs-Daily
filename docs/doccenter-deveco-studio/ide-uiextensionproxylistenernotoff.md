@@ -6,7 +6,7 @@
 
 UIExtensionProxy用于组件使用方与被拉起的Ability之间发送数据、订阅和取消订阅，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ZSSf-wEVRSmrc-o3Fi2VLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/uUQoAnvGTMydex3i8JU9qA/note_3.0-zh-cn.png) 
 
 此规则适用于OpenHarmony应用开发，需使用配合OpenHarmony SDK使用。
  
@@ -113,4 +113,4 @@ struct TestNotRelease {
 ```
  
  
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-codescanner)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-codescanner)。

@@ -46,7 +46,7 @@ hvigorw assembleHap -p product=default
  
 由于default target会被默认应用到default product，并且工程级build-profile.json5中没有显式指定test target的applyToProducts，test也被默认应用到default product，导致两个target都被编译。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/jfh8IT5OT9WOkCQzLCun9g/zh-cn_image_0000002810591842.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/cB7Pg9S7Tiu9wfDmvaVgmQ/zh-cn_image_0000002821823701.png)
  
  
 []()[]()
@@ -126,7 +126,7 @@ entry(default2) → har2(default2)
  
 可以看到，har2有2个target(default、default2)参与构建，但是由于entry(default2)直接依赖的是har2(default2)，因此最终是har2(default2)参与打包，har2(default)并不会被打包。但是在打包前，har2(default)相关的任务（如:har2:default@PreBuild）也会被执行，这些任务属于冗余任务，会导致不必要的耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/c8pxdW11TpemnyXRLcPv3Q/zh-cn_image_0000002810431844.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/bh2lGF94Q3-d8Jac2VZQjQ/zh-cn_image_0000002793023752.png)
  
  
 []()[]()

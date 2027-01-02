@@ -12,7 +12,7 @@
 
 - [GlobalHandle类型内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-globalhandle-mode)：ArkTS在Native侧通过napi_create_reference()等方式创建强引用来管理ArkTS对象，对应全局句柄GlobalHandle。开发者需合理使用GlobalHandle，避免因生命周期管理异常导致ArkTS对象内存泄漏。文章列举了五种被GlobalHandle根节点持有导致的内存泄漏场景，介绍分析步骤并提供对应案例。
 
-- [LocalHandle类型内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-localhandle-mode)：ArkTS在Native侧通过napi_open_handle_scope()/napi_close_handle_scope()来管理napi_value的生命周期，对应局部句柄LocalHandle。开发者需合理使用napi_open_handle_scope()和napi_close_handle_scope()来管理napi_value的生命周期，避免因生命周期管理异常导致ArkTS对象内存泄漏。文章列举了四种创建LocalHandle的常用方法，介绍分析步骤并提供对应案例。
+- [LocalHandle类型内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-localhandle-mode)：ArkTS在Native侧通过napi_open_handle_scope()/napi_close_handle_scope()来管理napi_value的生命周期，对应局部句柄LocalHandle。开发者需合理使用napi_handle_scope来管理napi_value的生命周期，避免因生命周期管理异常导致ArkTS对象内存泄漏。文章列举了四种创建LocalHandle的常用方法，介绍分析步骤并提供对应案例。
 
 - [VMRoot类型内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-vmroot-mode)：ArkTS虚拟机会在ArkTS堆内存中创建SourceTextModule和GlobalEnv，这部分对象在通常情况下会作为ROOT集常驻在虚拟机中，在内存快照中呈现为VMRoot。文章列举了SourceTextModule持有的模块级对象泄漏和GlobalEnv持有的全局对象泄漏场景，介绍分析步骤并提供对应案例。
 
@@ -51,7 +51,7 @@ LocalHandleRoot/GlobalHandleRoot类型：Handle本质上是Native代码对ArkTS�
 - GlobalHandle（napi_ref）：开发者自行管理生命周期的强引用，生命周期持久。出现内存泄漏时，需重点检查应用是否通过对应接口及时释放napi_ref。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/hqP9PtFNTkmSyYNojhuQ_g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7csiq99tQnOsAI4xprHobw/note_3.0-en-us.png) 
  
 作用域及生命周期管理方法参考[使用Node-API接口进行生命周期相关开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-life-cycle)。
   
@@ -59,7 +59,7 @@ LocalHandleRoot/GlobalHandleRoot类型：Handle本质上是Native代码对ArkTS�
   
 
 - 
-FrameRoot类型：栈帧根节点，表示对象在栈上创建，或由栈上相关对象持有。当调用某函数且未退出其作用域时，局部变量和函数入参对象均被视为FrameRoot类型根节点。此类节点通常无需开发者特别关注，因为栈展开时对象被标记为不可达，会由 GC 回收，内存即可释放。
+FrameRoot类型：栈帧根节点，表示对象在栈上创建，或由栈上相关对象持有。当调用某函数且未退出其作用域时，局部变量和函数入参对象均被视为FrameRoot类型根节点。此类节点通常无需开发者特别关注，因为栈展开时对象被标记为不可达，会由GC回收，内存即可释放。
   
 
  
@@ -79,7 +79,7 @@ FrameRoot类型：栈帧根节点，表示对象在栈上创建，或由栈上�
 
  | 内存堆  | 内存上限 
   
- | LocalHeap  | 主线程448MB，子线程（worker/taskpool）768MB 
+ | LocalHeap  | 主线程448MB，子线程（Worker/TaskPool）768MB 
  
  | SharedHeap  | 778MB 
  
@@ -121,7 +121,7 @@ SharedHeap：触发OOM时，默认对触发OOM的线程对应的共享堆对象�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/2TDi3MM9TX2JQVF4tayuPQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/FZuDKb8oRBCFJCs6mVHWng/note_3.0-en-us.png) 
  
 当SharedOldSpace达到上限且SharedHugeSpace剩余空间大于100MB时，SharedOldSpace可向SharedHugeSpace借用内存，极限情况下上限可达600MB。
   
@@ -129,9 +129,9 @@ SharedHeap：触发OOM时，默认对触发OOM的线程对应的共享堆对象�
  
 虚拟机Heap内部结构请参考[LocalHeap结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gc-introduction#localheap结构)和[SharedHeap结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gc-introduction#sharedheap结构)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-IVpEa0dQpquYkmGnkOOmw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/rlZ_rfpvSCGuJmMWSut-bw/note_3.0-en-us.png) 
  
-Snapshot内存快照中，存放在SharedHeap中的对象类型包括：string、method、JSSharedObject、SharedArray、SharedMap、SharedSet、SharedArrayBuffer，以及代码中使用sendable创建的业务对象。若对象的proto原型为上述基本类型之一，则该对象存放在SharedHeap中。
+Snapshot内存快照中，存放在SharedHeap中的对象类型包括：string、method、JSSharedObject、SharedArray、SharedMap、SharedSet、SharedArrayBuffer，以及代码中使用Sendable创建的业务对象。若对象的proto原型为上述基本类型之一，则该对象存放在SharedHeap中。
   
 
  
@@ -147,7 +147,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 线程级内存快照：包含触发OOM线程的所有ArkTS对象，涵盖该线程LocalHeap对象及SharedHeap中与该线程存在引用关系的对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/YQ154ZqkQC6lyFWqXDU4NQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ryjPtdETTgesSj3vTeJ_NA/note_3.0-en-us.png) 
  
 由于SharedHeap溢出时，触发OOM的线程未必是泄漏最严重的线程，且线程级快照中的SharedHeap对象信息可能不完整，此类场景需抓取进程级快照。
   
@@ -169,7 +169,7 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
 
 1.应用OOM时获取
  
-应用发生ArkTS内存OOM时，系统自动生成rawheap快照文件。开发态可通过hdc命令从设备获取，运维态参考[OOM故障事件订阅方式说明](#oom故障事件订阅方式)。
+应用发生ArkTS内存OOM时，系统自动生成rawheap快照文件。开发态可通过hdc命令从设备获取，运维态参考[OOM故障事件订阅方式](#oom故障事件订阅方式)。
  
 2.通过DevEco Studio获取
  
@@ -227,9 +227,9 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
  
 内存快照如何查看GC Root类型：
  
-在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](#arkts根节点类型)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
+在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](#arkts根节点类型)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API 24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API 26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/uMNz70S6T2KrNMlCbz4v4A/zh-cn_image_0000002838551459.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/nsBMPanLQweBh29e_1cBoA/en-us_image_0000003600201765.png)
  
 3. 进一步确认泄漏根因或堆栈：
  
@@ -259,7 +259,7 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
 - 
 在设置中关闭统计模式，打开录制异步栈，选择如下图4所示LocalHandle/GlobalHandle。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/CYyi0n2ARQ2g4kDb8jnOSg/zh-cn_image_0000002810551536.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/a0o5mp46Sm-6ZRZ80SNCpA/en-us_image_0000003600082277.png)
   
 
  
@@ -287,7 +287,7 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
 - 
 选中下图5处ArkTS Object List，可以看到该调用栈申请的ArkTS对象，单击对应的跳转按钮可以跳转回2处内存快照中对应的ArkTS对象。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/GQRwalZCTjenyrBEl8YQuQ/zh-cn_image_0000002838671469.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/B-jtysBqSEun27H23xs2NA/en-us_image_0000003600142224.png)
   
 
  
@@ -300,9 +300,9 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
 #### [h2]OOM故障事件订阅方式
 
 
-- [订阅崩溃事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events-arkts)：应用可订阅hiAppEvent.event.APP_CRASH事件回调。该回调无法直接判断是否为OOM，需解析external_log获取jscrash崩溃日志以确认进程崩溃原因。
+- [订阅崩溃事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events-arkts)：应用可订阅hiAppEvent.event.APP_CRASH事件回调。该回调无法直接判断是否为OOM，需解析external_log获取jscrash崩溃日志以确认进程崩溃原因。
 
-- [订阅资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events-arkts)：应用可订阅hiAppEvent.event.RESOURCE_OVERLIMIT事件回调。当resource_type字段为js_heap时，表示发生OOM。通过external_log可获取OOM快照（rawheap文件）。
+- [订阅资源泄漏事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events-arkts)：应用可订阅hiAppEvent.event.RESOURCE_OVERLIMIT事件回调。当resource_type字段为js_heap时，表示发生OOM。通过external_log可获取OOM快照（rawheap文件）。
 
  
   
@@ -313,7 +313,7 @@ jscrash崩溃日志
  
 应用OOM时会产生崩溃日志，重点关注[日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jscrash-guidelines#日志规格)中的几个关键字段。日志中Error name显示故障类型，OOM时显示OutOfMemoryError；Error message显示错误信息，里面会有导致崩溃的申请内存的大小，崩溃的堆类型等信息；Stacktrace表示导致崩溃的故障堆栈信息。崩溃日志示例如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/vsZyiabgRBqeTILooAT0sA/zh-cn_image_0000002810551540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Vnc7SkRoT7WoN-m-nzJicA/en-us_image_0000003600201766.png)
  
 rawheap文件
  

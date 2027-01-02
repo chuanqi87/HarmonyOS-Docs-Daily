@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-jsvm_reference_conut-api-not-paired)
 
 []()[]()  
-# JSVM_Reference_Conut API Not Paired
+# JSVM_Reference_Count API Not Paired
  
 
 使用OH_JSVM_CreateReference()创建的JSVM引用，使用完毕后，需及时调用OH_JSVM_DeleteReference()进行删除，避免JavaScript值无法回收，造成内存泄漏。
@@ -17,7 +17,7 @@
      "cpp": {
        "ResourceLeak": [
          {
-           "ruleId": "JSVM_Reference_Conut API Not Paired",
+           "ruleId": "JSVM_Reference_Count API Not Paired",
            "severity": "error",
            "skip": false
          }
@@ -87,4 +87,4 @@ void CreateRefWithoutDelete(JSVM_Env env, JSVM_Value value)
 ```
  
  
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-codescanner)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-codescanner)。

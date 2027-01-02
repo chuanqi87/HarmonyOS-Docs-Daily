@@ -6,7 +6,7 @@
 
 ohpm-repo 5.1.3版本开始支持自定义元数据规则校验，允许通过插件对oh-package.json5中部分字段开发定制化的校验规则。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/toPVSOwjRWGuVnhZSoNPPA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/FM4gaYnTQsGaGyy6G2KEmQ/caution_3.0-zh-cn.png) 
 
 自定义元数据规则校验插件的作用是对原有元数据校验规则的增强，而非替换，原有校验规则可参考[oh-package.json5规格文档](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5)。
  
@@ -23,13 +23,13 @@ ohpm-repo 5.1.3版本开始支持自定义元数据规则校验，允许通过�
 - 将文件[tsconfig.json](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-rule-verification-template-file#section1613602518915)文件移动到ohpm-repo解压根目录内；建议将文件[checkField.ts](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-rule-verification-template-file#section14072085013)和[CustomExtensionValidationConfig.json](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-rule-verification-template-file#section1076523392)文件移动到ohpm-repo解压根目录的plugins/fieldCheckPlugin文件夹内。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/JZnR3jc0StuCtItxjxuC1A/zh-cn_image_0000002810429940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/DGyiFZ9wT9qLfOeG6o7TPA/zh-cn_image_0000002821823427.png)
  
 
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Rt2KAWeNQwqZB9rE1dxBcw/zh-cn_image_0000002810589934.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/tS2i0_QgT2ODh6z7OB4olA/zh-cn_image_0000002821823433.png)
  
 
  
@@ -119,7 +119,7 @@ export interface ValidationExtensionRule {
  
 
 - attrName：被校验字段的名称，支持模块级oh-package.json5中所有字段进行校验，也支持自定义字段（例如在三方包的oh-package.json5中添加一个自定义字段A，可以对字段A进行校验）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/cq42zVarQyquO_rAUCGgvQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/RTH86q69ScOgtbcm4Wyljw/caution_3.0-zh-cn.png) 
 
 oh-package.json5中author字段分为'author.name'，'author.email'，'author.url'三个字段独立校验。attrName不能重复，重复将报错。
  

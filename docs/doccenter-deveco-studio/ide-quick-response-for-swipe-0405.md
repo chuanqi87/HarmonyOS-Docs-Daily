@@ -29,7 +29,7 @@ H:WEB_LIST_FLING
 - 备注：由于trace的响应时延小于用户实际感知的时延，所以目前滑动类算法会补偿30ms。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/utcS34P_SmqQTIi6A_27Ng/zh-cn_image_0000002838711849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/0axVWbWURXyqMwoJzfmoIw/zh-cn_image_0000002792863948.png)
  
  
 []()[]()

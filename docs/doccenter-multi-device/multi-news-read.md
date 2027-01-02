@@ -7,9 +7,9 @@
 []()[]()
 #### 概述
 
-本文以新闻阅读应用为例，介绍如何基于三层架构、断点监听和自适应布局，实现一套代码在直板机、折叠屏、平板和电脑上的多端部署。目前该应用已适配设备包括：直板机、阔折叠、双折叠、三折叠、平板和电脑。
+本文以新闻阅读应用为例，介绍如何基于三层架构、断点监听和适应性布局，实现一套代码在直板机、折叠屏、平板和电脑上的多端部署。目前该应用已适配设备包括：直板机、阔折叠、双折叠、三折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/lK2lzsL8QYqVnpN0agczMg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/9a0G3SPATWCx-PsGXlnF9A/note_3.0-en-us.png) 
  
 在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -37,7 +37,7 @@
 
 新闻阅读应用的UX设计可参考[新闻阅读类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples4-0000001746657290)设计指南。应用在直板机上采用单列纵向布局，在折叠屏和平板上以双列栅格展示，在电脑上采用侧边栏加内容区的分栏布局。多设备新闻阅读界面在不同设备形态下的效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/YzBqZKblTmqGDqoGmvG1pQ/zh-cn_image_0000002810651782.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/77lkP_fCT_mB0JyOE_-LHw/en-us_image_0000003600141699.png)
  
   
 []()[]()
@@ -63,7 +63,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
  
 
 - 
-products层：新闻阅读应用需要适配的设备包括直板机、阔折叠、双折叠、三折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为"pc"的HAP（Harmony Ability Package）包，作为电脑的应用入口。直板机、折叠屏和平板的界面整体布局相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
+products层：新闻阅读应用需要适配的设备包括直板机、阔折叠、双折叠、三折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为"pc"的HAP（Harmony Ability Package）包，作为电脑的应用入口。直板机、折叠屏和平板的界面整体布局相似，部分差异可以通过“一多”的[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
   
 
 - 
@@ -153,7 +153,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg、xl 
   
- | 首页推荐页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fj-U4P5VS4eTOhsJz1czGQ/zh-cn_image_0000002838651701.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7KIKVMOCTjSqJ527hT2bBA/zh-cn_image_0000002838771725.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/xzUdLsxGQ9mVfb4XrwaJqw/zh-cn_image_0000002810491792.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/yunR8ld7R6W1BCYB2nVhXw/zh-cn_image_0000002810651784.png) 
+ | 首页推荐页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/tS5mw4fcRJyIu3GWCvK-lQ/en-us_image_0000003600201241.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/H-_rspd5QWGZIcge03NL-w/en-us_image_0000003600081753.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Jxt070FjTlOg_Pq7vu4Ptw/en-us_image_0000003600141700.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/iyxz4BzyR0-QRd4Dn1eaeA/en-us_image_0000003600201242.png) 
   
  
  
@@ -189,7 +189,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg、xl 
   
- | 新闻详情页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/4rt01YrnSBKZbOJdmLbXuw/zh-cn_image_0000002838651703.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/m6HMk_9MSTCturLce326Ig/zh-cn_image_0000002838771727.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-Cpwbhn3QLC_wEPr5fZbNQ/zh-cn_image_0000002810491794.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/H2jYgjqJSUeGTQKHet81Ng/zh-cn_image_0000002810651786.png) 
+ | 新闻详情页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KZuJ5dcgSYmRJj9enXwKLw/en-us_image_0000003600081754.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/hoCdzMsvTvOU4jURpemnvQ/en-us_image_0000003600141701.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/qWd7-gbvTBCFpDnQaXPWCg/en-us_image_0000003600201243.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/3zpmt2onTzuGC5nBtMiHWQ/en-us_image_0000003600081755.png) 
   
  
  
@@ -241,7 +241,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
 电脑端首页推荐页的页签栏展示在左侧，右侧承载内容区。效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ZjGYnm0HTVG0DdAl92S6-w/zh-cn_image_0000002838651705.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/m_as-VDVQICiF0WeTwUUDQ/en-us_image_0000003600141702.png)
  
 界面开发
  
@@ -265,7 +265,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
 电脑端新闻详情页左侧为新闻内容、右侧展示评论区，底部嵌入工具栏。运行效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wfsC7IqBQjmXYdABAd03Ww/zh-cn_image_0000002838771729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/NvtVm8ibSnK1q33MDfmkWA/en-us_image_0000003600201244.png)
  
 界面开发
  

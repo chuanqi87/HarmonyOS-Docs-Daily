@@ -3,7 +3,13 @@
 []()[]()  
 # 点击响应时延分析
  
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/vhs-JUjaRbiBZwvsXuJ0Xg/note_3.0-en-us.png) 
  
+本文章依赖的AppAnalyzer工具仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+  
+
+  
 []()[]()
 #### 响应优化概述
 
@@ -13,7 +19,7 @@
  
 图1 点击响应起止点示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/gWwhk-EYQPalID22c8dAag/zh-cn_image_0000002838671145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/mFB3RkoQTBujBsqqWSSWsA/en-us_image_0000003600141966.png)
  
 点击响应优化指通过分析响应阶段、优化应用性能，加快点击后页面的响应速度，提升用户操作体验。优化点击响应速度，既满足高性能要求，增强产品竞争力，又能提升用户满意度。
  
@@ -49,7 +55,7 @@ Profiler Frame：用于深度分析应用或服务卡顿丢帧的原因。Frame�
  
 图2 问题定位流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/p8X0Vuh_RLGfwIQ39uLIiQ/zh-cn_image_0000002810391204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/d_kOeFjCT9ax2zppLRuuuw/en-us_image_0000003600201508.png)
  
 如上图所示，分析点击响应时延问题通常需要以下步骤：
  
@@ -87,19 +93,19 @@ Profiler Frame：用于深度分析应用或服务卡顿丢帧的原因。Frame�
 - 
 点击“手动性能页面间转场体检”按钮启动检测。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/0gNy3XR_R-mVP5VVB-SQ5Q/zh-cn_image_0000002838551131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/rJxgeIb4QMOuxN4J6O7LEg/en-us_image_0000003600082020.png)
   
 
 - 
 开发者需根据提示，在应用中找到待检测页面，点击工具中的开始按钮，然后在应用中手动执行转场，操作后点击停止完成本次检测。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/0_RsQyTiRbedseauGjmX-Q/zh-cn_image_0000002810551218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/wXWUoH1VRNa6g3tK5TToxQ/en-us_image_0000003600141967.png)
   
 
 - 
 检测结果分析，点击响应时延应小于或等于100ms。图中存在大于100ms的点击响应时延，判断为存在性能问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/J7RnddJpQJWkROZ1lUFokg/zh-cn_image_0000002810551210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/qgl_Mb7LSMS-x4caQsuDPQ/en-us_image_0000003600201509.png)
   
 
  
@@ -125,7 +131,7 @@ UI线程应用自定义组件创建耗时长
 - 
 获得检测结果后，点击详情报告中的“点击响应时延”，可以查看UI线程应用自身方法耗时长的检测结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/H7Mop_hERU2pjFyP1VYzQQ/zh-cn_image_0000002810551208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/72lgjCaGS7e5TAsNaCSMjw/en-us_image_0000003600082021.png)
   
 检测结果中，可以根据方法总耗时的大小来判断该方法是否为耗时方法。
   
@@ -164,13 +170,13 @@ export function getFibonacci(n: number): number {
 - 
 获得检测结果后，点击详情报告中的“点击响应时延”，可以查看UI线程应用自定义组件创建耗时检测结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/YrsYE_8sS5qdSTV51QE8EQ/zh-cn_image_0000002838551127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/92e6P6YBQz6SHbO24kVpJg/en-us_image_0000003600141968.png)
   
 
 - 
 可点击源文件定位到创建耗时的UI组件，根据提供的可能故障原因，去对UI组件进行相应优化修改，减少该UI组件自身创建耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/gb_gMAeOR-CkwKz0BaVSEA/zh-cn_image_0000002810551216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/mQ24Ta_iQ-q09KZYCTTbAw/en-us_image_0000003600201510.png)
   
 
  
@@ -200,7 +206,7 @@ export function getFibonacci(n: number): number {
 - 点击Frame模板框中的播放按钮开始录制，操作应用界面进行点击响应，完成后点击结束录制。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/h0NTlI2CTu2ijq3eI3qA1A/zh-cn_image_0000002838671141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-kiK55yCSIeTD1L_N5HYVA/en-us_image_0000003600082022.png)
   
 
 - 
@@ -230,13 +236,13 @@ export function getFibonacci(n: number): number {
   
 应用阶段（如下图中标记2与3之间的部分）是开发者需要优化的部分。若应用阶段耗时超过25ms，加上机器硬件30ms的耗时，整体时延可能超过100ms，导致点击响应体验不佳，需定位性能问题。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/ksBrb0wVQYuRkw2BzvQJcw/zh-cn_image_0000002838671149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/F1UMOdK-QZqLMYNJH96XZA/en-us_image_0000003600141969.png)
   
 
 - 
 分析定位原因：针对框选的应用阶段，分析主进程泳道，观察是否存在耗时长的函数阻塞主线程或超长耗时单帧。如果有长段的ExecuteJs，查看具体的调用栈或火焰图，定位耗时函数。如果是FlushLayoutTask阶段耗时，结合UI组件树分析布局合理性，查找优化空间。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/LjfEVRdFRi2Jyx3ompG07Q/zh-cn_image_0000002838671137.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/3QIk_GbUQW-QZWWFVHB2WA/en-us_image_0000003600201511.png)
   
 
  
@@ -272,7 +278,7 @@ if/else条件渲染是ArkUI开发框架提供的功能，可根据应用状态�
  
 图3 renderGroup使用场景示例
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/GhB8mB2WQzSyr8hIIw13Nw/zh-cn_image_0000002810551206.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/_qbpOViaSGSqCeMSKRpqnQ/en-us_image_0000003600082023.gif)
  
 为了使renderGroup功能生效，存在以下限制条件：
  
@@ -350,7 +356,7 @@ Image('https://example.com/icon.png')
  
 图4 生命周期流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/geqoKlm5QJ2_Wu_qf8KjHw/zh-cn_image_0000002838671139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/qd6obDNBQ425st3mK7ReCQ/en-us_image_0000003600141970.png)
  
 通常可以采用的逻辑优化方法有：
  
@@ -402,7 +408,7 @@ new和delete可能触发内存管理回收，影响界面渲染。在循环代�
  
 图5 应用响应的两个视角
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/RIp1ceGuSba6ftcWiu-pCQ/zh-cn_image_0000002810391212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/EkKFUWzSQX6aX6iDS2i-Uw/en-us_image_0000003600201512.png)
  
 使用连贯的感知元素，可以提供视觉隐喻，平滑地引导用户从上一个页面过渡到下一个页面。交互动画如果友好、有趣且实用，会提升用户的响应体验，使他们觉得应用性能好、反应速度快。
  

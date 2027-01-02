@@ -11,7 +11,7 @@
      
 服务动态授权码Button提供获取系统生成的动态授权码（code）的能力，获取的code可用于推送服务动态。在元服务中，开发者需要在前端界面将触发服务的场景化 Button 组件的OpenType 的值设置为 OpenType.REQUEST_SUBSCRIBE_MESSAGE。当用户点击 Button 后，可以通过onRequestSubscribeMessage事件回调可以获取code。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3WjdPZdfTpW--hAL39BEMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/eodINLIZQ8yMibi1u4AZ4w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -59,7 +59,7 @@
      
 单击“服务动态授权码”按钮触发获取授权码功能。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/8iwv0u8_TH6yaIZ1QOzZXQ/zh-cn_image_0000002805988674.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ZoI1dD6oT5yRO87lJXNzig/zh-cn_image_0000002838527029.png)
     
     
      []()[]()     
@@ -120,7 +120,7 @@ struct Index {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/nQuJljI9QCCyY0UbBaWehQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/NhIrhseUR6-i45OGbHU7gw/note_3.0-zh-cn.png)         
          
           
 -            

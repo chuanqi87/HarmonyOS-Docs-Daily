@@ -169,7 +169,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
           hilog.error(0x0000, 'ArkWebSecurity', 'error: ' + error);
         })
       if (error) {
-        hilog.error(0x0000, 'ArkWebSecurity', 'url: ', error.url);
+        hilog.error(0x0000, 'ArkWebSecurity', 'url: %{public}s', error.url);
       }
     } catch (error) {
       hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
@@ -215,7 +215,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
           hilog.error(0x0000, 'ArkWebSecurity', 'error: ' + error);
         })
       if (event) {
-        hilog.info(0x0000, 'ArkWebSecurity', 'url: ', event.url);
+        hilog.info(0x0000, 'ArkWebSecurity', 'url: %{public}s', event.url);
       }
     } catch (error) {
       let e: BusinessError = error;
@@ -292,6 +292,8 @@ struct WebComponent {
               promise.then(() => {
                 hilog.info(0x0000, 'ArkWebSecurity', 'prepare response ready');
                 this.responseWeb.setResponseIsReady(true);
+              }).catch((error: BusinessError) => {
+                hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
               })
               this.responseWeb.setResponseIsReady(false);
             } catch (error) {
@@ -463,7 +465,7 @@ try {
  
 [JavaScriptProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-i#javascriptproxy12)接口，尤其是访问敏感资源的接口，务必在调用前通过白名单来检查调用页面的合法性，以满足最小特权原则。建议开发者在注册JavaScriptProxy时，通过设置permission参数配置允许调用接口白名单。完成配置后，当Web侧调用该JavaScriptProxy接口时，ArkWeb会对调用页面的URL进行检查，仅符合白名单要求的URL的请求才会被允许，其余请求将被拦截。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ea45xtkBTFG6heBvZ_HEhw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/A9tMTidLS5awNeQvMMpPew/note_3.0-en-us.png) 
  
 避免利用[onPageBegin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onpagebegin)等生命周期函数自行实现接口白名单校验，务必统一通过permission参数进行控制。
   
@@ -1012,7 +1014,7 @@ struct WebComponent {
                 }
               });
             if (event) {
-              hilog.info(0x0000, 'ArkWebSecurity', 'url: ', event.url);
+              hilog.info(0x0000, 'ArkWebSecurity', 'url: %{public}s', event.url);
             }
           } catch (error) {
             hilog.error(0x0000, 'ArkWebSecurity',

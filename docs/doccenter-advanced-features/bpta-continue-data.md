@@ -23,7 +23,7 @@
 []()[]()
 #### 实现原理
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/cbes6u4YQTSRGJqF6wDKrg/zh-cn_image_0000002810587096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/qDprszbYQ6yCa6mg8C1Q8A/en-us_image_0000003600081945.png)
  
 实现原理见[运作机制](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#运作机制)。
  
@@ -33,7 +33,7 @@
 
 接入应用接续需要[启用应用接续能力](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#启用应用接续能力)、[配置应用启动模式类型](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#配置应用启动模式类型)、[源端保存迁移数据](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#源端保存迁移数据)和[对端恢复数据](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#对端恢复数据)，具体开发流程见[应用接续概述](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast)，本文只关注在不同场景下迁移数据方案的选择。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jn_JoRhpRcqdcAw3c-0VDw/zh-cn_image_0000002838707031.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/RWxeSNkpQuiRUo882sFPWA/en-us_image_0000003600141892.png)
  
   
 []()[]()
@@ -122,7 +122,7 @@ c. 使用save()接口将已激活的分布式数据对象持久化，确保源�
   
 d. 将生成的sessionId通过want传递到对端，供对端激活同步使用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Tp3poppLQIuxe1KaHPqThQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/7pGduGuBSdCepiGqujfBNQ/note_3.0-en-us.png) 
   
 
 - 
@@ -211,7 +211,7 @@ c. 注册on()接口监听数据变更。在收到status为restore的事件的回
   
 d. 调用setSessionId()加入组网，激活分布式数据对象。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/AEF6RmhlTAag4Q5rCqsaiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/P0_w5jdBRp-j-9v1fuH2Ww/note_3.0-en-us.png) 
   
 
 - 
@@ -305,7 +305,7 @@ export default class EntryAbility extends UIAbility {
   
 
 - 
-将文件资产拷贝到分布式文件目录下，相关接口与用法详见基础文件接口。
+将文件资产拷贝到分布式文件目录下。
       
 ```TypeScript
 async writeDistributedFile(buf: ArrayBuffer, displayName: string): Promise<void> {

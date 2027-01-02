@@ -42,7 +42,7 @@
 - [JSVM_Reference API Not Paired](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-jsvm_reference-api-not-paired)
  
  
-- [JSVM_Reference_Conut API Not Paired](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-jsvm_reference_conut-api-not-paired)
+- [JSVM_Reference_Count API Not Paired](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-jsvm_reference_conut-api-not-paired)
  
  
 - [Malloc API Not Paired](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-malloc-api-not-paired)

@@ -8,18 +8,18 @@
  
 如需对问题进行排查处理，请参考[App Killed（应用终止）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appkilled-guidelines)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/13JrIZonQ2yrKfIm61HqOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/UQ3aEPAGQYykZV1m4Dtppw/note_3.0-zh-cn.png) 
 
 2in1、Tablet设备不支持查看APP_INPUT_BLOCK和THREAD_BLOCK_6S类型的数据。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/McRyXz0jTbmfF2qjz1TvxA/zh-cn_image_0000002838592195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/3JRqjPw6Q8-EXFPUJWT1qg/zh-cn_image_0000002821743511.png)
  
 支持按设备、应用和异常原因对信息进行过滤。从26.0.1版本开始，新增按类型批量过滤和按时间范围过滤。将不同的异常退出原因分为三大类，用户主动行为类、系统管理类和应用异常/崩溃类，点击大类名称可以全选该类别下的所有类型，默认会选择系统管理类和应用异常/崩溃类。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FScIWu9rTRy5TRvaZ_JAhw/zh-cn_image_0000002810432284.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NcM8FvVlSumYCOCeU9xSmg/zh-cn_image_0000002792863608.png)
  
 当设备产生新的异常退出记录时，DevEco Studio会弹出消息提示框，点击Jump to Log即可跳转至AppKilled窗口查看。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/CjBCPE6qQYONh4FLxm8eaQ/zh-cn_image_0000002838592197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/txsAPlwFTA6tgVR_4ypSMQ/zh-cn_image_0000002821743515.png)

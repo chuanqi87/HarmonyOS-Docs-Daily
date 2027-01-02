@@ -11,11 +11,11 @@
  
 启动预览后，预览窗口出现如下白屏，并在上方出现“Preview failed. View details in the PreviewerLog window.”的错误信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/iwllUEB4Sy63FFIU9sQENw/zh-cn_image_0000002810431936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/xWd2Xv9wTAiJpPXnUSeCLQ/zh-cn_image_0000002792863762.png)
  
 此时下方PreviewerLog窗口出现如下告警信息“@Consume/@Link decorated property <propertyName> not initialized.”
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/PYC7Idh1RYuEtJXhNBfJpg/zh-cn_image_0000002838591851.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/mCWCyRXCTweHDC4iKPh7mg/zh-cn_image_0000002793023722.png)
  
 可能原因
  
@@ -68,11 +68,11 @@ struct ChildComp {
  
 启动预览后，预览窗口出现如下白屏，并在上方出现“Preview failed. View details in the PreviewerLog window.”的错误信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/cD8a-GQCTqSycJmbIZOCUg/zh-cn_image_0000002810431938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/AMyNOoF8TEyVZToijasFDw/zh-cn_image_0000002821823671.png)
  
 此时下方PreviewerLog窗口出现如下告警信息“There are properties not initialized.”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/okMeQ8JqQnO7UFcZALKFmw/zh-cn_image_0000002838591853.png)可能原因
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/KQumvYDzTGiaOe6AJGKH7g/zh-cn_image_0000002821743665.png)可能原因
  
 预览页面/组件含有未初始化成功的成员变量，调用这些成员变量的属性/方法时会报错，预览白屏。可能导致该问题的典型原因有：
  

@@ -76,7 +76,7 @@ ohpm-repo从5.3.0开始支持多仓配置，并且支持对每个仓库进行权
 - 新增仓库。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/krfXbrfnRkyHGjKzG9ejdw/zh-cn_image_0000002810590076.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Id5Y0b9XTYO5Q-EYvz8l2w/zh-cn_image_0000002821743605.png)
  
 
  
@@ -91,13 +91,13 @@ ohpm-repo从5.3.0开始支持多仓配置，并且支持对每个仓库进行权
 
 ohpm-repo从5.3.0版本开始支持配置包级别的访问权限。系统管理员能够对仓库中所有的包进行权限管理，支持配置包的可见性、白名单和管理所有者。支持通过包名模糊检索到需要管理权限的包。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/CBYBMSKkQuWr94KoyMXSKg/zh-cn_image_0000002810430090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Zba0EnaHRMmwxVsTJtmVQw/zh-cn_image_0000002821823621.png)
  
 
  
 
 - []()[]()区域1：可见性配置，能够配置一个包的可见性，默认为公开可读。当配置为授权可读时，支持在区域2中添加可读白名单。当包设置为公开可读时，所有用户对包具有下载和查看权限；当包设置为授权可读时，仅添加在可读白名单中的用户具有包的下载权限。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/pmYWBmHaQtqy8xHiBygIww/zh-cn_image_0000002838589981.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/WZa97et3TuaaU6LO5YKlSQ/zh-cn_image_0000002821823593.png)
  
 
  
@@ -105,13 +105,13 @@ ohpm-repo从5.3.0版本开始支持配置包级别的访问权限。系统管理
  
 
 - []()[]()区域2：白名单配置，在白名单中的用户将具有包的下载和查看权限，包的所有者和维护者会自动添加到包的白名单中。点击“新增用户”或“删除”按钮，可以在白名单配置中添加或者删除查看者用户，所有者和维护者用户禁止被删除。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/wgPJCnNbRQW_gw4tDn7VKw/zh-cn_image_0000002838589975.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/_zSn3DFHR26d61nuYexoRQ/zh-cn_image_0000002793023644.png)
  
 
  
 
 - 区域3：管理所有者，包的所有者具有包的下载，上传，下架和编辑包tag权限。支持对包所有者进行新增和删除，当包仅剩唯一一个所有者用户时，禁止被删除。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/4HpXqYRiR-2sN-6x7LWF-g/zh-cn_image_0000002838710021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Nnz8k9meQhWHEOFPHSO9pA/zh-cn_image_0000002821823603.png)
  
 
  
@@ -123,27 +123,27 @@ ohpm-repo从5.3.0版本开始支持配置包级别的访问权限。系统管理
  
 ohpm-repo从6.0.1版本开始，支持批量上传三方包。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/AVoA4fj_RJ2xPVPrjly-YQ/zh-cn_image_0000002838710023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/n2EeuOKpTZiYlm6ry8HKgQ/zh-cn_image_0000002792863690.png)
  
 
  
 
 - 区域1：上传三方包，点击“上传三方包”按钮，选择本地的三方包文件，将其上传至仓库中，页面效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/UZAqyryzTmWYJ8XqOl4sUg/zh-cn_image_0000002838589987.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/7TBQpzCpRJStYbOWi3RaGA/zh-cn_image_0000002792863704.png)
  
 
 - 区域2：批量上传三方包，点击“批量上传三方包”按钮，选择本地的.zip文件，将其上传至仓库中，页面效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/5oy8EygoQ6q8ysjWLeq3iQ/zh-cn_image_0000002838710007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/5f-2LrlQTMa7KH10iXMLCw/zh-cn_image_0000002793023656.png)
  
 
 - 区域3：下架，点击指定包右边的“下架”按钮，进行单个包下架操作，输入下架原因即可完成包的下架，页面效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/i80xtppIT66uYwiwlZgUZA/zh-cn_image_0000002810430078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ZiD7qDY_TiSBpyBcFu6Qjg/zh-cn_image_0000002821743627.png)
  
 
  
 
 - 区域4：批量下架，勾选包左边的待选框，点击“批量下架”按钮，能够批量下架已勾选的包，可以通过改变页面底部每页包含的数据值，批量下架更多的包。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qbQqVEgOS2qbrf39UfwUrw/zh-cn_image_0000002838590007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/mqbB5sJyQkCWfXtHXosLkw/zh-cn_image_0000002793023690.png)
  
 
  
@@ -159,7 +159,7 @@ ohpm-repo从6.0.1版本开始，支持批量上传三方包。
  
 - PublishTime：支持对包发布时间进行区间搜索。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-OT-5gpNQbGZP4-LuTUd3w/zh-cn_image_0000002810590098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ztDeWq7YQ5CYkr7pFo8KSg/zh-cn_image_0000002793023648.png)
  
 
  
@@ -175,7 +175,7 @@ ohpm-repo 6.0.0及以上版本
  
 点击指定仓库的“编辑”图标按钮，进入仓库信息编辑界面，可以修改仓库的Name 、Uplink、可读策略、授权可读白名单、可写策略，授权可写白名单、标准版本发布策略、先行版本发布策略和描述信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/6QB6cTqSTyeieUIFb8tv-g/zh-cn_image_0000002810430096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/gvfArba-QnS6IqEBwxyn1w/zh-cn_image_0000002821823617.png)
  
 
  
@@ -203,7 +203,7 @@ ohpm-repo 6.0.0以下版本
  
 点击指定仓库的“编辑”图标按钮，进入仓库信息编辑界面，可以修改仓库的Name 、Uplink、可读策略、授权可读白名单、可写策略，授权可写白名单、发布策略和描述信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/yVafjRv0RF2WF7rno3_Rfw/zh-cn_image_0000002810430070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/intFo8qxS5G6Wsj3shdZAg/zh-cn_image_0000002793023682.png)
  
 
 - Name：仓库的名称。当仓库发过包或者已添加授权可读白名单或可写白名单时，禁止修改仓库名。
@@ -227,7 +227,7 @@ ohpm-repo 6.0.0以下版本
 
 点击“删除”图标按钮将删除当前选中的仓库。当仓库下存在上架包时禁止删除仓库，当仅剩最后一个仓库时禁止删除。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/LA6dJIU-QSaYJCUowUbMXQ/zh-cn_image_0000002810590070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/o6K3lc20RNK0CgoBjsKQ7Q/zh-cn_image_0000002821743591.png)
  
  
 []()[]()
@@ -237,7 +237,7 @@ ohpm-repo 6.0.0及以上版本
  
 点击“+”图标按钮将新增一个仓库，可以对仓库的Name、Uplink、可读策略、可写策略、发布策略和描述信息进行编辑。可读策略默认为公开可读，可写策略默认为公开可写，标准版本（如1.0.0）发布策略默认为禁止同版本覆盖，先行版本（如1.0.0-snapshot快照）发布策略默认为禁止同版本覆盖。最多支持创建20个仓库。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/v239tAEXS2SoEwgbyi-05A/zh-cn_image_0000002838590011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/J9_-g5TsQ92VJsuZUmNyVQ/zh-cn_image_0000002792863708.png)
  
 
  
@@ -247,7 +247,7 @@ ohpm-repo 6.0.0以下版本
  
 点击“+”图标按钮将新增一个仓库，可以对仓库的Name、Uplink、可读策略、可写策略、发布策略和描述信息进行编辑。可读策略默认为公开可读，可写策略默认为公开可写，发布策略默认为禁止同版本覆盖。最多支持创建20个仓库。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/aV8SzLF_SbmNfNy6kIDr6g/zh-cn_image_0000002810430082.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/h2IPkYwcROWgclzRYIr5WA/zh-cn_image_0000002821823585.png)
  
  
 []()[]()
@@ -255,7 +255,7 @@ ohpm-repo 6.0.0以下版本
 
 uplinks功能可以让当前仓库获取配置的uplink仓库的所有包，若从某个已配置uplink的仓库下载当前仓库中不存在的三方包时，则会通过uplink仓库下载该包，如果访问uplink仓库需要代理，请配置好所需代理信息，uplink页面如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/JzwNMb1LQ12B1EYS5bBQCQ/zh-cn_image_0000002838710001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Ne2WB5oXQbOTfvP5Zw_75g/zh-cn_image_0000002792863724.png)
  
 
  
@@ -267,28 +267,28 @@ ohpm-repo从6.0.1版本开始，新增uplink证书校验开关（默认开启）
  
 页面效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Fa8RsWmkSjaTEUiL86r16A/zh-cn_image_0000002810590064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/7WA7AQ7qT4iPAV2Y6yS5uw/zh-cn_image_0000002821743611.png)
  
 
  
 
 - 点击编辑，可以修改已配置的uplink仓库信息，页面效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/NEUXP5ZOTqupDLo92RbG7A/zh-cn_image_0000002838710003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/idsMbFL7QmK-g4VYX-q3Uw/zh-cn_image_0000002821823607.png)
  
 
  
 
 - 点击删除，可以删除配置的uplink仓库，页面效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/UwgEZj3gTSyL8Td20FabEg/zh-cn_image_0000002810590090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/sBX6nUx5QYC6lNdg0pf7XA/zh-cn_image_0000002792863678.png)
  
 
  
 
 - 由于搭建的ohpm-repo私仓可能需要通过代理来访问已配置的uplink仓库，因此ohpm-repo提供了代理功能。点击配置代理，可以添加代理信息，页面效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/xkIzQChwSVGIjVA_7L5cNA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/xpc7l0ZoTyqGnmjWwKrRng/note_3.0-zh-cn.png) 
 
 HttpProxy、HttpsProxy和uplinks仓库地址有关，与搭建的代理服务器协议无关。若uplinks仓库地址是http协议，则选择HttpProxy配置代理；若uplinks仓库地址是https协议，则选择HttpsProxy配置代理。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/8CXeKjeHTz-sL5F5yWalyw/zh-cn_image_0000002810590088.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/dOXwUZOFQFSocpoU6HDbzA/zh-cn_image_0000002821823589.png)

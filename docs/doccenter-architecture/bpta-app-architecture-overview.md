@@ -30,6 +30,6 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Kpk-NI_XQ62pKVOer2LHVg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/65EK-qTnSTmwHRw3h2gDzQ/note_3.0-en-us.png) 
  
 本文所介绍的HarmonyOS推荐的分层架构设计和模块化设计实例可参考"[HMOS世界](https://gitcode.com/HarmonyOS_Samples/hmosworld)"。

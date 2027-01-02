@@ -1,11 +1,9 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-resource-leak-in-develop)
 
 []()[]()  
-# 资源泄漏类问题分析
+# 资源泄漏问题分析
  
 
-
- 
  
  
  

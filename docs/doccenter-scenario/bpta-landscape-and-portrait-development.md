@@ -39,7 +39,7 @@
 
 目前HarmonyOS系统中的窗口旋转形态有四种，对应真机实际状态如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/NHSPq9KrTm-Cw-20j-VDKg/zh-cn_image_0000002839126759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/aiEAE7d8Qza4UJxTkIISBQ/en-us_image_0000003600081889.png)
  
 开发者可通过以下两种方式设置窗口旋转策略：
  
@@ -53,7 +53,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/XUucWswiR9-ZBzfTVniEgw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/SQJIXWclQPywnL5WcpW7Gw/note_3.0-en-us.png) 
  
 上述两种方式设置窗口旋转策略的时机不同。
   
@@ -124,7 +124,7 @@ orientation字段用于配置应用启动时的窗口显示状态。如果应用
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/4lKXWP8iT-KfUOJ1VS-Ccw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/DY2lBV7NSpCg_6xdwuD49A/caution_3.0-en-us.png) 
  
 对于需要通过控制中心进行旋转锁定控制的场景，可选择带有“restricted”后缀的旋转策略。带有此后缀的字段表示通过控制中心的旋转锁定开关控制旋转行为：当旋转锁定开关开启时，窗口不会随传感器旋转；关闭时，窗口将随传感器旋转。
   
@@ -132,7 +132,7 @@ orientation字段用于配置应用启动时的窗口显示状态。如果应用
  
 以如下应用为例，关闭控制中心的旋转锁定开关后，应用页面会随手机旋转而切换；开启旋转锁定开关后，则不会发生切换。需将orientation字段配置为auto_rotation_restricted以实现此效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/REfG9awpSM-dwRUYnzaITQ/zh-cn_image_0000002811166850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/1sf6K5olQCmt3MpxilYcdg/en-us_image_0000003600141836.png)
  
   
 []()[]()
@@ -140,7 +140,7 @@ orientation字段用于配置应用启动时的窗口显示状态。如果应用
 
 对于需要实现横竖屏切换的应用，可调用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口进行设置。典型场景包括视频类和图片类应用，视频类应用实现横竖屏切换的效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/QUUV10_aQ1qC_GNA5eWxXw/zh-cn_image_0000002839206771.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/_Bp-7dVYSk-4uMLJVQeRkg/en-us_image_0000003600201378.png)
  
 此类应用启动时默认为竖屏，而在视频播放页面可横屏显示，开发者需确保应用支持用户临时更改窗口显示方向。使用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口修改窗口显示方向时，窗口将保持最后一次设置的方向。即使页面跳转，窗口显示方向也不会改变。
  
@@ -242,7 +242,7 @@ export struct VideoPlayView {
  
 一般情况下，视频播放应用的窗口不会旋转至反向竖屏（由UX（User Experience，用户体验）需求决定），仅支持旋转至竖屏、横屏和反向横屏。单击全屏按钮时，窗口默认旋转至横屏状态，并支持跟随传感器旋转至反向横屏。竖屏状态和横屏状态的窗口示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/p_J6eHg6SXOI32KGWgEJRQ/zh-cn_image_0000002811006866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/aPZhUhk2R-G48UOD4DZ5sA/en-us_image_0000003600081890.png)
  
 当用户单击进入或退出全屏时，应分别触发对应的逻辑处理，所需使用的方向状态如下：
  
@@ -266,7 +266,7 @@ SymbolGlyph($r('sys.symbol.arrow_up_left_and_arrow_down_right'))
  
 设置为竖屏时，对应窗口显示方向设置为USER_ROTATION_PORTRAIT模式，将窗口临时旋转到竖屏。例如在返回竖屏状态时，进行横屏 -> 竖屏切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/2a2KpKqhSmiKumgLWe2nSQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/hYseb3UrRqCr0Y24EUoQCg/caution_3.0-en-us.png) 
  
 调用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口会改变窗口的显示方向。在进入视频播放页时手动调用此接口，将窗口旋转至横屏，在退出页面时也应调用此接口，将窗口恢复为竖屏。
   
@@ -318,7 +318,7 @@ aboutToDisappear(): void {
  
 需要注意的是，当应用不随传感器旋转时，如果用户手动触发setOrientation()方法将窗口设置为横屏状态，即使当前手机处于垂直方向，窗口仍会保持横屏状态。此时，窗口的宽度为竖屏状态下的高度，高度则为竖屏状态下的宽度。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/fHUM8genQBO5Di6dHymDgQ/zh-cn_image_0000002839126761.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/tiZ8RyV3ROK4_JJm1JXiXw/en-us_image_0000003600141837.png)
  
 进入视频详情页时，需监听窗口尺寸的变化，并依据状态变化调整XComponent的宽高。
  
@@ -360,11 +360,11 @@ XComponent({ id: 'video_player_id', type: XComponentType.SURFACE, controller: th
  
 在监听窗口变化的回调中，动态调整XComponentWidth和XComponentHeight，以适配横屏和竖屏视频播放组件的布局。横屏时，视频播放组件的宽高应与窗口的宽高一致，并进入全屏状态。竖屏时，视频播放组件的宽度与窗口宽度相等，高度则按视频窗口比例乘以窗口宽度，并退出全屏状态。旋转过程宽高属性如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/J0NBwxRFT_ug3vSLgXRNwA/zh-cn_image_0000002811166852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/eqdRSX8cQ3mWvLodELR0BA/en-us_image_0000003600201379.png)
  
 在监听窗口变化时，可调用[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetdefaultdisplaysync9)接口获取屏幕的display对象，依据display对象的orientation属性决定实际的横竖屏状态。然后根据横竖屏状态和折叠屏的折叠状态设置旋转策略，具体实现如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/AoZMxrvMS86qRmUXirwWEw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/531fdk-tRhCnm0M85EzDVg/caution_3.0-en-us.png) 
  
 需要注意的是，对于视频全屏效果，建议采用沉浸式开发。沉浸式效果的实现，可参考[开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-develop-apply-immersive-effects)。
   
@@ -408,7 +408,7 @@ this.windowClass.on('windowSizeChange', (size) => {
 
 某些视频应用支持锁定屏幕功能，在全屏状态下，可隐藏功能按钮并临时锁定屏幕旋转，以防止用户误触其他操作按钮。屏幕锁定后，应用可在横屏和反向横屏间切换，但不能从横屏切换至竖屏；解锁后，如果当前屏幕为竖屏，则应恢复为竖屏显示。全屏状态下锁定屏幕功能如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/88mjtvedQMKwlRefUPnGvg/zh-cn_image_0000002839206773.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/63Cqj45fTtemxBWfnQQETA/en-us_image_0000003600081891.png)
  
 开发者应考虑以下三种情况以实现上述功能：
  
@@ -497,7 +497,7 @@ if (this.isVideoLock) {
 
 在视频类应用中，屏幕最终显示的画面可分为视频图层（视频播放组件）、UI图层（UI组件）和系统图层（状态栏、导航栏）。页面级分层旋转是指通过页面跳转实现横竖屏切换，页面切换时仅旋转视频图层。实现原理如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/7kNURxEBSzWpLP7IhWWoOw/zh-cn_image_0000002811006868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/PqOfGWdFRg-ncK48Kcr8gQ/en-us_image_0000003600141838.png)
  
 
 - 
@@ -523,7 +523,7 @@ if (this.isVideoLock) {
 []()[]()
 #### [h2]实现视频播放节点的迁移
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9opf5g0IReqmVCxRSEFxFw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/lEEznrdsTnm8j--fgief-Q/note_3.0-en-us.png) 
  
 [自定义声明式节点 (BuilderNode)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode)提供了组件预构建的能力，对于初始化耗时较长的声明式组件（如XComponent），可以有效减少初始化时间，提高组件加载效率。因此，推荐使用BuilderNode挂载视频播放组件。
   
@@ -859,7 +859,7 @@ build() {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Q7aflLpRSRWjcaQu4yuwUw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/ebZ0gnu0TpKdS3tJTsSWow/note_3.0-en-us.png) 
   
 当竖屏页面切换至横屏页面时，执行新页面的toParam.animation()动画；当横屏页面切换回竖屏页面时，执行原页面的fromParam.animation()动画。因此，只需实现横屏页面的自定义转场动画。
   
@@ -917,7 +917,7 @@ build() {
 - 
 X值为直板机竖屏时视频节点中心点距离屏幕顶部的距离，Y值为直板机竖屏时视频节点中心点距离屏幕右侧的距离。根据竖屏页面视频中心点与横屏页面视频中心点坐标的差值，得出视频节点在X轴与Y轴的偏移值。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/pJgssdj6Thin71NGF_Ugvg/zh-cn_image_0000002839126763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/MHneaNfHQ4av5RFYy2t8mg/en-us_image_0000003600201380.png)
  
 
   
@@ -1012,7 +1012,7 @@ CustomTransition.getInstance().registerNavParam(this.pageId,
   
 直板机实现效果：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7rGJhckiSIqqYB9w0cCNlQ/zh-cn_image_0000002811166854.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/SV6Y6KANRb2iCNgWT-ApMw/en-us_image_0000003600081892.gif)
   
 
 - 
@@ -1096,7 +1096,7 @@ foldStatusChangeUI() {
   
 折叠屏实现效果：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/IijK4IO2RfWilCrT9xBAvg/zh-cn_image_0000002839206775.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/U4Js-YbZRHW5JgIAMN-XQQ/en-us_image_0000003600141839.gif)
   
 
  

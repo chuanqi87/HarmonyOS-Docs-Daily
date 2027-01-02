@@ -17,7 +17,7 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 - 在DevEco Studio中，点击菜单栏Tools > AppAnalyzer，弹出AppAnalyzer页面。
 
 - 点击底部History按钮，可查看体检报告卡片，点击卡片可跳转至详细的体检报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/5PeJGmlnS9iTx2ou29wE-g/zh-cn_image_0000002838592187.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Uy6sFo8SRZSKr7lvG1G_AA/zh-cn_image_0000002793023294.png)
  
 
  
@@ -29,7 +29,7 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 - 在DevEco Studio中，点击菜单栏Tools > AppAnalyzer，弹出AppAnalyzer页面。
 
 - 点击底部历史记录按钮，可查看最近15次的体检报告记录，点击时间戳可跳转至详细的体检报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/1pY5scf9Q3SQ2uTOrcuTVA/zh-cn_image_0000002838712201.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/SKLDf4NKRCu9Oybjft2Rgg/zh-cn_image_0000002792863324.png)
  
 
  
@@ -49,11 +49,11 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
  
 
 - 点击AppAnalyzer底部的History按钮，选择符合条件的报告卡片进入报告页面，点击右上角的Export按钮，选择需要保存的路径，点击OK后，等待报告导出。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/dA4pR1z-RLWNZvZjitYYiw/zh-cn_image_0000002838712203.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/lfkavlZcT0OIeYplj8GNKQ/zh-cn_image_0000002821743235.png)
  
 
 - 报告导出成功后，在DevEco Studio右下角会弹框提示，点击View the report可打开报告保存的路径。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/2HblkHKOQVWWf40ukoBmZA/zh-cn_image_0000002810592272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/VNJkllqqQGGWEQcQoXyloA/zh-cn_image_0000002792863328.png)
  
 
  
@@ -72,9 +72,17 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 操作步骤如下：
  
 
-- 点击AppAnalyzer底部的History按钮，点击右上角的Import > Analyzer Report，根据界面提示，确保即将导入的报告满足相关要求。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/3NNXBD_DRb2A3MDhvNkJEA/zh-cn_image_0000002810592268.png)
+- 有两种方式导入报告：
+
+- 方式一：从26.0.1版本开始，点击菜单栏Tools > AppAnalyzer，打开AppAnalyzer页面，点击Import Report，选择Analyzer Report，根据界面提示，确保即将导入的报告满足相关要求。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/K047gWgXTVqJzsbuTAhXvA/zh-cn_image_0000002818797416.png)
+ 
+
+- 方式二：点击AppAnalyzer底部的History按钮，点击右上角的Import > Analyzer Report，根据界面提示，确保即将导入的报告满足相关要求。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/9CCENw9iSQaYMxN6-NIHMA/zh-cn_image_0000002846997101.png)
+ 
+
  
 
 - 选择本地的体检报告zip文件，点击OK后，等待报告导入。导入成功后，AppAnalyzer会自动打开报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/y2zJ3mxsRoCXaRvDlC4J9w/zh-cn_image_0000002838712207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/pI0PWs5YR0C5BIhm-G6V3g/zh-cn_image_0000002792863326.png)

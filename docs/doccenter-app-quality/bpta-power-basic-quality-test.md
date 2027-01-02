@@ -4,6 +4,12 @@
 # 功耗基础质量测试
  
 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/H0MDy44GQ-qClx1-bpWVuA/note_3.0-en-us.png) 
+ 
+本文章依赖的AppAnalyzer工具仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+  
+
+ 
 功耗基础质量测试用于保障HarmonyOS应用功耗质量和体验满足商用要求，识别应用存在的明显功耗异常。应用上架时，应用市场也会进行功耗基础质量测试，以避免应用上架后因高耗电导致设备快速发热、续航缩短等严重问题。常用工具包括DevEco Studio中Tools->[AppAnalyzer](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-detection#appanalyzer)和[DevEco Testing](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/deveco-testing)。建议开发者在应用上架前自行进行基础质量测试，以提高上架效率。
  
 在应用开发过程中，由于未及时释放资源或接口不合理的使用等因素，常常会出现如下典型的功耗问题。
@@ -22,7 +28,7 @@
  
 
 - 
-后台场景指的是当应用未处于设备屏幕顶层时，用户无法直接看到或进行操作的场景，应用需满足最基本的后台功耗体验要求： 如应用退后台对蓝牙、麦克风、定位等器件的合理使用，持锁资源的及时释放，以及申请长/短时任务的应用退后台后CPU负载约束等。
+后台场景指的是当应用未处于设备屏幕顶层时，用户无法直接看到或进行操作的场景，应用需满足最基本的后台功耗体验要求：如应用退后台对蓝牙、麦克风、定位等器件的合理使用，持锁资源的及时释放，以及申请长/短时任务的应用退后台后CPU负载约束等。
   
 
 - 
@@ -34,12 +40,12 @@
  
 测试完成后，功耗测试报告如下图所示，客观呈现了前后台功耗管控规则整体达成情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/uoxntLSSQdmMHA8Zpux2hg/zh-cn_image_0000002838551485.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/qLJGbK9gQYWZg_3X3dNFJw/en-us_image_0000003600142113.png)
  
 其中，检测未通过项和异常项可以进一步查询详细的测试数据与日志，用户可通过测试过程截图进行问题复现，查看日志进行问题分析定位。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/NQc8GmdPSpqjtlfiTM6ZIA/zh-cn_image_0000002810391558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/M2Ka-2fNRxy7rhahWr-m9g/en-us_image_0000003600201655.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Z1Lb03W-R2e07xCT7OwzMQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/idI8yO9CRN-7TMAkHL6RPg/caution_3.0-en-us.png) 
  
 为了确保功耗测试准确性和稳定性，在测试前需清理设备后台应用、检查应用账号是否登录，测试过程中保持USB稳定连接不断开。

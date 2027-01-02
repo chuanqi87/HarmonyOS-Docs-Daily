@@ -208,7 +208,7 @@ DialogHub.getToastTemplate('SimpleToast')
   .show();
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/1lhuZXxJQemJH2Gdc3eDYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/9OBhpBqYTWy-yqBpRNdQTw/note_3.0-en-us.png) 
   
 获取模板后配置的属性（如动画、位置等）只针对当前弹窗对象生效，不会修改模板内容。
   
@@ -268,7 +268,7 @@ DialogHub.getToast()
  .show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/o_mN0jAuRr-6fL20l7-AVw/zh-cn_image_0000002810425836.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/fDoX8beuSJWiymycZTwWiA/en-us_image_0000003600199925.png)
  
   
 []()[]()
@@ -299,7 +299,7 @@ this.specifiedLocationDialog = this.specifiedLocationDialog ?? DialogHub.getCust
 this.specifiedLocationDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Cg06BpixQBWLwtTlS6s2qg/zh-cn_image_0000002810585822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JGOLXifDSoqaNhDKOxGkZQ/en-us_image_0000003600081437.png)
  
   
 []()[]()
@@ -351,7 +351,7 @@ if (!this.intervalsDisappearsDialog) {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/KO-Qeh-DRHqPui-_faU4CA/zh-cn_image_0000002838585743.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/7ekGxZ_8SAOVrAcDf1-KkQ/en-us_image_0000003600141384.png)
  
   
 []()[]()
@@ -384,7 +384,7 @@ if (forceFresh || this.avoidKeyboardDialog === null || this.avoidKeyboardDialog 
 this.avoidKeyboardDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/fFDxAqszT-qMURoawG5FZw/zh-cn_image_0000002838705757.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/AIkuCE-ATvmQhLVEmuvf3g/zh-cn_image_0000002810425838.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/_3ZDNYvGTmeQ8WvTtFZ5VA/en-us_image_0000003600199926.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/fDBQ3VfCTGWeFYYR94m_5g/en-us_image_0000003600081438.png)
  
   
 []()[]()
@@ -394,7 +394,7 @@ this.avoidKeyboardDialog.show();
  
 setConfig()中preferPlacement可配置箭头偏向。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/O7Ll3XRwT1q9H4jORCVPBg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XBLNc-3STV2HDpM0wOYG3A/note_3.0-en-us.png) 
  
 绑定组件需要调用setComponentTargetId(targetCompId)，targetCompId组件id标识确保唯一，否则会报错且弹窗位置异常。
   
@@ -416,7 +416,7 @@ this.arrowPointingPopup = DialogHub.getPopup()
 this.arrowPointingPopup.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/kavsHAgJSrqahK03mJtZkg/zh-cn_image_0000002810585824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Mjwp33heS1GT4-DyR1YWsQ/en-us_image_0000003600141385.png)
  
   
 []()[]()
@@ -432,7 +432,7 @@ this.maskCloseDialog = this.maskCloseDialog ?? DialogHub.getCustomDialog()
 this.maskCloseDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/FTbZSPZGStOIMcyG3TDZrw/zh-cn_image_0000002838585745.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/-llTfarUT8yYZO3PaCSYFQ/en-us_image_0000003600199927.png)
  
   
 []()[]()
@@ -463,7 +463,7 @@ this.activelyCloseDialog = this.activelyCloseDialog ?? DialogHub.getCustomDialog
 this.activelyCloseDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/AaUB0Fc_QV-aoOAOvuPuEQ/zh-cn_image_0000002838705759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/H2WgSAIeTC-eZXVtDxcNLg/en-us_image_0000003600081439.png)
  
   
 []()[]()
@@ -511,7 +511,7 @@ onHeightDidChange: (h: number) => {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/7emHEOyMRYOBpKBH3xv2IA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/jsrUXxgyQLiLYOeXwi_d4A/note_3.0-en-us.png) 
  
 sheet类型弹窗须调用setComponentTargetId(targetCompId)以实现页面级弹窗，并且保证绑定的组件id存在。
   
@@ -519,7 +519,7 @@ sheet类型弹窗须调用setComponentTargetId(targetCompId)以实现页面级�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/N9qJrGtGQOSJ1J1sYaMNSg/zh-cn_image_0000002810425840.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/nrMvHFZZS2yv-u0QWVAPvw/zh-cn_image_0000002810585826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/tSjvAgGRR22BBD8y21-i1w/en-us_image_0000003600141386.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/WRe-Da5zTU-LZBa31-VZSw/en-us_image_0000003600199928.png)
  
   
 []()[]()
@@ -553,7 +553,7 @@ this.sensorDialog?.getStatus();
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/m6btejphTQqoF4IhW7SvMw/zh-cn_image_0000002838585747.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Q2yWFrJdTYuA-bbqNzh8kA/zh-cn_image_0000002838705761.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/yaVKOjNBRguIKvtRyvSHoQ/en-us_image_0000003600081440.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_uNjXa2VQ7aeKQY59qsZoQ/en-us_image_0000003600141387.png)
  
   
 []()[]()
@@ -614,7 +614,7 @@ DialogHub.createCustomTemplate(CommonConstant.CUSTOM_TEMPLATE_SIMPLE)
   .setConfig({ dialogBehavior: { passThroughGesture: true, isModal: false } })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/f3QJqqBtT0yN8hYINL8DtQ/zh-cn_image_0000002810425842.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/27PyqmTtQ7Kdfb91efRgvw/en-us_image_0000003600199929.png)
  
   
 []()[]()
@@ -644,7 +644,7 @@ this.returnDataDialog = DialogHub.getCustomDialog()
 this.returnDataDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/twW9JfayQJeE67po5TDGoA/zh-cn_image_0000002810585828.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/OM_Q6JoSRvC3pmsewESB7g/zh-cn_image_0000002838585749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/S2NaVDBBTzOgSQ6PVTiy2g/en-us_image_0000003600081441.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/fhlocvmMQMijjdtAiLeoMA/en-us_image_0000003600141388.png)
  
   
 []()[]()
@@ -676,7 +676,7 @@ this.intervalID = setInterval(() => {
 }, CommonConstant.Interval_20);
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ZUXBRMgCSyCFWTgPcLB48g/zh-cn_image_0000002838705763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/B-n7uCcBTu2VWFWigHl2WQ/en-us_image_0000003600199930.png)
  
   
 []()[]()
@@ -709,7 +709,7 @@ this.skipDialog?.updateConfig({
 this.skipDialog?.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/TQOquudeSqOsqF4C6PZ-Eg/zh-cn_image_0000002810425844.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/pNB0IXKTTT6AlBQnIyuEEQ/en-us_image_0000003600081442.png)
  
   
 []()[]()
@@ -730,7 +730,7 @@ this.skipDialog?.updateConfig({
 this.skipDialog?.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LCVqbUZfTSKWlk-mG3zs2w/zh-cn_image_0000002810585830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/MSZU98L_SemUw3a1w7GcDQ/en-us_image_0000003600141389.png)
  
 弹窗在右半屏：
  
@@ -745,7 +745,7 @@ this.skipDialog?.updateConfig({
 this.skipDialog?.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/iNvjKXryQ1yiQBPjI7sFbg/zh-cn_image_0000002838585751.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/_pHJUppHTMGfY2vLg34J-g/en-us_image_0000003600199931.png)
  
   
 []()[]()

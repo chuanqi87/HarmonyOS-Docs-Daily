@@ -4,9 +4,9 @@
 # 查看ArkUI预览效果
  
 
-ArkUI预览支持页面预览、组件预览、多断点预览和卡片预览，下图中左侧图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/gaChJSTSQZumtX3X7IRT6w/zh-cn_image_0000002810430894.png)为页面预览，中间图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/DxEEVSXTTJe5CsQiCcmyQg/zh-cn_image_0000002838590803.png)为组件预览，右侧图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/hWxv5OTWTnGzuK0xrqf67w/zh-cn_image_0000002838590805.png)为多断点预览，卡片预览在创建卡片文件后可直接预览。
+ArkUI预览支持页面预览、组件预览、多断点预览和卡片预览，下图中左侧图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/bGawRU8OSWSmbb9j9lX0wg/zh-cn_image_0000002792863648.png)为页面预览，中间图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Pu6tlXjwTiS5TY93dpNkbQ/zh-cn_image_0000002793023608.png)为组件预览，右侧图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/fjPN6s0rQAuzc6cygjEyRg/zh-cn_image_0000002821823553.png)为多断点预览，卡片预览在创建卡片文件后可直接预览。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/yKta-87tRnOjdVA6HaUf2Q/zh-cn_image_0000002810430890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/trX-bQ1uRTOI_mVL5F8mAw/zh-cn_image_0000002821743551.png)
  
 []()[]()
 #### 页面预览
@@ -59,7 +59,7 @@ struct ContentTablePreview {
  
 以上示例的组件预览效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ydn_xbRsQWilud9QgOGcUw/zh-cn_image_0000002838590807.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/GXDM-SlpQzCWSbchvKTLcA/zh-cn_image_0000002821823559.gif)
  
 组件预览默认的预览设备为Phone，若您想查看不同的设备，或者不同的屏幕形状，或者不同设备语言等情况下的组件预览效果，可以通过设置@Preview的参数，指定预览设备的相关属性。若不设置@Preview的参数，默认的设备属性如下所示：
 ```ts
@@ -105,7 +105,7 @@ struct TitlePreview {
 []()[]()
 #### 多断点预览
 
-从26.0.0版本开始，ArkTS应用/元服务支持多断点预览，可以同时展示8个典型档位[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)的预览画面。在多断点预览模式下，不支持实时预览和极速预览；如果图片太大或图片太多，预览时可能无法显示。
+从26.0.0版本开始，ArkTS应用/元服务支持多断点预览，可以同时展示8个典型档位[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#断点)的预览画面。在多断点预览模式下，不支持实时预览和极速预览；如果图片太大或图片太多，预览时可能无法显示。
  
 多断点预览通过在工程的ets文件头部添加@Entry实现，示例如下：
  
@@ -131,9 +131,9 @@ struct Index {
  
 以上示例的多断点预览效果如下图所示，会展示8个典型档位断点下的预览效果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/_5cvFaOZTZ-HwIax03V8Yg/zh-cn_image_0000002810430892.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Lr5bSEf2ToSqG76OkRurAg/zh-cn_image_0000002821743545.gif)
  
-每个断点预览画面上均可点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ahhLPfGOSI2o97jcspF99g/zh-cn_image_0000002810430898.png)查看该断点档位下的组件树。
+每个断点预览画面上均可点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/7SyZSX84SMiis31lQUsv6w/zh-cn_image_0000002792863636.png)查看该断点档位下的组件树。
  
 支持代码编辑器、UI界面和组件树三者之间的联动：
 
@@ -147,7 +147,7 @@ struct Index {
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/CRyZ8Aq-RKeEH4fjrdH74g/zh-cn_image_0000002810430896.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/5kCdztOjTuSEr8fPOElYMw/zh-cn_image_0000002821823549.gif)
  
  
 []()[]()
@@ -155,4 +155,4 @@ struct Index {
 
 创建卡片并选中卡片文件后，点击右侧边栏Previewer按钮即可预览卡片。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/dgTlf1tgR9WHrUVHApsULg/zh-cn_image_0000002838590801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/otlXRvd2RLmdPbnNGkPh3Q/zh-cn_image_0000002792863640.png)

@@ -143,7 +143,3 @@ struct NinePatchPage {
   }
 }
 ```
- 
-效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/PWvIrGExQ6qpbxoBCbQ37Q/zh-cn_image_0000002765916856.png)

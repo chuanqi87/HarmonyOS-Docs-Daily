@@ -13,15 +13,15 @@
  
 图1 底部导航效果示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/EOA07p-XSLyebURGTehXZg/zh-cn_image_0000002810425820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/JMOAoHMcRtaXkLY-gj1goA/en-us_image_0000003600199949.png)
  
 图2 顶部导航效果示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5F_SmJv9SMGuqeJ-VajcWg/zh-cn_image_0000002810585806.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/LQyFvqDmR_6qgmXfg7DY1g/en-us_image_0000003600081461.png)
  
 图3 侧边导航效果示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/U7eCLdcMSvmqWajtoBFDIA/zh-cn_image_0000002838585727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/iXaxHTqnRo2mcz4aR2R3FQ/en-us_image_0000003600141408.png)
  
   
 []()[]()
@@ -33,7 +33,7 @@
 
 基础底部导航属于常规导航，一般以图标加文字的形式展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/1bXwab-2RMKzoqVEPMsXvw/zh-cn_image_0000002838705741.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/CjO2_666R6ecbQQX3o_fkA/en-us_image_0000003600199950.png)
  
 
 - 
@@ -148,7 +148,7 @@ tabBuilder(title: Resource, index: number, selectedImg: Resource, normalImg: Res
 
 舵式导航是基础底部导航的一种扩展，中间按钮一般为核心功能，并且在设计效果上中心图标可以超出导航条的高度，两侧为普通操作按钮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/o-2ma2W3Qdi7EM4cwGRtdw/zh-cn_image_0000002810425822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/zWIW_fQNR9ClKo0IlN3CxA/en-us_image_0000003600081462.png)
  
 
 - 
@@ -249,7 +249,7 @@ Tab(selectImage: Resource, defaultImage: Resource, title: string | Resource, mid
 
 居左对齐导航属于常规导航，由于Tabs组件导航只能居中展示，无法通过tabBar属性设置导航条。为实现居左对齐样式，可使用自定义布局替代tabBar控制按钮对齐方向。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/L3vfxhbGQWuT7wFkoy8ORQ/zh-cn_image_0000002810585808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/c7Qm9yJETZWTgiEwh8d2JQ/en-us_image_0000003600141409.png)
  
 
 - 
@@ -398,7 +398,7 @@ private getCurrentIndicatorInfo(index: number, event: TabsAnimationEvent): Recor
 
 可滑动导航样式在居左对齐基础上增加滑动功能，适合页签数较多场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Q0BuymydT8SpKUxGQiLHQQ/zh-cn_image_0000002838585729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/tk0w442OTXWfhpERxnEbDA/en-us_image_0000003600199951.png)
  
 实现方式与居左对齐样式相同，唯一区别在于导航布局中嵌套List组件实现可滑动效果。
  
@@ -433,7 +433,7 @@ Row() {
 
 下划线导航样式属于常规导航，以文字加下划线的形式展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/VWvXljUlSgOteI3i_jBvRg/zh-cn_image_0000002838705743.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/w7TCm0RxRNOgBq9o9_KrLQ/en-us_image_0000003600081463.png)
  
 
 - 
@@ -487,7 +487,7 @@ tabBuilder(index: number, name: string | Resource) {
 
 背景高亮导航样式属于常规导航，通过背景色突出选中页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/y4BcA_UVRV-TqNkYksOCdg/zh-cn_image_0000002810425824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/5pGOOuO1Tv6XOg_ACMg5Vw/en-us_image_0000003600141410.png)
  
 
 - 
@@ -559,7 +559,7 @@ tabBuilder(tabName: string | Resource, tabIndex: number) {
 
 文字缩放式导航样式属于常规导航，通过字体加粗放大突出选中页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/HBzrw-1gRiqkycHw--svbw/zh-cn_image_0000002810585810.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/A8rscYqlRUGJ8eod8f1Daw/en-us_image_0000003600199952.png)
  
 
 - 
@@ -606,7 +606,7 @@ tabBuilder(index: number, name: string | Resource) {
 
 双层嵌套样式拥有两层导航，外层嵌套内层，与单层导航相比可以容纳更多页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/k__luBumR2eo8rlx-rwCFw/zh-cn_image_0000002838585731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/4LTZOP5kRkyG6pc8cKy46w/en-us_image_0000003600081464.png)
  
 外层导航通过在TabContent组件设置tabBar属性，其中TabContent中嵌套List和子级Tabs。List组件嵌套subTabBuilder自定义组件实现内层导航。子级Tabs组件嵌套TabContent组件实现内容区。
  
@@ -678,7 +678,7 @@ subTabBuilder(tabName: string | Resource, tabIndex: number) {
 
 属于侧边导航类，通过List去实现左侧导航条区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/iJ7zz9MrTtSHxBZXlSEU0Q/zh-cn_image_0000002838705745.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/1OKqPQs0QNC-5UTDiEH_pw/en-us_image_0000003600141411.png)
  
 基础侧边导航使用左右布局：左侧通过List组件与ListItem组件实现导航布局，右侧实现导航内容区。
  
@@ -719,7 +719,7 @@ Column() {
 
 抽屉式导航属于侧边导航类，核心思路是“隐藏”，点击入口或侧滑可以像“抽屉”一样拉出菜单。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/IqrHx-HWSXu3yGm2t2p9Mw/zh-cn_image_0000002810425826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/pqXLnH7lTfCkHzIeOO_XmA/en-us_image_0000003600199953.png)
  
 
 - 

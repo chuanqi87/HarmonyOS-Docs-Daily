@@ -45,11 +45,11 @@
   
 
 - 
-[页面开发](#页面开发)章节会将页面划分为不同区域，按照区域的开发顺序，介绍如何使用自适应布局和响应式布局实现不同的UI效果，具体区域包括：头部、内容区和底部。
+[页面开发](#页面开发)章节会将页面划分为不同区域，按照区域的开发顺序，介绍如何使用适应性布局和响应式布局实现不同的UI效果，具体区域包括：头部、内容区和底部。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/lzXtKCLiQUyGAOiI475ofg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/eZjTIxvVT3Oe1wZEDjjahw/note_3.0-en-us.png) 
  
 阅读本文前，开发者需熟悉[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和页面开发的“一多”能力（参考[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)）。下文将详细介绍它们在“一多”开发实践中如何使用。
   
@@ -87,7 +87,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/HEWNq2UoTY-EbetxywXKJw/zh-cn_image_0000002838771763.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Q3DJBcpcRJCosyWCQLVWLQ/zh-cn_image_0000002810491830.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/RTl5GmO9T5ijd35N8WJk5g/zh-cn_image_0000002810651824.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/8BR52NfeTVuZ5UStZWL4vg/en-us_image_0000003600141637.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/jMP959CBRwyfkSkodSk5dQ/en-us_image_0000003600201179.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Y6XyUBl2S9iwc3qR1F68Sg/en-us_image_0000003600081691.png) 
   
  
   
@@ -105,7 +105,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
  
  | 3  | 火车票选择  | 使用Tabs组件实现拉伸能力。 
  
- | 4  | 功能入口  | 使用[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)，设置在不同断点下的displayCount属性来实现自适应布局的延伸能力。 
+ | 4  | 功能入口  | 使用[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)，设置在不同断点下的displayCount属性来实现适应性布局的延伸能力。 
  
  | 5  | 热门资讯  | 利用响应式布局的[栅格](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#栅格)，结合[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)和[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)，设置aspectRatio属性实现缩放能力。 
  
@@ -129,7 +129,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vWWQBS7tSo2xQDVXYZ-c9w/zh-cn_image_0000002838651741.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/3dVvFl5SS9CkBYqZz88ckw/zh-cn_image_0000002838771765.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/8x3Qma_eQEOBoHgeEyIR5g/zh-cn_image_0000002810491832.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/l5K33AT8QQ2lcanD3NzX_w/en-us_image_0000003600141638.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/woPF7xgETiyWKqy_02DZTg/en-us_image_0000003600201180.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/TPyT1dzwTReO0ZxwupN0Zg/en-us_image_0000003600081692.png) 
   
  
   
@@ -163,7 +163,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/U9s2IlxbTp6tN24Vc9v4kw/zh-cn_image_0000002810651826.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/VnYgyw6WTE22QC8QqMWeJg/zh-cn_image_0000002838651743.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/f8yrbfugT3CKz8RjmP4eew/zh-cn_image_0000002838771767.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Wm04CR-DR86PBuDGRmaSlA/en-us_image_0000003600141639.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/jY58_YS8QF-XLTPqMTfzKA/en-us_image_0000003600201181.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/ExBoafviQqmFnSuKLMgz_Q/en-us_image_0000003600081693.png) 
   
  
   
@@ -201,7 +201,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/t8gnf72HQb-Ap8x1RvPKOQ/zh-cn_image_0000002810491834.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/25vJG4-JQjekWLO3bgWwbQ/zh-cn_image_0000002810651828.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/cY8ZugfqSIOGwnFhT1-3aw/zh-cn_image_0000002838651745.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/OXGslEnbS_u02NzQNf1VbA/en-us_image_0000003600141640.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/cnPwi5KGRjeQkN9L5I2DJQ/en-us_image_0000003600201182.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/bDTxs1nvTv6PfwJd6In6zA/en-us_image_0000003600081694.png) 
   
  
   
@@ -235,7 +235,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/8dU-_qdbSxWnSiyfIX6Tjw/zh-cn_image_0000002838771769.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/w1wGHL8uSLKMyF5zKIibWw/zh-cn_image_0000002810491836.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/7M1KhWQBS4aN7cphQVuTng/zh-cn_image_0000002810651830.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/M-s3a-kQSOCyDIeL57uPJA/en-us_image_0000003600141641.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/c_gCXnQzQmK2GfFWJkMtiw/en-us_image_0000003600201183.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/lSDq79TbQqep3rr_o9JQ8A/en-us_image_0000003600081695.png) 
   
  
   
@@ -249,11 +249,11 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   
  | 1  | 顶部控件  | 使用栅格断点能力，设置在不同断点下顶部控件实现拉伸能力。 
  
- | 2  | 日期栏  | 使用[拉伸能力](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout#拉伸能力)实现日期与按钮的拉伸自适应。 
+ | 2  | 日期栏  | 使用[拉伸能力](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout#拉伸能力)实现日期与按钮的适应性拉伸。 
  
  | 3  | 火车票信息  | 使用栅格断点能力，设置在不同断点下实现拉伸能力。 
  
- | 4  | 选择乘车人  | 使用[拉伸能力](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout#拉伸能力)实现选择乘车人卡片拉伸自适应。 
+ | 4  | 选择乘车人  | 使用[拉伸能力](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout#拉伸能力)实现选择乘车人卡片适应性拉伸。 
  
  | 5  | 协议条款  | 使用栅格断点能力，设置在不同断点下顶部控件实现挪移布局。 
  
@@ -277,7 +277,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/EhL0CZUvRCu1udf7-mkB4Q/zh-cn_image_0000002838651747.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/mb0QrsvxQeuhBz0u2sp4kg/zh-cn_image_0000002838771771.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/i-AgiKZFT8WQEFBOD2dnwA/zh-cn_image_0000002810491838.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/IJqGVpdISXyXNkl5hh9XUg/en-us_image_0000003600141642.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/ZTKP0-sOQxuOwaVES1LHgA/en-us_image_0000003600201184.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/CcGpYO51QqyjRC_FQ-E5uQ/en-us_image_0000003600081696.png) 
   
  
   
@@ -291,9 +291,9 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
   
  | 1  | 顶部控件  | 使用栅格断点能力，设置在不同断点下顶部控件实现拉伸能力。 
  
- | 2  | 日期栏  | 使用拉伸能力实现日期与按钮的拉伸自适应。 
+ | 2  | 日期栏  | 使用拉伸能力实现日期与按钮的适应性拉伸。 
  
- | 3  | 车票信息及乘车人信息  | 使用拉伸能力实现模块内部的拉伸自适应。 
+ | 3  | 车票信息及乘车人信息  | 使用拉伸能力实现模块内部的适应性拉伸。 
  
  | 4  | 协议条款  | 使用栅格断点能力，设置在不同断点下实现挪移布局。 
  
@@ -317,7 +317,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/nsWs7t6cT8-Z0NfDD4aHrA/zh-cn_image_0000002810651832.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/yBiTrVOTQPCBZvK8jkiADg/zh-cn_image_0000002838651749.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/hHVQ3WBESKGrvflcOGBj5w/zh-cn_image_0000002838771773.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/PSIY43t_SDCiUpHBhtnjBA/en-us_image_0000003600141643.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/JBwyLN78RLuH18jO6dg35g/en-us_image_0000003600201185.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/uhn6FkdcQ4mFKl2-cq_XaA/en-us_image_0000003600081697.png) 
   
  
   
@@ -357,7 +357,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/hjMbxT9dS2ewhdbOYl7dng/zh-cn_image_0000002810491840.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DdAiR1S7TEONdUrHgCtDLw/zh-cn_image_0000002810651834.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Q2zT3--NQPCkoKE85jDqOw/zh-cn_image_0000002838651751.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/w6_Kv4zYQMS2_3ovQirkcQ/en-us_image_0000003600141644.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/TTFLD9ulTb65NPJA8xxxsw/en-us_image_0000003600201186.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/QLezrg5-TXOfOKIYDfFlog/en-us_image_0000003600081698.png) 
   
  
   
@@ -393,7 +393,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/zAqLfz70S6ec4pEs_E1h9A/zh-cn_image_0000002838771775.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Tki-8gZrQTykQbHIXvZLnw/zh-cn_image_0000002810491842.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ufaHbi3oQH-bGAcgOvm-6g/zh-cn_image_0000002810651836.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/KVVZMlBBQgGImpWurA-E7w/en-us_image_0000003600141645.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/hoes_3r8QrmMINNppEUkJQ/en-us_image_0000003600201187.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/v-TGWAkNS3mTOUcu0PMF4A/en-us_image_0000003600081699.png) 
   
  
   
@@ -431,7 +431,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/We7CXGIjSjC6F8Y3S_cphA/zh-cn_image_0000002838651753.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/a_uVB2-NQZ2hHXykAlTLaQ/zh-cn_image_0000002838771777.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/NRpvP4tuTl6p5hK0IUq-hQ/zh-cn_image_0000002810491844.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/eGEBoCxuRvmy9nUO-3kQ1A/en-us_image_0000003600141646.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/uAf4KP7kSKaxPcUF2NMgLw/en-us_image_0000003600201188.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/vmH6uqJ8QceTDD1YniiLuw/en-us_image_0000003600081700.png) 
   
  
   
@@ -467,7 +467,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/jkQhkb-GRm2XXugk3gH7NQ/zh-cn_image_0000002810651838.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/8YJhPGKwQZOBtUL5QIg4Jg/zh-cn_image_0000002838651755.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/vK1xtL-zTLaz7Hg_pbUIcg/zh-cn_image_0000002838771779.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Ht2-_aE7SNa2Y-PKDw8J0Q/en-us_image_0000003600141647.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/9iJ7eNQ5Q7GDwY_lmTWUUw/en-us_image_0000003600201189.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/XkQw21-RQ2eJhMWI1Yxi6w/en-us_image_0000003600081701.png) 
   
  
   
@@ -483,7 +483,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
  
  | 2  | 酒店卡片  | 使用[GridRow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow)实现挪移布局。 
  
- | 3  | 订房优惠  | 使用拉伸能力实现文字与按钮的拉伸自适应。 
+ | 3  | 订房优惠  | 使用拉伸能力实现文字与按钮的适应性拉伸。 
  
  | 4  | 房间详情  | [List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)实现延伸能力，layoutWeight实现拉伸能力。 
   
@@ -578,7 +578,7 @@ Swiper() {
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/qrjJhnlqRp6PvS5vlt_CFg/zh-cn_image_0000002810491846.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/sgsPeyylT4e1EeM2UcK_hA/zh-cn_image_0000002810651840.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/83HMVIj1SVeWJ-3N4MdGHg/zh-cn_image_0000002838651757.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/rhASkE9bS6KrpymMcBKiRw/en-us_image_0000003600141648.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/j7vYofuJSQumH_bvrMFf0g/en-us_image_0000003600201190.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/HKragY2wTKKddR06QElI0Q/en-us_image_0000003600081702.png) 
   
  
   

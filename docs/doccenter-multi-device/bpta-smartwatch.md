@@ -30,15 +30,15 @@
 
  | 产品名称  | 示意图 
   
- | WATCH 5  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/QktIxUAvS2qKZ3ySYuEiZg/zh-cn_image_0000002838771105.png) 
+ | WATCH 5  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/4ol_U46eSrSvlLD86ElJOQ/en-us_image_0000003600141788.png) 
  
- | WATCH Ultimate 2  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-HPFl6O9SZytho6wdlSMEQ/zh-cn_image_0000002810651176.png) 
+ | WATCH Ultimate 2  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/KsMw0y77Q4qV5RK5EQXf_g/en-us_image_0000003600201330.png) 
  
- | 超新星 X系列（图示为超新星 X1 Pro）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/UK9cyFm3TWuSMlITW0-uDQ/zh-cn_image_0000002810491174.png) 
+ | 超新星 X系列（图示为超新星 X1 Pro）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/kdD2Bf7GRb-RS7l1wuxuew/en-us_image_0000003600081842.png) 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/1sAfZTt7RVm7lR7dlYMg6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/wdG2-YycTVqjCdslYUvL5w/note_3.0-en-us.png) 
  
 
 - 
@@ -65,17 +65,17 @@
 
  | 产品名称  | 屏幕规格信息（宽*高）  | 示意图 
   
- | WATCH 5  | 分辨率(vp)(向下取整)：233*233  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/B98mvXP2TterxXqUmpTWgQ/zh-cn_image_0000002838651095.png) 
+ | WATCH 5  | 分辨率(vp)(向下取整)：233*233  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/97LNKbOrQLyM6xIdf67r0w/en-us_image_0000003600141789.png) 
  
  | WATCH 5  | 分辨率(px)：466*466  | 同上 
  
- | 超新星 X1 Pro  | 分辨率(vp)(向下取整)：240*204  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3fbuTeXrTieRpbKKP-7Ugw/zh-cn_image_0000002838771107.png) 
+ | 超新星 X1 Pro  | 分辨率(vp)(向下取整)：240*204  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/HzlE21aoTDK5MgoQgL8zWw/en-us_image_0000003600201331.png) 
  
  | 超新星 X1 Pro  | 分辨率(px)：480*408  | 同上 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/gaKThpMsQEuhyOp7y-ZoZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/3cqN--YASRWSED_jOucg4w/note_3.0-en-us.png) 
  
 其他智能穿戴设备产品可通过[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetdefaultdisplaysync9)方法获取设备屏幕分辨率(px)，通过[px2vp()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#px2vp12)方法得到分辨率的vp值。
   
@@ -91,7 +91,7 @@
 
  | 屏幕旋转角度(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
- | 前置相机示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0aPXIF2qSMavorju3sFM_A/zh-cn_image_0000002810651178.png)  | 不支持  | 不支持  | 不支持 
+ | 前置相机示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/iJXNRm9aSHahGSGp19POWw/en-us_image_0000003600081843.png)  | 不支持  | 不支持  | 不支持 
  
  | 前置相机镜头角度  | 0度  | 不支持  | 不支持  | 不支持 
  
@@ -103,7 +103,7 @@
 
  | 屏幕旋转角度(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
- | 后置相机示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/4EwUEBLhQbieCmZbRX6t1A/zh-cn_image_0000002810491176.png)  | 不支持  | 不支持  | 不支持 
+ | 后置相机示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/pKcnrqV1SVyyLb9_8NYDCg/en-us_image_0000003600141790.png)  | 不支持  | 不支持  | 不支持 
  
  | 后置相机镜头角度  | 0度  | 不支持  | 不支持  | 不支持 
  
@@ -164,7 +164,7 @@ Text(this.count.toString())
  
 开发者可通过开放接口自定义表冠事件处理逻辑，实现更丰富的交互体验。关于智能穿戴表冠旋转事件的开发，可以参考[表冠事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-crown)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/6WiPa_FyTEixYGtIeh2gUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/-GjlzpD-Q1yoXaPrUhzHOw/note_3.0-en-us.png) 
  
 
 - 
@@ -184,7 +184,7 @@ Text(this.count.toString())
 
 智慧手势是智能穿戴设备除屏幕交互、表冠交互和按键交互外的独特感知交互方式。在存在情景障碍或需要单手处理的场景中，用户可通过敲击手指与滑动指关节来实现控制和切换选择。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/P3Y6Vfs7QheBLUlqbGoebw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ScRzQfWoS4SBCzFzNT2HOw/note_3.0-en-us.png) 
  
 
 - 
@@ -234,7 +234,7 @@ Text(this.count.toString())
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/fGwQ05QMTp2-FaXFwhbR3A/zh-cn_image_0000002838651099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/NM4w9h_BTN2oHfBBlhSI7A/en-us_image_0000003600201332.png)
  
 
 - 滑动切焦：切换当前焦点，以确认下一步操作，通过将拇指沿食指第二关节向指尖快速滑动两下切换焦点，后续再进行确认操作，可以用于切换到取消按钮，或切换到播放下一首按钮上，用于取消消息、切换歌曲等操作场景。
@@ -256,7 +256,7 @@ Text(this.count.toString())
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-qgS9f-EQJK_PX6mHZpi4A/zh-cn_image_0000002838771109.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/wlOiKCVYRL-vqtSuPvI18g/en-us_image_0000003600081844.png)
  
 智慧手势交互的前提是组件获焦。首先使用[activate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-focuscontroller#activate14)激活当前界面的焦点激活态。
  
@@ -293,7 +293,7 @@ aboutToDisappear(): void {
 - 
 默认启用深色主题模式降低显示能耗。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/XarYLFesTj62rE78squgVg/zh-cn_image_0000002810651180.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/GUFvdQXUTCu4basb8SMc6g/en-us_image_0000003600141791.png)
  
 
 - 仅允许视频、游戏、导航等必要场景保持屏幕常亮。
@@ -515,7 +515,7 @@ async sendMessage(message: string): Promise<void> {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/JybvFdaqS_WmC0h8zo0JNg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/w2eGKeVASiiF08ec4de1Mw/note_3.0-en-us.png) 
  
 
 - 
@@ -618,7 +618,7 @@ notifyMessage() {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/uEShdpMVTfuTQ2W-gXUSKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/UtaytCiSQY6HuDqm-KSyYA/note_3.0-en-us.png) 
  
 使用WearEngine的NotifyClient.[notify()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#notify)需要获取WearEngine权限，具体可以参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)。
   
@@ -689,7 +689,7 @@ Button('发送通知')
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/nJGaghHfQLqKK4Q3nBlGbg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ruu6id4vTh6POsndeNy7dQ/note_3.0-en-us.png) 
  
 由于不同设备的能力支持度不同，在调用相关接口前，请使用[canIUse()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)接口进行能力检测，以确保应用的稳定性，避免因兼容性问题引发崩溃。可参考[多设备应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-function#多设备应用开发)。
   
@@ -731,7 +731,7 @@ Button('发送通知')
  
 问题描述：不知道智能穿戴设备需要完成哪些工程配置，成人智能表和儿童智能表的工程配置有哪些不同。
  
-解决方案：开发在智能穿戴设备上的应用，需要在module.json5配置文件的module字段中，为deviceTypes字段设置wearable类型。更多详情可参考[deviceTypes标签](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/module-structure#devicetype标签)。若当前已有适配轻量级智能表的工程，需要迁移适配成人智能表设备，可以参考[FA工程迁移](#fa工程迁移)。
+解决方案：开发在智能穿戴设备上的应用，需要在module.json5配置文件的module字段中，为deviceTypes字段设置wearable类型。更多详情可参考[deviceTypes标签](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/module-structure#devicetype标签)。若当前已有适配轻量级智能表的工程，需要迁移适配成人智能表设备，可以参考[智能穿戴应用兼容轻量级智能穿戴应用](#智能穿戴应用兼容轻量级智能穿戴应用)。
  
 成人智能表应用完成以上配置即可，儿童智能表应用需要额外添加儿童智能表分发策略配置，DevEco Studio需更新至6.1.0 Release及以上，具体步骤如下：
  
@@ -831,7 +831,7 @@ Button('发送通知')
 - 
 手表应用在发布时，仅可选择“手表”设备，无法对智能穿戴与轻量级智能穿戴做区分。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hXLCMhKpQMSUILa1gfC1Gw/zh-cn_image_0000002810491178.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/f7NwBqe4SDKXhPLkGkE1lA/en-us_image_0000003600201333.png)
   
 
 - 
@@ -845,7 +845,7 @@ Button('发送通知')
 - 
 点击确认后跳转至发布页，可在发布页具体选择设备类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ADEW7PNYSk2G0-Ym9Tr00g/zh-cn_image_0000002838651101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/P4uTbAjMQVe2ArIN5M3mpg/en-us_image_0000003600081845.png)
   
 
 - 
@@ -903,7 +903,7 @@ try {
 }
 ```
  
-迁移FA工程后，无法与手机侧通信
+完成智能穿戴应用兼容轻量级智能穿戴应用后，无法与手机侧通信
  
 问题描述：完成项目迁移后，原项目有与手机侧通信交互的功能，但是新项目该功能无法使用。
  
@@ -977,7 +977,7 @@ try {
  
 儿童智能表应用开发完成后，提交应用时选择智能手表选项，儿童智能表应用在智能手表选项下。发布应用的通用配置和流程可参考[发布HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-0000002271695230)。在提交时，忽略以下弹窗，点击确认或关闭按钮以继续下一步操作：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XDYRLHltSQuSSSf3-YTXkA/zh-cn_image_0000002838771111.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/OLjDCCz_RMmwd0bv3t7_qQ/en-us_image_0000003600141792.png)
   
 
 - 
@@ -985,83 +985,16 @@ try {
  
 应用分类：根据应用特性选择相关分类（如音乐、休闲娱乐、儿童等），“应用/儿童”为非必选项。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ypK7TpprQSqabLkB_i8CPg/zh-cn_image_0000002810651182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/fYoscecqTYio2vXe2eIigQ/en-us_image_0000003600201334.png)
   
 应用标签：至少选择一个标签作为应用主标签，同时可以再选择一个或多个其它标签作为补充（非必须）。根据应用特性选择标签，“儿童”为非必选项。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8UQe93i7TSqWeU8r16Ln0Q/zh-cn_image_0000002810491180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/QpPcfFt-TtWQ4rxXpH0FxQ/en-us_image_0000003600081846.png)
   
 
  
   
 []()[]()
-#### FA工程迁移
+#### 智能穿戴应用兼容轻量级智能穿戴应用
 
-智能穿戴设备兼容FA（Feature Ability）模型，本章节介绍了如何将使用JS构建的[轻量级智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-lite-wearable-guide)项目迁移到智能穿戴设备上继续使用，实现功能的延续与适配。
- 
-以[轻量级智能穿戴应用开发](https://gitcode.com/harmonyos_samples/BestPracticeSnippets/tree/master/LiteWearable)为例，按照如下步骤，可以将使用JS构建的项目迁移到智能穿戴设备上：
- 
-
-- 
-使用DevEco Studio创建项目。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Gzy-tiFhSWyHuUbtbRyE9Q/zh-cn_image_0000002838651103.png)
-  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/2dJijpv4Q72ts8Ioo4oj3Q/zh-cn_image_0000002838771113.png)
-  
-工程名目录右键选择“New”->“Module”创建模块。
-  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8qHyvUBQQVCgz3HAIGdbGA/zh-cn_image_0000002810651184.png)
-  
-选择“Empty Ability”，点击“Next”进入下一步。
-  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ViWZy5GhRUmJMKtsSrd6tQ/zh-cn_image_0000002810491182.png)
-  
-默认配置无需修改，点击“Next”进入下一步。
-  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/PjOkoOAzSYObk9NqYNGm6w/zh-cn_image_0000002838651105.png)
-  
-为了兼容智能穿戴，需要修改Ability name为“HiWearMainAbility”。点击“Finish”完成智能穿戴兼容模块创建。
-  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/JaLdDH53StGxZII8NpYDWA/zh-cn_image_0000002838771115.png)
-  
-删除工程默认创建的entry模块，此时实现轻量级智能穿戴项目迁移的基础框架创建完成。
-  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4bd6u734SGKcgofksnuMwQ/zh-cn_image_0000002810651186.png)
-  
-
-- 
-将原轻量级智能穿戴项目/entry/src/main/js目录下的代码文件及资源文件按对应位置迁移至新工程。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7RpPQvFnTs6LxWnuFCroDw/zh-cn_image_0000002810491184.png)
-  
-
-- 
-修改适配智能穿戴所需的配置文件。
- 
-文件迁移后需要修改config.json。修改资源文件的引用；pages目录下如果有新页面文件需添加至config.json；修改页面设计基线宽度为466。
-  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-5usdN_lSzSDUsoHlGs0nA/zh-cn_image_0000002838651107.png)
-  
-config.json文件中补充所需的权限。如果原项目中使用了震动功能，需添加震动权限。
-  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qzVIkkSfTwSwkyiFmmfAGg/zh-cn_image_0000002838771117.png)
-  
-
-- 
-代码适配。由于轻量级智能穿戴和智能穿戴的同步/异步机制不同，因此在迁移时，需要对相关接口进行修改。以Huks接口为例，说明如何进行这些修改。
-  
-```TypeScript
-huks.generateKeyItem(alias, options, callback);
-```
-  
-在轻量级智能穿戴设备上，回调将同步执行。但在智能穿戴设备上是异步的，因此需要更改书写样式增加await，保证代码同轻量级智能穿戴设备一样同步执行。
-  
-```TypeScript
-try {
-  const data = await huks.generateKeyItem(alias, options);
-  // Result of successful processing.
-} catch (error) {
-  // Capture and handle exceptions.
-}
-```
+智能穿戴设备兼容FA（Feature Ability）模型，支持将基于JS开发的轻量级智能穿戴应用迁移到智能穿戴设备上继续运行，实现功能延续与适配。具体迁移方案请参考[轻量级智能穿戴应用分发至智能穿戴](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/lite-wearable-bpta-guide#section241685211437)。

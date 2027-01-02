@@ -173,7 +173,7 @@ struct TestMain {
 - 已有的系统构建参数查询：针对hap、hsp包，BuildProfile文件中自动生成系统默认参数有：应用包名即Bundle名称、Bundle类型，应用版本号，Product名称，Target名称，编译模式（debug还是release），是否可调试等；针对har包，BuildProfile文件中自动生成系统默认参数有：har版本号、编译模式、应用是否可调试、目标名称等；
 
 - 自定义构建参数查询：如果开发者需要的包信息或者构建信息，在上述方式中都取不到，可以自定义在模块级、工程级的build-profile.json5文件中，构建完成后这些自定义参数会生成到对应的BuildProfile文件中，导出后代码里面即可直接获取；其中Hvigor编译构建生成的BuildProfile类文件如图：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/CtfhqgEjSIGE0kF3qLsWgA/zh-cn_image_0000002828282893.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/aZ_D3oHPTG2EZDxS61tCUQ/zh-cn_image_0000002828282893.png)
  
 
  
@@ -200,3 +200,11 @@ A：该权限为[仅MDM应用可用权限](https://developer.huawei.com/consumer
 Q：MDM应用通过bundleManager.getInstalledBundleList接口获取已安装应用列表时，如何获取应用名称和Icon图标数据？
  
 A：从API Version 23开始，通过[bundleManager.getInstalledBundleList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-bundlemanager#bundlemanagergetinstalledbundlelist23)接口返回的[BundleInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bundlemanager-bundleinfo)中，应用名称通过BundleInfo.appInfo.label获取，Icon图标的base64格式数据通过BundleInfo.appInfo.iconData获取。
+ 
+Q：普通应用能否获取其他应用的UID、包名、名称和图标？
+ 
+A：不能。即使已知其他应用的包名，通过[bundleManager.getBundleInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bundlemanager#bundlemanagergetbundleinfo14-2)接口解析其UID时，仍需要申请[ohos.permission.GET_BUNDLE_INFO_PRIVILEGED](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-enterprise-apps)权限，该权限属于企业类应用可用权限，仅限系统应用或企业普通应用申请，普通三方应用不能申请。
+ 
+Q：流量管理场景下，普通应用能否查询其他应用的流量统计数据？
+ 
+A：不能。ohos.permission.GET_NETWORK_STATS权限当前仅允许MDM应用申请，普通应用无法查询其他应用的流量统计数据，仅能查询自身UID的流量数据，无需额外权限。系统未提供公开Picker/API供用户主动选择应用并返回所选应用的标识（如UID/包名），API 26的Phone设备也未新增应用列表查询方案。

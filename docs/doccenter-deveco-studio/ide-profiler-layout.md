@@ -6,7 +6,7 @@
 
 您可以通过如下三种方式打开Profiler：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/tXNTbNrxTK-PRTm_cvWDTg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/KjQzXRChTpCvbsRSZQPLYQ/note_3.0-zh-cn.png) 
 
 
 - DevEco Profiler工具支持[使用USB连接方式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-device#section171436512424)或[使用无线连接方式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-device#section9315596477)的真机设备进行调优分析，不支持模拟器调优。
@@ -22,7 +22,7 @@
 - 在DevEco Studio底部/左侧的工具栏中单击“Profiler”。
 
 - 使用“Ctrl+Shift+A”（macOS中为双击“Shift”）打开搜索功能，搜索“Profiler”。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ocR5IGdCRNGP1S0w6f7q2w/zh-cn_image_0000002838711959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/-lmFGeSjSFuuAP71njImaA/zh-cn_image_0000002821743475.png)
  
 
  
@@ -38,4 +38,4 @@ DevEco Profiler工具的界面分为两大区域：
  
 ②[数据区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-data)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/_EfSL8wzTa-m1vShTDd1Hg/zh-cn_image_0000002810592028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/W7iCpdUoQKmY2ZB815jxfA/zh-cn_image_0000002793023532.png)

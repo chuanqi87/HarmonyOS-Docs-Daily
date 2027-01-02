@@ -13,7 +13,7 @@
  
 目前该应用已适配设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/_6OWCPq4Q1-OMqvqzs_GOw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/EkpKI8zvS5GE-tqqn4d8gA/note_3.0-en-us.png) 
  
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -41,7 +41,7 @@
 
 购物比价应用的UX设计可参考[电商购物类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples5-0000001930419478)多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/UXsSAfxrSCyHoF-2DsTUkg/zh-cn_image_0000002810491802.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/AnuE0aPXQ9OBsBQUHVOx4g/en-us_image_0000003600141629.png)
  
   
 []()[]()
@@ -63,7 +63,7 @@
  
 
 - 
-products层：购物比价应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为“pc”的HAP包，作为电脑的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板的界面整体布局相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为“default”的HAP包作为这类设备统一的应用入口。
+products层：购物比价应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为“pc”的HAP包，作为电脑的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板的界面整体布局相似，部分差异可以通过“一多”的[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为“default”的HAP包作为这类设备统一的应用入口。
   
 
 - 
@@ -163,7 +163,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 - 
 窗口沉浸式
  
-根据UX设计规范，需要在多种窗口模式下实现沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。在全屏、分屏和悬浮窗模式下，均可通过[window.setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式，并配合动态安全区避让，确保显示效果完整。在自由窗口模式下，通过[window.setWindowDecorVisible(false)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
+根据UX设计规范，需要在多种窗口模式下实现沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。在全屏、分屏和悬浮窗模式下，均可通过window.[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现沉浸式，并配合动态安全区避让，确保显示效果完整。在自由窗口模式下，通过window.[setWindowDecorVisible(false)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
   
 
  
@@ -181,7 +181,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  |    | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/pESfZXBDS5Kp4Wt0tkt9AQ/zh-cn_image_0000002810651794.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Qs76aLM1RDabyGw0dY_TyQ/zh-cn_image_0000002838651713.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/urynXk9_RV6TcU1zSwKorw/zh-cn_image_0000002838771737.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Qec6tSMRTOycvEBhCaHADw/en-us_image_0000003600201171.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/xw3MAEUeSdeHeFa0klSMGA/en-us_image_0000003600081683.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/XJlb02sVSF-aNhVPtl0U1Q/en-us_image_0000003600141630.png) 
   
  
   
@@ -193,7 +193,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 底部/侧边页签  | 使用[HdsTabs()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件实现。 
+ | 1  | 底部/侧边页签  | 使用[HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件实现。 
  
  | 2  | 顶部页签及搜索框  | 使用[栅格布局](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-grid-layout)监听断点变化实现折行显示，使用[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)组件实现延伸能力，layoutWeight实现拉伸能力。 
  
@@ -221,7 +221,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  |    | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/v1g1sB8MSuS_PGPmR2aJ2g/zh-cn_image_0000002810491804.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/JTCjDKAxQJez6FNdarQAwg/zh-cn_image_0000002810651796.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/51R14pXtQvWbLq4lxYKT_A/zh-cn_image_0000002838651715.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/hEkf8qtlQ6yvbuDzAoqRNA/en-us_image_0000003600201172.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/xFExcHVTTqWY4zLwPdQlRA/en-us_image_0000003600081684.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/YUA-jZxQT_iPGDfLixbXNA/en-us_image_0000003600141631.png) 
   
  
   
@@ -257,7 +257,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  |    | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/esM7U76ZTjmjOxOoG-8fGw/zh-cn_image_0000002838771739.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/pWQOm0ovQ-2uTFuj87bgJw/zh-cn_image_0000002810491806.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SxqdBF-zTdKtXvVfDyjg_Q/zh-cn_image_0000002810651798.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/kVoBJ9d7QBOlWr5EYYcKxw/en-us_image_0000003600201173.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/9Ycbcyt3QviaTMQWRj05ww/en-us_image_0000003600081685.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/4ZkFPYYeTYG2N2q4eiywBA/en-us_image_0000003600141632.png) 
   
  
   
@@ -281,7 +281,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
  
 商品详情页在折叠屏上提供分屏功能，满足用户同时查看两个商品详细参数进行比价的需求。分屏功能通过创建新的UIAbility并设置窗口显示为分屏模式实现。分屏后，左右屏幕的宽度比例为1:1。双折叠上的效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/q6pu0lYDTuml-GsJMBEasg/zh-cn_image_0000002838651717.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/7ithjR5FSL6GZLkVthY5xA/en-us_image_0000003600201174.png)
  
   
 []()[]()
@@ -293,7 +293,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  |    | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/fK1SFE1MSKyhb38IfdUNhg/zh-cn_image_0000002838771741.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/3Bs9oowjTfiJXzT4yeh0mA/zh-cn_image_0000002810491808.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/gRf6-rn7RO-aOyDag_db6Q/zh-cn_image_0000002810651800.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/rQCXKY-PQ4GkI0Oe_BK8Kw/en-us_image_0000003600081686.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/01LtOaEiT4mz6BPGsKx7-g/en-us_image_0000003600141633.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/XeM0AskySBe38yehb1txEA/en-us_image_0000003600201175.png) 
   
  
  
@@ -309,7 +309,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  |    | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_euynuvLQBKWqr9SCyO4rQ/zh-cn_image_0000002838651719.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/iBJQJv2eQ0i4qS40QEhX7w/zh-cn_image_0000002838771743.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/aYgmwdr4T0OnjilWUgsn-g/zh-cn_image_0000002810491810.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/lXcdhsDwQHOdxG3OGBkO-g/en-us_image_0000003600081687.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/P7wh0yepTfGO-5x5DbqZFA/en-us_image_0000003600141634.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/2DXcL0j1RFCVuWdtBGn5cA/en-us_image_0000003600201176.png) 
   
  
  
@@ -319,11 +319,11 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 直播内容  | 使用[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)组件控制子组件的显示层级，在sm断点下aspectRatio属性控制直播图片等比放大实现自适应能力的缩放能力，在md和lg断点下固定大小，同[商品详情页商品大图](#商品详情页)。 
+ | 1  | 直播内容  | 使用[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)组件控制子组件的显示层级，在sm断点下aspectRatio属性控制直播图片等比放大实现自适应能力的缩放能力，在md和lg断点下固定大小，同[商品详情页](#商品详情页)商品大图。 
  
  | 2  | 直播弹幕及推荐商品  | 使用[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)组件和[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)组件实现，在sm和md断点下呈上下结构，两个列表显示在下方，在lg断点下呈左右结构，显示在两侧并尾部对齐。 
  
- | 3  | 发表弹幕  | 使用[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件实现，设置layoutWeight实现自适应布局拉伸能力，同[首页顶部页签及搜索框](#首页)。 
+ | 3  | 发表弹幕  | 使用[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件实现，设置layoutWeight实现自适应布局拉伸能力，同[首页](#首页)顶部页签及搜索框。 
   
  
  
@@ -337,19 +337,19 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  |    | sm  | md  | lg 
   
- | 侧边面板-口袋宝贝页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/p4GEBU3sSNGIPr2VMk5oaQ/zh-cn_image_0000002810651802.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/2-zSEM3HTFay6XTLIAAMdQ/zh-cn_image_0000002838651721.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/_E7ozFQsRj6FrchXPPMGtg/zh-cn_image_0000002838771745.png) 
+ | 侧边面板-口袋宝贝页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/7Jh2LAlhSxi7uPncHJmsZA/en-us_image_0000003600081688.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/g1Pe6IuYR-6uW98rkyeVgw/en-us_image_0000003600141635.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/-IIqmDdFSUm3pyxNTx3SeA/en-us_image_0000003600201177.png) 
  
- | 侧边面板-支付页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/7UbytpNhQZqnMBMWtGjBMw/zh-cn_image_0000002810491812.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/-_DG2w5OTxO9OCaXShdEeQ/zh-cn_image_0000002810651804.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/QdGQBkPlTtaM1nH89gULBQ/zh-cn_image_0000002838651723.png) 
+ | 侧边面板-支付页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Gts07qgeQDufuFfffTyZuw/en-us_image_0000003600081689.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/xh4tra0lRGyd9Mk6In5eTA/en-us_image_0000003600141636.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/_W1GbUbbT12EzBOod9hzlg/en-us_image_0000003600201178.png) 
   
  
  
 
 - 
-侧边面板-商品详情页，在sm断点下显示半模态，在md和lg断点下使用Row组件呈左右布局，设置layoutWeight属性实现自适应布局的占比能力。在md断点时商品详情与侧边面板宽度为1:1，在lg断点时为5:3。
+侧边面板-商品详情页，在sm断点下显示半模态，在md和lg断点下使用Row组件呈左右布局，设置layoutWeight属性实现适应性布局的占比能力。在md断点时商品详情与侧边面板宽度为1:1，在lg断点时为5:3。
   
 
 - 
-观察直播侧边面板-口袋宝贝页和支付页的设计，在sm断点下使用[半模态转场](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition)为组件绑定半模态页面，同[商品支付页](#商品支付页)，在md和lg断点下使用Row组件呈左右布局，设置layoutWeight属性实现自适应布局的占比能力。
+观察直播侧边面板-口袋宝贝页和支付页的设计，在sm断点下使用[半模态转场](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition)为组件绑定半模态页面，同[商品支付页](#商品支付页)，在md和lg断点下使用Row组件呈左右布局，设置layoutWeight属性实现适应性布局的占比能力。
   
 
  
@@ -361,7 +361,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
  
 
 - 
-电脑端需要使用Navigation代替Tabs作为导航。
+电脑端需要使用Navigation代替HdsTabs作为导航。
   
 
 - 
@@ -383,7 +383,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 - 
 窗口沉浸式
  
-根据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。全屏模式下，通过[window.setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式。自由窗口模式下，通过[window.setWindowDecorVisible(false)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
+根据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。全屏模式下，通过window.[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现沉浸式。自由窗口模式下，通过window.[setWindowDecorVisible(false)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
   
 
  
@@ -391,9 +391,9 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 []()[]()
 #### [h2]首页
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8MD3lV_tSVChEVImjhnFKA/zh-cn_image_0000002838771747.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/dp2aa3y6RJm8pBi6j36xtQ/en-us_image_0000003600081690.png)
  
-使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)代替[HdsTabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)作为导航，其余feature层代码复用，自由窗口的布局会复用断点进行适配，可以使自由窗口无论何时都有较好的布局效果。
+使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)代替[HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)作为导航，其余feature层代码复用，自由窗口的布局会复用断点进行适配，可以使自由窗口无论何时都有较好的布局效果。
  
   
 []()[]()

@@ -16,7 +16,7 @@
 - 在界面右下方勾选同意用户协议后，点击保存并发送按钮，即可将问题和Bug日志传递给我们。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/WJ9b4X6nT0Wmiq0V_H2kqA/zh-cn_image_0000002810589730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/jrxmevUeQtK8TTMWgBmJVQ/zh-cn_image_0000002821741987.png)
  
 []()[]()
 #### 00801001 未开启Hyper-V
@@ -52,7 +52,7 @@ Hyper-V Not Enabled.
 - 如果存在，勾选这三个功能，点击确定并重启电脑。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/2C1lkedURJCOVjJNBvL7pQ/zh-cn_image_0000002810429700.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/aZ7fZeScTHmdq_Bj1S_4hA/zh-cn_image_0000002821821969.png)
  
 
  
@@ -74,7 +74,7 @@ bcdedit /set hypervisorlaunchtype auto
 - 如果按照上述步骤无法解决，打开任务管理器->性能，若显示虚拟化已禁用或未开启，则是BIOS中虚拟化没有开启，请根据计算机的主板型号，进入BIOS设置界面，并开启虚拟化功能。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/2IYRnWa5Q8GZff8h9tEY3Q/zh-cn_image_0000002838709679.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/knnp-UrxTi21YPEWJjALPg/zh-cn_image_0000002821821997.png)
  
 
  
@@ -167,13 +167,13 @@ Emulator failed to start due to insufficient memory.
  
 
 - 首先打开任务管理器>详细信息，在列表表头右键>选择列，找到并勾选“提交大小”，点击“提交大小”列进行排序，关闭部分提交大小占用高的进程。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/2nHQ7w9IRfuQe3mG3p4_8Q/zh-cn_image_0000002810429714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Qo353EJmRimZwqBWSx494Q/zh-cn_image_0000002792862078.png)
  
 
  
 
 - 打开任务管理器>性能>内存页面，确保已提交内存的剩余量大于模拟器设置的RAM大小。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/gKOucn6XSzS6eMEVHXNl1Q/zh-cn_image_0000002810589716.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/1AlpgjZdQWmvnT_h0Fqwvg/zh-cn_image_0000002793022034.png)
  
 
  

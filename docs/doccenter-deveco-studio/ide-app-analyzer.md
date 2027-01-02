@@ -31,4 +31,7 @@
 - [管理体检报告](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-history-reports)
  
  
+- [应用与元服务体检常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-faqs)
+ 
+ 
 - [附录](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-appendix)

@@ -49,13 +49,13 @@
 - 
 []()[]()检查module type为entry的模块下的module.json5配置文件中的Client ID是否正确，请参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-atomic-client-id)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/xP0UpfA6T0CUvvUwfcSZbQ/zh-cn_image_0000002805988666.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/blvYUA7BSHeYFxDRJrM1HA/zh-cn_image_0000002838527021.png)
   
 
 - 
 []()[]()检查HarmonyOS 开发者中心上是否正确配置元服务的指纹证书，详情请见[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933#section7398154810570)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/5rzuZt4gRcKqWMYU6k8eBA/zh-cn_image_0000002805988654.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/cPTVw7qdQ7iU5mHXseCY7g/zh-cn_image_0000002838527009.png)
   
 
 - 
@@ -71,11 +71,11 @@
  
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/GNONQzQuRn-LD_dTgkcJ9g/zh-cn_image_0000002834388345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/MdIPf-RbQD2Lk1A-8CAbLQ/zh-cn_image_0000002810367108.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/8UcqHrcITSulzVIFgUCy9g/zh-cn_image_0000002805988652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/GLnhMH7oQHypXL2joevuwg/zh-cn_image_0000002838527007.png)
   
 
 - 
@@ -119,11 +119,11 @@
  
 图3 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8DBygWLsTHODdSam2u5zVg/zh-cn_image_0000002834388345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/LIcuqOonQeirE3oYAJFa2A/zh-cn_image_0000002810367108.png)
   
 图4 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/c8soiUAWQN-7WspWUz7nvw/zh-cn_image_0000002805988652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/f-pwGVAvTh-HCa653ORtag/zh-cn_image_0000002838527007.png)
   
 
  
@@ -289,7 +289,7 @@ Access Token和Refresh Token的长度与其中编码的信息有关，目前来�
  
 如果元服务处于前台（用户正在浏览内容或播放音视频等场景），可以在监听到状态变化后回到元服务的主页，并将主页内容刷新为当前模式下的适龄内容。如果未及时刷新，可能存在未成年用户浏览到非适龄内容绕过管控，或成年用户仍浏览未成年人模式下的内容，无法关闭未成年人模式的情况。刷新后的未成年人模式主页可参考如下设计：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/WeLK1aIoRgadTKKyYLpXoA/zh-cn_image_0000002806148596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/v8Yyln9OTzG2ZqANRFYjpA/zh-cn_image_0000002838487045.png)
  
   
 []()[]()
@@ -319,6 +319,6 @@ Access Token和Refresh Token的长度与其中编码的信息有关，目前来�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/iOfwsVLuTy6yf9AlsOaIDw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/rA32lzOiT9m0xk35KJNbKg/caution_3.0-zh-cn.png) 
  
 GroupUnionID是一个大小写敏感的字符串，最大长度为64字符，在存储、查询、比较GroupUnionID时，请务必保留其原始大小写。

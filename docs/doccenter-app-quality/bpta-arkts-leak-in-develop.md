@@ -15,7 +15,7 @@
 
 ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gc-introduction#hpp-gc)（即高性能部分垃圾回收），将对象按生命周期划分为新生代和老年代。GC使用标记-清除（mark-and-sweep）算法回收内存：标记所有可达对象为存活，回收不可达对象。每次GC都从根节点开始遍历，根节点即GC Root。如下图所示，GC回收从GC Root不可达的Node H、I、J节点：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/a-nwzS6cQl26DEjaRpqXqQ/zh-cn_image_0000002838551553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/9kNkS6lZTheGCkM3WvWSRg/en-us_image_0000003600082332.png)
  
 理解垃圾回收（GC）机制的核心，在于把握一个根本原则：GC仅回收那些从GC Root不可达的对象。换言之，只要一个对象仍处于引用树的路径之上，即便程序逻辑已遗忘该对象、不再实际需要它，GC也无力回收。内存泄漏的本质不是GC失效，而是开发者留下了不该留的引用链。因此排查内存泄漏的关键，是找到从GC Root出发、让无用对象“存活”的引用路径，并在适当位置切断该路径。
  
@@ -149,7 +149,7 @@ Global Handle（napi_ref）：指作用域为整个应用生命周期的引用�
  
 标准化排查流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/XJ5yiX05ReuNlQ2RCKGHYA/zh-cn_image_0000002838671573.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BHc2GwWQRN2aHB5rJGAiYQ/en-us_image_0000003600142279.jpg)
  
   
 []()[]()
@@ -179,7 +179,7 @@ Memory泳道确认泄漏
   
 1.4 观察内存曲线：正常预期为每次退出后内存回落至基线附近，整体呈锯齿状；本案例实际现象为曲线呈阶梯状上升，多次操作后内存增长至314.1MB且无明显回落，存在内存泄漏，内存曲线如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/1M8K52dzQES2qp3hRnI0jA/zh-cn_image_0000002838671583.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/wb3mPAhqRKCzfo1EkZ_xzg/en-us_image_0000003600201821.png)
   
 
 - 
@@ -187,19 +187,19 @@ Memory泳道确认泄漏
   
 2.1 在Profiler中切换到Snapshot模板，请参考[Snapshot模板基本操作](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations)：选择Profiler工具→选择设备与应用进程→选择Snapshot模板→创建Session→启动录制，操作入口如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/uCsqUsJDR5qrxvSZ-eareQ/zh-cn_image_0000002810391628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/cqs2Km8oTFe4fbRyBbgHfA/en-us_image_0000003600082333.png)
   
 2.2 抓取快照1：首次进入消息页面之前，单击“Take Heap Snapshot”，操作如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/cc7ZF7nYR0K0Qhfy2_UVnA/zh-cn_image_0000002810391624.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/6wdpNQ_rQZu2nSmh9JdHtw/en-us_image_0000003600142280.png)
   
 2.3 抓取快照2：重复进出消息页面10次后，回到首页，单击“Take Heap Snapshot”，再抓取第二次快照，并停止录制，操作如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/_KQ6BLQBQRO0jvSa1qFn8w/zh-cn_image_0000002838551555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/bgtcpLxxTDSlxKTW9uTylg/en-us_image_0000003600201822.png)
   
 2.4 在快照对比视图Comparison中，选择CompareTo Snapshot1，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/NYDuUIyqRLqtO_iAoyFBYw/zh-cn_image_0000002838671581.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ZGUfmP8BQimBv0HbVHR0iw/en-us_image_0000003600082334.png)
   
 2.5 查看对象新增销毁情况，优先关注以下两类对象：
   
@@ -211,7 +211,7 @@ Memory泳道确认泄漏
   
 对比视图中的异常对象如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/DOKvgsScS5i3WfvRlFjytA/zh-cn_image_0000002810391626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/-LGXmF4lS8muhMU1iXQWVw/en-us_image_0000003600142281.png)
   
 关键发现：
   
@@ -229,7 +229,7 @@ Memory泳道确认泄漏
   
 自26.0.1版本起，构造器节点均支持聚类展示，详见[聚类展示构造器或对象](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section16681149195317)。在“Statistics”标签页中，使用Ctrl+单击（macOS中为Command+单击）选择Test、LeakB、LeakC、LeakD等构造器。单击底部搜索栏的References按钮并确认，即可合并展示这些构造器下所有实例到GC Roots的最短引用链。具体操作请参考[合并展示最小引用距离](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section1759111226)。在右侧“Merged Shortest Paths”标签页中快速定位异常对象的GC Root。聚类结果如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/CXPG4UfVTq6hqqblXUkptg/zh-cn_image_0000002838551551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/TusjiowNRmGYyXADGc2N3g/en-us_image_0000003600201823.png)
   
 合并之后可以看到从GC Root到叶子节点的完整路径，各对象的引用链如下：
   
@@ -249,11 +249,11 @@ Memory泳道确认泄漏
   
 注：优先选择Distance数值较大的对象实例，是因为此类实例创建频繁且未及时释放，表明存在潜在的内存泄漏问题，需要进一步调查以确定具体的泄漏源。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/8YYhMnBhR06yZPfsj-NUPw/zh-cn_image_0000002838551557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/abP_jT44TyWUK5A7a5SNOQ/en-us_image_0000003600082335.png)
   
 单击“Shortest Paths”，获得如下Test对象实例的最短引用链：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/2WRE0O_-Q6K2W2gO8wTXDQ/zh-cn_image_0000002838551563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/sSqU5ichQoiSKtVRk43-Qw/en-us_image_0000003600142282.png)
   
 同上，查看LeakB、LeakC以及LeakD对象的最短引用链。
   
@@ -263,19 +263,19 @@ Memory泳道确认泄漏
   
 4.1 根据步骤3得到的Test对象实例的最短引用链分析，该引用链的GC Root为SourceTextModule，符合模块导出对象持有导致的VMRoot泄漏类型场景，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/40Iw6M2JQN2ratLskFSPEg/zh-cn_image_0000002810551638.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Dlkq2bF3Tu-5Nz6TXnZ-5Q/en-us_image_0000003600201824.png)
   
 4.2 沿引用链向GC Root方向排查，找到第一个业务对象：CacheTest.ts文件中的CacheTest对象，其cache属性持有Test对象未释放。单击后面的跳转图标，打开CacheTest对象实例详细面板，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/R_YWp4oXQGykMLBU3OVMxQ/zh-cn_image_0000002838671589.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/reKhWj1fQou9HpFrPDWzsQ/en-us_image_0000003600082336.png)
   
 4.3 在CacheTest对象实例面板中，单击对象名后的跳转按钮，跳转到对应代码行，操作如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/rdqcwve1Qk-5_pVq-R6GsA/zh-cn_image_0000002810551652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/_nyx8TbiSbamhLk7KWEqPQ/en-us_image_0000003600142283.png)
   
 4.4 跳转到代码后分析：CacheTest对象存在静态属性cache，该静态属性中保存了Test对象，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/OeznAVttTYORN0mH3KYcUw/zh-cn_image_0000002810551642.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/jGJBhNpDT-Wv-zGEIz4hhA/en-us_image_0000003600201825.png)
   
 4.5 结合业务代码分析：MessageCenterPage组件创建时向CacheTest保存了一个Test对象，但组件销毁时未清理该缓存，导致内存泄漏，如下代码所示：
     
@@ -329,15 +329,15 @@ export struct MessageCenterPage {
   
 修改后重新复现操作7次，并抓取快照验证：Test对象创建数量正常；但Proxy对象数量异常，创建70个未销毁，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/ebL5pTe2Rk62DGfGpY102g/zh-cn_image_0000002810391650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/EKrzuDcVRI6vzI_SfXtvSg/en-us_image_0000003600082337.png)
   
 4.7 参考“步骤3：追踪引用链”，找到最短引用链。该Proxy对象的Distance为1，说明GC Root直接持有该对象，即Native侧句柄持有该对象未释放，属于Local Handle或Global Handle引用JS对象导致的内存泄漏，最短引用链如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/CbAFOpnDQN-qBCegVtgQZg/zh-cn_image_0000002810391646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/X1HXF_FGRO-pTlhEa54sfg/en-us_image_0000003600142284.png)
   
 4.8 查看Distance为1的Proxy对象的References信息，确认Global Handle引用该JS对象导致内存泄漏，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/xk-NGNmyQ0WdU9lQm79YnQ/zh-cn_image_0000002810551648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/KjTv5SfpRF67O4I153b18g/en-us_image_0000003600201826.png)
   
 
  
@@ -353,15 +353,15 @@ export struct MessageCenterPage {
   
 1.1 连接真机并运行项目：①单击Profiler工具；②选择对应的真机设备及进程；③选择Allocation模板；④单击Create Session按钮创建Session。操作如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/0t-WLCzNQn2ib9yLClQjoA/zh-cn_image_0000002810391634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/rb-WNTk9Q6ip9toQ3B2bIg/en-us_image_0000003600082338.png)
   
 1.2 配置开关：勾选“Local Handle”和“Global Handle”，这是关键配置。Allocation将专门捕获与JS-NAPI句柄相关的内存分配事件。如果底层镜像不支持该功能，则会提示“当前镜像版本不支持，请升级镜像”，配置界面如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/RAvuY85SSAKA6GcXMipV1g/zh-cn_image_0000002810551656.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/-LNjt6nEQ_K29YPFMELGJg/en-us_image_0000003600142285.png)
   
 1.3 配置泳道范围：勾选ArkTS Snapshot泳道。Allocation将在录制结尾时自动抓取一份Snapshot快照用于关联分析，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/1gXRUD5mTpqrninypKmnjw/zh-cn_image_0000002838671585.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/gxRzk3DaTD-W5nW1SLuoPg/en-us_image_0000003600201827.png)
   
 
 - 
@@ -369,13 +369,13 @@ export struct MessageCenterPage {
   
 2.1 启动录制：勾选“Local Handle”开关后，若本次为应用生命周期内首次录制Local Handle数据，系统会弹窗请求重启应用以便录制对应信息，此时单击OK允许重启即可，弹窗如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/GNfTZaDRRqi9lPE5wFFkpQ/zh-cn_image_0000002810551650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/1L-DjmhCS8-SCh28g9l0cQ/en-us_image_0000003600082339.png)
   
 2.2 运行应用程序：运行目标应用，反复执行疑似引入内存泄漏的业务操作，以增加内存压力并捕获更多内存分配数据。
   
 2.3 停止录制：停止后系统自动抓取一份Snapshot快照用于关联分析。单击快照，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/hmehNZdMSDqPrfrNSLXdgg/zh-cn_image_0000002838671575.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/gQ-z2oKzTGeTCccz0cQg8g/en-us_image_0000003600142286.png)
   
 
 - 
@@ -385,15 +385,15 @@ export struct MessageCenterPage {
 - 
 虚拟节点handle：Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种GC Root类型：VMRoot、FrameRoot、LocalHandleRoot、GlobalHandleRoot。RootType虚拟节点仅代表GC Root的类型，根据持有GC Root的RootType虚拟节点即可判断其类型。其中，API24及之后版本的内存快照支持查看LocalHandleRoot和GlobalHandleRoot，API26及之后版本的内存快照支持查看VMRoot和FrameRoot，handle节点如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/tBoe7lIqTcKmvx436XGitQ/zh-cn_image_0000002810551646.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/aUP04IPEQ4Ckpv5VU2792A/en-us_image_0000003600201828.png)
   
 
 - 
 GlobalHandleRoot聚类分析：本案例为Global Handle引用导致的内存泄漏，因此选择GlobalHandleRoot进行聚类分析。在“ArkTS Snapshot”的“Statistics”标签页中，选中并展开handle虚拟节点，选中GlobalHandleRoot，对GlobalHandleRoot进行聚类，如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/GfU326UpS4uYAfQdzwsl2A/zh-cn_image_0000002810391636.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/4tDttDpcT8yhG-B-RoK-hw/en-us_image_0000003600082340.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/WX8MKFJeS6i6T3P9WsdRbA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/vg4nu67dSGmuaztir0XwZw/note_3.0-en-us.png) 
  
 GlobalHandleRoot聚类分析功能自DevEco Studio 26.0.0版本起支持，低版本DevEco Studio的Profiler中不提供该功能。具体可参考[聚类展示构造器或对象](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section16681149195317)。
   
@@ -401,7 +401,7 @@ GlobalHandleRoot聚类分析功能自DevEco Studio 26.0.0版本起支持，低�
   
  展开并选中一个Proxy对象实例，并在右侧“Native List”标签页确认节点信息，可以看到调用栈底层的符号为ArkGlobalHandle，如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/5rlUC-unQ9W5MIfNQ4gaAQ/zh-cn_image_0000002810551644.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qgmSCtmnS7m_wf7hnDv9dQ/en-us_image_0000003600142287.png)
   
 
 - 
@@ -409,7 +409,7 @@ GlobalHandleRoot聚类分析功能自DevEco Studio 26.0.0版本起支持，低�
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/8UiPIAdSQsG3sluOfuGefA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/EHunjVjYSG6Z-UPLtFt5Iw/caution_3.0-en-us.png) 
  
 若该JS对象不是Local Handle或Global Handle引用的对象，则会提示“No Detail”；若Local Handle或Global Handle确实引用该JS对象，但对应的Native内存分配发生在本次录制开始之前，则本次录制结果无法展示对应的内存分配调用栈。此时需要重新录制，并尽量在业务逻辑开始执行前启动录制。
   
@@ -433,7 +433,7 @@ GlobalHandleRoot聚类分析功能自DevEco Studio 26.0.0版本起支持，低�
   
 调用栈分析结果如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/IuWJyxbsRuezTYmlDN0Xkw/zh-cn_image_0000002810551640.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/rGzviVr8R4K8Ni_xC13C6w/en-us_image_0000003600201829.png)
   
 
  
@@ -492,11 +492,11 @@ static napi_value ReferenceLeak(napi_env env, napi_callback_info info)
  
 优化修复后的内存曲线如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/7VK0SYf8QVevFckP3m1fNg/zh-cn_image_0000002838671579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8AbSFz1sQAKA4EMyCXCN3Q/en-us_image_0000003600082341.png)
  
 快照对比结果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/e9bWC2gtSwqPXgME543Uig/zh-cn_image_0000002838671577.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/dkUZYYncSKi8pSGqsynEzQ/en-us_image_0000003600142288.png)
  
   
 []()[]()

@@ -3,23 +3,23 @@
 []()[]()  
 # 快捷骑行体验
  
-
+ 
 []()[]()
 #### 概述
 
 本场景解决方案涉及共享租赁、即时配送等应用，以共享单车为例，使用实况窗、地图导航和统一扫码等技术，为消费者提供更好的骑行体验。
  
- 
+  
 []()[]()
 #### 效果展示
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/_vQJmp4ZRCilZvqvhraIqw/zh-cn_image_0000002839206745.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/W7P4XvF-SCuLPNQVkKJiSg/en-us_image_0000003600201399.gif)
  
- 
+  
 []()[]()
 #### 场景说明
 
- 
+  
 []()[]()
 #### [h2]场景整体介绍
 
@@ -27,21 +27,21 @@
  
 
 - 
-[]()[]()用户可以从应用内或者系统扫码入口进行扫码，直接进入共享单车解锁页面。
- 
+用户可以从应用内或者系统扫码入口进行扫码，直接进入共享单车解锁页面。
+  
 
 - 
-[]()[]()点击解锁按钮后，拉起实况窗显示骑行状态。
- 
+点击解锁按钮后，拉起实况窗显示骑行状态。
+  
 
 - 
-[]()[]()完成还车、支付等操作后，实况窗状态实时更新。
- 
+完成还车、支付等操作后，实况窗状态实时更新。
+  
 
  
 这样，用户无需重复寻找应用和功能入口，整个流程更加简便。
  
- 
+  
 []()[]()
 #### [h2]场景优势
 
@@ -51,103 +51,71 @@
  
 2.基于Map Kit实现个性化地图呈现、地图搜索和路线规划等功能，提供缩放、旋转、移动等流畅的手势交互体验。
  
- 
+  
 []()[]()
 #### 场景分析
 
- 
+  
 []()[]()
 #### [h2]典型场景
  
 
 
- | 
-编号
-   | 
-场景名称
-   | 
-描述
-   | 
-实现方案
+ | 编号  | 场景名称  | 描述  | 实现方案 
   
-  
- | 
-1
-   | 
-扫码解锁
-   | 
-首页和共享单车页面均可扫码直达解锁页面。
-   | 
-基于ScanKit能够快速实现扫码能力。
-  
+ | 1  | 扫码解锁  | 首页和共享单车页面均可扫码直达解锁页面。  | 基于ScanKit能够快速实现扫码能力。 
  
- | 
-2
-   | 
-地图规划路径
-   | 
-选中目的地，展示最短路径。
-   | 
-基于MapKit能够快速实现路径规划和路线绘制能力。
-  
+ | 2  | 地图规划路径  | 选中目的地，展示最短路径。  | 基于MapKit能够快速实现路径规划和路线绘制能力。 
  
- | 
-3
-   | 
-实况窗展示骑行状态
-   | 
-骑行过程中，用户需要查看骑行状态。
-   | 
-使用实况窗，用户在锁屏状态下也能查看骑行状态，无需解锁应用。
-  
+ | 3  | 实况窗展示骑行状态  | 骑行过程中，用户需要查看骑行状态。  | 使用实况窗，用户在锁屏状态下也能查看骑行状态，无需解锁应用。 
   
  
  
- 
+  
 []()[]()
 #### 场景实现
 
- 
+  
 []()[]()
 #### [h2]业务流程图
 
 左图展示了当前骑行场景的流程，右图展示了优化后的流程。优化后，省去了在应用间切换和寻找功能入口的步骤，简化了用户操作，提升了用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/C8SNtXk6QiOTpgYdmeMziA/zh-cn_image_0000002811006840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gpNH-2-fRlOhxhfmj7CiuA/en-us_image_0000003600081911.png)
  
- 
+  
 []()[]()
 #### [h2]骑行状态图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ObRI6UHYSuuuVUhwJ3DnmA/zh-cn_image_0000002839126735.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/QUR0jdH3QL2cQewW80VSQg/en-us_image_0000003600141858.png)
  
- 
+  
 []()[]()
 #### [h2]时序图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/_dUs9OHFQLOePwPryfc8QA/zh-cn_image_0000002811166826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cJtzw-7OQHWUmIU-tigbeQ/en-us_image_0000003600201400.png)
  
- 
+  
 []()[]()
 #### 扫码解锁
 
- 
+  
 []()[]()
 #### [h2]效果展示
 
 在首页或者共享单车页面，点击扫码进入扫码界面，可以使用后置摄像头进行扫码，也可以点击图库选择二维码图片进行扫码。“扫码直达”相关的使用请参见“[接入“扫码直达”服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scan-directservice)”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/30f2De9RSoSM1aXczJO8nA/zh-cn_image_0000002839206747.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/EzNNZINATby0EHTpoFO-0w/en-us_image_0000003600081912.gif)
  
- 
+  
 []()[]()
 #### [h2]时序图
 
 主要业务流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/C-fm8BLFT1yF0kLL7Pn3sA/zh-cn_image_0000002811006842.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/1QBXNyxyRFif7PZqI-LVsQ/en-us_image_0000003600141859.png)
  
- 
+  
 []()[]()
 #### [h2]关键点说明
 
@@ -174,7 +142,7 @@
  
 3、支持多种识码类型，常用的是二维码，也支持条形码扫描。
  
- 
+  
 []()[]()
 #### [h2]关键代码片段
 
@@ -208,25 +176,25 @@ export class ScanUtil {
 }
 ```
  
- 
+  
 []()[]()
 #### 地图路径规划
 
- 
+  
 []()[]()
 #### [h2]效果展示
 
 进入找车页面后，可以点击任意位置模拟自行车的所在地，地图将进行步行路线规划并增加标记点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/zWBxRmkfSrqWLaMUL5P1rw/zh-cn_image_0000002839126737.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/movzxbTJT9CTUOYXYLtKqQ/en-us_image_0000003600201401.gif)
  
- 
+  
 []()[]()
 #### [h2]时序图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/N0EtVnu7Te6zjU3mtoKOOA/zh-cn_image_0000002811166828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/3dIA4pyuQvO8SyeIw6YEXA/en-us_image_0000003600081913.png)
  
- 
+  
 []()[]()
 #### [h2]关键点说明
 
@@ -236,7 +204,7 @@ export class ScanUtil {
  
 3、启用“我的位置”之前，确保应用已获取用户定位权限。需要申请ohos.permission.LOCATION和ohos.permission.APPROXIMATELY_LOCATION权限。
  
- 
+  
 []()[]()
 #### [h2]关键代码片段
 
@@ -429,25 +397,25 @@ public static async paintRoute(routeResult: navi.RouteResult, mapPolyline?: map.
 }
 ```
  
- 
+  
 []()[]()
 #### 实况窗展示骑行状态
 
- 
+  
 []()[]()
 #### [h2]效果展示
 
 点击解锁后，实况窗显示骑行状态。完成还车、支付等操作后，实况窗的状态实时更新。支持在锁屏、通知中心显示卡片，状态栏显示胶囊形态。点击状态栏的胶囊后，展开悬浮卡片，方便用户查看骑行状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/m_vTOwbsRwinjnl37rVbLw/zh-cn_image_0000002839206749.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/5fFIv1dASrKk5n7YeASBYA/en-us_image_0000003600141860.gif)
  
- 
+  
 []()[]()
 #### [h2]时序图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/vD1wdj6HRn6Xq-vp7m_J5Q/zh-cn_image_0000002811006844.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/G4Xn2GikTlGnD5TRqQ5cEQ/en-us_image_0000003600201402.png)
  
- 
+  
 []()[]()
 #### [h2]关键点说明
 
@@ -455,9 +423,9 @@ public static async paintRoute(routeResult: navi.RouteResult, mapPolyline?: map.
  
 2、参考文档[申请实况窗正式权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-formal-authority)去HarmonyOS开发者中心开通实况窗服务。
  
-3、此场景中仅使用了本地实况窗的能力。本地更新或结束实况窗依赖于您的应用进程。若业务需要，可使用Push Kit远程更新或结束实况窗。
+3、此场景中仅使用了本地实况窗的能力。本地更新或结束实况窗依赖于应用进程。若业务需要，可使用Push Kit远程更新或结束实况窗。
  
- 
+  
 []()[]()
 #### [h2]关键代码片段
 
@@ -613,7 +581,7 @@ this.primary = {
 ],
 ```
  
- 
+  
 []()[]()
 #### 示例代码
 

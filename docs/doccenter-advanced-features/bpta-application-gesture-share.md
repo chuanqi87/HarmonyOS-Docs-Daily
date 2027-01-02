@@ -16,13 +16,13 @@
  | 隔空传送分享文件  | 
 通过隔空传送手势触发文件分享，接收端为手机、平板设备会将媒体文件存储至图库，非媒体文件存储至文件管理器，接收端为电脑设备则会将媒体以及非媒体文件存储至文件管理器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/uLqbkPTSTqGKnapgdjWHmg/zh-cn_image_0000002810427120.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/E7mdSOMhTtStVm_LIalVoQ/en-us_image_0000003600141919.gif)
   
  
  | 隔空传送分享链接  | 
 通过隔空传送手势触发分享App Linking链接，接收端已安装应用可直接打开应用查看内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/H6lzYnvWQGWhs2DXKClVjA/zh-cn_image_0000002838587033.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/u5u6CDi8Rwqezj5BbJbLzw/en-us_image_0000003600201461.gif)
   
   
  
@@ -35,7 +35,7 @@
 []()[]()
 #### [h2]关键技术
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JFc1jnM3RweGP6RMnkRZXg/zh-cn_image_0000002810587114.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/CkBIPpGLThWFDQSIYLTe4A/en-us_image_0000003600081973.jpg)
  
 隔空传送基于分享服务，允许用户通过简单的“一抓一放”手势实现跨设备分享，当前支持手机、平板、电脑，使用体验一致，应用接入只需监听harmonyShare.on('gesturesShare')方法。
  
@@ -61,7 +61,7 @@ App Linking链接将自动打开目标应用，并由应用处理链接传递的
 []()[]()
 #### [h2]开发流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/o95bWhpyRwme32lKyoWcqA/zh-cn_image_0000002838707049.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/DFU6NVinR3qbDrbnaIbNsw/en-us_image_0000003600141920.jpg)
  
 
 - 
@@ -73,7 +73,7 @@ App Linking链接将自动打开目标应用，并由应用处理链接传递的
   
 
 - 
-分享数据：在监听回调中调用[share](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#share)()方法来分享数据。
+分享数据：在监听回调中调用[share()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#share)方法来分享数据。
   
 
 - 
@@ -87,7 +87,7 @@ App Linking链接将自动打开目标应用，并由应用处理链接传递的
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/947fPEyNTZa39faezGIQmg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/hJ0uNeiGQCmUYbkMb82L1A/note_3.0-en-us.png) 
  
 
 - 
@@ -115,7 +115,7 @@ App Linking链接将自动打开目标应用，并由应用处理链接传递的
 
 [harmonyShare（华为分享）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share)模块提供了隔空传送分享事件的监听方法[on('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#ongesturesshare)及取消监听的方法[off('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#offgesturesshare)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/X7QGBNpTTwC4kW483wQjEg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/W6jg3khURu-Mj_9wKx_C_g/note_3.0-en-us.png) 
  
 隔空传送监听方法：on(event: 'gesturesShare', capability: SendCapabilityRegistry, callback: Callback<SharableTarget>): void。
   
@@ -182,7 +182,7 @@ public immersiveDisableListening() {
 }
 ```
  
-开发者应在用户进入隔空传送分享页面时调用隔空传送分享接口。当应用不再需要隔空传送分享文件或离开页面（包括退至后台等情况）时，应及时调用取消监听的方法。ShareModel模块自定义封装了分享相关方法，可以通过调用this.shareModel.immersiveListening()方法并传入ShareType.FILE_SHARE来注册文件分享事件监听，调用this.shareModel.immersiveDisableListening()来取消监听。
+开发者应在用户进入隔空传送分享页面时调用隔空传送分享接口。当应用不再需要隔空传送分享文件或离开页面（包括退至后台等情况）时，应及时调用取消监听的方法。ShareModel模块自定义封装了分享相关方法，可以通过调用this.shareModel.immersiveListening()方法并传入ShareType.FILE_SHARE来注册文件分享事件监听，调用this.shareModel.immersiveDisableListening()方法来取消监听。
  
 当用户在文件分享页面勾选或取消勾选文件时，会触发onChange()方法，在该方法中，调用setFileShare()方法将要分享的文件索引数据存储到shareModel实例中，以便在生成分享数据时使用。
  
@@ -244,7 +244,7 @@ export struct FileSharePageComponent {
 
 在分享数据时，分享发起方需要构建SharedData对象，此对象封装一组数据记录[SharedRecord](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#sharedrecord)对象。在文件分享场景中，发起方在构造SharedRecord对象时，必须传入uri和utd这两个属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/kUCoLUmhTZOz0AxyTpjjeA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ZKGCaQcsSxKKibK3vipbAw/note_3.0-en-us.png) 
  
 
 - 
@@ -349,7 +349,7 @@ public immersiveCallback(target: harmonyShare.SharableTarget, shareType: ShareTy
 []()[]()
 #### [h2]分享注册监听及取消监听
 
-分享链接的注册监听及取消监听与分享文件章节下的[分享注册监听与取消监听](#分享注册监听与取消监听)处理过程一致，开发者可参考分享文件这一章节的内容，在调用immersiveListening()方法需传入ShareType.LINK_SHARE来注册链接分享事件监听，调用this.shareModel.immersiveDisableListening()来取消监听。
+分享链接的注册监听及取消监听与分享文件章节下的[分享注册监听与取消监听](#分享注册监听与取消监听)处理过程一致，开发者可参考分享文件这一章节的内容，在调用immersiveListening()方法需传入ShareType.LINK_SHARE来注册链接分享事件监听，调用this.shareModel.immersiveDisableListening()方法来取消监听。
  
 在分享链接页面，当用户点击不同的视频集数时，会触发onClick()方法。在该方法中，调用setVideoIndex()方法将当前集数存储到shareModel实例中，以便在生成分享链接时使用。
  
@@ -412,7 +412,7 @@ export struct LinkSharePageComponent {
 
 在隔空传送事件回调中调用this.immersiveLinkCallback()方法，实现分享数据构建，在链接分享场景中，发起方在构造[SharedRecord](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#sharedrecord)参数时，必须传入content和utd这两个属性，并通过sharableTarget.share()方法传输数据，完成隔空传送链接分享流程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/HCfgq7_RRPKKO1tcla2zEg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/rAaYLGAIRwGKGVQLt3phKQ/note_3.0-en-us.png) 
  
 
 - 

@@ -462,10 +462,6 @@ struct Index {
 
 手机端应用在PC上仍显示为手机样式UI，无法打开全屏。
  
-效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/5lxwW9wgRSKQjFgjfFl_Jg/zh-cn_image_0000002796377070.png)
- 
  
 []()[]()
 #### [h2]定位过程
@@ -564,12 +560,3 @@ build() {
 
 
 - 对页面其他元素或组件，采用相应的自适应布局或响应式布局进行相应的改造。
-[]()[]()效果如下：
- 
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/N1wwyU1-TMCcM-Y6eDJZsg/zh-cn_image_0000002796378374.png)
- 
-PC上进行全屏展示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/-CQOWY5eSh2f4Xmz3IPYhw/zh-cn_image_0000002825018323.png)

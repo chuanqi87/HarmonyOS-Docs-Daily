@@ -47,21 +47,21 @@
 - [打开DevEco Profiler](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-layout)，选择场景模板，创建会话。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/TaWSTnXKQyS_aIigZLNpXw/zh-cn_image_0000002810431370.png)：在设备列表中选择设备。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/MnV1C3F_SUGuOoSv4Iw4dw/zh-cn_image_0000002821742731.png)：在设备列表中选择设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Jzw9Pp-ETqycZSmjcfRj2A/zh-cn_image_0000002810431374.png)：在进程列表中选择要调测的应用（可以是正在运行的应用，也可以是已安装但未启动的应用）。从26.0.0版本开始，支持将前台应用展示在进程列表中Running Applications的最上方。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/sao00HtZTPKIGc2mdYp3ww/zh-cn_image_0000002792862824.png)：在进程列表中选择要调测的应用（可以是正在运行的应用，也可以是已安装但未启动的应用）。从26.0.0版本开始，支持将前台应用展示在进程列表中Running Applications的最上方。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/-FUeYXQGQICKqaoFK147yA/zh-cn_image_0000002810591376.png)：在主界面的新建任务区域，单击要创建的场景调优分析任务类型，并单击“Create Session”。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Ut8cm7fOT0-NfVNVJrEC2A/zh-cn_image_0000002821742737.png)：在主界面的新建任务区域，单击要创建的场景调优分析任务类型，并单击“Create Session”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/y2AdXzz7QwaNO5mGoRgv1w/zh-cn_image_0000002838591291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/EQm1wW_jQ4Gu4sjR9EEv_Q/zh-cn_image_0000002821742739.png)
  
 
 
 
-- 配置并确认会话环境。在录制详情区域![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/_DfCuTXHScSnIkmGByY9bg/zh-cn_image_0000002838591285.png)，工具控制栏上有很多小图标，鼠标放上去会有一些功能提示，可以添加一些录制选项，各泳道区域也有下拉框选项，下拉选择不同的设置可以调整录制功能。具体请参考[数据区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-data)。
+- 配置并确认会话环境。在录制详情区域![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/KtmfF39gS1OUcKBYu0oXnw/zh-cn_image_0000002793022794.png)，工具控制栏上有很多小图标，鼠标放上去会有一些功能提示，可以添加一些录制选项，各泳道区域也有下拉框选项，下拉选择不同的设置可以调整录制功能。具体请参考[数据区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-data)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/pCS-VOPDSL2zNNRXd_EYwQ/zh-cn_image_0000002838591279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/la3yWZVbS428C0w7a7WqGw/zh-cn_image_0000002792862840.png)
  
 
 
@@ -69,9 +69,9 @@
 - 启动录制，复现性能劣化场景。
 
 
-单击任务窗口左上角的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/uPQ71lEKTZ-_wsHS4EZPFg/zh-cn_image_0000002810431376.png)或左侧的任务列表中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/L902gUGfRkmHNp-3JZh8Gg/zh-cn_image_0000002810431368.png)，启动录制。在调优设备操作APP，执行要验证的操作，等待任务状态由“initializing”变为“recording”。录制过程中整个DevEco Profiler不能再点击其他的模板进行操作，如果想录制其他模板可以结束本次录制重新选择其他模板开始录制。
+单击任务窗口左上角的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/YSpaN8ujRE-vFi05hOD3Ag/zh-cn_image_0000002792862826.png)或左侧的任务列表中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/rvqHMhQRQGKjFg4PxOOx1Q/zh-cn_image_0000002821822737.png)，启动录制。在调优设备操作APP，执行要验证的操作，等待任务状态由“initializing”变为“recording”。录制过程中整个DevEco Profiler不能再点击其他的模板进行操作，如果想录制其他模板可以结束本次录制重新选择其他模板开始录制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/G2HgjJ7GRvyCK-pAlci0ow/zh-cn_image_0000002810431380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/9z1ODHQJSvaDfuttE2dUeg/zh-cn_image_0000002821822745.png)
  
 
 
@@ -79,10 +79,10 @@
 - 性能劣化场景完成，停止录制。
 
 
-单击停止按钮 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/oggPpeemSbKSFPhQQIsZXQ/zh-cn_image_0000002838591289.png)，进入数据解析阶段，泳道任务状态由“analyzing”变为“rendering”时解析结束，右侧调优详情区域显示具体调优内容。解析过程可能包含大量的数据，请耐心等待解析完成。
+单击停止按钮 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/gbGKKPlYQ6OiW0VLkKhwlw/zh-cn_image_0000002793022804.png)，进入数据解析阶段，泳道任务状态由“analyzing”变为“rendering”时解析结束，右侧调优详情区域显示具体调优内容。解析过程可能包含大量的数据，请耐心等待解析完成。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/AYv1E8wiRBioK0rhufzqxg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ADTJ5nFpTM-5c4jpK2xlJg/note_3.0-zh-cn.png) 
 
 若录制结束后，ArkTS Callstack、Callstack、All Heap & Anonymous VM、All Heap、All Anonymous VM、ArkTS Allocation等泳道显示No Data，在泳道名称处可将光标悬浮于三角告警图标处，查看泳道报错的原因。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/oM1fHef3QtqMZBBLLrzcuw/zh-cn_image_0000002838591283.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/LcIbNIUnR6WRAC6aH4cF_w/zh-cn_image_0000002821822747.png)

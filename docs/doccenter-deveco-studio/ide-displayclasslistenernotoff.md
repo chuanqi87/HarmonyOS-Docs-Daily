@@ -6,7 +6,7 @@
 
 [display.Display](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#display)为屏幕实例，描述Display对象的属性和方法，在.on()方法使用完毕后，需及时调用对应的.off()方法注销监听，避免导致内存泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/mQwu2L58RleGghWmpTVuUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ph5qZfwLRX-M3lC2Kg7EGQ/note_3.0-zh-cn.png) 
 
 调用.on()监听接口后，只要存在对应的.off()调用（即取消全部或部分监听），不产生告警；仅当代码中不存在任何.off()调用时，才产生告警。
  
@@ -108,4 +108,4 @@ export struct TestNotRelease {
 ```
  
  
-Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-codescanner)
+Code Scanner代码检查规则的配置指导请参考[1.6.3 代码检查工具（codescanner）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-command-line-codescanner)。

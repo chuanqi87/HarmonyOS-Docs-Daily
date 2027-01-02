@@ -57,7 +57,7 @@
 
 视频编辑预览是视频编辑的核心功能之一，允许用户在编辑过程中实时查看视频效果。用户可以通过拉起图库选择单个视频文件后进入编辑页，编辑页上方约70%区域为视频预览区，下方30%为编辑操作区。视频导入后自动播放，预览过程中支持播放、循环播放等操作，同时支持在视频上方叠加贴纸和文字等元素。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/53LSEH8sTbyXyJUjty3J3w/zh-cn_image_0000002811006888.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ky7ByjT1QlCjpUp3qABLcg/en-us_image_0000003600141841.gif)
  
   
 []()[]()
@@ -65,7 +65,7 @@
 
 预览阶段采用解码直出+UI叠加的轻量方案，不经过IGLRenderEngine，与导出侧InSurface/OutSurface链路形成对照，从而在编辑过程中保持较低延迟。调用时序图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Z5GlgHirR0WZkK2bKqnrhw/zh-cn_image_0000002839126783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/FUIUf5UbQBiN9PhXIkAK7g/en-us_image_0000003600201383.png)
  
   
 []()[]()
@@ -338,7 +338,7 @@ void Editor::OnPlay(int64_t pts)
 
 用户点击按钮，显示文本输入面板，输入文字后点击添加按钮。文字显示在视频预览区上方，系统将文字渲染为图片，然后作为贴纸叠加到视频，支持单指移动、双指缩放与旋转，与贴纸共用手势逻辑。可叠加多段文字，按添加顺序决定层级。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/0ffwoPriRpWd002KBx2vzg/zh-cn_image_0000002811166874.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ALv_mbkwSA6ehg7yb4CHtg/en-us_image_0000003600081895.gif)
  
   
 []()[]()
@@ -346,11 +346,11 @@ void Editor::OnPlay(int64_t pts)
 
 文字在预览与导出两端采用不同渲染路径、同一数据模型的策略：预览由ArkUI直接绘制，导出前将文字栅格化为PNG图像，复用贴纸/Image资产管线进入渲染引擎合成。调用时序（预览添加）图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/L8xWGxVtQCewKgzsmoLFEg/zh-cn_image_0000002839206795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/AFscTBOhQ6SnP5CsWcqhuQ/en-us_image_0000003600141842.png)
  
 导出合成的调用时序如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/gUjn160lTcGHUxHtS0BkeQ/zh-cn_image_0000002811006890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/WJuDqiX4SoWol7OUDLQZig/en-us_image_0000003600201384.png)
  
   
 []()[]()
@@ -564,7 +564,7 @@ buildSticker() {
 
 用户点击按钮，从图库选择单张图片作为贴纸叠加到视频上。贴纸支持单指拖动、双指缩放与旋转，用户可以添加多个贴纸，按添加顺序叠放层级。贴纸位置限制在视频可视区域内，可以删除不需要的贴纸。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/cs3ynxa1RjqSk6HNjjNfSg/zh-cn_image_0000002839126785.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/TlggvDqXSgStHZkTA4v9bA/en-us_image_0000003600081896.gif)
  
   
 []()[]()
@@ -572,11 +572,11 @@ buildSticker() {
 
 图片与文字共用ImageAsset数据结构与NAPI接口，预览由Image组件叠加，导出由IGLRenderEngine + ImageManager在GPU侧合成。预览添加与手势的调用时序如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/En2JP9yrSsqcB5wRsokAPA/zh-cn_image_0000002811166876.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/mkggGWOcQay0Qb65k9-23Q/en-us_image_0000003600141843.png)
  
 导出合成调用时序如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/deOzEUT_SX6dbp3NooU-CQ/zh-cn_image_0000002839206797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/h9Xxx2MiQ3-X90U-aY8F4g/en-us_image_0000003600201385.png)
  
 色彩空间要求：
  
@@ -824,7 +824,7 @@ deleteSticker(id: string) {
 
 在短视频编辑场景中，用户通常希望对视频的音频进行灵活控制：一方面可以选择保留或移除视频原声，另一方面可以叠加新的背景音乐。例如，为一段旅行视频配上轻快的配乐并关闭原声，或在保留环境音的同时叠加一段舒缓的背景音乐。用户可以从音频库选择音频文件，添加后会立即播放音乐。在导出时，音乐起点会与视频裁剪点对齐，音乐时长大于视频时长时进行裁剪，小于视频时长时循环填充。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/trRe9kHUQ_Sl-julDoOvXg/zh-cn_image_0000002811006892.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/yUkApwnkRF6L9YW1TnRZ9w/en-us_image_0000003600081897.gif)
  
   
 []()[]()
@@ -876,11 +876,11 @@ deleteSticker(id: string) {
  
 预览时序（原声控制 + 配乐叠加）如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/OhJmhjJoSgqGsnPn62ZYZg/zh-cn_image_0000002839126787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/TPr4DHY2QxqricgDW7gv1Q/en-us_image_0000003600141844.png)
  
 导出时序（原声控制 + 配乐叠加）如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/j7tKCZCcSfSZlqj_uWPJdQ/zh-cn_image_0000002811166878.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ZwRqcEUQTe--TYAgji5Hcg/en-us_image_0000003600201386.png)
  
   
 []()[]()
@@ -1606,7 +1606,7 @@ if (status == AVError::AV_ERROR) {
 
 视频裁剪功能允许用户通过拖动把手来裁剪视频的时长。拖动左把手设置视频从开头裁剪的长度，拖动右把手设置从尾部裁剪的长度。预览时视频从裁剪起点到裁剪终点循环播放，导出时视频从裁剪起点导出至裁剪终点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/NlyKgm73SPa2UVIZrDFhNQ/zh-cn_image_0000002839206799.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/5R-sOMXMS-qh2DW2od1GDw/en-us_image_0000003600081898.gif)
  
   
 []()[]()
@@ -1754,7 +1754,7 @@ void Interface::SetTrim(uint64_t trimIn, uint64_t trimOut)
 
 视频编辑保存和导出功能是视频编辑器的最终输出环节。用户完成所有编辑操作后，点击"完成"按钮触发导出流程。界面显示半透明蒙层与进度条，暂停视频、原声与配乐播放，系统会将所有编辑效果（贴纸、文字、背景音乐、裁剪等）合成为一个新的视频文件，并保存到系统相册。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/a4Hc-8uCTuCilS4U5Ezt0w/zh-cn_image_0000002811006894.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/xJgzVRY1RN6JW3VnQrgHmA/en-us_image_0000003600141845.gif)
  
   
 []()[]()
@@ -1778,11 +1778,11 @@ void Interface::SetTrim(uint64_t trimIn, uint64_t trimOut)
  
 因此PrepareExportEngine中的配置顺序为：Render（Create + SetViewParams + SetOutSurface + SetInVideoFormat）→ Encoder（Init + GetVideoInputWindow）→ Decoder（SetVideoOutputWindow + Init + AddAudio + AddImage）。调用时序（用户触发导出）如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/lmFH3SN2SC6jGCPINFpuuQ/zh-cn_image_0000002839126789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Mx3-zwD2R1a9y5rimOAzhA/en-us_image_0000003600201387.png)
  
 调用时序（引擎预配置PrepareExportEngine）如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/wZD-0bf-RkiyPR0iBNQvAg/zh-cn_image_0000002811166880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/f6NzVmVZTPiUcTn-LvqM3A/en-us_image_0000003600081899.png)
  
 启动顺序： Render → Encoder → Decoder（与创建配置顺序不同，启动时先就绪下游再启动上游送帧）。
  

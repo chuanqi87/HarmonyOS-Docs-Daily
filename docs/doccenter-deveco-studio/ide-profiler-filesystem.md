@@ -17,7 +17,7 @@ FileSystem模板支持的泳道包括：APP Name IO、File System IO、Callstack
 - Frame泳道的介绍请参考[Frame分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-frame)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Xv5KvUcMQUSpXu72xV-Rcg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/BGYPESxDT9aHBh_8OobCmg/note_3.0-zh-cn.png) 
 
 
 - 任务分析前，需创建FileSystem分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-session)选择Open File，导入历史数据。
@@ -40,11 +40,11 @@ FileSystem模板支持的泳道包括：APP Name IO、File System IO、Callstack
 APP Name IO泳道显示调测应用的逻辑读、逻辑写、物理读写的累计次数和字节数，具体统计项如下。默认显示所有的统计项，如需取消查看某项数据，可在APP Name IO泳道的右上角取消勾选。
  
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/kUsV4LSGSjOq2VK83xTmSg/zh-cn_image_0000002838591977.png)Logical Write Bytes：逻辑写的累计次数和字节数。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Uc9EooF3TbWQalaqDpbMIg/zh-cn_image_0000002821742793.png)Logical Write Bytes：逻辑写的累计次数和字节数。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/gNcbTrX8SymgG8FZ9fY7bA/zh-cn_image_0000002810432072.png)Logical Read Bytes：逻辑读的累计次数及字节数。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/HexThZmKSN2S88LW_4tlqQ/zh-cn_image_0000002821822787.png)Logical Read Bytes：逻辑读的累计次数及字节数。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/duwxoM8QRLSLgpFxGoJl9Q/zh-cn_image_0000002838591979.png)Physical Write/Read Bytes：物理读写的累计次数和字节数。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/9WFW9E79S46E4UgRh0UmHA/zh-cn_image_0000002821822781.png)Physical Write/Read Bytes：物理读写的累计次数和字节数。
 
  
 
@@ -52,11 +52,11 @@ APP Name IO泳道显示调测应用的逻辑读、逻辑写、物理读写的累
 框选APP Name IO主泳道，通过Statistics区域和Details区域查看选定时间段内的统计数据。
 
 - Statistics区域：以进程维度展示了选定时间段内IO的统计数据，包括进程信息、IO类型、累计次数、累计字节数、最小时延、最大时延、平均时延、平均方差时延。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/i1nFWYDUQzWfkTseDJFJoA/zh-cn_image_0000002810432066.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/7AZyEYD3TIWOIfZLAKsopA/zh-cn_image_0000002792862882.png)
  
 
 - Details区域：展示详细的IO数据，包括开始时间、进程信息、线程信息、IO类型、单次时延、单次字节数。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/7-KIfZ05Q6ujfYQeDEnXiQ/zh-cn_image_0000002810432068.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Laz_mkdSTX2HXI9-NJ_wVQ/zh-cn_image_0000002821742773.png)
  
 
  
@@ -67,13 +67,13 @@ APP Name IO泳道显示调测应用的逻辑读、逻辑写、物理读写的累
  
 
 - 点选子泳道中的条块，Slice Detail区域展示详情数据，包括IO的开始时间、所属进程、所属线程、类型、单次时延、单次字节数。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/uSXFP3bWTB-ihgfZdvQ1sQ/zh-cn_image_0000002838591991.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/FdP_UCRUQEOeY4zBahItkg/zh-cn_image_0000002793022844.png)
  
 
  
 
 - 框选子泳道，Details详情区查看选定时间段内的详细数据，包括IO的开始时间、进程信息、线程信息、类型、单次时延、单次字节数。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/w6OBpdomQOWoUEOGbgdqIA/zh-cn_image_0000002810592066.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/xjgMqRTiSge61q91--Wacg/zh-cn_image_0000002821742785.png)
  
 
  
@@ -84,11 +84,11 @@ APP Name IO泳道显示调测应用的逻辑读、逻辑写、物理读写的累
 File System IO泳道显示整机的逻辑读、逻辑写、物理读写累计次数和字节数，具体统计项如下。默认显示所有的统计项，如需取消查看某项数据，可在File System IO泳道的右上角取消勾选。
  
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/TaRtLG4sSDWwOUDH-vbWwg/zh-cn_image_0000002838712007.png)Logical Write Bytes：逻辑写的累计次数和字节数。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/W0l40x-mRbajyCtkd8GdhA/zh-cn_image_0000002821742789.png)Logical Write Bytes：逻辑写的累计次数和字节数。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/g7CKdDCFQQiRzocfGpRUsw/zh-cn_image_0000002838591981.png)Logical Read Bytes：逻辑读的累计次数和字节数。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7fSXnUZuSaKNTMvimhgV6Q/zh-cn_image_0000002821742795.png)Logical Read Bytes：逻辑读的累计次数和字节数。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Jd_EcSq4S-SzxQ49B_M30A/zh-cn_image_0000002838712003.png)Physical Write/Read Bytes：物理读写的累计次数和字节数。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/-3EfGC6kTTie81ZYovBL_A/zh-cn_image_0000002792862876.png)Physical Write/Read Bytes：物理读写的累计次数和字节数。
 
  
 主泳道包括Logical Writes、Logical Reads、Physical Writes/Reads三条子泳道。Logical Writes子泳道展示整机逻辑写的详细数据，Logical Reads子泳道展示整机逻辑读的详细数据，Physical Writes/Reads子泳道展示整机物理读写的详细数据。
@@ -97,16 +97,16 @@ File System IO泳道显示整机的逻辑读、逻辑写、物理读写累计次
  
 框选File System IO主泳道或子泳道，Statistics区域以进程维度展示选定时间段内的IO统计数据，包括进程信息、IO类型、次数、字节数、最小时延、最大时延、平均时延、平均方差时延。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ttZwOG4vR6aJtEAWb-CfcA/zh-cn_image_0000002810592070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/2EsteI-DT3eiRU60atI98w/zh-cn_image_0000002821742779.png)
  
 
  
 单击主泳道或子泳道的Statistics区域中任意一行，右侧More区域中会显示详情数据，包括IO的开始时间、线程信息、单次时延、单次字节数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/wV3iujKASI2rUHeOEbuM3g/zh-cn_image_0000002838712001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/kXdcOU8NQ9arWiOwlPnJOQ/zh-cn_image_0000002793022850.png)
  
 
  
 点选子泳道中的条块，展示条块对应时间区域的整机IO聚合数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/YubHr0YxQa2F-TT7y2QhdA/zh-cn_image_0000002810432076.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/DV4ioZFYRBiVbwqiWEKuKg/zh-cn_image_0000002821742777.png)

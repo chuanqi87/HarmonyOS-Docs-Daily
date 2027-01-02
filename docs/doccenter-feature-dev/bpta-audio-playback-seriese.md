@@ -1,11 +1,9 @@
-[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-playback-series)
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-playback-seriese)
 
 []()[]()  
 # 音频播放系列开发实践
  
 
-
- 
  
  
  

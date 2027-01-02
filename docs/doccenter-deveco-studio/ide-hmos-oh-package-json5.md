@@ -209,7 +209,7 @@ parameterFile
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/z3t6PY8iQki8ns62Exs1dQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/rJPOek5LTu-iHGbk1__aFw/caution_3.0-zh-cn.png) 
 
 不建议在工程级依赖中配置非devDependencies的依赖，即一个Hsp/Har模块的非开发态依赖都要在相应模块的dependencies和dynamicDependencies中声明。
  
@@ -647,7 +647,7 @@ InterfaceHar
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HCX0UWrJSBawGqbDCRLIkw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/_9xn7axhREaYRRuCiTDgPQ/caution_3.0-zh-cn.png) 
 
 依赖名使用要求：
  
@@ -756,7 +756,7 @@ ohpm init --yes
 
 ohpm 存在 dependencies，devDependencies和dynamicDependencies 三种依赖类型。同时支持具体版本号，范围版本号，tag标签，本地har/tgz文件路径、本地源码目录和使用@module通过模块名指向模块目录（示例："module_key": "@module:module_name"）多种方式引入依赖。当依赖的三方库版本号配置为 * 时，表示当前依赖的包版本为该三方库的最新包版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Tqub4wvRRUOFms0t3sZjTQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/mTy7SmH5T4-0rV2HXgXL_w/note_3.0-zh-cn.png) 
 
 
 - @module配置中，module_name必须在project/build-profile.json5文件或者project/.hvigor/dependencyMap/dependencyMap.json5（hvigor生成）文件的modules节点下存在。
@@ -846,7 +846,7 @@ ohpm 存在 dependencies，devDependencies和dynamicDependencies 三种依赖类
  
 例如，想要确保foo始终安装1.0.0版本，可以在项目级的oh-package.json5中增加如下配置：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/6CPXy96FQSmkQIxg30-W4w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/egON4OHNQxC_qmiGHX6n3A/note_3.0-zh-cn.png) 
 
 
 - overrides必须配置在项目级别的oh-package.json5中，配置在模块级别的oh-package.json5中将不会生效。
@@ -1025,7 +1025,7 @@ OHPM新增了参数化配置功能。开发者可在项目根目录配置一个�
 - 参数化value类型为是"string"或"object"。 value类型为string时，可以是符合[semver规范](https://semver.org/)的版本号，也可以使用本地相对路径（相对于parameterFile文件所在目录）或本地绝对路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/BDJF3NxjSEi6cPaUIXe6Fw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/1IZH-DPvTKqHIe-3YY1BtQ/note_3.0-zh-cn.png) 
 
 
 - parameterFile字段必须配置在项目级别的oh-package.json5中，否则将不会生效或产生报错提示。
@@ -1189,7 +1189,7 @@ AppTest
 
  
 
-- key中@version部分可选，未指定@version时，替换所有名称为@group/libname的依赖的直接子依赖；指定@version时，替换所有名称为@group/libname且版本为version的依赖的直接子依赖，同时，version需符合semver规范，不支持tags标签、范围版本号。
+- key中@version部分可选，未指定@version时，替换所有名称为@group/libname的依赖的直接子依赖；指定@version时，替换所有名称为@group/libname且版本为version的依赖的直接子依赖，同时，version需符合semver规范，不支持tag标签、范围版本号。
 
  
 

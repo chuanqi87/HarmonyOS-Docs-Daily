@@ -65,7 +65,7 @@
  
 图1 用户B点击链接跳转到详情页的效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/mpvGXBqoQD2ZbuxvdL-4xw/zh-cn_image_0000002838605285.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/J4ZESjdjRBueEyQozz60lQ/en-us_image_0000003600141425.png)
  
 通过系统分享面板，将包含App Linking（请参考[App Linking Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-introduction)）的链接分享给好友，实现一键直达原内容。详细请参见[社交分享跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/social-sharing-redirection)。
  
@@ -87,7 +87,7 @@
  
 图2 点击视频应用广告跳转汽车商城应用详情
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1g1iTI5qRMycXk0-17KSCg/zh-cn_image_0000002838725291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/IKorh418QvCdZK46I3BYrw/en-us_image_0000003600199967.png)
  
 通过App Linking实现从广告链接到应用特定页面的精准跳转，提高营销转化率。详细请参见[广告跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ad-redirection)。
  
@@ -113,7 +113,7 @@
  
 图3 点击聊天界面电话号码拉起系统拨号界面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/8VQk0puoSwGESQbItMR--w/zh-cn_image_0000002810605368.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zH7A37SeSECXIublrWiIcA/en-us_image_0000003600081479.png)
  
 通过系统的文本识别能力，识别其中的特殊文本，从而实现从文本到功能的直接跳转。详细请参见[特殊文本识别跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/special-text-recognition-redirection)。
  
@@ -159,7 +159,7 @@ Deep Linking：实现相对简单，但存在被恶意仿冒的风险。当目�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/44uAoLyeSOOTu5cMfGujbA/zh-cn_image_0000002810445390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/2Ur3B_SFTUW1lKPahLDY0Q/en-us_image_0000003600141426.png)
  
 基于安全性和用户体验的全面考量，建议优先采用App Linking技术。与Deep Linking相比，App Linking提供了更高的安全性，避免了仿冒风险，并提升了用户在应用间跳转时的整体使用体验。
  

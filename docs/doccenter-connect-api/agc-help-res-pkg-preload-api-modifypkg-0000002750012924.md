@@ -148,7 +148,7 @@ modifyPackageVersionReq
    | 
 M
    | 
-[GWOpModifyPackageVersionReq](#ZH-CN_TOPIC_0000002793453609__zh-cn_topic_0000002328236372_li167456115133)
+[GWOpModifyPackageVersionReq](#ZH-CN_TOPIC_0000002834891035__zh-cn_topic_0000002328236372_li167456115133)
    | 
 修改资源包版本请求体。
   
@@ -190,7 +190,7 @@ resourceVersion
    | 
 O
    | 
-[GWOpPackageVersionEntity](#ZH-CN_TOPIC_0000002793453609__zh-cn_topic_0000002328236372_li384415309133)
+[GWOpPackageVersionEntity](#ZH-CN_TOPIC_0000002834891035__zh-cn_topic_0000002328236372_li384415309133)
    | 
 修改的资源包版本信息。
   
@@ -252,6 +252,24 @@ Int
   
  
  | 
+minDownloadVersion
+   | 
+O
+   | 
+String
+   | 
+为了提升CDN资源利用率，开发者可以限制下载游戏资源包的游戏版本。
+ 
+请填写app.json5配置文件中的versionCode字段值。app.json5配置文件介绍请参见[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)。
+ 
+若设备上已安装的游戏版本低于指定的端侧最小版本号，则无法下载游戏资源包。
+ 
+若未填写端侧最小版本号，所有游戏版本均可下载游戏资源包。
+ 
+游戏版本的取值范围[1, 64]。
+  
+ 
+ | 
 startTime
    | 
 O
@@ -282,7 +300,7 @@ Long
 #### 请求示例
 
 ```screen
-PUT games-background-assets-service/v1/open/dev/1******7/package-versions HTTP/1.1
+PUT games-background-assets-service/v1/open-gw/dev/1******7/package-versions HTTP/1.1
 Host: connect-api.cloud.huawei.com
 client_id: 41******68
 Content-Type: application/json
@@ -294,8 +312,9 @@ Authorization: Bearer ******
       "packageName": "com.abc.test",
       "appId": "12345678",
       "version": 999999999,
+      "minDownloadVersion": "2",
       "startTime": 1752595200000,
-      "endTime": 1752699999999,
+      "endTime": 1752699999999
     }
   }
 ```
@@ -321,7 +340,7 @@ ret
    | 
 M
    | 
-[GbasRet](#ZH-CN_TOPIC_0000002793453609__zh-cn_topic_0000002328236372_li1750915382310)
+[GbasRet](#ZH-CN_TOPIC_0000002834891035__zh-cn_topic_0000002328236372_li1750915382310)
    | 
 包含返回码及描述信息的JSON字符串，格式为{"code":retcode, "msg": "description"}，retcode为返回码，description为返回码描述信息。
   
@@ -390,9 +409,11 @@ public static JSONObject modifyPkgVersion(String domain, String clientId, String
         put.setHeader("client_id", clientId);
         put.setHeader("requestId", "1");
         JSONObject resourceVersion = new JSONObject();
+        resourceVersion.put("versionId", 0);
         resourceVersion.put("packageName", "com.abc.test");
         resourceVersion.put("appId", "12345678");
         resourceVersion.put("version", 999999999);
+        resourceVersion.put("minDownloadVersion", "2");
         resourceVersion.put("startTime", 1752595200000L);
         resourceVersion.put("endTime", 1752699999999L);
         JSONObject modifyRequest = new JSONObject();

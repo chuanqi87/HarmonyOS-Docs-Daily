@@ -13,7 +13,7 @@
 
 release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{product}/cache/default/default@CompileArkTS/esmodule/release/sourceMaps.map
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5RULVo1zTZadQdID3OJPPQ/zh-cn_image_0000002838591741.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/WxVx8isxQ5K1c-8go9sleg/zh-cn_image_0000002793022726.png)
  
  
 []()[]()
@@ -23,7 +23,7 @@ release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{pro
  
 配置方式请参考[release编译带调试信息的so](#section5147812132)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/JF2GqHL8RuSmsXzvjdqbWg/zh-cn_image_0000002838711745.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/glz7wL9mSYCqfwwDzXh6ig/zh-cn_image_0000002821822661.png)
  
  
 []()[]()
@@ -31,7 +31,7 @@ release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{pro
 
 反混淆映射表，release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{product}/cache/default/default@CompileArkTS/esmodule/release/obfuscation
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/eMQkKKr6SO2A4IUvucCWVw/zh-cn_image_0000002838711743.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/MxqOAWmwRDOCNSi_JTTefQ/zh-cn_image_0000002793022720.png)
  
  
 []()[]()
@@ -59,7 +59,7 @@ set_source_files_properties(crash.cpp PROPERTIES COMPILE_FLAGS "-O0 -g -DNDEBUG"
 
 通常release的so中的符号表、调试信息会被移除。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/rUwrLF8HTOq1k6wISOxoXQ/zh-cn_image_0000002810431824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/1eygqf34S5WTWQA1pUiPvw/zh-cn_image_0000002821822651.png)
  
 若需要保留so文件中的符号表、调试信息，需要在build-profile.json5的buildOption/externalNativeOptions中配置参数："arguments": "-DCMAKE_BUILD_TYPE=RelWithDebInfo"。
  
@@ -84,7 +84,7 @@ set_source_files_properties(crash.cpp PROPERTIES COMPILE_FLAGS "-O0 -g -DNDEBUG"
 - stripped_native_libs：移除调试信息等冗余数据后的so。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/388k5XDJQgOVnVy_kBXyjQ/zh-cn_image_0000002838591735.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/HPqEclgZS1ia09p-XmQ8mQ/zh-cn_image_0000002821742667.png)
  
 
  
@@ -172,13 +172,13 @@ llvm-addr2line 0x00000000004005e7 -e test -f -C -s
 llvm-addr2line -e libapplication.so 00003714 -f -C
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/A4UQYjFgQrWGlA1ejuxFFw/zh-cn_image_0000002810431826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/avKsLD9DQKqnMTJxwo4lOA/zh-cn_image_0000002821822669.png)
  
 ASan堆栈解析：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/RIllUaXRRci0jC9wn1muzw/zh-cn_image_0000002810591818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/IVLSSRvSQC2XGuI8SPualA/zh-cn_image_0000002821822663.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/OQBFgUtyRdiGTxebB13waA/zh-cn_image_0000002838711747.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/1PrQ7rsvST-hTFG5ext0qA/zh-cn_image_0000002821742659.png)
  
  
 []()[]()
@@ -189,10 +189,10 @@ ASan堆栈解析：
 #### [h2]sourceMap格式
 
 图1 源码
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/9KEco_w5SGmfCvajZBLN0Q/zh-cn_image_0000002810591810.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/aWZztEXWQjubYCYy_dPW4g/zh-cn_image_0000002792862750.png)
  
 图2 编译后产物
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/aC8gW0eaR3auVoukmPKB5A/zh-cn_image_0000002810591812.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/h3WKtiRyTiGdDPzaVhnCLw/zh-cn_image_0000002793022722.png)
  
 实际代码行映射关系：
  
@@ -206,7 +206,7 @@ ASan堆栈解析：
  
 sourceMap结构：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/0pcDauOqR6WoC3492YBgJQ/zh-cn_image_0000002810591814.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/NsmbNDPRRE-wUyAu9KFwRA/zh-cn_image_0000002821742653.png)
  
 单个module构建产物sourceMaps.map为merge文件，实际包含该模块的所有文件的映射关系；每个json中key以编译构建产物的唯一路径作为主键，运行程序的abc中保留了对应的key信息，当运行时异常代码归属到该文件时输出信息为该key，sources为实际源码文件信息，用于异常堆栈还原源码；mappings为编码后的行列号映射表，每个文件有独立的映射关系。
  
@@ -241,7 +241,7 @@ sourceMap结构：
 以“|”为分隔符，entry是本模块oh-package.json5中的name，har1|1.0.0是依赖的har1包的oh-package.json5中的name和version（如果没有依赖包，则是本模块oh-package.json5中的name和version），src/main/ets/pages/w.ts是引用的源码文件路径。
  
 图3 sourceMap中的key结构化处理
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/WiNgoBzBSlC8vX1rdfcaAQ/zh-cn_image_0000002838591739.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/aEkzokgGSH2sL_3SEnRFgQ/zh-cn_image_0000002792862748.png)
  
  
 []()[]()

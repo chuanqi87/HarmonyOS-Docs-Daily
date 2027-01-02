@@ -29,7 +29,7 @@
 
 任务池（TaskPool）作用是为应用程序提供一个多线程的运行环境，降低整体资源的消耗、提高系统的整体性能，且开发者无需关心线程实例的生命周期。更多原理请详见[TaskPool简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-introduction)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/sqQ-FtVQQtqQnJdhcsbRsA/zh-cn_image_0000002838725281.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/7v3AGYmUQgC2P3_lt8b4-Q/en-us_image_0000003600199975.png)
  
 TaskPool在执行密集型I/O读写方面具有以下优势：
  
@@ -222,7 +222,7 @@ async insertRDB(): Promise<void> {
  
 共享堆（SharedHeap）是进程级别的堆空间，与虚拟机本地堆（LocalHeap）不同的是，LocalHeap只能被单个并发实例访问，而SharedHeap可以被所有线程访问。一个Sendable共享对象的跨线程行为是引用传递。因此，Sendable可能被多个并发实例引用，判断Sendable共享对象是否存活，取决于所有并发实例的对象是否存在对此Sendable共享对象的引用，更多原理请见[Sendable的实现原理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable#sendable的实现原理)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1KIgsNIVR9-jjgWeuu5CsA/zh-cn_image_0000002810605358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/_tiZ6gQsQL6patjP_cDfPA/en-us_image_0000003600081487.png)
  
 在密集型I/O处理场景中，文件读写会涉及大量数据的传输，而数据库读写则通常被封装成class进行传递，Sendable用引用代替拷贝，可以有效地降低序列化时间，从而提升性能，Sendable主要可以解决两个场景的问题：
  

@@ -81,15 +81,15 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ynfNBHMxSLOyBhIeYOzFUA/zh-cn_image_0000002810492022.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/aQZfOJBETl6YQsWQXYLoNg/en-us_image_0000003600081608.png)
  
 上图清晰地展示了各个设备在不同屏幕形态下的断点，这为本文后续的深入探讨提供了坚实的基础。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/SySlx2MbST6CjBoxLFiP8Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/YERG3BGxSw6eFCvITB-_lA/note_3.0-en-us.png) 
  
 
 - 
-根据屏幕形态区分不同场景下的布局，均基于断点结合响应式布局与自适应布局实现，详情可参考[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#断点)。
+根据屏幕形态区分不同场景下的布局，均基于断点结合响应式布局与适应性布局实现，详情可参考[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#断点)。
   
 
 - 
@@ -105,7 +105,7 @@
 
 超大屏横屏设备横向分辨率通常超过1440vp，具备更强的多任务处理能力，可同时展示多个应用或复杂布局，提升工作效率。典型设备应用开发参考[电脑应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-pc-guide)等。适用于文档处理、数据分析、编程开发、内容创作等生产力场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/4XUT9AhORwK_-tPVn_gfTw/zh-cn_image_0000002810652014.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/5LQt8I-YQFKqpekDQ_BhDg/en-us_image_0000003600141555.png)
  
   
 []()[]()
@@ -137,7 +137,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Xv3waVFTRSaS1SJRTgDCqQ/zh-cn_image_0000002838651933.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/DwcAR4ZkRhSDEjochF6eYg/en-us_image_0000003600201097.png)
   
 
 - 
@@ -149,7 +149,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/0L09f9JwQQ2PWYwvPOnnaw/zh-cn_image_0000002838771957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QEnIsBTnRciefO99tloeOA/en-us_image_0000003600081609.png)
   
 
 - 
@@ -161,7 +161,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/r5ADqUeqRGuFHIHaghwnUA/zh-cn_image_0000002810492024.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/nGqznpOmR_6g-QQB9hmGIw/en-us_image_0000003600141556.png)
   
 
 - 
@@ -173,7 +173,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/sLP66MPIQxO_S-489pfPCw/zh-cn_image_0000002810652016.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/sdkY57NtSFmw3EO0d8GGbA/en-us_image_0000003600201098.png)
   
 
  
@@ -185,7 +185,7 @@
  
 这类屏幕拥有高分辨率，还具备出色的显示细腻度和广阔的可视区域，适合展示更加丰富和多层次的内容。在学习、娱乐或办公等多种应用场景中，这些屏幕能为用户提供更清晰的文字、更完整的界面布局以及更流畅的视觉体验，从而有效提升信息获取效率和使用舒适度，增强工作与学习的专注力及完成效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/6YyWs6lbSUiu7I0NZ84feA/zh-cn_image_0000002838651935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/o_veerzkTEaUDVhWza1CBA/en-us_image_0000003600081610.png)
  
   
 []()[]()
@@ -229,7 +229,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/n5GtyhvqRPKcftJU9AGcDg/zh-cn_image_0000002838771959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Q5-QMl_pQdeBqP1Nawsweg/en-us_image_0000003600141557.png)
   
 
 - 
@@ -241,7 +241,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/z9hm3Fh0TK68gZymSm_InA/zh-cn_image_0000002810492026.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/bVgOqi63SdyM-rSnUJCIBw/en-us_image_0000003600201099.png)
   
 
 - 
@@ -253,7 +253,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/otXQdY3pQ6Kc95jkUm9nnA/zh-cn_image_0000002810652018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/sGNJs6OyQOKqsCpPpYlyKA/en-us_image_0000003600081611.png)
   
 
 - 
@@ -265,7 +265,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/xUvW2bwvTYmjXQ47RxKb_Q/zh-cn_image_0000002838651937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/WY4ty4oBTDWONBsw24UKyg/en-us_image_0000003600141558.png)
   
 
 - 
@@ -277,7 +277,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zLUno9aIQTyROauLzAmcKg/zh-cn_image_0000002838771961.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/SteB1awWTFqmGiGt_e6J8g/en-us_image_0000003600201100.png)
   
 
 - 
@@ -289,7 +289,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/NQJWIPOdSAegs6cpWWbTpw/zh-cn_image_0000002810492028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/AKyonPxoT2-luausof80pA/en-us_image_0000003600081612.png)
   
 
 - 
@@ -301,7 +301,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/-NWf-pRIS2qRK5HoBPDmLw/zh-cn_image_0000002810652020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/U6Z3TVyoQRm-7h927GShmA/en-us_image_0000003600141559.png)
   
 
 - 
@@ -313,7 +313,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/bHBrbJcjQEyCK9ZUuECNuQ/zh-cn_image_0000002838651939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ZKmzP_yARc-MNFvmGX3CkQ/en-us_image_0000003600201101.png)
   
 
  
@@ -325,7 +325,7 @@
  
 竖屏模式便于用户聚焦内容流并进行滚动、点击等基础操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Sg91PHgdTZSsNcDV3VY66g/zh-cn_image_0000002838771963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/wxhf5ggIQn2T15IHdhwr4g/en-us_image_0000003600081613.png)
  
   
 []()[]()
@@ -359,7 +359,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/BtNDEyXUSVSLm-omMyu_UA/zh-cn_image_0000002810492030.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/UE7Qgdi5SMCwTqNe8vaBfQ/en-us_image_0000003600141560.png)
   
 
 - 
@@ -371,7 +371,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/gjuPrG99SU2zmc7o-_53ZA/zh-cn_image_0000002810652022.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/fs6c697RRtWm4Vlfl3SG2w/en-us_image_0000003600201102.png)
   
 
 - 
@@ -383,7 +383,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/XYDaHaAYTA28ExBcwMoeZg/zh-cn_image_0000002838651941.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Qh3n_i6sTkSMjd-RrziJZw/en-us_image_0000003600081614.png)
   
 
 - 
@@ -395,7 +395,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/O4pOmDkGQpiQPZOVpxqDSw/zh-cn_image_0000002838771965.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/tEC3jOvyRLuZuVwDUn4fKA/en-us_image_0000003600141561.png)
   
 
  
@@ -407,7 +407,7 @@
  
 此类屏幕非常适合多任务处理、内容分屏展示以及创作类应用，能够显著提升用户的操作效率与交互体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/C8yqkYrFQKyVqsGv-bBXBw/zh-cn_image_0000002810492032.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/A9J3qCIyRFuuEUy9W4grtQ/en-us_image_0000003600201103.png)
  
   
 []()[]()
@@ -439,7 +439,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/PjnUAHLgQHS874OA4-xSwQ/zh-cn_image_0000002810652024.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/EZI8IMSARb2o_3LVcMYRRg/en-us_image_0000003600081615.png)
   
 
 - 
@@ -451,7 +451,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ZUFYxbN4Sl6Iyh0_gRVtkg/zh-cn_image_0000002838651943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hbHIGE-XR7aTLqEdoKArsw/en-us_image_0000003600141562.png)
   
 
 - 
@@ -463,7 +463,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/TuIzTM3CTjCOaHgJs8eyKA/zh-cn_image_0000002838771967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/B_MrerGLRD-TDBWxtN15-g/en-us_image_0000003600201104.png)
   
 
 - 
@@ -475,7 +475,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/7ntC3WyTSw-CRmhoWiHlMA/zh-cn_image_0000002810492034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/6wwl3MgFSIyUcZ1gIO_42A/en-us_image_0000003600081616.png)
   
 
 - 
@@ -487,7 +487,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/1hMsCaRdT_e4xTKl5HP8WA/zh-cn_image_0000002810652026.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/jNqGqQ1KSNWhTLam-TrNkA/en-us_image_0000003600141563.png)
   
 
 - 
@@ -499,7 +499,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Z06LHUpkQmyAKqstxDCbfw/zh-cn_image_0000002838651945.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/355prbB5SmWxXlzbEe0ZKA/en-us_image_0000003600201105.png)
   
 
 - 
@@ -511,7 +511,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/php8uaYYSWCrxSVj7GsUow/zh-cn_image_0000002838771969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/toX4eOXkTx2AYLsFBtc4OQ/en-us_image_0000003600081617.png)
   
 
  
@@ -535,7 +535,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/tRdDrK7rRfyWx6VXjUEy2w/zh-cn_image_0000002810492036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mvM4e2xZQxWoLhO6Cy10Zg/en-us_image_0000003600141564.png)
  
   
 []()[]()
@@ -551,7 +551,7 @@
   
 实现原理：通过Grid组件实现。设置列数（columnsTemplate）属性为3，即可呈现网格的多列效果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ToSk3gX1S9KEhbiejRxicA/zh-cn_image_0000002810652028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/BEEt3ybvTbqBPf5577QDaQ/en-us_image_0000003600201106.png)
   
 
 - 
@@ -561,7 +561,7 @@
   
 实现原理：通过[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)组件实现。修改列数（columnsTemplate）属性为2，即可呈现瀑布流的多列效果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/xZAcCj7ATXCtMW7t02qoNQ/zh-cn_image_0000002838651947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/-knDb2WaRF6AD9_1a7yWtQ/en-us_image_0000003600081618.png)
   
 
 - 
@@ -571,7 +571,7 @@
   
 实现原理：通过[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)组件实现。设置nextMargin后边距和prevMargin前边距，露出前后banner的一部分。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/HWd3JbSZR7yLyi0vkxbtyQ/zh-cn_image_0000002838771971.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/SXgNnxDUTaSXsRsL5R_c4Q/en-us_image_0000003600141565.png)
   
 
 - 
@@ -579,11 +579,11 @@
   
 布局建议：上滑时隐藏不必要的标题栏、页签栏等界面元素，实现全屏内容浏览。下滑时，标题栏和页签栏将通过动画逐渐恢复显示。详情可参考小方形屏-[布局设计与实现](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-layout#布局设计与实现)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/nNYqWcOhSSiyhnrwSEJLhQ/zh-cn_image_0000002810492038.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/v-GV3vbdRdOM3d4ry2-8CA/en-us_image_0000003600201107.gif)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/3i9lD90KT1y3xeoaaFHZaA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/PDM8bTR5R7elJm-3UzRMhg/note_3.0-en-us.png) 
  
 阔形屏上其他的推荐布局可参考直板机竖屏-[布局设计与实现](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-layout#section104661835195816)。
   
@@ -597,7 +597,7 @@
  
 这种屏幕形态特别适合社交应用、新闻阅读、即时通讯、短视频播放等高频交互场景。由于高度适应移动设备的使用习惯，开发者在设计界面时能够更容易地实现内容的垂直排列和层次展示。此外，直板机竖屏在响应式布局中表现出良好的兼容性，能够灵活适应不同分辨率和设备尺寸，在多设备协同开发中发挥着承上启下的重要作用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hvhTx8LrTvm5PMqzBSkLZw/zh-cn_image_0000002810652030.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/k0DHZafcSOqz_Bg93c06uA/en-us_image_0000003600081619.png)
  
   
 []()[]()
@@ -633,7 +633,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/o9fovklxR1ulYjDmj9LyKg/zh-cn_image_0000002838651949.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/XYFTv7FFT5Oa1uebst4AhA/en-us_image_0000003600141566.jpg)
   
 
 - 
@@ -645,7 +645,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/vce5dtr6SWyDBefG2IYXsQ/zh-cn_image_0000002838771973.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/R4MhOCtTS1WRTO65ezV4oA/en-us_image_0000003600201108.jpg)
   
 
 - 
@@ -657,7 +657,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/oXSl-e8ZSICSGjVjDU-1og/zh-cn_image_0000002810492040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/8XlRuBO1RnebDnxD0KHYqg/en-us_image_0000003600081620.png)
   
 
 - 
@@ -669,7 +669,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/xe6JKv_cTs-EJ5HNdOKk_g/zh-cn_image_0000002810652032.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/jAM9JDfgTha15bJw-F9__g/en-us_image_0000003600141567.png)
   
 
  
@@ -681,7 +681,7 @@
  
 在这些设备上，当用户从竖屏切换到横屏模式时，界面布局会自动调整以适应新的屏幕方向，提供更加沉浸的观看体验或更适合阅读和编辑的工作环境。例如，观看电影或电视剧时，横屏模式可以最大化屏幕宽度的使用，减少黑边，增加画面比例；而在编辑文档或电子表格时，横向布局允许同时查看更多的列数据或文本内容，从而提高工作效率。通过这种方式，直板机横屏不仅增加了设备的实用性，也为用户提供了更加灵活多样的使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/3SWHKItwSI2AdZbRa9qq7g/zh-cn_image_0000002838651951.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/VXR9E3ivSta1QYFp3fjsFQ/en-us_image_0000003600201109.png)
  
   
 []()[]()
@@ -707,9 +707,9 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/zQy0mU7pQL22QmdYIi_fuQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/dm09GrB0Tk6ZTibRYq9nXA/note_3.0-en-us.png) 
  
-部分手机、小折叠屏机型横屏/反向横屏时横向断点会落入lg，如Pura70 Pro/Ultra、Pocket 2 系列、nova Flip/Filp S和Mate 70 Air等机型。横向断点根据设备实际窗口宽度（vp）进行取值，开发者可在应用全屏时通过window模块的[getWindowProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#getwindowproperties9)()接口获取窗口的宽高属性及横向断点定义进行验证。
+部分手机、小折叠屏机型横屏/反向横屏时横向断点会落入lg，如Pura70 Pro/Ultra、Pocket 2 系列、nova Flip/Filp S和Mate 70 Air等机型。横向断点根据设备实际窗口宽度（vp）进行取值，开发者可在应用全屏时通过window模块的[getWindowProperties()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#getwindowproperties9)接口获取窗口的宽高属性及横向断点定义进行验证。
   
 
  
@@ -729,7 +729,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/AblnmnwHQQm_ER1VJg6nWw/zh-cn_image_0000002838771975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/czajCygWSlCjXkEcEaYPwA/en-us_image_0000003600081621.png)
   
 
 - 
@@ -741,7 +741,7 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/DVEQqpyLQyWm9RpQxQk0lA/zh-cn_image_0000002810492042.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/fWHn6HeRTa2cJLBk72y_bw/en-us_image_0000003600141568.png)
   
 
 - 
@@ -753,11 +753,11 @@
   
 参考设计图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9VQ30QgORHqzM8wZzeG9cw/zh-cn_image_0000002810652034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/a4ups6pOQNW3zMEZIoYuQQ/en-us_image_0000003600201110.png)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/5NsilsSuQBaG4KY2YIEPQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/2X7ytse5THOxsgAfqKyKnQ/note_3.0-en-us.png) 
  
 直板机横屏的页面设计实现可参考[多设备长视频界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-video-app)。
   
@@ -773,7 +773,7 @@
  
 由于1:1的屏幕比例和小尺寸屏幕，带来了一定的基础功能适配工作。在实际适配时，主要考虑如何充分利用屏幕空间，提供最佳的用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/fbEcV9boR9WCy0AIvwm5sA/zh-cn_image_0000002838651953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7CBMS7kETh-I1mAH4MObOQ/en-us_image_0000003600081622.png)
  
   
 []()[]()
@@ -801,7 +801,7 @@
   
 效果图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/PNdK7IwgSVaekFn-SeKAEA/zh-cn_image_0000002838771977.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/mOOvP27XRYKkUJJjzRQItw/en-us_image_0000003600141569.gif)
   
 
 - 
@@ -811,7 +811,7 @@
   
 效果图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/pWUYG2SqQFmR5VjPTx2DAg/zh-cn_image_0000002810492044.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/EDJCIfztRj2IHITcNitVcw/en-us_image_0000003600201111.gif)
   
 实现原理：使用Stack组件控制页面内容显示层级，背景图片上下沉浸，且互相不影响交互事件。[Z序控制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-stack-layout#z序控制)从下到上分别是背景图片（视频）区、底部页签区、短视频描述区、侧边控件区、顶部页签区。顶部和底部页签设置内边距padding为topAvoidHeight或bottomAvoidHeight，避让系统规避区。侧边控件区使用Scroll组件自动控制滑动，使用[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)组件和[displayPriority](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#displaypriority)属性控制侧边控件区上下两侧的留白，容器高度足够时上下留白，容器高度不足时自动隐藏。
     
@@ -890,7 +890,7 @@ Stack({ alignContent: Alignment.BottomEnd }) {
   
 效果图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/aL32XITcTC-IXssp0MO3Pw/zh-cn_image_0000002810652038.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Zbr9VG29StaMipDf3f9GKw/en-us_image_0000003600081623.gif)
   
 实现原理：弹框内容区使用Scroll组件包裹，且使用[constraintSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#constraintsize)约束其高度最大不超过父组件的90%，避免弹框内容截断。
     
@@ -915,7 +915,7 @@ Scroll() {
   
 效果图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/xPfkbvQzTqqxBhn-qop3AA/zh-cn_image_0000002838651955.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/xGcvFaTNSZK3MVnvikVkvQ/en-us_image_0000003600141570.gif)
   
 实现原理：监听滚动行为，滚动时动态调整页面组件的高度和透明度，达到视觉上逐渐显示和隐藏的效果。具体为以下步骤：
   
@@ -1109,7 +1109,7 @@ Tabs() {
  
 轻量级交互：在同一应用程序中，智能穿戴设备应利用其便携性，作为大型屏幕设备的补充和扩展，而不是替代。具体设计时，应考虑智能手表的屏幕尺寸和使用环境，进行简洁界面的定制，确保使用过程顺畅和操作便捷。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/M8FWldwyR8uSaeCR-9sfIw/zh-cn_image_0000002838771979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/A5Q0P_eISJGBDBe7UGsaKQ/en-us_image_0000003600201112.png)
  
   
 []()[]()
@@ -1123,7 +1123,7 @@ Tabs() {
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/AFScvSR1RtWXUi-6CkOwxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/N8oywwsqQRS3uUAgeGYDvA/note_3.0-en-us.png) 
  
 由于手表等圆形屏幕设备在屏幕形态和使用场景上的独特性，其交互方式和界面设计与普通设备有显著区别。为了确保用户体验的连贯性和功能的全面适配，建议在开发过程中专门为圆形屏幕设备进行界面和逻辑设计，并独立创建一个HAP（HarmonyOS Ability Package）包进行发布和安装。
   
@@ -1139,11 +1139,11 @@ Tabs() {
  
 当显示的内容量超过单屏范围时，为确保用户能够方便、完整地查看所有信息，建议采用横向切屏和垂直切屏的布局策略。通过横向切屏，内容可沿水平方向分布，用户可通过左右滑动浏览额外信息，特别适用于内容宽度较大的情况。此外，垂直切屏允许信息在垂直方向扩展，用户可通过上下滚动访问更多信息，非常适合展示长列表或详细说明。综合应用这两种切屏方法，不仅可有效避免因内容拥挤而引起的视觉混乱，还可提升界面的美观度和用户交互体验，确保每部分内容都能清晰、有序地展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/LRNyeWaiSkS9fQcr7Gzpng/zh-cn_image_0000002810492046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/uyk2RzT9Q_eYPlGIkM5fag/en-us_image_0000003600081624.png)
  
 横向切屏，把更多内容切换至下一屏进行独立布置，以防止内容平铺导致的圆形屏幕边缘的信息丢失。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/DIXLJFCUT5i_Ud8dwEoRTQ/zh-cn_image_0000002810652040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ubwSRLXTQvCa_Dty-Hn7PA/en-us_image_0000003600141571.png)
  
 垂直切屏，拓展了手表上下信息承载的空间，增强了信息展示的连贯性。
  
@@ -1169,7 +1169,7 @@ ArkUI为圆形屏幕提供了部分弧形组件，建议开发者优先使用这
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/RFZQlUyHRUqDIl8X7Z7ISA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/yhEblHIHQLmqYeElPm6Zpg/note_3.0-en-us.png) 
  
 弧形组件从API version 18开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -1193,11 +1193,11 @@ build() {
  
 内容通常需要居中，保证在圆表屏幕下能够正常显示，示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/txfP6uFZSh-g_lm6uiLJPw/zh-cn_image_0000002838651957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/plRetFmbT4CO43IOTRqyig/en-us_image_0000003600201113.png)
  
 智能手表页面设计通常包含上下滑动或左右滑动实现页面切换的场景，建议使用手表特有组件ArcSwiper组件，实现手表上页面滑动切换的效果，效果示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/v1dxZ9hNSB-EMCfZeK7hBA/zh-cn_image_0000002838771981.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/xSdqpQ6UTYOk3jV7iHK2QA/en-us_image_0000003600081625.gif)
  
 ```TypeScript
 ArcSwiper() {

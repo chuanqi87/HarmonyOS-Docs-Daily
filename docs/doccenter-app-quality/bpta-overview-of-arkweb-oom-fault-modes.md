@@ -29,7 +29,7 @@ V8 JavaScript engine（以下简称V8）作为底层JS引擎，其内存划分�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/WRWuyb4ZSLaKEoA_reujrg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/8TortAPXRH-83CqbfWuCHA/note_3.0-en-us.png) 
  
 堆空间存放JS源码中创建的对象，是内存泄漏问题的高发区域。
   
@@ -93,8 +93,8 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
  
 ArkWeb堆内存快照导出方法：
  
-参考[查询虚拟机堆内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询虚拟机堆内存)，使用命令[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper) --arkweb-js pid [--raw]导出内存快照。其中--arkweb-js表示执行arkweb js堆dump，pid为应用进程ID，--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
+参考[查询虚拟机堆内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询虚拟机堆内存)，使用命令[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper) --mem-heap <render_pid> --arkweb-js [--raw]导出内存快照。其中 --mem-heap <render_pid> 指定要导出的 render 进程（进程名以 :render 结尾，可通过 hidumper --mem 或 ps 查询到）；--arkweb-js 表示执行 ArkWeb JS 堆 dump（主进程 pid 由 render 进程自动推导）；--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
  
 堆内存快照分析方法：
  
-得到heapsnapshot格式文件后，参考[devtools通用分析手段](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-analyze-memory-usage)，导入Chrome浏览器DevTools进行可视化分析。
+得到heapsnapshot格式文件后，参考[使用DevTools进行网页内存分析](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-analyze-memory-usage)，导入Chrome浏览器DevTools进行可视化分析。

@@ -17,7 +17,7 @@ ohpm config list
 ohpm config encrypt [options]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/d2J9H2ptQsyvNNpmo1cHaQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/17g9qgvwQe-6gvDF8yIZWA/note_3.0-zh-cn.png) 
 
 配置文件中信息以键值对<key> = <value>形式存在。
  
@@ -29,7 +29,7 @@ ohpm config encrypt [options]
 
 ohpm 从命令行和 .ohpmrc 文件中获取其配置设置。有关更多 .ohpmrc 文件信息和可用配置选项，请参阅 [ohpmrc](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc) 章节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/amcvz9QTQLScZZAI15cnXA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/15cmLChfRc6Bgi6Yj4Gw4g/caution_3.0-zh-cn.png) 
 
 ohpm config 仅支持配置项字段（默认项字段请查阅[ohpmrc](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#section44263447172)章节），且仅支持修改用户级目录下的 .ohpmrc 文件。
  
@@ -220,7 +220,7 @@ ohpm config encrypt [options]
 首次使用：
  
 
-- 必须在 config encrypt 命令后面配置  [--crypto_path <string>](#section313318216424) 生成新的加密组件，并用于数据加密。
+- 必须在 config encrypt 命令后面配置  [--crypto_path <string>](#section427372543) 生成新的加密组件，并用于数据加密。
 示例
  
 
@@ -252,7 +252,7 @@ crypto_path=D:\path\to\empty_dir
 非首次使用：
  
 
-- 若不指定 [--crypto_path](#section313318216424)，则自动从 .ohpmrc 文件中读取配置（优先级：项目级 > 用户级 .ohpmrc），必须保证路径存在且包含有效加密组件。
+- 若不指定 [--crypto_path](#section427372543)，则自动从 .ohpmrc 文件中读取配置（优先级：项目级 > 用户级 .ohpmrc），必须保证路径存在且包含有效加密组件。
 
 - 若报错提示加密组件错误，可重新执行ohpm config encrypt --crypto_path <string> 命令。
 

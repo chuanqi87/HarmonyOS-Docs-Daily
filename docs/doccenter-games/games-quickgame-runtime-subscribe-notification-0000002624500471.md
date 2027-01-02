@@ -22,9 +22,9 @@
                  
                       
           |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/bZctyBSHQ1KZqy-c4fMlhg/zh-cn_image_0000002789321495.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/j40u0t-jQ1OT3iW7_C1kMw/zh-cn_image_0000002789321495.png)
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/CDmWr13cQwSscU8NvRD16Q/zh-cn_image_0000002789481291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/YsGaal-2QciRoP1jJyKX4w/zh-cn_image_0000002789481291.png)
                  
              
      
@@ -41,7 +41,7 @@
      
 玩家订阅界面示例如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/oqS8OfCFRfCS52MniegurQ/zh-cn_image_0000002760082576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/6ffQXBOPROWWoqLP_b-NEQ/zh-cn_image_0000002760082576.png)
     
     
      []()[]()     
@@ -51,13 +51,13 @@
      
 玩家订阅界面示例如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/FCzq5PWtRFaYpPb189xXMg/zh-cn_image_0000002624500543.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/PI0RHDhARa618thRaeDZbA/zh-cn_image_0000002624500543.png)
     
     
      []()[]()     
 #### 前提条件
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/aKF8s9vyQb20dxmGF91C3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/6jc0Se5GSdeJjBOtlueEfA/note_3.0-zh-cn.png)       
        
 如在2026年5月前使用订阅消息能力，您不需要自行配置订阅模板，只需提供[APP ID](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-enable-account-kit-0000002317894820#section1148753814717)、应用名称、[项目ID](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-enable-account-kit-0000002317894820#section67511056134110)和[应用的Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-enable-account-kit-0000002317894820#section33514260433)给相关运营人员。
       
@@ -73,10 +73,10 @@
      []()[]()     
 #### 开发指导
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/RpEwJ8SsSXSHmPA9L0l1Lw/zh-cn_image_0000002594220938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/zDD0guItSi-jn9HcgvpqHA/zh-cn_image_0000002844859727.png)
      
       
-- 快游戏启动时调用[qg.gameLoginWithReal](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-account-0000002365996984#section73325514166)发起防沉迷登录，玩家登录后返回playerId。
+- 快游戏启动时调用[qg.gameLogin](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-account-0000002365996984#section20934131615911)发起游戏登录，玩家登录后返回playerId。
       
 - 调用[qg.canIUse('MiniGame.SubscribePushMsg')](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)判断当前客户端是否支持订阅消息能力。
       

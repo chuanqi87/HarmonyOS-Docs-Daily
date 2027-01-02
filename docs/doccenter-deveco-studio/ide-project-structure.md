@@ -9,7 +9,7 @@
 
 ArkTS Stage模型支持API Version 10及以上版本，其工程目录结构如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/p2TQUXtzR16QMnGYQBY-tg/zh-cn_image_0000002810591692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-DwwgE2aTP6xfynp-sHjUQ/zh-cn_image_0000002793022800.png)
  
 
 - AppScope > app.json5：应用的全局配置信息。
@@ -111,7 +111,7 @@ rawfile
 
 C++ Stage模型支持API Version 10以上版本，支持使用ArkTS和C++进行开发，其工程目录结构如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ND30foEwSAGIhpIQIv8dxg/zh-cn_image_0000002838591607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/KIL9pdvLTPKLK0LlkgGcfA/zh-cn_image_0000002792862828.png)
  
 
 - entry：应用模块，编译构建生成一个HAP。
@@ -213,7 +213,7 @@ rawfile
 
 JS工程只支持FA模型，其工程目录结构如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/nLvaWwmAQ8msCljdr_O78Q/zh-cn_image_0000002810431692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/o2FY2tm6T3-D8EnuK5kxUw/zh-cn_image_0000002793022798.png)
  
 
 - entry：应用/元服务模块，编译构建生成一个HAP。
@@ -299,7 +299,7 @@ rawfile
 
 从26.0.1版本开始，支持创建C++工程FA模型，其工程目录结构如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/GCyQ7AnXRa2QJDvsEaL5Vw/zh-cn_image_0000002810431694.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/XucfKxhzQ9iwkouIuYqpTQ/zh-cn_image_0000002821742735.png)
  
 
 - entry：应用/元服务模块，编译构建生成一个HAP。

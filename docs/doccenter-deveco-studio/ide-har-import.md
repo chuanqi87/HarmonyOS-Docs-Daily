@@ -98,7 +98,7 @@ ohpm install path/to/package.tgz
 }                                       
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/hlaxuRXjRpyxR3EzyrfHRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/FcupXv85RDScjE0Dsd8vcg/note_3.0-zh-cn.png) 
 
 代码片段中package.har为三方包文件名；"package"为引用该三方包所使用的依赖名称，建议与三方包包名，即三方包的oh-package.json5文件中的name字段保持一致。
  
@@ -137,7 +137,7 @@ ohpm install
   }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/0JFaqnOdSBuujen8y70F-w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/U0dYVkWfSjW4yMhnqyJlAg/note_3.0-zh-cn.png) 
 
 
 - 目前只支持执行当前模块或工程的oh-package.json5文件中hooks，不支持执行依赖中hooks。
@@ -150,7 +150,7 @@ ohpm install
 []()[]()
 #### 使用OpenHarmony三方库中心仓管理三方包
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/qJnhiCSfRw2qmB9OXnwODg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/sJlqubLiQuqUD8MjMyaoDQ/note_3.0-zh-cn.png) 
 
 该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
  
@@ -162,18 +162,18 @@ ohpm install
 - 在菜单栏点击Tools > OHPM Index，进入OpenHarmony三方库中心仓。
 
 - 在左侧搜索框可查询三方包名称，或点击目录树，根据分类查看不同分类下推荐的依赖包信息。选定所需要安装的三方包，点击右上角蓝色按钮Install进行安装。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/i3MVdI3tQU6OkXW0mXLEig/zh-cn_image_0000002838591593.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/t9s97kLgSeWPeLV4lLVhIA/zh-cn_image_0000002793022872.png)
  
 
 - 安装过程中，如出现下方弹窗，点击Add按钮，将OpenHarmony三方库中心仓地址添加到.ohpmrc文件中。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/muVV8z45R-WOutO8Cg8Nvg/zh-cn_image_0000002810591678.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/uMy1vPGoTmqkGMAUnSGMdw/zh-cn_image_0000002821742817.png)
  
 
 - 三方包安装完成后，在工程级oh-package.json5文件中可以看到已安装的三方包名称及版本信息，oh_modules中将同时添加该三方包。
 
-- 点击页面左上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/ONjOnFvASjSsOSmpudppYQ/zh-cn_image_0000002838711605.png)图标，展示当前已安装的三方包信息。若当前三方包非最新版本，可以点击右上角Update按钮，更新至最新版本；点击Delete按钮，可以删除当前已安装的三方包。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/7P6HHVqjTe-iW9gwc-py1w/zh-cn_image_0000002838591587.png)
+- 点击页面左上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/zbrJEMZSRaSidFrMEPw8OQ/zh-cn_image_0000002821822819.png)图标，展示当前已安装的三方包信息。若当前三方包非最新版本，可以点击右上角Update按钮，更新至最新版本；点击Delete按钮，可以删除当前已安装的三方包。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/YzlMk-QvShKp0J-GmD1j0Q/zh-cn_image_0000002821822825.png)
  
 
 - 若对于已使用的三方包依赖存在推荐的同类三方包，可点击编辑界面中黄色灯泡图标，在弹框中选择Replace selected with recommended library，将当前依赖替换为推荐的三方包依赖；或选择Replace all with recommended libraries，一键替换当前文件中所有同类推荐三方包。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/pqZbOqVISVW4CtxXjx917Q/zh-cn_image_0000002810431674.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/8baPRiKqRUOtdqeI43Xj2A/zh-cn_image_0000002793022876.png)

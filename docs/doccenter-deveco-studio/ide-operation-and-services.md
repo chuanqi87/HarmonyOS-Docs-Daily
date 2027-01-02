@@ -17,11 +17,11 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 
 在DevEco Studio菜单栏点击View > Tool Windows > Operation Analyzer，进入运维服务页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/mM1Ph9m2RC6Nn-nMc1KKVg/zh-cn_image_0000002838591145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/y-eBt_-xSjGE8-oGuzC1Nw/zh-cn_image_0000002821743765.png)
  
 点击Add account按钮，登录华为账号并授权后，可以查看当前账号下应用异常情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/pA21gRvGT42Si33u2U9k2g/zh-cn_image_0000002810431250.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/g2uISVx6R86FIw9KZx0HtQ/zh-cn_image_0000002821743737.png)
  
 当前页面共分为两个部分。页面左侧为菜单栏，右侧为数据内容展示区：
  
@@ -53,7 +53,7 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/2V6KY7wTTQ-a1jeLLMBd1g/zh-cn_image_0000002838711161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/JAi0RXkAROi2Gpiz3l8Ldg/zh-cn_image_0000002821823743.png)
  
  
 []()[]()
@@ -83,31 +83,31 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 - 7号区域：展示崩溃事件详情页，请查看下文说明。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/F5deA_okQwGS2F6La38dyA/zh-cn_image_0000002838591133.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/U96B1BxOQRa0ojZ9e0GXDA/zh-cn_image_0000002821743769.png)
  
 
 - Stack Info：展示崩溃的堆栈日志信息，支持堆栈还原，并可跳转到具体的代码行查找问题。
 
 - Raw Stack：展示崩溃的原始堆栈信息，其中蓝色圆点代表系统栈，绿色圆点代表应用栈。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/g4z3Ou9tT7i4YWiC7t1a6Q/zh-cn_image_0000002810431212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/nqpdWwxJR9uXZhz0FlSggQ/zh-cn_image_0000002792863826.png)
  
 
 - []()[]()Symbolicated Stack：展示还原后的堆栈信息，堆栈还原需要先关联本地符号表或将符号表上传到云端进行解析，上传后符号表信息会在Symbol Table页签中显示。关联本地符号表或上传到云端成功解析还原后，如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/he0Mrp_vSwii9SNElBGNog/zh-cn_image_0000002810591232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/rBFFF1p0QPWtfgMqdQJ1sg/zh-cn_image_0000002793023796.png)
  
 堆栈还原后，点击右上角的Select related project，关联堆栈对应的工程，即可通过堆栈中的超链接跳转到对应的源码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/_eaLMD6yQMeOSiVU1wpszA/zh-cn_image_0000002810591238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/JJmLV6pdR9CzTtL9hR1mSA/zh-cn_image_0000002792863836.png)
  
 
  
 
 - Context Data：崩溃的现场数据，展示栈地址空间、寄存器信息、FD信息、页面跟踪信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/rGubPoGrS_KjT2lEIdyi1A/zh-cn_image_0000002838591127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/6ac0Q7oVQsi1GYUgtJ5I4A/zh-cn_image_0000002821823753.png)
  
 
 - Symbol Table：展示云端的符号表和本地关联的符号表信息，此处也支持上传符号表到云端和关联本地符号表。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/V_RoP4ykSYu3nP3pj0jhLw/zh-cn_image_0000002838591137.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/uaP_CXlYSnCSMcCX8ZaI1A/zh-cn_image_0000002821743767.png)
  
 
  
@@ -133,11 +133,11 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 - 8号区域：展示故障日志的所有信息。支持[上传符号表](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app#section4486164416341)后将现有堆栈信息还原为源码的堆栈。该功能从DevEco Studio 5.1.0 Release版本开始支持。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/R3t8cN-VTjCCbzYJWFjRVA/zh-cn_image_0000002810431216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/XEZKItjMQ8mot3DDku96Jw/zh-cn_image_0000002792863846.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/o6D_u8qaRimRVmYBLVsY5g/zh-cn_image_0000002838591139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/nFmY07gpSImO23O5ZaOjGg/zh-cn_image_0000002793023798.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/_kkQsBFRQEyYAu40rAIrGw/zh-cn_image_0000002810591208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/9XjNFLFTQI661MBI5YmyoQ/zh-cn_image_0000002821743755.png)
  
  
 []()[]()
@@ -161,21 +161,21 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 - 7号区域：展示内存泄漏事件详情页，请查看下文说明。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/wWDO-GVfQqGN1EtWN3J_Og/zh-cn_image_0000002810431218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/EF1XphxcTq2SXf9R3ggWTA/zh-cn_image_0000002792863842.png)
  
 
 - Stack Info：展示内存泄漏事件的堆栈信息，其中蓝色圆点代表系统栈，绿色圆点代表应用栈。支持堆栈还原，并可跳转到具体的代码行查找问题，具体操作方式请参考[Crash堆栈还原](#li37692225178)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HaNB-y7LTzGqqhysbSTyvg/zh-cn_image_0000002810431228.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/1at99HptQeOzSbH7RUxBMA/zh-cn_image_0000002821743761.png)
  
 
  
 
 - Context Data：内存溢出的现场数据，展示页面跟踪信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/CkrOg67OSzqh3AjMV2Guug/zh-cn_image_0000002810431224.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/RKnekYy0TgeOj-NIZYkf3w/zh-cn_image_0000002793023816.png)
  
 
 - Symbol Table：展示云端的符号表和本地关联的符号表信息，此处也支持上传符号表到云端和关联本地符号表。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/E-QHpd3lSC2OTJtEYgs6hQ/zh-cn_image_0000002838591129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/8ZfwTr_qRpWblDNJ-cwbSw/zh-cn_image_0000002792863866.png)
  
 
  
@@ -201,25 +201,25 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 - 7号区域：展示应用冻屏事件详情页，请查看下文说明。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/tjLSxjvlTzqqgg_1yoc2vA/zh-cn_image_0000002838591123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/fRjuoMoST66gixChGRXL4A/zh-cn_image_0000002821743731.png)
  
 不同的冻屏类型对应的详情页存在差异，此处以THREAD_BLOCK_6S为例。
  
 
 - Evidence Chain：展示该应用冻屏事件的证据链信息，包括3s和6s的主线程堆栈信息，其中蓝色圆点代表系统栈，绿色圆点代表应用栈。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/NDwCcCr1Ru2chSSScq7EUA/zh-cn_image_0000002838711163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ac5Nky-rQD2sUacVR9cbDg/zh-cn_image_0000002821823763.png)
  
 
 - Context Data：展示该应用冻屏事件的现场数据信息，包括堆栈信息（原始堆栈和还原堆栈，堆栈还原方法请参考[Crash堆栈还原](#li37692225178)）、CPU信息、内存信息、热档位信息、页面跟踪信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/o5VkIvwTTuyZM_52ai9zmg/zh-cn_image_0000002838591141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/fmYe0koPQ-qJ4Dove9C-lQ/zh-cn_image_0000002792863852.png)
  
 
 - Sampled Stack Logs：展示该应用冻屏事件的采样栈日志信息，包括原始堆栈和还原堆栈。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/5IZtVyz2R2ysRDJEXgl3jw/zh-cn_image_0000002810431246.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/GgjQnQCGSzmzG8sp2ie_Uw/zh-cn_image_0000002821823739.png)
  
 
 - Symbol Table：展示云端的符号表和本地关联的符号表信息，此处也支持上传符号表到云端和关联本地符号表。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/toqfPLkgQviiADnJ0ij0QA/zh-cn_image_0000002838711145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/LIWmN5wETXeoEX6auEpv5Q/zh-cn_image_0000002792863864.png)
  
 
  
@@ -245,7 +245,7 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 - 7号区域：展示资源泄漏事件详情页，请查看下文说明。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/5LyBjzjHTH20wkoarP17oQ/zh-cn_image_0000002810591240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/D0deEpkNSeeEXpM4ZbGuUw/zh-cn_image_0000002792863854.png)
  
 不同的泄漏类型对应的详情页存在差异，此处以RSS_LEAK为例。
  
@@ -253,27 +253,27 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
 - Evidence Chain：展示该资源泄漏事件的证据链信息，包括主泄漏堆块和次泄漏堆块，每个泄漏堆块下又包含主泄漏方法和次泄漏方法。每个泄漏方法下会显示堆栈分配详情、堆栈树分配、火焰树、原始/还原堆栈。
 堆栈分配详情：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/HAbbxlpLTPu4raQBeM56xg/zh-cn_image_0000002810591236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/-c8fyVn2Rtaw-3l4WwKkcg/zh-cn_image_0000002793023790.png)
  
 堆栈树分配：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/mrpjpktmQq-Z9t-GCX8Egw/zh-cn_image_0000002838591165.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/knL3t8T7ToSgORlH1sjwzg/zh-cn_image_0000002793023802.png)
  
 火焰树：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/VQ9w47qCQLqkFuYFlgqU0w/zh-cn_image_0000002810431226.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/JszACl1SRPaq8IVS5FjMMQ/zh-cn_image_0000002793023814.png)
  
 原始/还原堆栈（堆栈还原方法请参考[Crash堆栈还原](#li37692225178)）：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/KKz1f1DcR3SMHI6QwEyM7g/zh-cn_image_0000002838711169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/N2DtbkcZTrORAVSpcnPWog/zh-cn_image_0000002792863832.png)
  
 
 - Context Data：展示该资源泄漏事件的现场数据信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/RG3cwgnRTQuS91k2EsldLQ/zh-cn_image_0000002838591121.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/SOFm0GbAQRKz0EdOrlQSqw/zh-cn_image_0000002792863862.png)
  
 
 - Symbol Table：展示云端的符号表和本地关联的符号表信息，此处也支持上传符号表到云端和关联本地符号表。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/vtjigiUHSWSj7qtp5L-jBQ/zh-cn_image_0000002810591218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/WvpOtlQQTkWGaxp4cc16Fg/zh-cn_image_0000002821823749.png)
  
 
  
@@ -291,9 +291,9 @@ DevEco Studio支持对已发布上架的应用在使用过程中出现的崩溃�
  
 2号区域：通过柱状图展示不同维度在所有的崩溃异常中的占比。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VtbAA9UXStWjvR6vxDPggA/zh-cn_image_0000002838591159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ki198K0nTeavMuXwarH5rw/zh-cn_image_0000002821823737.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/TeEiCqvHR9C29RptJTH6HQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/rFsuGhbeTwS2fuhFDnAtCQ/note_3.0-zh-cn.png) 
 
 ProcessKill将通过柱状图和饼图联动，点击柱状图，通过饼图展示具体某个时间段的ProcessKill的类型分布。
  
@@ -317,7 +317,7 @@ ProcessKill将通过柱状图和饼图联动，点击柱状图，通过饼图展
  
 2号区域：按照Page，Scenes两个维度展示丢帧异常率TOP N的页面或者场景。点击饼图上的某个区域，将展示具体页面或者场景的连续丢帧率情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nE0yIKwhQJSJkhGtwcNQsA/zh-cn_image_0000002810431252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/btuRmz_GQb2y1xQsMpEgww/zh-cn_image_0000002793023808.png)
  
  
 []()[]()
@@ -349,7 +349,7 @@ ProcessKill将通过柱状图和饼图联动，点击柱状图，通过饼图展
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/J_VJIamhSM2oCzuhaqGkRQ/zh-cn_image_0000002810431232.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/T499dV9cQ0C67sdWOMCwkw/zh-cn_image_0000002838711167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/CD6v2KZzRG64T9bX-oIO0w/zh-cn_image_0000002793023810.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/YqN6REsjRlWtS_gNsJeH-Q/zh-cn_image_0000002821823767.png)
  
  
 []()[]()
@@ -363,4 +363,4 @@ ProcessKill将通过柱状图和饼图联动，点击柱状图，通过饼图展
  
 3号区域：展示后台能耗和耗电时长随Top 5设备器件分布情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/wog496LbQhGr0b7JB344Uw/zh-cn_image_0000002838591163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/n70WYTrfRHyU_IAkON8YzA/zh-cn_image_0000002793023806.png)

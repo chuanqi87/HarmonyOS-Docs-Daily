@@ -338,4 +338,4 @@ struct VideoShow {
 
 Q：当加载数据量较大时，Swiper组件会出现加载缓慢、丢帧的问题，该如何优化？
  
-A：可以为LazyForEach懒加载设置[cachedCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#cachedcount8)来指定缓存数量，或者使用[@Reusable](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-reusable)复用组件，具体实现可参考：[Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper_high_performance_development_guide)。
+A：可以为LazyForEach懒加载设置[cachedCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#cachedcount8)来指定缓存数量，或者使用[@Reusable](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-reusable)复用组件，具体实现可参考：[Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-swiper_high_performance_development_guide)。

@@ -19,7 +19,7 @@
 
 当在一段时间内应用内存没有明显增加或者在内存上涨后又逐渐回落至正常水平，则基本可以排除应用存在内存问题；反之，在一段时间内不断上涨且无回落或者内存占用明显增长超出预期，那么则可初步判断应用可能存在内存问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/qsLjaFF7QNmBJ3YlN_NkaA/zh-cn_image_0000002838711579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/wGC7FtvpR9afLb3lV6EwSw/zh-cn_image_0000002792862588.png)
  
 
 
@@ -29,25 +29,25 @@
 - 以Allocation模板为例，创建模板后，将模板中的其余泳道去除勾选，仅录制Memory泳道的数据。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/ulPX3fASTG2rYy47HeZzvg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/BZJeGf6sRaupIJ-y9rjyAw/note_3.0-zh-cn.png) 
 
 其余泳道会抓取内存分配、内存对象等数据，为避免额外开销和影响分析，建议先排除录制。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/uYtkldidToCOCT24fk4myw/zh-cn_image_0000002810591638.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/GFAt0iuKRyaR5_j7xrKHng/zh-cn_image_0000002792862580.png)
  
 
 
 
-- 点击三角按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/62m7qX7hSRecD_mh3LcQiw/zh-cn_image_0000002810591646.png)即开始录制。
+- 点击三角按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/xvImXt9lQduIe3A3GBMTqw/zh-cn_image_0000002821822489.png)即开始录制。
 
 - 录制过程中，不断在问题场景操作应用功能，放大问题便于快速定界问题点。
 
 - 点击下图中方块按钮或者左侧停止按钮结束录制。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/FL_UGJOGRW2JBWj-3UAR-A/zh-cn_image_0000002810591630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/o7dm0u-2Qb-HmiP3Y7V2Hg/zh-cn_image_0000002821742497.png)
  
 
 
@@ -57,7 +57,7 @@
 
 当Native Heap有明显的上涨，说明Native内存上可能存在内存泄漏，可以使用[Allocation模板](#section776643810160)进行下一步分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/gqSgd-2BS96OzuuczKQ-jw/zh-cn_image_0000002838711567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/GLfQrDqxTuW2nuzUIoE4Zg/zh-cn_image_0000002793022552.png)
  
 
 
@@ -77,13 +77,13 @@
 - 创建模板后，点击三角按钮即开始录制。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/q3rWTK3zRl6sz2_WcbXMsQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/x86XwuMfQE2o-CqdDvyu8g/note_3.0-zh-cn.png) 
 
-如果要分析启动内存，单击Allocation任务后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/I8i1rymsT1CWjxh1nW155Q/zh-cn_image_0000002838591563.png)按钮。
+如果要分析启动内存，单击Allocation任务后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cg_-8OUHSdWh0M2b49muOw/zh-cn_image_0000002821822475.png)按钮。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/41wFghTJQN69m5VmyPO8Lw/zh-cn_image_0000002810591642.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/bjBMFaJZSp2XqfbSsGp4lQ/zh-cn_image_0000002821822471.png)
  
 
 
@@ -91,13 +91,13 @@
 - 操作应用复现问题场景，并在问题复现完成后，点击下图中方块按钮或者左侧停止按钮结束录制。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ZqjAAR4iRuW79Xki9Nl5OA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/TZ1NvforRuGecyeLzgkMWw/note_3.0-zh-cn.png) 
 
 默认使用统计模式采集数据。该模式下工具的采集性能更好、负载更低。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/DeXA9BL6QlelXdVzSui7pg/zh-cn_image_0000002838711557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/CwglHv0YQhuELXbqiTK8pA/zh-cn_image_0000002821742485.png)
  
 
 
@@ -123,7 +123,7 @@
 - Created & Released：在框选范围的起点之后分配的，且在框选范围的终点之前已经释放的内存数据。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/AZZDZn_TRLSG3einFMYjMQ/zh-cn_image_0000002838711571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/p8zld7C8TiWZAsHaM-aOlw/zh-cn_image_0000002793022542.png)
  
 
 
@@ -131,7 +131,7 @@
 - 切换到“Call Trees”页签，该部分数据展示了详细的内存分配栈信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/mMG1A2qLSzq0B63GveswjQ/zh-cn_image_0000002810431654.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/8kEoBKr-RnuUah3TZOvI9Q/zh-cn_image_0000002821742491.png)
  
 
 
@@ -139,7 +139,7 @@
 - 优先在内存分配栈信息中寻找与业务代码强相关的Symbol Name，即Category中为亮色。从上图中看，主要泄漏点在业务代码侧，需要结合业务代码进行分析。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Hsp1jzR3QYy2fLBgGWuuyA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/YGiQ5fmpRu-mmYN_SZPuQA/note_3.0-zh-cn.png) 
 
 
 - Category中亮色代表开发者调用栈，灰色代表系统调用栈。
@@ -169,13 +169,13 @@
 - 创建模板后，点击三角按钮即开始录制。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/UDWAAUOWRyu4-_N5CzLiAw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/JzXVFmcqSByCZK-3qErHPg/note_3.0-zh-cn.png) 
 
-如果要分析启动内存，单击Allocation任务后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/8vmA7RCZQvK_0LbV3Pviyg/zh-cn_image_0000002810591634.png)按钮。
+如果要分析启动内存，单击Allocation任务后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Fp3W7OsLQvuTkFyWeR5FFg/zh-cn_image_0000002792862570.png)按钮。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/oReNgqbHRKyjwcYn-evyxQ/zh-cn_image_0000002838591567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/yIS7wJ7RS0C9GAfQYzjI9A/zh-cn_image_0000002792862568.png)
  
 
 
@@ -183,13 +183,13 @@
 - 操作应用复现问题场景，并在问题复现完成后，点击下图中方块按钮或者左侧停止按钮结束录制。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/eQ6achfURZC0za2iaATJhg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/C9eJOSybR8evkYZ8yb8fFQ/note_3.0-zh-cn.png) 
 
 默认使用统计模式采集数据。该模式下工具的采集性能更好、负载更低。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/AwURhRY4TZOlzxq-ZIuFiA/zh-cn_image_0000002838711559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/3-CQqFtVQ4ShHaWbkfOj9Q/zh-cn_image_0000002792862576.png)
  
 
 
@@ -215,7 +215,7 @@
 - Created & Released：在框选范围的起点之后分配的，且在框选范围的终点之前已经释放的内存数据。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Al6lAsnKQUOxptKjbcx1tA/zh-cn_image_0000002838711563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/hW6rLTT7TPyDYWC08SNFfA/zh-cn_image_0000002821742489.png)
  
 
 
@@ -223,7 +223,7 @@
 - 切换到“Call Trees”页签，该部分数据展示了详细的内存分配栈信息，同样需要选择Created & Existing。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/I5XKrJRIQjKcOK4e7OppIA/zh-cn_image_0000002810431648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/tyDtwkmtTNGgiXxmBlwOrA/zh-cn_image_0000002792862582.png)
  
 
 
@@ -231,7 +231,7 @@
 - 优先在内存分配栈信息中寻找与业务代码强相关的Symbol Name，即Category中为亮色。从上图中看，主要泄漏点在业务代码侧，需要结合业务代码进行分析。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/PpbXArhkQdesIJN4z37-WA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ufLydg0ZQ4WhOaqsbPRGBA/note_3.0-zh-cn.png) 
 
 
 - Category中亮色代表开发者调用栈，灰色代表系统调用栈。

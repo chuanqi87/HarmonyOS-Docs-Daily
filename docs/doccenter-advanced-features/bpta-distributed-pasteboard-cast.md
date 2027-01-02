@@ -10,12 +10,12 @@
  
 当开发者正在开发一款浏览器类应用，或是备忘录、笔记、邮件等富文本编辑类应用时，均可接入跨设备剪贴板，提升用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/71pK4K0CQcKJ_pwgz2r5ZA/zh-cn_image_0000002838707067.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7JgKljyETWq9bG4Uu7LqHQ/en-us_image_0000003600081965.gif)
   
 []()[]()
 #### 运作机制
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/GCU9mefLSxqz93a5yAJj8g/zh-cn_image_0000002810427140.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/AajsEWY8TCuj3iwT-djwFA/en-us_image_0000003600141912.png)
  
 
 - 
@@ -87,7 +87,7 @@
 []()[]()
 #### 开发示例
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/5nzCNOqOTqOUVPfcJqJ8rw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/_skfEWGJScKcroNAC8bD5w/note_3.0-en-us.png) 
  
 跨设备复制的数据两分钟内有效。
   

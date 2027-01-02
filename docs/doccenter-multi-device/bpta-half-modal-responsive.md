@@ -96,14 +96,12 @@
 #### [h2]场景描述
 
 购物场景中，用户浏览商品详情后，单击底部的【加入购物车】按钮拉起加购半模态弹窗。在横向断点为sm的窗口上，加购弹窗以底部弹窗样式呈现，自下而上滑出。在横向断点为md及以上的窗口上，同样的加购弹窗以居中弹窗样式呈现，如下表所示：
-  
-
  
- | 横向断点  | sm  | md  | lg  | xl 
+<table>
  
- | 弹窗样式  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/bNCXZvVWQyak2gp1jwo0FQ/zh-cn_image_0000002838551185.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/WL264Py2SNCR_mvVoLxbzA/zh-cn_image_0000002810391268.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/MBUs1EodSWqcAVqrCZcCPg/zh-cn_image_0000002838551193.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/t0qHEJrTR3yISYfqnEZQ_w/zh-cn_image_0000002810391262.png) 
-  
+<tr>横向断点smmdlgxl
  
+<tr>弹窗样式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/LXyx8RPQTkGaXTszHRbOYA/en-us_image_0000003600081628.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Dt6qTf5FTGKQFLdeOHp0Ig/en-us_image_0000003600141575.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/SYn6cahjTsGqp-SeVb34cw/en-us_image_0000003600201117.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/WdEB0ajpRPixxN3nEFHD5Q/en-us_image_0000003600081629.png)
  
   
 []()[]()
@@ -137,14 +135,12 @@
 #### [h2]场景描述
 
 日历场景中，用户单击右上角的【+】按钮，打开新建日程半模态弹窗。在横向断点为sm的窗口上，新建日程弹窗以底部弹窗样式呈现。在横向断点为md及以上的窗口上，弹窗以跟手弹窗样式呈现，锚定在【+】按钮下方。如下表所示：
-  
-
  
- | 横向断点  | sm  | md  | lg  | xl 
+<table>
  
- | 弹窗样式  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/287x4G7yTFe3kcBLY9VCUg/zh-cn_image_0000002810551272.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/eaG2wlCCSK2rfba95xqieQ/zh-cn_image_0000002838551191.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/4b4iO3paSLOixgeDBlfsmA/zh-cn_image_0000002838671205.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/BjSWvrjxSpmv37Lwd19xCw/zh-cn_image_0000002838671203.png) 
-  
+<tr>横向断点smmdlgxl
  
+<tr>弹窗样式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/KMqESH68Q1yj2LuDjQhwMw/en-us_image_0000003600141576.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/RHwILoBMSRa4sbrQzs5ExA/en-us_image_0000003600201118.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/CVWVcTlQTTSXIKOAZCf3Rg/en-us_image_0000003600081630.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/kcXUzwK9QWma2xhF9CPhOw/en-us_image_0000003600141577.png)
  
   
 []()[]()

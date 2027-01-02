@@ -21,7 +21,7 @@
 
 多线程下载是一种通过同时开启多个线程，并行下载文件不同部分的文件传输特性，能够充分利用带宽资源，显著提升下载速度，尤其适用于下载大文件或在网络带宽受限的环境下下载文件。其核心原理是将文件分割为多个小块，由多个线程同时下载这些部分，并发写入到本地文件中，从而实现高效、稳定的下载。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/STsWNXjURlCLwqkwTlDvwA/zh-cn_image_0000002810605418.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/GOGNEdD1Qfa31qhXd5WqIw/en-us_image_0000003600141437.png)
  
   
 []()[]()
@@ -57,7 +57,7 @@ SFFT使用TaskPool的[taskpool.execute()](https://developer.huawei.com/consumer/
 []()[]()
 #### [h2]开发步骤
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/hMB3YyLGR7qONvXKwZe93Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/OPEiaSgPQlS5wU5apPn4eQ/note_3.0-en-us.png) 
  
 SFFT三方库使用RCP发送HTTP请求，因此使用了以下权限。权限设置详情参考[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/remote-communication-preparations)。
   
@@ -92,7 +92,7 @@ let downloadConfig: DownloadConfig = {
   url: this.url, // URL of the remote file.
   fileName: this.fileName, // Local file name.
   concurrency: this.concurrency, // Number of download threads. The value is an integer ranging from 1 to 8.
-// ...
+  // ...
 };
 // Create a download task, with downloadListener specified as an optional callback.
 const downloadTask = DownloadManager.getInstance().createDownloadTask(downloadConfig, downloadListener);
@@ -117,7 +117,7 @@ await this.downloadInstance?.start(); // Enable multi-threaded download.
 
 当使用SFFT进行大文件多线程下载时，下载速率相比于单线程下的普通下载，可以得到明显地提升。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/j9S-xHp_RYCxoKcE5TdF9A/zh-cn_image_0000002810445440.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/3Y5Ew0sCQIuAwSKlTpyHkQ/en-us_image_0000003600199979.gif)
  
   
 []()[]()
@@ -129,7 +129,7 @@ await this.downloadInstance?.start(); // Enable multi-threaded download.
 
 分片上传是一种将本地大文件分成多个小块（分片）后，分别上传的特性，可提升传输效率并减少网络波动的影响。若某个分片上传失败，只需重传该分片，无需重新上传整个文件。结合断点续传技术，即使传输被中断也能继续上传，确保上传过程的稳定性，特别适合复杂的网络环境。分片上传需要服务端支持将多个小文件合并成完整文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/cJuvZL7mSgCUOVUyoVmATg/zh-cn_image_0000002838605337.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/vP3I5W7DSm-FnICmcvGKkA/en-us_image_0000003600081491.png)
  
   
 []()[]()
@@ -200,7 +200,7 @@ await this.uploadInstance?.start(); // Enable chunk upload.
 
 当使用SFFT进行大文件分片上传时，上传速率相比于不使用分片上传，可以得到明显地提升。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/qOm7nHsjSv22UULB4soI5w/zh-cn_image_0000002838725343.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/2wG0qfIJRW6hKz2dme4vmw/en-us_image_0000003600141438.gif)
  
   
 []()[]()
@@ -222,7 +222,7 @@ await this.uploadInstance?.start(); // Enable chunk upload.
  
 在SFFT中，断点续下基于上述多线程下载原理，结合关系型数据库[@ohos.data.relationalStore (关系型数据库)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-relationalstore)实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/A-GD9pEhSPeZptUk8fQaTQ/zh-cn_image_0000002810605420.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/lsY5bWS_TxyjLPOAkbvqEQ/en-us_image_0000003600199980.png)
  
 当使用断点续下时：
  
@@ -248,7 +248,7 @@ await this.uploadInstance?.start(); // Enable chunk upload.
  
 在SFFT中，断点续传基于上述分片上传原理，结合RDB实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/sOxBnpjbQFC5ZRXeUi2tjA/zh-cn_image_0000002810445442.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/MZ0SBkdARVeSrlF10TyCoQ/en-us_image_0000003600081492.png)
  
 当使用断点续传时：
  
@@ -332,7 +332,7 @@ await this.uploadInstance?.resume(); // Resume the upload.
 []()[]()
 #### [h2]实现效果
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/TTIjoFZfSJKveSaxXJIhPw/zh-cn_image_0000002838605339.gif) | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ungVtOcqS7uSqOLkhgQ7vg/zh-cn_image_0000002838725345.gif) |
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Or_AmXMyQBqUR4DppH63Tg/en-us_image_0000003600141439.gif) | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/_3a6XgSsT26bvg5RHbP_ig/en-us_image_0000003600199981.gif) |
  
   
 []()[]()
@@ -395,7 +395,7 @@ this.downloadInstance = downloadTask;
 
 当使用SFFT进行大文件传输时，应用能在网络条件恢复时自动重新连接。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Tz75Z2b2TgiYGkRwmSrbkg/zh-cn_image_0000002810605422.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/s1VThuOpQr-2YzfIsHpBVA/en-us_image_0000003600081493.gif)
  
   
 []()[]()

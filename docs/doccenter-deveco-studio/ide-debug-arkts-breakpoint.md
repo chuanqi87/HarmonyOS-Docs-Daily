@@ -21,21 +21,21 @@ DevEco Studio ArkTS代码调试支持行断点、日志断点等多种类型的�
 
 当设置断点时，相应的代码行旁边会出现一个红点，如图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/t8yYKeGSQRyNFbbfY8Xerg/zh-cn_image_0000002810591288.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/cEI-iA87S06rY-zAKNRrIg/zh-cn_image_0000002793023456.png)
  
 在设置的断点红点处，单击鼠标右键，在Condition中可以设置条件断点，此类断点仅在满足特定条件时暂停应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/2IQHS759QGSFKfCbcyNBQQ/zh-cn_image_0000002810591302.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/D8auFetPQ--Aw2wcmb182g/zh-cn_image_0000002793023462.png)
  
 
 
 
-- 点击Debug图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/BV8teCraRW6BTYGqTIpF4Q/zh-cn_image_0000002810431310.png)，开始调试。如果您的应用已经在运行，请点击Attach Debugger to Process图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/XgN78iedT9eoHKmCZxyE3g/zh-cn_image_0000002838711223.png)。
+- 点击Debug图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/3jS6THTzR3miymXAq07tOw/zh-cn_image_0000002821823399.png)，开始调试。如果您的应用已经在运行，请点击Attach Debugger to Process图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/7mpWrGp0Sg2x9ldb0IamhQ/zh-cn_image_0000002793023452.png)。
 
 
 当应用运行到断点处，会在断点处停住，并高亮显示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kF4NTIUrSZKc9IHUzqJaig/zh-cn_image_0000002838591207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/xuIUwqpOQq6gMwIb5o8jew/zh-cn_image_0000002793023458.png)
  
 
 
@@ -55,7 +55,7 @@ DevEco Studio ArkTS代码调试支持行断点、日志断点等多种类型的�
 - 勾选Evaluate and log，并添加表达式，程序运行到断点时，打印表达式的值。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/NhNkXfTgTAuhjoo8OAhnwg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/5y2vnbodSvCPYXR05zdKvQ/note_3.0-zh-cn.png) 
 
 未勾选Enable的断点不会打印日志，未勾选Suspend execution的断点会打印日志，不满足所设置的Condition的断点不会打印日志。
  
@@ -77,9 +77,9 @@ DevEco Studio ArkTS代码调试支持行断点、日志断点等多种类型的�
  
 在[BreakPoints](#section168791742202819)中，点击+ > ArkTS Symbolic Breakpoints，在弹出窗口中填写函数名，添加函数断点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/_DTFfe44SmGfT5Vo-4NbXQ/zh-cn_image_0000002838711217.png)       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Dr8BUGcHSZmjLraUyUwmwQ/zh-cn_image_0000002838591221.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/mlIx6XcMSrWQukwN1tkgPw/zh-cn_image_0000002821743387.png)       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/MfFHDKMdR9KguWY8Ylp9TQ/zh-cn_image_0000002821743383.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/k_jEAtnOTnuACVch5WHprA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/P6vprbT6R6upAsz_W9gg6A/note_3.0-zh-cn.png) 
 
 DevEco Studio 6.0.1 Release及以下版本，调试过程中如果命中在C++断点，则无法添加和移除ArkTS函数断点，6.0.2 Beta1及以上版本，支持添加和移除。
  
@@ -93,11 +93,11 @@ DevEco Studio 6.0.1 Release及以下版本，调试过程中如果命中在C++�
  
 在[BreakPoints](#section168791742202819)中，勾选ArkTS/JS Exception Breakpoints，开启异常断点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/E_pi_ZCuTCeNi0QrD-KvuQ/zh-cn_image_0000002838591215.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/TKj9rTnHQbOcx1cTvUrbFw/zh-cn_image_0000002821823395.png)
  
-当调试应用程序中出现异常时，会在异常处高亮，并且代码左侧有![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/syp0L1hfQJ2bdLtio0h7gw/zh-cn_image_0000002810591294.png)标志，并展示当前Frames和Variable，以及错误信息。
+当调试应用程序中出现异常时，会在异常处高亮，并且代码左侧有![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/_OV5MmkFSCmHp3oZmC085A/zh-cn_image_0000002821823407.png)标志，并展示当前Frames和Variable，以及错误信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/eZj3rtshTzKPDN1Hpz3Y5g/zh-cn_image_0000002810591304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mKqwPhGvTjKVBd0N_658Uw/zh-cn_image_0000002821823389.png)
  
  
 []()[]()
@@ -105,6 +105,6 @@ DevEco Studio 6.0.1 Release及以下版本，调试过程中如果命中在C++�
 
 在设置的程序断点红点处，单击鼠标右键。然后单击More或按快捷键Ctrl+Shift+F8（macOS为Shift+Command+F8），可以管理断点。
  
-或者在“Debug”窗口中点击View Breakpoints 图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/IiAECwOzRn-Kt_29x5tIvw/zh-cn_image_0000002838591213.png)。
+或者在“Debug”窗口中点击View Breakpoints 图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ALmbdLAHTrq8Morb0YfweA/zh-cn_image_0000002793023444.png)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/brwNeProQIq1kzsuKNLTkA/zh-cn_image_0000002810591286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/mNzZx3cPRlWjHKuX2C1e-Q/zh-cn_image_0000002821743399.png)

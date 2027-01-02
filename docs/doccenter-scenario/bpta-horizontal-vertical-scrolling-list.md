@@ -11,7 +11,7 @@
  
 然而，当表格需要同时支持纵向和横向滚动（下文简称为双向滚动）时，单一列表组件无法满足需求。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/sRAFcM3pSmykZES5YBKb-g/zh-cn_image_0000002839126667.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/SBvGMCB1QLmo1IBP2Xpl8g/en-us_image_0000003600081852.gif)
  
 本文基于List组件和Scroller控制器，封装核心组件[DualScrollTable](https://gitcode.com/HarmonyOS_Samples/DualScrollList/blob/master/tableview/src/main/ets/components/DualScrollTable.ets)（双向滚动列表组件）。提供满足基础功能的双向滚动列表解决方案，助力开发者快速实现表格双向滚动功能。
  
@@ -59,7 +59,7 @@
  
 列表整体布局结构如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/OyuPL-PNQTqilLNAtAN8vQ/zh-cn_image_0000002811166758.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/4xKXZ4DqQgCSLIMZavDJCA/en-us_image_0000003600141799.png)
  
   
 []()[]()
@@ -93,7 +93,7 @@
 
 同步滚动时序图，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/SHdIjqFpQgy5OIbB7XtVtg/zh-cn_image_0000002839206679.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/XJSdyd1bTnC6WYptKHCjkw/en-us_image_0000003600201341.png)
  
 
 - 
@@ -604,7 +604,7 @@ private scrollToY(scroller: Scroller, yOffset: number): void {
 
 在股票行情场景中，多只股票的最新价、涨跌额、涨跌幅等指标需要横向排列展示。该场景不启用分组标题和列分割线，表格布局尺寸更紧凑。股票信息表如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/yoV1APhtTaaX9-oA3DNtsA/zh-cn_image_0000002811006774.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/w87EAr46SJ2gEZybchWAmQ/en-us_image_0000003600081853.gif)
  
   
 []()[]()
@@ -767,7 +767,7 @@ struct StockInfoTable {
  
 左侧参数名称与右侧数据行纵向同步滚动，顶部车型名称与底部数据列横向同步滚动。汽车参数表如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Jo2xCVopSrKH4iM9yBWPDA/zh-cn_image_0000002839126669.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/-HGG9A5IS--K1pk4d9z6lg/en-us_image_0000003600141800.gif)
  
   
 []()[]()
@@ -886,7 +886,7 @@ struct CarSpecTable {
  
 本示例通过Frame分析结果显示，卡顿帧数为0，滚动过程流畅，无卡顿或掉帧现象。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/QFsr3i8cS4-sBs2WqT_2Eg/zh-cn_image_0000002811166760.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/aHbFY8s-Sp2kMIRTlnGzzw/en-us_image_0000003600201342.png)
  
   
 []()[]()

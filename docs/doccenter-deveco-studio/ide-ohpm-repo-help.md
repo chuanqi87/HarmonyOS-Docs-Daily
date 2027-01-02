@@ -47,4 +47,4 @@ ohpm-repo -h
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/81Hd6IZgQ4OSDA1ZJRcsbA/zh-cn_image_0000002810589968.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/sHEesfUCTdiq6aa5oy6dgQ/zh-cn_image_0000002821743423.png)

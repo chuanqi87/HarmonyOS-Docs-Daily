@@ -61,7 +61,7 @@ Main handler dump end time: 2026-02-04 11:29:31.124
  
 trace分析如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Dn4N8qtxToCMsmEH68Cihg/zh-cn_image_0000002838671245.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/j0cNXJ6BSnCCLHTc__Ln2w/en-us_image_0000003600201764.png)
  
 在业务代码中搜索任务名称，可确定抛出任务过多的位置，从而减少抛出此类任务的数量。
  
@@ -91,7 +91,7 @@ trace分析如下图所示：
 
 本案例通过构造一个可以触发耗时JS操作的应用来进行问题说明。案例如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ylHRSuTETZavCTPr8NNfqQ/zh-cn_image_0000002810551314.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Q2gAY-QzRFiYMvzwecZFTw/en-us_image_0000003600082276.png)
  
 问题现象
  
@@ -99,17 +99,17 @@ trace分析如下图所示：
  
 问题分析
  
-根据onRenderProcessNotResponding的回调函数，可以看到具体的JS堆栈。
+根据onRenderProcessNotResponding()的回调函数，可以看到具体的JS堆栈。
  
 ```log
 05-27 16:17:58.866   24005-24005   A03D00/com.tes..._freeze/JSAPP  com.test.js_freeze    I     onRenderProcessNotResponding: [jsStack]= startInfiniteLoop (resource://rawfile/test.html:28:9)
                                                                                                executeHeavyJS (resource://rawfile/test.html:25:9)
-                                                                                               <anonymous>:1:1, [process]=24151, [reason]=0、
+                                                                                               <anonymous>:1:1, [process]=24151, [reason]=0
 ```
  
 查看对应的JS代码可知耗时代码如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LAN9V422QlO4LFdXseTFBw/zh-cn_image_0000002810551312.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/hJIJwh8ARHKEEvfIp7gtLg/en-us_image_0000003600142223.png)
  
 排查建议
  

@@ -21,7 +21,7 @@
  
 点击Run > Edit Configurations >  Diagnostics，勾选Enhanced Error Info。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/D6jIJiz_QBeWbq2UmMLT3A/zh-cn_image_0000002838671559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TLVjkSGmRwKeZnLfppv0Bg/en-us_image_0000003600082251.png)
   
 
 - 
@@ -47,4 +47,4 @@ aa start {abilityName} {bundleName} -E
 - 
 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/LpC3b4LNQqWKFeR27ONOXw/zh-cn_image_0000002810551628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/rPrh4IrnQ0awx41ViuLi4g/en-us_image_0000003600142198.png)

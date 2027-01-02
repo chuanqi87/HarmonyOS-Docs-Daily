@@ -3,7 +3,7 @@
 []()[]()  
 # 基于Video组件播放长视频
  
-
+ 
 []()[]()
 #### 概述
 
@@ -14,40 +14,60 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 本文主要介绍以下场景的实现：
  
 
-- [基础播控](#section42611837143314)
+- 
+[基础播控](#基础播控)
+  
 
-- [视频首帧显示](#section144531238153517)
+- 
+[视频首帧显示](#视频首帧显示)
+  
 
-- [横竖屏切换和旋转感知](#section1047075173619)
+- 
+[横竖屏切换和旋转感知](#横竖屏切换和旋转感知)
+  
 
-- [跳转播放](#section15644530123614)
+- 
+[跳转播放](#跳转播放)
+  
 
-- [前台小窗播放](#section1141713610409)
+- 
+[前台小窗播放](#前台小窗播放)
+  
 
-- [点击按钮选择倍速](#section738062610377)
+- 
+[点击按钮选择倍速](#点击按钮选择倍速)
+  
 
-- [长按视频倍速](#section107981344143717)
+- 
+[长按视频倍速](#长按视频倍速)
+  
 
-- [循环播放](#section1024864191117)
+- 
+[循环播放](#循环播放)
+  
 
-- [音量设置](#section131242023153813)
+- 
+[音量设置](#音量设置)
+  
 
-- [接入播控中心](#section156851949193813)
+- 
+[接入播控中心](#接入播控中心)
+  
 
  
- 
+  
 []()[]()
 #### 基础播控
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 通过Video组件实现视频基础播放控制能力，包括播放视频、暂停播放等操作。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/A0VGrTIeT-eoaIheIX0Stw/zh-cn_image_0000002810551772.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ztHqXrwbQTihyUOx5QM-9g/en-us_image_0000003600141452.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -55,121 +75,113 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
  
 Video组件的接口和状态变化关系如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/F1pztLTSQOOl6t6QRkr6xg/zh-cn_image_0000002810551778.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ARRXTzAjSAO8xbiRM0Zw0w/en-us_image_0000003600199994.png)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 创建Video视频组件。
+- 
+创建Video视频组件。
+  
 
-- 加载视频资源：设置Video的src参数，配置视频的数据源。
+- 
+加载视频资源：设置Video的src参数，配置视频的数据源。
+  
 
-- 准备视频：通过[onPrepared()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#onprepared)事件，监听视频完成加载。
+- 
+准备视频：通过[onPrepared()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#onprepared)事件，监听视频完成加载。
+  
 
-- 创建Video控制器[VideoController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#videocontroller)。
+- 
+创建Video控制器[VideoController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#videocontroller)。
+  
 
-- 播放视频：调用VideoController的start()方法进行视频播放。
+- 
+播放视频：调用VideoController的start()方法进行视频播放。
+  
 
-- 暂停播放：调用VideoController的pause()方法暂停视频播放。
+- 
+暂停播放：调用VideoController的pause()方法暂停视频播放。
+  
 
  
 Video组件和Video控制器的基础使用请参考：[视频播放 (Video)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-video-player)。
  
- 
+  
 []()[]()
 #### 视频首帧显示
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 长视频未播放时，显示视频资源的首帧画面或特定画面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/gi9hOUCeSwa6lwbTsP16oA/zh-cn_image_0000002838551701.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ZHJD_4gBT7GVD3qXOSoznQ/en-us_image_0000003600081506.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 Video组件要实现视频未播放时显示预览画面，设置方式有如下两种：
  
 
-- 方案一：通过设置previewUri显示视频未播放时的预览画面，参数说明请参考：[VideoOptions对象说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#videooptions对象说明)。
+- 
+方案一：通过设置previewUri显示视频未播放时的预览画面，参数说明请参考：[VideoOptions对象说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#videooptions对象说明)。
+ 
 previewUri属性设置预览画面时，在视频实际播放前，系统会优先渲染previewUri指定的图像资源，将该图像作为预览图直接渲染到Video组件显示区域，避免播放启动前的黑屏或白屏状态。
- 
+  
 
-- 方案二：通过设置showFirstFrame显示视频首帧画面，参数说明请参考：[PosterOptions对象说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#posteroptions18对象说明)。
+- 
+方案二：通过设置showFirstFrame显示视频首帧画面，参数说明请参考：[PosterOptions对象说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#posteroptions18对象说明)。
+ 
 当showFirstFrame属性设置为true时（showFirstFrame的优先级高于previewUri，此时previewUri字段不生效），系统会在初始化播放器阶段异步解码视频文件，提取时间戳为0（即首帧）的视频帧数据，作为视频首帧画面显示。
+  
+
+  
+
+
+ | 实现方案  | 优点  | 缺点  | 适用场景 
+  
+ | previewUri  | 
+1. 灵活性高，可自定义图片内容，不依赖视频首帧。
  
-
-  
-
-
- | 
-实现方案
-   | 
-优点
-   | 
-缺点
-   | 
-适用场景
-  
-  
- | 
-previewUri
-   | 
-
-- 灵活性高，可自定义图片内容，不依赖视频首帧。
-
-- 通过静态图片替代视频首帧解码，减少初始化资源消耗。
-
-- 支持复用已有图片资源。
-
-   | 
-
-- 需要手动处理预览画面，代码复杂度相对较高。
-
-- 开发和维护的复杂性相对较高。
-
-- 预览图需要单独存储和加载，消耗额外存储空间。
-
-   | 
-适用于自定义视频封面、网络视频预加载优化或需缓存首帧图片的场景。
-  
+2. 通过静态图片替代视频首帧解码，减少初始化资源消耗。
  
- | 
-showFirstFrame
+3. 支持复用已有图片资源。
    | 
-
-- 简单易用，通过布尔值即可控制是否显示视频首帧。
-
-- 无需手动处理代码逻辑。
-
-- 只加载显示视频第一帧，资源占用相对较低。
-
+1. 需要手动处理预览画面，代码复杂度相对较高。
+ 
+2. 开发和维护的复杂性相对较高。
+ 
+3. 预览图需要单独存储和加载，消耗额外存储空间。
+   | 适用于自定义视频封面、网络视频预加载优化或需缓存首帧图片的场景。 
+ 
+ | showFirstFrame  | 
+1. 简单易用，通过布尔值即可控制是否显示视频首帧。
+ 
+2. 无需手动处理代码逻辑。
+ 
+3. 只加载显示视频第一帧，资源占用相对较低。
    | 
-
-- 定制性弱，无法自定义首帧画面。
-
-- 当视频第一帧为空白或黑屏时，影响用户体验。
-
-- 网络视频需等待下载完成后才能解码显示首帧。
-
-   | 
-适合本地视频，对首帧实时性要求高，且希望简化代码逻辑的场景。
-  
+1. 定制性弱，无法自定义首帧画面。
+ 
+2. 当视频第一帧为空白或黑屏时，影响用户体验。
+ 
+3. 网络视频需等待下载完成后才能解码显示首帧。
+   | 适合本地视频，对首帧实时性要求高，且希望简化代码逻辑的场景。 
   
  
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 本场景以showFirstFrame为例，设置视频未播放时显示视频首帧画面：
  
-```typescript
+```TypeScript
 Video({
   src: this.videoSrc,
   controller: this.videoController,
@@ -182,59 +194,67 @@ Video({
  
 previewUri使用示例请参考：[示例1（视频播放基础用法）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#示例1视频播放基础用法)。
  
- 
+  
 []()[]()
 #### 横竖屏切换和旋转感知
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 播放视频时，可通过点击全屏图标按钮实现全屏播放，或通过旋转设备进行横竖屏切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/2O9eg6LURVSzjGpQk3dqXw/zh-cn_image_0000002810551780.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/jUbkYWF4TLqMIXBHcKf2Bg/en-us_image_0000003600141453.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 
-- 自动旋转：在设备控制面板中取消旋转锁定，并将orientation设置为AUTO_ROTATION_RESTRICTED时，应用会跟随传感器自动旋转。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/i6HTgLvCTm6hH848uSR3SQ/note_3.0-zh-cn.png) 
-
+- 
+自动旋转：在设备控制面板中取消旋转锁定，并将orientation设置为AUTO_ROTATION_RESTRICTED时，应用会跟随传感器自动旋转。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/h9FjCaxKSJiqvTopL1YEtQ/note_3.0-en-us.png) 
+ 
 须提前打开设备的控制中心，取消旋转锁定，否则自动旋转不生效。
- 
+  
 
- 
+  
 
-- 手动切换：通过[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)设置应用的主窗口显示方向：
+- 
+手动切换：通过[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)设置应用的主窗口显示方向：
+  
 
 - USER_ROTATION_LANDSCAPE：旋转到横屏。
 
 - USER_ROTATION_PORTRAIT：旋转到竖屏。
 
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 通过传感器自动旋转：
  
 
-- 在模块级配置文件module.json5中，设置窗口显示方向[Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#orientation9)的字段值为AUTO_ROTATION_RESTRICTED。
-```json
+- 
+在模块级配置文件module.json5中，设置窗口显示方向[Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#orientation9)的字段值为AUTO_ROTATION_RESTRICTED。
+    
+```JSON5
 "orientation": "auto_rotation_restricted",
 ```
- 
+  
 
  
 手动切换：
  
 
-- 通过setPreferredOrientation()方法，设置主窗口的显示方向。
-```typescript
+- 
+通过setPreferredOrientation()方法，设置主窗口的显示方向。
+    
+```TypeScript
 public setMainWindowOrientation(orientation: window.Orientation) {
   if (!this.mainWindowClass) {
     return;
@@ -248,10 +268,12 @@ public setMainWindowOrientation(orientation: window.Orientation) {
     })
 }
 ```
- 
+  
 
-- 通过[setWindowSystemBarEnable()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowsystembarenable9)方法，设置主窗口状态栏、底部导航的可见模式。
-```typescript
+- 
+通过[setWindowSystemBarEnable()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowsystembarenable9)方法，设置主窗口状态栏、底部导航的可见模式。
+    
+```TypeScript
 // Display the status bar of the main window and the bottom navigation.
 public enableWindowSystemBar(): void {
   if (!this.mainWindowClass) {
@@ -263,8 +285,8 @@ public enableWindowSystemBar(): void {
     })
 }
 ```
- 
-```typescript
+    
+```TypeScript
 // Disable the status bar and bottom navigation of the main window.
 public disableWindowSystemBar(): void {
   if (!this.mainWindowClass) {
@@ -276,48 +298,54 @@ public disableWindowSystemBar(): void {
     })
 }
 ```
- 
+  
 
-- 点击全屏按钮，设置window.Orientation为USER_ROTATION_LANDSCAPE，并设置状态栏和底部导航区域不可见。
-```typescript
+- 
+点击全屏按钮，设置window.Orientation为USER_ROTATION_LANDSCAPE，并设置状态栏和底部导航区域不可见。
+    
+```TypeScript
 this.windowUtil.disableWindowSystemBar();
 this.windowUtil.setMainWindowOrientation(window.Orientation.USER_ROTATION_LANDSCAPE);
 ```
- 
+  
 
-- 点击缩放按钮，设置window.Orientation为USER_ROTATION_PORTRAIT，并设置显示状态栏和底部导航区域。
-```typescript
+- 
+点击缩放按钮，设置window.Orientation为USER_ROTATION_PORTRAIT，并设置显示状态栏和底部导航区域。
+    
+```TypeScript
 this.windowUtil.enableWindowSystemBar();
 this.windowUtil.setMainWindowOrientation(window.Orientation.USER_ROTATION_PORTRAIT);
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 跳转播放
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 通过点击或拖动自定义进度条，实现视频跳转至指定时间进行播放功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/hgTyLR5HSgiuAgqmipItlQ/zh-cn_image_0000002810551776.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/lc2pc5w4Rt2rgp9gm6tRFQ/en-us_image_0000003600199995.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 Video组件自带的控制栏由[controls](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#controls)属性进行控制。当controls属性设置为false时，控制栏隐藏，此时可基于[Slider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-slider)组件实现自定义播放进度条，并通过[setCurrentTime()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#setcurrenttime8)方法，指定视频播放进度，实现跳转播放。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- controls属性设置为false，禁用Video控制栏。
-```typescript
+- 
+controls属性设置为false，禁用Video控制栏。
+    
+```TypeScript
 Video({
   src: this.videoSrc,
   controller: this.videoController,
@@ -329,10 +357,12 @@ Video({
 // ...
   .controls(false)
 ```
- 
+  
 
-- 在Slider组件的[onChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-slider#onchange)事件中，调用VideoController的setCurrentTime()方法传入Slider组件进度值，并设置SeekMode（参考[SeekMode枚举说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#seekmode8枚举说明)）跳转模式为Accurate精准跳转，实现视频跳转播放。
-```typescript
+- 
+在Slider组件的[onChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-slider#onchange)事件中，调用VideoController的setCurrentTime()方法传入Slider组件进度值，并设置SeekMode（参考[SeekMode枚举说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#seekmode8枚举说明)）跳转模式为Accurate精准跳转，实现视频跳转播放。
+    
+```TypeScript
 Slider({
   value: this.currentTime,
   max: this.durationTime,
@@ -343,40 +373,42 @@ Slider({
     this.videoController.setCurrentTime(value, SeekMode.Accurate);
   })
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 前台小窗播放
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 播放视频时，向下滑动视频列表，Video组件从页面消失后，视频以小窗口模式进行播放，同时用户可以进行其它操作，提升使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/gULkcZaGS6WZy28BAJMNTQ/zh-cn_image_0000002810391772.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/8FAT9pojSEa1gfEmppIYFA/en-us_image_0000003600081507.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 Video通过自定义组件实现小窗口播放视频，通过[onWillScroll()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#onwillscroll12)计算Scroll组件在竖直方向的偏移量，当偏移量超过Video组件自身高度时，通过自定义组件实现小窗口播放视频。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Tgg8rtIsQSiQ-vd8JYJCJg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/0jc_8abmROKh0jbh_isU0w/note_3.0-en-us.png) 
+ 
 Video组件不支持视频以画中画模式播放，如需使用画中画模式，请参考基于AVPlayer播放长视频实践[画中画播放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avplayer-long-video#画中画播放)小节。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 自定义SmallWindowVideo组件，用于小窗播放视频。
-```typescript
+- 
+自定义SmallWindowVideo组件，用于小窗播放视频。
+    
+```TypeScript
 @Component
 export struct SmallWindowVideo {
   // ...
@@ -410,10 +442,12 @@ export struct SmallWindowVideo {
   }
 }
 ```
- 
+  
 
-- 在Scroll组件的onWillScroll()事件中，计算偏移量，通过偏移量判断是否显示小窗。
-```typescript
+- 
+在Scroll组件的onWillScroll()事件中，计算偏移量，通过偏移量判断是否显示小窗。
+    
+```TypeScript
 Scroll() {
   // ...
 }
@@ -422,8 +456,8 @@ Scroll() {
   this.scrollVal += yOffset;
 })
 ```
- 
-```typescript
+    
+```TypeScript
 // Play in a small window.
 if (this.scrollVal >= 240 && this.isPlaying && !this.isFullScreen) {
   SmallWindowVideo({
@@ -436,38 +470,40 @@ if (this.scrollVal >= 240 && this.isPlaying && !this.isFullScreen) {
   })
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 点击按钮选择倍速
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
-视频横屏时，通过点击按钮选择预设播放速度，实现视频倍速（1.0、1.25、1.75或2.0速度）播放。
+视频横屏时，通过点击按钮选择预设播放速度，实现视频倍速（1.0、1.25、1.75或2.0倍速）播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/zMST8Uv_Ta2pSnkgFGGqfQ/zh-cn_image_0000002838671715.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/EoP_9ucqR3ektI_12xTPrA/en-us_image_0000003600141454.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#videooptions对象说明)）设置视频播放倍速。同时，结合[Menu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-menu)组件预设视频播放速度，实现点击按钮后倍速播放视频。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 在Menu中，预设视频播放速度，并在点击事件中修改播放倍速的值。
-```typescript
+- 
+在Menu中，预设视频播放速度，并在点击事件中修改播放倍速的值。
+    
+```TypeScript
 @State curRate: PlaybackSpeed = PlaybackSpeed.Speed_Forward_1_00_X; // Playback speed.
 ```
- 
-```typescript
+    
+```TypeScript
 // Playback speed setting.
 @Builder
 SpeedMenu() {
@@ -500,10 +536,12 @@ SpeedMenu() {
   // ...
 }
 ```
- 
+  
 
-- 为Video组件配置currentProgressRate参数，并赋值为预设的播放倍速。
-```typescript
+- 
+为Video组件配置currentProgressRate参数，并赋值为预设的播放倍速。
+    
+```TypeScript
 Video({
   src: this.videoSrc,
   controller: this.videoController,
@@ -513,34 +551,36 @@ Video({
   }
 })
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 长按视频倍速
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 视频横屏时，长按屏幕可实现2倍速播放，离手后视频恢复至默认1倍速播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/xiqAxVNeRsSGYqnDcUhxOQ/zh-cn_image_0000002838671713.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/QtlhAzO7T3-fEK_N00ubZA/en-us_image_0000003600199996.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 通过绑定长按手势事件[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)，实现长按屏幕边缘视频倍速播放。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 绑定LongPressGesture长按手势事件，在[onAction()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture#onaction)方法中设置预设倍速值，在[onActionEnd()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture#onactionend)方法中，恢复初始播放速度。
-```typescript
+- 
+绑定LongPressGesture长按手势事件，在[onAction()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture#onaction)方法中设置预设倍速值，在[onActionEnd()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture#onactionend)方法中，恢复初始播放速度。
+    
+```TypeScript
 LongPressGesture({ repeat: true })
   .onAction(() => {
     this.playbackSpeed = '2.0X';
@@ -551,10 +591,12 @@ LongPressGesture({ repeat: true })
     this.curRate = PlaybackSpeed.Speed_Forward_1_00_X;
   })
 ```
- 
+  
 
-- 为Video组件配置currentProgressRate参数，并重新赋值。
-```typescript
+- 
+为Video组件配置currentProgressRate参数，并重新赋值。
+    
+```TypeScript
 Video({
   src: this.videoSrc,
   controller: this.videoController,
@@ -564,34 +606,34 @@ Video({
   }
 })
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 循环播放
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 视频播放结束后，立即重新开始播放，以实现无缝循环播放的效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/i2oeMRULTqW0IK_5b39Rcg/zh-cn_image_0000002838671711.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/GJx8_rIqQFG9ijLi15RB1Q/en-us_image_0000003600081508.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 Video组件的[loop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#loop)属性支持设置单个视频循环播放，当视频播放结束时，系统自动触发[onFinish()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-media-components-video#onfinish)回调。在回调中，播放器通过setCurrentTime(0)重置进度到起始位置，并调用start()重新播放。此过程通过VideoController控制，无需开发者手动干预。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 将Video组件的loop属性设置为true，即可实现视频无缝循环播放。
  
-```typescript
+```TypeScript
 Video({
   src: this.videoSrc,
   controller: this.videoController,
@@ -604,31 +646,33 @@ Video({
   .loop(true)
 ```
  
- 
+  
 []()[]()
 #### 音量设置
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 滑动调节音量是视频应用中的常见交互：在播放界面左侧上下滑动，即可快速调节音量，无需中断观看，从而提升用户的观看体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/IuHHoMzES92l4E9TT77-jg/zh-cn_image_0000002810391774.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/zb38U-Z3SP6NjTB1NdynyA/en-us_image_0000003600141455.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 系统音量面板AVVolumePanel（参考[@ohos.multimedia.avVolumePanel (音量面板)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avvolumepanel)）提供了展示和调节系统音量的功能，结合[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)滑动手势事件，设置滑动方向为竖直方向，当手势移动时，上滑增加音量，下滑减少音量，实现控制系统音量功能。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 创建AVVolumePanel，显示系统音量面板。
-```typescript
+- 
+创建AVVolumePanel，显示系统音量面板。
+    
+```TypeScript
 AVVolumePanel({
   volumeLevel: this.volume,
   volumeParameter: {
@@ -639,10 +683,12 @@ AVVolumePanel({
   }
 })
 ```
- 
+  
 
-- 为元素绑定PanGesture滑动手势事件，根据手势滑动距离计算并设置音量值volume。
-```typescript
+- 
+为元素绑定PanGesture滑动手势事件，根据手势滑动距离计算并设置音量值volume。
+    
+```TypeScript
 // Bind the swipe gesture event.
 PanGesture({ direction: PanDirection.Vertical })
   .onActionStart(() => {
@@ -666,34 +712,36 @@ PanGesture({ direction: PanDirection.Vertical })
     }, 1500)
   }),
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 接入播控中心
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 Video组件播放视频时，可以通过控制中心，实现视频的播放、暂停、切换视频、跳转播放、点击拉起应用等功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/-HOv7gH3SXaYj1rN1qj3zA/zh-cn_image_0000002810391764.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/wCq6r2O7Q3-JdbU_OhRabw/en-us_image_0000003600199997.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 通过AVSession Kit实现应用接入播控中心，AVSession Kit是系统提供的音视频管控服务，可用于统一管理系统中所有音视频行为，帮助开发者快速构建音视频统一展示和控制能力。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 通过[avSession.createAVSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-f#avsessioncreateavsession10)创建AVSession实例，并指定[AVSessionType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-t#avsessiontype10)为video类型。创建成功后，通过[activate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#activate10)方法激活会话。
-```typescript
+- 
+通过[avSession.createAVSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-f#avsessioncreateavsession10)创建AVSession实例，并指定[AVSessionType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-t#avsessiontype10)为video类型。创建成功后，通过[activate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#activate10)方法激活会话。
+    
+```TypeScript
 public initAVSession() {
   if (!this.context) {
     return;
@@ -707,7 +755,7 @@ public initAVSession() {
       // Activate session.
       this.avSession.activate()
         .then(() => {
-          Logger.info(TAG, `AVSession activate successed`);
+          Logger.info(TAG, `AVSession activate succeeded`);
         })
         .catch((err: BusinessError) => {
           BackgroundTaskManager.stopContinuousTask(this.context);
@@ -719,10 +767,12 @@ public initAVSession() {
     })
 }
 ```
- 
+  
 
-- 通过[setAVMetadata()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#setavmetadata10)设置会话元数据，如：媒体ID（assetId）、标题（title）、媒体时长（duration）等，从而在播控中心界面进行展示。
-```typescript
+- 
+通过[setAVMetadata()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#setavmetadata10)设置会话元数据，如：媒体ID（assetId）、标题（title）、媒体时长（duration）等，从而在播控中心界面进行展示。
+    
+```TypeScript
 public setAVMetadata(curSource: VideoInfo, duration: number) {
   if (!curSource) {
     return;
@@ -746,10 +796,12 @@ public setAVMetadata(curSource: VideoInfo, duration: number) {
   }
 }
 ```
- 
+  
 
-- 通过[setAVPlaybackState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#setavplaybackstate10)设置会话播放状态。
-```typescript
+- 
+通过[setAVPlaybackState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#setavplaybackstate10)设置会话播放状态。
+    
+```TypeScript
 // Set session playback status.
 public setAVSessionPlayState(playbackState: avSession.AVPlaybackState) {
   if (!this.avSession) {
@@ -764,10 +816,12 @@ public setAVSessionPlayState(playbackState: avSession.AVPlaybackState) {
   })
 }
 ```
- 
+  
 
-- 通过[wantAgent.getWantAgent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-wantagent#wantagentgetwantagent)创建WantAgent，并通过[setLaunchAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#setlaunchability10)设置用于被播控中心拉起的UIAbility。
-```typescript
+- 
+通过[wantAgent.getWantAgent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-wantagent#wantagentgetwantagent)创建WantAgent，并通过[setLaunchAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#setlaunchability10)设置用于被播控中心拉起的UIAbility。
+    
+```TypeScript
 public setLaunchAbility() {
   if (!this.context) {
     return;
@@ -799,10 +853,12 @@ public setLaunchAbility() {
     })
 }
 ```
- 
+  
 
-- 注册播控命令事件监听，以响应用户通过播控中心触发的操作，如：播放[on('play')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onplay10)、暂停[on('pause')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onpause10)、切换上一个视频[on('playPrevious')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onplayprevious10)、切换下一个视频[on('playNext')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onplaynext10)等。
-```typescript
+- 
+注册播控命令事件监听，以响应用户通过播控中心触发的操作，如：播放[on('play')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onplay10)、暂停[on('pause')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onpause10)、切换上一个视频[on('playPrevious')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onplayprevious10)、切换下一个视频[on('playNext')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onplaynext10)等。
+    
+```TypeScript
 // Set AVSession to listen.
 public async setAVSessionListener() {
   if (!this.avSessionController) {
@@ -824,10 +880,12 @@ public async setAVSessionListener() {
   }
 }
 ```
- 
+  
 
-- 视频播放状态需要上报播控中心。当视频状态发生改变时，通过setAVPlaybackState()向播控中心上报视频状态，实现播控中心与应用的状态同步，包括播放状态（state）、播放位置（position）、当前媒体播放时长（duration）等。
-```typescript
+- 
+视频播放状态需要上报播控中心。当视频状态发生改变时，通过setAVPlaybackState()向播控中心上报视频状态，实现播控中心与应用的状态同步，包括播放状态（state）、播放位置（position）、当前媒体播放时长（duration）等。
+    
+```TypeScript
 // Update AVSession playback status.
 updateIsPlay() {
   this.avSessionController.setAVSessionPlayState({
@@ -842,10 +900,10 @@ updateIsPlay() {
   })
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 示例代码
 

@@ -4,7 +4,7 @@
 # 接入流程
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/QgaBVAZdQfmBIqR3801ikw/zh-cn_image_0000002805988630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/B9rBI9MwSd-_T6uTwKObQQ/zh-cn_image_0000002838526985.png)
  
 接入运动健康服务主要包含以下环节：
  
@@ -26,7 +26,7 @@
 - 根据您的数据使用场景选择权限，并按[申请运动健康服务](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/health-apply-as)指引，提供申请资料和企业介绍。预计10个工作日完成权限审批。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/67S1nUgJSvqzx9OMkobSQw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/EZaIjyuwQmyM7RxZuzAW0Q/note_3.0-zh-cn.png) 
  
 
 - 

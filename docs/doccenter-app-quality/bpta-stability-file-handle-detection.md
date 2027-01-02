@@ -11,7 +11,7 @@
  
 常见的能生成句柄的系统调用有open、pipe、socket等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/GmjGBYtATZ6cvm7mHPlOaQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/i55c4VtsTDu_mAKc4CaRbQ/caution_3.0-en-us.png) 
  
 为防止句柄泄漏，请务必记得在使用完fd后，调用close方法进行关闭。
   
@@ -111,6 +111,6 @@ struct Index {
 - 
 尝试复现问题，然后点击一下上述代码对应的测试按钮，分析日志输出，看多了哪些句柄。如果句柄增加不明显，可以反复重复本步骤。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/xaG9ovCGR2qVCeS1RWPtKw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/I5N08xo9SwKDi0uu3ykpZQ/note_3.0-en-us.png) 
   
 这个演示代码只能打印出应用沙箱目录的文件路径，其他系统路径的文件因为权限问题可能会打印不出来，所以只能定位沙箱目录下文件句柄的泄漏问题。

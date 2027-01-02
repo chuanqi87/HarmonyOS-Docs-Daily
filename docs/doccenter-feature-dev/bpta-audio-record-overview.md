@@ -48,7 +48,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/xOs4g_RoTTadetCQe29vow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ZZTcMjhoS125KbV65RLgnQ/note_3.0-en-us.png) 
  
 
 - 

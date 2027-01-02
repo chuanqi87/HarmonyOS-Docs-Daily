@@ -9,12 +9,12 @@
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击“应用管理”。
 
-- 在左上角的应用列表中选择对应应用/元服务。
+- 在左上角的应用列表中选择对应HarmonyOS应用/元服务。
 
 - 左侧导航栏选择“质量和运维 > APMS >故障指标”，进入故障指标主界面
 
 - 选择“资源泄漏”页签，进入资源泄漏页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/5jWDI5z-SPyVMH-V7wmTjQ/zh-cn_image_0000002719089850.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/8S52ErHlRbCjexe-1cylpQ/zh-cn_image_0000002845251339.png)
  
 以下为资源泄漏指标图表对应的筛选条件说明：
   
@@ -36,6 +36,12 @@
 系统版本
    | 
 应用运行的系统版本
+  
+ 
+ | 
+设备类型
+   | 
+设备类型，例如：“phone”
   
  
  | 
@@ -105,12 +111,18 @@ ROM版本
 - THREAD_LEAK：线程泄漏
 
   
+ 
+ | 
+应用在前台
+   | 
+故障发生时，应用是否处于前台
+  
   
  
  
 
 - 点击右下角“展开”按钮可以展开全部的条件筛选区，点击“收起”按钮则将条件筛选区折叠为两行。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/5S5Kc38cT0CJQROvyesTmw/zh-cn_image_0000002748529753.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/kZc-k4WOQpC59Ik_oxTPPw/zh-cn_image_0000002817251572.png)
  
 
  
@@ -119,24 +131,26 @@ ROM版本
 
 资源泄漏趋势分析呈现资源泄漏数据随时间的变化情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/o6EbYEGWSV-M1PIsWAfJFA/zh-cn_image_0000002748609829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/iEM2arfjQ0mc9opdsfmxgA/zh-cn_image_0000002845211659.png)
  
 
-- 点击左上角的“泄漏率”、“泄漏次数”、“泄漏设备数”按钮，可以切换应用冻屏数据的指标计算方式。
+- 点击左上角的“泄漏率”、“泄漏次数”、“泄漏设备数”、“设备总数”按钮，可以切换应用冻屏数据的指标计算方式。
 
 - 点击右上角的“↓”，可以下载当前趋势图表的指标数据。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/b68x6EOQSMyQ4oe-bSTTQg/note_3.0-zh-cn.png) 
+
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/acNxnMICSwGWqCRqGkf7eA/note_3.0-zh-cn.png) 
 
 
 - 指标统计方式：
 
-- 泄漏率：泄漏次数 / 启动次数。
+- 泄漏率：泄漏次数 / APP启动次数。
 
 - 泄漏次数：导致闪退的MEMORY_LEAK、THREAD_LEAK、FD_LEAK故障次数。
 
 - 泄漏设备数：泄漏次数基于设备标识符（系统升级会重置）去重得到。
 
- 
+- 设备总数： 全部设备数量。
 
  
 
@@ -147,15 +161,15 @@ ROM版本
 []()[]()
 #### 版本对比
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/vVWkfs9ORM-W9KC2q4doBA/zh-cn_image_0000002719089852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/XzeMDUbWQVeqTmJVyZw1_A/zh-cn_image_0000002817091958.png)
  
 
 - 趋势图表默认开启版本对比功能，使用该功能可以对比当前版本与对比版本间的崩溃趋势变化。鼠标悬停在趋势图上时，会展示当前位置的对应时间段的对比数据与优劣化百分比。
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/_TRI8CyZRXetFS9rZHnMPw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/JFPLll7TTxSKrTUYBbEu2Q/note_3.0-zh-cn.png) 
 
 当前版本为筛选区指定的应用版本，若筛选区未选择，则为全部版本。
+ 
+
  
 
  
@@ -171,10 +185,10 @@ ROM版本
 
 资源泄漏维度分析呈现资源泄漏数据与应用版本等维度的集中分布关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/uOo_xtZ4RBKs9jhVRSNCWw/zh-cn_image_0000002748609825.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/U51_8DsBSYKGjC_UytcTyg/zh-cn_image_0000002845251681.png)
  
 
-- 维度分布图表默认展示资源泄漏的“发生次数”在“应用版本”、“系统版本”、“设备型号”三个维度上的Top5分布情况，展示对应维度值与占比。
+- 维度分布图表默认展示资源泄漏的“发生次数”在“应用版本”、“系统版本”、“设备型号”三个维度上的Top5分布情况，展示对应维度值与占比。计算逻辑为当前TOP5数据TOP5数据中的占比。
 
 - 切换右上角下拉筛选可以更新维度分布的计算依据，支持“发生次数”与“影响设备数”。
 
@@ -185,13 +199,13 @@ ROM版本
 
 资源泄漏Top问题呈现的是出现频率最高、最具代表性的故障问题集合。其展示了问题的特征ID、发生次数等基础信息，并且支持跳转查看问题分析报告。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/zn4M4tFgSLixqObZ3RumsA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/YBuoi8_7T3qH2mDlUYM4NA/note_3.0-zh-cn.png) 
 
 资源泄漏问题是将同类故障及其上报的日志文件进行聚合分析，从而形成统一的问题记录。但是，资源泄漏日志文件上报策略为半小时聚合上报一次。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Thd--FqxREKg6MwYCijb7g/zh-cn_image_0000002718929926.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Yagx9NMJQoqH7nYc_p8nrg/zh-cn_image_0000002817251916.png)
  
 
 - 点击某一问题右侧操作栏的“查看”，可以跳转“故障分析”，查看当前问题的故障分析报告。
@@ -210,7 +224,7 @@ ROM版本
  | 
 问题特征ID
    | 
-算法汇聚的某一类问题特征标识符
+基于故障类型、错误类型、故障模块维度信息进行哈希生成特征ID，用于问题聚合
   
  
  | 
@@ -228,7 +242,7 @@ ROM版本
  | 
 故障模块
    | 
-故障根因所在的函数栈栈帧
+给出问题的关键堆栈或问题原因，一般为应用的业务堆栈
   
  
  | 
@@ -261,9 +275,3 @@ ROM版本
 起止版本
    | 
 发生过此类泄漏问题的开始与结束应用版本
-  
-  
- 
- 
-
--

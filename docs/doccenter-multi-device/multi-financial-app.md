@@ -11,7 +11,7 @@
  
 当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Yc5uDzifTK6llQU2Dijtmg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/dX-b2aZoTDKB-R4q-4hnaA/note_3.0-en-us.png) 
  
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -39,7 +39,7 @@
 
 应用的UX设计可参考[金融理财类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples6-0000001793536905)的多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/7e71xazASZK6ZjX7kW4ARQ/zh-cn_image_0000002810651712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/O2sSJ7cAR6S-ekI-MDQt_w/en-us_image_0000003600081741.png)
  
   
 []()[]()
@@ -61,7 +61,7 @@
  
 
 - 
-products层：银行理财应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
+products层：银行理财应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
   
 
 - 
@@ -172,7 +172,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向断点  | sm  | md  | lg、xl 
   
- | 首页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4URoNmFpQX-uwYA_CDZHXw/zh-cn_image_0000002838651631.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/DMm2xje5QOqrgtd562vrqw/zh-cn_image_0000002838771653.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Om7rY6A-TAy3y1QJnQNDww/zh-cn_image_0000002810491722.png) 
+ | 首页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/2Tl2pHbETZ2ivzzaHtGWfA/en-us_image_0000003600141688.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/L8eBDfXzTXiVJtTTymTFhQ/en-us_image_0000003600201230.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/g6W_ZvhpQfe621DaMGzs8Q/en-us_image_0000003600081742.png) 
   
  
  
@@ -186,7 +186,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
   
  | 1  | 底部Tabs  | 使用[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)实现，通过[barfloatingstyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#barfloatingstyle)属性为页签设置悬浮样式，确保移动端底部触达优先。 
  
- | 2  | 顶部栏  | 展示城市、搜索和常用操作。结合组件的[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性，实现左侧城市在不同断点下的自适应拉伸效果。小屏下搜索功能收敛为搜索图标，中大屏展开为搜索框；左右内边距随断点变化。 
+ | 2  | 顶部栏  | 展示城市、搜索和常用操作。结合组件的[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性，实现左侧城市在不同断点下的适应性拉伸效果。小屏下搜索功能收敛为搜索图标，中大屏展开为搜索框；左右内边距随断点变化。 
  
  | 3  | 主业务快捷区  | 使用[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)横向布局，通过监听不同断点的变化，动态调整左右内边距。sm、md断点下，图标和文字纵向排布，lg、xl断点下切换为横向排布。 
  
@@ -208,7 +208,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向断点  | sm  | md  | lg、xl 
   
- | 账户总览页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/wyFZTrReREizFfi1hXfM8g/zh-cn_image_0000002810651776.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/UO4ZRl-eSk-fJuP1HicKAA/zh-cn_image_0000002838651695.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-xLNpU3TSjmVcrxR_n7zPw/zh-cn_image_0000002838771717.png) 
+ | 账户总览页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/rEWGvLQCR06jAnXa4ciPSg/en-us_image_0000003600141689.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/oY_XsRNyTMCIXFMhKFyBkA/en-us_image_0000003600201231.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/tSYPmnxRQ2K9hNClGb1TPQ/en-us_image_0000003600081743.png) 
   
  
  
@@ -262,7 +262,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向断点  | sm  | md  | lg、xl 
   
- | 理财详情页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/M_YaUOn8SZKnzAJheIRopg/zh-cn_image_0000002810491786.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/N-m0NJrrS-uuiHHBeYeBgA/zh-cn_image_0000002810651778.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/mW0Ruh_yR8uYvE0vmZphNw/zh-cn_image_0000002838651697.png) 
+ | 理财详情页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ABHBMMO7SG-rXNhp1R9gOg/en-us_image_0000003600141690.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/CP-JVdJvSdyHvQgYlGS0oA/en-us_image_0000003600201232.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/U31TqhiJSAaCj0p28HnvBA/en-us_image_0000003600081744.png) 
   
  
  
@@ -308,7 +308,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向断点  | sm  | md  | lg、xl 
   
- | 购买页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/lT4upqXSQ1SoM246kpqVZw/zh-cn_image_0000002838771719.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/i9ESC_sASSmkp5SGzD6MAw/zh-cn_image_0000002810491788.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/NsxKxXAtTU-mPDFoGBqjjw/zh-cn_image_0000002810651780.png) 
+ | 购买页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/yjHIfJZ7SeOWo7TmL76-xA/en-us_image_0000003600141691.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/i18T0Oa4SwSzRpoZ8RB85g/en-us_image_0000003600201233.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/xNqzp7ZxTcW01DvofhYtLA/en-us_image_0000003600081745.png) 
   
  
  
@@ -352,7 +352,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 银行理财应用首页主要承担业务入口、消息公告、卡片内容和财富推荐的聚合展示。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/AGurOfl4SLukOOoBaKepoA/zh-cn_image_0000002810651714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_6cTov4nSsCuZ18XMIDYNA/en-us_image_0000003600141692.png)
  
 界面开发
  
@@ -364,7 +364,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
   
  | 1  | 侧边栏  | 使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)实现。 
  
- | 2  | 顶部栏  | 展示城市、搜索和常用操作。结合组件的[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性，实现左侧城市在不同断点下的自适应拉伸效果。 
+ | 2  | 顶部栏  | 展示城市、搜索和常用操作。结合组件的[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性，实现左侧城市在不同断点下的适应性拉伸效果。 
  
  | 3  | 主业务快捷区  | 使用[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)横向布局，通过监听不同断点的变化，动态调整左右内边距。sm、md断点下，图标和文字纵向排布，lg、xl断点下切换为横向排布。 
  
@@ -382,7 +382,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 账户总览页用于展示用户总资产、昨日收益概览，及活期、投资、负债等资产模块的分区信息。根据功能设计，应用账户总览页相关内容划分为6个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WwbY4HoZSXSrN52elxy1EQ/zh-cn_image_0000002838651699.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/iu7QipvFTqGduqfpj3O71Q/en-us_image_0000003600201234.png)
  
 界面开发
  
@@ -412,7 +412,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 理财详情页用于展示单个理财产品的关键信息、交易时间线及产品亮点，并提供“关注/买入”的底部操作入口。根据功能设计，将理财详情页相关内容划分为5个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dWw6sRSFSnipbmn2FkyS1g/zh-cn_image_0000002838771721.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/M2LstK5ITF65Tr4U27LEBw/en-us_image_0000003600081746.png)
  
 界面开发
  
@@ -440,7 +440,7 @@ commons层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 购买页用于完成理财产品的申购确认，用户在此确认金额、选择付款方式并核对产品信息。根据功能设计，将购买页相关内容划分为6个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/nlQkYRAAS0WaW5pokDvxLw/zh-cn_image_0000002810491790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/X1qBDjLlQE-wyCl1YRh9WQ/en-us_image_0000003600141693.png)
  
 界面开发
  

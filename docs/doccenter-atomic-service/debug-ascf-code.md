@@ -19,7 +19,7 @@
 
 DevEco Studio提供了模拟器（Emulator），模拟器模拟了真实设备的基本功能，开发者可以更灵活、更高效地进行元服务开发和调试，提升开发体验与效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/jgetecs8RhqLa1Krp37New/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/W6xLjZ2FSGqmW7QEmwp3vQ/note_3.0-zh-cn.png) 
  
 
 - 需使用5.1.1 Beta以上版本的DevEco Studio（[下载地址](https://developer.huawei.com/consumer/cn/download/deveco-studio)）。
@@ -39,7 +39,7 @@ DevEco Studio提供了模拟器（Emulator），模拟器模拟了真实设备�
 
 热重载是一种可以实时生效代码的功能。在DevEco Studio中启用热重载功能后，开发者对页面的 css/hxml/js/json 文件进行修改时，调试设备将自动应用更新内容，无需额外操作。大幅减少了重新编译和运行的时间，极大提升开发效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/cal9qg4ST1qPSjZTwev2rA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/exUi5UvMRaOBLXm5H8z3DQ/note_3.0-zh-cn.png) 
  
 开发者也可以通过ASCF命令行工具直接启用热重载功能，详细信息请参阅[开启热重载](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/run-ascf-cli#开启热重载)。
   
@@ -75,27 +75,27 @@ DevEco Studio提供了模拟器（Emulator），模拟器模拟了真实设备�
   
 
 - 
-[]()[]()在“选择运行/调试配置”菜单中选择带 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/qAxp8RNZQiqowWswYZ-1gg/zh-cn_image_0000002807303192.png) 标志的entry，进入热重载模式。
+[]()[]()在“选择运行/调试配置”菜单中选择带 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/wDUnWAvqRimxrqkzdhBGfA/zh-cn_image_0000002811165658.png) 标志的entry，进入热重载模式。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/P_JIAEH2RDu913vku0z1Pg/zh-cn_image_0000002835422923.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ct9qkoOVRD-cobj4Lxkz8w/zh-cn_image_0000002839125575.png)
   
 
 - 
-[]()[]()点击运行热重载按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_BvLM4LOSX2zs1JaMeOnww/zh-cn_image_0000002835582905.png)，开启热重载功能。待热重载启动完成。
+[]()[]()点击运行热重载按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/jnEo3WhLSEGKMB8HjQdRFw/zh-cn_image_0000002839205593.png)，开启热重载功能。待热重载启动完成。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/vnWE1X_YSpuQ6MV2j1Ztpg/zh-cn_image_0000002807143260.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/BvGCnhOmSpyhqc1IFL2PkA/zh-cn_image_0000002811005690.png)
   
 
 - 
 []()[]()此时修改并保存css/hxml/js/json文件，可在设备中实时查看修改效果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/A5vBMtfsRGu0pQEqfFl7KA/zh-cn_image_0000002807303194.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/GhPWX9cvTWGEPmBHjnv5Cw/zh-cn_image_0000002811165660.gif)
   
 
 - 
-[]()[]()点击停止按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/5qihHq8kTOS3VfOprGDCjA/zh-cn_image_0000002835422925.png)，停止热重载功能。
+[]()[]()点击停止按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/8H1xbo_AQ62jKEWfawnT8g/zh-cn_image_0000002839125577.png)，停止热重载功能。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/jjh58mXBSwacPZsZspvhLQ/zh-cn_image_0000002835582907.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WQdb1n9ZTNCyoJ2Z6YbfkQ/zh-cn_image_0000002839205595.png)
   
 
  
@@ -111,7 +111,7 @@ ASCF框架运行时分为视图层（Webview），逻辑层（V8引擎），均�
 
 版本限制：ASCF Plugin版本 ≥ 1.0.4.304
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/LhKVdFeKSGOac2peJX5liA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/rmYTVjzYRja2mpKR5TmTPQ/note_3.0-zh-cn.png) 
  
 DevEco Studio 6.0以下的版本，将在浏览器中打开调试页面。
   
@@ -119,9 +119,9 @@ DevEco Studio 6.0以下的版本，将在浏览器中打开调试页面。
  
 
 - 
-[]()[]()通过“视图-> 工具窗口-> ASCF 调试器”打开调试页面，也可以直接点击左下方工具窗口栏的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/vu1lRoMuSraUrAZgXuHevg/zh-cn_image_0000002807143262.png)（New UI）打开。对于DevEco Studio版本在6.0.0以下的用户，可以在下方工具窗口栏的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/jGg1LfxgRWCaBz-80R9QoQ/zh-cn_image_0000002807303196.png)打开调试页面。
+[]()[]()通过“视图-> 工具窗口-> ASCF 调试器”打开调试页面，也可以直接点击左下方工具窗口栏的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/PEud3cNySg-FBdfTeHlUOw/zh-cn_image_0000002811005692.png)（New UI）打开。对于DevEco Studio版本在6.0.0以下的用户，可以在下方工具窗口栏的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/RE1gxv0BTTiV8iBNMrFWEw/zh-cn_image_0000002811165662.png)打开调试页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ZCLDrl-QS1WW5ufeYsQLEQ/zh-cn_image_0000002835422927.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/ycYAaqhpR0Cw94NzqcCAlw/zh-cn_image_0000002839125579.png)
   
 
 - 
@@ -131,15 +131,15 @@ DevEco Studio 6.0以下的版本，将在浏览器中打开调试页面。
 - 
 []()[]()调试分为：视图层（Webview）和逻辑层（V8引擎），详细参考：[调试运行ASCF源代码](#调试运行ascf源代码)。
   
-点击ASCF 调试器的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/gLdH3SccSni8OijssSWFOQ/zh-cn_image_0000002835582909.png)按钮，逻辑层（V8引擎）调试会在DevEco Studio中自动拉起，如下图所示。
+点击ASCF 调试器的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/rojOiO5hTPuBlW9rCwkMdg/zh-cn_image_0000002839205597.png)按钮，逻辑层（V8引擎）调试会在DevEco Studio中自动拉起，如下图所示。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/40GjamuyS26TYjRXo--L6Q/zh-cn_image_0000002807143264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KTHfXRr4SSKl3GD-q48tfA/zh-cn_image_0000002811005694.png)
   
 在浏览器中打开“chrome://inspect/#devices“，即可调试视图层（Webview）。
   
 
 - 
-[]()[]()点击ASCF 调试器的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/U6tT4hN0Qcq9o4PPWK_nrw/zh-cn_image_0000002807303198.png)按钮，可以停止调试。
+[]()[]()点击ASCF 调试器的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vu6h_KNUTG2TUdEr8cIIHA/zh-cn_image_0000002811165664.png)按钮，可以停止调试。
   
 
  
@@ -219,7 +219,7 @@ ascf debugger status
   
 (2) 在 "Target discovery settings" 中添加要监听的本地端口localhost:9222和localhost:9229。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/mECt0Ri4SmSOp-ZNG_yF7w/zh-cn_image_0000002835422929.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/O4iSIRXwQEWPvmfk4OjRsQ/zh-cn_image_0000002839125581.png)
   
 
  
@@ -229,13 +229,13 @@ ascf debugger status
 
 点开Chrome调试>点击Network控制板，面板展示的是has.download、has.upload、has.request、has.getImageInfo请求的资源。点击面板的请求，可以查看详细的网络请求信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ubd1UhVuQYSF7RPmgyu0Bw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/h76y4-zvRRyddOWIJsbUcQ/note_3.0-zh-cn.png) 
  
 当前仅支持HarmonyOS 4及以下设备网络调试。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/_qgpcA1qQQCtpaT0DNWMfg/zh-cn_image_0000002835582911.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/VeQkLgSJQSGPmgKMNo78QQ/zh-cn_image_0000002839205599.jpg)
  
   
 []()[]()
@@ -301,7 +301,7 @@ ascf debugger start --deviceId 123456789
 
 如果遇到开启调试失败问题（getDebugger[fport]error，默认[fport]为9222/9229），如果根据日志提示排查后仍无法解决，可能是因为当ASCFToolkit版本≤1.0.9时，用户电脑将localhost解析为ipv6地址，导致工具链无法正确检测到端口。可以升级ASCFToolkit到1.0.10及以上版本重试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/QuTVcMLATnSI2XgOWOxWjQ/zh-cn_image_0000002807143266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/WQFWNU_iS2emVhdr5dNPpg/zh-cn_image_0000002811005696.png)
  
   
 []()[]()
@@ -309,9 +309,9 @@ ascf debugger start --deviceId 123456789
 
 如果想要查看console API输出的日志内容和调用has接口的信息，可以在ascf.config.json中配置 {"enableDevtools": true}, 即可开启调试面板。
  
-在页面上出现 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/1auX-hOOQR2R9bHXMwDjnA/zh-cn_image_0000002807303200.png) 即说明开启成功。
+在页面上出现 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/0iBrZadxSNWK2oIr34ySnw/zh-cn_image_0000002811165666.png) 即说明开启成功。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/w6zDYIg7QYC_BBmWAg37rg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/v7fekATxQBm_JczuI65iGg/note_3.0-zh-cn.png) 
  
 开启调试控制台可能会影响页面加载时长，生产阶段不建议开启。
   
@@ -345,9 +345,9 @@ ascf debugger start --deviceId 123456789
 - 取消全部标记：取消所有标记的记录
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/MZUhQEWWRlGSSLCbZP8HoQ/zh-cn_image_0000002835422931.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ABc7oqnlRIafBMo49eU3hw/zh-cn_image_0000002839125583.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/9iggkeZARk-XuGrnP86QGA/zh-cn_image_0000002835582913.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/oGkWn6QwTFGGaSSrPBtKYQ/zh-cn_image_0000002839205601.png)
  
   
 []()[]()
@@ -369,9 +369,9 @@ ascf debugger start --deviceId 123456789
 - 点击条目可展示详情
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Ae_jldDJRdK8zZo61p0Otw/zh-cn_image_0000002807143268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Ly6WhXhBTGK5pVnLbvCYmw/zh-cn_image_0000002811005698.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/GegCCTA1R5-70Xgu4AuF9g/zh-cn_image_0000002807303202.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/HfwoRxv2RzGfirES1EfmCg/zh-cn_image_0000002811165668.png)
  
   
 []()[]()
@@ -391,9 +391,9 @@ ascf debugger start --deviceId 123456789
 - 点击条目显示详情
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/eH1MFzHmT9yg3nfu7HAQ-Q/zh-cn_image_0000002835422933.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/jXhctg_4QgiSX2d4kZQ9tw/zh-cn_image_0000002839125585.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/iMlCwCkzQDaOu-lL6PFPPA/zh-cn_image_0000002835582915.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/AaFqZN8zSL-_nRgCzJhaIg/zh-cn_image_0000002839205603.png)
  
   
 []()[]()
@@ -401,7 +401,7 @@ ascf debugger start --deviceId 123456789
 
 在 DevEco 在底部找到 Log 面板，筛选你正在开发的应用，过滤关键字006F 或 ascf-app，观察是否有告警、错误。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/jq0ZipFIRbGK1jUjTG64jA/zh-cn_image_0000002807143270.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/tHewxHvpS_mHwvq3wcw5jA/zh-cn_image_0000002811005700.png)
  
 使用ASCF助手在VSCode中开发，查看开发者打印日志，请参考[打开日志](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-assistant#打开日志)。
  
@@ -415,7 +415,7 @@ ascf debugger start --deviceId 123456789
 - 
 []()[]()点击VSCode下方调试按钮，可以编译运行元服务并拉起调试页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/TxfFTXLQQIeQTa0faRWHpw/zh-cn_image_0000002807303204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KneDAFJwQimioh8HW4C7FQ/zh-cn_image_0000002811165670.png)
   
 
 - 
@@ -423,6 +423,6 @@ ascf debugger start --deviceId 123456789
   
 逻辑层（V8引擎）调试会在vscode中自动拉起，如下图所示。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/aHesliBTT0atgkV8e-2MYQ/zh-cn_image_0000002835422935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/8EYrIz7qQci1Y2e2ZKt1fA/zh-cn_image_0000002839125587.png)
   
 在浏览器中打开“chrome://inspect/#devices“，即可调试视图层（Webview）。

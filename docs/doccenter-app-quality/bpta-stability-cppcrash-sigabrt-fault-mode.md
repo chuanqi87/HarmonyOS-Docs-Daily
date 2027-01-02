@@ -83,7 +83,7 @@ SIGABRT
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/jJ6-jOnHQEicdHom8sgktg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/tyiuwj86TISbVKnJP7KDEA/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   

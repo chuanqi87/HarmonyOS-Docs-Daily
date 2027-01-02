@@ -17,13 +17,13 @@
 []()[]()
 #### 实现原理
 
-预建链技术的核心思想是将请求的连接阶段与数据传输阶段分离，通过提前执行DNS解析、TCP连接建立和TLS握手等操作，建立与目标服务器的网络连接。在应用启动阶段，预建链过程与业务逻辑并行执行；当用户实际触发数据请求时，直接使用已建立的连接发送HTTP请求，跳过建链过程。这种机制依赖于RCP能力提供的[Request](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-rcp#request)接口中connectOnly属性，当该属性设置为true时，请求只会执行到连接建立阶段，不会发送HTTP请求体，也不会接收响应数据。预建链请求建立的连接会被会话管理器缓存，系统会自动复用已建立的连接，从而实现连接复用的效果。
+预建链技术的核心思想是将请求的连接阶段与数据传输阶段分离，通过提前执行DNS解析、TCP连接建立和TLS握手等操作，建立与目标服务器的网络连接。在应用启动阶段，预建链过程与业务逻辑并行执行；当用户实际触发数据请求时，直接使用已建立的连接发送HTTP请求，跳过建链过程。这种机制依赖于RCP能力提供的[Request](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-rcp#request)中connectOnly属性，当该属性设置为true时，请求只会执行到连接建立阶段，不会发送HTTP请求体，也不会接收响应数据。预建链请求建立的连接会被会话管理器缓存，系统会自动复用已建立的连接，从而实现连接复用的效果。
  
 从性能优化角度来看，预建链利用并行机制提前完成建链流程，将建链时间从请求的执行路径中移除。在传统请求中，建链时间是请求总耗时的主要组成部分，通常占总耗时的40%-60%。而使用预建链后，建链时间被转移到应用启动阶段，与业务逻辑并行执行，实际请求的耗时只包括数据传输时间，可节省200-400ms。同时，预建链充分利用了应用启动阶段的空闲网络带宽，提升了首屏加载速度和用户体验。
  
 使用预建链请求与未使用预建链请求时序对比图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/qqKRywI3SLmBHEUeC3NCZw/zh-cn_image_0000002810427092.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Q4u8h3cNSB6PQoi61uvKfw/zh-cn_image_0000002838587005.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/IlxcLvi_QRS78i89faDYFg/en-us_image_0000003600201476.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/8iJngo4TSqCxK4q73clfBA/en-us_image_0000003600081988.png)
  
   
 []()[]()
@@ -79,7 +79,7 @@ try {
  
 在应用启动时，使用预建链请求与非预建链正常请求对比：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/3LV5F4c9QVya5f2h_lscSA/zh-cn_image_0000002810587086.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/32ncV0GSRmKH3JMHxO-hdQ/en-us_image_0000003600141935.png)
  
 2.连接复用获取数据：当实际数据请求发起时，直接复用预建链阶段已建立的连接，跳过连接建立过程，实现向目标服务器动态预取数据，以优化资源加载。
  
@@ -108,7 +108,7 @@ try {
  
 从应用启动到发起请求获取数据内容，使用预建链技术与正常请求对比：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9SI3vXidQAeHNy4w57eHRw/zh-cn_image_0000002838707021.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/lX3oL8KRSfyzBBcabES0yQ/en-us_image_0000003600201477.gif)
  
   
 []()[]()

@@ -11,7 +11,7 @@
  
 [沉浸光感](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense)是空间化视觉的基石，为组件（标题栏、导航栏、工具栏等）提供三种视觉效果：内容相关的毛玻璃模糊、按压状态的弹性光效反馈、以及滑动过程的透明度渐变。悬浮组件则是空间化的交互载体，底部导航栏从传统的贴底色块变为悬浮圆角胶囊，配合MiniBar折叠展开、智感握姿左右跟随等能力，让交互更加自然流畅。空间化的效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/6P1mkBnSSge77e75hmSfMA/zh-cn_image_0000002838707099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/4dNtxw-7RVeOKf-8CfFSgQ/en-us_image_0000003600201425.png)
  
 本文将从沉浸光感的基础概念切入，重点围绕首眼沉浸光感、自适应悬浮导航与智感握姿智能交互三大应用场景，系统介绍如何在HarmonyOS应用中快速接入沉浸光感能力。
  
@@ -45,7 +45,7 @@
  
 沉浸光感视觉示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/C1AfCUwlR-quNHXPW9_JHQ/zh-cn_image_0000002810427172.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/tyzY89biSACANk5a6qunPg/en-us_image_0000003600081937.png)
  
   
 []()[]()
@@ -67,10 +67,10 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/COJkz99DSkujE_RdtS8siw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/8UtbKeHdTJqBNM3MVY20Bg/note_3.0-en-us.png) 
  
 
-- 推荐使用默认值ADAPTIVE档位。该模式下，系统会根据当前设备的算力动态调整组件的材质效果，兼顾性能与显示效果。
+- 推荐使用ADAPTIVE档位。该模式下，系统会根据当前设备的算力动态调整组件的材质效果，兼顾性能与显示效果。
 
 - 若未采用系统自适应能力，请先调用[getSystemMaterialTypes()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsmaterial#getsystemmaterialtypes)接口查询当前设备支持的材质能力，再根据查询结果选用相应的材质效果枚举：
 
@@ -83,7 +83,7 @@
   
 
  
-沉浸光感效果由材质滤镜、折射、高光、阴影等多层效果叠加而成，渲染时需要消耗GPU资源，不合理使用会显著增加功耗。在实际应用中，总体原则是将沉浸光感效果作为一种"稀缺"视觉资源使用，具体参考[沉浸光感功耗优化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense-constraints)。
+沉浸光感效果由材质滤镜、折射、高光、阴影等多层效果叠加而成，渲染时需要消耗GPU资源，不合理使用会显著增加功耗。在实际应用中，总体原则是将沉浸光感效果作为一种“稀缺”视觉资源使用，具体参考[沉浸光感功耗优化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense-constraints)。
  
   
 []()[]()
@@ -97,7 +97,7 @@
   
 
 - 
-普通ArkUI组件通过[应用级开启](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense#应用级开启)应用级开启或者[组件级开启](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense#组件级开启)组件级开启方式开启沉浸光感[开启沉浸光感](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense-enable)，具体请参考[UI开发（ArkTS声明式开发范式）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-development)下的[沉浸光感](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense)。
+普通ArkUI组件通过应用级或者组件级方式开启沉浸光感[开启沉浸光感](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense-enable)，具体请参考[UI开发（ArkTS声明式开发范式）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-development)下的[沉浸光感](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense)。
   
 
  
@@ -114,9 +114,9 @@
 应用需要将传统的Navigation、Tabs等组件替换为HDS系列组件：
   
 
-- HDS导航（[HdsNavigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation)/[HdsNavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)） ：通过设置[TitleBarStyleOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebarstyleoptions)的systemMaterialEffect参数，可为标题栏按钮设置沉浸光感视效。
+- HDS导航（[HdsNavigation（导航根视图容器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation)/[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)）：通过设置[TitleBarStyleOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebarstyleoptions)的systemMaterialEffect参数，可为标题栏按钮设置沉浸光感视效。
 
-- HDS底部页签（[HdsTabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)） ：通过设置[HdsTabsFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsfloatingstyle)的systemMaterialEffect参数，可为底部页签设置沉浸光感视效。
+- HDS底部页签（[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)）：通过设置[HdsTabsFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsfloatingstyle)的systemMaterialEffect参数，可为底部页签设置沉浸光感视效。
 
   
 已采用HDS系列组件的应用，即可通过systemMaterialEffect属性配置沉浸光感效果，且始终跟随最新规范，大大减少了适配工作量。
@@ -127,7 +127,7 @@
  
 组件开启沉浸光感可以查看[组件适配沉浸光感](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense-component-adaptation)，系统介绍各组件如何通过应用级开关与组件级配置开启沉浸光感，涵盖沉浸光感的视觉效果、设置方法及适配要点，帮助开发者快速完成沉浸光感的组件适配。
   
-本文通过组件级开启组件级开启方式设置沉浸式系统材质，设置方式分三种方式开启：
+本文通过组件级开启方式设置沉浸式系统材质，设置方式分三种方式开启：
   
 
 - 
@@ -153,11 +153,11 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/IhFNvkKIRMu_CO0iWsc1zQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/PXEvA3RUQL2aF8VOJUgbbQ/note_3.0-en-us.png) 
  
 
 - 
-开启沉浸光感，要确保应用的[targetAPIVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)不低于26.0.0。如果低版本适配，适配指导请参考[ArkTS API兼容性保护](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/arkts-api-compatibility-warning-elim)。
+开启沉浸光感，要确保应用的targetAPIVersion（参考[app.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)）不低于26.0.0。如果低版本适配，适配指导请参考[ArkTS API兼容性保护](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/arkts-api-compatibility-warning-elim)。
   
 
 - 
@@ -181,7 +181,7 @@
 
 标题栏是沉浸光感最直观的体现。沉浸光感标题栏示意图如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Xg4xNB8YRNelpV-Zi7kn2Q/zh-cn_image_0000002838587085.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/6S5SE78WRpO6Rr2e3HN48g/en-us_image_0000003600141884.gif)
  
 
 - 
@@ -203,7 +203,7 @@
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/d6K8YWICSaeYiChELNJg8A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/eciEuznqSE6IcHN2p07W1A/note_3.0-en-us.png) 
  
 渐变模糊效果对比：
   
@@ -217,7 +217,7 @@ GRADIENT_BLUR（渐变模糊）：标题栏从半透明渐变到模糊，过渡�
   
 
   
-两种效果都需要配合systemMaterialEffect材质属性使用，才能呈现完整的沉浸光感效果.
+两种效果都需要配合systemMaterialEffect材质属性使用，才能呈现完整的沉浸光感效果。
   
 
   
@@ -249,7 +249,7 @@ GRADIENT_BLUR（渐变模糊）：标题栏从半透明渐变到模糊，过渡�
   
 悬浮导航示意图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/JXX5AF2HSNO-DkQYGCNLmA/zh-cn_image_0000002810587166.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XLsbWw3kQhC2zKvSkCMfMw/en-us_image_0000003600201426.png)
   
 
 - 
@@ -259,7 +259,7 @@ GRADIENT_BLUR（渐变模糊）：标题栏从半透明渐变到模糊，过渡�
   
 沉浸光感示意图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/qsNk8ahYROmV9A-SHTyJhw/zh-cn_image_0000002838707101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/dzBCxIx-SSmCysKGdilXVA/en-us_image_0000003600081938.png)
   
 
 - 
@@ -275,7 +275,7 @@ GRADIENT_BLUR（渐变模糊）：标题栏从半透明渐变到模糊，过渡�
   
 MiniBar示意图如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/EFLNH5S9SCK8GEJv3oGAMw/zh-cn_image_0000002810427174.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/0Fq025k3QoCmVQoTAxKILg/en-us_image_0000003600141885.gif)
   
 
  
@@ -299,7 +299,7 @@ lightEffect：用于配置光感交互反馈效果。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/eZlDby4YQ1mE-IDB8dhzyg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/0P2eA4xfQL2P3Z1oQC4ibw/note_3.0-en-us.png) 
  
 沉浸光感开启后，除了弹窗类组件或方法、Slider、Toggle，其他组件仅在以下区域中生效：Navigation/NavDestination标题栏，或横向Tabs中barPosition为BarPosition.End的底部TabBar中。
   
@@ -307,7 +307,7 @@ lightEffect：用于配置光感交互反馈效果。
  
 效果示意图如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ZUK0WoZYRhageNdK__rxqA/zh-cn_image_0000002838587087.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/_m-c4XfkTga0AFm5iHcpCw/en-us_image_0000003600201427.gif)
  
   
 []()[]()
@@ -319,7 +319,7 @@ lightEffect：用于配置光感交互反馈效果。
 
  | 首眼沉浸效果-强  | 首眼沉浸效果-均衡  | 首眼沉浸效果-弱 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/oJqo4IDvRM6VJfyPUfyDdA/zh-cn_image_0000002810587168.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/tT720KXUTayePKn7kSSpog/zh-cn_image_0000002838707103.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/luvb_KSaRSOrOtSFZnlqwQ/zh-cn_image_0000002810427176.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/TzMh0N0sQbmoE5K0Wwh1Ug/en-us_image_0000003600081939.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/OD9JZn4KQfa7sSe63c1J7A/en-us_image_0000003600141886.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/iPiSnv8OS0OoQx55kCcjbw/en-us_image_0000003600201428.png) 
   
  
  
@@ -366,7 +366,7 @@ import {
     // ...
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/9masra6WSjS1vbm-adA43Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/TR5TvQP1RByQJUNRRhw0SQ/note_3.0-en-us.png) 
   
 [MaterialLevel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsmaterial#materiallevel)使用了this.customMaterialLevel.level，这意味着用户可以通过菜单动态切换沉浸光感的强度档位。
   
@@ -436,7 +436,7 @@ HdsTabs({ controller: this.controller }) {
 })
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/aiZX8FSPRhi7slIYyt9y9g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/HBijPsduQh65iFy0-fi22A/note_3.0-en-us.png) 
   
 [MaterialLevel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsmaterial#materiallevel)使用了this.customMaterialLevel.level，这意味着用户可以通过菜单动态切换沉浸光感的强度档位。
   
@@ -475,7 +475,7 @@ HdsNavigation() {
 
 菜单栏沉浸光感适配的核心是通过封装版本兼容的材质工具类，实现API级别的平滑过渡。菜单栏沉浸光感效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/mB4cQ9E5RS-F7AF0RICM9Q/zh-cn_image_0000002838587089.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-X2WZJfCRbqY0Qq5XRdwIw/en-us_image_0000003600081940.gif)
  
 
 - 
@@ -554,7 +554,7 @@ private menus: HdsNavigationMenuContentOptions = {
 
  | 自适应悬浮-展开  | 自适应悬浮-折叠1  | 自适应悬浮-折叠2 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/4e4MC0wtRNaHH8yBs_tybA/zh-cn_image_0000002810587170.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ne3-CfOVQA62XQhZ_2SfHA/zh-cn_image_0000002838707105.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/sKXsiV9vTw2wfualzok3FQ/zh-cn_image_0000002810427178.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/sGBSTNVkQXaGK6H4K_vgdQ/en-us_image_0000003600141887.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/irnt71w_RyC0pyXhdV6Qvg/en-us_image_0000003600201429.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/1bRgV2XwROqR5KO68qYJCA/en-us_image_0000003600081941.png) 
   
  
  

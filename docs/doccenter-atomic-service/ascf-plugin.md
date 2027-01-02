@@ -19,9 +19,9 @@
 - 
 []()[]()在DevEco Studio中，手动安装插件。
   
-在DevEco Studio顶部菜单栏中选择“File > Setting”。在打开的设置框中，选择“Plugins”。在“Plugins”页签中，点击“顶部的齿轮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/SXME5Q1dRAuByaojbtKtcA/zh-cn_image_0000002835582827.png) > Install Plugin from Disk... ”，将插件手动安装到DevEco Studio中。
+在DevEco Studio顶部菜单栏中选择“File > Setting”。在打开的设置框中，选择“Plugins”。在“Plugins”页签中，点击“顶部的齿轮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/AXErubapTgmMl131_9N1hA/zh-cn_image_0000002839125497.png) > Install Plugin from Disk... ”，将插件手动安装到DevEco Studio中。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ZiO1hCoZT2eE2L5Sg0yBfg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Vd338pRYTdmrZrCgO4PgMA/caution_3.0-zh-cn.png) 
  
 请直接安装下载的zip文件，不要解压后安装。MacOS用户如果使用Safari浏览器下载，请关闭自动解压缩功能。
   
@@ -65,11 +65,11 @@ ASCF Plugin新版本发布后，支持自动检查版本并提示升级，请确
 
 在VSCode中，点击“扩展”，在应用商店搜索“ASCF Assistant”并选择安装。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/OBPh5WrZQf2NOZ7VSqnqCA/zh-cn_image_0000002807143182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/rMPlp6sBSzitDH32aKWk6Q/zh-cn_image_0000002839205515.png)
  
-在侧边栏出现元服务图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/3wpJMKlSTL2sQ_EomGyFQw/zh-cn_image_0000002807303116.png)即安装成功。
+在侧边栏出现元服务图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/poT7DF5ERMSSX_szhqGwZA/zh-cn_image_0000002811005612.png)即安装成功。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/gJEU4ZJXQ2-VSHX6shgwrw/zh-cn_image_0000002835422847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/fVfxxJp5RTqOZ06YJQEMlw/zh-cn_image_0000002811165582.png)
  
   
 []()[]()
@@ -91,11 +91,11 @@ ASCF Plugin新版本发布后，支持自动检查版本并提示升级，请确
  
 快应用加载器安装后，支持手动加载元服务app包运行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/EY63Zy2RSZWHHkeRLdRDmQ/zh-cn_image_0000002835582829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/34gkXc2CT-u3p7qIo7-iwQ/zh-cn_image_0000002839125499.png)
  
-支持关闭管控规则，临时放通域名管控和敏感权限管控，方便本地调试，通过“进入快应用加载器 >右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/JuI4nvWiTICLrtSUD_S2lw/zh-cn_image_0000002807143184.jpg) > 设置 > 豁免管控”选择开启后关闭管控规则 。
+支持关闭管控规则，临时放通域名管控和敏感权限管控，方便本地调试，通过“进入快应用加载器 >右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/RsP2IINXTw69CUEwIN97Pw/zh-cn_image_0000002839205517.jpg) > 设置 > 豁免管控”选择开启后关闭管控规则 。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/EWzusuNISxG1gIitLqJXYg/zh-cn_image_0000002807303118.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/7UtSyQ57TQ661i22nJm3Fg/zh-cn_image_0000002811005614.png)
  
  
  

@@ -36,7 +36,7 @@ hdc环境配置请参考[可选命令行直接执行hdc程序](https://developer
 hdc shell bm dump-shared -n com.huawei.hms.ascfruntime
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/FEFw595mT_O8YkJEvD-TQg/zh-cn_image_0000002807143286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/uyRsYj0SQtC415i9tD-tBQ/zh-cn_image_0000002811165686.png)
   
 
 - 
@@ -44,7 +44,7 @@ hdc shell bm dump-shared -n com.huawei.hms.ascfruntime
   
 例如此时的versionName为“1.0.10.300”，则需要将entry/oh-package.json5配置文件中的版本字段"@atomicservice/ascfapi": "^1.0.6"改为"@atomicservice/ascfapi": "1.0.10"，然后同步项目即可。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/4idv2N-eRfqUj6VSnQqEzw/zh-cn_image_0000002807303220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/A_hizoEmQSOubXTW74C9ZQ/zh-cn_image_0000002839125603.png)
   
 
  

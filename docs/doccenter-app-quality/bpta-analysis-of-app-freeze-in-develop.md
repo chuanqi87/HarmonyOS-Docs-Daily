@@ -1,11 +1,9 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-freeze-in-develop)
 
 []()[]()  
-# 应用冻屏类问题分析
+# 应用冻屏问题分析
  
 
-
- 
  
  
  

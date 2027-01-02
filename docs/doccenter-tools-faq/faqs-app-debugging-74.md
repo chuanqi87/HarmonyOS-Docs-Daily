@@ -23,9 +23,9 @@ Hypium中，执行视频类应用的全屏或者游戏类应用横屏时，应�
 - Hypium能够为执行的用例生成详细的用例执行报告，并且自动记录设备日志以及执行步骤截图，为开发者和测试人员提供高效和专业的测试用例执行和结果分析体验。
 
  
-参考[窗口旋转说明](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-landscape-and-portrait-development#section388473115175)，窗口旋转形态有以下四种，分别为顺时针方向旋转0度（竖屏），旋转90度（反向横屏），旋转270度（横屏），旋转180度（反向竖屏）。
+参考[窗口旋转说明](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-landscape-and-portrait-development#窗口旋转说明)，窗口旋转形态有以下四种，分别为顺时针方向旋转0度（竖屏），旋转90度（反向横屏），旋转270度（横屏），旋转180度（反向竖屏）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/N3om0E7HSq-VQYfpA6xikA/zh-cn_image_0000002628569338.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ecqf7nccTCyory9Bu5hYMw/zh-cn_image_0000002628569338.png)
  
  
 []()[]()

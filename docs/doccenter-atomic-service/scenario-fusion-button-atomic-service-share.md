@@ -11,7 +11,7 @@
      
 元服务分享Button可以帮助开发者在元服务中，通过组件拉起元服务分享页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/ngUdVS9UStaSPkpbRaTA3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/U02cKfQyRHqCGhdBeAVYmg/note_3.0-zh-cn.png)       
        
 该场景在元服务中可正常使用，在其他场景中返回[10004](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section10004-系统内部异常)、[10006](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section10006-获取分享数据失败)、[10008](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section10008-调用方非元服务)、[1007601001](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section1007601001-无效的分享参数值)错误码。
       
@@ -35,7 +35,7 @@
      
 单击“元服务分享”按钮，拉起分享页面，选择分享的方式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/VGjxvkJfS9aDBjKUgA7KpA/zh-cn_image_0000002834468365.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/eQMZAkFITmW9NastTLafCg/zh-cn_image_0000002810527126.png)
     
     
      []()[]()     
@@ -95,7 +95,7 @@ struct Index {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/puppGnuRRh-AMhpnU4FYFg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/eON5rE5ERuKY83zZT3RF8A/note_3.0-zh-cn.png)         
          
           
 -            

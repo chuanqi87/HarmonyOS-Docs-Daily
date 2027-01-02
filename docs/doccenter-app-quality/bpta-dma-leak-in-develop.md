@@ -87,7 +87,7 @@ XComponent组件泄漏或者缓存过多导致内存泄漏
  
 标准化排查流程整体流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Tq1NAz56RJOOPlkx4r1edQ/zh-cn_image_0000002810552514.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/0L1gfjSRR4eCbJr7JfE9ZQ/en-us_image_0000003600201830.jpg)
  
   
 []()[]()
@@ -105,9 +105,9 @@ XComponent组件泄漏或者缓存过多导致内存泄漏
 - Graph子泳道：应用使用的DMA内存。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/-ev1YDQYTUKP3P_niDRzwA/zh-cn_image_0000002838672457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/wqxNiP__REyukHjHso6IxQ/en-us_image_0000003600082342.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/A5aB0jzPT0-bo9LlU7lB-g/zh-cn_image_0000002838672443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/B0R9Xz2kTPaxhLB50Y5EjA/en-us_image_0000003600142289.png)
  
   
 []()[]()
@@ -121,19 +121,19 @@ XComponent组件泄漏或者缓存过多导致内存泄漏
 - 基于DevEco Studio Profiler插件的Allocation模板分析堆内存分配、释放的信息以及调用栈信息。这些信息中包括已释放内存和未释放内存。操作步骤如下：启动应用进程，选择Profiler工具 → 选择设备与应用进程 → 选择Allocation模板 → 创建Session → 配置录制选项。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/92J-W5iRRLu_BpLjGi4W_g/zh-cn_image_0000002810552524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/7YQw7kHLTP6Ic07Ci-ro7A/en-us_image_0000003600201831.png)
   
 
 - 开启统计模式，可以打开JS栈记录和异步栈记录开关。由于DMA内存的分配频率相比于NativeHeap的Malloc更低，因此可关闭Malloc采集，减少对DMA内存分析的影响。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/1rVdBqxjREaONDl7vYLjTw/zh-cn_image_0000002810552518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/XgjR0p5PSNq2BJiCrNMjnA/en-us_image_0000003600082343.png)
   
 
 - 点击按钮启动录制并复现问题场景。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/623rIIUVThSD4jHKypbmnw/zh-cn_image_0000002810392510.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/7yLPmEIyTfqLAr0BYwmrZA/en-us_image_0000003600142290.png)
   
 
 - 
@@ -159,13 +159,13 @@ XComponent组件泄漏或者缓存过多导致内存泄漏
 - Created & Released：在框选范围的起点之后分配的，且在框选范围的终点之前已经释放的内存数据。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/v_8e4hDjTf2gMs2QRhGkfg/zh-cn_image_0000002810552516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/lSVsII6xSFWcEOoOgQf_tw/en-us_image_0000003600201832.png)
   
 
 - 切换到“Call Trees”页签，该部分数据展示了详细的内存分配栈信息。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/HkpiL6qJRaeXgRHDdixmLQ/zh-cn_image_0000002838672447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/KGIcECzFQ4-FkyarlegJaA/en-us_image_0000003600082344.png)
   
 
 - 
@@ -173,7 +173,7 @@ XComponent组件泄漏或者缓存过多导致内存泄漏
  
 优先在内存分配栈信息中寻找占比较高且与业务代码强相关的Symbol Name，即Category中为亮色。根据调用栈分析相关代码（双击跳转源码），排查内存未释放原因。可以看到业务代码中缓存了PixelMap，但未调用release()方法释放内存。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/CYRw1BSISqaZyfaRMUpsxw/zh-cn_image_0000002838672451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/kHjylwt_QbSNHY-qTr9uag/en-us_image_0000003600142291.png)
   
 
  
@@ -203,7 +203,7 @@ XComponent组件泄漏或者缓存过多导致内存泄漏
 - 泄漏问题已修复。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/cTGJlNIFRdaB1-VxAfK1bw/zh-cn_image_0000002810552520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/x4fmybASSZiK8J6ztJ1jeA/en-us_image_0000003600201833.png)
   
 
  
@@ -215,12 +215,12 @@ XComponent组件泄漏或者缓存过多导致内存泄漏
 - 查找进程pid。启动应用进程，选择Profiler工具 → 选择设备与应用进程，即可看到进程pid。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/mxjOOo7pRtW2XDR7p0EuuQ/zh-cn_image_0000002838552443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Rzv8b8tbTCec6Yn0vZ0qQA/en-us_image_0000003600082345.png)
  
 
 - 获取到pid后，在终端中执行hdc shell，然后执行命令hidumper --mem pid --show-dmabuf（[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)）对比出现DMA泄漏前和DMA泄漏后的DMA内存数据。根据buf_name和leak_type排查相关组件。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/zdaq95q0SC285sCN487Png/zh-cn_image_0000002838672445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ywOLnrRtQi26-rj5CTD-sA/en-us_image_0000003600142292.png)
  
 获取指定pid的DMA内存详细信息，开发者可以根据DMA内存信息中的buf_name、leak_type等列定位可疑泄漏组件。

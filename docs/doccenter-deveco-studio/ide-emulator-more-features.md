@@ -4,16 +4,16 @@
 # 更多的扩展能力
  
 
-模拟器支持电池、GPS、虚拟传感器等扩展能力，具体使用方式参考以下介绍。点击模拟器菜单栏的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/44oD003-RYy3zeBXsHgw9Q/zh-cn_image_0000002810429894.png)，打开扩展菜单栏。
+模拟器支持电池、GPS、虚拟传感器等扩展能力，具体使用方式参考以下介绍。点击模拟器菜单栏的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/nyKnv0h_SS-a2BqgDKTGBA/zh-cn_image_0000002821742145.png)，打开扩展菜单栏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XNRxqZaPR-GR9Yak6w7uJA/zh-cn_image_0000002810589914.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/9OF38G4dQuSKKucPGi4YMA/zh-cn_image_0000002821742219.png)
  
 
  
 []()[]()
 #### 电池
 
-模拟器可以模拟不同电池状态。在扩展菜单栏上点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/EjKwMulKTbyN9cpgyh-EeA/zh-cn_image_0000002838589825.png)打开电池模拟界面。在该界面，可以手动输入或拖动滑块来改变电量百分比，也可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/delfVu_vRN-KaVM4EMROVA/zh-cn_image_0000002838589741.png)切换电池的充电/放电状态。电池具有以下三种充电状态：
+模拟器可以模拟不同电池状态。在扩展菜单栏上点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7jmsqqERTRuiQt6Lqxg0pg/zh-cn_image_0000002792862238.png)打开电池模拟界面。在该界面，可以手动输入或拖动滑块来改变电量百分比，也可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/CWukOOB_SqqH5XAIajxPnQ/zh-cn_image_0000002821822243.png)切换电池的充电/放电状态。电池具有以下三种充电状态：
  
 
 - ENABLE：开启充电按钮，此时正在充电且电量未充满。
@@ -25,21 +25,21 @@
  
 在应用中，可以通过[@ohos.batteryInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-battery-info)模块查询模拟器的剩余电量以及充电状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Yp_YhNT1TuGrtoM8-lTQdg/zh-cn_image_0000002810429942.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/xnf_fzsfSrqkfLZv6iEjdw/zh-cn_image_0000002821742193.gif)
  
  
 []()[]()
 #### GPS定位
 
-模拟器可以模拟设备所处的位置。您可以打开扩展菜单，并点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Qx626sNoQNiqX7-TM3Se0g/zh-cn_image_0000002810589864.png)进行位置信息的设置。模拟器提供以下方式的GPS位置模拟：
+模拟器可以模拟设备所处的位置。您可以打开扩展菜单，并点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/XIYthF03SiGmbCHvY_Gorg/zh-cn_image_0000002792862290.png)进行位置信息的设置。模拟器提供以下方式的GPS位置模拟：
  
 
 - 手动设置：在该界面，可以手动输入所处位置的经度、纬度、海拔以及方位角，也可以通过点击城市下拉框，快速定位到所选城市。
 
-- 导入：在导入界面可以注入一段时间内的连续位置信息。点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/50i7JXKvSbK5Wj6gP-iaNw/zh-cn_image_0000002810429886.png)导入本地的GPX文件，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/HYYzObQISQitqvaC1bVrbg/zh-cn_image_0000002810429834.png)即可开始模拟GPX文件中的轨迹。此外，还可以选择不同回放速率来改变移动的速度。
+- 导入：在导入界面可以注入一段时间内的连续位置信息。点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/9XT7Qsx-Sgyk85cK6-l4ww/zh-cn_image_0000002793022262.png)导入本地的GPX文件，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/FZRQ_lgJRFymxF8qR1muTw/zh-cn_image_0000002793022276.png)即可开始模拟GPX文件中的轨迹。此外，还可以选择不同回放速率来改变移动的速度。
 
-- 场景模拟：如果没有本地的GPX文件，可以在场景模拟界面使用预置的GPX文件。模拟器预置了户外跑步、户外骑行、驾驶导航三种场景的GPX文件，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/dBWX86aYScyEx8-EVoDspg/zh-cn_image_0000002810589872.png)即可开始轨迹模拟。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/eMA1wvp9QRiF2t3HCc4SHw/note_3.0-zh-cn.png) 
+- 场景模拟：如果没有本地的GPX文件，可以在场景模拟界面使用预置的GPX文件。模拟器预置了户外跑步、户外骑行、驾驶导航三种场景的GPX文件，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/CV3LBQJ6SBS_LiAOrdV9yA/zh-cn_image_0000002821822193.png)即可开始轨迹模拟。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/pDRfttydT22sgv33Wjc2IQ/note_3.0-zh-cn.png) 
 
 场景模拟功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
  
@@ -49,13 +49,13 @@
  
 在应用中，您可以通过[@ohos.geoLocationManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager)模块获取模拟器的位置信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-xd_BinYTuy33kLjvXE0Zg/zh-cn_image_0000002810589866.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Jsrzz-43S5OH46L0W-zY1Q/zh-cn_image_0000002793022224.gif)
  
  
 []()[]()
 #### 虚拟传感器
 
-模拟器提供了虚拟传感器来模拟硬件传感器的能力。在扩展菜单上点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/GeQiTd9VSWCtprmLlB5Fpw/zh-cn_image_0000002838709819.png)打开虚拟传感器界面。在该界面，可以调节不同的传感器来测试应用，使用[@ohos.sensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-sensor)模块监听传感器值的变化。模拟器提供以下虚拟传感器：
+模拟器提供了虚拟传感器来模拟硬件传感器的能力。在扩展菜单上点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/QwSVmFn1R2eSpXCNf32rYg/zh-cn_image_0000002821742095.png)打开虚拟传感器界面。在该界面，可以调节不同的传感器来测试应用，使用[@ohos.sensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-sensor)模块监听传感器值的变化。模拟器提供以下虚拟传感器：
  
 
 - 计步传感器：用于测量步数，对应的SensorId为PEDOMETER。
@@ -67,7 +67,7 @@
  
 可以拖动滑动条或者直接在文本框输入来改变不同传感器的值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/247MyvTrQ2Spj3yPNMoF-A/zh-cn_image_0000002838709841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/g2iowu-DSEuIfaLL8mTONQ/zh-cn_image_0000002821822219.png)
  
 
  
@@ -75,9 +75,9 @@
 []()[]()
 #### 网络
 
-模拟器的网络功能支持配置代理服务器和DNS地址，打开扩展菜单栏，并点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/KUX2B8ZhRsuRL_9BeYogkQ/zh-cn_image_0000002810589888.png)打开网络界面。
+模拟器的网络功能支持配置代理服务器和DNS地址，打开扩展菜单栏，并点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/l0SBccMvTjyrsokuto_p3w/zh-cn_image_0000002793022180.png)打开网络界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tVCtLRE-TD-TT69veI7zfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/LtsuIFajShudlqhjIKXzCg/note_3.0-zh-cn.png) 
 
 代理和DNS设置不可同时使用。
  
@@ -99,7 +99,7 @@
  
 
 - 使用DevEco Studio代理：读取并应用[DevEco Studio上的网络代理配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-environment-config#section10369436568)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/4IimKQyfQbi_KrgLYeUzNQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/f7nnpTSJS2WwENAQz-68Uw/note_3.0-zh-cn.png) 
 
 使用DevEco Studio代理时，模拟器不支持以下能力：
  
@@ -123,21 +123,21 @@ DNS设置
  
 从DevEco Studio 6.1.0 Beta2版本开始，新增DNS设置功能，开发者可以手动设置DNS服务器用于域名解析，设置后点击Apply提交。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/O41r2H5aQaG36LJhLfMJ4g/zh-cn_image_0000002838589795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Q1sQLF0OR5W-TOSlUjkzNQ/zh-cn_image_0000002792862328.png)
  
  
 []()[]()
 #### 摇一摇
 
-模拟器可以模拟用户对设备的摇一摇操作。点击工具栏上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SGJrUrfgSIqVEXXqUySLpA/zh-cn_image_0000002810429864.png)，可以模拟时长为1s的摇一摇操作。应用可以通过[@ohos.sensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-sensor)模块监听加速度传感器变化，当加速度传感器的变化量达到设定阈值时，触发摇一摇对应的业务逻辑。
+模拟器可以模拟用户对设备的摇一摇操作。点击工具栏上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/av8yoNZMSeKruSJvfVXyfg/zh-cn_image_0000002821742119.png)，可以模拟时长为1s的摇一摇操作。应用可以通过[@ohos.sensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-sensor)模块监听加速度传感器变化，当加速度传感器的变化量达到设定阈值时，触发摇一摇对应的业务逻辑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/SrtG5axHRIWvCuJ7ayQmZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/-acvjYv3TeKCjBnTliL51w/note_3.0-zh-cn.png) 
 
 仅phone和tablet类型的设备支持摇一摇。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/9g6_wA0wQJGCCvn4JEufFQ/zh-cn_image_0000002810589856.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/NCYUph1NQOeB4-Z-LgEOrg/zh-cn_image_0000002793022192.gif)
  
 
  
@@ -205,7 +205,7 @@ PCM编码
 - 应用调用对应Kit提供的API接口，通过电脑摄像头实现预览、拍照、扫码等功能。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/1XJWbSgXRZKHIOv98Lzb5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/GtEij_XVTlyeza_UK1emYA/note_3.0-zh-cn.png) 
 
 
 - 使用模拟器开发相机时，[相机配置信息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-i#profile)请使用：RGBA_8888格式、1280 * 720分辨率。
@@ -218,12 +218,12 @@ PCM编码
 对于缺少摄像头的场景，从26.0.0版本开始，模拟器提供虚拟相机功能。通过加载预置图片作为相机输入源，开发者可在无摄像头的环境中完整模拟相机拍照流程，完成相机相关的应用开发与调试。
  
 
-- 在模拟器扩展菜单栏上点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/nGdbxsx6TJKKdDOnhRIU4Q/zh-cn_image_0000002810589878.png)打开虚拟相机页面，上传一张符合规格要求的图片作为预置图片，上传后图片会被裁剪至720p。上传图片的规格要求请参考界面提示。
+- 在模拟器扩展菜单栏上点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/zhu-H7ZyRu-gGLZW_N37aQ/zh-cn_image_0000002793022184.png)打开虚拟相机页面，上传一张符合规格要求的图片作为预置图片，上传后图片会被裁剪至720p。上传图片的规格要求请参考界面提示。
 
 - 在应用中正常调用相机拍照接口，拉起摄像头时，相机预览界面会显示预置的图片。执行拍照操作，应用获取到的即为预置图片，并保存到应用指定的输出路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/yb2XIL86TMCS1RA4oshGKA/zh-cn_image_0000002838709807.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/uno0E-MRQ3WFgxWotRDihA/zh-cn_image_0000002821742175.png)
  
  
 []()[]()
@@ -239,13 +239,13 @@ PCM编码
 - 在屏幕上使用鼠标滚轮：模拟表冠旋转。从26.0.0版本开始，在表冠区域使用鼠标滚轮，也可模拟表冠旋转功能。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/MUrBDfurT0GQLBS0wDJgUg/zh-cn_image_0000002838709813.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Xn8S9t2OQtKlZFNmh25kDA/zh-cn_image_0000002793022140.png)
  
  
 []()[]()
 #### 设置
 
-模拟器支持设置主题、语言和截屏保存路径。打开扩展菜单栏，并点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/93RI51YoSVCoy7Ss5-xYXw/zh-cn_image_0000002810589918.png)打开设置面板。
+模拟器支持设置主题、语言和截屏保存路径。打开扩展菜单栏，并点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/mKGpmEcaRF6E3l9135L5Ug/zh-cn_image_0000002821742231.png)打开设置面板。
  
 
 - 主题：支持Light和Dark两种主题。
@@ -265,7 +265,7 @@ PCM编码
 - 截屏保存路径：设置模拟器工具栏的截屏功能对应的图片保存路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/m86vOrl8Qnu3d320Z_cIeg/zh-cn_image_0000002810589870.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/PZpg2qHCQNSe9h9aBRjIEQ/zh-cn_image_0000002821742255.png)
  
  
 []()[]()
@@ -294,18 +294,18 @@ PCM编码
 #### [h2]添加屏幕
 
 
-- 启动模拟器，点击工具栏的多屏按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/sMYmQUvqRby0CoilPY36Fw/zh-cn_image_0000002838589803.png)，打开多屏界面。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/jfici2-0Tu6EKFzL8k09yg/zh-cn_image_0000002838709833.png)
+- 启动模拟器，点击工具栏的多屏按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/TNyVmD5eTgCFJOnRkQgamw/zh-cn_image_0000002821822233.png)，打开多屏界面。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/bk0uNwIASnShApiZjdCeSA/zh-cn_image_0000002821742181.png)
  
 
 - 点击添加，可以选择Mate系列、Pura系列、Nova系列等产品型号，点击应用即可添加对应的屏幕。
 默认情况下，所有的屏幕是整体拖动和缩放的，如需单独拖动和缩放单个屏幕，请勾选界面上的每个副屏在独立窗口中显示，并点击应用按钮。从DevEco Studio 6.0.1 Beta1版本开始支持。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ZrCqk1wlSeGl0q4zcyTGOQ/zh-cn_image_0000002810589896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/H2XmsXkrSLKj5fcBax660w/zh-cn_image_0000002792862276.png)
  
 
 - 如需在多个屏幕上同时启动应用，请按界面提示，将module.json5中的launchType字段配置为multiton，具体请参考[UIAbility组件启动模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-launch-type)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zcDfwWnGQ8eLJ4OZPx_jLQ/zh-cn_image_0000002810589938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Wd9X9qd2THCiamuBpAR0-w/zh-cn_image_0000002792862302.png)
  
 
  
@@ -325,14 +325,14 @@ PCM编码
 - Size：屏幕的对角线长度，单位为inch。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/r8TQGLNbQ0esEIJilB6KbQ/zh-cn_image_0000002810429870.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/9NgeqwxjQBK_jhIW4RZvcw/zh-cn_image_0000002821822151.png)
  
  
 []()[]()
 #### [h2]使用扩展屏
 
 
-- 点击扩展屏，再点击模拟器工具栏返回按键![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Hs0tTbgaRyasQL4ou5_xew/zh-cn_image_0000002810429900.png)，即可返回上一级目录。按键主屏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/4hKXbfXyTdi-UYdBSx-36A/zh-cn_image_0000002810589924.png)和最近![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/SjtaPkV0QuGuMHng76l3DQ/zh-cn_image_0000002810589932.png)暂不支持在扩展屏上使用。
+- 点击扩展屏，再点击模拟器工具栏返回按键![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/JDBAOHghRuyiW_VaksbQ0w/zh-cn_image_0000002821822181.png)，即可返回上一级目录。按键主屏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/oTYPKTS1TQq3mGOEk2NSaw/zh-cn_image_0000002821822099.png)和最近![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/VZACLxHGSJm9hDfpc8KC-g/zh-cn_image_0000002793022240.png)暂不支持在扩展屏上使用。
 
 - 从扩展屏底部上滑，可直接清除应用。
 
@@ -341,9 +341,9 @@ PCM编码
 []()[]()
 #### [h2]删除屏幕
 
-点击多屏界面上的删除按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/VfHJcuqXSG2NQC_Z-emZSg/zh-cn_image_0000002810429874.png)，再点击应用，即可删除一块屏幕。
+点击多屏界面上的删除按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/W9iU9K8NRy2j6D7cQ7U8OA/zh-cn_image_0000002793022302.png)，再点击应用，即可删除一块屏幕。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/7jAnz2dQSIWowvx5CvBKjA/zh-cn_image_0000002810589898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ZbBK7_1GSISinj5UWlhcCQ/zh-cn_image_0000002792862196.png)
  
  
 []()[]()
@@ -366,18 +366,18 @@ PCM编码
 添加HiCar屏幕
  
 
-- 启动模拟器，点击工具栏的多屏按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/xpSnVyEDTY2HKCaYrQpTJQ/zh-cn_image_0000002810429938.png)，打开多屏界面。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/BeSgdb5CTRq61g67-Tydeg/zh-cn_image_0000002810429932.png)
+- 启动模拟器，点击工具栏的多屏按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/CzoRW3mFSgKZZvDXA3iQnQ/zh-cn_image_0000002821822255.png)，打开多屏界面。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/wBvQDtBPTJieDBNk1anxzw/zh-cn_image_0000002793022162.png)
  
 
 - 选择HiCar模式，点击添加，可选择添加默认HiCar屏幕或自定义屏幕参数，可以在多屏界面上直接修改屏幕参数，取值范围参考界面提示，修改后点击应用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/aUuOrm1ESdWbYJ9rbR7KPQ/zh-cn_image_0000002810429918.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/LzZYUSqCTIWiK791o46uxA/zh-cn_image_0000002793022248.png)
  
 
  
 
 - HiCar屏创建成功后，即可进行应用调试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/m3q1XXJySQax5crcNQ3yXg/zh-cn_image_0000002810429924.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/_QiZ0FzgQHma940ZyCbP7A/zh-cn_image_0000002821822133.png)
  
 
  
@@ -389,7 +389,7 @@ PCM编码
  
 在创建Car模拟器时，支持新增或删除屏幕，具体操作方式请参考[创建模拟器](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-create)。新增屏幕后，启动模拟器会自动展示副屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/XmWLPtyxQSqu_oeR_CnN3g/zh-cn_image_0000002838589759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Vi0lU9p4SuifrYIXc43hdg/zh-cn_image_0000002821742169.png)
  
 Car模拟器的每个屏幕对应一个独立用户，主屏与副屏的操作相互独立。例如安装、调试、卸载应用，主屏和副屏都需要独立操作。
  
@@ -401,9 +401,9 @@ Car模拟器的每个屏幕对应一个独立用户，主屏与副屏的操作�
  
 
  
-新增屏幕后，如果使用时不需要展示副屏，可点击模拟器工具栏多屏按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bNMrpqRNSCONAwk55_54ag/zh-cn_image_0000002838589821.png)，将对应屏幕去勾选并点击应用。
+新增屏幕后，如果使用时不需要展示副屏，可点击模拟器工具栏多屏按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/37Zx_ts7Q4ubxb91LFccpg/zh-cn_image_0000002821742141.png)，将对应屏幕去勾选并点击应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/hPGwkZbtRFaxGB_gXeoLGg/zh-cn_image_0000002810589830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/5kaaCSiGRNWy93s7aGpuAA/zh-cn_image_0000002821742203.png)
  
 
  
@@ -411,8 +411,8 @@ Car模拟器支持两种布局方式，书页式层叠布局和平铺式布局�
  
 书页式层叠布局：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/9rU6NlfiQemfvbUT57C84w/zh-cn_image_0000002810589902.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/_z0q7gvVRj62VH-nJuUMJA/zh-cn_image_0000002821742105.png)
  
 平铺式布局：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/SlODMBiWSIefwliJ900Bhg/zh-cn_image_0000002838709749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/yWfLk9g-Qtuh7bLs0ywQ4g/zh-cn_image_0000002821742243.png)

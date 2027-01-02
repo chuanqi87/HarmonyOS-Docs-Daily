@@ -147,7 +147,7 @@ Error message:No matching bindings found for serviceIdentifier: xxx
  
  
 
-- [CppCrash](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-quality-overview#section19523112309)应用崩溃指的是C/C++运行时崩溃，CppCrash进程崩溃检测基于操作系统信号机制。
+- [CppCrash](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way)应用崩溃指的是C/C++运行时崩溃，CppCrash进程崩溃检测基于操作系统信号机制。
 CppCrash常见场景及关键字检索表：
   
 

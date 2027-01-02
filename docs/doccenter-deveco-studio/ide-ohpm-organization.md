@@ -9,7 +9,7 @@
 在ohpm-repo中，只有组织成员才能上传该组织的包，如果一个包没有组织，那么后续版本更新只能由该包的首个上传者上传。组织管理用于管理组织信息。
 
 - 管理员用户的组织管理页面：可以查看所有组织的信息，编辑任何组织的管理员信息。此外，还能添加新组织、搜索现有组织，以及编辑和删除负责管理的组织。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/d5-6p4kWRSmWDHOdXRuwVA/zh-cn_image_0000002838589899.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/OHFdtbqdSdqFRYe-GQIzHQ/zh-cn_image_0000002793023536.png)
  
 
  
@@ -18,7 +18,7 @@
  
 
 - 普通用户的组织管理页面：只能够看到当前用户所属组织的信息，能够查看和搜索组织，编辑和删除所管理的组织。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/qqV1hc1uSaWtPIms160N-A/zh-cn_image_0000002838709881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/OdkofewjTzGUvlp6WEYX0w/zh-cn_image_0000002821743473.png)
  
 
  
@@ -28,7 +28,7 @@
  
 
 - 点击“新增”组织按钮，需要管理员用户权限，弹出添加新组织面板，可以新建一个组织，页面效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/fL0Aqpk1SS-IGylp6Fd0Ow/zh-cn_image_0000002810589988.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/RvG-651mTCS5tgbYOAgNKQ/zh-cn_image_0000002821823463.png)
  
 
  
@@ -38,7 +38,7 @@
 - 
 描述：展示组织的基本信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/dxmrY5srTX6zcZv4TJ5Upg/zh-cn_image_0000002810429982.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/cAvAIcqVSKOtb3UsyjW_Pw/zh-cn_image_0000002792863532.png)
  
 
  
@@ -48,14 +48,14 @@
 - 
 包：展示该组织下仓库所上传的所有包信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/KvwpOGprTIOtCC3SSq0oMg/zh-cn_image_0000002810429996.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/5MyhLyd2TVqqq8b1ZFYUTw/zh-cn_image_0000002821823443.png)
  
 
 - 
 成员：组织管理员对组织内成员的管理，可以输入用户名去添加一位成员进入组织和将成员移除出组织；组织成员只有查看组织成员列表权限。
 
 - 组织管理员页面：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/YDaGW0y9T9GE_JBFK7wBwg/zh-cn_image_0000002810429960.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/wgBaMd7mTNCCWJegl6PLgw/zh-cn_image_0000002821743455.png)
  
 
  
@@ -64,7 +64,7 @@
  
 
 - 组织成员页面：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/I25WNgSgRj2J5oh-zvJn2A/zh-cn_image_0000002838709925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/R8BBaNGMRfCmDzQAQPLPLA/zh-cn_image_0000002821823449.png)
  
 
  
@@ -72,7 +72,7 @@
 - 
 点击“新增成员”按钮：需要组织管理员权限，输入用户名，能够把该用户添加到组织中，成为组织成员。当组织成员添加后，成员用户将自动具有组织下所有包的维护者权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/fQY3hgWCRE6bf6FDhpoGjQ/zh-cn_image_0000002838709931.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/C5PfC-UsRlSkINE1IjVzqA/zh-cn_image_0000002821743459.png)
  
 
  
@@ -80,7 +80,7 @@
 - 
 点击“删除”组织成员按钮：需要组织管理员权限。如果删除的成员是组织管理员，且没有其他组织管理员，则不允许删除，一个组织必须有至少一个组织管理员。当删除组织成员是普通成员时，如果当前用户对组织下的包具有维护者权限，权限将被删除；当删除的组织成员是组织管理员时，如果当前用户对组织下的包具有所有者权限，权限将被删除。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/oJlviY8NT0WiZCCE4vE-5w/zh-cn_image_0000002838709887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/16bRz-IKQmiWgMHcTz0x3Q/zh-cn_image_0000002821823473.png)
  
 
  
@@ -92,17 +92,17 @@
 
 
 - 点击“编辑组织”按钮，需要组织管理员权限。进入编辑面板，可以修改组织的名称和描述，如果ohpm-repo内已经有该组织的包（组件数量不为0），则不允许修改名称：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/lCZcMQFqQRy23eJudxGbyQ/zh-cn_image_0000002810429966.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/_6INnpfbRKOqfhOKeV7TNQ/zh-cn_image_0000002821823457.png)
  
 
  
 
 - 点击“编辑组织管理员”按钮，进入组织管理员详情页面，需要管理员用户权限。能够查看组织的管理员列表，并且对组织管理员进行新增或删除。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/jx_6QPTtQHuoPnJCdC5g_A/zh-cn_image_0000002810589972.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/aK_XEzEeRf-_46U0iGYkTA/zh-cn_image_0000002793023516.png)
  
 
 - 点击“新增组织管理员”按钮，输入用户名将用户添加为组织管理员。当成功添加组织管理员后，当前用户将自动具有组织下所有包的所有者权限。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/pmQTGLVwQeWYD7LntABmsA/zh-cn_image_0000002810429948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/7Ln_69YWTp-NZcx0FTORRA/zh-cn_image_0000002792863544.png)
  
 
  
@@ -110,7 +110,7 @@
  
 
 - 点击"删除"组织管理员按钮，当组织管理员只有一个时，则不能被删除，一个组织必须有至少一个组织管理员。如果当前用户对组织下的包具有所有者权限，权限将被删除。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/vXQrNQNIRn-L2JiVmhEWnw/zh-cn_image_0000002838589883.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-GblSaOcT0iv1YcdYrl9jA/zh-cn_image_0000002821823439.png)
  
 
  
@@ -118,10 +118,10 @@
  
 
 - 点击“删除”组织按钮，如果ohpm-repo内已经有该组织的包（组件数量不为0），则不允许删除组织。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/qkA614oZQTOeIHAWBPTxIA/zh-cn_image_0000002838589873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/x_N8JuR-TliMbEEfXClzUA/zh-cn_image_0000002821823453.png)
  
 
  
 
 - 点击搜索组织，组织搜索可以根据组织名称和组织管理员名称搜索。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/9x4d9WhmSwa7pGgbkwydXg/zh-cn_image_0000002810589986.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/SYzyASsiS46nqJTxxCapQg/zh-cn_image_0000002821743463.png)

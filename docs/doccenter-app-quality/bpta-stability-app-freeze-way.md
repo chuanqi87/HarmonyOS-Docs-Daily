@@ -4,7 +4,7 @@
 # 应用冻屏问题排查方法
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/a8RPxC-JSbCHyUEUiKC7dQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/60dgKP6KR9az5TIc0NJvEg/notice_3.0-en-us.png) 
  
 应用冻屏日志获取方法与日志规格详见[日志获取](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines#日志获取)和[日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines#日志规格)。
   
@@ -69,7 +69,7 @@ hiappevent对外提供订阅系统卡死事件，可以查询卡死事件信息�
   
 该字段表示应用发生故障时所处前后台状态。
   
-值得注意的是，APP_INPUT_BLOCK 用户输入响应超时，事件能够分发到应用上，所以应用必为前台状态。
+值得注意的是，APP_INPUT_BLOCK用户输入响应超时，事件能够分发到应用上，所以应用必为前台状态。
   
 
 - 
@@ -166,7 +166,7 @@ No.21 : Event { send thread = 3205, send time = 2024-08-07 04:11:15.417, handle 
   
 用户输入事件传递链中的任务都属于VIP优先级任务，为保障第一时间响应用户。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/rAwcqoBSTqOeoRJCr2ZopA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Bn3P8rm7SN-dSGry2CTnVg/note_3.0-en-us.png) 
   
 watchdog任务位于此优先级队列中，观察可发现其是每隔3s发送一次。
   
@@ -462,7 +462,7 @@ DFX 相关打印：
 - 
 应用退出
  
-搜索关键词“is going to exit due to APP_FREEZE”获取应用退出时间点
+搜索关键词“is going to exit due to APP_FREEZE”获取应用退出时间点。
   
 一种可能的场景：应用退出时还未完成抓栈，该情况下无法获取到栈信息。
   
@@ -474,15 +474,15 @@ b. 推断故障检测区间
   
 c. 判断该时间区间内应用主线程运行状态：
   
-应用主线程日志完全无打应输出：卡死在最后日志打印的接口调用处
+应用主线程日志完全无打印输出：卡死在最后日志打印的接口调用处
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/zM-XyH5LTAq8COFRxGkNrg/zh-cn_image_0000002838671791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/jrVUGf66S0iSSxTYGiQJBQ/en-us_image_0000003600201843.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/TnRNIz6SQsaXfwWsfTcVOQ/zh-cn_image_0000002810551854.png)例如示例：APP_INPUT_BLOCK 类型在07:24:08.167上报，应用主线程在07:24:01.581后就没有打印了，可排查是否为FormManagerService: [form_mgr_proxy.cpp(GetFormsInfoByApp:1128)]中的逻辑超时。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/tSXmuE6bSjin_Z3xKSAEiQ/en-us_image_0000003600082355.png)例如示例：APP_INPUT_BLOCK 类型在07:24:08.167上报，应用主线程在07:24:01.581后就没有打印了，可排查是否为FormManagerService: [form_mgr_proxy.cpp(GetFormsInfoByApp:1128)]中的逻辑超时。
   
 应用高频打印输出同类日志：分析对应输出表示的场景及其合理性
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/jgk3g9dLQIW8FcjhQ85AzA/zh-cn_image_0000002838551775.png)例如示例：进程在被杀死前在大量输出，对应的ImageEffect领域需排查此日志是否正常，是否陷入死循环或频繁调用场景。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/g77w0RA-SJ-DSu0g8tTXYw/en-us_image_0000003600142302.png)例如示例：进程在被杀死前在大量输出，对应的ImageEffect领域需排查此日志是否正常，是否陷入死循环或频繁调用场景。
   
 
  
@@ -496,25 +496,25 @@ c. 判断该时间区间内应用主线程运行状态：
 - 
 进程频繁执行密集任务超时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/X60ngHVjR2WP8fzjLaddcg/zh-cn_image_0000002838551771.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UtK8qlfeRVSUq72uE7HbFA/en-us_image_0000003600201844.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/jaC57_twSDuE-g2sWG0MnA/zh-cn_image_0000002810391842.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/pd02lDsXRR-p-XVJaMC47g/en-us_image_0000003600082356.png)
   
-示例为：PreviewArea::updateShotComponent（更新组件） -> ohos.animator （执行动画）-> 密集的动画执行过程达9.2s；
+示例为：PreviewArea::updateShotComponent（更新组件） -> ohos.animator （执行动画）-> 密集的动画执行过程达9.2s。
   
 线程繁忙地循环执行某业务，分析每一小段业务：
   
 
-- 不符合业务场景（此处不应该频繁调用），分析业务代码，为何会循环执行；
+- 不符合业务场景（此处不应该频繁调用），分析业务代码，为何会循环执行。
 
-- 符合业务场景，分析每一小段业务是否耗时超过预期，性能为何不满足设计规格；
+- 符合业务场景，分析每一小段业务是否耗时超过预期，性能为何不满足设计规格。
 
   
 
 - 
 进程执行某一任务超时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/hL48JnKaRWiZLprVKJlPhw/zh-cn_image_0000002810391844.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/mMskBd-GS46gBRiMQ3BMaQ/en-us_image_0000003600142303.png)
   
 示例为：OHOS::AppExecFwk::FormMgrAdapter::GetFormsInfoByApp接口执行时长达到8s。
   
@@ -522,4 +522,4 @@ c. 判断该时间区间内应用主线程运行状态：
 - 
 进程多段任务累积超时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/TMWa_LogSrqsAW6mx69PfQ/zh-cn_image_0000002810551856.png)示例中：三段任务累积到达6s超时，判断场景为屏幕旋转后页面动画超时。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/RBtmIHdVQtyilrOzPNHtsQ/en-us_image_0000003600201845.png)示例中：三段任务累积到达6s超时，判断场景为屏幕旋转后页面动画超时。

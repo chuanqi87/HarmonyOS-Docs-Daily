@@ -27,7 +27,7 @@ Trace打点
 - 
 冗余空回调
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/kCYKOk6kRBaSLebOmJF2lw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/aU79CaXTTYa6ElEBB-2Fmg/note_3.0-en-us.png) 
  
 建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-avoid-empty-callback](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-avoid-empty-callback)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
   
@@ -194,7 +194,7 @@ struct NoRedundantOperation {
  
 图1 反例标签"H:ScrollSlide"Trace图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Up9oYMClSj2EfEhWxiEr7w/zh-cn_image_0000002810551632.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ZpIoHazJSeqEi1byGftQVg/en-us_image_0000003600201581.png)
  
 通过上图可知，在3.5s的滑动过程中，总计触发了424次日志打印以及Trace追踪，打印一次日志的平均耗时为84μs，由此可以计算出冗余的debug日志浪费了35.616ms。release版本建议删除无效日志的打印。
  
@@ -402,11 +402,11 @@ struct PositiveOfOnScroll {
  
 图2 案例一onWillScroll事件回调耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/LDrBaLpUSv64UR0jRHTgwQ/zh-cn_image_0000002838671569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/0U7W5TBOT5yGi6ZKoGIWPg/en-us_image_0000003600082093.png)
  
 图3 案例二onWillScroll事件回调耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/twpwKcvZSHehYczzYwSqDA/zh-cn_image_0000002810391630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/69OaDi2aT6iVRlwQi1flhA/en-us_image_0000003600142040.png)
  
 
 - 帧率对比
@@ -414,19 +414,19 @@ struct PositiveOfOnScroll {
  
 图4 onWillScroll执行耗时操作的丢帧率
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/TdFtoNzuShaiQDoJS6wK-Q/zh-cn_image_0000002838671561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/zTPBbrZ0TZSl5UnPtloGhQ/en-us_image_0000003600201582.png)
  
 图5 onWillScroll不执行耗时操作的丢帧率
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/UOX1-o_0QIu8LG14qJdkog/zh-cn_image_0000002810551634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/kggyNfhNTWmyofKTZATEEA/en-us_image_0000003600082094.png)
  
 图6 首帧Trace详细信息
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7aUsKWHYTYORCA1bfeNeuw/zh-cn_image_0000002838671567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/aaT4EZJ5TTGjXH5Rb5qXSQ/en-us_image_0000003600142041.png)
  
 通过图2、图3可知，onWillScroll事件回调中带有耗时操作，会占用主线程20ms左右的时间。由图4可知在具有耗时操作的滑动过程中，丢帧率高达87.5%。观察图6卡顿首帧Trace的详细信息发现，原本期望完成时间为8.3ms。因为onWillScroll中耗时操作的影响，使得实际处理时间为25ms，远超期望时间，短时间内连续触发该回调就会导致发生连续丢帧现象。因此在开发过程中，开发者应该尽量避免在高频事件回调中处理耗时操作，否则将导致应用性能大幅下降。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/N4zWAIIFQP-qOvDdPXpfVw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/WPlQTSN1Tx6nKbqpgA2wjA/note_3.0-en-us.png) 
  
 本案例在onWillScroll事件回调的开始开启打点追踪，在事件回调结束前停止性能打点追踪，用以测试有无耗时操作的性能差异。关于本例中使用性能打点的介绍，请参考[@ohos.hiTraceMeter (性能打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter)。案例中关于帧率检测，丢帧分析，请参考[帧率问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-zhenlv)。
   
@@ -483,11 +483,11 @@ aboutToReuse(params: Record<string, number>): void {
  
 图7 反例滑动时单个aboutToReuse耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/0z_n5P0bQXe87TCpXHbuLA/zh-cn_image_0000002838671563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/gT6-IPVkQpSLZVY6httK1Q/en-us_image_0000003600201583.png)
  
 图8 正例滑动时单个aboutToReuse耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/pGts-Ge8T16vYW5I6bZ-mg/zh-cn_image_0000002838551549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/VXAUhV4ISUaVAiX9VrYFWA/en-us_image_0000003600082095.png)
  
 如图7所示，从反例Trace中“H:ReuseOfGrid”标签可以看出，单个aboutToReuse执行耗时20ms。而从图8正例Trace中“H:ReuseOfGrid”标签看，单个aboutToReuse执行耗时仅56μs。带有耗时操作的单个aboutToReuse执行耗时远超期望时间8.3ms，在Grid滑动高频调用aboutToReuse的场景中，将会导致应用连续丢帧卡顿，性能大幅下降。因此，组件复用时应避免在aboutToReuse中执行耗时操作。
  
@@ -620,7 +620,7 @@ struct CustomComponentB {
 []()[]()
 #### [h2]循环渲染
 
-在懒加载滑动场景中，框架会根据滚动容器可视区域按需创建组件，关于懒加载接口的描述如下
+在懒加载滑动场景中，框架会根据滚动容器可视区域按需创建组件，关于懒加载接口的描述如下所示。
  
 ```typescript
 LazyForEach(
@@ -634,7 +634,7 @@ LazyForEach(
  
 三种函数的正反例效果类似，故本次只针对itemGenerator进行测试，下面依然基于Grid懒加载组件复用场景进行分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HBqzfoiXSxGJ_xK0NGxF2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/4Ra3sV8CRyepCdiOyl1lSQ/note_3.0-en-us.png) 
  
 本案例中子组件生成函数itemGenerator以及键值生成函数keyGenerator详细信息，请参考[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)。获取索引数据函数getData的说明，请参考[IDataSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach#idatasource)。
   
@@ -712,15 +712,15 @@ build() {
  
 图9 itemGenerator中执行耗时操作的滑动效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/lR9MrbzKQMqsKB095K2R1w/zh-cn_image_0000002810551630.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/HUQuJSVRSduSYmRv7Y1eEw/en-us_image_0000003600142042.gif)
  
 图10 itemGenerator中不执行耗时操作的滑动效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/KJIH8pmQSS-GHy1MXZW61A/zh-cn_image_0000002810391620.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/lfUROKL0T7ydqIgT2Ci-kQ/en-us_image_0000003600201584.gif)
  
 图9是在itemGenerator入参函数中执行耗时操作的滑动效果，可以明显看出滑动时存在卡顿，item节点刷新慢等问题。图10是在aboutToAppear中执行耗时操作，把耗时操作计算的值timeConsumingValue传入itemGenerator的滑动效果，可以看出滑动效果流畅，无卡顿问题。
  
-因此，在懒加载滑动场景中，应避免在LazyForEach的itemGenerator，keyGenerator，getData中执行耗时操作，可以有效减少应用卡顿丢帧的问题，提升用户体验。
+因此，在懒加载滑动场景中，应避免在LazyForEach的itemGenerator、keyGenerator、getData中执行耗时操作，可以有效减少应用卡顿丢帧的问题，提升用户体验。
  
   
 []()[]()
@@ -919,7 +919,7 @@ struct PositiveOfProperty {
 
 在应用开发中，经常会调用系统提供的接口，比如读取本地文件、处理服务端数据等等。若对接口使用不合理，可能引起延迟、卡顿、丢帧等性能问题。以如下系统提供的接口为例，总结了使用中的注意事项。下面以ResourceManager同步获取资源的接口为例进行分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/T9SGdaK0RkCvq2_BEiqcWQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/0aQ-k4pJTvG-6e1h-RjJ9A/note_3.0-en-us.png) 
  
 建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-use-taskpool-for-web-request](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hp-arkui-use-taskpool-for-web-request)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
   
@@ -1058,11 +1058,11 @@ struct GetStrOfId {
  
 图11 通过资源对象获取数据的耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/gXobc2dDRDaceDh0Gc3qAw/zh-cn_image_0000002810391622.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/DsPbwttBQW6HrQFDXDScEA/en-us_image_0000003600082096.png)
  
 图12 通过资源id获取数据的耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/RKOVUtljR7GqbZd_bzKSkg/zh-cn_image_0000002810391632.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/7_NtRTT0Sr68A1Bzac9LYw/en-us_image_0000003600142043.png)
  
 getStringSync参数为资源信息时（1.956ms）比参数为资源ID值时（0.071ms）耗时更多，因为通过resource对象获取资源时，获取的是拷贝对象，获取过程中发生了一次深拷贝，而通过资源ID获取子元素，直接获取原对象的引用。所以当需要使用类似方法时，使用资源ID值作为参数更优。
  
@@ -1070,7 +1070,7 @@ getStringSync参数为资源信息时（1.956ms）比参数为资源ID值时（0
  
 wordBreak属性
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Cv9BAmV4Sna0N3j3b-iN9w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/XSZ9_n59QfSfXJMVJU4qkQ/note_3.0-en-us.png) 
  
 建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-use-word-break-to-replace-zero-width-space](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-use-word-break-in-space)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
   
@@ -1080,9 +1080,9 @@ wordBreak属性
  
 虽然零宽空格在许多情况下都是有用的，但它也可能引起问题，特别是在文本处理和数据清洗中。不注意这些看不见的字符可能导致数据的意外错误、搜索失败、数据不一致等问题。因此，在处理来自不同源的文本数据时，了解和考虑这些不可见字符是非常重要的。
  
-避免在文本组件内使用零宽空格(\u200b)的形式来设置断行规则，推荐使用[wordBreak](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#wordbreak11)，wordBreak在使用性能方面优于零宽空格。例如推荐用法为：Text(this.diskName).wordBreak(WordBreak.BREAK_ALL)。
+避免在文本组件内使用零宽空格(\u200b)的形式来设置断行规则，推荐使用[wordBreak](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#wordbreak11)方法，该方法在使用性能方面优于零宽空格。例如推荐用法为：Text(this.diskName).wordBreak(WordBreak.BREAK_ALL)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1WE4IxxsQMitHpMIPqKbEA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/s6R7SgG4RJOttzUv8tauoA/note_3.0-en-us.png) 
  
 常见高耗时接口有：[getInspectorByKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#getinspectorbykey9)、[getInspectorTree()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#getinspectortree9)、[sendEventByKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#sendeventbykey9)、[sendTouchEvent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#sendtouchevent9)、[sendKeyEvent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#sendkeyevent9)、[sendMouseEvent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#sendmouseevent9)。
   
@@ -1191,7 +1191,7 @@ export class Item {
  
 图13 不使用多线程的Trace信息
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/GORTQAkAR3mrD4wlupt0Yg/zh-cn_image_0000002810551636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/KIDh3oWjRuS5pZhBuTe9ag/en-us_image_0000003600201585.png)
  
 从图中可以看到，在主线程中出现了大块的耗时，直接导致用户在滑动的时候能感受到明显的卡顿。异步回调函数最后也由主线程执行，所以应该尽量避免在回调函数中执行耗时操作。可以使用系统自带的[@ohos.taskpool（启动任务池）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞，以下为使用TaskPool优化后的代码：
  
@@ -1288,13 +1288,13 @@ async function mockRequestData(context: Context): Promise<Item[]> {
  
 图14 使用多线程的Trace信息
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8-Rsv6K7TpuHVVurbaPGcA/zh-cn_image_0000002838551561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/_-gJTiMdQPSTbI-y5bUvYQ/en-us_image_0000003600082097.png)
  
 通过上图可以看出，使用多线程能力TaskPool后，将原先在主线程中的获取资源的任务getRawFileContent转移到了TaskWorker线程，避免了获取资源导致的主线程长时间阻塞，但是TaskWorker将结果返回给主线程，主线程反序列化数据的过程中依然会消耗一定时间，接下来在泳道图中搜索"H:Deserialize"标签查看主线程反序列化耗时。
  
 图15 主线程反序列化耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/0HuJUD5_SlG0IJ2IMs1BKw/zh-cn_image_0000002838671571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xzc3xCEQT5as3h_gN5nOHA/en-us_image_0000003600142044.png)
  
 从图中可以看出主线程在反序列化TaskWorker线程返回的数据依然存在12ms的耗时，超过当前测试设备的Vsync周期（8.3ms），应用可能会因此引起卡顿。针对跨线程的序列化耗时问题，系统提供了@Sendable装饰器来实现内存共享，可以在返回的Item类上使用@Sendable装饰器，继续优化性能。
  
@@ -1319,7 +1319,7 @@ export class Item {
  
 图16 使用@Sendable装饰器后主线程反序列化耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/rgTF4BW_Qiu407RBwfaEwQ/zh-cn_image_0000002838551559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/BhdbXhG4TaerWM7UF_lmDQ/en-us_image_0000003600201586.png)
  
 从图中可以看出反序列化的耗时由12ms减少到1.6ms，明显减少了主线程的阻塞时间，所以当主线程需要反序列化其他线程返回的大量数据时，可以使用@Sendable装饰器减少主线程的时间消耗。
  

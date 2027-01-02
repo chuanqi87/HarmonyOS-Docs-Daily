@@ -33,7 +33,7 @@
  
 连续点击后，图标大小会异常变化，导致闪屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/_AP6UCs3SKyg3QBMAJ0mUw/zh-cn_image_0000002838672521.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/DwKifEW7SLGNpx1la8GFgw/en-us_image_0000003600142105.gif)
  
 ```typescript
 @Entry
@@ -166,7 +166,7 @@ struct ClickRight {
  
 运行效果如下图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8f5f0qETQzKjhq_qjQq_-g/zh-cn_image_0000002810552590.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VRbmj-rORHS2ZA2OkCF-ag/en-us_image_0000003600201647.gif)
  
   
 []()[]()
@@ -176,7 +176,7 @@ struct ClickRight {
  
 滑动Tabs组件时，上方标签不能同步更新。下方内容完全切换后，标签闪动跳转，产生闪屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/CzZuVPhIRlWyLyxJS01pEA/zh-cn_image_0000002838552501.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/yKQJUK1yTt6i9egIKIELVg/en-us_image_0000003600082159.gif)
  
 ```typescript
 @Entry
@@ -347,7 +347,7 @@ build() {
 }
 ```
  
-TabsAnimationEvent方法如下所示。
+事件详情如下所示。
  
 ```typescript
 private getCurrentIndicatorInfo(index: number, event: TabsAnimationEvent): Record<string, number> {
@@ -387,7 +387,7 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
  
 运行效果如下图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/8V8UFVCeSM6Wn7aQUvr9lg/zh-cn_image_0000002810392580.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/rQQyU_fdQp6Fzk2R8BAU6Q/en-us_image_0000003600142106.gif)
  
   
 []()[]()
@@ -397,7 +397,7 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
  
 下拉刷新时，应用卡顿，出现闪屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3rPW_yeATHOa8eyRO9uvyA/zh-cn_image_0000002810552588.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DVsGxCldT4mL4BH9K8Ze0g/en-us_image_0000003600201648.gif)
  
 ```typescript
 @Builder
@@ -467,7 +467,7 @@ private getListView() {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/nht81OubSY6cZFwM0o2v7g/zh-cn_image_0000002838672523.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/2MjJsclzRAquy_Z-efCkHA/en-us_image_0000003600082160.gif)
  
   
 []()[]()

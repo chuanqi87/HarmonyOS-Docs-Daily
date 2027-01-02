@@ -20,7 +20,7 @@
 - 如需开启编译报错智能分析和自动修复，进入File > Settings（macOS为DevEco Studio > Preferences/Settings） > CodeGenie > General页面，勾选Enable AI auto-fix for build errors和Allow AI to modify local files for auto-fix。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/S_rnmncASv2j14_7HqwMZg/zh-cn_image_0000002810432286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/d2yU-ANDTK-23CGT0FmmLA/zh-cn_image_0000002821743451.png)
  
 
 
@@ -32,7 +32,7 @@
  
 若弹窗提醒"Please sign in to access DevEco CodeGenie"，请先登录CodeGenie后，再次点击Add To Chat图标查看解决方案。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/jzw03-G1RcOBz8GiDBanHQ/zh-cn_image_0000002838712217.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/1ZooyvAyS9-X7agoYg-MBA/zh-cn_image_0000002821823455.png)
  
 
 
@@ -45,18 +45,18 @@
 
 - 点击编辑区Accept（或使用快捷键Ctrl+Shift+Y），确认和接受AI提供的修复方案；点击Reject（或使用快捷键Ctrl+Shift+N）拒绝。
 
-- 点击右侧对话框中的Accept All/Reject All按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/L-F2MT3ET5CcR89_lHWSYQ/zh-cn_image_0000002810592282.png)可接受或拒绝该文件的修改。
+- 点击右侧对话框中的Accept All/Reject All按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/KcSlntHhSQm2hgjBzf4_Jw/zh-cn_image_0000002821823461.png)可接受或拒绝该文件的修改。
 
  
 
 - DevEco Studio 6.1.0 Beta2及之后版本：
 
-- 点击右侧对话框中的Accept All/Reject All按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oKLCFIZXTO-mJq8cq6NJMg/zh-cn_image_0000002838712215.png)可接受或拒绝该文件的修改。
+- 点击右侧对话框中的Accept All/Reject All按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/m9WaHAYwRey-rJTbEUXNXA/zh-cn_image_0000002793023512.png)可接受或拒绝该文件的修改。
 
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/5YoGToj1Rk6TapffqulrUw/zh-cn_image_0000002838592199.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/eG9QxPCzQkmNOL7p6K82Zg/zh-cn_image_0000002793023508.png)
  
 
 
@@ -68,4 +68,4 @@ DevEco Studio 6.1.0 Beta2及之后版本，勾选对话问答结果中的Auto Ru
  
 DevEco Studio 6.1.0 Beta2之前版本，勾选对话问答结果中的Automatically compile and verify without prompting，或者File > Settings> CodeGenie >General中的Allow AI to automatically run compilation verification during auto-fix，开启自动编译验证开关。取消勾选File > Settings> CodeGenie >General中Allow AI to automatically run compilation verification during auto-fix选项，关闭自动编译验证开关。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IZvQsQbDTm-rykgakVusaw/zh-cn_image_0000002810432288.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/QF_2xhCOQZm1J392DY6lUg/zh-cn_image_0000002792863546.png)

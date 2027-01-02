@@ -61,7 +61,7 @@
 - [HarmonyOS深色模式关闭常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0018)
  
  
-- [鸿蒙媒体库受限权限申请全场景常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0019)
+- [媒体库受限权限申请全场景常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0019)
  
  
 - [应用图标名称包名来源覆盖与显示常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0020)

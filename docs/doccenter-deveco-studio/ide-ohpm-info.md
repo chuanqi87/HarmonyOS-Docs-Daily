@@ -13,7 +13,7 @@
 ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ZFq6r1QaRNaDhegxnkyNug/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/OxeREbewRLqcy6wq6MUIfQ/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -125,7 +125,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
  
 从ohpm 6.0.2.636版本开始，可以在 info 命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/2ZPPvIGDRyyp6MACotTUfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wASfXgkYRoCm96enqnlyGw/note_3.0-zh-cn.png) 
 
 上述选项中配置的registry，fetch_timeout和strict_ssl，仅在执行当前info命令时生效，不会修改项目级或者用户级的配置文件。
  
@@ -144,7 +144,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
 - tags：查看三方库的tag列表。
 
-- versions：查看三方库版本列表，查询结果按照发布时间升序排列，以列表形式进行分页展示。可通过Options中[pageNum](#section12987141924519)和[pageSize](#section7425335114510)设置页码和每页数量，命令配置为versions  --pageNum <number>  --pageSize <number>。
+- versions：查看三方库版本列表，查询结果按照发布时间升序排列，以列表形式进行分页展示。可通过Options中[pageNum](#section131520145911)和[pageSize](#section330944371018)设置页码和每页数量，命令配置为versions  --pageNum <number>  --pageSize <number>。
 
 - license：查看三方库的许可证。
 
@@ -158,7 +158,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/CLXtIoWHSl2rqLHULzAp9Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/LjZuMq-cSv6PLUV3_BWA1g/note_3.0-zh-cn.png) 
 
 
 - tags：展示三方库的所有tag列表，不支持在依赖名称后通过@拼接具体version或tag实现过滤，如“ohpm info @ohos/lottie tags”等同于“ohpm info @ohos/lottie@latest tags”、“ohpm info @ohos/lottie tags”等同于“ohpm info @ohos/lottie@1.0.0 tags”。

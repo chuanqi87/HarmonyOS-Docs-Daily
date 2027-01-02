@@ -3,19 +3,19 @@
 []()[]()  
 # 网络资源低功耗建议
  
-
+ 
 []()[]()
 #### 建议
 
 应用资源预缓存时，建议不要提前下载过多资源，以免SOC功耗和Wi-Fi功耗劣化。以小视频播放场景为例，如果提前加载前后视频片源数量过多，会导致功耗增加。
  
- 
+  
 []()[]()
 #### 开发步骤
 
 提前下载视频资源可使用有prefetch前缀的预加载接口。例如，网页加载资源使用的示例如下：
  
-```typescript
+```TypeScript
 // Load web resources in advance
 this.webviewController.prefetchPage('url');
 ```

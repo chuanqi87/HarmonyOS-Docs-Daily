@@ -8,7 +8,7 @@ DevEco Studio支持通过Generate ArkTSDoc功能，将代码文件中变量、�
  
 从DevEco Studio 6.1.0 Beta1版本开始，ArkTSDoc功能支持多模块导出，以及导出时支持设置不需要被导出的目录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/IObv_bATTiekDYVO3IbWqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ogqpGZo1R12yfNzsYkW_Cw/note_3.0-zh-cn.png) 
 
 
 - 当前支持对工程或目录下.ets/.ts/.js/.md格式文件生成ArkTSDoc文档。
@@ -32,7 +32,7 @@ DevEco Studio支持通过Generate ArkTSDoc功能，将代码文件中变量、�
 
 点击Modules后的下拉箭头，会弹出所有模块，可以选择单个或多个模块作为导出范围。当模块数量较多时，可以使用检索功能，快速定位模块。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/LIt3OfvmQRKvS8R3Q4WC9A/zh-cn_image_0000002838591925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/tns4m9mJTTWvT93OZJBUpQ/zh-cn_image_0000002792863756.png)
  
 
 
@@ -44,7 +44,7 @@ DevEco Studio支持通过Generate ArkTSDoc功能，将代码文件中变量、�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/qsOcMS0cT0asa9mPfdN9DA/zh-cn_image_0000002810432012.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EzOgGFsiTf-Llk2zjhkMuQ/zh-cn_image_0000002821823667.png)
  
 
 
@@ -56,7 +56,7 @@ DevEco Studio支持通过Generate ArkTSDoc功能，将代码文件中变量、�
 
 生成的ArkTSDoc左侧文档目录和原工程目录结构一致，右侧可点击跳转到当前文件包含的某个变量、方法、接口或类的文档位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/le8zoVWLTz6LFalsVD7KNQ/zh-cn_image_0000002838591923.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/VY76tvgVRTueurMYAdc1HA/zh-cn_image_0000002821743663.png)
  
 若没有勾选Open generated documentation in browser选项，在生成ArkTSDoc后，DevEco Studio右下角弹出对应提示框，可以点击Go to Folder跳转到生成的ArkTSDoc文件夹，用浏览器打开文件夹中index.html文件即可查看ArkTSDoc文档。
  
@@ -104,4 +104,4 @@ export class Demo {
  
 ArkTSDoc文档生成结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/vakXx9HyRr2jgoOlze22YA/zh-cn_image_0000002810432010.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/aZEEF1fTT9aPQBESisep0w/zh-cn_image_0000002793023718.png)

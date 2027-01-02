@@ -13,7 +13,7 @@
 ohpm publish [options] <har_or_tgz_file>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/OdS96oB4QSSiUepv1opThQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/1m_nd-_wTE-peeXHbzTm8w/note_3.0-zh-cn.png) 
 
 
 - har_or_tgz_file：压缩包路径，可以是 .har 包格式和由 hsp 模块打包出来的 .tgz 包格式，必选参数。
@@ -39,7 +39,7 @@ ohpm publish [options] <har_or_tgz_file>
 - 一旦三方库以给定的名称和版本发布并审核通过后，该特定名称及对应的版本号将被占用，无法再次使用，即使它已被 [ohpm unpublish](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-unpublish) 下架。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Nuic1Ed0R-K66wvES7rsoA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/HlRj3tzeQz2iNGgxQE6q-g/caution_3.0-zh-cn.png) 
 
 
 - 为了保证.har 和 .tgz 包的编译与运行正常，包中的 oh-package.json5 必须包含该包的所有直接依赖，若有依赖通过项目级别的 oh-package.json5 引入，则相应的依赖也必须写入包中对应的 oh-package.json5 中。
@@ -63,7 +63,7 @@ ohpm publish [options] <har_or_tgz_file>
 - ohpm打包的三方库须以.har和.tgz作为其扩展名；
 
 - 三方库所有内容须放置在package目录内，且package目录内需包含oh-package.json5配置文件、README.md文件、LICENSE文件和CHANGELOG.md文件，其中oh-package.json5配置文件须包含必选字段（请参阅[oh-package.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5)文件字段说明）；
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ajKv2GjjTLCHZeG8UWe4Cw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/pv62VjJ7Tymcnd0S_S8wEg/note_3.0-zh-cn.png) 
 
 README.md文件、LICENSE文件和CHANGELOG.md三个文件在该HAR包发布至[OpenHarmony 三方库中心仓](https://ohpm.openharmony.cn/#/cn/help/publishrequirefile)时必须包含，且不能为空。
  
@@ -293,4 +293,4 @@ ohpm publish publish_test.har
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/hLhnHIwJQumZx0922GWj5A/zh-cn_image_0000002810591728.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/UerHZni3RZ28EkXT0YQt3w/zh-cn_image_0000002821742461.png)

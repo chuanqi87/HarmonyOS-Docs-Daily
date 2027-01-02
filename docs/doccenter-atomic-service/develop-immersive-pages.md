@@ -7,7 +7,7 @@
 []()[]()
 #### 实现介绍
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/9eAgbPm0Q4eLmw4GHJWhSA/zh-cn_image_0000002835422941.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/xtl4h-1fT2ioqPg8ettNFA/zh-cn_image_0000002839125593.png)
  
 对于沉浸式页面来说，整个元服务展示界面可以简单分为三个部分。
  
@@ -46,7 +46,7 @@
 []()[]()
 #### 页面安全区域避让
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/kioKvWDRQFGIgiYNbF2SlQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/gMwTRpL3Tw-cPU1h-b68XA/caution_3.0-zh-cn.png) 
  
 TabBar组件会自动实现底部导航栏避让。
   

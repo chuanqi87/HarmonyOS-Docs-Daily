@@ -9,12 +9,12 @@
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击“应用管理”。
 
-- 在左上角的应用列表中选择对应应用/元服务。
+- 在左上角的应用列表中选择对应HarmonyOS应用/元服务。
 
 - 左侧导航栏选择“质量和运维 > APMS >故障指标”，进入故障指标主界面。
 
 - 选择“功耗”页签，进入功耗指标详情页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ceqO42TfRHOLTf-haRMKnQ/zh-cn_image_0000002719090484.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/9XQnXLiWQfaPc20abDjK_g/zh-cn_image_0000002845334345.png)
  
 以下为功耗指标图表对应的筛选条件说明：
   
@@ -39,6 +39,12 @@
   
  
  | 
+设备类型
+   | 
+设备类型，例如：phone
+  
+ 
+ | 
 设备型号
    | 
 设备型号代码，例如：“ALN-AL00”对应“Mate 60 Pro”
@@ -59,7 +65,7 @@
 
 功耗趋势分析呈现应用功耗数据的变化情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Fp3FArNyRAaSgoZE1LpnUQ/zh-cn_image_0000002748530389.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/l5cL2gbdQt-0XFC7DGycEQ/zh-cn_image_0000002845254365.png)
  
 
 - 耗电趋势图表默认呈现前台耗电量关于版本的柱形趋势图，每个柱形内通过不同颜色呈现不同器件的耗电量。
@@ -67,7 +73,7 @@
 - 左上角下拉筛选可以切换耗电趋势的指标计算方式，支持“前台”、“后台”。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/2uLfQYdkSNa2m-V1HM2NGw/zh-cn_image_0000002748610467.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/sSBBhA-nQr-E7JwxUHr27A/zh-cn_image_0000002817254610.png)
  
 
 - 左图展示前台耗电速率与后台耗电速率随时间的变化趋势；右图展示前台使用时长、后台使用时长、总使用时长随时间的变化趋势。
@@ -81,7 +87,7 @@
 
 应用功耗维度分布呈现应用功耗数据与应用版本等维度的集中分布关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/BvnJmWKjQ1GIlavYTUh5ag/zh-cn_image_0000002718930570.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/lhAh9wW3Q76FY44KgswF2Q/zh-cn_image_0000002817094638.png)
  
 
 - 维度分布图表默认展示“前台耗电量”在“应用版本”、“系统版本”、“设备型号”三个维度上的Top 5分布情况，展示对应维度值的占比。

@@ -21,7 +21,7 @@
 
 分析JS Crash问题通过异常场景，结合错误信息和调用栈定位源码，从而得出基本的分析结论。调用栈的分析有以下几种情况：
  
-StackTrace 场景分类
+StackTrace场景分类
  
 JS Crash故障日志中的StackTrace字段存放了JS Crash异常的调用栈信息，StackTrace的显示分为以下几种场景。
  
@@ -49,7 +49,7 @@ Reason:Error
 Error name:Error
 Error message:JSERROR
 Stacktrace:
-    at anonymous entry (entry/src/main/ets/pages/Index.ets:18:11) //在DevEco Studio可直接点跳转到对应源码
+    at anonymous entry (entry/src/main/ets/pages/Index.ets:18:11) // Click to jump to the corresponding source code in DevEco Studio
 ```
   
 

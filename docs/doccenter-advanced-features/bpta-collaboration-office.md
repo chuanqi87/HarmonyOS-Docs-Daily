@@ -35,7 +35,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/MjXr0OBaSkKaX1N1OWn0Rg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/cORcE6QkSLiOBDJHgwILNA/note_3.0-en-us.png) 
  
 若应用不涉及Web页面集成，也可参考本文提供的体验设计及代码示例，将应用侧与Web交互步骤改为应用自身数据的获取与写入流程。
   
@@ -63,7 +63,7 @@
 4、用其他设备拍照/选择插入的图片。
  
 5、插入图片到文档中。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/By724TjISxa5-wgknj8-uQ/zh-cn_image_0000002810427104.gif) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/7nzdwqiQRy6fho_UjyOUtw/en-us_image_0000003600201462.gif) 
  
  | 插入其他设备图文  | 碰一碰文件/图片插入  | 
 1、用户在电脑上打开应用。
@@ -71,7 +71,7 @@
 2、通过手机碰电脑窗口触发，手机向电脑传输图片/文件。
  
 3、文档接收文件，图片直接展示，文件形成链接。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/rMqTbGmoQlGlUf0BECrOAA/zh-cn_image_0000002838587017.gif) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ZWfhbu6RTSCAMShp6_BTug/en-us_image_0000003600081974.gif) 
  
  | 插入其他设备图文  | 跨设备剪贴板  | 
 1、用户使用两台/多台设备（至少包含一台电脑），均打开键鼠穿越，选择共享的设备。
@@ -79,7 +79,7 @@
 2、复制图文。
  
 3、粘贴选中图文到另一台设备的应用，图文正常落入。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/J8b7pMGqR96hirC6Dc8n0Q/zh-cn_image_0000002810587098.gif) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/N8lhmPTlSq2S_GvDJIiwMg/en-us_image_0000003600141921.gif) 
  
  | 插入其他设备图文  | 跨设备拖拽  | 
 1、用户使用两台/多台设备，均打开键鼠穿越，并链接鼠标。
@@ -87,7 +87,7 @@
 2、拖拽图文到另一台设备的应用窗口。
  
 3、图文正常落入。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/fz8St_oxTHiSkHrMdYiJ4A/zh-cn_image_0000002838707033.gif) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/HbTuhZ-sQOSS8z9B9h3aYQ/en-us_image_0000003600201463.gif) 
  
  | 切换设备继续编辑  | 应用接续  | 
 1、应用在源端设备打开，想切换到对端设备继续编辑。
@@ -95,7 +95,7 @@
 2、点击对端设备docker栏应用图标。
  
 3、对端设备正常打开文档。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/4Wahv5efTXyucdd8myLmYg/zh-cn_image_0000002810427106.gif) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/pCGTw2kHQ1Kpv9D6X1H-kg/en-us_image_0000003600081975.gif) 
  
  | 分享协作  | 碰一碰邀请协同  | 
 1、用户A打开应用。
@@ -103,7 +103,7 @@
 2、A的设备和B的设备之间相碰。
  
 3、用户B的设备打开文档。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Uh58bUgzSyK2bjfwKoTnag/zh-cn_image_0000002838587019.gif) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/clFoU2ZjTBqbYPNgM23kpQ/en-us_image_0000003600141922.gif) 
  
  | 分享协作  | 隔空传送邀请协同  | 
 1、用户A打开应用。
@@ -111,7 +111,7 @@
 2、用户A做隔空传送手势到用户B的设备，手势见[场景介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gestures-share-overview#场景介绍)。
  
 3、用户B的设备打开文档。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/jBYFQsASQx2Abt9fav5Mug/zh-cn_image_0000002810587100.gif) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/8A2P0nfySSKo2xp7maCHGw/en-us_image_0000003600201464.gif) 
   
  
  
@@ -167,7 +167,7 @@
  
 通过同层渲染在Web页面中嵌入按钮，点击后调用[createCollaborationServiceMenuItems()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-collaborationservice#createcollaborationservicemenuitems-1)创建设备选择菜单。使用对端设备执行操作（如拍照）后，通过[onState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-collaborationservice#onstate)回调返回数据（Buffer或URI）。应用根据数据类型上传到服务器，再通过[runJavaScript()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#runjavascript)将图片插入Web编辑器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/dd8bdlSlRbWOlh1-DRtusg/zh-cn_image_0000002838707035.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/wkA-rb8KQ_m-4k6Zgd_lSw/en-us_image_0000003600081976.png)
  
 开发步骤
  
@@ -559,7 +559,7 @@ function registerReceiveFileToEditor() {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/W8wrWqw0St-2B9kt8MBeZw/zh-cn_image_0000002810427108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/6p63HFRES9G2UOkfJ6oRTg/en-us_image_0000003600141923.png)
  
 拖拽拖出：
  
@@ -742,7 +742,7 @@ ArkWeb目前支持以下四种数据格式。应用按照H5标准设置这些格
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/GEd_d_vgTtihiNcDk7scVg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/SJi6UfaqQZ223FnwEmKcmg/note_3.0-en-us.png) 
   
 手机不支持web内容拖出。
   
@@ -758,7 +758,7 @@ ArkWeb目前支持以下四种数据格式。应用按照H5标准设置这些格
  
 首先获取剪贴板权限，通过[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#oncontextmenushow9)显示上下文菜单，使用[hasDataSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#hasdatasync11)检查剪贴板是否有数据。用户点击粘贴后调用[paste()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-webcontextmenuresult#paste9)，系统自动将剪贴板内容插入WebView。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/SwzcfvHNSiakn3E0zQVr8g/zh-cn_image_0000002838587021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/9mQM1jCvRO-FhZ-m1AGOgA/en-us_image_0000003600201465.png)
  
 开发步骤
  
@@ -906,7 +906,7 @@ Web({
  
 编辑页加载时注册[on('dataReceive')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#ondatareceive)监听，支持指定MEDIA和FILE类型。电脑端通过碰一碰发送文件后触发回调，调用[receive()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#receive)接收数据。解析[getRecords()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#getrecords)获取文件URI，上传到服务器后通过[runJavaScript()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#runjavascript)插入编辑器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e9woUo8ASOaThDECg6QWog/zh-cn_image_0000002810587102.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mxuEKh2pQSK_AfH60sUywg/en-us_image_0000003600081977.png)
  
 开发步骤
  
@@ -1043,7 +1043,7 @@ public async sendFileToWeb(fileData: FileData): Promise<void> {
  
 源端在[onContinue()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#oncontinue)中获取当前WebView的URL并保存到wantParam.webUrl，系统传输到目标设备。目标设备在[onCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#oncreate)/[onNewWant()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onnewwant)中检测launchReason.CONTINUATION，从want.parameters获取URL，设置给continuationUrl静态变量。页面加载时检查continuationUrl，若为编辑页则调用loadUrl加载接续URL。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/gPdJ6gQPTs2m3Yi9jB3opA/zh-cn_image_0000002838707037.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/mieoNpgQSiSGdjFjruDWvQ/en-us_image_0000003600141924.png)
  
 开发步骤
  
@@ -1051,7 +1051,7 @@ public async sendFileToWeb(fileData: FileData): Promise<void> {
 - 
 开启应用接续能力。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/13duNXdNQtCvw9haRSP1uA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/7BNdlASLRGyl5PIFXdElOw/note_3.0-en-us.png) 
   
 若应用需要接续的不同设备存在于多个hap打包中，可参考[支持同应用中不同Ability跨端迁移](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#支持同应用中不同ability跨端迁移)进行配置，以支持不同hap包之间的应用接续。
   
@@ -1077,7 +1077,7 @@ public async sendFileToWeb(fileData: FileData): Promise<void> {
 - 
 在源端UIAbility中实现[onContinue()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#oncontinue)接口，这里需要保存迁移数据（网页地址）到want.param中。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/1L0qvpqmT42iY3kKN5JDAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/m6JNJS7KR_qZX2lpZ26jGQ/note_3.0-en-us.png) 
   
 若需要接续的数据大于100KB或需要文件接续时，[使用分布式对象迁移数据](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-data#使用分布式对象迁移数据)。
   
@@ -1169,7 +1169,7 @@ restoreWebProgress(want: Want): void {
  
 初始化时注册[on('knockShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#onknockshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备碰一碰或执行手势后触发事件，优先使用预保存缩略图，创建SharedData对象（类型为HYPERLINK）并调用[share()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#share)分享链接。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/KCtvpz9cR7i9UZeDuMLM4Q/zh-cn_image_0000002810427110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/pjmiM0zHToW4vPaQGL8lXw/en-us_image_0000003600201466.png)
  
 开发步骤
  
@@ -1222,7 +1222,7 @@ restoreWebProgress(want: Want): void {
 - 
 注册碰一碰事件的监听on('knockShare')和取消监听[off('knockShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#offknockshare-1)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/XOpjQ_lGROuAjmJPHx7OwQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/MT65qnglTxiguopbkk0l0Q/note_3.0-en-us.png) 
   
 建议进入页面时，在aboutToAppear()和onPageShow()回调中注册监听；离开页面（包括应用退至后台等情况）时，建议在onPageHide()方法中及时取消监听，避免资源浪费和异常触发。
   
@@ -1372,9 +1372,9 @@ private getShareData(want: Want) {
 
 实现原理
  
-初始化时注册[on('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设 备检测到隔空手势后触发事件，构建[SharedRecord](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#sharedrecord)对象，并调用SharableTarget.share()分享链接。
+初始化时注册[on('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备检测到隔空手势后触发事件，构建[SharedRecord](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#sharedrecord)对象，并调用SharableTarget.share()分享链接。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/gAM8QhAwRgWOq9D2g9fxBg/zh-cn_image_0000002838587023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/m4_pxJRaQiysP8H1RVwaug/en-us_image_0000003600081978.png)
  
 开发步骤
  
@@ -1382,7 +1382,7 @@ private getShareData(want: Want) {
 - 
 使用on('gesturesShare')监听，使用[off('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#offgesturesshare-1)方法取消监听。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/CPFw8DpXRnObl1e3WRXZlQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/mzcwI9mmQHKiX9B9lUx7ZQ/note_3.0-en-us.png) 
   
 建议进入页面时，aboutToAppear()和onPageShow()回调中注册监听；离开页面（包括应用退至后台等情况）时，比如在onPageHide()方法中及时取消监听，避免资源浪费和异常触发。
   

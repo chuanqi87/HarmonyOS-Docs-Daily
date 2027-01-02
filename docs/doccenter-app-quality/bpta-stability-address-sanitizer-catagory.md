@@ -1,13 +1,12 @@
-[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-category)
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-catagory)
 
 []()[]()  
 # 地址越界经典问题类型
  
-
+ 
 []()[]()
 #### heap-use-after-free
 
- 
 定义
  
 heap-use-after-free：当堆内存被释放后，仍然使用该内存地址进行读写操作。这种行为可能导致未定义行为、数据损坏或远程代码执行等严重后果。其成因是开发者未能正确管理内存的生命周期，导致“野指针”留存，并在后续代码执行中继续被使用。
@@ -15,9 +14,13 @@ heap-use-after-free：当堆内存被释放后，仍然使用该内存地址进�
 想要检测UseAfterFree的错误，需要有两点保证：
  
 
-- 已经free掉的内存区域需要被标记成特殊的状态。
+- 
+已经free掉的内存区域需要被标记成特殊的状态。
+  
 
-- 已经free掉的内存区域需要放入隔离区一段时间，防止发生错误时该区域已经通过malloc重新分配给其他人使用。一旦分配给其他人使用，则可能漏掉UseAfterFree的错误。
+- 
+已经free掉的内存区域需要放入隔离区一段时间，防止发生错误时该区域已经通过malloc重新分配给其他人使用。一旦分配给其他人使用，则可能漏掉UseAfterFree的错误。
+  
 
  
 影响
@@ -71,10 +74,10 @@ Shadow bytes around the buggy address:
   0x1c07c0003fd0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
 ```
  
+  
 []()[]()
 #### stack-use-after-return
 
- 
 定义
  
 stack-use-after-return：在并发场景下，A线程栈内存被释放后，栈上内存仍传递到B线程继续对该内存地址进行读写操作。这种行为可能导致B线程使用时异常，触发CPP_CRASH。
@@ -125,7 +128,7 @@ Address 0x007a50590c2c is located in stack of thread T0 (e.myapplication) at off
     [32, 432) 'local' (line 345) <== Memory access at offset 44 is inside this variable
 HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
       (longjmp and C++ exceptions *are* supported)
-SUMMARY: AddressSanitizer: stack-use-after-return (/data/storage/el1/bundle/libs/arm64/libentry.so+0x5a5d4) (BuildId: 7bd557d1f1104b6d2201c007074c00b2d049f2fa) 
+SUMMARY: AddressSanitizer: stack-use-after-return (/data/storage/el1/bundle/libs/arm64/libentry.so+0x5a5d4) (BuildId: 7bd557d1f1104b6d2201c007074c00b2d049f2fa)
 Shadow bytes around the buggy address:
   0x001f4a0b2130: f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5
   0x001f4a0b2140: f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5
@@ -140,24 +143,28 @@ Shadow bytes around the buggy address:
   0x001f4a0b21d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 ```
  
+  
 []()[]()
 #### overflow
 
- 
 定义
  
 overflow：数据超出其分配的内存空间或数据类型所能表示的范围时，产生的一种错误或异常情况。溢出问题在多个领域中都有体现，包括但不限于整数溢出、堆栈溢出等。
  
 
-- 整数溢出：当一个整数变量的值超过了它所能表示的范围时，会发生整数溢出。例如，当一个有符号的8位整数变量的值超过了-128到127的范围时，会发生溢出。
+- 
+整数溢出：当一个整数变量的值超过了它所能表示的范围时，会发生整数溢出。例如，当一个有符号的8位整数变量的值超过了-128到127的范围时，会发生溢出。
+  
 
-- 堆栈溢出：当程序在调用函数时，递归过深或输入数据过长，导致栈空间不足，从而引发堆栈溢出。
+- 
+堆栈溢出：当程序在调用函数时，递归过深或输入数据过长，导致栈空间不足，从而引发堆栈溢出。
+  
 
  
 想要检测HeapBufferOverflow的问题，只需要保证一点：
  
 
-- 正常的Heap前后需要插入一定长度的安全区，而且此安全区对应的shadow memory需要被标记为特殊的状态。在ASan的实现里，安全区被标记为0xfa。
+- 正常的Heap前后需要插入一定长度的安全区，而且此安全区对应的shadow memory需要被标记为特殊的状态。在ASAN的实现里，安全区被标记为0xfa。
 
  
 影响
@@ -165,11 +172,17 @@ overflow：数据超出其分配的内存空间或数据类型所能表示的范
 溢出问题的影响主要体现在以下几个方面：
  
 
-- 数据错误：当变量无法容纳超出其范围的数值时，存储在变量中的内容将被截断或改变，导致数据的错误计算。
+- 
+数据错误： 当变量无法容纳超出其范围的数值时，存储在变量中的内容将被截断或改变，导致数据的错误计算。
+  
 
-- 程序崩溃：当程序试图分配超出可用内存范围的空间时，操作系统可能会强制关闭程序，导致程序崩溃或异常终止。
+- 
+程序崩溃： 当程序试图分配超出可用内存范围的空间时，操作系统可能会强制关闭程序，导致程序崩溃或异常终止。
+  
 
-- 性能问题：在处理大量数据时，溢出问题可能导致程序运行缓慢或资源占用过高。
+- 
+性能问题： 在处理大量数据时，溢出问题可能导致程序运行缓慢或资源占用过高。
+  
 
  
 代码示例
@@ -210,7 +223,7 @@ allocated by thread T0 (e.myapplication) here:
     #3 0x7badbd710c  (/system/lib64/module/arkcompiler/stub.an+0xdd710c)
     #4 0x7bace19d20  (/system/lib64/module/arkcompiler/stub.an+0x19d20)
 
-SUMMARY: AddressSanitizer: heap-buffer-overflow (/data/storage/el1/bundle/libs/arm64/libentry.so+0x57c14) (BuildId: 9e7ce7cc7ace9cc03f6720335ea2147c140eff23) 
+SUMMARY: AddressSanitizer: heap-buffer-overflow (/data/storage/el1/bundle/libs/arm64/libentry.so+0x57c14) (BuildId: 9e7ce7cc7ace9cc03f6720335ea2147c140eff23)
 Shadow bytes around the buggy address:
   0x001c13dc6020: fa fa fa fa fa fa fa fa 00 00 00 00 00 00 00 00
   0x001c13dc6030: 00 00 00 00 00 00 00 00 fa fa fa fa fa fa fa fa

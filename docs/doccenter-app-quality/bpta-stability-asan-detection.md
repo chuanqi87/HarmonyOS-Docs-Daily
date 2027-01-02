@@ -143,13 +143,13 @@ DevEco Studio场景
 - 
 在运行调试窗口，点击Diagnostics，勾选Address Sanitizer。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/N60twyBZRd-8W1FwHbpiyw/zh-cn_image_0000002810391642.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2RzwmlS1TY6s4zFUvcItbA/en-us_image_0000003600142161.png)
   
 
 - 
 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS_ENABLE_ASAN=ON”，表示以ASan模式编译so文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Ivox4C7FQzuc9sYbvhtOqQ/zh-cn_image_0000002838551567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/SNALKMAmSAmd7E8I0TsLnA/en-us_image_0000003600201703.png)
   
 
  
@@ -177,7 +177,7 @@ DevEco Studio场景
  "asanEnabled": true
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4wce0jxDR1WkkbVf5CerMw/zh-cn_image_0000002810391640.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/OgiIP-9fQmq2U4VINdm2nA/en-us_image_0000003600082215.png)
   
 
 - 
@@ -189,11 +189,11 @@ DevEco Studio场景
  "arguments": "-DOHOS_ENABLE_ASAN=ON"
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/H2MN75WSTJiHaOec9XCTIQ/zh-cn_image_0000002838551565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/0YVZDEbQRSi4WrG7Vgvx8Q/en-us_image_0000003600142162.png)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/hGuRv9lSSZCY8GUseN-HyA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/dAa5jRXFTfC4pwf_fRdFGQ/note_3.0-en-us.png) 
  
 该参数未配置不会报错，但是除包含malloc和free函数等少数内存错误外，出现其他需要插桩检测的内存错误时，ASan无法检测到错误。
   
@@ -207,7 +207,7 @@ DevEco Studio场景
 hvigorw [taskNames...] ohos-debug-asan=true  <options>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8zISXRWGQQykviph6KDLrw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/x1vr-h1VQjuHDeuZE18GcA/note_3.0-en-us.png) 
  
 当通过Diagnostics勾选启用ASan后，即便app.json5中asanEnabled设为false仍会生效。
   
@@ -229,7 +229,7 @@ llvm-readelf -d libthird_party.so | grep 'libclang_rt.asan.so'
 llvm-readelf -s libthird_party.so | grep '__asan_init'
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QrsAPecjQfqwl1F_4K7RgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/YHHlAQoJSUKEEACKtLaH9g/note_3.0-en-us.png) 
  
 llvm-readelf工具路径为：${DevEco Studio安装目录}/sdk/default/openharmony/native/llvm/bin或者${command-line-tools安装目录}/sdk/default/openharmony/native/llvm/bin/llvm-readelf。
   
@@ -247,7 +247,7 @@ llvm-readelf工具路径为：${DevEco Studio安装目录}/sdk/default/openharmo
 - 
 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处（非release版本）。release版本本地无工程代码，可以使用[堆栈轨迹分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-release-app-stack-analysis)，提供要解析堆栈的so，解析结果为源码地址。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/4IDiaIRMRpKfr0COuZ3uFw/zh-cn_image_0000002838551573.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/P63KjC6MTp6SHIWX0zQk6g/en-us_image_0000003600201704.png)
   
 
  
@@ -257,7 +257,7 @@ llvm-readelf工具路径为：${DevEco Studio安装目录}/sdk/default/openharmo
 
 当前提供案例在[debug版本应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#debug版本应用)中可产生ASan，[release版本应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#release版本应用)因为在编译构建期间会进行代码优化，不一定会产生异常。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/75DZgWAJTFOX8A1PCMLPkQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-nxN3dKfSWyR5VLxLWDLBw/note_3.0-en-us.png) 
  
 对于[release版本应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#release版本应用)，本地无工程代码，可以使用AnalyzeStackTrace功能，提供要解析堆栈的so，解析结果为源码地址。
   
@@ -314,7 +314,7 @@ int HeapBufferOverflow()
  
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/TDI4jm15SGa9_yEFGscoWg/zh-cn_image_0000002810391638.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/er1ME_Z9T46MSfnpz9gEkQ/en-us_image_0000003600082216.png)
  
 修改方法
  
@@ -354,7 +354,7 @@ int StackBufferOverflow() {
  
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/tkIrrDcSQ8eUvr7Po9J39A/zh-cn_image_0000002838551569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/SswwWReiT4aoTAmmUeQXnQ/en-us_image_0000003600142163.png)
  
 优化建议
  
@@ -390,7 +390,7 @@ int StackBufferUnderflow() {
  
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Zc9YaaLIRve_TbqvfjTpcA/zh-cn_image_0000002810551654.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0n_A1G_rSs6Rmh1rm5ehhw/en-us_image_0000003600201705.png)
  
 优化建议
  
@@ -425,7 +425,7 @@ int HeapUseAfterFree()
  
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/G-4qiWdiSXuF814i2tUkLQ/zh-cn_image_0000002838671591.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/IrKFCwJ_TLqWBTubVsC7Kw/en-us_image_0000003600082217.png)
  
 修改方法
  
@@ -468,7 +468,7 @@ int StackUseAfterScope() {
  
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/T2GDnqHVSByOkaY7xX7QsQ/zh-cn_image_0000002810391648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/6S4GqKVwRcSnakwbtybS0Q/en-us_image_0000003600142164.png)
  
 优化建议
  
@@ -505,7 +505,7 @@ AddressSanitizer: attempting free on address which was not malloc()-ed。
  
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/TWpkKeOOREqJTzfA-suuVA/zh-cn_image_0000002838551571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/BdcUuQ5ZTj64G_9m5ixiYQ/en-us_image_0000003600201706.png)
  
 优化建议
  
@@ -541,7 +541,7 @@ int DoubleFree() {
  
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/XF1qojj0QMiAEWt-1f9Yzg/zh-cn_image_0000002810391644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/hMIbHsCSQJub-c-_n-O5TA/en-us_image_0000003600082218.png)
  
 修改方法
  

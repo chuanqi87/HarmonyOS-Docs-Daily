@@ -6,7 +6,7 @@
 
 请参考“ [元服务开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-dev-preparation) ”章节，创建元服务、使用DevEco Studio创建元服务工程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/3Bh_eeQHQpedaUv748pJ8g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/uYtj9HdxQiyYC532eHpBuA/note_3.0-zh-cn.png) 
  
 如需申请获取您的手机号、获取收货地址、获取用户风险等级权限，则需按照以下步骤完成权限申请，否则可跳过本章节。
   
@@ -17,7 +17,7 @@
 
 申请权限前请参考表1，了解账号权限支持的能力和使用条件，并根据表2、表3、表4完成自检，确认您的设备类型、开发者类型等是否符合申请条件，不符合条件的申请将被驳回。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/4y_yU7CBR_uApcp9PFyo_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/XS3os_C4R3KJ1-2gQ2Q_7Q/note_3.0-zh-cn.png) 
  
 获取您的手机号、获取收货地址、获取用户风险等级权限，仅支持企业开发者申请，不支持个人开发者申请。
   
@@ -93,13 +93,13 @@
 - 
 []()[]()在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择需要申请对应权限的元服务。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/2KUOx2b3RrS9p_KsBIKauw/zh-cn_image_0000002805988650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/STtU3vhATA6BhrUS0a5Jag/zh-cn_image_0000002838527005.png)
   
 
 - 
 []()[]()在“开放能力管理”中，选择想要申请的账号权限，并点击“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/nPJLZOmJRaeg0gXKBeafLg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/UCImvWXCSpK11wcB32MfCQ/note_3.0-zh-cn.png) 
  
 权限申请入口目前仅对企业开发者开放，个人开发者不可见。
   
@@ -107,15 +107,15 @@
   
 图示仅为示例，请以实际页面显示为准。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/l8VzDomrTmS2OJsnNOZKlg/zh-cn_image_0000002834468341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/G7yw6Y4vSt-PqY_kxHUDCA/zh-cn_image_0000002810527102.png)
   
 
 - 
 []()[]()点击申请后，请根据元服务实际情况填写“申请原因”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/jmQNiXSbRRS6IJ-_20zcJA/zh-cn_image_0000002806148586.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/VXSv-1Q_RqKoK3Y9bAwZ0A/zh-cn_image_0000002838487035.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Flz6aZbUQyCDc8nDgFAggg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/V3OSXIlRTMSA5nei0MJXwg/note_3.0-zh-cn.png) 
  
 申请原因填写模板：
   
@@ -195,7 +195,7 @@
 - 
 []()[]()提交申请成功后，自动跳转到互动中心，提示等待审核。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/WxY3SMiWT0aKdkMs03Dbnw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/wZ1iL3wuQxaaMc9iy_viRw/note_3.0-zh-cn.png) 
  
 3个工作日内审核结果会通过站内消息的形式发送到[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)，请注意查收。
   
@@ -209,14 +209,14 @@
   
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/awnoz4kjQVGDJ5O05KE8pg/zh-cn_image_0000002834388345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/qut3KpIIQH-5DM6eQXKJFA/zh-cn_image_0000002810367108.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/a8EBVsNBQlSbXrEHIXfQQg/zh-cn_image_0000002805988652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/jkStPjS-TfC3BvIedDqZpQ/zh-cn_image_0000002838527007.png)
   
 
 - 
 []()[]()权限申请结果及失败原因请在HarmonyOS 开发者中心的[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage/application)中查看。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/tFZhttkiR9-5zCsX7LgOZA/zh-cn_image_0000002834468343.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/hSeha31FQfi53oN3woI0Eg/zh-cn_image_0000002810527104.png)

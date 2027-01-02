@@ -1,4 +1,4 @@
-[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power_overview)
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power-overview)
 
 []()[]()  
 # 功耗概览
@@ -9,7 +9,7 @@
 []()[]()
 #### 功耗工具集定位分析功耗问题流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/825wfdUnTBGkbOngcOtgjw/zh-cn_image_0000002810551590.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/jN-kyH4wQcuECc0I_RQT4g/en-us_image_0000003600082165.png)
  
 
 - 

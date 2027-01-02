@@ -25,15 +25,15 @@
 - 点击页面右侧菜单栏CodeGenie图标，完成登录后，在ArkTS文档中，光标放置于方法名称上或框选完整的待测试方法代码块，右键选择CodeGenie > Generate UT，开始生成单元测试用例。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/TpJt_qz6S72co06GMMNAuQ/zh-cn_image_0000002810592094.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Lv4liHH4SsuuPLXCA9e3pw/zh-cn_image_0000002821822553.png)
  
 
 
 
-- 在问答对话区生成单元测试用例后，点击Code Genie问答区中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/YH3HnnlrTSu_nN53EeSrgg/zh-cn_image_0000002810592092.png)可复制生成的代码，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/vJ7zCIeVRcKxV4srTpfSew/zh-cn_image_0000002838712025.png)将生成的代码插入到代码文件，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/I6eZ9TMJSFOOz8Y1pOojmA/zh-cn_image_0000002838712029.png)弹出文件另存为框，填写文件名称后点击OK按钮保存。
+- 在问答对话区生成单元测试用例后，点击Code Genie问答区中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/A8UuKpY5TLm_0s9yEka3nw/zh-cn_image_0000002793022622.png)可复制生成的代码，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/BMv5QuaeScGcCwGlTOC2KA/zh-cn_image_0000002792862650.png)将生成的代码插入到代码文件，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/zF8q0dw-Q8aCFtx_uuYQfg/zh-cn_image_0000002792862654.png)弹出文件另存为框，填写文件名称后点击OK按钮保存。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/kztug7ZKR0S4ylHK-FwZxw/zh-cn_image_0000002810432100.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/pu1KzrkyQe6Ku0xLg8lsuA/zh-cn_image_0000002792862646.png)
  
 
 
@@ -41,7 +41,7 @@
 - 生成的单元测试用例文件被保存在待测函数所在模块下的ohosTest/ets/test目录，目录结构和待测函数保持一致。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/m0y1vOAqSu-MrRPAptEkhg/zh-cn_image_0000002838712027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/CueWKAXzS7K2cpgjA7cdRQ/zh-cn_image_0000002821742561.png)
  
 
 

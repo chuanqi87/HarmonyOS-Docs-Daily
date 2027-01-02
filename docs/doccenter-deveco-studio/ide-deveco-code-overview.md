@@ -16,7 +16,7 @@ DevEco Code提供终端用户界面（Terminal User Interface，TUI）和DevEco 
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EslJZBJjS-CbHi3ckMd2zg/zh-cn_image_0000002810431194.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/MPdE07jjQnmx61znM7ip1Q/zh-cn_image_0000002792863112.png)
  
 []()[]()
 #### 约束与限制

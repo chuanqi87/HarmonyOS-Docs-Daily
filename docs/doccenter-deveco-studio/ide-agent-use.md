@@ -16,17 +16,17 @@
 
 
 
-- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/H10hKcULQc6Ck2OMGykvLg/zh-cn_image_0000002810592266.png)按钮或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/i2hKT9bATryPViIisUrrqg/zh-cn_image_0000002810432272.png)按钮，选择Agent。
+- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/j8NjN0xWR9CtRiTEHaHCKg/zh-cn_image_0000002793023144.png)按钮或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/3yFQkq3yTEaHckmp8mPRGw/zh-cn_image_0000002821823099.png)按钮，选择Agent。
 
 - 在输入框左下角下拉框选择Create Agent。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/xZook6OUQqCKZs08KW2Rqw/zh-cn_image_0000002838592185.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Upv7K9FWQSOG-7wIdTBV9g/zh-cn_image_0000002793023152.png)
  
 
 
 
-- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/0cCt9COJRrSQktqkdx6sXA/zh-cn_image_0000002838592191.png)按钮，填写自定义Agent的相关信息。点击Add，将创建自定义Agent。
+- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/dZHt6ICQSOCUdwizEYReyQ/zh-cn_image_0000002821823107.png)按钮，填写自定义Agent的相关信息。点击Add，将创建自定义Agent。
 
 
 
@@ -95,7 +95,7 @@ UI Verification
 - Select Model：必填，选择需要使用的模型，具体请参考[模型（Model）配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-agent-model)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/zh2JoqrGQTCbrIcWImnomg/zh-cn_image_0000002810432278.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/5lTYUIzwRmirRwWXEcV7Ag/zh-cn_image_0000002821743107.png)
  
 
 
@@ -103,7 +103,7 @@ UI Verification
 - 在All Agents下展示所有智能体。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Qx4upIcRSHW52LyUbKBx-w/zh-cn_image_0000002838592183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/9NOSnrsPQbiXaiCdPTIYmQ/zh-cn_image_0000002821743105.png)
  
 
 
@@ -117,7 +117,7 @@ UI Verification
 - AllowList：DevEco Studio 6.0.2 Beta1新增，白名单列表，开启Auto Run后，白名单中的命令同样会自动执行。点击Enter Command中输入命令，点击Add可将命令添加至白名单列表；点击命令后×，可将命令从白名单列表中删除。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/_9qXqqZbRuS1VLw_mRUkDw/zh-cn_image_0000002810432276.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/yiC1VUGNRECosCjIwIZfGQ/zh-cn_image_0000002793023154.png)
  
 
 
@@ -125,7 +125,7 @@ UI Verification
 - 选择自定义智能体后，开发者可以切换模型，包括内置模型/默认模型（deepseek-v4-flash、glm-5.2）和三方模型（如deepseek-v4-pro）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/w8PzeYzMTPOAUTRObFxl9g/zh-cn_image_0000002810592270.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/QvDaK09RRHKDh2qiUj1XPQ/zh-cn_image_0000002792863184.png)
  
 
 
@@ -133,7 +133,7 @@ UI Verification
 - 点击置灰的三方模型会跳转到Service Provider配置界面（如deepseek-chat），填写API Key字段即可添加模型。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/FwHYrMpFQ5yzAx9EAZKSHw/zh-cn_image_0000002810432270.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/RryHqKJLTnW3g2TEzE-VQw/zh-cn_image_0000002793023148.png)
  
 
 
@@ -153,7 +153,7 @@ UI Verification
 - 在输入框左下角HarmonyOS Ask处下拉框中选择自定义的Agent（如figma2code）。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/7vtlG6oeSf6jgQ20Aay8kg/zh-cn_image_0000002810592274.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/hkC6hdMSTeeXhacRbfv3Pg/zh-cn_image_0000002821823093.png)
  
 
 
@@ -161,7 +161,7 @@ UI Verification
 - 选择自定义Agent后，在右侧可以切换模型，默认使用配置Agent时添加的模型。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/kscwQcsyQAiGZDtTN22Z2g/zh-cn_image_0000002838712199.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/MKSnyfxGQVG4Q7Nr_5YaqA/zh-cn_image_0000002821823097.png)
  
 
 

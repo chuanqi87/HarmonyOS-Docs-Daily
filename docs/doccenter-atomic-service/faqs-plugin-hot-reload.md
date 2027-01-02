@@ -6,7 +6,7 @@
 
 问题现象：
  
-“选择运行/调试配置（Select Run/Debug Configuration）”菜单中选择 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/FMPblNSeRYi54Uz4t0wz7w/zh-cn_image_0000002807143280.png) 标志的entry，按钮数量没有变化（热重载模式只会保留启动![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/GIuSzxqrS-uf3wDT2uM0_g/zh-cn_image_0000002807303214.png)和停止![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Ph3-2aPqTrCqDrvhAWXLtg/zh-cn_image_0000002835422945.png)按钮）。
+“选择运行/调试配置（Select Run/Debug Configuration）”菜单中选择 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/NBaHZJ48QpanT3wj87J-yA/zh-cn_image_0000002811005710.png) 标志的entry，按钮数量没有变化（热重载模式只会保留启动![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Rcblmw41RkCdwn16SIw4ag/zh-cn_image_0000002811165680.png)和停止![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/bsYf2qJxTdis_7TRW6ibBA/zh-cn_image_0000002839125597.png)按钮）。
  
 可能原因：
  

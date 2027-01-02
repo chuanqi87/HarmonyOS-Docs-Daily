@@ -19,7 +19,7 @@
 - 
 应用的运行效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ttG5mwtoQqWQ-iSDulLCGw/zh-cn_image_0000002811166792.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/uWj5LxRfQ8mahDdCdCIh7w/en-us_image_0000003600201336.gif)
   
 
 - 
@@ -135,7 +135,7 @@
 
 通过添加Tab组件的动效触发事件，实现页面内容切换与页签样式切换的同步效果。具体效果如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/o4dmkV3VRSejUs7GGHhDkg/zh-cn_image_0000002839206713.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/skc8MvhLRGCx-4Xai7C_Kg/en-us_image_0000003600081848.gif)
  
 
 - 
@@ -178,13 +178,13 @@ build() {
 
 底部页签样式添加lottie动画，使跳转更加精致流畅。效果如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/JR4Enuj0Tiqi-k7cEgrrlQ/zh-cn_image_0000002811006808.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/_GWN1Z_VRs6kdl0ALI3kSg/en-us_image_0000003600141795.gif)
  
 
 - 
 底部页签跳转功能时序图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/9vCb8IRcRGqW807ID4RQBg/zh-cn_image_0000002839126703.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uEUmUdYmTkKXbk-KuWbxUw/en-us_image_0000003600201337.png)
   
 
 - 
@@ -298,13 +298,13 @@ Canvas(tabBarOption.canvasRenderingContext)
 
 通过三方库组件PullToRefresh实现下拉刷新页面和上拉加载更多数据的效果。具体效果如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/rd-6M6auREe2-LWnt5teRw/zh-cn_image_0000002811166794.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/q9CBOrBzQnmDkAyXI9L45Q/en-us_image_0000003600081849.gif)
  
 
 - 
 上拉加载和下拉刷新时序图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/0lB0pX23QHSHJQVn5eG2pQ/zh-cn_image_0000002839206715.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/gzSvZQSuQVm2GCR9MNCQVw/en-us_image_0000003600141796.png)
   
 
 - 
@@ -364,7 +364,7 @@ PullToRefresh({
 
 使用懒加载实现首页feed流的快速渲染和流畅滑动。效果如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/k1hDUYVVR-SF5SwGOug6Xg/zh-cn_image_0000002811006810.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/AbgXjwKyRYqzlSExYh_hmw/en-us_image_0000003600201338.gif)
  
 
 - 
@@ -411,13 +411,13 @@ List({ space: CommonConstants.LIST_SPACE, scroller: this.scroller }) {
 
 使用位置服务实现定位功能，AlphabetIndexer组件实现地址首字母定位导航条。效果如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/gjd3pcvoSHO1A1EJD4Xa5g/zh-cn_image_0000002839126705.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/BuIoBPQ9Rl-Qv-BTiGOB4g/en-us_image_0000003600081850.gif)
  
 
 - 
 地址选择页效果功能时序图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/dcps-bNWQWam7CHPFtdhmQ/zh-cn_image_0000002811166796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/FSjikNymT_6o1hf0TtIycA/en-us_image_0000003600141797.png)
   
 
 - 

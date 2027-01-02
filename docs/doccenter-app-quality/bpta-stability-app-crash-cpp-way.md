@@ -15,7 +15,7 @@
 - 
 方式一：通过DevEco Studio获取日志
  
-DevEco Studio会收集设备/data/log/faultlog/faultlogger/路径下的进程崩溃故障日志到FaultLog下，根据进程名和故障和时间分类显示。获取日志的方法参见[DevEco Studio FaultLog使用指南](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-fault-log)。
+DevEco Studio会收集设备/data/log/faultlog/faultlogger/路径下的进程崩溃故障日志到FaultLog下，根据进程名和故障和时间分类显示。获取日志的方法参见[FaultLog](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-fault-log)。
   
 
 - 
@@ -94,11 +94,11 @@ DevEco Studio开发调试环境下，支持调用栈直接跳转到对应行号�
  
 在应用开发场景，对于应用自身的动态库，生成的cppcrash调用栈可直接跳转到代码行处，支持Native栈帧和JS栈帧，无需开发者自行进行解行号操作。对于部分未能解析跳转到对应行号的栈帧，可参考方式二解析。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Q510dHW1Tj682Dgf08hLug/zh-cn_image_0000002838670963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ZOfW6DwySbGvvEwKU3P7PA/en-us_image_0000003600201814.png)
   
 
 - 
-通过SDK llvm-addr2line 工具定位行号。
+通过SDK llvm-addr2line工具定位行号。
   
 
 - 
@@ -120,13 +120,13 @@ libbabel.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynami
 #序号   pc pc在段内的偏移   pc属于的段名称(函数名+函数内偏移的字节数)(BuildID)
 ```
   
- pc（Program Counter） ：程序计数器表示程序执行指令的地址。
+ pc（Program Counter）：程序计数器表示程序执行指令的地址。
   
  对比可知，有符号的libbabel.so是与版本相匹配的so，必须匹配才能继续下面的分析流程，否则会误导开发者。
   
 
 - 
-通过 llvm-addr2line 工具定位行号。
+通过llvm-addr2line工具定位行号。
  
  llvm-addr2line工具归档在DevEco Studio安装目录/DevEco Studio/sdk/default/openharmony/native/llvm/bin下。
   
@@ -151,7 +151,7 @@ TriggerCrash(napi_env__*, napi_callback_info__*)
 D:/code/apprecovery-demo/entry/src/main/cpp/hello.cpp:48
 ```
   
- llvm-addr2line 逐行解析的命令为：llvm-addr2line.exe -fCpie libutils.z.so pc在段内的偏移，可以多个偏移一起解析：llvm-addr2line.exe -fCpie libxxx.so 0x1bc868 0x1be28c。使用llvm-addr2line后，如果得出的行号结合源码分析不正确，可以考虑对地址进行微调（如减1），或者考虑关闭一些编译优化。
+ llvm-addr2line逐行解析的命令为：llvm-addr2line.exe -fCpie libutils.z.so pc在段内的偏移，可以多个偏移一起解析：llvm-addr2line.exe -fCpie libxxx.so 0x1bc868 0x1be28c。使用llvm-addr2line后，如果得出的行号结合源码分析不正确，可以考虑对地址进行微调（如减1），或者考虑关闭一些编译优化。
   
 
   
@@ -169,7 +169,7 @@ hstack是DevEco Studio为开发人员提供的用于将release应用混淆后的
 
 在分析CppCrash日志内容和定位行号后，回到代码中检视上下文，分析具体是什么业务逻辑导致崩溃。借助hilog提供的崩溃现场日志分析业务场景，找出代码中的可疑点。如下图所示，hello.cpp中的48行是一个空指针解引用的代码问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/XRCaGfCjQDSSIgEvvrKr8g/zh-cn_image_0000002810551032.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/pcpx4IkhRRiyaMqNcV6-Kw/en-us_image_0000003600082326.png)
  
 本场景是一个故障构造的应用，实际场景需要结合具体业务进行分析。
  
@@ -200,14 +200,14 @@ hstack是DevEco Studio为开发人员提供的用于将release应用混淆后的
 空指针解引用NULL pointer dereference
   
 
-- 形如SIGSEGV(SEGV_MAPERR)@0x00000000或cppcrash日志的Register中打印的r0，r1 等传参寄存器的值为0时，应首先考虑调用时是否传入了空指针。
+- 形如SIGSEGV(SEGV_MAPERR)@0x00000000或cppcrash日志的Register中打印的r0，r1等传参寄存器的值为0时，应首先考虑调用时是否传入了空指针。
 
-- 形如 SIGSEGV(SEGV_MAPERR)@0x0000000c或cppcrash日志Register中打印的r1 等传参寄存器的值为一个很小的值时应考虑调用入参的结构体成员是否包含空指针。
+- 形如SIGSEGV(SEGV_MAPERR)@0x0000000c或cppcrash日志Register中打印的r1等传参寄存器的值为一个很小的值时应考虑调用入参的结构体成员是否包含空指针。
 
   
 
 - 
-程序主动终止SIGABRT 一般为用户/框架/C库主动触发，大部分场景下跳过C库/abort发起的框架库的第一帧即为崩溃原因，这里主要检测的是资源使用类的问题，如线程创建，文件描述符使用，接口调用时序等。
+程序主动终止SIGABRT一般为用户/框架/C库主动触发，大部分场景下跳过C库/abort发起的框架库的第一帧即为崩溃原因，这里主要检测的是资源使用类的问题，如线程创建，文件描述符使用，接口调用时序等。
   
 
 - 

@@ -124,7 +124,7 @@ options：可选，命令行的配置参数，具体请参考表1。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/TVCd71uZR8yBaokzVRI4pg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/-oeo7SULQReB8puB7-pHvQ/note_3.0-zh-cn.png) 
 
 
 - --projectPath、--modulePaths、--arkTsFiles、--cppFiles、--files参数不可同时使用，仅支持使用其中一个参数。
@@ -178,18 +178,18 @@ api-compat --startVersion "HarmonyOS_6.1.1(24)_Release" --endVersion "HarmonyOS_
 ```
  
 
+ 
+
 - 执行三方库的API变更扫描，扫描oh_modules目录下全部三方库源码，完成后打开outputPath所在目录查看扫描结果。
-```bash
+```screen
 api-compat --startVersion "HarmonyOS_5.0.0(12)_Release" --endVersion "HarmonyOS_6.1.0(23)_Beta1" --ohModulesPath "D://待检测工程根路径/oh_modules" --outputPath "D://扫描结果输出路径"
 ```
  
 
 - 指定一个或多个三方库进行API变更扫描，完成后打开outputPath所在目录查看扫描结果。
-```bash
+```screen
 api-compat --startVersion "HarmonyOS_5.0.0(12)_Release" --endVersion "HarmonyOS_6.1.0(23)_Beta1" --ohModulesPathList "D://待检测工程根路径/oh_modules/.ohpm/三方库1,D://待检测工程根路径/oh_modules/.ohpm/三方库2" --outputPath "D://扫描结果输出路径"
 ```
- 
-
  
 
 - 指定输出为json格式。

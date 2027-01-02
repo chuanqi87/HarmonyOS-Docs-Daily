@@ -9,7 +9,7 @@
 []()[]()
 #### 启动耗时报告
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/mEhaRReeRmaObSLNTpnQZA/zh-cn_image_0000002718929298.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/8L5Wi98oQMeiKDcjaxoRbw/zh-cn_image_0000002808272460.png)
  
 
 - 折线图：周期内启动耗时变化趋势，默认展示P90和平均值曲线。
@@ -23,19 +23,19 @@
 []()[]()
 #### 卡顿丢帧率报告
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/zMBKI-3qQFGqL8ZqZ9E96g/zh-cn_image_0000002748529123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/07ACnh4RSpOI0nlJwqt5ig/zh-cn_image_0000002836312443.png)
  
 
-- 折线图：周期内卡顿丢帧率变化趋势，默认展示P90和平均值曲线。
+- 折线图：周期内卡顿丢帧率变化趋势，默认展示平均值曲线。
 
-- 柱状图：最近发布的若干版本卡顿丢帧率平均值、P90比对。
+- 柱状图：最近发布的若干版本卡顿丢帧率平均值。
 
  
  
 []()[]()
 #### 页面切换耗时报告
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/2DBOVk1eSqGTUACR-ZQYQw/zh-cn_image_0000002718929296.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/HDwaUu2QTd-_5WM2EBIFEA/zh-cn_image_0000002808272458.png)
  
 
 - 折线图：周期内页面切换耗时变化趋势，默认展示P90和平均值曲线。

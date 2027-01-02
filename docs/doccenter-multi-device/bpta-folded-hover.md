@@ -9,7 +9,7 @@
 
 折叠屏提供独特的手持操作体验“悬停态”，用户可以将设备半折后立在桌面上，实现免手持体验。悬停态适用于不需要频繁交互的任务，如视频通话、视频播放、拍照和听歌。进入悬停态时，中间弯折区域难以操作且显示内容会变形，建议页面内容进行折痕区避让适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/NeeehCFvQ5moF8OhLmt6jQ/zh-cn_image_0000002810492048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Il85ymvuS6KqbPGR1qWt5A/en-us_image_0000003600201119.png)
  
 本文提供折叠屏悬停态的三种实现方式，并根据其特点给出各自的适用场景。
  
@@ -47,7 +47,7 @@
  
 本文以视频播放类应用的全屏播放页面为例，介绍FolderStack的自定义悬停态实现。同时，以游戏界面为例，介绍FoldSplitContainer的悬停态实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/b6a6Ls_rRW6Bi5kIXKNrHQ/zh-cn_image_0000002810652042.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/etPTLVRJS96xKMr6DXT5Cw/en-us_image_0000003600081631.png)
  
   
 []()[]()
@@ -61,7 +61,7 @@
  
 FolderStack通过upperItems字段来实现悬停态布局，当设备进入悬停态时，被upperItems字段修饰的组件会堆叠在上半屏，其他未被修饰的组件会堆叠在下半屏并且自动避让折叠屏折痕区。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/zc39EMH_REOczoqPpKJerg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Jl2JrifzTEey3D1x-keyuw/note_3.0-en-us.png) 
  
 FolderStack需要撑满页面全屏，如果不撑满页面全屏，则只作为普通Stack使用。
   
@@ -86,7 +86,7 @@ FolderStack({ upperItems: ['upper'] }) {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/SCSTcG3ATTCEqXaevRLGmw/zh-cn_image_0000002838651959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/4ZMQs6H7Q2iLdBk96ykZ1A/en-us_image_0000003600141578.png)
  
   
 []()[]()
@@ -100,7 +100,7 @@ FolderStack({ upperItems: ['upper'] }) {
  
 FoldSplitContainer的primary和secondary参数分别设置二分栏的上下区域的布局，extra参数设置三分栏中侧栏区域的布局；通过LayoutOptions参数设置各区域分栏的比例。当设备进入悬停态时，FoldSplitContainer会自动避让折叠屏折痕区。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ovW9S-AUQDqh5QkZC_gvzw/zh-cn_image_0000002838771983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/blUF5d3GTyqAl8Vo9_Q2rw/en-us_image_0000003600201120.png)
  
   
 []()[]()
@@ -119,7 +119,7 @@ FoldSplitContainer({
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/6luFT-kiQDuG-674S5L0dw/zh-cn_image_0000002810492050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wOX1tOPOS4u1eihPl-RSyw/en-us_image_0000003600081632.png)
  
   
 []()[]()
@@ -141,7 +141,7 @@ FoldSplitContainer({
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/XljowlxqRByPm0oQhQ49Yw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/sMbBvEkmTrO8Ugodvawisw/note_3.0-en-us.png) 
  
 在退出应用或者退出需要监听折叠态变化的页面时，需要调用[display.off('foldStatusChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displayofffoldstatuschange10)接口取消监听。
   
@@ -267,7 +267,7 @@ Column() {
  
 图1 视频播放页悬停态效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/5gKbmuo2S2u_F2aPiLXJPQ/zh-cn_image_0000002810652044.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/HukxO9egRB6OYTqiBisdVQ/en-us_image_0000003600141579.png)
  
   
 []()[]()

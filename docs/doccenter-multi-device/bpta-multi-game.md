@@ -111,7 +111,7 @@ Native一多适配：通过监听断点变化，动态调整页面布局和元�
 
  | 示意图  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/O1n6uXRzTaKC8jFDWkH8IA/zh-cn_image_0000002838651611.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ujLStPD9Rz2XTW5nn6Eozw/zh-cn_image_0000002838771633.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/TIsfcF8qTga7QEJDYQuhlg/zh-cn_image_0000002810491702.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/uo1dol3iTLC5YSYciDJJ0A/en-us_image_0000003600201257.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/WRdUGy4vTAaNnL8iK6awrw/en-us_image_0000003600081769.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/lRSkK7XrS_GL8IyHErxcAw/en-us_image_0000003600141716.png) 
   
  
   
@@ -305,7 +305,7 @@ void AppNapi::OnSurfaceChanged(OH_NativeXComponent* component, void* window)
  
 为了获得更好的游戏体验，游戏应用不仅需要设置沉浸式界面，还需要扩展布局并隐藏避让区，即隐藏状态栏和导航条（示意图所示的导航条在真实使用场景下已隐藏）。界面元素示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/27QsvkUfSvyM8VSCtDd7RA/zh-cn_image_0000002810651694.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/dg8db-_3SRGlb6p7NDG1LA/en-us_image_0000003600201258.png)
  
 在这样的场景下，挖孔区（即摄像头区域）可能会遮挡部分页面信息或用户操作按钮。因此，为了优化用户体验，操作按钮需要移动到挖孔区的另一侧，同时避免侧边出现大量留白，需要获取挖孔区域并进行相应的避让设计。具体步骤分为以下三步：
  

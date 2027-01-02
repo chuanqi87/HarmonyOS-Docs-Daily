@@ -77,6 +77,8 @@ console.info('Image successfully saved to gallery. URI:', uri);
  
 完整的Index.ets代码如下：
  
+
+ 
 ```ts
 import { image } from '@kit.ImageKit';
 import { photoAccessHelper } from '@kit.MediaLibraryKit';

@@ -62,7 +62,7 @@
 
 - 订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)，故障事件中包含应用申请的泛PSS内存以及各子类型内存信息，同时会根据应用发生故障时的内存分布附带Smaps、DMA、GPU等基础维测日志。开发者可以结合故障事件提供的信息与维测日志进一步分析后续改进方向。
 
-- 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-killed-events)，系统会对发生了泛PSS内存泄漏故障的应用进行管控，此时事件的终止原因为ResourceLeak(PSSSoftLeak)或者ResourceLeak(PSSLeak)。 开发者可以通过订阅此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
+- 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-killed-events)，系统会对发生了泛PSS内存泄漏故障的应用进行管控，此时事件的终止原因为ResourceLeak(PSSSoftLeak)或者ResourceLeak(PSSLeak)。开发者可以通过订阅此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
 
  
   
@@ -87,7 +87,7 @@ resource_type字段的值为pss_memory，说明本次发生的资源泄漏问题
 - 
 external_log字段的值为["/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1786179535693_21146.log","/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1786179535694_21146.log"]，开发者可以通过此路径找到泛PSS内存泄漏故障日志。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/NEMyMWzHRFyQJrmKA3xdMw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ou3nCatJTjqEWqMOuxONpA/note_3.0-en-us.png) 
   
 系统通过HiAppEvent下发的资源泄漏日志，默认无法通过文件名区分日志类型，需搜索关键词确认包含的内存维测信息。建议开发者参考[configEventPolicy接口参数设置说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events#configeventpolicy接口参数设置说明)，在resourceoverlimitpolicy中使能useRefinedLogFileName参数，开启资源泄漏日志精细化命名功能。开启后，开发者可直接通过文件名识别日志用途，推断维测信息。
   
@@ -147,7 +147,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
  
 其中，reason字段的值为ResourceLeak(PSSLeak)，foreground字段的值为false，说明应用处于后台时泛PSS内存超过系统管控阈值，系统在后台管控了此应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/v4QD4F5JTfmqspHVCTX5xQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/n3hIIO5oQi-dM-wzkoSkDA/note_3.0-en-us.png) 
  
 1. ResourceLeak(PSSSoftLeak)和ResourceLeak(PSSLeak)都代表应用泛PSS内存占用过大，系统对此应用进行了后台管控，开发者不用关注两个原因之间的差别。
   
@@ -443,7 +443,7 @@ C: gles default device (Total memory: 14721)
 - DevEco Profiler调优工具：开发者可以通过使用DevEco Studio中Profiler工具的Allocation功能对应用进程的内存申请趋势、内存占用分布以及内存申请调用栈进行分析，定位出具体泄漏点。更多功能可参考[DevEco Profiler调优工具简介](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/T6GsBnZUQv6baJGDhMdfgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/NotuMPNQQhaVFbVKZGlI8A/note_3.0-en-us.png) 
  
 hidumper命令行工具更多用于实时观察应用的内存占用和进程内存使用分布，无法帮助开发者直接定位到内存泄漏点。hiprofiler命令行工具则仅能抓取预设时长的内存栈日志，无图形化界面，多用于压测场景使用脚本周期抓取维测日志。而DevEco Studio的Profiler调优功能不仅能图形化展示应用的内存增长趋势，还可以抓取出录制过程中应用申请的内存和对应的内存调用栈直接分析。因此，推荐开发者在开发态分析问题时优先使用DevEco Profiler调优工具分析泛PSS内存泄漏问题。
   

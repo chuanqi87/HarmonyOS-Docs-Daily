@@ -13,14 +13,14 @@
 []()[]()
 #### [h2]根因分布
 
-ASHMEM内存泄漏指应用通过Ashmem.[create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#create9-1)或[OH_DDK_CreateAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ddk-api-h#oh_ddk_createashmem)接口创建了ASHMEM内存，但未使用[unmapAshmem()](https://developer.huawei.ditamap)和[closeAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#closeashmem8)等方法释放ASHMEM内存，导致内存区域持续占用物理内存且系统无法回收。如果ASHMEM内存持续堆积，会挤占系统可用内存，可能触发系统主动管控，造成应用前台闪退等故障。
+ASHMEM内存泄漏指应用通过Ashmem.[create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#create9-1)或[OH_DDK_CreateAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ddk-api-h#oh_ddk_createashmem)接口创建了ASHMEM内存，但未使用[unmapAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#unmapashmem8)和[closeAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#closeashmem8)等方法释放ASHMEM内存，导致内存区域持续占用物理内存且系统无法回收。如果ASHMEM内存持续堆积，会挤占系统可用内存，可能触发系统主动管控，造成应用前台闪退等故障。
  
 ASHMEM内存泄漏问题，通常情况下，有如下几种常见原因：
  
 
 - 创建后无对应释放：
 
-- 应用在ArkTS层通过Ashmem.[create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#create9-1)接口创建了ASHMEM内存，但是未使用[unmapAshmem()](https://developer.huawei.ditamap)方法和[closeAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#closeashmem8)方法释放ASHMEM内存。
+- 应用在ArkTS层通过Ashmem.[create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#create9-1)接口创建了ASHMEM内存，但是未使用[unmapAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#unmapashmem8)方法和[closeAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#closeashmem8)方法释放ASHMEM内存。
 
 - 应用在Native层通过[OH_DDK_CreateAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ddk-api-h#oh_ddk_createashmem)创建了ASHMEM内存，但是未使用[OH_DDK_DestroyAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ddk-api-h#oh_ddk_destroyashmem)销毁不再使用的ASHMEM内存。
 
@@ -108,13 +108,13 @@ rftest.memtest1 64575           74      328459          64575           dev/ashm
 - 
 如果无法直接通过ASHMEM内存标签定位到具体泄漏业务，可以通过[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ashmemleak-fault-mode-overreview#内存栈日志获取方法)获取ASHMEM内存栈日志后，将内存栈日志导入DevEco Studio并参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ashmemleak-fault-mode-overreview#内存栈日志分析方法)定位到ASHMEM内存申请的调用栈如下：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/aTsxMcwqQyOTGcg0FVtCgA/zh-cn_image_0000002810551254.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/dndwLvvrTgKasNAvDChMFw/en-us_image_0000003600142244.png)
   
 
 - 
 分析内存栈指向的代码段，发现应用在StartInjectAshmem()函数中通过Ashmem.create()方法创建了一块ASHMEM内存，并将ashmem_leak_XXX_X作为标签对这块ASHMEM内存进行了命名，创建完成后未执行unmapAshmem()和closeAshmem()方法释放这些ASHMEM内存。泄漏点代码如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/QoILTZAaQMm9lXl9hrAGsQ/zh-cn_image_0000002838551171.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/jtg1e34fRfmu688N5OjzjQ/en-us_image_0000003600201786.png)
   
 
  
@@ -130,19 +130,19 @@ rftest.memtest1 64575           74      328459          64575           dev/ashm
 - 
 完成录制后，在下图1处Memory的options按钮中选择下图2处FilePage Other复选框，观察下图3处FilePage Other内存占用，如果FilePage Other内存的占用存在明显增长，那么说明可能抓到了ASHMEM的内存泄漏点：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/dbZr1KnWQiapSJ3ASesTdA/zh-cn_image_0000002838671185.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/tFhSu1tPQumthnCT9wPFeQ/en-us_image_0000003600082298.png)
   
 
 - 
 选择下图1处ALL Anonymous VM中的VM:ASHMem泳道（下图2处），单击下图3处Call Trees查看内存申请调用栈，而后单击下图4处筛选Created & Existing可以找到内存增长点的内存申请调用栈，内存申请调用栈如下图5、6处框中所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/7VRZQ2hwRiSgtCBGML_0KQ/zh-cn_image_0000002810551256.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/yoHoauH6SHiqAIa1WiIA0g/en-us_image_0000003600142245.png)
   
 
 - 
 根据调用栈能够找到具体的代码行，通过分析业务代码可以找到ASHMEM内存创建业务如下：应用在StartInjectAshmem()函数中通过Ashmem.create()方法创建了一块ASHMEM内存，并将ashmem_leak_XXX_X作为标签对这块ASHMEM内存进行了命名，创建完成后未执行unmapAshmem()和closeAshmem()方法释放这些ASHMEM内存。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/HTi-jemUSwK3u0tiFzi-kw/zh-cn_image_0000002838551171.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/_RLg5QwyQsqACHB7nL3c2Q/en-us_image_0000003600201786.png)
   
 
  

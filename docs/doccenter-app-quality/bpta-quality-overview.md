@@ -154,11 +154,9 @@ DFP（Design For Performance）性能设计：提供应用启动慢、卡顿、�
   
  
  | 性能  | 应用启动慢  | 
-
- 
 - [Code Linter](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-detection#code-linter)
  
-- [AppAnalyzer](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-detection#appanalyzer) 
+- [AppAnalyzer](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-detection#appanalyzer)
    | 
 - [启动耗时类问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-startup-time-detection)
  
@@ -166,11 +164,9 @@ DFP（Design For Performance）性能设计：提供应用启动慢、卡顿、�
    | -  | - 
  
  | 性能  | 应用卡顿、丢帧  | 
-
- 
 - [Code Linter](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-detection#code-linter)
  
-- [AppAnalyzer](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-detection#appanalyzer) 
+- [AppAnalyzer](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-detection#appanalyzer)
    | - [滑动丢帧类问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-sliding-frame-drop-detection)  | 
 - [点击响应时延分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-click-to-click-response-optimization)
  

@@ -4,13 +4,13 @@
 # 账号
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/nTjXRMdgRH-ievskXcnlyQ/caution_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/x0RVXAwRRZWyCLBLsR7muA/caution_3.0-zh-cn.png)      
       
 该功能依赖 Game SDK 提供服务，Game SDK 可能会收集用户的个人数据。请在快游戏中使用该功能之前，告知用户将搜集个人数据，并引导用户阅读相应的隐私政策。
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/1x950JssQHmLjpgPs4uGHg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/zBfSAdErTzmtybY0l_2_5w/note_3.0-zh-cn.png)      
       
 从1078版本开始，接口前缀由hbs修改为qg，原hbs仍支持。
      
@@ -31,12 +31,6 @@
 [qg.gameLogin(Object object)](#section20934131615911)
                    |           
 游戏登录。
-                 
-        
-          |           
-[qg.gameLoginWithReal(Object object)(1070+)](#section73325514166)
-                   |           
-实现游戏防沉迷登录接口。
                  
         
           |           
@@ -294,223 +288,6 @@ qg.gameLogin({
                 });
         },
         fail:function(data,code){console.log("Game login fail:" + data + ", code:" + code);}
-});
-```
-
-     
-    
-    
-     []()[]()     
-#### [h2]qg.gameLoginWithReal(Object object)(1070+)
-     
-      
-- 描述       
-[]()[]()根据国家要求对未成年人的游戏时间进行防沉迷监控。调用此接口实现游戏登录即可接入防沉迷的能力。
-
-      
-- 参数       
-        
-                   
-            |             
-参数
-                       |             
-类型
-                       |             
-必填(M)/选填(O)
-                       |             
-说明
-                     
-                            
-            |             
-forceLogin
-                       |             
-int
-                       |             
-M
-                       |             
-此参数固定传入“1”，将在玩家未登录华为账号或鉴权失败时主动打开登录页面。
-                     
-          
-            |             
-appid
-                       |             
-string
-                       |             
-M
-                       |             
-在华为开发者联盟上创建快游戏后分配的唯一标识。获取方式请参见[获取APP ID](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-enable-account-kit-0000002317894820#section1148753814717)。
-                     
-          
-            |             
-success
-                       |             
-function
-                       |             
-O
-                       |             
-接口调用成功的回调函数，code为0时表示成功，请参见[success回调函数参数](#ZH-CN_TOPIC_0000002365996984__zh-cn_topic_0000001083874630_li2544105315514)。
-                     
-          
-            |             
-fail
-                       |             
-function
-                       |             
-O
-                       |             
-接口调用失败的回调函数，返回失败原因，请参见[fail回调函数参数](#ZH-CN_TOPIC_0000002365996984__zh-cn_topic_0000001083874630_li17781531529)。
-                     
-          
-            |             
-complete
-                       |             
-function
-                       |             
-O
-                       |             
-若有函数传入，将在成功、失败后调用该函数。
-                     
-                 
-       
-       
-        
-- []()[]()success回调函数参数         
-          
-                       
-              |               
-参数
-                           |               
-类型
-                           |               
-说明
-                         
-                                  
-              |               
-playerId
-                           |               
-string
-                           |               
-账号ID，如果游戏不需要华为账号的登录结果进行鉴权，那么当返回playerId的时候就可以使用该值进入游戏。
-                         
-            
-              |               
-displayName
-                           |               
-string
-                           |               
-用户的昵称。
-                         
-            
-              |               
-playerLevel
-                           |               
-integer
-                           |               
-玩家等级。
-                         
-            
-              |               
-ts
-                           |               
-string
-                           |               
-时间戳，用于鉴权签名校验。
-                         
-            
-              |               
-gameAuthSign
-                           |               
-string
-                           |               
-鉴权签名。
-                         
-            
-              |               
-hiResImageUri
-                           |               
-string
-                           |               
-高清头像链接，假如没有设置则为空字符串。
-                         
-            
-              |               
-imageUri
-                           |               
-string
-                           |               
-头像链接，假如没有设置则为空字符串。
-                         
-                     
-         
-
-        
-- []()[]()fail回调函数参数         
-          
-                       
-              |               
-参数
-                           |               
-类型
-                           |               
-说明
-                         
-                                  
-              |               
-code
-                           |               
-number
-                           |               
-返回状态码，具体请参见[状态码](#ZH-CN_TOPIC_0000002365996984__zh-cn_topic_0000001083874630_li1278219219205)。
-              
-常见错误码处理方式：
-              
-               
-- -1：请参见FAQ“[调用登录接口时，出现“auth fail -1”的错误，如何处理？](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-faq-account-0000002425293754#ZH-CN_TOPIC_0000002425293754__zh-cn_topic_0000002453354825_section185371850113113)”
-               
-- 6004：请参见FAQ“[调用登录接口时，出现6004的错误码，如何处理？](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-faq-account-0000002425293754#ZH-CN_TOPIC_0000002425293754__zh-cn_topic_0000002453354825_section1246451233210)”
-               
-- 7001：请参见FAQ“[登录游戏出现7001的错误码，如何处理？](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-faq-account-0000002425293754#ZH-CN_TOPIC_0000002425293754__zh-cn_topic_0000002453354825_section1564051214322)”
-               
-- 7005：请参见FAQ“[登录时提示7005错误码，如何处理？](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-faq-account-0000002425293754#ZH-CN_TOPIC_0000002425293754__zh-cn_topic_0000002453354825_section1598431212326)”
-              
-              
-                注意：                
-                
-除了正常登录成功，还必须对弹出登录界面，用户取消登录的场景（错误码7004或者2012）做处理，建议返回游戏界面，提供玩家“重新登录”或者“退出游戏”的选择。
-               
-              
-                         
-            
-              |               
-data
-                           |               
-string
-                           |               
-异常时返回的消息内容。
-                         
-                     
-         
-
-       
-
-      
-- 示例代码       
-```screen
-qg.gameLoginWithReal({
-        forceLogin:1,
-        appid:"100**95",
-        success:function(data){
-                console.log("Game login success:" + data);
-                qg.savePlayerInfoWithReal({
-                        rank:"1",
-                        role:"a",
-                        area:"cn",
-                        sociaty:"1",
-                        success:function(data){console.log("save player info with real success:" + data);},
-                        fail:function(data,code){console.log("save player info with real fail:" + data + ", code:" + code);}
-                });
-        },
-        fail:function(data,code){console.log("game login with real fail:" + data + ", code:" + code);}
 });
 ```
 
@@ -921,10 +698,10 @@ qg.getCachePlayerId({
         console.log("game getCachePlayerId: success"+res.playerId);
     },
     fail(data, code) {
-        console.log("on gameLoginWithReal fail: " + data + "," + code);
+        console.log("on gameLogin fail: " + data + "," + code);
     },
     complete() {
-        console.log("on gameLoginWithReal: complete");
+        console.log("on gameLogin: complete");
     }
 });
 ```

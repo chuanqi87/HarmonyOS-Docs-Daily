@@ -15,7 +15,7 @@
        
 - 当GridItem配合[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)使用时，GridItem子组件在GridItem创建时创建。配合[if/else](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-ifelse)、[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)使用时，或父组件为Grid时，GridItem子组件在GridItem布局时创建。
        
-- 当Grid中存在大量GridItem时，使用[columnStart](#columnstart)/[columnEnd](#columnend)、[rowStart](#rowstart)/[rowEnd](#rowend)设置GridItem大小会导致在使用scrollToIndex滑动到指定Index时，依次遍历GridItem节点，耗时较长。建议使用[GridLayoutOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#gridlayoutoptions10对象说明)布局，以提高查找GridItem位置的效率。最佳实践请参考[优化Grid组件加载慢丢帧问题](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve_grid_performance)。
+- 当Grid中存在大量GridItem时，使用[columnStart](#columnstart)/[columnEnd](#columnend)、[rowStart](#rowstart)/[rowEnd](#rowend)设置GridItem大小会导致在使用scrollToIndex滑动到指定Index时，依次遍历GridItem节点，耗时较长。建议使用[GridLayoutOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#gridlayoutoptions10对象说明)布局，以提高查找GridItem位置的效率。最佳实践请参考[优化Grid组件加载慢丢帧问题](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-improve_grid_performance)。
       
      
     

@@ -13,11 +13,11 @@
 
  | 模块  | 应用场景 
   
- | [Interface（AudioRoutingManager）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioroutingmanager)  | 管理全局音频输出设备，提供系统输出设备查询及状态变化的监听接口。 
+ | [Interface (AudioRoutingManager)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioroutingmanager)  | 管理全局音频输出设备，提供系统输出设备查询及状态变化的监听接口。 
  
- | [Interface（AudioSessionManager）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiosessionmanager)  | 管理应用音频输出设备，当应用不持有AudioRenderer对象时，管理应用的音频输出设备。 
+ | [Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiosessionmanager)  | 管理应用音频输出设备，当应用不持有AudioRenderer对象时，管理应用的音频输出设备。 
  
- | [Interface（AudioRenderer）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiorenderer)  | 管理音频流输出设备，提供音频流输出设备的切换接口及设备变化的监听接口。 
+ | [Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiorenderer)  | 管理音频流输出设备，提供音频流输出设备的切换接口及设备变化的监听接口。 
  
  | [AVCastPicker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avcastpicker#avcastpicker)  | 切换音频输出设备的系统组件。 
   
@@ -35,17 +35,17 @@
 
 在开始播放音频前，获取系统的输出设备信息并展示。当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/IA5LFC0aSK2wrvoV-MijuA/zh-cn_image_0000002810445424.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/N2XQmnYZQRSJGATG1GQAAQ/en-us_image_0000003600200005.gif)
  
   
 []()[]()
 #### [h2]实现原理
 
-[Interface（AudioRoutingManager）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioroutingmanager)提供管理全局音频输出设备的能力，包括查询设备信息、监听设备连接状态变化等。
+[Interface (AudioRoutingManager)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioroutingmanager)提供管理全局音频输出设备的能力，包括查询设备信息、监听设备连接状态变化等。
  
 整体流程如图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/UFsjdz1yQjmSQ4rAVDkAsQ/zh-cn_image_0000002838605321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/CP_4Q1OBTQScAYsPGnJYxQ/en-us_image_0000003600081517.png)
  
   
 []()[]()
@@ -221,7 +221,7 @@ watchPreferredOutputDeviceChange() {
 
 音频流类型对输出设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输出设备。例如音频流类型是STREAM_USAGE_VOICE_COMMUNICATION时，系统使用听筒作为音频输出设备。为了提升交互的灵活性，应用可以提供主动切换播放设备的交互入口。下图中底部右侧的按钮，用于展示系统组件的使用方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/VnFStBEhSyGGlsryF7lvYw/zh-cn_image_0000002838725327.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/D6HHc3C3SlSQBgbp6B6ggw/en-us_image_0000003600141464.gif)
  
   
 []()[]()
@@ -278,13 +278,13 @@ AVCastPicker({
 
 当应用不希望用户通过系统组件手动切换输出设备时，可以使用AudioRenderer API实现设备的切换。例如在应用需要根据使用场景自动切换输出设备或自动设置不同的默认设备时。下图中底部右侧的按钮，在不选择AVCastPicker系统组件时，用于展示AudioRenderer API的使用方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/kI5mxURYSKSXZZuVHIiRmg/zh-cn_image_0000002810605404.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/6qdkIV1BR-qCYjuXrip58Q/en-us_image_0000003600200006.gif)
  
   
 []()[]()
 #### [h2]实现原理
 
-当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，可以使用[Interface（AudioRenderer）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiorenderer)的接口切换播放设备。支持听筒、扬声器和系统默认设备间的切换。
+当音频流类型为语音消息、VoIP（Voice over IP）语音通话或VoIP视频通话时，可以使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiorenderer)的接口切换输出设备。支持听筒、扬声器和系统默认设备间的切换。
  
   
 []()[]()
@@ -321,7 +321,7 @@ async setOutputDevice(deviceType: audio.DeviceType) {
 
 当系统出现音频输出设备的上下线、用户主动切换设备、设备抢占或设备选择策略变更等场景，导致音频流输出设备变更时，应用可以根据需要做出对应的处理。例如，在音乐播放过程中摘下耳机，输出设备将从蓝牙耳机切换至手机扬声器，此时应暂停播放，以避免音乐外放。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/e_1C4gBIRd2kJ0L2lAf3dg/zh-cn_image_0000002810445426.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/an4yBX9iRqmcsQt1uYWKPw/en-us_image_0000003600081518.gif)
  
   
 []()[]()
@@ -390,15 +390,15 @@ switch (deviceChangeInfo.changeReason) {
 []()[]()
 #### [h2]场景描述
 
-当应用直接持有AudioRenderer对象时，可以[通过API切换输出设备](#通过api切换输出设备)；当应用不直接持有AudioRenderer对象，但需要通过API接口切换输出设备时，可以使用[Interface（AudioSessionManager）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiosessionmanager)管理音频输出设备。例如在使用播放器的SDK播放音频流或使用[Interface（AVPlayer）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)/[SoundPool（音频池）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-multimedia-soundpool)播放音频流时。下图中设备列表的“设置”按钮便是基于AudioSessionManager的能力实现输出设备的切换。
+当应用直接持有AudioRenderer对象时，可以[通过API切换输出设备](#通过api切换输出设备)；当应用不直接持有AudioRenderer对象，但需要通过API接口切换输出设备时，可以使用[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiosessionmanager)管理音频输出设备。例如在使用播放器的SDK播放音频流或使用[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)/[SoundPool (音频池)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-multimedia-soundpool)播放音频流时。下图中设备列表的“设置”按钮便是基于AudioSessionManager的能力实现输出设备的切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/vV16h-D6QFCqOYOGp5OR2A/zh-cn_image_0000002838605323.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/CpXBmsPRTiWzNT51qwGNvw/en-us_image_0000003600141465.gif)
  
   
 []()[]()
 #### [h2]实现原理
 
-使用[Interface（AudioSessionManager）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiosessionmanager)管理应用音频输出设备的相关能力，包括切换输出设备、监听输出设备的变化，实现具体场景下输出设备间的切换。与AudioRenderer相同，仅当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，支持听筒、扬声器和系统默认设备间的切换。
+使用[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiosessionmanager)管理应用音频输出设备的相关能力，包括切换输出设备、监听输出设备的变化，实现具体场景下输出设备间的切换。与AudioRenderer相同，仅当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，支持听筒、扬声器和系统默认设备间的切换。
  
   
 []()[]()

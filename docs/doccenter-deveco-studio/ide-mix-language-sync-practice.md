@@ -27,7 +27,7 @@
  
 开启方式：点击File > Settings（macOS为DevEco Studio > Preferences/Settings） > Build, Execution, Deployment > Build Tools > Hvigor，勾选Enable ohpm execution by hvigor。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/XG47Z_eHSUGJOnzzwkq_1A/zh-cn_image_0000002810592254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/XOlrgfj8QEaUPKBHO6KFTA/zh-cn_image_0000002821743845.png)
  
 
  
@@ -45,11 +45,11 @@
  
 
 - 场景一：多个C++模块之间无依赖关系，则是并行编译，构建窗口中只有一个syncNative的Tab页，对应了多个模块的编译日志，如下所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Rhex2JiUQruSrdhm7QjXaA/zh-cn_image_0000002838712189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/NWut5Z_STIOB-Tc4e2JKdA/zh-cn_image_0000002793023902.png)
  
 
 - 场景二：多个C++模块之间有依赖关系，比如entry依赖hsp1，hsp1依赖hsp，hsp依赖har和har1模块，则会先执行被依赖的模块，如下所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0U6gPtc9R0WzodC4N04Crw/zh-cn_image_0000002838592171.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/j4RdsjUWSgizorKlBrYLMQ/zh-cn_image_0000002793023900.png)
  
 
  
@@ -78,7 +78,7 @@ add_library(MyProject SHARED ${PROJECT_SOURCE})
  
 从26.0.0版本开始，新增Refresh C++ Project功能，允许开发者主动触发CMake重新配置项目，确保动态生成的源码列表与当前文件系统状态同步。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/V7XtFcCbSG2tF9xhYz6JxA/zh-cn_image_0000002810432258.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/onLG5aegS_eZyqgpwCw9eQ/zh-cn_image_0000002821823849.png)
  
  
 []()[]()

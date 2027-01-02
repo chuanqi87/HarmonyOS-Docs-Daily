@@ -175,7 +175,7 @@ The function where the method XXX is located is not registered in the 'List.test
  
 在List.test.ets文件中注册函数，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Knhi6QbZSfywsOxycfiLtA/zh-cn_image_0000002810591050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/0zawKmYiQ4excDBhLzkIEA/zh-cn_image_0000002821823163.png)
  
  
 []()[]()
@@ -197,7 +197,7 @@ The function where the suite XXX is located is not registered in the ''List.test
  
 在List.test.ets文件中注册函数，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/J3qh_971S2a-yzH6n-5lLg/zh-cn_image_0000002838710979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ieIBkwQoSj22lqM6chEb1A/zh-cn_image_0000002793023216.png)
  
  
 []()[]()
@@ -219,7 +219,7 @@ None of the functions in the file XXX have been registered in the 'List.test.ets
  
 在List.test.ets文件中注册函数，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/bi8HkGs2Qq2teZiWXdKc_g/zh-cn_image_0000002810591056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/16MG-MjYSUKPYg5yVnSo_A/zh-cn_image_0000002821743161.png)
  
  
 []()[]()
@@ -243,7 +243,7 @@ Current test case XXX not found in the test file.
 - 选择要运行的测试用例，重新运行。
 
 - 在运行配置窗口修改Method name。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Z3QcOOuOQtWdPDNLCSgHdg/zh-cn_image_0000002810591054.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/_SUIg4SxS02G3wqxY_J2Og/zh-cn_image_0000002821823165.png)
  
 
  
@@ -333,7 +333,7 @@ Failed to start local test, please check the XXX path!
 - 点击菜单栏Build > Clean Project清理缓存，再重新执行测试。
 
 - 检查运行配置是否取消了构建任务，如果取消就重新添加构建任务。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/7Hx9tVUVRNyGctaYru4Ppg/zh-cn_image_0000002838710983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/WiqdzPayT0iae7im7QujEg/zh-cn_image_0000002792863250.png)
  
 
  

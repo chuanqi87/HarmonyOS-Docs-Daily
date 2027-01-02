@@ -33,7 +33,7 @@
  
 元素距离屏幕底部间距 22vp
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250625092035.59889709586459410612381774394390:50001231000000:2800:6F69D8F143536EF64DD4812D58744497CE8CF072E445686EFDFBFCDE394C4525.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ht8wgvUIT2ulH45yNoLrPQ/zh-cn_image_0000002360954825.png)
   
  
  | 
@@ -91,7 +91,7 @@
    | 
 沉浸型、或具备富媒体内容的应用或页面，例如视频、音乐应用的首页，建议使用沉浸式大图 + 顶 Tab 的布局效果，提升页面的视觉冲击力与沉浸感
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250625092035.37852644946452393478745494141241:50001231000000:2800:8C6F1F0E5D1EC0872C0567B8436672C1EB147C08544F92AA79559470BF176177.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/qC1UXZVJTTajFiyw6ntmVQ/zh-cn_image_0000002360875001.png)
   
  
  | 
@@ -217,7 +217,7 @@
    | 
 所有可交互控件需对指向遥控器光标的悬停状态作出视觉反馈。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250625092035.26585759231122958168591294994097:50001231000000:2800:1BA7FB0D7A82D77089387BB415737D27E8B68A68657D87F26B59567177BB634A.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/4YS2ii9DQLSPD5jKf2O6hA/zh-cn_image_0000002326876524.png)
   
  
  | 

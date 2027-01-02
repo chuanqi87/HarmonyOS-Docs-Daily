@@ -4,7 +4,7 @@
 # 分层架构设计
  
 
-HarmonyOS 应用的分层架构设计基于一套代码工程，支持华为手机、电脑等1+8全场景设备，实现了“一次开发，多端部署”的开发理念。
+HarmonyOS应用的分层架构设计基于一套代码工程，支持华为手机、电脑等1+8全场景设备，实现了“一次开发，多端部署”的开发理念。
  
 HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能力层，构建了清晰、高效、可扩展的设计架构。
  
@@ -15,7 +15,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 图1 分层架构逻辑模型
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Qqjxgf06Qe-unzj4-9n6Xw/zh-cn_image_0000002810391818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/5JhK3y9KQHmn17SeVndfdA/en-us_image_0000003600081425.png)
  
 
 - 
@@ -65,7 +65,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 图2 分层架构开发模型
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WKz5uQ5kSpmj-J3dx5rUxA/zh-cn_image_0000002810551830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ZxTcp1ZCTv2MmpvBruvzKA/en-us_image_0000003600141372.png)
  
 
 - 
@@ -73,7 +73,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
  
 产品定制层的各个子目录会被编译成一个Entry类型的[HAP](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hap-package)，作为应用的主入口。该层面向多种设备，集成相应功能和特性。产品定制层划分为多个功能模块，每个模块针对特定设备或使用场景设计，并根据产品需求进行功能和交互的定制开发。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/j3tLPxDtRRqS4bTEGAh-IA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Hq2neTw9QImLNNNDco_qdA/note_3.0-en-us.png) 
  
 
 - 
@@ -107,11 +107,11 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 图3 分层架构部署模型（不同设备的定制）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/BYboWrVFQhOAOp8hZG5UrA/zh-cn_image_0000002838551745.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/V1MKUs2tSR2qaITu2N6hVQ/en-us_image_0000003600199914.png)
  
 应用程序（.app文件）在流水线或应用市场上被解包为N个Entry类型的HAP和N个Feature类型的HAP，根据设备类型和使用场景部署到不同设备，实现多端统一用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/oUo16ECiRNux0kJZaJ8hyQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/yN2690yNQoq2of8fFWAXng/note_3.0-en-us.png) 
  
 当Entry类型的HAP和Feature类型的HAP被分发并部署到相应设备时，它们所依赖的HSP也会一同被分发并部署到相应设备上。
   

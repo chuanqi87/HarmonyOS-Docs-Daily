@@ -13,7 +13,7 @@
  
 目前该应用已适配设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/KH_SJHr7T1S8W5kg-12XQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/tcrCdqbHSteBPQ-SdwWt_Q/note_3.0-en-us.png) 
  
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -41,7 +41,7 @@
 
 移动支付应用的UX设计可参考[移动支付类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/mobile-payment-0000001957421613)多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Rzv03ldaStSypGfUPcz4xg/zh-cn_image_0000002838651613.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/AicFVKLNR3Wwrnq_LJOBBQ/en-us_image_0000003600081756.png)
  
   
 []()[]()
@@ -63,7 +63,7 @@
  
 
 - 
-products层：移动支付应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。由于电脑和智能穿戴的界面布局与其他设备差异较大，因此在products层分别创建名称为“pc”和“watch”的HAP包，作为电脑和智能穿戴的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板上的界面整体布局相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为“default”的HAP包作为这类设备统一的应用入口。
+products层：移动支付应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。由于电脑和智能穿戴的界面布局与其他设备差异较大，因此在products层分别创建名称为“pc”和“watch”的HAP包，作为电脑和智能穿戴的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板上的界面整体布局相似，部分差异可以通过“一多”的[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为“default”的HAP包作为这类设备统一的应用入口。
   
 
 - 
@@ -161,7 +161,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
  
 根据UX设计规范，需要实现沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。在推荐页中，可通过window.[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式，并配合动态安全区避让，确保显示效果完整。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/aMHrWM3BQGGNxT_fNmceYA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/K5zf28IIQ7CCtHnK9FBhvg/note_3.0-en-us.png) 
  
 由于扫一扫页面和收付款页面通过半模态转场实现，无法通过setWindowLayoutFullscreen()达到沉浸式的目的，需要针对性进行沉浸式处理：
   
@@ -183,13 +183,13 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  | 示意图  | sm  | md  | lg/xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/M_etXlUqTcGvQ_RCgEHKbA/zh-cn_image_0000002838771635.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/FDBwleeRQaqDLxmoL6yjLQ/zh-cn_image_0000002810491704.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/vuvawmeTRbG-aj09mE1NPA/zh-cn_image_0000002810651696.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/sFqUucKYTsuDhF3WyiaVGA/en-us_image_0000003600141703.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/5p0sEZVPR9ey5atmwAPFzQ/en-us_image_0000003600201245.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/JfNvBhmYTQyJ0B8Ddfzh7A/en-us_image_0000003600081757.png) 
   
  
  
 界面开发
  
-推荐页借助“一多”自适应布局的拉伸能力、占比能力和响应式组件，实现不同断点下的布局效果。
+推荐页借助“一多”适应性布局的拉伸能力、占比能力和响应式组件，实现不同断点下的布局效果。
  
 具体介绍及实现方案如下表所示：
   
@@ -225,13 +225,13 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  | 示意图  | sm  | md  | lg/xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/vR_OSTA_Ry-DX5xnRzdtqg/zh-cn_image_0000002838651615.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/NcMSAlILTvOJvO2vPM2WwQ/zh-cn_image_0000002838771637.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/f4YNgxupRH6Di08AyUXY2w/zh-cn_image_0000002810491706.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/BPy1TXcxRu2pB6LpDxxr2Q/en-us_image_0000003600141704.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/eeAMbCVGRr29N0AkVvxJzw/en-us_image_0000003600201246.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/36mgV4aaQhOXEyeSWgrXoA/en-us_image_0000003600081758.png) 
   
  
  
 界面开发
  
-扫一扫页借助“一多”自适应布局的均分能力，实现不同断点下的布局效果。
+扫一扫页借助“一多”适应性布局的均分能力，实现不同断点下的布局效果。
  
 具体介绍及实现方案如下表所示：
   
@@ -267,13 +267,13 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  | 示意图  | sm  | md  | lg/xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/bRgQdU06RnC1PxUSk3iIFw/zh-cn_image_0000002810651698.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/tAeFb3mVSQ6I9-vUq_-2_w/zh-cn_image_0000002838651617.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3TiiZqd9TGuZ8SfRnDjJYg/zh-cn_image_0000002838771639.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/J9tesO6CSlayQvRYkuTZ9g/en-us_image_0000003600141705.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/m3f7EBvoRvq7OZeLfhR_-w/en-us_image_0000003600201247.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/TAqtny4RRVy7BMIwE17R8Q/en-us_image_0000003600081759.png) 
   
  
  
 界面开发
  
-收付款页借助“一多”自适应布局的拉伸能力，实现不同断点下的布局效果。
+收付款页借助“一多”适应性布局的拉伸能力，实现不同断点下的布局效果。
  
 具体介绍及实现方案如下表所示：
   
@@ -327,7 +327,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
 电脑端推荐页与移动端推荐页内容基本一致，差异点在于，移动端使用底部页签进行内容视图切换，电脑端使用侧边栏进行切换。按照模块，将推荐页相关内容划分为2个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/38PjjxI9QfqJcbUplEM5Kw/zh-cn_image_0000002810491708.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/jY2b8reRRdm3uuLfAdlrxQ/en-us_image_0000003600141706.png)
  
 界面开发
  
@@ -363,7 +363,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  | 示意图  | xs 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/hLi1iPXFSfypEvF3UIvsaA/zh-cn_image_0000002810651700.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/xPq4N05uRJeCVSDMiDtdlg/en-us_image_0000003600201248.png) 
   
  
  
@@ -381,7 +381,7 @@ common层：为实现代码复用、减少冗余，在common层创建一个基�
 
  | 示意图  | xs 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8UF2tzapSHu8W4MLNMmI8w/zh-cn_image_0000002838651619.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/0kJoIakmRNKnfszSiAICyg/en-us_image_0000003600081760.png) 
   
  
  

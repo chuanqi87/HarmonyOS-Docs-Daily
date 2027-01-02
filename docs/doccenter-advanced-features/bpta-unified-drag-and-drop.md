@@ -65,7 +65,7 @@
   
 
 - 
-[跨设备拖拽](#跨设备拖拽)：演示了基于键鼠穿越能力的跨设备拖拽，可以在平板和2in1设备中使用此功能以直观便捷地交换数据。
+[跨设备拖拽](#跨设备拖拽)：演示了基于键鼠穿越能力的跨设备拖拽，可以在平板和电脑设备中使用此功能以直观便捷地交换数据。
   
 
 - 
@@ -85,7 +85,7 @@
 
  | 发起拖拽  | 拖拽中  | 释放拖拽 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/uTe5rePdSyCeekgwklUJzA/zh-cn_image_0000002810427142.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/pKIAzbrsQ2SUCUY2viIjAQ/zh-cn_image_0000002838587055.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Sl18jAT-SZ-m1j7EKJok7A/zh-cn_image_0000002810587136.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/09w-5e6TRM-6j_NjNT2G8w/en-us_image_0000003600081960.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/tYp6kJKfR1iadhuyyMsNzw/en-us_image_0000003600141907.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/oGe5WV_vSSe7XVvrzWGBhA/en-us_image_0000003600201449.gif) 
   
  
  
@@ -158,7 +158,7 @@ Column() {
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/vFtao78ATHKpRCYKZUTKOg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/HFeBtleZSB-F6588hfT7Kw/note_3.0-en-us.png) 
  
 只有监听了[onDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)事件，拖拽在组件范围内移动时，才会触发[onDragMove()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragmove)事件。
   
@@ -208,7 +208,7 @@ Column() {
  
 图1 拖拽图片增加水印
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2K9Vrzt4RAmP9cc8ejkJzQ/zh-cn_image_0000002838707071.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/GAfhHkhGQU-eKzz3Y8cc5A/en-us_image_0000003600081961.gif)
  
 实现原理
  
@@ -228,7 +228,7 @@ Image($rawfile('river.png'))
   
 
 - 
-在拖出对象的[onDragStart()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragstart)接口中，获取图像信息并将其转换成[Interface (PixelMap)](https://developer.huawei.ditamap)。
+在拖出对象的[onDragStart()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragstart)接口中，获取图像信息并将其转换成[Interface (PixelMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)。
      
 ```TypeScript
 Image($rawfile('river.png'))
@@ -343,11 +343,11 @@ Image($rawfile('river.png'))
  
 图2 自定义拖拽背板
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ES8dZl1TSvuT-8MxhznNtg/zh-cn_image_0000002810427144.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/RvmYR0tjQ7-xm2e-MqLtwQ/en-us_image_0000003600141908.gif)
  
 实现原理
  
-在拖出对象的[onDragStart()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragstart)接口中，自定义[Interface (PixelMap)](https://developer.huawei.ditamap)作为拖拽过程中的背板图。
+在拖出对象的[onDragStart()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragstart)接口中，自定义[Interface (PixelMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)作为拖拽过程中的背板图。
  
 开发步骤
  
@@ -391,7 +391,7 @@ private getComponentSnapshot(): void {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/JZigN4FpQWSZ_S-kXQCmBA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/-NYn1op4T3mnu5cFywukkA/note_3.0-en-us.png) 
   
 由于[CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)需要离线渲染之后才能使用，存在一定的性能开销和时延，因此推荐开发者优先使用[DragItemInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#dragiteminfo)中的PixelMap方式返回背板图。
   
@@ -449,7 +449,7 @@ Image($r('app.media.mount'))
  
 图3 AI识别拖拽内容
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/sRkJkFeZQ1GSJDbGbvdSjg/zh-cn_image_0000002838587057.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/rz78ePzuSGqAnNJ88Noh6Q/en-us_image_0000003600201450.gif)
  
 实现原理
  
@@ -499,7 +499,7 @@ Column() {
   
 
 - 
-将拖拽数据转换成颜色数据格式为BGRA_8888的[Interface (PixelMap)](https://developer.huawei.ditamap)类型的视觉信息。
+将拖拽数据转换成颜色数据格式为BGRA_8888的[Interface (PixelMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)类型的视觉信息。
      
 ```TypeScript
 Column() {
@@ -613,7 +613,7 @@ Column() {
  
 图4 在线图片拖拽
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/cS0KUZIjS6GdQV3eHvziog/zh-cn_image_0000002810587138.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/hgqJOrHNR_OaQ03oAhNrdQ/en-us_image_0000003600081962.gif)
  
 使用说明
  
@@ -691,7 +691,7 @@ Column() {
 
 - 
 在落入方Image组件的[onDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)回调里调用[导入模块](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request#导入模块)的[request.downloadFile()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request#requestdownloadfile9)方法下载图片资源。
-      
+       
 ```TypeScript
 Column() {
   Image(this.targetImage)
@@ -719,7 +719,7 @@ Column() {
               buffer.from(arrayBuffer, 0, readLen);
               fileIo.closeSync(file);
             }).catch((error: BusinessError) => {
-              hilog.error(0x0000, TAG, `%{public}s`, error.code, error.message);
+              hilog.error(0x0000, TAG, `code:%{public}d, message:%{public}s`, error.code, error.message);
             })
           }
         }
@@ -742,7 +742,7 @@ Column() {
  
 图5 本地视频拖拽
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/INw-aHQGSSOKJQGETTRT1Q/zh-cn_image_0000002838707073.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/y7z7GObdQLaQkvL23aVu6Q/en-us_image_0000003600141909.gif)
  
 实现原理
  
@@ -873,7 +873,7 @@ Column() {
  
 图6 Text组件图文混排拖拽
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/wWJd54PiSpq3aLnVsIpT1g/zh-cn_image_0000002810427146.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/lazg_mtLRKa6NFeMMlz-pQ/en-us_image_0000003600201451.gif)
  
 实现原理
  
@@ -935,7 +935,7 @@ Column() {
  
 图7 RichEditor组件图文混排拖拽
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/f9MgztkwS2qKLE_W7vHpkw/zh-cn_image_0000002838587059.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/bw4kOBoPSRyB0xCzXiqyVg/en-us_image_0000003600081963.gif)
  
 实现原理
  
@@ -1010,7 +1010,7 @@ async receiveDragData(event: DragEvent) {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/66HWm8m_QrmkSxnIPWWjjQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/NxtwCZDkRh6e1yOr6rA1QA/note_3.0-en-us.png) 
  
 使用RichEditor组件时，需要在[onDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)回调里手动调用[DragEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#dragevent7)的[setResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#setresult10)接口设置拖拽结果，否则会执行系统默认的[onDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)接口导致文字落入两次。参见[onDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)接口。
   
@@ -1024,7 +1024,7 @@ async receiveDragData(event: DragEvent) {
  
 图8 多Entry图文混排拖拽
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Ypx1v10vTc2KZItV-FkVsw/zh-cn_image_0000002810587140.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/xTgPa4ixSl-8UWATVP-cQg/en-us_image_0000003600141910.gif)
  
 实现原理
  
@@ -1284,7 +1284,7 @@ receiveDragData(event: DragEvent, area: DROP_AREA) {
  
 图9 分屏拖拽
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/sma1cGhWTcS_wHSkTTf0SQ/zh-cn_image_0000002838707075.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/zNkeGGGIRY-DCS1J33F_Ug/en-us_image_0000003600201452.gif)
  
   
 []()[]()
@@ -1300,7 +1300,7 @@ receiveDragData(event: DragEvent, area: DROP_AREA) {
  
 图10 跨设备拖拽效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Ti3L-oq8TzanIp5b109_RQ/zh-cn_image_0000002810427148.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/SNTGk6mISRSRtXFSr5zKSA/en-us_image_0000003600081964.gif)
  
   
 []()[]()
@@ -1316,11 +1316,11 @@ receiveDragData(event: DragEvent, area: DROP_AREA) {
  
 图11 将数据拖入小艺
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ClBsPVPJTg2rD28dgmr9HQ/zh-cn_image_0000002838587061.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/7SH2DpWTThyvy94LsE-2CQ/en-us_image_0000003600141911.gif)
  
 图12 将数据拖入中转站
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/PYgvGTIXRVOf52YFd5Pf0w/zh-cn_image_0000002810587142.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/eX1h60kfShuqccAGvAg4Ig/en-us_image_0000003600201453.gif)
  
   
 []()[]()

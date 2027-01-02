@@ -9,7 +9,7 @@
 
 原生广告是与应用内容融于一体的广告，通过“和谐”的内容呈现广告信息，在不破坏用户体验的前提下，为用户提供有价值的信息，展示形式包含图片和视频，支持您自由定制界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/N4Lv0kY_RzuACmwt2M2Jig/zh-cn_image_0000002805988670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/IxfGYeFhRA6z2rqiqVyblQ/zh-cn_image_0000002838527025.png)
  
   
 []()[]()

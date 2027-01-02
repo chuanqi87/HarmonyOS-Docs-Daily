@@ -12,14 +12,14 @@
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击“应用管理”。
 
-- 在左上角的应用列表中选择对应应用/元服务。
+- 在左上角的应用列表中选择对应HarmonyOS应用/元服务。
 
 - 左侧导航栏选择“质量和运维 > APMS > 数据总览”，进入数据总览主界面。
 
 - 通过“数据总览”标题下方的故障维度总结，可以快速获知各故障维度（异常闪退、崩溃、资源泄漏、OOM、应用冻屏）最近7天环比上一周期的质量变化情况。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/8Qqcc8NgQmySMyoNXNRv3Q/zh-cn_image_0000002738540214.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/NGA25JHtRX6mvQ9fZREZPA/zh-cn_image_0000002808112002.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/91v4_FNfTYmnHFXkQqCASw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/jKwZJIw6R2iD3yT47r1-sw/note_3.0-zh-cn.png) 
 
 
 - 质量提升超出5%，则展示为优化方面；质量降低超出5%，则展示为劣化方面；否则，则展示为持平方面。
@@ -49,7 +49,7 @@
 
 应用异常闪退是指一个正在运行的应用程序主动终止运行，或被操作系统的进程管理机制结束运行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/oun3P6yzRra6SG6CeR29qw/zh-cn_image_0000002767900349.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/HEFoApIUQPKh9VpBCoW_TA/zh-cn_image_0000002836191995.png)
  
 如需查看“异常闪退”数据的变化趋势，将鼠标悬停在图表上时可以展示当天的数据以及“日环比”数据，右上角展示“周环比”数据。
  
@@ -59,7 +59,7 @@
 
 应用崩溃是应用进程在运行过程中发生了不可恢复的异常，导致进程非预期退出。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/LsSnmbCpQ_ap8shkbrrR_Q/zh-cn_image_0000002768187989.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/AODs3cuHTy2dbo4rzkrQaw/zh-cn_image_0000002808111998.png)
  
 
  
@@ -77,7 +77,7 @@
 
 用户在使用应用时，如果出现点击无反应或应用无响应等情况，并且持续时间超过一定限制，就会被定义为应用冻屏（AppFreeze），即应用无响应或卡死。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/bharckvhSueS_67t3wjh_w/zh-cn_image_0000002738595752.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/THVolWQIRFCjMkPGg-iO3Q/zh-cn_image_0000002808272024.png)
  
 
  
@@ -95,7 +95,7 @@
 
 资源泄漏是指句柄、线程或内存等资源，在应用运行过程中没有被正确释放，导致资源被长期占用且无法被其他应用使用，如果某一类资源耗尽，系统或应用可能出现卡死或重启等异常情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Fyl0zIFMTRKC8DZTPpsUyQ/zh-cn_image_0000002738596558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/nb1cAvVGREWlfVK3u9zsWw/zh-cn_image_0000002808272022.png)
  
 
  
@@ -113,7 +113,7 @@
 
 OOM（Out Of Memory）是指应用系统中使用的内存过多，最终使得程序运行要用到的内存大于能提供的最大内存，而导致应用异常退出。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/80rEvvuNSkiCrJ8xM7t5XA/zh-cn_image_0000002768197761.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/cf4DC0dWQKis7jQDgbROog/zh-cn_image_0000002836312005.png)
  
 
  

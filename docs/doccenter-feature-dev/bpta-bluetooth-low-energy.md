@@ -35,7 +35,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/wBZTwM1lRpeTSkFQUY9L6g/zh-cn_image_0000002838605335.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FSdqVhxXT6eqScQxMmJo2Q/en-us_image_0000003600199978.jpg)
  
   
 []()[]()
@@ -169,7 +169,7 @@
  
 这种协同工作机制大幅提升了BLE连接效率。服务端的精准广播与客户端的智能过滤形成互补，避免了传统全量扫描带来的资源浪费。当用户在应用中看到设备列表时，背后已完成多层筛选：硬件层过滤掉非BLE设备，协议层过滤掉不匹配服务的设备，应用层进一步通过制造商数据确认目标设备身份。这种分层过滤策略不仅加速了设备发现过程，也显著降低了系统功耗，为后续的连接与数据传输奠定了高效基础。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_aoOLgflTCCIa6H3rirVBw/zh-cn_image_0000002838725341.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nlCPKs6NRg2pzgIz9EggbQ/en-us_image_0000003600081490.jpg)
  
 关键技术
  
@@ -229,7 +229,7 @@ private isBluetoothEnabled(): boolean {
   try {
     state = access.getState();
   } catch (error) {
-    Logger.error(`BluetoothServerModel, isBluetoothEnabled failed, error info: ${JSON.stringify(error)}`);
+    Logger.error(`BluetoothServerModel, isBluetoothEnabled failed, error info: ${error.message}`);
   }
   Logger.info(`isBluetoothEnabled: state = ${state}`);
   if (state === access.BluetoothState.STATE_ON || state === access.BluetoothState.STATE_TURNING_ON) {
@@ -285,7 +285,7 @@ startAdvertiser(): StartAdvertiserResult {
   try {
     this.mGattServer.addService(service);
   } catch (err) {
-    Logger.error(`addService: err = ${JSON.stringify(err)}`);
+    Logger.error(`addService: err = ${err.message}`);
     this.releaseGattServer();
     return StartAdvertiserResult.FAILURE;
   }
@@ -296,7 +296,7 @@ startAdvertiser(): StartAdvertiserResult {
     ble.startAdvertising(setting, advData, advResponse);
     return StartAdvertiserResult.SUCCESS;
   } catch (err) {
-    Logger.error(`startAdvertiser: err = ${JSON.stringify(err)}`);
+    Logger.error(`startAdvertiser: err = ${err.message}`);
     this.releaseGattServer();
   }
   return StartAdvertiserResult.FAILURE;
@@ -338,7 +338,7 @@ stopAdvertiser() {
   try {
     ble.stopAdvertising();
   } catch (err) {
-    Logger.error(`stopAdvertiser: err = ${JSON.stringify(err)}`);
+     Logger.error(`stopAdvertiser: err = ${err.message}`);
   }
   this.releaseGattServer();
   this.cachedDeviceId = '';
@@ -395,7 +395,7 @@ private startBLEScanInner(): boolean {
     ble.startBLEScan([scanFilter], scanOptions);
     return true;
   } catch (err) {
-    Logger.error(`startBLEScanInner: err = ${JSON.stringify(err)}`);
+    Logger.error(`startBLEScanInner: err = ${err.message}`);
   }
   return false;
 }
@@ -419,7 +419,7 @@ private createCustomScanFilter(): ble.ScanFilter {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/D7xt1z3HQDaIn5q4NzkSmA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/j3EaDqqjQP-VhzuMaH4I0Q/note_3.0-en-us.png) 
   
 在发起BLE扫描并构建[ScanFilter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-ble#scanfilter)扫描过滤器时，建议根据具体业务需求设定过滤条件，以精准捕获符合特定条件的广播数据包。典型过滤维度包括但不限于：
   
@@ -471,7 +471,7 @@ private startBLEScanInner(): boolean {
     ble.startBLEScan([scanFilter], scanOptions);
     return true;
   } catch (err) {
-    Logger.error(`startBLEScanInner: err = ${JSON.stringify(err)}`);
+    Logger.error(`startBLEScanInner: err = ${err.message}`);
   }
   return false;
 }
@@ -516,7 +516,7 @@ private connectInner(gattClientDevice: ble.GattClientDevice): boolean {
     gattClientDevice.connect();
     return true;
   } catch (err) {
-    Logger.error(`connectInner: err = ${JSON.stringify(err)}`);
+    Logger.error(`connectInner: err = ${err.message}`);
     return false;
   }
 }
@@ -543,7 +543,7 @@ stopBLEScan(): StopBLEScanResult {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/rW57xdwWTTy5U4LWjvtNIQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_jyCFE1vTAypxLtlD8dhKg/caution_3.0-en-us.png) 
  
 为优化资源利用并降低功耗，应及时停止BLE扫描/广播，其合理时机包括但不限于：
   
@@ -663,7 +663,7 @@ private onBTStateChange() {
     this.isStateChangeListening = true;
   } catch (err) {
     this.isStateChangeListening = false;
-    Logger.error(`onBTStateChange: err = ${JSON.stringify(err)}`);
+    Logger.error(`onBTStateChange: err = ${err.message}`);
   }
 }
 ```
@@ -707,7 +707,7 @@ private onConnectStateChange() {
     this.mGattServer.on('connectionStateChange', this.connectionStateChangeFunc);
     this.isConnectStateChangeListening = true;
   } catch (err) {
-    Logger.error(`connectInner: err = ${JSON.stringify(err)}`);
+    Logger.error(`connectInner: err = ${err.message}`);
     this.isConnectStateChangeListening = false;
   }
 }
@@ -751,7 +751,7 @@ private onConnectStateChange() {
      this.isBTStateChangeSubscribed = true;
    } catch (err) {
      this.isBTStateChangeSubscribed = false;
-     Logger.error(`onBTSTateChange: err = ${JSON.stringify(err)}`);
+     Logger.error(`onBTStateChange: err = ${err.message}`);
    }
  }
 ```
@@ -793,7 +793,7 @@ private onBLEConnectionStateChange() {
   try {
     this.mGattClientDevice.on('BLEConnectionStateChange', this.BLEConnectionStateChangeFunc);
   } catch (err) {
-    Logger.error(`onBLEConnectionStateChange: err = ${JSON.stringify(err)}`);
+    Logger.error(`onBLEConnectionStateChange: err = ${err.message}`);
   }
 }
 
@@ -862,10 +862,10 @@ async tryAutoReconnect(): Promise<boolean> {
         this.resetConnectionState();
       }
     } catch (error) {
-      Logger.error(`BluetoothClientModel, createGattClientDevice failed, error info: ${JSON.stringify(error)}`);
+      Logger.error(`BluetoothClientModel, createGattClientDevice failed, error info: ${error.message}`);
     }
   } catch (error) {
-    Logger.error(`[BluetoothClientModel.tryAutoReconnect] ${JSON.stringify(error)}`);
+    Logger.error(`[BluetoothClientModel.tryAutoReconnect] ${error.message}`);
   } finally {
     this.mIsAutoReconnecting = false;
   }
@@ -991,7 +991,7 @@ notifyCharacteristicChanged(deviceId: string, heartRate: number) {
   }
   this.mGattServer.notifyCharacteristicChanged(deviceId, notifyCharacteristic, (err: BusinessError) => {
     if (err) {
-      Logger.error(`notifyCharacteristicChanged callback failed: err = ${JSON.stringify(err)}`);
+      Logger.error(`notifyCharacteristicChanged callback failed: err = ${err.message}`);
     } else {
       Logger.info(`[BluetoothServerModel] Heart rate notify success, device=${deviceId}, value=${sanitizedHeartRate}`);
     }
@@ -1038,7 +1038,7 @@ private onBLEConnectionStateChange() {
   try {
     this.mGattClientDevice.on('BLEConnectionStateChange', this.BLEConnectionStateChangeFunc);
   } catch (err) {
-    Logger.error(`onBLEConnectionStateChange: err = ${JSON.stringify(err)}`);
+    Logger.error(`onBLEConnectionStateChange: err = ${err.message}`);
   }
 }
 
@@ -1087,7 +1087,7 @@ private async enableHeartRateNotification(): Promise<void> {
     await device.writeDescriptorValue(descriptorObj);
     Logger.info('[BluetoothClientModel.enableHeartRateNotification] Notification enabled successfully.');
   } catch (error) {
-    Logger.error(`BluetoothClientModel, enableHeartRateNotification failed, error info:${JSON.stringify(error)}`);
+    Logger.error(`BluetoothClientModel, enableHeartRateNotification failed, error info:${error.message}`);
   }
 }
 ```
@@ -1123,7 +1123,7 @@ private onBLECharacteristicChange() {
   try {
     this.mGattClientDevice.on('BLECharacteristicChange', this.BLECharacteristicChangeFunc);
   } catch (error) {
-    Logger.error(`BluetoothClientModel, onBLECharacteristicChange failed, error info:${JSON.stringify(error)}`);
+    Logger.error(`BluetoothClientModel, onBLECharacteristicChange failed, error info:${error.message}`)-;
   }
 }
 ```
@@ -1150,7 +1150,7 @@ private onBLECharacteristicChange() {
  
 由于应用通过蓝牙扫描获取到的未配对或未固化（参考如下说明）的设备MAC地址为虚拟随机地址，若需该虚拟随机地址不发生改变，可调用[access.addPersistentDeviceId()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-access#accessaddpersistentdeviceid16)接口持久化存储虚拟随机地址。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/lMRFkXNNS2mc0dE7MZAtcg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/FkXHJ7JIR06mkcR17_Y59Q/note_3.0-en-us.png) 
  
 
 - 

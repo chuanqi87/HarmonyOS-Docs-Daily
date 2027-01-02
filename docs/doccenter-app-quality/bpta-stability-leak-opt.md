@@ -165,23 +165,23 @@ void processWithLeak2(int fd, size_t size) {
  
 提供的API接口使用方法可参考：
  
-JS层API： [setMemoryNameSync()](https://developer.huawei.ditamap)
+JS层API： [setMemoryNameSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#setmemorynamesync13)
  
-NATIVE层API： [OH_PixelmapNative_SetMemoryName()](https://developer.huawei.ditamap)
+NATIVE层API： [OH_PixelmapNative_SetMemoryName()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapnative_setmemoryname)
  
 建议name按照窗口+组件+图片序号自定义，如果出现批量组件图片内存未释放，可快速定位。
  
 修改方法示例 ：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8pcSIQ9PTdCfnyQiDdusUQ/zh-cn_image_0000002810551724.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/yt80AwLhQo-_9ySwobhUtw/en-us_image_0000003600142414.png)
  
 ashmem日志结果示例展示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IeimRdAmTUeh1kikUV_rdg/zh-cn_image_0000002810391716.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/iVaj1TwDSzawiHPoju653g/en-us_image_0000003600201956.png)
  
 ION日志结果示例展示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LYsqpoV4S9Cmv54FZjRJPw/zh-cn_image_0000002838551643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZnnmHAl5QhSB16kg3Vqa-w/en-us_image_0000003600082468.png)
  
   
 []()[]()

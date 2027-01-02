@@ -280,7 +280,7 @@ setDefaultOutputDevice是切换本机音频默认输出设备，是一个受限�
  
 setCommunicationDevice是面向通话场景的自动设备强制选择的接口，优先级高，当前仅支持选择扬声器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/AKYiiMktR8ya7TacR5GubA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/zJ-NuJvMTpyDcc-rNbmMjQ/note_3.0-zh-cn.png) 
 
 [setCommunicationDevice](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioroutingmanager#setcommunicationdevice9)接口由于功能设计变化，将在后续版本废弃，不建议开发者使用。推荐使用AVSession提供的[设备切换组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-switch-call-devices)，实现通话设备切换。
  
@@ -903,7 +903,7 @@ A：建议接入AVSession，通话类应用参考[通话设备切换组件](http
  
 若使用Class (AVCastPickerHelper)的[select](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avcastpickerhelper#select14)接口拉起AVCastPicker设备选择界面进行手动选择，也需创建对应类型的AVSession，且在[options](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-i#avcastpickeroptions14)参数内的sessionType与创建AVSession对应的AVSessionType相同。
  
-若不接入AVSession，直接使用AVCastPicker进行设备切换，也可切换音频输出设备，但仅能切换本机音频（不区分扬声器和听筒）和非投播外设，参考[不接入AVSession使用AVCastPicker组件切换音频输出设备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-output-device-switcher#实现媒体流输出设备路由切换)。注意，此时AVCastPicker组件需使用customPicker，否则不显示默认组件。
+若不接入AVSession，直接使用AVCastPicker进行设备切换，也可切换音频输出设备，但仅能切换本机音频（不区分扬声器和听筒）和非投播外设。注意，此时AVCastPicker组件需使用customPicker，否则不显示默认组件。
  
 Q：创建'audio'或'video'类型的AVSession并接入AVCastPicker组件能不能选择听筒扬声器设备切换？
  

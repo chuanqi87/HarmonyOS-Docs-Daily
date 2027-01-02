@@ -32,7 +32,7 @@
 - 框选Frame泳道，窗口下方的Statistics区域中会以进程维度对选定时间段内的Frame信息进行统计，当Jank Count大于0时，说明存在卡顿帧。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/bjYA83OtQQi1VuJrOTwiIA/zh-cn_image_0000002810590880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/P4B3tgBSR16iDJ0pwA8-5w/zh-cn_image_0000002793023586.png)
  
 
 
@@ -40,7 +40,7 @@
 - 找到Statistics区域中存在卡顿帧的进程，点击进程名称后方跳转按钮，跳转到Frame List区域。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/GpSpvSjXTQCyXfsdB6iHEg/zh-cn_image_0000002838710801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/GV4daqWMTjWqb4yGsf0rCQ/zh-cn_image_0000002793023588.png)
  
 
 
@@ -48,7 +48,7 @@
 - Frame List区域会展现该进程对应的Frame列表。在Frame List区域中对卡顿丢帧类型（Jank Type）进行升序排序，单击Frame List页签中任意一卡顿帧，直接跳转到该帧且泳道上该帧被反选。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/6PZujmpjQ225CWTJEytxaQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/f3i5M4uUTh-5PpxdIlVHjQ/note_3.0-zh-cn.png) 
 
 
 - 在带RS Frame和App Frame标签的子泳道中，正常完成渲染的帧显示为绿色，出现卡顿的帧显示为红色。
@@ -58,7 +58,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/QtUjD-LkTgGHPm6LM3C2Rw/zh-cn_image_0000002810430880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/_umWOG-aSlixM_fKMyjBrA/zh-cn_image_0000002821743523.png)
  
 
 
@@ -74,7 +74,7 @@
  
 如下图，可以看到该帧的期望耗时为8ms 330μs，实际耗时为44ms54μs，远远超过了期望耗时，因此被识别为卡顿帧。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3owYP6lyR1m4ol3CN5J31w/zh-cn_image_0000002810590876.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/-gSc49ShSgS2L_BusWb8SA/zh-cn_image_0000002821743535.png)
  
 
 
@@ -94,7 +94,7 @@
 
 (program)代表程序执行进入纯Native代码阶段，该阶段无ArkTS代码执行，也无ArkTS调用Native或者Native调用ArkTS情况，一般很难通过这里分析出有效的信息，需要切换到Callstack泳道看具体的调用栈信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/1S8sEEq7REm2gUaM44FW4w/zh-cn_image_0000002838590789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/CJP-7QygSYC_O3dDxgJs_A/zh-cn_image_0000002821823541.png)
  
 
 
@@ -102,13 +102,13 @@
 - 切换到Callstack泳道，查看Callstack泳道的主线程（线程号与进程号一致）子泳道，滑动观察下方Heaviest Stack区域“%”列中占比最大的函数调用栈，Category中亮色代表开发者调用栈，灰色代表系统调用栈，可以看出下图中耗时主要在系统侧的so，无法识别具体异常原因，接下来进一步分析应用进程Trace。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/1dxOy1hhSXKW4ATCAgYu8g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/TQ-LdS_eR4ixO4NsrhsLHA/note_3.0-zh-cn.png) 
 
 也可通过底部的“Call Trees”选择框来隐藏系统调用栈，减少干扰信息。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/uusSnMy-ToehgifOQfCEEg/zh-cn_image_0000002838590793.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/ZSoLyQEESumETlpDv0Vgwg/zh-cn_image_0000002793023592.png)
  
 
 
@@ -116,7 +116,7 @@
 - 切换到应用进程Process泳道，查看主线程（线程号与进程号一致）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/AM7_e5uqTfGODkBk2Fw5KA/zh-cn_image_0000002810430884.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/bSlDneAuTlO1Fv_ZlJByYw/zh-cn_image_0000002821823531.png)
  
 
 
@@ -124,7 +124,7 @@
 - 窗口下方详情区可查看到Trace统计信息列表，逐层展开耗时最长的Trace，定位到主要耗时是在3次H:CreateImagePixelMap。接下来进一步分析这3次H:CreateImagePixelMap耗时的原因。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Y7-I6RALTQeCHEofKZQJkQ/zh-cn_image_0000002838710809.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/9jcpftJoQQOdGjWFnRL9KQ/zh-cn_image_0000002792863624.png)
  
 
 
@@ -132,8 +132,8 @@
 - H:CreateImagePixelMap和图片加载相关，再结合业务代码查看，可以看到是因为同步加载网络图片，建议修改为异步加载。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/prsN2ZFDRkSVj79R6jVFdQ/zh-cn_image_0000002838710805.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/NVI78oejRCSjlAB-Wv1a4w/zh-cn_image_0000002793023598.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/FBb3zeBXRyaoUDp0b-M4rw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/iqL4oxSvQA-D8-p-NJ1EJw/note_3.0-zh-cn.png) 
 
 一般情况下，图片加载流程会异步进行，以避免阻塞主线程，影响UI交互。不建议图片加载较长时间时使用同步加载。

@@ -19,7 +19,7 @@ LTPO的全称是“Low Temperature Polycrystalline Oxide”，中文译为“低
 
 LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和功耗。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/l5GpZH3nTa-mIQJ6tQ0YTQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/icnNQo6aQ9mrF_jK0lQL1A/note_3.0-en-us.png) 
  
 适配LTPO的好处包括：精细化场景帧率控制，降低场景负载，减少偶发卡顿，降低场景功耗。
   
@@ -101,7 +101,7 @@ QQ首页左滑某一行消息动效:60Hz
 
 打开开发者模式中的"显示刷新频率"开关。具体操作：设置中搜索"开发者" -> "显示刷新频率"。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/vtfoar9rQQe5WP24pORPtA/zh-cn_image_0000002810391514.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/m8rF7oRRSpelTaI9Me2ZLg/zh-cn_image_0000002838551437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/DvrI1hFVTtWURgGg4mQy6Q/en-us_image_0000003600201676.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ysjaltyiQQyF5PMFS5iddw/en-us_image_0000003600082188.png)
  
   
 []()[]()
@@ -117,7 +117,7 @@ QQ首页左滑某一行消息动效:60Hz
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yku5at5ESEyJYbqwFDV7WA/zh-cn_image_0000002838551443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/esiCBwnPTwCfj-d-B-l4LA/en-us_image_0000003600142135.png)
  
 图中的黄色折线展示整机的电量消耗，斜率为正表示设备耗电，斜率为负表示设备充电。
  
@@ -131,7 +131,7 @@ QQ首页左滑某一行消息动效:60Hz
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/TN6mUA4cRPeHbqmcJSd7kg/zh-cn_image_0000002838671447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/LKfuz2AuT-eDE1ghm5MY0w/en-us_image_0000003600201677.png)
  
 本文采用的测试方式是让应用运行30秒，每3秒记录一次功耗数据，取设备从第6秒到第21秒的5个节点的平均功耗。此时设备已平稳运行，功耗也趋于稳定。
  
@@ -163,7 +163,7 @@ QQ首页左滑某一行消息动效:60Hz
  
 基于以上使用场景，结合众多实际开发案例，本文选取两个有代表性的案例展开介绍。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ELUUOpweTGO8VeHZbo6ZDA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/30sOfkWmR3mWnXIeogb1iw/note_3.0-en-us.png) 
  
 设置的期望帧率值可能无法完全实现，因为会受到系统能力和屏幕刷新率的限制。
   
@@ -177,11 +177,11 @@ QQ首页左滑某一行消息动效:60Hz
  
 效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/01n0OCNuTpGopJWJOMO6eQ/zh-cn_image_0000002838671451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/SJUvelPbSmq5-w3cSlNvXg/en-us_image_0000003600082189.png)
  
 功耗对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/zP9oDamWQnOzojx0KUcUOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/VUN3EYWjTUq6kdKS2XVSTA/note_3.0-en-us.png) 
  
 使用DisplaySync去实现转盘动画，通过主动设置可变帧率，可以获取功耗的差异。
   
@@ -191,7 +191,7 @@ QQ首页左滑某一行消息动效:60Hz
  
 打开手机屏幕刷新率设置，可以查看刷新率变化。使用Profiler工具，可以查看功耗变化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/uXqjHvnOQnaTOst-7pjPeA/zh-cn_image_0000002810551518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/mB2_7V4nQ2Gcd-q-V4YlWw/en-us_image_0000003600142136.png)
  
 从图中可以发现，当屏幕刷新率降低时，功耗也会降低。
  
@@ -209,8 +209,8 @@ import { NUM_1, NUM_25, NUM_40 } from '../constant/Constant';
 定义并构建DisplaySync对象。
  
 ```TypeScript
-private backDisplaySyncSlow: displaySync.DisplaySync | undefined = undefined;
-private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
+private backDisplaySyncSlow?: displaySync.DisplaySync = undefined;
+private backDisplaySyncFast?: displaySync.DisplaySync = undefined;
 ```
  
 定义图片组件，添加旋转方法。
@@ -218,8 +218,8 @@ private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
 ```TypeScript
 Row() {
   Image($r('app.media.avatar'))
-    .height(40)
-    .width(40)
+    .height(NUM_40)
+    .width(NUM_40);
 }
 .rotate({
   x: 0,
@@ -228,7 +228,7 @@ Row() {
   centerX: '50%',
   centerY: '50%',
   angle: this.rotateAngle
-})
+});
 ```
  
 使用DisplaySync实例设置帧率并注册订阅函数。
@@ -248,14 +248,15 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 import { displaySync } from '@kit.ArkGraphics2D';
 import { NUM_1, NUM_25, NUM_40 } from '../constant/Constant';
 
+
 @Entry
 @Component
 struct Index {
-  @State drawFirstSize: number = 25;
-  @State rotateAngle: number = 1;
-  @State drawSecondSize: number = 25;
-  private backDisplaySyncSlow: displaySync.DisplaySync | undefined = undefined;
-  private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
+  @State drawFirstSize: number = NUM_25;
+  @State rotateAngle: number = NUM_1;
+  @State drawSecondSize: number = NUM_25;
+  private backDisplaySyncSlow?: displaySync.DisplaySync = undefined;
+  private backDisplaySyncFast?: displaySync.DisplaySync = undefined;
   private isBigger30: boolean = true;
 
   aboutToDisappear() {
@@ -269,7 +270,7 @@ struct Index {
     }
   }
 
-  CreateDisplaySyncSlow() {
+  CreateDisplaySyncSlow(): void {
     // Defining the Desired Drawing Frame Rate
     this.backDisplaySyncSlow = displaySync.create(); // Creating a DisplaySync Instance
     let range: ExpectedFrameRateRange = {
@@ -279,26 +280,26 @@ struct Index {
     };
     this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame rate
 
-    let draw30 = (intervalInfo: displaySync.IntervalInfo) => {
+    let draw30 = (intervalInfo: displaySync.IntervalInfo): void => {
       if (this.isBigger30) {
         this.rotateAngle += 1;
       } else {
         this.rotateAngle -= 1;
-        if (this.rotateAngle < 25) {
+        if (this.rotateAngle < NUM_25) {
           this.isBigger30 = true;
         }
       }
     };
 
-    this.backDisplaySyncSlow.on("frame", draw30); // Subscribing to frame events and registering subscription functions
+    this.backDisplaySyncSlow.on('frame', draw30); // Subscribing to frame events and registering subscription functions
   }
 
   build() {
     Column() {
       Row() {
         Image($r('app.media.avatar'))
-          .height(40)
-          .width(40)
+          .height(NUM_40)
+          .width(NUM_40);
       }
       .rotate({
         x: 0,
@@ -307,7 +308,7 @@ struct Index {
         centerX: '50%',
         centerY: '50%',
         angle: this.rotateAngle
-      })
+      });
 
       Row() {
         Button('Start')
@@ -318,9 +319,9 @@ struct Index {
             if (this.backDisplaySyncSlow) {
               this.backDisplaySyncSlow.start(); // DisplaySync enable off
             }
-          })
-      }
-    }
+          });
+      };
+    };
   }
 }
 ```
@@ -336,7 +337,7 @@ let range: ExpectedFrameRateRange = {
 this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame rate
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/VcFolv6kStytyotUASJ5yw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/bilDzUvjSTW6P03ovc2vag/note_3.0-en-us.png) 
  
 不建议将ExpectedFrameRateRange中的expected、min、max都设置为120，这会干扰系统的可变帧率机制，增加负载，影响整机性能和功耗。
   
@@ -350,11 +351,11 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/LmlsQlMGSLCQ3zZos14Swg/zh-cn_image_0000002838551441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/dhjjrA_tQXiqIeFZ-YtrjQ/en-us_image_0000003600201678.png)
  
 功耗对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/3bLJKKGgRp-wt-q6XyetRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/-gG94gtJRV6KW-nf_w3_1g/note_3.0-en-us.png) 
  
 使用animateTo实现滑动动画，通过设置可变帧率，可以观察功耗差异。
   
@@ -364,7 +365,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
  
 开启手机帧率设置，查看帧率变化；使用Profiler工具，查看功耗变化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/oWdR3P44So2LnDcGNhYG_A/zh-cn_image_0000002810391516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/uSyOo0ObS-qlj2tNa4bqLg/en-us_image_0000003600082190.png)
  
 屏幕刷新率降低时，功耗也会降低。
  

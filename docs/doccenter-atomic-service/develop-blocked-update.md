@@ -6,13 +6,13 @@
 
 如果希望在用户使用元服务过程中进行版本更新，可以使用阻断式更新的方式进行更新。使用[监听元服务更新检查接口](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-updatemanager#updatemanageroncheckforupdate)，然后在[监听元服务新版本下载完成事件接口](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-updatemanager#updatemanageronupdateready)的回调函数中调用[重启元服务接口](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-updatemanager#updatemanagerapplyupdate)的方式触发更新。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Zpls5po9Sz20G4712QY3IA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/H5z7r4ybRaaOJVlR1rqE5g/caution_3.0-zh-cn.png) 
  
 阻断式更新接口依赖手机rom版本，从HarmonyOS 6.0.0(20)开始支持。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/bAKPxbFVQ0mtO_2GPC4siQ/zh-cn_image_0000002835582923.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ReSMy9bxQse_QTMedLELsw/zh-cn_image_0000002839205611.png)
  
 
 - 
@@ -42,7 +42,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/gNhNf-9HTzimX8qM_MhqeA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/K2ZP5BZGTLGgg2I-MLsBGA/caution_3.0-zh-cn.png) 
  
 
 - 
@@ -60,7 +60,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/7B2h09oKQ42yHzF1bcGVig/zh-cn_image_0000002807143278.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/FVCoTx-HQkKo6XvvzqiAJg/zh-cn_image_0000002811005708.png)
  
 ```js
 const updateManager = has.getUpdateManager();
@@ -81,7 +81,7 @@ updateManager.onUpdateReady(() => {
 });
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/o6F0fihBR4KnXr_kaylAJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Q9e76fxBTTi8PGNPVExEGQ/note_3.0-zh-cn.png) 
  
 
 - 

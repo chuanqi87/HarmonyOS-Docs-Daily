@@ -11,7 +11,7 @@
  
 本文指导开发者基于HarmonyOS提供的媒体和ArkUI等能力，实现视频播放、暂停、跳转播放、静音播放、循环播放、窗口缩放模式设置、倍速设置、音量设置等基本开发场景，可以为视频播放应用提供灵活的交互体验和良好的观看效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/YqP1kU6TTEaEkhnhVwto6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/HBMr62XgQiWDjKSsnxCSyQ/note_3.0-en-us.png) 
  
 在阅读本文之前，建议开发者先熟悉视频播放器——[使用AVPlayer播放视频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-playback)。
   
@@ -107,7 +107,7 @@
 
 进度条是视频应用的一个基础能力，可以通过点击或拖动进度条精准跳转到指定时间进行播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/cxoa7XFhRkGRS9uK_gOvSg/zh-cn_image_0000002838605309.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8w8bCGsYQmWqv6JYIYMkfw/en-us_image_0000003600081495.gif)
  
   
 []()[]()
@@ -161,7 +161,7 @@ Slider({
 
 通过界面按钮快捷切换视频播放静音状态，实现一键开启或关闭静音，提升媒体播放的交互便捷性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/qilXzeH0QuOSGvPpohajSg/zh-cn_image_0000002838725315.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/PGruyxE9RwWjiSsOBEF0RA/en-us_image_0000003600141442.gif)
  
   
 []()[]()
@@ -272,11 +272,11 @@ this.avPlayer.on('stateChange', async (state) => {
  
 图1 拉伸至与窗口等大模式
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/upxYkcjoRDWPr_zO-BfC5Q/zh-cn_image_0000002810605392.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/_pnwMjjjSr2Ef_kIZYEu1A/en-us_image_0000003600199984.gif)
  
 图2 缩放至最短边填满窗口
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/-ud5Vbm7SY6sNsmHN8RVLw/zh-cn_image_0000002810445414.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/sCrOW_w6SfmJtSUgrUJM4A/en-us_image_0000003600081496.gif)
  
   
 []()[]()
@@ -284,7 +284,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 通过设置视频播放器AVPlayer的[VideoScaleType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)属性值，实现窗口缩放模式的切换。由于VIDEO_SCALE_TYPE_SCALED_ASPECT（缩放至长边填满窗口）属性值从APIversion20开始才支持在元服务中使用，因此在这之前的版本中可根据屏幕大小为视频设置固定宽高来实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/_9Utii1QQxObdZggYLnZ2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/XxqFbsrZRSeiy2-rJialgw/note_3.0-en-us.png) 
  
 在未设置视频固定宽高的情况下，即未设置XComponent的height和width为固定值时，设置AVPlayer的VideoScaleType属性值才能生效。
   
@@ -378,7 +378,7 @@ videoScaleFitCrop(): void {
 
 通过点击按钮选择预设倍速实现倍速设置，为用户提供灵活的视频播放速率控制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/zd5TzlPMQp6woCiLWa1b2Q/zh-cn_image_0000002838605311.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/yD1wZEA_SOSvWh5rw5yKjQ/en-us_image_0000003600141443.gif)
  
   
 []()[]()
@@ -522,7 +522,7 @@ videoSpeed(speed: number): void {
 
 滑动调节音量是一项非常实用的功能，它允许用户在不离开视频播放界面的情况下快速调整音量，以获得更好的观看体验。该功能位于窗口左侧，通过上下滑动手势即可调整音量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/g5fkdz-FQKOZvJJE_XRYow/zh-cn_image_0000002838725317.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/qdBgiZtvTxiraOb1iquPbg/en-us_image_0000003600199985.gif)
  
   
 []()[]()
@@ -599,7 +599,7 @@ export struct SetVolume {
 
 在视频播放前，用户可设置外挂字幕文件，字幕将精准同步显示于视频画面下方，并可以通过按钮切换字幕语言，提升观看体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cZ55FmLOS4iKCgvb0dWhxA/zh-cn_image_0000002810605394.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/5BGYLDLsTXa5BNK6I-4UAg/en-us_image_0000003600081497.gif)
  
   
 []()[]()

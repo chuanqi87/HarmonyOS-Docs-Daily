@@ -144,7 +144,7 @@ fileConfirmReq
    | 
 M
    | 
-[GWUploadFileConfirmReq](#ZH-CN_TOPIC_0000002764135098__zh-cn_topic_0000002362394641_li9381123216197)
+[GWUploadFileConfirmReq](#ZH-CN_TOPIC_0000002806691314__zh-cn_topic_0000002362394641_li9381123216197)
    | 
 文件确认请求体。
   
@@ -226,7 +226,7 @@ filePartConfirmInfos
    | 
 O
    | 
-List<[GWFilePartConfirmInfo](#ZH-CN_TOPIC_0000002764135098__zh-cn_topic_0000002362394641_li660113537197)>
+List<[GWFilePartConfirmInfo](#ZH-CN_TOPIC_0000002806691314__zh-cn_topic_0000002362394641_li660113537197)>
    | 
 文件分片确认信息。
   
@@ -284,7 +284,7 @@ O
    | 
 String
    | 
-分段x_google_gengration，上传至OBS响应的header中获取。最大长度2048个字符。
+分段x_google_generation，上传至OBS响应的header中获取。最大长度2048个字符。
   
   
  
@@ -305,7 +305,7 @@ Authorization: Bearer ******
 requestId: *****
 {
     "appId": "12345678",
-    "fileId": 17***736,
+    "fileId": 10,
     "uploadResult": 0,
     "versionId": 0, 
     "hotUpdateVersion": "2.4.1",
@@ -341,7 +341,7 @@ ret
    | 
 M
    | 
-[GbasRet](#ZH-CN_TOPIC_0000002764135098__zh-cn_topic_0000002362394641_li1750915382310)
+[GbasRet](#ZH-CN_TOPIC_0000002806691314__zh-cn_topic_0000002362394641_li1750915382310)
    | 
 包含返回码及描述信息的JSON字符串，格式为{"code":retcode, "msg": "description"}，retcode为返回码，description为返回码描述信息。
   

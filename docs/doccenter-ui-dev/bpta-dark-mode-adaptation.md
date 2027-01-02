@@ -23,7 +23,7 @@
  
 系统为深色模式预留了dark目录，该目录在应用创建时默认不存在。在进行深色模式适配时，需要开发者在src/main/resources中手动创建出dark目录，将深色模式所需的资源放置到该目录下。对于浅色模式所需的资源，可以放入默认存在的src/main/resources/base目录下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/RXnIrhiyQ3ST1M5QdbzjnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/8Bk0c64LQkShvJL0ea2F5w/note_3.0-en-us.png) 
  
 在进行资源定义时，需要在base目录与dark目录中定义同名的资源。例如在base/element/color.json文件中定义text_color为黑色，在dark/element/color.json文件中定义text_color为白色，那么当深浅色切换时，应用内使用了$r('app.color.text_color')作为颜色值的元素会自动切换到对应的颜色，而无需使用其他逻辑判断进行控制。
   
@@ -33,7 +33,7 @@
  
 图1 深色模式适配UX示例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/2AGCDFGHSR-kgq43pseV8A/zh-cn_image_0000002838705777.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/MFc3jIcBSyeXvL88NH42BQ/en-us_image_0000003600141415.png)
  
 从图1中可以看到，在应用进行深色模式适配过程中主要的适配项有[颜色资源适配](#颜色资源适配)、[媒体资源适配](#媒体资源适配)、[状态栏适配](#状态栏适配)，除此之外若应用内使用了Web组件加载Web页面，那么还需实现[Web页面适配深色模式](#web页面适配深色模式)。
  
@@ -101,7 +101,7 @@
 
  | 浅色模式  | 深色模式 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/c7-9dcz6Q0qYkD4p6QFjpQ/zh-cn_image_0000002810425858.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qPqfeJLkRje_cRVcNxMQ1Q/zh-cn_image_0000002810585846.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/5ahUVSODQFu9Nx2u2WVMGA/en-us_image_0000003600199957.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/ZGZf0AzYR6erSnoZgWPixw/en-us_image_0000003600081469.png) 
   
  
  
@@ -193,7 +193,7 @@ struct Index {
 
  | 浅色模式  | 深色模式 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ApgOK_j4Ryqm09c5SYfBSw/zh-cn_image_0000002838585765.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/6nhsPE20T-inTXhC4ERC3Q/zh-cn_image_0000002838705779.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/H_H-kJIyRRqpvQ4s9a-kaA/en-us_image_0000003600141416.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/L9zTPIQCQyKTf-DhkE_pcQ/en-us_image_0000003600199958.png) 
   
  
  
@@ -209,7 +209,7 @@ struct Index {
 
  | 浅色模式  | 深色模式 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yyUCUOMbR5W00TybbprmTw/zh-cn_image_0000002810425860.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/jus4WzT3S_qZ95MYoln8xQ/zh-cn_image_0000002810585848.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/cl1Lkx_pT-CvtSjzLQC85g/en-us_image_0000003600081470.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Eouyv5vDTtCL9XfskLg3_w/en-us_image_0000003600141417.png) 
   
  
  
@@ -271,7 +271,7 @@ struct Home {
 
  | 浅色模式  | 深色模式 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ak4buOVPQC2gIP23aeWKFQ/zh-cn_image_0000002838585767.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/egBY8KoaS6W9UXUFpLRJhw/zh-cn_image_0000002838705781.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/4SmkT9uGRnqjgzQrf7lHdg/en-us_image_0000003600199959.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/4RkLFEeFT1S2VhAA2tk7pA/en-us_image_0000003600081471.png) 
   
  
  
@@ -283,7 +283,7 @@ struct Home {
  
 图2 状态栏适配错误效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/hZhCn4y_T4CTXYiTjcEBVg/zh-cn_image_0000002810425862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/j6r_Ip4STXGafuLgssAWkw/en-us_image_0000003600141418.png)
  
 上述错误效果的主要问题在于页面的背景色固定为黑色，当系统切换到浅色模式后，状态栏文字默认切换到黑色，此时状态栏背景色与文字颜色一致，对比度过低，于是状态栏中的文字就不可见了，此类问题对应解决方案有以下两种。
  
@@ -391,7 +391,7 @@ struct Index {
  
 图3 状态栏适配深色模式后效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/BL6SCE-7SZel4Xgr94b1wQ/zh-cn_image_0000002810585850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ZXJ918n9SEWl_ui5FdE1mQ/en-us_image_0000003600199960.png)
  
   
 []()[]()

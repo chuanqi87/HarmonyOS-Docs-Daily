@@ -51,7 +51,7 @@
   
 
 - 
-代码分析 ：通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用），结合调用栈文件和地址偏移，定位到具体业务代码行。根据代码上下文，分析其中存在的逻辑问题，找到异常使用或者释放fd的原因，必要时沿栈帧多分析几层。
+代码分析：通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用），结合调用栈文件和地址偏移，定位到具体业务代码行。根据代码上下文，分析其中存在的逻辑问题，找到异常使用或者释放fd的原因，必要时沿栈帧多分析几层。
   
 
 - 
@@ -77,7 +77,7 @@
 []()[]()
 #### 案例分析
 
-以下案例均未额外设置 fdsan_error_level，使用默认的FDSAN_ERROR_LEVEL_WARN_ALWAYS模式。该模式仅生成fdsan告警日志，不会触发应用崩溃。
+以下案例均未额外设置fdsan_error_level，使用默认的FDSAN_ERROR_LEVEL_WARN_ALWAYS模式。该模式仅生成fdsan告警日志，不会触发应用崩溃。
  
 如需在检测到异常时触发崩溃，可参考[fdsan使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fdsan)，通过fdsan_set_error_level()接口将fdsan_error_level设置为FDSAN_ERROR_LEVEL_FATAL。
  
@@ -135,7 +135,7 @@ Tid:56492, Name:xample.dfx_test
   
 说明3：由于fd被double-close触发fdsan检测，代码如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KU8zlpqET7uMxczkITaJyA/zh-cn_image_0000002838671151.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Gen58E6AQtmTKg-IBUFo3g/en-us_image_0000003600082267.png)
   
 
  

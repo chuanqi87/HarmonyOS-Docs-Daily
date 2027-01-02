@@ -82,7 +82,7 @@ async function attachAbility(bundleName: string) {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Q9mjG0bAQeCte1cYvpEKMA/zh-cn_image_0000002336528273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Ek09nhOAQhmlvKH0JHpcZQ/zh-cn_image_0000002336528273.png)
  
  
 []()[]()
@@ -114,7 +114,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
  
 适配指导
  
-若应用代码工程根目录code-linter.json5文件中存在该规则时，需要将namespace字段配置类型修改为数组。具体请参考[@security/specified-interface-call-chain-check](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-specified-interface-call-chain-check-V5)。
+若应用代码工程根目录code-linter.json5文件中存在该规则时，需要将namespace字段配置类型修改为数组。具体请参考[@security/specified-interface-call-chain-check](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-specified-interface-call-chain-check)。
  
  
 []()[]()
@@ -137,7 +137,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 适配指导
  
 
-- 在module.json5中type为form的ExtensionAbility中增加metadata字段，补充一个name为‘ohos.extension.form’的对象值，并配置对应的resource值，具体配置方式参考[metadata标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/module-configuration-file-V5#metadata标签)。
+- 在module.json5中type为form的ExtensionAbility中增加metadata字段，补充一个name为‘ohos.extension.form’的对象值，并配置对应的resource值，具体配置方式参考[metadata标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#metadata标签)。
 
 - 将module.json5中的requestPermissions字段使用的权限修改为系统已定义好的权限或者definePermissions字段中定义的权限。
 
@@ -146,7 +146,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 []()[]()
 #### [h2]默认构建字节码HAR
 
-升级到DevEco Studio NEXT Beta1（5.0.3.800）及以上版本，新建工程的工程级build-profile.json5的[useNormalizedOHMUrl](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-hvigor-build-profile-V5)字段默认为true。
+升级到DevEco Studio NEXT Beta1（5.0.3.800）及以上版本，新建工程的工程级build-profile.json5的[useNormalizedOHMUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app)字段默认为true。
  
 变更影响
  
@@ -155,19 +155,19 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 
 - 对于历史工程：
 
-- 如果工程级build-profile.json5文件的useNormalizedOHMUrl字段为true，则默认将[noExternalImportByPath](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-hvigor-build-profile-V5)设置为true，即通过相对路径跨模块或绝对路径导入文件，编译会报错。
+- 如果工程级build-profile.json5文件的useNormalizedOHMUrl字段为true，则默认将[noExternalImportByPath](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app)设置为true，即通过相对路径跨模块或绝对路径导入文件，编译会报错。
 ```screen
 import {MainPage} from '../../../../../library/src/main/ets/MainPage'  // 相对路径跨模块导入，编译报错
 ```
  
 
 - 如果工程级build-profile.json5文件的useNormalizedOHMUrl字段为true，则oh-package.json5中依赖的包使用的别名需要和依赖包的oh-package.json5的name保持一致，否则编译会报错。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/r1xey-veSI6hvRzesoxpsg/zh-cn_image_0000002336448501.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/d5hKx3mMTuCB199u8qwH8w/zh-cn_image_0000002336448501.png)
  
 
  
 
-- 新建工程时，默认构建[字节码格式的HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-hvigor-build-har-V5#section179161312181613)。
+- 新建工程时，默认构建[字节码格式的HAR](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-har#section16598338112415)。
 
  
 适配指导
@@ -203,7 +203,7 @@ import {MainPage} from 'library'
  
 适配指导
  
-如果开发者希望修改此默认规格，在harA模块打包的产物中包含harB的so，请在工程级或模块级build-profile.json5文件中buildOption下添加nativeLib/excludeFromHar字段，并设置为false。具体请参考[build-profile.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-hvigor-build-profile-V5)。
+如果开发者希望修改此默认规格，在harA模块打包的产物中包含harB的so，请在工程级或模块级build-profile.json5文件中buildOption下添加nativeLib/excludeFromHar字段，并设置为false。具体请参考[配置CPP](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp)。
 ```screen
 "buildOption": {
   "nativeLib": {
@@ -229,14 +229,14 @@ import {MainPage} from 'library'
 
 - 如果历史工程开启了代码混淆功能，并且obfuscation-rules.txt文件中未配置规则，打开DevEco Studio后会弹窗提示用户增加推荐的混淆规则，包含-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation、-enable-export-obfuscation四项混淆规则，以保护代码资产。
 
-- 新建工程及模块默认关闭代码混淆功能，如需开启，请打开混淆开关并配置混淆项，具体请参考[代码混淆](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-build-obfuscation-V5)。
+- 新建工程及模块默认关闭代码混淆功能，如需开启，请打开混淆开关并配置混淆项，具体请参考[代码混淆](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-obfuscation)。
 
  
 适配指导
  
 打开历史工程，请根据DevEco Studio提示进行操作，点击Enable按钮，配置完成后会在obfuscation-rules.txt文件中增加四项推荐的混淆规则。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/6WZXuBf1SziFqRcUNjs50g/zh-cn_image_0000002302688922.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/HoVBL1ddSr6snyurAgZjCQ/zh-cn_image_0000002302688922.png)
  
  
 []()[]()
@@ -260,7 +260,7 @@ import {MainPage} from 'library'
  
 适配指导
  
-如需对har包内的.so文件进行CPP代码调试或采集完整的符号名称，请在模块打包之前，在工程级或模块级build-profile.json5文件中buildOption下添加nativeLib/debugSymbol/strip字段并设置为false。具体请参考[build-profile.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-hvigor-build-profile-V5)。
+如需对har包内的.so文件进行CPP代码调试或采集完整的符号名称，请在模块打包之前，在工程级或模块级build-profile.json5文件中buildOption下添加nativeLib/debugSymbol/strip字段并设置为false。具体请参考[配置CPP](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp)。
  
 ```screen
 "buildOption": {
@@ -336,7 +336,7 @@ DevEco Studio NEXT Developer Beta2（5.0.3.500）及以上版本，对@Component
  
 升级了ROM，同时升级了新版本配套的DevEco Studio，但当前启动的hdc不是新版本DevEco Studio（5.0.3.404或以上版本）自带的hdc工具。可能由于之前配置过旧版本hdc环境变量，在脱离IDE场景下启动了旧版本的hdc，导致当前使用的hdc工具版本过旧，无法识别到设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/y4qsK4H1TUiDJzrtarmJYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/kqPwXyVVR7K5jsuyfLlbzw/note_3.0-zh-cn.png) 
 
 可通过如下方式确认当前启动的hdc是否为新版本DevEco Studio自带的hdc工具：使用任务管理器/活动监视器查找hdc，并查看文件所在位置（新版本自带的hdc工具位置：新版本DevEco Studio安装目录/sdk/HarmonyOS-NEXT-DB2/openharmony/toolchains）。
  

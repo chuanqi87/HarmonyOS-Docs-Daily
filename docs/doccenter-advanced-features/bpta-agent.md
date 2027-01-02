@@ -3,7 +3,13 @@
 []()[]()  
 # 智能体场景开发案例
  
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Yhds_MPqS3OO7RsonjJ4CA/note_3.0-en-us.png) 
  
+本文章依赖的Agent Framework Kit相关能力仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+  
+
+  
 []()[]()
 #### 简介
 
@@ -49,7 +55,7 @@
  
 准备条件：真机调试及端插件开发需在HarmonyOS 5.1.0 Release及以上版本的设备上进行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/YgeFwFFQRPe22OyzPDNMwA/zh-cn_image_0000002838579391.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/rnVWuIq_Ss6QVDuACbnUCg/en-us_image_0000003600201488.png)
  
   
 []()[]()
@@ -77,7 +83,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
  
 不同编排模式的智能体，能力拓展部分的功能点也会有所区别。各编排模式的区别可参考开发者指导文档[快速开始](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/quickstart-0000002762985731)，开发者可根据不同模式的区别，考虑使用场景应该适配何种编排模式的智能体，选择对应的编排模式，并设定智能体相关信息，便可创建对应模式的智能体。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/BhFhONLXSP6x1z-OfmqtrQ/zh-cn_image_0000002810579480.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/XnCn4RV2RVeB3pXyXnU6Og/en-us_image_0000003600082000.png)
  
   
 []()[]()
@@ -87,9 +93,9 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
  
 以下为LLM模式和工作流模式的编排页面：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/krrssE1xTxGrIRFpa4mVZw/zh-cn_image_0000002838699413.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/6sD57-XDTp-FE4Z0faFLxg/en-us_image_0000003600141947.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/lNlTFcLvToONJM2nYh6z2g/zh-cn_image_0000002810419482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/HEPMVV9tRJ6wixjuBxJWJw/en-us_image_0000003600201489.png)
  
   
 []()[]()
@@ -171,11 +177,11 @@ LLM模式智能体创建
 - 
 调试测试：调试与预览界面可以进行交互测试，预览实际交互场景，也可点击右上角调试按钮，进入调试详情页，查看详细的调测信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/lnopkkXuRceKW_hxbOjJ9A/zh-cn_image_0000002838579393.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Tys3nE49T4GVYzWdMENgnw/en-us_image_0000003600082001.png)
   
 
 - 
-真机测试：点击调试与预览页面右上角的真机测试，可发布真机测试。真机测试前需配置白名单，开发者（团队账户需管理员权限）可通过新增组来管理真机调试用户，每个团队最多可创建100个用户组，每个用户组最多可添加100个用户。 开发者在服务发布至真机调试后，处于真机调试用户白名单中的用户可以访问到该开发测试服务，详见开发者指导文档[真机测试](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/debug-and-preview-0000002762838261#section2389456174816)。
+真机测试：点击调试与预览页面右上角的真机测试，可发布真机测试。真机测试前需配置白名单，开发者（团队账户需管理员权限）可通过新增组来管理真机调试用户，每个团队最多可创建100个用户组，每个用户组最多可添加100个用户。开发者在服务发布至真机调试后，处于真机调试用户白名单中的用户可以访问到该开发测试服务，详见开发者指导文档[真机测试](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/debug-and-preview-0000002762838261#section2389456174816)。
   
 
  
@@ -231,7 +237,7 @@ LLM模式智能体创建
 
  | 获取信息  | 跳转页面  | 播放音频 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/lnESUYZvT5SuPQoG9XSNEA/zh-cn_image_0000002810579486.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/5F8UJZ-8S0mqL445ySobtA/zh-cn_image_0000002838699415.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/iC5B70WORha3SX7COpaxrg/zh-cn_image_0000002810419484.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/c1LqSHruSjqDblQ_-Ki8mg/en-us_image_0000003600141948.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Aos3VJA0SLCoLvKbLcytpQ/en-us_image_0000003600201490.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/hFe2n29JTgCgqNbyaZc_xw/en-us_image_0000003600082002.png) 
   
  
   
@@ -298,7 +304,7 @@ intentName对应工具名称，intentVersion对应工具版本号，srcEntry为�
 
 - 
 绑定的端插件被调用时的业务逻辑处理。
-    
+      
 ```TypeScript
 import { insightIntent, InsightIntentExecutor } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -307,6 +313,8 @@ import AudioPlayHandler from './intentHandlers/AudioPlayHandler';
 import TextGetHandler from './intentHandlers/TextGetHandler';
 import PageNavigateHandler from './intentHandlers/PageNavigateHandler';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+
+const DOMAIN = 0x0000;
 
 export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
   // Instruction implementation class.
@@ -370,7 +378,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
       default:
         pageLoader.loadContent('pages/MainPage')
           .catch((error: BusinessError) => {
-            hilog.error(0x000, 'testTag', `loadContent failed. code=${error.code}, message=${error.message}`);
+            hilog.error(DOMAIN, 'testTag', 'loadContent failed. code: %{public}s, message: %{public}s', error.code, error.message);
           })
         break;
     }
@@ -448,10 +456,10 @@ export default class TextGetHandler {
 ```
   
  在EntryAbility.ets文件中的onNewWant()生命周期回调中，获取、解析拉起方传入的应用链接，开发者可自定义后续的业务处理。
-      
+        
 ```TypeScript
 onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
-  hilog.info(DOMAIN, 'testTag', 'Received URI:', want.uri);
+  hilog.info(DOMAIN, 'testTag', 'Received URI: %{public}s', want.uri);
   const uri = want.uri;
   let pathname = '';
   if (uri) {
@@ -460,22 +468,24 @@ onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
       pathname = urlObj.pathname;
     } catch (error) {
       let err = error as BusinessError;
-      hilog.error(0x000, 'testTag', `getUIContext failed. code=${err.code}, message=${err.message}`);
+      hilog.error(DOMAIN, 'testTag', 'getUIContext failed. code: %{public}s, message: %{public}s', err.code, err.message);
     }
     uiContext?.getRouter().pushUrl({ url: 'pages' + pathname })
       .catch((error: BusinessError) => {
-        hilog.error(0x000, 'testTag', `pushUrl failed. code=${error.code}, message=${error.message}`);
+        hilog.error(DOMAIN, 'testTag', 'pushUrl failed. code: %{public}s, message: %{public}s', error.code, error.message);
       })
   }
 }
 ```
   
  执行页面跳转并返回跳转结果。
-      
+        
 ```TypeScript
 import { insightIntent } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+
+const DOMAIN = 0x0000;
 
 export default class PageNavigateHandler {
   async execute(): Promise<insightIntent.ExecuteResult> {
@@ -485,7 +495,7 @@ export default class PageNavigateHandler {
       uiContext = AppStorage.get('uiContext');
       uiContext?.getRouter().pushUrl({ url: 'pages/SecondPage' })
         .catch((err: BusinessError) => {
-        hilog.error(0x0000, 'testTag',`pushUrl failed, Code:${err.code}, message:${err.message}`);
+        hilog.error(DOMAIN, 'testTag', 'pushUrl failed, Code: %{public}s, message: %{public}s', err.code, err.message);
       })
 
       return {
@@ -564,7 +574,7 @@ export default class AudioPlayHandler {
 
  | 创建选择器  | 选择器条件分支 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/l9IxSnpgTp6LcT0ddEfabg/zh-cn_image_0000002838579397.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/kuI0sUuFRzijwmEsrFHadw/zh-cn_image_0000002810579488.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/rAOQlZFGTt2yjr14T7arqA/en-us_image_0000003600141949.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/wQnZaJB0TuenVHTfLI_Vlg/en-us_image_0000003600201491.png) 
   
  
   
@@ -572,7 +582,7 @@ export default class AudioPlayHandler {
 - 
 按照任务执行顺序连接对应节点
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/slqvzoYCSFaZrFWF-G5kIw/zh-cn_image_0000002838699419.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/_JEqqFolSbeYeGXd6n1Ctg/en-us_image_0000003600082003.png)
   
 
   
@@ -580,7 +590,7 @@ export default class AudioPlayHandler {
 - 
 测试上架：点击【试运行】后，进入调试页面，可自行测试整体流程（无法在小艺开放平台调试端插件适配情况，只能测试工作流整体流程）。测试无误后，点击【上架】，进入上架审核阶段，待审核通过，即可在智能体中添加插件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/OMH2VaIZS-iREe3UplqZDQ/zh-cn_image_0000002810419488.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/tnqPE2NVQMm5IAX-ghqaqA/en-us_image_0000003600141950.png)
   
 
  
@@ -608,7 +618,7 @@ export default class AudioPlayHandler {
 
  | 调试与预览  | 调试详情 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/eAeY1iDXTXC6TD6z25Zb2Q/zh-cn_image_0000002838579399.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/xUYq86ACRZmJMyZhBv913w/zh-cn_image_0000002810579490.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/baJktA9VSgi6dGsqZ8sVZg/en-us_image_0000003600201492.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Sf7_SHIBRa2WC1gWhcuAuw/en-us_image_0000003600082004.png) 
   
  
   
@@ -622,7 +632,7 @@ export default class AudioPlayHandler {
  
 功能测试完成后，点击【保存】【上架】即可将智能体提交到上架审核阶段，具体流程可参考开发者指导文档[入门指南](https://developer.huawei.com/consumer/cn/doc/service/process-introduction-0000002509696971)。上架完成后，可在端侧小艺的智能体页面搜索查询到创建的智能体并使用。效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/blsqAWZ1QqqSoF08XvoPvg/zh-cn_image_0000002838699423.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/mjiKucqpRZ-3YiDPgchZSg/en-us_image_0000003600141951.png)
  
   
 []()[]()

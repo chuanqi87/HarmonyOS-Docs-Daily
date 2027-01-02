@@ -23,9 +23,9 @@
  
 图1 Image加载网络图片两种方式对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/TGlphgWGRJa-HfogJHoCiQ/zh-cn_image_0000002838551617.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/TU_ChLS_TlOpbtpJ3JPYjg/en-us_image_0000003600142107.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/IO4kA6r9R1Wzn7jPJFmMgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/SzlkV--bTge_WIOGwa47cg/note_3.0-en-us.png) 
  
 
 - 
@@ -86,7 +86,7 @@ export struct PageOne {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/xvfzojrpTwuLr7r7i-C2jg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/hu0aWrghQoKmD3VMgpyUmA/note_3.0-en-us.png) 
  
 
 - 
@@ -108,7 +108,7 @@ export struct PageOne {
  
 图2 使用预下载的方式，由开发者灵活地处理网络图片，减少白块出现时长
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/wX8ex6FTQpyFeBfgggUBjg/zh-cn_image_0000002810551692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/i-MI3xYiTOe6myMaDK-G5Q/en-us_image_0000003600201649.png)
  
 
 - 
@@ -306,7 +306,7 @@ export struct PageOne {
  
 图3 直接使用Image加载网络数据
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/xU6gnuUgRE2rlVs_iOhX4Q/zh-cn_image_0000002810551698.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/hZiYWQcDT8KYM_jg4QvBzA/en-us_image_0000003600082161.png)
  
 【优化后】
  
@@ -314,9 +314,9 @@ export struct PageOne {
  
 图4 使用预下载的方式
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/q44sjd-oSHeXxxiZGQNN8w/zh-cn_image_0000002810391692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/u-Pc81B0SXSIWvwQ4ZCjJQ/en-us_image_0000003600142108.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/083u6sO1RTG34-78zpEnjw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/B8h7bTqmSsygs9zzyiyH4g/note_3.0-en-us.png) 
  
 网络下载耗时实际受到网络波动影响，优化前后的网络下载耗时数据总体差异在1s内，提供的性能数值仅供参考。
   
@@ -330,7 +330,7 @@ export struct PageOne {
 
  | （优化前）直接使用Image加载网络数据，未使用预下载  | （优化后）使用预下载 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/m9D_8-stQBuTij8N_kowmw/zh-cn_image_0000002838671631.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/m8pZsFQfSTKoWnLRVHbLTA/zh-cn_image_0000002810551694.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/E14K-oVcQ9qItc3aogJa1A/en-us_image_0000003600201650.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/E8eWiqBBT3yX1kXoiRUQ5g/en-us_image_0000003600082162.gif) 
   
  
  
@@ -350,7 +350,7 @@ export struct PageOne {
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/r4hoA0VMRCa3TOXkmMQ4-w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/4dWAKcRoREaLNBa0sREVVg/note_3.0-en-us.png) 
  
 1.测试数据仅限于示例程序，不同设备特性和具体应用场景的多样性，所获得的性能数据存在差异，提供的数值仅供参考。
   

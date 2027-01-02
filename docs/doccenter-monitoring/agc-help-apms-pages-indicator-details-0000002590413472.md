@@ -9,12 +9,14 @@
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击“应用管理”。
 
-- 在左上角的应用列表中选择对应应用/元服务。
+- 在左上角的应用列表中选择对应HarmonyOS应用/元服务。
 
 - 左侧导航栏选择“质量和运维 > APMS >故障指标”，进入故障指标主界面。
 
 - 选择“页面”页签，点击“Ability页面切换”，进入页面切换指标主页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/HA_Vt_0wSU2I1sodpANk0A/zh-cn_image_0000002748610003.png)以下为页面指标图表对应的筛选条件说明：
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/tWTKL3CkSoaACVcSJCdqhQ/zh-cn_image_0000002845212737.png)
+ 
+以下为页面指标图表对应的筛选条件说明：
   
 
 
@@ -64,7 +66,7 @@
  
 
 - 点击“慢切换阈值”右侧的齿轮，可以为当前选中的设备型号（如未选择则是全部设备型号）配置“慢切换”阈值。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Txg1Ri6gTB6qQbim_iyUSA/zh-cn_image_0000002748529925.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/4pT_KKzUSmmmuHDUGK34EA/zh-cn_image_0000002817093036.png)
  
 
  
@@ -73,7 +75,7 @@
 
 页面切换趋势分析呈现页面切换数据随时间的变化情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/OeNB2VzlQL-Bc3UmrKXqFQ/zh-cn_image_0000002718930104.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/xBTJmJnCRWWGyET4nLuoeQ/zh-cn_image_0000002845252777.png)
  
 
 - 页面切换的趋势分析默认展示“切换耗时”的平均值与P50、P75、P95、P99分位值随时间的趋势变化。
@@ -81,7 +83,7 @@
 - 点击左上角的“切换耗时”、“慢切换次数”、“慢切换影响设备数”按钮，可以切换页面切换数据的指标计算方式。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1IiqjODYTcCHuGKC28CwGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/QDNMjuoCReKKetS5Rc30AQ/note_3.0-zh-cn.png) 
 
 指标统计方式：
 
@@ -105,7 +107,7 @@
  
 切换右上角下拉筛选可以更新维度分布的计算依据，支持“切换耗时”、“慢切换次数”、“慢切换影响设备数”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/-uCAZNWERfmFj7DdseOB0A/zh-cn_image_0000002748529929.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/tgmAq4saRpq3b9WBYaFdkg/zh-cn_image_0000002817253002.png)
  
  
 []()[]()
@@ -115,13 +117,13 @@ TOP问题页面呈现的是页面切换慢问题出现频率最高的页面集�
  
 点击操作栏的“查看”，可以跳转“问题页面详情”，查看指定问题页面的切换情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/L45laotAT2qzYGKAo545wA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_jZhIjpXStSQb7d-MXtXZg/note_3.0-zh-cn.png) 
 
 问题页面是基于Ability名称、页面URL、页面名称三者标识的。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/yHpXD-NpSNOqDcZtJFrOGQ/zh-cn_image_0000002718930106.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Ctaa-B_1SQGgwYXtOyz_wg/zh-cn_image_0000002845212745.png)
   
 
 
@@ -175,10 +177,12 @@ P50、P75、P95、P99
 
 问题页面详情呈现的是某个问题页面的页面切换趋势与维度分布。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Oc0kh4qwS6y971PoE3XRvA/zh-cn_image_0000002719090020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/jtfV5lC7S5iUHAfRm6jsAA/zh-cn_image_0000002817093042.png)
  
-该页面呈现的“趋势分析”、“维度分布”与页面切换指标主页相同。
+该页面呈现的“趋势分析”包含“慢切换率”和“慢切换次数”两个折线图，“慢切换次数”与页面切换指标主页相同；
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/N0kW8Cd4R6WSvn-KWBzE1g/zh-cn_image_0000002718930100.png)
+慢切换率：慢切换次数占总切换次数的百分比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/5sP59mfEQ7-tdoerQ2_1aQ/zh-cn_image_0000002748529931.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/BEBwY93PSMiJFQi8KosiDQ/zh-cn_image_0000002845252783.png)“维度分布”与页面切换指标主页相同。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/30tNTR8rTq2DJHeVYP62TQ/zh-cn_image_0000002817253006.png)

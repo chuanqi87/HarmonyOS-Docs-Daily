@@ -8,7 +8,7 @@
  
 
 - 
-[]()[]()点击启动按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/lEWx6r01TNaUSKtoad6zdQ/zh-cn_image_0000002807303214.png)后长时间无反应，元服务无法正常启动。
+[]()[]()点击启动按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/9HBYoFmbR4ea92SPsjho8A/zh-cn_image_0000002811165680.png)后长时间无反应，元服务无法正常启动。
   
 
 - 

@@ -15,7 +15,7 @@
 
 hxml代码格式化（按下快捷键Ctrl+Alt+L可自动格式化代码）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/9pEQ21F_R9GLIETM7gx7Hg/zh-cn_image_0000002835582833.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/-feVwwRQQZO3IcxGaUxJlg/zh-cn_image_0000002839125503.gif)
  
   
 []()[]()
@@ -27,7 +27,7 @@ hxml代码格式化（按下快捷键Ctrl+Alt+L可自动格式化代码）
 
 在符号"="右侧输入一个双引号或单引号时，会自动补全另一个。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/iMNMWIjsRK2FldafLGc-Wg/zh-cn_image_0000002807143188.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/tKhjQ1aVTK-_ytmGyK_cQw/zh-cn_image_0000002839205521.gif)
  
   
 []()[]()
@@ -35,7 +35,7 @@ hxml代码格式化（按下快捷键Ctrl+Alt+L可自动格式化代码）
 
 在符号">"右侧或双引号内部输入一个左括号时，会自动补全剩下的括号。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/mAuyzAHNT0qJgIATV8VmSg/zh-cn_image_0000002807303122.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Agol-V47R4G28toM3IilKw/zh-cn_image_0000002811005618.gif)
  
   
 []()[]()
@@ -43,4 +43,4 @@ hxml代码格式化（按下快捷键Ctrl+Alt+L可自动格式化代码）
 
 代码输入<view后，再输入符号>可实现尾标签补全。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/B0w3fM-DT8S4sdAPUc4tEA/zh-cn_image_0000002835422853.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/UjXMslAYQGyjJzsfBWvayQ/zh-cn_image_0000002811165588.gif)

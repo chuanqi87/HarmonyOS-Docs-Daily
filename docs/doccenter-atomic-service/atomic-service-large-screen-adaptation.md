@@ -25,11 +25,11 @@
  
 图1 响应式布局示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/p5E6RR00QY-B5dY8SB1-ig/zh-cn_image_0000002834468311.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/8npcusCTRFOZMyeVzyUytw/zh-cn_image_0000002810527072.png)
  
 图2 自适应布局示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/b0Qhru3HS5OquToemVfE2Q/zh-cn_image_0000002806148554.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/aHrQeu4VTBaPwaiLxHiBQw/zh-cn_image_0000002838487005.gif)
  
   
 []()[]()
@@ -45,7 +45,7 @@
 
  | 直板机  | 大折叠-展开态  | 平板  | PC 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/JqaKoo6mQ36fq_80nRDg_Q/zh-cn_image_0000002834388315.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ZlUeYtLwTTuB94iyD_Mlcg/zh-cn_image_0000002805988622.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/1WEG6KhHSVqDrTfEISG2bQ/zh-cn_image_0000002834468313.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/qL7Y-LheRqOC395ZnC9Dlw/zh-cn_image_0000002806148556.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/YuxntWeLRQyloSroTcGvFQ/zh-cn_image_0000002810367078.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/3PuDdLCmQSOzNYzW67XaIg/zh-cn_image_0000002838526977.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/DhPGYaPfRgeM5I6GNKAIwQ/zh-cn_image_0000002810527074.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/RUlOfrsARQWd3eTMV6KC-w/zh-cn_image_0000002838487007.png) 
   
  
  
@@ -83,4 +83,4 @@
 
  | 全屏动态布局  | 悬浮窗  | 全屏兼容模式 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/1evL7lCXQqeACIgAtkjUnQ/zh-cn_image_0000002834388317.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/7nElD97XTeOOL3dYSGMZ6g/zh-cn_image_0000002805988624.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/m4-ikIUFSZWCx5X2WIO2_A/zh-cn_image_0000002834468315.png)
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/991odt-dSZGIY0Gz2zeFfA/zh-cn_image_0000002810367080.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/bTsYy8YHQve_bbNYkuIGFQ/zh-cn_image_0000002838526979.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/sRMa8s0hSU-B7Q-tJxXlKg/zh-cn_image_0000002810527076.png)

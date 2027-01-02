@@ -33,7 +33,7 @@
 
 点击Run > Edit Configurations > Debugger，选择相应模块，设置Debug type即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/SJRJ1TEhQbae1J2HArkLyA/zh-cn_image_0000002810431002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/NOGgsCFKQfqfqgHCFVWbZg/zh-cn_image_0000002821823331.png)
  
 工程调试类型默认为Detect Automatically，关于各调试类型的说明如下表所示： 
 
@@ -95,7 +95,7 @@ Dual(ArkTS/JS + Native)
  
 单击Run > Edit Configurations，设置指定模块的HAP安装方式，勾选Keep Application Data，则表示采用覆盖安装方式，保留应用/元服务缓存数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/CD7HSxxSQu2z6N5A4tWkKQ/zh-cn_image_0000002810431000.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/7FD8TlhITdeLpmAZqpZhfQ/zh-cn_image_0000002821823321.png)
  
  
 []()[]()
@@ -103,7 +103,7 @@ Dual(ArkTS/JS + Native)
 
 如果未进行自定义，将按默认配置安装和运行应用。如果开发者需要对应用安装、运行等流程增加参数配置，可在“Installation Options”和“Launch Options”下进行配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/OuePbIIQR66Y1GczlCIcSQ/zh-cn_image_0000002810591000.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/9BwCRYKVTWiFyE8cPcyjtg/zh-cn_image_0000002793023372.png)
  
 
 - Installation Options
@@ -117,14 +117,14 @@ Dual(ArkTS/JS + Native)
 - Launch Options
 
 - Launch：指定在安装应用后启动的Ability。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/a_dKS24uSXSZre-J1pkXhA/zh-cn_image_0000002838710943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Kc4X0XabSTCWNGuZTnXpOg/zh-cn_image_0000002821823319.png)
 
 - Nothing：只安装不启动任何Ability。
 
 - Default Ability：默认的EntryAbility。
 
 - Stage模型：module.json5文件中配置了“skills”属性的第一个ability；若无配置“skills”属性的ability，则取“mainElement”指定的ability（该ability需存在于“abilities”数组内）；若“mainElement”未指定，则取“abilities”数组内的第一个ability。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/9esNr1QiQM2A4PN9SOpcHw/zh-cn_image_0000002838590909.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/kz0v9zVSSNGtbPCCa_S8_w/zh-cn_image_0000002792863410.png)
  
 
 - FA模型：config.json文件中配置了“skills”属性的第一个ability；若无配置“skills”属性的ability，则取“mainAbility”指定的ability（该ability需存在于“abilities”数组内）；若“mainAbility”未指定，则取“abilities”数组内的第一个ability。
@@ -136,7 +136,7 @@ Dual(ArkTS/JS + Native)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/-DSTGfglTS6ApnLx1h6r5w/zh-cn_image_0000002838590929.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/GuFC9wLJTMuwVQIoDYTm7Q/zh-cn_image_0000002821743317.png)
  
 
  
@@ -153,15 +153,15 @@ Dual(ArkTS/JS + Native)
 
 如果开发者需要配置和管理应用开发环境，以及控制应用程序的行为，可在Environment Variables下配置环境变量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/tX8odfQ0TvKKThOqza2GTQ/zh-cn_image_0000002838710925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Wr_YI4-UTZy3c19mbndoOA/zh-cn_image_0000002793023376.png)
  
-点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/9nzw-vIcRKG2SsuUPWgbzg/zh-cn_image_0000002810591012.png)按钮，新增一行配置项。当前支持以下配置项：
+点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/1bqCHAwrSBS9ZGV3uU3FqQ/zh-cn_image_0000002792863414.png)按钮，新增一行配置项。当前支持以下配置项：
  
 
 - ASAN_OPTIONS：在运行时配置ASan的行为，包括设置检测级别、输出格式、内存错误报告的详细程度等，具体可配置的value请参见[配置参数](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection#配置参数)。若开发者未配置log_exe_name、abort_on_error，DevEco Studio将自动填充。ASAN_OPTIONS是应用级别的，只在entry和feature模块中配置生效，HAR/HSP模块配置不生效。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/rh0XR_80SfqzgauwUALGDA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/WiNRHIzBQXCDog0VgpQ0WQ/note_3.0-zh-cn.png) 
 
 当配置Environment Variables后，“Keep Application Data”覆盖安装不生效。
  
@@ -169,7 +169,7 @@ Dual(ArkTS/JS + Native)
  
 环境变量配置完成后，需确保环境变量已勾选，勾选后点击Apply才可生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/lH7FV0vaTX6jJT4956cU6w/zh-cn_image_0000002810591016.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/fQcF0LNjSZ2cFSe1Oz1-Bg/zh-cn_image_0000002821743319.png)
  
  
 []()[]()
@@ -183,11 +183,11 @@ Dual(ArkTS/JS + Native)
  
 单击Run > Edit Configurations，在General中，勾选Auto WebView Debug。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/nEz7KrPyQIOaHOWudpzt5A/zh-cn_image_0000002810591014.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/muhA871AS06ZIa5dn9OS6g/zh-cn_image_0000002821823309.png)
  
 开启后，当检测到设备上有可调试的WebView组件进程时，会在Run面板中打印转发成功的端口，通过浏览器的DevTools工具连接该端口即可进行WebView调试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XRH_Je8nT0KltJ5ZHdfAZA/zh-cn_image_0000002838710945.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/516_EEqgS-m7tPWY6Pw_qA/zh-cn_image_0000002821743327.png)
  
  
 []()[]()
@@ -203,7 +203,7 @@ Dual(ArkTS/JS + Native)
  
 单击Run > Edit Configurations，在Deploy Multi Hap/Hsp中，勾选Deploy Multi Hap/Hsp Packages，选择多个模块。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/0rlRqyoYTLyy27GB3CcCJQ/zh-cn_image_0000002810430996.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/jeKpnZ9aSr-f_qAau0BUmA/zh-cn_image_0000002792863398.png)
  
  
 []()[]()
@@ -215,15 +215,15 @@ Dual(ArkTS/JS + Native)
  
 单击Run > Edit Configurations，在General中，勾选Auto Dependencies。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/fk_vLaQLSdeMfyVH7xRjAg/zh-cn_image_0000002810431008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/_fs0hDCJQL6IBUOzoZhLfA/zh-cn_image_0000002821823329.png)
  
-在Before launch窗格中，您可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/5ln6EBVLRBuJxQZ5qwjuxA/zh-cn_image_0000002838590919.png)添加应用启动前的任务。
+在Before launch窗格中，您可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/fFheljZUQWmX3KYIhGx-Vw/zh-cn_image_0000002792863416.png)添加应用启动前的任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/XMZERvLdROeigOETGxq3ow/zh-cn_image_0000002838710939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eqYDRTeOTEm3RgWtAQTr9Q/zh-cn_image_0000002793023380.png)
  
-也可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hjI3hbbVRYi9UmHmWoCtmg/zh-cn_image_0000002838710929.png)移除任务。
+也可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/u1611XdJRUShgnAcQAMXAA/zh-cn_image_0000002793023382.png)移除任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-vS12E6aTby4nFV0mvhD4A/zh-cn_image_0000002838590905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/2BrPPOj_S0axv_BT72VHsg/zh-cn_image_0000002793023368.png)
  
 
  
@@ -237,12 +237,12 @@ Dual(ArkTS/JS + Native)
  
 
 - 在设备选择框中，点击Select Multiple Devices，弹出多设备选择框。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/p6ze8OtbRUGU8OkmPYOtFA/zh-cn_image_0000002810431012.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/yaZeqx1eRAOLGGE8fT7BJA/zh-cn_image_0000002792863402.png)
  
 
 - 选择需要推包运行的设备。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/GZW5K6TDTsWTEzvbVkbiWQ/zh-cn_image_0000002838590917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/SzbDO9zOTs6X2pUZc25RzA/zh-cn_image_0000002793023384.png)
  
 
 - 设备栏会出现Multiple Devices(N)，表示选中N个设备，点击运行按钮即可同时在选中设备上运行应用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/dSwNki68S3aZMUrFoO4C_g/zh-cn_image_0000002838710937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/fXB0j6ZNTAWwgCFIHPbyyw/zh-cn_image_0000002821823327.png)

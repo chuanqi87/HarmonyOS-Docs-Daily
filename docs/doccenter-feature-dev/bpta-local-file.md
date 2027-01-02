@@ -1,11 +1,9 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-local-file)
 
 []()[]()  
-# 数据和文件
+# 数据与文件
  
 
-
- 
  
  
  

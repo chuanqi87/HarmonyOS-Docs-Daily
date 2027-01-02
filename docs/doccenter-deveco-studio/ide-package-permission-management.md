@@ -79,31 +79,31 @@ ohpm-repo从5.3.0版本开始支持配置包级别的权限管理。系统支持
 - 转移所有者。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/wbZaQnAuSXa2s4tqFCD7Aw/zh-cn_image_0000002838589691.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/YARSTVj1Te6G8IuyNgpQGg/zh-cn_image_0000002821743561.png)
  
 
 - 区域1：筛选，点击列表标题旁的漏斗图标，可以进行包数据的筛选，支持针对包名和仓库名进行模糊搜索。例如筛选出包名含有group3，仓库名为ohpma的包，数据筛选效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/zLN595jETEqJdPSH6FLr-w/zh-cn_image_0000002810589782.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/TGyS7xuZSKCSJaGHQcU53A/zh-cn_image_0000002821743567.png)
  
 
  
 
 - 区域2：查看包所有版本列表，点击版本数量中的值，能够查看当前包具有多少个版本。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/4Xw0ZYTxQVS-zimIogizNw/zh-cn_image_0000002838709769.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/nyaCjw47RxyYdil4w5SDFA/zh-cn_image_0000002821743549.png)
  
 
 - 区域3：管理所有者，包的所有者具有包的下载、上传、下架和编辑包Tag权限，支持对包所有者进行新增和删除。
 当包仅剩唯一一个所有者用户时，禁止删除。当一个用户已经是包的维护者时，禁止被添加为包的所有者。禁止删除当前用户的所有者权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/BCDkdeTLTNu5K2LuI79COQ/zh-cn_image_0000002838709743.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/zQHjUMs4RtmE8HeFYlrbmQ/zh-cn_image_0000002792863644.png)
  
 
 - 区域4：管理维护者，包的维护者具有包的下载，上传和编辑Tag权限，支持对包维护者进行新增和删除。当一个用户已经是包的所有者时，禁止被添加为包的维护者。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/LEukBgIgSBaz_tdsgCKg8w/zh-cn_image_0000002810429788.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/HWIJhiBAT8Wu3qYaF1o_2A/zh-cn_image_0000002821823573.png)
  
 
 - 区域5：转移所有者，支持当前用户将包的所有者转移给其他非包所有者或维护者。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/nhdDsu9NRLeQZvGm3Q8Piw/zh-cn_image_0000002810589798.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/a-TNQ8b2RpOKhQygTHhFfg/zh-cn_image_0000002792863668.png)
  
 
  
@@ -125,13 +125,13 @@ ohpm-repo从5.3.0版本开始支持配置包级别的权限管理。系统支持
 - 查看包的维护者用户列表。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/IpJOj5ohR_-lExJPkKeZ_Q/zh-cn_image_0000002810429774.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Ks0W_qH_SIugb0w26TbGIQ/zh-cn_image_0000002793023632.png)
  
 
  
 
 - 区域1：筛选，点击列表标题旁的漏斗图标，可以进行包数据的筛选，支持针对包名和仓库名进行模糊搜索。例如筛选出包名含有a1，仓库名为ohpm的包，数据筛选效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/-wBX27iXS9WcYwaDuRWRCA/zh-cn_image_0000002838709709.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/cbxTq0naTLeAkVHk7VQShQ/zh-cn_image_0000002792863652.png)
  
 
  
@@ -139,8 +139,8 @@ ohpm-repo从5.3.0版本开始支持配置包级别的权限管理。系统支持
 - 区域2：查看包所有版本列表，点击版本数量中的值，能够查看当前包具有多少个版本。
 
 - 区域3：查看包的所有者用户列表。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/2c9Id5d7S9a8uMbH-CCsQQ/zh-cn_image_0000002838589707.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/LHK1kDpWSViJTmVWkLkWyw/zh-cn_image_0000002821743555.png)
  
 
 - 区域4：查看包的维护者用户列表。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/MxUa1xMEScChgnHH27hBFw/zh-cn_image_0000002810429848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/LKwnYkPXSamH5ReXmtupzA/zh-cn_image_0000002793023618.png)

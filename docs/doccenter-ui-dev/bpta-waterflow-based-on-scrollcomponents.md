@@ -39,7 +39,7 @@ ScrollComponents作为高性能滑动解决方案，主要解决组件复用的�
   
 
  
-ScrollComponents三方库基于系统[NodeAdapter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#nodeadapter12)、[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode)、[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)、[@ohos.arkui.Prefetcher (内容预取)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-prefetcher)、[Class (FrameCallback)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-framecallback)的能力，通过高效率组件复用、组件分帧预创建、内容动态预创建、懒加载等方式，实现高性能滑动。同时基于系统FrameNode创建WaterFlow组件的能力，提供了WaterFlowManager接口支持瀑布流页面渲染，为开发者提供WaterFlow组件的其他各种能力，在满足开发者正常开发的前提下简化用法，便于后续能力扩展。
+ScrollComponents三方库基于系统[NodeAdapter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#nodeadapter12)、[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode)、[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)、[@ohos.arkui.Prefetcher（内容预取）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-prefetcher)、[Class（FrameCallback）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-framecallback)的能力，通过高效率组件复用、组件分帧预创建、内容动态预创建、懒加载等方式，实现高性能滑动。同时基于系统FrameNode创建WaterFlow组件的能力，提供了WaterFlowManager接口支持瀑布流页面渲染，为开发者提供WaterFlow组件的其他各种能力，在满足开发者正常开发的前提下简化用法，便于后续能力扩展。
  
   
 []()[]()
@@ -55,7 +55,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
  
 图1 RecyclerView整体流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8SZt5gdhQuOvN50dElv-zg/zh-cn_image_0000002810585840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/EQ528JQsQKOahKoVC30-pw/en-us_image_0000003600081443.png)
  
   
 []()[]()
@@ -68,29 +68,12 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 WaterFlowManager仅具备基础的视图能力，开发者需自定义一个继承自WaterFlowManager的类，可以实现onWillCreateItem()方法，从复用池获取组件，开启复用能力，具体参考复用子节点模板。
   
 创建视图管理器的实例对象中，defaultNodeItem属性表示默认节点模板名称，context属性表示UI上下文。
-         
+           
 ```TypeScript
 import { type NodeItem, RecyclerView, WaterFlowManager } from '@hadss/scroll_components';
-
-class MyWaterFlowManager extends WaterFlowManager {
-  onWillCreateItem(index: number, data: BlogData): NodeItem<Params> | null {
-    // ...
-  }
-}
-
-@Entry
-@Component
-struct StandardWaterFlowPage {
-  waterFlowView: MyWaterFlowManager = new MyWaterFlowManager({
-    defaultNodeItem: 'StandardGridImageContainer',
-    context: this.getUIContext()
-  });
-
-  // ...
-}
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/alcFngVXTPOC3ZoSvh_zgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Dzpf0iGcT1C6gYKMC3_Ifw/note_3.0-en-us.png) 
   
 如果开发者想通过ScrollComponents快速创建瀑布流，方便使用懒加载、预创建等提升滑动效率的能力，而不考虑组件复用，则直接使用ScrollComponents库提供的WaterFlowManager创建瀑布流视图管理器即可。具体可参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)快速开始章节。
   
@@ -124,68 +107,16 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
 
 - 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供了基于懒加载的数据增删改查能力，开发者无需关心LazyForEach的使用限制，无需定义DataSource，引入即用。懒加载接口可参考：基于[LazyNodeAdapter 类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
 
-- 通过视图管理器的registerNodeItem方法注册item子节点模板，需要传入模板名称和子节点@Builder构造函数。
+- 通过视图管理器的registerNodeItem()方法注册item子节点模板，需要传入模板名称和子节点@Builder构造函数。
 
 - ScrollComponents提供了视图占位组件 RecyclerView，RecyclerView绑定视图容器实例即可渲染瀑布流列表。
 
-      
+        
 ```TypeScript
 import { type NodeItem, RecyclerView, WaterFlowManager } from '@hadss/scroll_components';
-
-@Entry
-@Component
-struct StandardWaterFlowPage {
-  waterFlowView: MyWaterFlowManager = new MyWaterFlowManager({
-    defaultNodeItem: 'StandardGridImageContainer',
-    context: this.getUIContext()
-  });
-
-  // ...
-  @State dataArray: BlogData[] = []; // Bind data source for data iteration
-
-  /**
-   * Disable the page transition animation when jumping from Index to this page.
-   */
-  pageTransition() {
-    PageTransitionEnter({ duration: 0 });
-    PageTransitionExit({ duration: 0 });
-  }
-
-  aboutToAppear(): void {
-    // ...
-    generateRandomBlogData().then((data: BlogData[]) => {
-      this.waterFlowView.setDataSource(data);
-      this.dataArray = data;
-    }).catch((error: BusinessError) => {
-       Logger.error('Failed to load blog data. Cause:' + JSON.stringify(error));
-    });
-    this.waterFlowView.registerNodeItem('StandardGridImageContainer', wrapBuilder(standardGridImageContainerBuilder));
-    // ...
-  }
-
-  // ...
-  build() {
-    Column() {
-      // ...
-
-      RecyclerView({
-        viewManager: this.waterFlowView
-      });
-
-    }
-    .height(CommonConstants.FULL_HEIGHT)
-    .backgroundColor($r('app.color.home_background_color'));
-  }
-}
-
-// Define an item template
-@Builder
-function standardGridImageContainerBuilder($$: Params): void {
-  GridImageView({ blogItem: $$.blogItem });
-}
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/cV5YgQjkSVuu5JejCl-36g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/hSzUknJ3TUmI1UWmZ37dbA/note_3.0-en-us.png) 
   
 
 - 
@@ -203,7 +134,7 @@ function standardGridImageContainerBuilder($$: Params): void {
 - 
 复用子节点模板
  
-开发者自定义模板后，在定义瀑布流视图管理器时需要实现onWillCreateItem()接口，并在此接口中通过dequeueReusableNodeByType()获取可复用node，实现组件复用，同时也需要在复用组件的aboutToReuse生命期中，对数据进行更新。
+开发者自定义模板后，在定义瀑布流视图管理器时需要实现onWillCreateItem()接口，并在此接口中通过dequeueReusableNodeByType()获取可复用node，实现组件复用，同时也需要在复用组件的aboutToReuse()生命期中，对数据进行更新。
   
 
 - 
@@ -264,73 +195,22 @@ function standardGridImageContainerBuilder($$: Params): void {
   
 图2 可拆分组件复用创建流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TS2t-7AQR9uw4BYtWSiMFw/zh-cn_image_0000002838585761.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Z6_xiwBZQvS8yb5x4KLwsQ/en-us_image_0000003600141390.png)
   
-开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
+开发者可参考图3日志打印"generateItem reuse"表示复用，检验是否复用成功。
   
 图3 日志效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/5RECUCuqRySkrrbH377kdg/zh-cn_image_0000002810585832.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Qn1zQD_6RCq-S-HIemN0cQ/en-us_image_0000003600199932.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/CAbmioelQl-n3SGcyQxuSA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/VNVFMVHORievuv08SU4FTw/note_3.0-en-us.png) 
   
 日志默认不开启，开启日志需要在WaterFlowManager的初始化方法中设置Config参数，将debug设置为true。
   
 
-         
+           
 ```TypeScript
 import { type NodeItem, PartReuse, RecyclerView, WaterFlowManager } from '@hadss/scroll_components';
-
-@Component
-struct BlogItem {
-  @State blogItem: BlogData = new BlogData();
-
-  // In reusable components, you must use aboutToReuse to update data, just like native recycling.
-  public aboutToReuse(params: ESObject): void {
-    this.blogItem = params.blogItem;
-  }
-
-  public aboutToRecycle(): void {
-    this.blogItem.callback = undefined;
-    this.blogItem.fetchUrl = ImageContent.EMPTY;
-  }
-
-  public build(): void {
-    Column({ space: 12 }) {
-      HeaderComponent({ blogItem: this.blogItem });
-      if (this.blogItem?.content.length > 0) {
-        // cache component.
-        PartReuse({
-          type: 'AdaptiveTextComponent',
-          builder: wrapBuilder(AdaptiveTextComponentContainer),
-          data: { blogItem: this.blogItem }
-        });
-      }
-      if (this.blogItem?.images && this.blogItem.images.length > 0) {
-        PartReuse({
-          type: 'GridImageViewContainer',
-          builder: wrapBuilder(gridImageViewContainerBuilder),
-          data: { blogItem: this.blogItem }
-        });
-      }
-
-      BottomContent({ blogItem: this.blogItem });
-    }
-    .padding(12)
-    .backgroundColor(Color.White)
-    .borderRadius(12);
-  }
-}
-
-@Builder
-export function AdaptiveTextComponentContainer($$: Params): void {
-  AdaptiveTextComponent({ blogItem: $$.blogItem });
-}
-
-@Builder
-function gridImageViewContainerBuilder($$: Params): void {
-  GridImageView({ blogItem: $$.blogItem });
-}
 ```
   
 
@@ -338,7 +218,7 @@ function gridImageViewContainerBuilder($$: Params): void {
 列表项结构类型不同
  
 如果FlowItem结构差异较大，包括布局差异大、差异的组件数量较多、组件类型不同等因素，导致直接复用同一个FlowItem困难，则可定义多个复用模板。
-      
+        
 ```TypeScript
 class MyWaterFlowManager extends WaterFlowManager {
   onWillCreateItem(index: number, data: BlogData): NodeItem<Params> {
@@ -351,58 +231,6 @@ class MyWaterFlowManager extends WaterFlowManager {
     node?.setData({ blogItem: data });
     return node;
   }
-}
-
-@Entry
-@Component
-struct MultiFlowItemPage {
-  waterFlowView: MyWaterFlowManager = new MyWaterFlowManager({
-    defaultNodeItem: 'ImageContainer',
-    context: this.getUIContext()
-  });
-  scroller: Scroller = new Scroller();
-  @State dataArray: BlogData[] = [];
-  aboutToAppear(): void {
-    this.initView();
-    taskpool.execute(generateRandomBlogData).then((data: ESObject) => {
-      this.dataArray = data;
-      this.waterFlowView.setDataSource(data);
-    }).catch((error: BusinessError) => {
-      Logger.error('Failed to load blog data. Cause:' + JSON.stringify(error));
-    });
-
-    this.waterFlowView.registerNodeItem('ImageContainer', wrapBuilder(imageContainerBuilder));
-    this.waterFlowView.registerNodeItem('TextContainer', wrapBuilder(textContainerBuilder));
-
-    // ...
-  }
-
-  initView(): void {
-    this.waterFlowView.setViewStyle({ scroller: this.scroller })
-      // ...
-  };
-
-  build(): void {
-    Column() {
-      RecyclerView({
-        viewManager: this.waterFlowView
-      });
-    }
-    .height(CommonConstants.FULL_HEIGHT)
-    .backgroundColor($r('app.color.home_background_color'));
-  };
-}
-
-// Reusable Image Component Template.
-@Builder
-function imageContainerBuilder($$: Params) {
-  ImageContainerView({ blogItem: $$.blogItem });
-}
-
-// Reusable Text Component Template.
-@Builder
-function textContainerBuilder($$: Params) {
-  TextContainerView({ blogItem: $$.blogItem });
 }
 ```
   
@@ -418,11 +246,11 @@ function textContainerBuilder($$: Params) {
 []()[]()
 #### [h2]场景描述
 
-开发者可能存在多个页面间复用WaterFlow，比如Tab栏切换。ScrollComponents提供了全局复用能力。
+开发者可能需要在多个页面间复用WaterFlow，比如Tab栏切换。ScrollComponents提供了全局复用能力。
  
 图4 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Q4R8HioDT4q6ncf9MPMk-A/zh-cn_image_0000002838705767.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/9B76uH37Qv6PwFraaDauFw/en-us_image_0000003600081444.gif)
  
   
 []()[]()
@@ -504,7 +332,7 @@ export struct SharedPoolSecondPage {
  
 图5 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/vE7yki9QTSKLHPHfytRdVQ/zh-cn_image_0000002838705775.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/zeZyMpdsTlirf2_GCycb6w/en-us_image_0000003600141391.gif)
  
   
 []()[]()
@@ -537,13 +365,13 @@ public aboutToAppear(): void {
  
 图6 @Reusable测试结果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/r3T3mGFKQfaAkIQ1CRxe2A/zh-cn_image_0000002810585834.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/9Jk3yHW0Q2WVfT6WU_HJfw/en-us_image_0000003600199933.png)
  
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
  
 图7 ScrollComponents测试结果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/9Wic9nQWSQOZ4pLqxAp4rQ/zh-cn_image_0000002838585755.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/2x-RlPhUQ4yJfPAHmGr41Q/en-us_image_0000003600081445.png)
  
 表1 首屏组件创建时间对比表
   
@@ -567,13 +395,13 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 []()[]()
 #### [h2]场景描述
 
-当瀑布流页面存在大量图片或视频时，下滑到列表最底端，再快速下滑可能会引起“滑动白块”的现象。尤其用户使用大量在线数据，在弱网和快速滑动的情况下，滑动过程中白块现象更明显。
+当瀑布流页面存在大量图片或视频时，下滑到列表最底端，再快速下滑可能会引起“滑动白块”的现象。尤其用户使用大量在线数据时，在弱网和快速滑动的情况下，滑动过程中白块现象更明显。
  
 为了减少快速滑动过程中网络不好产生的白块，ScrollComponents内置了内容预取能力Prefetcher，支持动态自适应网络状态。通过提前下载图片或资源，确保资源在需要时立即显示，减少白块出现。动态预加载适用于数据请求耗时较长的场景，如滑动列表中包含大量图片资源。
  
 图8 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7dmK9xKKTO-EOz5Li7Z0Rg/zh-cn_image_0000002810585836.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/5TIHyADSRiuC3nFi35N7Gg/en-us_image_0000003600141392.gif)
  
   
 []()[]()
@@ -703,7 +531,7 @@ Image(this.fetchUrl)
   
 
 - 
-弱网: 使用ScrollComponents提供prefetch能力的白块率降低17%；
+弱网：使用ScrollComponents提供prefetch能力的白块率降低17%；
   
 
  
@@ -737,7 +565,7 @@ Image(this.fetchUrl)
  
 图9 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/UKoxitdFRr-FM9zypL9ekA/zh-cn_image_0000002810425856.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/EpjkmMq5SuqGlq9vxW6LnA/en-us_image_0000003600199934.gif)
  
   
 []()[]()
@@ -811,7 +639,7 @@ Refresh({ refreshing: $$this.isRefreshing }) {
  
 图10 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/x4vwVSWwQnqXXszVKsrw5Q/zh-cn_image_0000002810425850.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/2Fth858kTsS4yvzfCKeJ2w/en-us_image_0000003600081446.gif)
  
 核心代码参考如下：
  
@@ -843,9 +671,9 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
   });
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/VtpZMwXfS9a9zjQet7VK8A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_nZ_GknpRYqJCVZfPtSFqw/note_3.0-en-us.png) 
  
-FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#waterflowoptions对象说明)。
+FrameNode创建WaterFlow目前暂不支持设置footer和footerContent（参考[WaterFlowOptions对象说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#waterflowoptions对象说明)）。
   
 
  
@@ -857,7 +685,7 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](https:/
  
 图11 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/eFmDtkSYTguZ99G7S1rAZw/zh-cn_image_0000002810585844.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/mhDQmsf3SVex5v7zAZa9jQ/en-us_image_0000003600141393.gif)
  
 
 - 
@@ -880,34 +708,19 @@ Stack() {
 
 - 
 从数据源中删除目标数据，删除组件。
-         
+           
 ```TypeScript
- this.context.eventHub.on(CommonConstants.EVENT_REMOVE_ITEM, (blogItem: BlogData) => {
+this.context.eventHub.on(CommonConstants.EVENT_REMOVE_ITEM, (blogItem: BlogData) => {
 
-    let foundIndex =
-      this.dataArray.findIndex((value: BlogData) => JSON.stringify(value) ===
-      JSON.stringify(blogItem));
-    if (foundIndex !== CommonConstants.NOT_FOUND_INDEX) {
-      this.getUIContext().animateTo({ duration: 200 }, () => {
-        this.waterFlowView.nodeAdapter.deleteData(foundIndex);
-      });
-    }
-  });
-
-@Builder
-popUpBuilder(): void {
-  Row({ space: 2 }) {
-    Text($r('app.string.not_interested_button_text'));
+  let foundIndex =
+    this.dataArray.findIndex((value: BlogData) => JSON.stringify(value) ===
+    JSON.stringify(blogItem));
+  if (foundIndex !== CommonConstants.NOT_FOUND_INDEX) {
+    this.getUIContext().animateTo({ duration: 200 }, () => {
+      this.waterFlowView.nodeAdapter.deleteData(foundIndex);
+    });
   }
-  .width(100)
-  .height(50)
-  .padding(5)
-  .justifyContent(FlexAlign.Center)
-  .onClick(() => {
-    this.context.eventHub.emit(CommonConstants.EVENT_REMOVE_ITEM, this.blogItem);
-    this.showMenu = false;
-  });
-}
+});
 ```
   
 
@@ -924,7 +737,7 @@ popUpBuilder(): void {
  
 图12 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/axq1iOPnSni59qgx4N6gZQ/zh-cn_image_0000002810425830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/cwUC0M0eTR-1ruQcIwGmVA/en-us_image_0000003600199935.png)
  
   
 []()[]()
@@ -935,36 +748,9 @@ popUpBuilder(): void {
 
 - 
 设置多个SectionOptions。
-         
+           
 ```TypeScript
 @State sections: WaterFlowSections = new WaterFlowSections();
-
-oneColumnSection: SectionOptions = {
-  itemsCount: 3,
-  crossCount: 1,
-  columnsGap: 5,
-  rowsGap: 10,
-  margin: {
-    top: 8,
-    left: 0,
-    bottom: 8,
-    right: 0
-  },
-  onGetItemMainSizeByIndex: (index: number) => {
-    if (index === 1) {
-      return 100;
-    } else {
-      return 200;
-    }
-  }
-};
-twoColumnSection: SectionOptions = {
-  itemsCount: 2,
-  crossCount: 2,
-  onGetItemMainSizeByIndex: () => {
-    return 250;
-  }
-};
 ```
   
 
@@ -1040,7 +826,7 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller, sections: this.sectio
  
 图13 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ttb3PYDXSYKfubbdaY-6Qg/zh-cn_image_0000002838585763.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/jneiVk5sQXS0xGtlf2yeJw/en-us_image_0000003600081447.gif)
  
   
 []()[]()
@@ -1051,36 +837,9 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller, sections: this.sectio
 
 - 
 设置SectionOptions信息。
-         
+           
 ```TypeScript
 @State sections: WaterFlowSections = new WaterFlowSections();
-
-oneColumnSection: SectionOptions = {
-  itemsCount: 3,
-  crossCount: 1,
-  columnsGap: 5,
-  rowsGap: 10,
-  margin: {
-    top: 8,
-    left: 0,
-    bottom: 8,
-    right: 0
-  },
-  onGetItemMainSizeByIndex: (index: number) => {
-    if (index === 1) {
-      return 100;
-    } else {
-      return 200;
-    }
-  }
-};
-twoColumnSection: SectionOptions = {
-  itemsCount: 2,
-  crossCount: 2,
-  onGetItemMainSizeByIndex: () => {
-    return 250;
-  }
-};
 ```
   
 
@@ -1146,7 +905,7 @@ build() {
 []()[]()
 #### 瀑布流动态切换列数场景
 
-通过动态调整瀑布流的列数，应用能够实现在列表模式与瀑布流模式间的切换，或适应屏幕宽度的变化。WaterFlow视图是继承FrameNode，需要使用节点的[attribute](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#typedframenode12)属性修改WaterFlow的属性，具体代码参考如下：
+通过动态调整瀑布流的列数，应用能够实现在列表模式与瀑布流模式间的切换，或适应屏幕宽度的变化。WaterFlow视图是继承自FrameNode，需要使用节点的[attribute](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#typedframenode12)属性修改WaterFlow的属性，具体代码参考如下：
  
 ```TypeScript
 aboutToAppear(): void {
@@ -1197,7 +956,7 @@ initView(): void {
 []()[]()
 #### [h2]边缘渐隐效果
 
-通过[fadingEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#fadingedge14)实现了WaterFlow组件开启边缘渐隐效果，并通过fadingEdgeLength参数设置边缘渐隐长度。效果参考：[示例5设置边缘渐隐效果](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#示例5设置边缘渐隐效果)。
+通过[fadingEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#fadingedge14)实现WaterFlow组件开启边缘渐隐效果，并通过fadingEdgeLength参数设置边缘渐隐长度。效果参考：[示例5（设置边缘渐隐效果）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#示例5设置边缘渐隐效果)。
  
 ```TypeScript
 this.waterFlowView.setViewStyle({ scroller: this.scroller })
@@ -1218,7 +977,7 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
 []()[]()
 #### [h2]删除滑动错位效果
 
-在组件删除时添加动画效果[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)即可实现删除过渡效果。
+在组件删除时添加动画效果[animateTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)即可实现删除过渡效果。
  
 ```TypeScript
 this.context.eventHub.on(CommonConstants.EVENT_REMOVE_ITEM, (blogItem: BlogData) => {

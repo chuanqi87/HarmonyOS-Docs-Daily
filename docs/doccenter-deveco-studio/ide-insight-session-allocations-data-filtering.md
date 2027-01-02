@@ -25,7 +25,7 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 - Created & Released：详情区域展示当前框选时间段内分配已释放的内存。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/6n1rFEZcRRyf_R0ac1LkPg/zh-cn_image_0000002810592202.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/lZkzn4NIReKcRjMHwi8WkQ/zh-cn_image_0000002821823829.png)
  
  
 []()[]()
@@ -39,7 +39,7 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 - Native Library：详情区域按照对象的so库进行展示。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/-oGEfQI0Q6qXCZbhTkhr5A/zh-cn_image_0000002838712135.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/HYRf7IUpQcKH0rCAIhdnUg/zh-cn_image_0000002792863918.png)
  
  
 []()[]()
@@ -47,7 +47,7 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 
 非统计模式下，在All Heap & Anonymous VM泳道、All Heap泳道、All Anonymous VM泳道、System Resources泳道、Graphic Memory泳道的Allocations List区域，可以单击Click to choose选择要筛选的so库以过滤出与目标so库相关的数据：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/c1luOnKETuaqq8N3k2p-sg/zh-cn_image_0000002810432206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/uXUw1dpMSKeRCsi5nbHhtw/zh-cn_image_0000002793023870.png)
  
  
 []()[]()
@@ -55,7 +55,7 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 
 在All Heap & Anonymous VM泳道、All Heap泳道、All Anonymous VM泳道、System Resources泳道、Graphic Memory泳道的页签中， 根据界面提示信息输入需要搜索的项目，可定位到相关内容位置，使用搜索框的<、>按键可依次显示搜索结果的详细内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/BLan5hK7SSCv-7-FF7-CgQ/zh-cn_image_0000002838712137.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/IPXy3qUXS0mZm4qu6k070A/zh-cn_image_0000002792863922.png)
  
  
 []()[]()
@@ -71,7 +71,7 @@ Call Trees选择框包含两种过滤条件：
 - Hide System Libraries：隐藏内存分配栈中的系统堆栈。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_8R83YiiTu6WkwD1aaa9Ow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/mcgJhQokRhyTy85P4PLO4Q/note_3.0-zh-cn.png) 
 
 Category字段表示函数调用类型，将调用栈类型归类如下：
  
@@ -91,7 +91,7 @@ Category字段表示函数调用类型，将调用栈类型归类如下：
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/se2vhbRRTcyG3eVNd2wkzQ/zh-cn_image_0000002810592204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/96sIDThaSQqMivzzvo7Gpw/zh-cn_image_0000002821823821.png)
  
 Constraints选择框也包含了两种过滤条件：
  
@@ -101,12 +101,12 @@ Constraints选择框也包含了两种过滤条件：
 - Bytes：根据指定的内存申请大小过滤内存分配栈信息。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/ZJci0YXZSNSqPU19w2-drQ/zh-cn_image_0000002838592119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Dc2yIivySlS-YxPFTfXyFQ/zh-cn_image_0000002821743825.png)
  
 在Call Trees页签的More区域，单击Heaviest Stack旁的隐藏按钮可以单独控制是否显示More区域最大内存分配栈中的系统堆栈。System Resources泳道中不包含Bytes字段。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/d0wJrV9HS9-nf0WTBYtRzg/zh-cn_image_0000002838592117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/2u3OokEfQ9mbqGVpmc9Kig/zh-cn_image_0000002821743819.png)
  
 在Call Trees页签，可以通过底部的Flame Chart切换到火焰图视图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/aXH4JgJVTbOf4MDGQIpl9A/zh-cn_image_0000002810432208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/AvKfDgT0QEm6450Vtw5A0g/zh-cn_image_0000002821743817.png)

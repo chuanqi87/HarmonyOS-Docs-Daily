@@ -9,7 +9,7 @@
 
 贴片广告是一种在视频播放前、视频播放中或视频播放结束后插入的视频或图片广告。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/pwX_R7JlQImLI0lPwsZ5gA/zh-cn_image_0000002834388367.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/cAUuJ1RPR8-nv-43KghjBQ/zh-cn_image_0000002810367130.png)
  
   
 []()[]()

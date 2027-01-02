@@ -8,7 +8,7 @@ DevEco Studio提供了丰富的HarmonyOS应用/元服务调试能力，支持JS�
  
 HarmonyOS应用/元服务调试支持使用真机设备、模拟器、预览器调试。接下来以使用真机设备为例进行说明，详细的调试流程如下图所示。关于模拟器和预览器的调试请参考[使用模拟器运行应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-emulator)和[使用预览器调试应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-debug)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/uznlQHI-ROW6S4baXDHsWw/zh-cn_image_0000002838592071.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/fvJ3YAlpQWG90hczP8wIRQ/zh-cn_image_0000002792863092.png)
  
 
 - [配置签名信息](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing)：使用真机设备进行调试前需要对HAP进行签名。

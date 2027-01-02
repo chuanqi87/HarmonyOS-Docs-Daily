@@ -45,7 +45,7 @@
 
  | 断点  | 横向断点sm，纵向断点md  | 横向断点sm，纵向断点lg  | 横向断点md  | 横向断点lg 
   
- | UX图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/3_km6dpaTwiNrq0UgjuDiQ/zh-cn_image_0000002810491670.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/zxeYCo-hRMqJ6kYdxDsXmQ/zh-cn_image_0000002810651662.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/vbDSAfuyR7aIiIJFNwyEWg/zh-cn_image_0000002838651581.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/CrcDFyk8SyKB3AnK1Lqg3g/zh-cn_image_0000002838771603.png) 
+ | UX图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/oLyaPhdBRO-HVZJhwlACUQ/en-us_image_0000003600081776.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/BnQHQFAyTLCkZddA_kCsAw/en-us_image_0000003600141723.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/raHj7Ui-SqCe59Ml0LGung/en-us_image_0000003600201265.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/1SSpM82kS92AZNfqX_FAUw/en-us_image_0000003600081777.png) 
   
  
  
@@ -225,13 +225,13 @@ CameraPosition是相对的而不是固定的，例如Pura X外屏的相机。
 - 
 在折叠态时CameraPosition为CAMERA_POSITION_FRONT，效果图如下：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/k_UErjMaQQeqBXd_jCrFUQ/zh-cn_image_0000002810491672.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/7kzVLXv3SQ60xQBWDs5ebw/en-us_image_0000003600141724.png)
  
 
 - 
 在展开态时CameraPosition为CAMERA_POSITION_BACK，效果图如下：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/0RdDOo2CSMSyoGmic80bvw/zh-cn_image_0000002810651664.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/EEi15cp-QOyx2WDNjUXgRQ/en-us_image_0000003600201266.png)
  
 
   
@@ -325,7 +325,7 @@ getCamera(cameras: Array<camera.CameraDevice>, cameraPosition: camera.CameraPosi
 []()[]()
 #### 设置多设备上相机预览画面比例
 
-选择相机之后，需要通过[createPreviewOutput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createpreviewoutput12)创建预览输出对象，绑定至XComponent组件展示预览画面，实现流程可参考[拍照实践](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-shooting-case)。在开发多设备上相机预览画面时，需要通过参考[开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-camera#section14071032123213)避免压缩、拉伸、异常旋转的问题。
+选择相机之后，需要通过[createPreviewOutput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createpreviewoutput12)创建预览输出对象，绑定至XComponent组件展示预览画面，实现流程可参考[拍照实践(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-shooting-case)。在开发多设备上相机预览画面时，需要通过参考[开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-camera#section14071032123213)避免压缩、拉伸、异常旋转的问题。
  
 XComponent组件对应Surface区域的宽高比，取决于用户预览时设备的屏幕顺时针旋转角度。如果display.rotation为0°或180°，则Surface与相机预览流宽高比互为倒数；如果display.rotation为90°或270°，则Surface与相机预览流宽高比一致。
  
@@ -383,9 +383,9 @@ display.rotation=270
 
  | Pura X折叠态  | 手机/双折叠折叠态/三折叠F态/Pura X展开态  | 双折叠展开态/三折叠M态  | 三折叠G态  | 平板 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/2CYmF3--QJ2kba0SQLrAtA/zh-cn_image_0000002838651583.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/tMXDHh0kRiaMX0IC5vLpMg/zh-cn_image_0000002838771605.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/3a3bt4wkQEOPq4heJxhXZw/zh-cn_image_0000002810491674.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GvaIsy6wQsyvAkTK9Rmy1A/zh-cn_image_0000002810651666.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/cBY8bitbRIGKoIOnoCpUfQ/zh-cn_image_0000002838651585.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/FvdoufSUTRmZXS_SgYV10A/en-us_image_0000003600081778.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/wdtPYptJSKGQAptm2lex3g/en-us_image_0000003600141725.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/DicR0Dz6ReyK4tiWemC-UA/en-us_image_0000003600201267.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/iwe-UpdgQKeocZvum0srAw/en-us_image_0000003600081779.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/7YTUb5x6THWsAHP5Xi0lXA/en-us_image_0000003600141726.png) 
  
- | 页面不支持旋转  | 页面不支持旋转  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/RWYm2CFhSa-VzGNS2kpCIA/zh-cn_image_0000002838771607.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/k-CeXmkYRJ-ZeV8PVe0X3A/zh-cn_image_0000002810491676.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pIrCdPVbQe-rh2JCN177YA/zh-cn_image_0000002810651668.png) 
+ | 页面不支持旋转  | 页面不支持旋转  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/7zYljcvQSpWOEzPMVXzPWw/en-us_image_0000003600201268.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/L9BDbOMsSUa_ELJxeBaI7w/en-us_image_0000003600081780.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NCDimCkkQ6SYYY-gEf4fFQ/en-us_image_0000003600141727.png) 
   
  
  
@@ -469,7 +469,7 @@ export default class EntryAbility extends UIAbility {
         data.on('windowSizeChange', this.onWindowSizeChange);
         // ...
       }).catch((err: BusinessError) => {
-        hilog.error(0x0000, 'testTag', `Error occured, error code: ${err.code}, error message: ${err.message}`);
+        hilog.error(0x0000, 'testTag', `Error occurred, error code: ${err.code}, error message: ${err.message}`);
       })
     });
   }
@@ -563,7 +563,7 @@ capture(): void {
 
 悬停态对应折叠状态为FOLD_STATUS_HALF_FOLDED。在进入悬停态时，可以设计特殊的用户体验，UX效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5jXsNpQTQa-Av8cZDYDseQ/zh-cn_image_0000002838651587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/xgyOgttfQzC-6QAAp-bEHw/en-us_image_0000003600201269.png)
  
   
 []()[]()

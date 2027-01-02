@@ -11,7 +11,7 @@
  
 基于[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)录制格式化音频（C++）实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/OE6aQNBcTmqGNjWakizAmg/zh-cn_image_0000002810445410.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/zzd_0NZ8S0uawo0uyzlXxw/en-us_image_0000003600141451.gif)
  
 本文的主要内容如下：
  
@@ -29,7 +29,7 @@
  
 图1 录制状态变化示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/LLCIwPU0T-2V0GzIFmknTA/zh-cn_image_0000002838605307.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/k9_rPdH6Sjy-5ciV90hVTA/en-us_image_0000003600199993.jpg)
  
   
 []()[]()

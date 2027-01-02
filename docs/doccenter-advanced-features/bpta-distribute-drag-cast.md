@@ -22,12 +22,12 @@
  
 开发者可以根据实际需求，实现组件的拖入或拖出，即可接入跨设备拖拽。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/FPE-CoU8SGKVNhrzHJap0g/zh-cn_image_0000002838587051.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/DzloIACETMuwnQdl8-t9Ew/en-us_image_0000003600141906.gif)
   
 []()[]()
 #### 运作机制
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lxQcCw-SThmnHQnX87vIuQ/zh-cn_image_0000002810587132.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/l9ez_wGKSfSUJhR6vPpGJw/en-us_image_0000003600201448.png)
  
 
 - 

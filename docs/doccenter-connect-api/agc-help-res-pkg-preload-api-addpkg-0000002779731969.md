@@ -144,7 +144,7 @@ addPackageVersionReq
    | 
 M
    | 
-[GWOpAddPackageVersionReq](#ZH-CN_TOPIC_0000002793453563__zh-cn_topic_0000002328396224_li44600132913)
+[GWOpAddPackageVersionReq](#ZH-CN_TOPIC_0000002806531788__zh-cn_topic_0000002328396224_li44600132913)
    | 
 新增资源包版本请求体。
   
@@ -170,7 +170,7 @@ resourceVersion
    | 
 O
    | 
-[GWOpPackageVersion](#ZH-CN_TOPIC_0000002793453563__zh-cn_topic_0000002328396224_li473116351793)
+[GWOpPackageVersion](#ZH-CN_TOPIC_0000002806531788__zh-cn_topic_0000002328396224_li473116351793)
    | 
 资源包版本信息。
   
@@ -222,6 +222,24 @@ Int
   
  
  | 
+minDownloadVersion
+   | 
+O
+   | 
+String
+   | 
+为了提升CDN资源利用率，开发者可以限制下载游戏资源包的游戏版本。
+ 
+请填写app.json5配置文件中的versionCode字段值。app.json5配置文件介绍请参见[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)。
+ 
+若设备上已安装的游戏版本低于指定的端侧最小版本号，则无法下载游戏资源包。
+ 
+若未填写端侧最小版本号，所有游戏版本均可下载游戏资源包。
+ 
+游戏版本的取值范围[1, 64]。
+  
+ 
+ | 
 startTime
    | 
 M
@@ -252,7 +270,7 @@ Long
 #### 请求示例
 
 ```screen
-POST games-background-assets-service/v1/open/dev/1******7/package-versions HTTP/1.1
+POST games-background-assets-service/v1/open-gw/dev/1******7/package-versions HTTP/1.1
 Host: connect-api.cloud.huawei.com
 client_id: 41******68
 Content-Type: application/json
@@ -262,8 +280,9 @@ Authorization: Bearer ******
       "packageName": "com.abc.test",
       "appId": "12345678",
       "version": 99,       
+      "minDownloadVersion": "2",
       "startTime": 1752595200000,
-      "endTime": 1752699999999,      
+      "endTime": 1752699999999     
     }
   }
 ```
@@ -289,7 +308,7 @@ ret
    | 
 M
    | 
-[GbasRet](#ZH-CN_TOPIC_0000002793453563__zh-cn_topic_0000002328396224_li1750915382310)
+[GbasRet](#ZH-CN_TOPIC_0000002806531788__zh-cn_topic_0000002328396224_li1750915382310)
    | 
 包含返回码及描述信息的JSON字符串，格式为{"code":retcode, "msg": "description"}，retcode为返回码，description为返回码描述信息。
   
@@ -299,7 +318,7 @@ data
    | 
 O
    | 
-[GWOpPackageVersionRspData](#ZH-CN_TOPIC_0000002793453563__zh-cn_topic_0000002328396224_li136119818127)
+[GWOpPackageVersionRspData](#ZH-CN_TOPIC_0000002806531788__zh-cn_topic_0000002328396224_li136119818127)
    | 
 响应数据。
   
@@ -401,6 +420,7 @@ public static JSONObject addPkgVersion(String domain, String clientId, String to
     resourceVersion.put("packageName", "com.abc.test");
     resourceVersion.put("appId", "12345678");
     resourceVersion.put("version", 99);
+    resourceVersion.put("minDownloadVersion", "2");
     resourceVersion.put("startTime", 1752595200000);
     resourceVersion.put("endTime", 1752699999999);
     StringEntity entity = new StringEntity(resourceVersion.toString(), Charset.forName("UTF-8"));

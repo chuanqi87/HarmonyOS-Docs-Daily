@@ -19,7 +19,7 @@ DevEco Studio支持通过以下两种方式导入其他工程下的模块：
 - 在菜单栏单击File > New > Import... > Import Module。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/vkK3AU-aQJ6bzSNOrieuqw/zh-cn_image_0000002838712175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/APojU8nBSHORwSpsBulexQ/zh-cn_image_0000002821822977.png)
  
 
 
@@ -29,7 +29,7 @@ DevEco Studio支持通过以下两种方式导入其他工程下的模块：
 
 在指定路径下，选择导入的模块，单击OK。导入的模块可以为文件夹，也可以为zip格式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/MTNSb9AvR36KKSmNkJilPg/zh-cn_image_0000002838592157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/seaV8gqHRg-7cmX4tdJOiA/zh-cn_image_0000002793023030.png)
  
 
 
@@ -42,4 +42,4 @@ DevEco Studio支持通过以下两种方式导入其他工程下的模块：
  
 在工程级build-profile.json5文件中，如下图所示在modules > srcPath字段下配置工程外模块的相对路径，即可引用模块相关信息，不会将模块代码完全复制至本工程中。当前支持引用其他工程下的HAR和HSP模块。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/S7g9ImQqQDOvSR-ZtwqV0w/zh-cn_image_0000002810592240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/BBVXHVcJQuST_9nAmvRm1A/zh-cn_image_0000002793023026.png)

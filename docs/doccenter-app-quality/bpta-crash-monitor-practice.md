@@ -71,7 +71,7 @@ HarmonyOS开发者中心崩溃服务（[业务介绍](https://developer.huawei.c
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/mN6g9OfTQ_O5MXK-P6nVIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/oLy_xwZoT0eVBv5mPwgYhw/note_3.0-en-us.png) 
  
 在语言层面，二者都支持ArkTS和C/C++的运行时崩溃监测，针对C/C++的崩溃故障问题，可参考[CppCrash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way)。
   
@@ -85,7 +85,7 @@ HarmonyOS开发者中心崩溃服务（[业务介绍](https://developer.huawei.c
 []()[]()
 #### HiAppEvent简介
 
-HiAppEvent 是一种系统层面的事件打点机制，为应用开发者提供故障信息、统计信息、安全信息和用户行为信息的记录功能，帮助开发者分析应用运行情况，支持访问数、用户活跃数量、操作习惯等关键因素的统计分析。
+HiAppEvent是一种系统层面的事件打点机制，为应用开发者提供故障信息、统计信息、安全信息和用户行为信息的记录功能，帮助开发者分析应用运行情况，支持访问数、用户活跃数量、操作习惯等关键因素的统计分析。
  
 HiAppEvent的接口设计由系统决定回调时机。在回调执行时，开发者可以获取已订阅事件的结构化数据。
  
@@ -97,27 +97,27 @@ HiAppEvent的接口设计由系统决定回调时机。在回调执行时，开�
  
 
 - 
-APP_CRASH 应用崩溃事件
+APP_CRASH应用崩溃事件
   
 
 - 
-APP_FREEZE 应用卡死事件
+APP_FREEZE应用卡死事件
   
 
 - 
-RESOURCE_OVERLIMIT 应用资源泄露事件
+RESOURCE_OVERLIMIT应用资源泄露事件
   
 
 - 
-ADDRESS_SANITIZER 应用踩内存事件
+ADDRESS_SANITIZER应用踩内存事件
   
 
 - 
-MAIN_THREAD_JANK 应用主线程超时事件
+MAIN_THREAD_JANK应用主线程超时事件
   
 
  
-目前HiAppEvent在这些问题上都具备相应的事件记录能力，更多事件选型参考[hiAppEvent.event()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent#hiappeventevent)。通过订阅相关事件，可以获取相应日志，进行问题定位分析。
+目前HiAppEvent在这些问题上都具备相应的事件记录能力，更多事件选型参考[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent#hiappeventevent)。通过订阅相关事件，可以获取相应日志，进行问题定位分析。
  
 本文重点介绍崩溃故障场景，具体是指在应用发生APP_CRASH或APP_FREEZE后，监听并处理相应的崩溃信息。
  
@@ -127,7 +127,7 @@ MAIN_THREAD_JANK 应用主线程超时事件
 []()[]()
 #### [h2]详细步骤
 
-HiAppEvent订阅崩溃事件的开发流程可分别参考[订阅崩溃事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events-arkts)与[订阅系统崩溃事件（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events-ndk)。
+HiAppEvent订阅崩溃事件的开发流程可分别参考[订阅崩溃事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events-arkts)与[订阅崩溃事件（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events-ndk)。
  
   
 []()[]()
@@ -155,11 +155,11 @@ HarmonyOS开发者中心崩溃服务的开发使用流程如下：
   
 
 - 
-项目是HarmonyOS开发者中心资源的组织实体，开发者可以将一个应用的不同平台版本添加到同一个项目中。登录HarmonyOS开发者中心后，在”我的项目”中点击”添加项目”。可参考[创建项目-操作步骤](https://developer.huawei.com/consumer/cn/doc/app/agc-help-createproject-0000001100334664#section1734611188612)。
+项目是HarmonyOS开发者中心资源的组织实体，开发者可以将一个应用的不同平台版本添加到同一个项目中。登录HarmonyOS开发者中心后，在“我的项目”中点击“添加项目”。可参考[操作步骤](https://developer.huawei.com/consumer/cn/doc/app/agc-help-createproject-0000001100334664#section1734611188612)。
   
 
 - 
-要使用HarmonyOS开发者中心提供的各类服务，还需要创建应用，在已创建的项目页面中点击”添加应用”，注意应用包名要与DevEco Studio项目中包名一致。具体可参考[创建HarmonyOS应用/元服务](https://developer.huawei.com/consumer/cn/doc/app/agc-help-createharmonyapp-0000001945392297)。
+要使用HarmonyOS开发者中心提供的各类服务，还需要创建应用，在已创建的项目页面中点击“添加应用”，注意应用包名要与DevEco Studio项目中包名一致。具体可参考[创建HarmonyOS应用/元服务](https://developer.huawei.com/consumer/cn/doc/app/agc-help-createharmonyapp-0000001945392297)。
   
 
  
@@ -171,7 +171,7 @@ HarmonyOS开发者中心崩溃服务的开发使用流程如下：
   
 
 - 
-选择“质量 > APMS > 异常管理”，进入异常管理页面，点击"立即开通"。
+选择“质量 > APMS > 异常管理”，进入异常管理页面，点击“立即开通”。
   
 
  
@@ -218,6 +218,6 @@ let result:object = JSON.parse(test);
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/IRGAW2qNQniON64BEn1DbA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/lAghOZswSGidh6UefvFvIA/note_3.0-en-us.png) 
  
 运行在HarmonyOS ROM版本 ≥ 3.0.0.25的ArkTS应用无需集成SDK，创建应用并开通服务即可。

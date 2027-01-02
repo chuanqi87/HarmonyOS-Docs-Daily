@@ -11,7 +11,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
  
 本文是音频播放系列文章的第4篇，实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/kbts70nJR7GI8grskS9y5w/zh-cn_image_0000002838605297.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/TtGBVpbvQ2aYDgBpDwydLg/zh-cn_image_0000002838725303.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/DVNNYqvUTNqf6ThhVUUSWg/zh-cn_image_0000002810605380.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/f5zv6uxPSE2YuDpbrjb31A/en-us_image_0000003600141444.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/cKssY9qWTSePQR41jlPQ5w/en-us_image_0000003600199986.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/yB_Lk9J4So6v2GxKtM_3QA/en-us_image_0000003600199990.gif)
  
   
 []()[]()
@@ -50,7 +50,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 #### [h2]场景描述
 
 通过[avplayer.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avplayer-h)中的接口实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/qoc19la5RaGcHOXcUjHUsA/zh-cn_image_0000002810445402.gif)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/mRztxiUzR8GinAx7UC21ew/en-us_image_0000003600141445.gif)
   
 []()[]()
 #### [h2]实现原理
@@ -67,7 +67,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 - 
 使用[OH_AVPlayer_SetOnInfoCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avplayer-h#oh_avplayer_setoninfocallback)接口注册状态变化的回调，对状态变化做出响应。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/gjpFZpWgSyO4uWFao-2rtw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eiY0Rqx3SKiKjUd7bGA4Jw/caution_3.0-en-us.png) 
  
 因为AVPlayer播放器的接口是否能正常执行和当前的播放器状态有必然联系，建议开发者务必使用[OH_AVPlayer_SetOnInfoCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avplayer-h#oh_avplayer_setoninfocallback)接口注册状态变化的回调获取当前状态，保证在正确的状态下执行对应操作。以免发生异常，影响开发效率。
   
@@ -89,7 +89,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 - 
 执行[OH_AVPlayer_Play()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avplayer-h#oh_avplayer_play)接口，播放音频资源。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/yqTm83sQSHGafaQHz82WPQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/bVGtkYHbROexWJcz5-agWw/caution_3.0-en-us.png) 
  
 第4步设置完url、fdSrc等属性后，播放器并不是立刻进入initialized状态；第5步执行完[OH_AVPlayer_Prepare()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avplayer-h#oh_avplayer_prepare)接口后，播放器也不是立刻进入prepared状态，这些操作都需在[OH_AVPlayer_SetOnInfoCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avplayer-h#oh_avplayer_setoninfocallback)接口注册状态变化的回调中，监听到播放器成功触发至目标状态后，才能执行下一步的操作，否则接口会执行异常。
   
@@ -358,7 +358,7 @@ void AVPlayer::ReleasePlayer() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/PBuY-67CR-m_wh6xZZpxqQ/zh-cn_image_0000002838725303.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/_sl_lzirQcyndGv1FrPjCg/en-us_image_0000003600199986.gif)
  
   
 []()[]()
@@ -397,7 +397,7 @@ void AVPlayer::SeekPlaySong(uint32_t timeStamp) {
 
 通过界面按钮快捷切换音频播放静音状态，实现一键开启或关闭静音。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/fMvtdLwsQ_aA-UgNXjlp_g/zh-cn_image_0000002838605299.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/rFn14r26SHi-6eU-dglBaQ/en-us_image_0000003600199987.gif)
  
   
 []()[]()
@@ -438,7 +438,7 @@ void AVPlayer::SetSilentMode(bool isSilentMode) {
 
 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/1PjgEV7FTgSwRlSuu7GKqA/zh-cn_image_0000002838725305.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/AuX4HLztRN2wZPws3h-GFw/en-us_image_0000003600081499.gif)
  
   
 []()[]()
@@ -484,9 +484,7 @@ if (ret != AV_ERR_OK) {
 
 - 
 使用[OH_AVPlayer_SetFDSource()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avplayer-h#oh_avplayer_setfdsource)接口设置播放资源。
-  
-
- 
+     
 ```CPP
 void AVPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t songFileOffset) {
     if (ohAVPlayer == nullptr) {
@@ -527,6 +525,8 @@ void AVPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t son
                 songFd, songFileSize, songFileOffset);
 }
 ```
+  
+
  
   
 []()[]()
@@ -538,7 +538,7 @@ void AVPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t son
 
 滑动倍速调节面板调节播放速度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ZUgykgBJTpS53dwzy3Agew/zh-cn_image_0000002810605380.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/C72gOm1zSFy5FpmxSmBo_A/en-us_image_0000003600199990.gif)
  
   
 []()[]()
@@ -613,7 +613,7 @@ void AVPlayer::SetPlayingSpeed(float speed) {
 
 滑动音量调节面板调节播放音量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/KI_JX9gkSmm4IqSnvCBJaw/zh-cn_image_0000002810605382.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/4WTUZjOATtmwZVcl0Z5SSA/en-us_image_0000003600141446.gif)
  
   
 []()[]()

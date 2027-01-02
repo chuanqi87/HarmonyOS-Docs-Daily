@@ -20,4 +20,4 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/-BHiXgE6SNK-iLsTKVVVcQ/zh-cn_image_0000002810429784.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ptZ2RyuZTgmbGTlQJB5SRA/zh-cn_image_0000002793021994.gif)

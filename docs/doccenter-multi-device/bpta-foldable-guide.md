@@ -12,7 +12,7 @@
   
 
 - 
-具有特殊的折叠状态和交互事件。包含三种状态：折叠态，展开态和悬停态。
+具有特殊的折叠状态和交互事件。包含三种状态：折叠态、展开态和悬停态。
   
 
 - 展开态：双折叠完全展开后的形态。有更大的屏幕尺寸，可充分显示应用内容。
@@ -34,11 +34,11 @@
 
  | 产品名称  | 示意图 
   
- | Mate X系列  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/0LxiXEVCSi2luiDIfj3Wqw/zh-cn_image_0000002838651031.png) 
+ | Mate X系列  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Ebc6T9p5TrCNoXaHfVx-Zg/en-us_image_0000003600081791.png) 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/noFKVGasQ6O36mbaAnJFVg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/O2F7sGmeRweUlssWEotluQ/note_3.0-en-us.png) 
  
 本文聚焦于双折叠应用的体验提升开发指导。如需多设备开发的基础通用能力指导，请参考“[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)”系列文章。
   
@@ -59,7 +59,7 @@
 
  | 屏幕旋转角度(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
- | 折叠态示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/VNHd3z-DSRic9-c1xksxjw/zh-cn_image_0000002838771043.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/dzr8bh9_TS-tm8J5qr4e6w/zh-cn_image_0000002810651114.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/JDwkTinkRbumy3g4yWWfAQ/zh-cn_image_0000002810491112.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Uh6VfzkZQ-SVTsSRFNlwRg/zh-cn_image_0000002838651033.png) 
+ | 折叠态示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/VkixhHjpReWzEyt915fB6Q/en-us_image_0000003600141738.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Jl1oC2ozRR-JhEzYSpD1WA/en-us_image_0000003600201280.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/i7wmzDoOSwWurva43Bsy5A/en-us_image_0000003600081792.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/VYXXipWcS2aauO9JZbcQMA/en-us_image_0000003600141739.png) 
  
  | 屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10))  | 竖屏PORTRAIT  | 横屏LANDSCAPE  | 反向竖屏PORTRAIT_INVERTED  | 反向横屏LANDSCAPE_INVERTED 
  
@@ -79,7 +79,7 @@
 
  | 屏幕旋转角度(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
- | 展开态示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/I5wk2ydpSHyWU6D3NiaMbw/zh-cn_image_0000002838771045.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Wy8MjPKmQNODjC2y4I87UQ/zh-cn_image_0000002810651116.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/hIVRgwmBSXKhlLqVj2mM6w/zh-cn_image_0000002810491114.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/NlUqcvkvRfCVZmZ7A6FTZA/zh-cn_image_0000002838651035.png) 
+ | 展开态示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pqRsh_6wRpaJ8xMI0xOKrQ/en-us_image_0000003600201281.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/k_NckWY2Q6WefccUOABq3w/en-us_image_0000003600081793.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/6qlKhGKNRPSEmMGq8gp-2A/en-us_image_0000003600141740.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/JIVAVfCvTkuJh4uYXb9dQw/en-us_image_0000003600201282.png) 
  
  | 屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10))  | 竖屏PORTRAIT  | 横屏LANDSCAPE  | 反向竖屏PORTRAIT_INVERTED  | 反向横屏LANDSCAPE_INVERTED 
  
@@ -93,7 +93,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/iJVqFgFoQzCC3RUvp3wllg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/IdJy_5lcRsqxcn3VewYgrA/note_3.0-en-us.png) 
  
 
 - 
@@ -123,7 +123,7 @@
 
  | 屏幕旋转角度(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
- | 折叠态示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/af3TxqhrSP-6uTCD1ieimA/zh-cn_image_0000002838771047.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/EBYKw40cSsaI4LPKOVqQ-w/zh-cn_image_0000002810651118.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/9W6l6xJtSayjCA1RuU-H7w/zh-cn_image_0000002810491116.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/MRYI3BxuQL6HbwZAKkxKaA/zh-cn_image_0000002838651039.png) 
+ | 折叠态示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Ts23OhWJT-2BxlN1-6SDsA/en-us_image_0000003600081794.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ap6zzww1TiatNMXCQMgkjA/en-us_image_0000003600141741.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/SNwpooncTPekV78Wjm4iQg/en-us_image_0000003600201283.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/-Tqmo8jqTTKwqf7B9FrlBg/en-us_image_0000003600081795.png) 
  
  | 后置相机镜头角度  | 90度  | 90度  | 90度  | 90度 
  
@@ -141,7 +141,7 @@
 
  | 屏幕旋转角度(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
- | 展开态示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/k_FxQorGS2iqTl6g99SQag/zh-cn_image_0000002838771049.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hO0tVOv8QV6ccU7Gio6KgQ/zh-cn_image_0000002810651120.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/5eZrPNh9R7G8GC_fTzV_fg/zh-cn_image_0000002810491118.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/_cJipJzwS8unyWViHmi4Zg/zh-cn_image_0000002838651041.png) 
+ | 展开态示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/UdJLL7jwRk6pgR8AqgEYbg/en-us_image_0000003600141742.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/rKODZCt5Q0qjSNVAHP9r6Q/en-us_image_0000003600201284.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/CyPtID5tQZKzZQCc_Umy0g/en-us_image_0000003600081796.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/djPTM0haRIq41iLyKzEFtA/en-us_image_0000003600141743.png) 
  
  | 后置相机镜头角度  | 90度  | 90度  | 90度  | 90度 
  
@@ -153,7 +153,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/-GwcWpp7Tf-QlOtjo_UI-g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/B6rBEr8GSn6q8qp01h4qQA/note_3.0-en-us.png) 
  
 
 - 
@@ -179,7 +179,7 @@
 
  |    | 折叠态  | 悬停态  | 展开态 
   
- | 示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/UDoOdXffSEy7Mk6RZVIg1w/zh-cn_image_0000002838771051.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/YPIJumfuTgOlTGEYxAlHVg/zh-cn_image_0000002810651122.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/a-5R7XHOSiWcaNggIzn-cA/zh-cn_image_0000002810491120.png) 
+ | 示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ePjbxJe0SNykpJLcLsrxvg/en-us_image_0000003600201285.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/7ibgfqTbRw2uhTZ9ZEXrDA/en-us_image_0000003600081797.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/PSF_gbQFQYqVORIgSUiMgg/en-us_image_0000003600141744.png) 
  
  | isFoldable  | true  | true  | true 
  
@@ -213,9 +213,9 @@
 
  | 产品名称  | 示意图 
   
- | Pocket系列  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6jLNpRmPTwuGYKKD9lFztg/zh-cn_image_0000002838651043.png) 
+ | Pocket系列  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/hm1R4ExWQuynj9EUKHejuw/en-us_image_0000003600201286.png) 
  
- | Nova Flip系列  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/UbboEi9zSEyI8bhOOvemSg/zh-cn_image_0000002838771053.png) 
+ | Nova Flip系列  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/iX0RloW5QD-2Zp2b0h0-sw/en-us_image_0000003600081798.png) 
   
  
  
@@ -227,7 +227,7 @@
 
  |    | 折叠态  | 悬停态  | 展开态 
   
- | 示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/bOMW7pNSTaG8fm_Mdl3sdg/zh-cn_image_0000002810651124.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ZcCRz8u3Rs6c8Sq2Je2pOQ/zh-cn_image_0000002810491122.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/WUPH7yvGSGCcyT8czoMpsA/zh-cn_image_0000002838651045.png) 
+ | 示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/OH0s0_yMQganHYVP5gFyNg/en-us_image_0000003600141745.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/bjJqLsi_R9qrBmavOPNxgg/en-us_image_0000003600201287.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Yw5uQwmjQASaT-heR5H4IA/en-us_image_0000003600081799.png) 
  
  | isFoldable  | false  | false  | false 
  
@@ -235,9 +235,9 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/sl2cYmrZQreHtdq_NH4Iew/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/f29z4NMOQweW0s6NROY4dA/note_3.0-en-us.png) 
  
-小折叠折叠态外屏屏幕较小，外屏的开发与ArKTS卡片开发一致，实现可参考[ArkTS卡片开发（推荐）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui)，需要注意将form_config.json配置文件中的supportShapes字段设置为“circle”。卡片的设计标准可参考[服务卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/system-features-service-widget-0000002087671904)。
+小折叠折叠态外屏尺寸较小，外屏的开发与ArKTS卡片开发一致，实现可参考[ArkTS卡片开发（推荐）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui)，需要注意将form_config.json配置文件中的supportShapes字段设置为“circle”。卡片的设计标准可参考[服务卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/system-features-service-widget-0000002087671904)。
   
 
  
@@ -253,9 +253,9 @@
  
 
 - 
-智感握姿：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，自适应调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
+智感握姿：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，适应性调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qhuTLRMtR-2NKN31xcMrBw/zh-cn_image_0000002838771055.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/1UuQ54wmSqCp0WuGhkhKvg/en-us_image_0000003600141746.png)
   
 通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
   
@@ -263,7 +263,7 @@
 - 
 跟手弹框：为了减少用户操作路径过长的情况，在折叠态和展开态可通过跟手弹框进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/NTTTf-wsTkyYyXbsZoIvhw/zh-cn_image_0000002810651126.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/z_y7f1jDTtOxfW3leh4THQ/en-us_image_0000003600201288.png)
   
 构建UI布局时，可通过条件表达式判断：当横向断点为sm时，使用普通居中弹框；否则，使用跟手弹框[PopoverDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-dialog#popoverdialog14)，提升大屏设备的操作效率。
   
@@ -271,9 +271,9 @@
 - 
 跟手半模态：在折叠态，半模态窗口通常从屏幕底部弹出；在展开态，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Ja5hryf9QuytkzPNsMLfIw/zh-cn_image_0000002810491124.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/JHJ-tu21S2qaka-JKCF_ng/en-us_image_0000003600081800.png)
   
-使用[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType枚举说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手半模态弹窗。
+使用[bindSheet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)方法绑定半模态转场时，设置半模态属性preferType为[SheetType枚举说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手半模态弹窗。
   
 
  
@@ -283,7 +283,7 @@
 
 双折叠展开态时可切换至悬停态。悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。悬停态的实现方案可参考[折叠屏悬停态](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-folded-hover)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/bhMcjDouTbugE8XzQWdNCw/zh-cn_image_0000002838651047.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/4xpmaNTwTV61TkfE3tOZoQ/en-us_image_0000003600141747.png)
  
   
 []()[]()
@@ -297,15 +297,15 @@
 
 在双折叠设备上，可以借助[HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件的[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#barfloatingstyle)属性实现悬浮导航栏，可适配各类形态切换场景，充分释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，适配展开态的分区操作，同时保障折叠态和展开态下交互逻辑统一，降低用户切换成本，有效提升操作效率与使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/c3TPnteoR3aoG5OVVYQkGg/zh-cn_image_0000002838771057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/uo9noc-iSBKkr-sXgqr05Q/en-us_image_0000003600201289.png)
  
   
 []()[]()
-#### [h2]视频自适应沉浸
+#### [h2]视频适应性沉浸
 
-双折叠设备可以切换折叠态和展开态，且窗口模式可以转换分屏、悬浮窗，为避免视频播放画面在形态切换时出现拉伸、裁剪、显示比例错乱等问题，可采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，充分利用大屏开阔视野，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-diff#section1452572513130)章节。
+双折叠设备可以切换折叠态和展开态，窗口模式可以切换为分屏、悬浮窗，为避免视频播放画面在形态切换时出现拉伸、裁剪、显示比例错乱等问题，可采用适应性沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，充分利用大屏开阔视野，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-diff#section1452572513130)章节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/9mlDIze4Ta2TQz5hZaVVPg/zh-cn_image_0000002810651128.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/NdhCIMbfSaO0GxBvlMewmg/en-us_image_0000003600081801.gif)
  
   
 []()[]()
@@ -313,7 +313,7 @@
 
 [全景多窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-intro#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。双折叠可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Ljg7skrHTl-ljaZf8VVeGQ/zh-cn_image_0000002810491126.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/AnOIuj8qSrW20zmxPtkLvg/en-us_image_0000003600141748.png)
  
   
 []()[]()
@@ -327,7 +327,7 @@
  
 问题描述：在双折叠展开态启动应用时，应用的启动页面未铺满整个屏幕，出现白屏区域或者启动页面被截断。
  
-解决方案：应用需要[配置增强启动页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/launch-page-config#配置增强启动页)，配置后启动页面中的背景、图片和图标等资源能根据窗口大小自适应填充，保证启动页面在不同设备形态上正常显示，配置中各标签的说明可参考[startWindow标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#startwindow标签)。
+解决方案：应用需要[配置增强启动页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/launch-page-config#配置增强启动页)，配置后启动页面中的背景、图片和图标等资源能根据窗口大小适应性填充，保证启动页面在不同设备形态上正常显示，配置中各标签的说明可参考[startWindow标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#startwindow标签)。
  
 如何实现不同折叠状态下的页面布局
  

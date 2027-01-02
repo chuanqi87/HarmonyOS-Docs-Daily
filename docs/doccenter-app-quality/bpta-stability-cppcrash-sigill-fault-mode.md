@@ -119,7 +119,7 @@ ILL_ILLOPC
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/aiFRzwBKRIyiHeUYlP_E-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/e4XHGma0RYuB9YO4_uFlbQ/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   
@@ -222,7 +222,7 @@ napi_value TriggerUD2Instruction(napi_env env, napi_callback_info info)
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/HAzKOBNFTyGbT76ELKF0vg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/htvRNee1TJClDBMs2e7bfQ/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   

@@ -59,7 +59,7 @@ ArkTS对象内存泄漏，通常会带来以下影响：
 
 为帮助开发人员快速定位ArkTS对象内存泄漏问题，HarmonyOS提供了JS泄漏检测能力（[@ohos.hiviewdfx.jsLeakWatcher（ArkTS泄漏检测）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-jsleakwatcher)），开发者可轻松接入该API，实现对系统内具有生命周期的ArkTS组件对象定期执行泄漏自检测。当检测到ArkTS组件对象有内存泄漏时，会立即将泄漏对象记录到文件。
  
-开发者可将生成的泄漏信息文件（包括rawheap文件和jsleaklist文件，详细参考[生成文件类型介绍](#生成文件类型介绍)）导入IDE（DevEco Studio 6.0.0起均支持），进行关联分析。通过泄漏对象列表中的泄漏对象直接跳转到引用链，加速找到持有该泄漏对象的根GC_ROOT，提升泄漏问题闭环效率，降低定界定位成本。
+开发者可将生成的泄漏信息文件（包括rawheap文件和jsleaklist文件，详细参考[生成文件类型介绍](#生成文件类型介绍)）导入DevEco Studio（6.0.0起支持），进行关联分析。通过泄漏对象列表中的泄漏对象直接跳转到引用链，加速找到持有该泄漏对象的根GC_ROOT，提升泄漏问题闭环效率，降低定界定位成本。
  
 [@ohos.hiviewdfx.jsLeakWatcher（ArkTS泄漏检测）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-jsleakwatcher)提供了清晰、易用的ArkTS接口，主要功能如下：
  
@@ -71,7 +71,7 @@ ArkTS对象内存泄漏，通常会带来以下影响：
 - 
 当执行完垃圾回收操作后，若框架检测到仍有未被回收的ArkTS对象，则立即生成此刻的ArkTS堆快照（rawheap）文件及泄漏对象列表（jsleaklist）文件，并存放在应用沙箱内。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/OxLFW-1YQrSkbet9ImoedA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Qbu-XDE8Rx6tbjfD3GoflQ/note_3.0-en-us.png) 
  
 存在内存泄漏的ArkTS对象通常是因为使用后未解除其引用关系，导致垃圾回收器无法将其识别为垃圾并回收。
   
@@ -83,7 +83,7 @@ Native层强引用该对象：在Node-API中对ArkTS对象创建了持久化强�
   
 
 - 
-闭包捕获： 内部函数持有对外部作用域ArkTS对象的引用，即使外部作用域已退出。
+闭包捕获：内部函数持有对外部作用域ArkTS对象的引用，即使外部作用域已退出。
   
 
 - 
@@ -101,7 +101,7 @@ Native层强引用该对象：在Node-API中对ArkTS对象创建了持久化强�
 
 
 - 
-应用在启动后调用enableLeakWatcher()接口（接口定义参考文档：[jsLeakWatcher.enableLeakWatcher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-jsleakwatcher#jsleakwatcherenableleakwatcher20)）开启ArkTS泄漏检测功能。
+应用在启动后调用enableLeakWatcher()接口（接口定义参考文档：[jsLeakWatcher.enableLeakWatcher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-jsleakwatcher#jsleakwatcherenableleakwatcher20)接口）开启ArkTS泄漏检测功能。
   
 
 - 
@@ -111,15 +111,15 @@ a. 创建FinalizationRegistry对象，用于监控系统内具有生命周期的
  
 添加异步定时GC任务，每90秒执行一次FullGC操作，尝试回收当前所有不可达ArkTS对象；同时添加定时dump任务，FullGC执行5秒后执行一次泄漏检测。
  
-b. 尝试去解除引用（参考[dispose()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#dispose12)）的组件对象会被记录在列表list1。当组件对象生命周期结束时，FinalizationRegistry对象会通过a步骤注册的回调函数上报销毁组件对象，并将其记录在列表list2；list1与list2的差集（对应下图LeakObjMap）会记录到泄漏对象列表jsleaklist文件，最终会随ArkTS堆快照（rawheap）文件一起落盘至应用沙箱。
+b. 尝试去解除引用（参考[dispose()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#dispose12)接口）的组件对象会被记录在列表list1。当组件对象生命周期结束时，FinalizationRegistry对象会通过a步骤注册的回调函数上报销毁组件对象，并将其记录在列表list2；list1与list2的差集（对应下图LeakObjMap）会记录到泄漏对象列表jsleaklist文件，最终会随ArkTS堆快照（rawheap）文件一起落盘至应用沙箱。
   
 
 - 
-应用在退出时调用enableLeakWatcher接口关闭ArkTS泄漏检测功能。
+应用在退出时调用enableLeakWatcher()接口关闭ArkTS泄漏检测功能。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ppUj0PUMSBmzkyf5i4j8Pg/zh-cn_image_0000002838552827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/PWSSE9bSQ-Cg9y_t-9tZ7g/en-us_image_0000003600142194.png)
  
   
 []()[]()
@@ -131,7 +131,7 @@ b. 尝试去解除引用（参考[dispose()](https://developer.huawei.com/consum
   
  | rawheap  | 记录了抓快照时所有无法被回收的ArkTS对象信息，包括泄漏对象和GC_ROOT可达对象。快照内容包括ArkTS对象的[节点属性与引用链](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-js-memleak-detection#节点属性与引用链)，包括对象类型、涉及的代码行等。 
  
- | jsleaklist  | 统计无法回收的ArkTS泄漏对象，导入到IDE可以和rawheap中的ArkTS对象进行匹配，查看ArkTS对象中的各属性。 
+ | jsleaklist  | 统计无法回收的ArkTS泄漏对象，导入到DevEco Studio可以和rawheap中的ArkTS对象进行匹配，查看ArkTS对象中的各属性。 
   
  
  
@@ -157,7 +157,7 @@ hdc shell "param set hiviewdfx.hichecker.jsleakwatcher.leak.check enable.com.exa
  
 命令执行成功后重启应用，JsLeakWatcher泄漏检测即自动生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ruGo1hxRQ2On_mtNDa8MsQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/UhEug2rhSgm_M6VOkOU68w/caution_3.0-en-us.png) 
  
 使用时包名换成实际调试应用的包名。
   
@@ -167,11 +167,11 @@ hdc shell "param set hiviewdfx.hichecker.jsleakwatcher.leak.check enable.com.exa
 []()[]()
 #### [h2]规格说明
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nj2CNG38SpC7Ja5pVC4Hlg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IvXVXL2WT6itIHJEYkMxdw/note_3.0-en-us.png) 
  
 检测范围：零代码使能JsLeakWatcher时，支持应用内常用五大ArkUI组件（XComponent、NodeContainer、Window、CustomComponent或Ability）泄漏检测，相比使用API使能JsLeakWatcher缺少检测普通ArkTS对象能力。
   
-检测机制：系统每隔90秒执行一次Full GC操作，并在GC操作执行后5秒执行泄漏检测，生成的泄漏信息文件将存储于应用沙箱目录下。落盘文件路径：/data/app/el2/100/base/应用包名/files/jsleak/。导出命令：hdc file recv /data/app/el2/100/base/应用包名/files/jsleak/ ./ 。
+检测机制：系统每隔90秒执行一次FullGC操作，并在GC操作执行后5秒执行泄漏检测，生成的泄漏信息文件将存储于应用沙箱目录下。落盘文件路径：/data/app/el2/100/base/应用包名/files/jsleak/。导出命令：hdc file recv /data/app/el2/100/base/应用包名/files/jsleak/./。
   
 文件处理：见[开发步骤](#开发步骤)中“分析生成的文件”。
   
@@ -258,13 +258,13 @@ try {
 - 
 分析生成的文件
   
-a. 将*.rawheap文件导入IDE DevEco Studio执行解析：
+a. 将*.rawheap文件导入DevEco Studio解析：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/AHZAIk9eQY-Zzf1QSeFaZA/zh-cn_image_0000002810392892.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/k6aIbmc8SAOQYIZfL-debQ/en-us_image_0000003600201736.png)
  
    解析结果：
   
-   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/4voN7IPbRIWjD7n1oRNVKw/zh-cn_image_0000002810392894.png)
+   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/bGBC_9P5QqShM7LKh1OnPw/en-us_image_0000003600082248.png)
   
    上图展示了ArkTS Snapshot的信息，其中记录了ArkTS对象的属性，包括成员变量、占用内存大小、类型名等。
   
@@ -274,23 +274,23 @@ a. 将*.rawheap文件导入IDE DevEco Studio执行解析：
   
 b. 将*.jsleaklist文件导入DevEco Studio解析：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/KmJCrBBCRIGW6UupAy0lWQ/zh-cn_image_0000002810552906.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/OrTV57O-RGeGxpMDgnUkuA/en-us_image_0000003600142195.png)
  
    解析之后展示泄漏对象的信息，是ArkTS堆快照的子集，分析方法和上述ArkTS Snapshot分析方式相同。
   
    查看[应用对象名称解析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section17661924162612)数据以及泄漏对象对应代码行号：
   
-   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/PPU8wG-2TSy9JW8KT_cNvw/zh-cn_image_0000002838672841.png)
+   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/fQUIpa3ySEKptF1bj73_ug/en-us_image_0000003600201737.png)
   
    查看泄漏对象的[查看节点属性和引用链](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section1964818525439)：
   
-   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ZODvtLuDRxaJ4yLa6_jOKQ/zh-cn_image_0000002810552908.png)
+   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/c97irQrJQvuWGO0K68lT-g/en-us_image_0000003600082249.png)
   
-   DevEco支持导入jsleaklist文件的约束限制参考：[离线导入内存快照文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section6760173514388)。
+   DevEco Studio支持导入jsleaklist文件的约束限制参考：[离线导入内存快照文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section6760173514388)。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/mDvA7X3-RF2fxQCc8ZQByw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Dh9acKWtQGCM9-ACmOnHkQ/caution_3.0-en-us.png) 
  
 JsLeakWatcher对应用性能有影响，仅适用于开发调试和压力测试阶段。在应用上架前，请确保不使用JsLeakWatcher。
   

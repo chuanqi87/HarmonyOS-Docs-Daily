@@ -1,4 +1,4 @@
-[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/technology-troubleshooting)
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/atomic-troubleshooting)
 
 []()[]()  
 # 故障排查

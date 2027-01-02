@@ -6,7 +6,7 @@
 
 在本地真机中运行HarmonyOS应用/元服务，可以采用USB连接方式或者无线连接方式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/lBhYk-drQBudOsBNlhyeRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/CzT4Dc9NQpuHOyWj69HimA/note_3.0-zh-cn.png) 
 
 Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
  
@@ -35,17 +35,17 @@ Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
 - 在真机设备中会弹出“允许USB调试”的弹框，单击允许。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/eEuVTQBgR0iECftjoKA35w/zh-cn_image_0000002810590990.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/urbfLttSRPykUbQTBhPRgA/zh-cn_image_0000002792864006.png)
  
 
  
 
 
 
-- 在菜单栏中，单击Run>Run '模块名称'或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/xYlaubtGR3CcoRZJAJMvWw/zh-cn_image_0000002838590911.png)，或使用默认快捷键Shift+F10（macOS为Control+R）运行应用/元服务。
+- 在菜单栏中，单击Run>Run '模块名称'或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/RTTgUWZYRTGxAP_G5is99A/zh-cn_image_0000002793023966.png)，或使用默认快捷键Shift+F10（macOS为Control+R）运行应用/元服务。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/b8WXGbedTse3zsk2L45Mog/zh-cn_image_0000002810590994.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/l_iVtnCxToK3iTTeYnO4yQ/zh-cn_image_0000002821823917.png)
  
 
 
@@ -67,7 +67,7 @@ DevEco Studio 6.1.1 Release及以上版本
  
 如果重启后仍识别不到设备，请参考[真机设备识别常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0012)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/MVsAxl_1TzOWNI2v8S280g/zh-cn_image_0000002810590992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/8KDnsjUOQ7OVThGIHeNQzA/zh-cn_image_0000002793023970.png)
  
 DevEco Studio 6.1.1 Release以下版本
  
@@ -91,7 +91,7 @@ DevEco Studio 6.1.1 Release以下版本
 - 在设置 > 系统 > 开发者选项中，打开无线调试或通过WLAN调试（Wearable设备）开关，并获取设备端的IP地址和端口号。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/FF4rdldbTrertsa3NhpRtA/zh-cn_image_0000002838590903.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/pHHdn3KrRTSVepsJJZup8A/zh-cn_image_0000002821823915.png)
  
 
 
@@ -115,11 +115,11 @@ DevEco Studio 6.1.1 Release以下版本
  
 退出后，DevEco Studio将停止发送亮屏指令，设备可正常进入休眠。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/fNA1sjHeRpW5WL_H-eemrA/zh-cn_image_0000002810431004.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/cVd5XQEyRxyUaBvkpswqqg/zh-cn_image_0000002821743915.png)
  
 
-- 6.1.1 Release以下版本：单击菜单栏Tools > IP Connection，输入连接设备的IP地址和端口号，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/C7MmdAulSxWoZNP-FMsWpA/zh-cn_image_0000002810590996.png)，连接正常后，设备状态为online。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/0AlAapXATmaziJovr9wiew/zh-cn_image_0000002838710917.png)
+- 6.1.1 Release以下版本：单击菜单栏Tools > IP Connection，输入连接设备的IP地址和端口号，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ZhJEILbVT324P_vfXHwBrw/zh-cn_image_0000002821743911.png)，连接正常后，设备状态为online。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/V93O77JGTcikOqJRj0hSxQ/zh-cn_image_0000002821823913.png)
  
 
  
@@ -134,10 +134,10 @@ hdc tconn 设备IP地址:端口号
 
 
 
-- 在菜单栏中，单击Run>Run'模块名称'或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2iZYOpeNRtSDNHVgH37FWw/zh-cn_image_0000002838710923.png)，或使用默认快捷键Shift+F10（macOS为Control+R）运行应用/元服务。
+- 在菜单栏中，单击Run>Run'模块名称'或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/vrYERNoiQMq_siZS3xTvAg/zh-cn_image_0000002821743913.png)，或使用默认快捷键Shift+F10（macOS为Control+R）运行应用/元服务。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/taIFOt-lSiu2nxuNcC-H2Q/zh-cn_image_0000002838590915.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/P1IjSoftR3mENGTPornKbg/zh-cn_image_0000002793023968.png)
  
 
 

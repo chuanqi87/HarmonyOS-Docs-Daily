@@ -21,7 +21,7 @@
   
 
 - 
-[跨域请求的Cookie设置](#跨域请求的cookies设置)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
+[跨域请求的Cookies设置](#跨域请求的cookies设置)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
   
 
 - 
@@ -97,7 +97,7 @@ CSS和JavaScript模块：使用import、@import或<link rel="modulepreload">引�
  
 当路径列表中的任一路径不满足上述条件时，系统将抛出异常码401，并判定路径列表设置失败。如果路径列表设置为空，file协议的可访问范围将遵循[fileAccess](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#fileaccess)规则。
  
-在当前示例中，本地H5页面存放在工程的resfile目录下，通过setPathAllowingUniversalAccess()设置resfile目录，将本地H5及其引用资源文件都放在允许跨域访问的路径列表中，解决页面发起http请求跨域问题。
+在当前示例中，本地H5页面存放在工程的resfile目录下，通过setPathAllowingUniversalAccess()设置resfile目录，将本地H5及其引用资源文件都放在允许跨域访问的路径列表中，解决页面发起HTTP请求跨域问题。
  
 ```TypeScript
 Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.controller })
@@ -113,7 +113,7 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
   })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/LFFz0thuQJqnWk2H4NCJng/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Ej_97J9HS6GVL8zCQLnhdA/note_3.0-en-us.png) 
  
 使用setPathAllowingUniversalAccess需确保该路径可信任，并与用户文件隔离。
   
@@ -145,7 +145,7 @@ CORS（跨域资源共享）：由服务器端进行响应头配置，明确允�
  
 图1 代理请求方案流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Y8kUguSATaKQUxOfjm4ocA/zh-cn_image_0000002810605354.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ojmK6nzkTu2ETfiB-BBDcQ/en-us_image_0000003600141436.png)
   
 
  
@@ -279,7 +279,7 @@ private handleResponse(res: rcp.Response, resourceHandler: webview.WebResourceHa
 []()[]()
 #### [h2]实现原理
 
-跨域请求的Cookie设置需要同时满足前端请求配置与服务器响应头要求，核心是通过显式声明允许Cookie跨域传输，消除浏览器的安全限制。
+跨域请求的Cookies设置需要同时满足前端请求配置与服务器响应头要求，核心是通过显式声明允许Cookie跨域传输，消除浏览器的安全限制。
  
 
 - 

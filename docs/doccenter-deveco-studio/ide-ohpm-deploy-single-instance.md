@@ -4,7 +4,7 @@
 # 单点部署
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Zhci5aXMRrq_Urlq7YfmpA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/-WwPYEURT_WUeT9OcOx8cA/note_3.0-zh-cn.png) 
 
 ohpm-repo私仓不允许在Linux或macOS系统中使用root用户启动，请使用普通用户安装运行。
  
@@ -15,7 +15,7 @@ ohpm-repo私仓不允许在Linux或macOS系统中使用root用户启动，请使
 
 
 - ohpm-repo依赖于Node运行，请提前安装Node.js，并完成环境变量的配置。具体安装请参考[Node.js官方网站](https://nodejs.org/download/release/latest/)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/rtsFip22TUmYrYDKldtzlg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/jESkeX_uR9KFnhbxJGgxCA/note_3.0-zh-cn.png) 
 
 ohpm-repo和Node.js的配套版本如下：
  
@@ -35,7 +35,7 @@ ohpm-repo和Node.js的配套版本如下：
 - 
 解压ohpm-repo私仓工具包。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/5EhzYOjdQL-zvxG6xbByKA/zh-cn_image_0000002810589904.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/b8dAAECoRXusUsnQ_YEvxQ/zh-cn_image_0000002792863616.png)
  
 
 
@@ -47,7 +47,7 @@ ohpm-repo -v
  
 终端输出版本号（如：2.0.0），则表示安装包解压无问题。如有报错，请参考[FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-faq#section14413125433915)解决。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/P65tC2E9SfOUP4zRLKaF2w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/wkXdO4gvTCu2SLqGX0GhHA/caution_3.0-zh-cn.png) 
 
 针对Linux和Mac系统，建议使用bash作为命令行界面。
  
@@ -90,7 +90,7 @@ store:
 - 
 检查是否配置了[store.config.server](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_store)，用于指定ohpm-repo仓库内容的下载地址，不配置取默认值，具体请参考[server: 仓库内容的下载地址](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_li922300957171146)。如果[listen](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_listen)的host为0.0.0.0，且本机存在多个网络接口，那么该值必须配置，建议手动修改server的host为本机指定的ip/域名，例如listen为0.0.0.0:8088，故server需配置为http://<指定部署机器的ip/域名>:8088。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ErMFnxa1QrWy-m2u5lPUyA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/gg4f2QMeRauxPQ7m7Kxtgg/note_3.0-zh-cn.png) 
 
 
 - 如果为ohpm-repo服务配置了反向代理服务器，则[store.config.server](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_store)必须填写为反向代理服务器的ip/域名地址，且需要配置[use_reverse_proxy](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#section1074004784011)值为true。
@@ -108,7 +108,7 @@ store:
 ohpm-repo install 
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ppH0Na_wTY-QIMzszpQ4DQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/NW54mciYQD2mj97ucW4Jhw/note_3.0-zh-cn.png) 
 
 不配置参数--config，默认使用ohpm-repo根目录中conf目录内自带的配置文件config.yaml。
  
@@ -128,7 +128,7 @@ PS D:\> ohpm-repo install
  
 
 - 安装成功后，必须根据给出的提示信息及时刷新环境变量，针对Windows系统和Linux/Mac系统，有不同处理方式：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/GFYU-lbnR6qgg4fJ-NmXyQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/NFzOb_zOSRea_5IzEEAfHQ/note_3.0-zh-cn.png) 
 
 
 - Windows系统： 关闭当前窗口，重新开启一个窗口。

@@ -3,25 +3,31 @@
 []()[]()  
 # 音乐播放场景低功耗规则
  
-
+ 
 []()[]()
 #### 规则
 
+
+- 
+音乐类应用静音时关闭音效处理算法。
+  
+
+- 
+音乐类应用播放时设置正确应用类型，走系统低功耗方案。
+  
+
+- 
+音乐类应用在后台播放时无需设置播放状态，通过接入[AVSession Kit（音视频播控服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-kit)，设置资源的时长、播放状态（暂停、播放）、播放位置、倍速即可，不需要应用实时更新播放进度。
+  
+
  
-
-- 音乐类应用静音时关闭音效处理算法。
-
-- 音乐类应用播放时设置正确应用类型，走系统低功耗方案。
-
-- 音乐类应用在后台播放时无需设置播放状态，通过接入[AVSession Kit（音视频播控服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-kit)，设置资源的时长、播放状态（暂停、播放）、播放位置、倍速即可，不需要应用实时更新播放进度。
-
- 
+  
 []()[]()
 #### 开发步骤
 
- 
 为了避免静音播放时冗余音效处理算法导致的快速耗电，可以通过设置当前播放实例的音效模式来解决。关闭应用音效的方法如下所示：
-```typescript
+ 
+```TypeScript
 import { audio } from '@kit.AudioKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 audioRenderer!.setAudioEffectMode(audio.AudioEffectMode.EFFECT_NONE, (err: BusinessError) => {
@@ -34,9 +40,9 @@ audioRenderer!.setAudioEffectMode(audio.AudioEffectMode.EFFECT_NONE, (err: Busin
 });
 ```
  
- 
 设置音乐播放的usage类型为audio.[StreamUsage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#streamusage).STREAM_USAGE_MUSIC，确保音乐类应用能使用系统低功耗方案。
-```typescript
+ 
+```TypeScript
 import { audio } from '@kit.AudioKit';
 let audioStreamInfo: audio.AudioStreamInfo = {
   samplingRate: audio.AudioSamplingRate.SAMPLE_RATE_44100,
@@ -63,10 +69,9 @@ audio.createAudioRenderer(audioRendererOptions, (err, data) => {
 });
 ```
  
- 
 设置音乐应用后台播放时，需指定播放位置。播控中心将利用这些信息展示进度，无需频繁更新进度条，从而避免增加binder负载。
  
-```typescript
+```TypeScript
 import { avSession } from '@kit.AVSessionKit';
 
 const uiContext: UIContext | undefined = AppStorage.get('uiContext');
@@ -110,17 +115,17 @@ async function setListener(): Promise<void> {
 }
 ```
  
+  
 []()[]()
 #### 调测验证
 
- 
 usage可以通过以下命令查看日志确认：
+ 
 ```screen
 hdc shell
 hilog | grep usage
 ```
  
- 
 执行效果示意如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mOusrcDgRmyGBuBswk_1gA/zh-cn_image_0000002810551498.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/b_4fYaFuRtuRF2jcH021Lg/en-us_image_0000003600201682.png)

@@ -53,19 +53,19 @@
 
  | 特性  | 体验视频 
   
- | 跨设备互通  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/o_hBQGj1TKSR8IS8MYvWGQ/zh-cn_image_0000002810587104.gif) 
+ | 跨设备互通  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/i0Io9NdASMmiCw5Ks8OusQ/en-us_image_0000003600081980.gif) 
  
- | 跨设备拖拽  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/YleMABwdTO--hL87b978VQ/zh-cn_image_0000002838707033.gif) 
+ | 跨设备拖拽  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/B9qltAj6TY-0pJaTlUpkMw/en-us_image_0000003600201463.gif) 
  
- | 跨设备剪贴  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/TZGpFRFDR8iiLtV99Be0zg/zh-cn_image_0000002838707039.gif) 
+ | 跨设备剪贴  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/md6sjMZEQRSWFmljLrXdBA/en-us_image_0000003600141927.gif) 
  
- | 跨设备应用接续  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/yiNfMlq5RQe7aa4RaRzl8A/zh-cn_image_0000002810427112.gif) 
+ | 跨设备应用接续  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/dvG0S-bORT6b3hPYADOTYA/en-us_image_0000003600201469.gif) 
  
- | 碰一碰插入图片  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/SACwqwUERhWD4lpVAFRJIg/zh-cn_image_0000002838587025.gif) 
+ | 碰一碰插入图片  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Cy_xRp-uSeeun3XE-nfFfQ/en-us_image_0000003600081981.gif) 
  
- | 碰一碰分享页面  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/2HZFwi6JRK2ndY3emycwdw/zh-cn_image_0000002810587106.gif) 
+ | 碰一碰分享页面  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/WyyaTNNwRCSV1wZT-tdvzw/en-us_image_0000003600141928.gif) 
  
- | 隔空传送分享页面  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/VauNkE0zQPWYFiGA7ucDxA/zh-cn_image_0000002838707041.gif) 
+ | 隔空传送分享页面  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/NnewGekgShSk5U_yho80zA/en-us_image_0000003600201470.gif) 
   
  
  
@@ -115,7 +115,7 @@
 
 用户在平板或电脑上使用文本编辑应用（如备忘录、邮件、笔记等）时，若当前设备不便拍摄，可利用跨设备互通功能，直接调用手机或平板的相机完成拍摄，也可从其图库中选择图片或视频。手机和平板设备在拍摄灵活性、取景便利性及相机性能上更具优势。所选素材将快速传输至原设备的应用中，帮助用户高效完成图文编辑任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/P4wvCmQ6TjWxj4lYoyg8FA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/tCwsXfs6SzG-gnKb4gPVrw/note_3.0-en-us.png) 
  
 该功能的使用需满足设备限制和使用限制，具体约束与限制可参考：跨设备互通开发指导中的[约束与限制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/servicecollaboration-dev-guides#约束与限制)章节。
   
@@ -141,7 +141,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/yRkSuq7CSgyBDzMRYIr0vA/zh-cn_image_0000002810427114.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/WRLRBoOBQrCBfIUxPh738Q/en-us_image_0000003600081982.jpg)
  
 关键技术
  
@@ -272,7 +272,7 @@ doInsertMedia(stateCode: number, bufferType: string, buffer: ArrayBuffer): void 
 
 当用户拥有多台设备时，开启键鼠共享功能，可以实现键鼠在不同设备间的自由移动。通过跨设备拖拽，用户可以轻松地将本端上的素材拖拽到远端，快速完成内容创作，享受高效的跨设备协同工作体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/nqrL712uQyKYAeyuFUwQnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/wJPAexE9Rhi8vhBuBkfTyA/note_3.0-en-us.png) 
  
 该功能的使用需满足设备限制和使用限制，具体约束与限制可参考：跨设备拖拽中的[约束与限制](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-distribute-drag-cast#section990465462314)章节。
   
@@ -298,7 +298,7 @@ doInsertMedia(stateCode: number, bufferType: string, buffer: ArrayBuffer): void 
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/dmNbh0O0QO6td6lQPKHq_w/zh-cn_image_0000002838587027.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/kKWZqrz_QxOVcT10ioxhmw/en-us_image_0000003600141929.jpg)
  
 关键技术
  
@@ -427,7 +427,7 @@ build() {
 
 当用户拥有多台设备时，可以利用跨设备剪贴板的功能，在本端的应用中复制文本、图片或视频，并在远端的应用中粘贴，实现高效的内容共享。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/3kjw40biR02lKqBUIhP-9A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/TTiZVZAIQwKWmUfK3-yJwQ/note_3.0-en-us.png) 
  
 该功能的使用需满足设备限制和使用限制，具体约束与限制可参考：跨设备剪贴板中的[约束与限制](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-distributed-pasteboard-cast#约束与限制)章节。
   
@@ -453,7 +453,7 @@ build() {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/1mnDYn6JSOiyJs4fZ3gKuQ/zh-cn_image_0000002810587108.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/08MGsH50Rk-ndlXVilWh1g/en-us_image_0000003600201471.jpg)
  
 关键技术
  
@@ -545,7 +545,7 @@ async getPasteDataTest(): Promise<void> {
 
 在用户使用过程中，使用场景发生了变化，之前使用的设备不再适合继续当前任务，或者周围有更合适的设备，此时用户可以选择使用新的设备来继续当前的任务。接续完成后，之前设备的应用可退出或保留，用户可以将注意力集中在被拉起的设备上，继续执行任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/aSaN7aPYSESW_ABnv8uQRw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/xBE73IzuQJmwYzxM4TjGFA/note_3.0-en-us.png) 
  
 该功能的使用需满足设备限制和使用限制，具体约束与限制可参考：应用接续概述中的[约束限制](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#section157187257261)章节。
   
@@ -571,7 +571,7 @@ async getPasteDataTest(): Promise<void> {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/SdyMbscuRP6YyJef18dx8w/zh-cn_image_0000002838707043.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Y_TksdP0TS-yuojNfLcPmw/en-us_image_0000003600081983.jpg)
  
 场景核心在于应用接续的过程中如何传递数据。对于文字信息可使用分布式数据对象保存，对于图片/视频可以拷贝到分布式文件目录下，使用分布式数据资产作为分布式数据对象的根属性保存。
  
@@ -877,7 +877,7 @@ export function fileCopy(context: common.UIAbilityContext, attachment: commonTyp
 
 在多设备协同场景中，用户可以通过碰一碰将手机端的图片快速传输到电脑端。例如在手机端浏览图库中的图片，然后碰一碰将图片插入到电脑端的应用中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/qnHY0_OCTuGcskBJar2t_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/k1XfGclWTaiY3IbETGomeA/note_3.0-en-us.png) 
  
 该功能的使用需满足设备限制和使用限制，具体约束与限制可参考：手机与电脑碰一碰分享概述中的[使用约束](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-pc-phones-overview#使用约束)章节。
   
@@ -903,7 +903,7 @@ export function fileCopy(context: common.UIAbilityContext, attachment: commonTyp
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JrK6oi4jTSS_vhfj6-MXvg/zh-cn_image_0000002810427116.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QMXrS9vnQyKejrHwyLSFXg/en-us_image_0000003600141930.jpg)
  
 具体流程可参考：手机与电脑碰一碰分享概述中[业务流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-pc-phones-overview#业务流程)章节的“电脑设备作为数据接收端”部分。
  
@@ -1097,7 +1097,7 @@ export function fileCopy(context: common.UIAbilityContext, attachment: commonTyp
 
 在多设备协同场景中，用户可以通过碰一碰将当前页面分享到另一台设备。例如在手机端浏览到感兴趣的内容页面，然后碰一碰将页面分享到附近的设备打开。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/kTMg0qDyRFCMK46bvpqsXQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/PcfVo03KS8CRsr1Gaqs4qw/note_3.0-en-us.png) 
  
 该功能的使用需满足设备限制和使用限制，具体约束与限制可参考：
   
@@ -1133,7 +1133,7 @@ export function fileCopy(context: common.UIAbilityContext, attachment: commonTyp
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/kpy0fqEdSwWYNdni_ObJvw/zh-cn_image_0000002838587029.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/_OZNX7E6TjGU0ExOkuwaWA/en-us_image_0000003600201472.jpg)
  
 关键技术
  
@@ -1144,7 +1144,7 @@ export function fileCopy(context: common.UIAbilityContext, attachment: commonTyp
 #### [h2]实现方案
 
 
-- 配置App Linking服务。为了通过碰一碰分享实现直达应用的功能，应用需集成App Linking，以确保端到端体验的完整性。具体配置方式可参考[配置App Linking服务](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-knock-video-share#section97421941152319)章节。
+- 配置App Linking服务。为了通过碰一碰分享实现直达应用的功能，应用需集成App Linking，以确保端到端体验的完整性。具体配置方式可参考[配置App Linking服务](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-knock-video-share#配置app-linking服务)章节。
 
  
 ```JSON5
@@ -1378,7 +1378,7 @@ export function getValueFromWant(want: Want, key: string): string {
 
 在多设备协同场景中，用户可以通过隔空手势将当前页面分享到另一台设备。例如在手机端浏览内容，通过“一抓一放”手势将页面分享到附近的设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ohnJ7TNtRY2bRkKEJHI-Sg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/HB8DzUxyRteP9ONtJQfEbw/note_3.0-en-us.png) 
  
 该功能的使用需满足设备限制和使用限制，具体约束与限制可参考：[使用限制](#使用限制)。
   
@@ -1404,11 +1404,11 @@ export function getValueFromWant(want: Want, key: string): string {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/SBLDrHn3Q5qtDuCoqDQsCQ/zh-cn_image_0000002810587110.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/IxGfzkCrRKuOEnkzFN7j4w/en-us_image_0000003600081984.jpg)
  
 关键技术
  
-隔空传送基于分享服务，应用通过监听harmonyShare.on('gesturesShare')事件，支持用户通过简单的“一抓一放”手势实现跨端分享。详情可参考[关键技术](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-gesture-share#section1065412435817)。
+隔空传送基于分享服务，应用通过监听harmonyShare.on('gesturesShare')事件，支持用户通过简单的“一抓一放”手势实现跨端分享。详情可参考[隔空传送快速分享](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-gesture-share#section1065412435817)。
  
   
 []()[]()

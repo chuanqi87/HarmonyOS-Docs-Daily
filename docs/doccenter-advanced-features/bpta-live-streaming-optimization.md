@@ -39,11 +39,11 @@ QUIC（Quick UDP Internet Connections）协议是一种基于UDP的传输协议�
 
 QUIC协议通过多路复用和拥塞控制等核心特性，在高并发、移动网络及弱网场景下实现更高效、更可靠的数据传输。多路复用允许在同一连接上并行传输多个数据流，有效避免TCP的队头阻塞问题；拥塞控制机制能更好地适应弱网环境，在高丢包、高时延的网络下仍能保持稳定传输。
  
-下面通过ijkplayer阐述RCP_QUIC的适配过程。ijkplayer是OpenHarmony环境下的一款基于FFmpeg的视频播放器。集成[Remote Communication Kit（远场通信服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-api)提供的QUIC传输能力需要完成两项核心工作：[FFmpeg支持QUIC传输](#FFmpeg支持QUIC传输)协议支持，[ijkplayer层](#ijkplayer层)支持QUIC URL解析与播放。
+下面通过ijkplayer阐述RCP_QUIC的适配过程。ijkplayer是OpenHarmony环境下的一款基于FFmpeg的视频播放器。集成[Remote Communication Kit（远场通信服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-api)提供的QUIC传输能力需要完成两项核心工作：[FFmpeg支持QUIC传输](#ffmpeg支持quic传输)协议支持，[ijkplayer层](#ijkplayer层)支持QUIC URL解析与播放。
  
 FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数据流、数据读写、关闭数据流等核心操作。整体流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/kfU847fSQV2xOmYYGogo_g/zh-cn_image_0000002810587084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/j49LubDSSWmfXXL7RS1Z_Q/en-us_image_0000003600081989.png)
  
   
 []()[]()
@@ -87,7 +87,7 @@ d. 配置RCP_QUIC_CONN_STREAM_INBOUND_FUNCTION选项，当服务端创建流时�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/zuqI7onRTS6WjGwbeX_snw/zh-cn_image_0000002838707019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/OAH527Y1SVGJSfOJ8uqIsA/en-us_image_0000003600141936.png)
  
   
 []()[]()

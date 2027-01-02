@@ -54,7 +54,7 @@
 问题分析步骤如下：
  
 
-- 查看TSan日志中的报错关键字data race，确认问题属于多线程数据竞争异常。结合Read/Write of size和Previous read/write of size字段，确认发生冲突的线程、访问地址、访问大小以及读写类型，判断属于"写-写"冲突还是"读-写"冲突。结合Location is字段辅助判断冲突地址对应的内存类型，例如全局变量或堆对象。
+- 查看TSan日志中的报错关键字data race，确认问题属于多线程数据竞争异常。结合Read/Write of size和Previous read/write of size字段，确认发生冲突的线程、访问地址、访问大小以及读写类型，判断属于“写-写”冲突还是“读-写”冲突。结合Location is字段辅助判断冲突地址对应的内存类型，例如全局变量或堆对象。
 
 - 分析各个线程的调用栈，并通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体代码行。结合解析出的代码，分析问题根因。
 
@@ -107,7 +107,7 @@ SUMMARY: ThreadSanitizer: data race (/data/storage/el1/bundle/libs/arm64/libentr
 WARNING: ThreadSanitizer: data race (pid=44827)
 ```
   
-证据2：Write of size和Previous write of size表明两个线程对同一地址发生"写-写"冲突，Location is global表明冲突地址属于全局变量。
+证据2：Write of size和Previous write of size表明两个线程对同一地址发生“写-写”冲突，Location is global表明冲突地址属于全局变量。
   
 ```screen
 Write of size 4 at 0x0057149e83d0 by thread T56:
@@ -125,13 +125,13 @@ Location is global '<null>' at 0x000000000000 (libentry.so+0x5e83d0)
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，分别对日志中线程T56和线程T58的调用栈帧（重点关注各线程调用栈中的 #0、#1 帧）地址信息进行符号解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ZGN0vb55T9SmnQBG63FmmQ/zh-cn_image_0000002810552046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/5WVfoDAoSHCSsP43Cdek_g/en-us_image_0000003600142216.png)
   
 a. 代码第143行：创建多个线程共享访问全局变量DataRaceGlobal。
   
 b. 代码第160行：执行DataRaceSet1()函数，通过字符指针修改该地址对应的内存内容，该操作本质上是对共享变量执行写操作。
   
-c. 代码第161行：执行DataRaceSet2()函数，直接对共享变量进行赋值操作，同样属于对共享变量的写操作。因此两个线程对同一内存位置执行并发写操作，且访问过程不存在同步保护，导致数据访问顺序不确定，产生"写-写"数据竞争。
+c. 代码第161行：执行DataRaceSet2()函数，直接对共享变量进行赋值操作，同样属于对共享变量的写操作。因此两个线程对同一内存位置执行并发写操作，且访问过程不存在同步保护，导致数据访问顺序不确定，产生“写-写”数据竞争。
   
 
  
@@ -172,7 +172,7 @@ c. 代码第161行：执行DataRaceSet2()函数，直接对共享变量进行赋
 问题分析步骤如下：
  
 
-- 查看TSan日志中的报错关键字data race，确认问题属于多线程数据竞争异常访问。重点关注以下字段Read/Write of size、Previous read/write of size，了解不同线程分别进行了什么操作，确认冲突类型，可能是"写-写"冲突、"读-写"冲突等。日志Location is后的字段可以确认竞争内存位置，是否访问同一内存地址，可能存在全局变量竞争、堆对象竞争、对象成员竞争等。
+- 查看TSan日志中的报错关键字data race，确认问题属于多线程数据竞争异常访问。重点关注以下字段Read/Write of size、Previous read/write of size，了解不同线程分别进行了什么操作，确认冲突类型，可能是“写-写”冲突、“读-写”冲突等。日志Location is后的字段可以确认竞争内存位置，是否访问同一内存地址，可能存在全局变量竞争、堆对象竞争、对象成员竞争等。
 
 - 分析报错栈，并通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体代码行。结合解析出的代码分析问题根因。重点分析C++对象模型相关问题。例如对象成员读写竞争、对象状态修改竞争、STL容器内部状态竞争、迭代器失效访问和对象生命周期竞争等。
 
@@ -233,7 +233,7 @@ SUMMARY: ThreadSanitizer: data race on vptr (ctor/dtor vs virtual call) (/data/s
 WARNING: ThreadSanitizer: data race on vptr (ctor/dtor vs virtual call) (pid=44670)
 ```
   
-证据2：Write of size和Previous read of size表明两个线程对同一地址发生"写-读"冲突；Location is确认内存冲突位置。
+证据2：Write of size和Previous read of size表明两个线程对同一地址发生“写-读”冲突；Location is确认内存冲突位置。
   
 ```screen
 Write of size 8 at 0x00571340a350 by thread T52:
@@ -251,7 +251,7 @@ Location is heap block of size 40 at 0x00571340a350 allocated by main thread:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/KyhSnb7TQSqcuaYYZtM7Rw/zh-cn_image_0000002810392036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/Om9HQaNiS-S8COM1d7fzWw/en-us_image_0000003600201758.png)
   
 a. 代码第126行：线程1执行obj->F()，通过基类指针调用派生类虚函数。由于虚函数调用依赖对象内部的 vptr，需要读取对象内存中的虚函数表指针信息。
   
@@ -314,7 +314,7 @@ SUMMARY: ThreadSanitizer: data race (/data/storage/el1/bundle/libs/arm64/libentr
 WARNING: ThreadSanitizer: data race (pid=55532)
 ```
   
-证据2：Read of size和Previous write of size表明两个线程对同一地址发生"读-写"冲突；Location is确认内存冲突位置。
+证据2：Read of size和Previous write of size表明两个线程对同一地址发生“读-写”冲突；Location is确认内存冲突位置。
   
 ```screen
 Read of size 8 at 0x00557d754628 by thread T68:
@@ -332,7 +332,7 @@ Location is heap block of size 24 at 0x00557d754620 allocated by main thread:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/rED3b65fTVmLSbgTetXUEQ/zh-cn_image_0000002810392028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/WpjfugnTTtGUE03QI_QMbg/en-us_image_0000003600082270.png)
   
 a. 代码第236行：线程1调用非线程安全容器std::vector的读写操作push_back()。
   
@@ -395,7 +395,7 @@ SUMMARY: ThreadSanitizer: data race (/data/storage/el1/bundle/libs/arm64/libentr
 WARNING: ThreadSanitizer: data race (pid=1037)
 ```
   
-证据2：Write of size和Previous read of size表明两个线程对同一地址发生"写-读"冲突；Location is确认内存冲突位置。
+证据2：Write of size和Previous read of size表明两个线程对同一地址发生“写-读”冲突；Location is确认内存冲突位置。
   
 ```screen
 Write of size 8 at 0x00557d757868 by thread T45:
@@ -413,7 +413,7 @@ Previous read of size 8 at 0x00557d757868 by thread T44:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/bHZik-y3Twy73WRXrDmNHw/zh-cn_image_0000002838551959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/mDluZ1zHS76m10d7kULFkQ/en-us_image_0000003600142217.png)
   
 a. 代码第279行：线程1依赖容器迭代器进行读取。
   
@@ -523,7 +523,7 @@ SUMMARY: ThreadSanitizer: heap-use-after-free (/data/storage/el1/bundle/libs/arm
 WARNING: ThreadSanitizer: heap-use-after-free (pid=56349)
 ```
   
-证据2：Write of size和Previous write of size表明两个线程对同一地址发生"写-写"冲突；Location is global表明冲突地址属于全局变量。
+证据2：Write of size和Previous write of size表明两个线程对同一地址发生“写-写”冲突；Location is global表明冲突地址属于全局变量。
   
 ```screen
 Write of size 4 at 0x005722327830 by main thread (mutexes: write M0):
@@ -541,7 +541,7 @@ Location is global '<null>' at 0x000000000000 ([anon:SizeClassAllocator]+0x27830
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/lYM8ZxwPS8q4KyIBAmsG9A/zh-cn_image_0000002838671975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/yuJ-bD1NS1Wws-Rop6UqEA/en-us_image_0000003600201759.png)
   
 a. 代码第88行：Previous write of size 8栈顶位置。
   
@@ -642,7 +642,7 @@ WARNING: ThreadSanitizer: signal handler spoils errno (pid=25179)
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，对调用栈中的#0、#1和#2栈帧信息进行符号解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/OQsBplGuS_COvED7LJ8X1w/zh-cn_image_0000002838551953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/RSsL-l_AT8CjamYRH1qqFQ/en-us_image_0000003600082271.png)
   
 第63行代码表示信号处理函数破坏主程序原本的errno状态，errno是用于保存最近一次系统调用或库函数失败原因的错误码。如果信号处理函数修改了errno，会覆盖主程序原本有效的错误信息。
   
@@ -740,7 +740,7 @@ WARNING: ThreadSanitizer: signal-unsafe call inside of a signal (pid=1115)
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析#1，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/I24-NSvXTpyOeccAxuaujA/zh-cn_image_0000002810552040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/5XTwo_peQ5GBcqwoko1u0A/en-us_image_0000003600142218.png)
   
 a. 代码第56行：调用了malloc()函数。
   
@@ -854,7 +854,7 @@ WARNING: ThreadSanitizer: unlock of an unlocked mutex (or by a wrong thread) (pi
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析#1，#2定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/qA6fmA9pSI-nQF5097Hz6w/zh-cn_image_0000002838671967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/y16upNT9Qq2iWyV1XrFuhw/en-us_image_0000003600201760.png)
   
 a. 代码第43行：执行第一次local_lock.unlock()后，互斥锁已处于未锁定状态。
   

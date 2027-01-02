@@ -45,7 +45,7 @@ npm代理错误
  
 
 - 场景一：内网环境，项目构建失败：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4gxz1Q3BRwCl3QRbr912rQ/zh-cn_image_0000002692927757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/JVeez-DZQ-izYUxDdhiktw/zh-cn_image_0000002692927757.png)
  
 
 - 场景二：内网开发中模拟器不能下载：
@@ -53,7 +53,7 @@ npm代理错误
  
 
 - 场景三：内网开发无法使用signing configs自动签名：
-signing configs自动签名中，点击sign in登录的时候会跳转到授权登录页面，HUAWEI DevEco Studio想要访问您的华为帐号，点击允许会跳转到一个回调页面，跳到这个页面无法访问此网站，因为是内网开发需要针对访问的IP地址申请防火墙通过才允许访问。
+signing configs自动签名中，点击sign in登录的时候会跳转到授权登录页面，HUAWEI DevEco Studio想要访问您的华为账号，点击允许会跳转到一个回调页面，跳到这个页面无法访问此网站，因为是内网开发需要针对访问的IP地址申请防火墙通过才允许访问。
  
 
  

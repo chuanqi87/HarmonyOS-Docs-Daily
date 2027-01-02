@@ -21,13 +21,13 @@
  
 图形渲染的基本流程如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ZuFjzKBYQFGKQfXCZ19oEA/zh-cn_image_0000002810551760.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/GdzOuz6mSpCIv-axPByw-w/en-us_image_0000003600082116.jpg)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/UJo8zNX8SwOeqD7fE49viw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/yGvCNa7XSQq2eZO45u8f5A/note_3.0-en-us.png) 
  
 本文档主要适用于以下开发者：
   
-熟悉图形标准API（[Vulkan](https://registry.khronos.org/vulkan/#apispecs)或[OpenGL ES](https://www.khronos.org/opengles/)）、了解shader编码，有一定GPU性能优化基础。
+熟悉图形标准API（[Vulkan API Specifications](https://registry.khronos.org/vulkan/#apispecs)或[OpenGL ES](https://www.khronos.org/opengles/)）、了解shader编码，有一定GPU性能优化基础。
   
 
  
@@ -41,9 +41,9 @@
 
 1. Device Memory分配与释放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ZBDIOPyVTMOMg4j4GC6eRw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/PLl8x6G7R-a00Z0oy3pmkA/note_3.0-en-us.png) 
  
-仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
+仅适用于[Vulkan API Specifications](https://registry.khronos.org/vulkan/#apispecs)。
   
 
  
@@ -53,7 +53,7 @@ vkAllocateMemory为了避免分配的内存没有真正被渲染线程使用，�
  
 根据资源需求，选择最为匹配的内存类型进行内存分配，相同类型的memory按照用户实际需求一次分配大块size用于不同类型的资源（比如index buffer、vertex buffer及uniform buffer），可以提升内存申请的效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bzoQm7PWQlSL9XTAMd027w/zh-cn_image_0000002810551762.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/SZ5KWONTSQylw-QF9siyug/en-us_image_0000003600142063.jpg)
  
 
 - 
@@ -75,9 +75,9 @@ vkFreeMemory一定要与vkAllocateMemory成对使用，避免内存泄漏。
  
 2. Device Memory访问
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/RiZf8bFLS4ySzoKEZxQlUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/YP-xeUv7TnC7pVGTGkJxuw/note_3.0-en-us.png) 
  
-仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
+仅适用于[Vulkan API Specifications](https://registry.khronos.org/vulkan/#apispecs)。
   
 
  
@@ -159,9 +159,9 @@ DEVICE_LOCAL | LAZILY_ALLOCATED类型的内存只能用于TRANSIENT_ATTACHMENT�
 []()[]()
 #### [h2]Pipeline
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/CbxNg7acSEigXfwKdtZ0lg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/CDw-cJGST7ezsT0HWI0FXA/note_3.0-en-us.png) 
  
-仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
+仅适用于[Vulkan API Specifications](https://registry.khronos.org/vulkan/#apispecs)。
   
 
  
@@ -173,7 +173,7 @@ Pipeline是整个渲染过程的状态集合，包括可编程的shader和不可
  
 
 - 
-在shader中如果需要用同一个sampler对同一个纹理多次采样的结果进行加权处理（比如模糊处理）并且权值和坐标是都mediump，建议可以使用base采样坐标加多组偏移的方式进行采样，并且用一层for循环进行多次采样加权操作。base采样坐标、偏移值和加权值需要是uniform，例如编译时常量或者来自uniform buffer（循环次数为编译时常量，最大为64）。
+在shader中如果需要用同一个sampler对同一个纹理多次采样的结果进行加权处理（比如模糊处理）并且权值和坐标都是mediump，建议使用base采样坐标加多组偏移的方式进行采样，并用一层for循环进行多次采样加权。base采样坐标、偏移值和加权值需要是uniform，例如编译时常量或者来自uniform buffer（循环次数为编译时常量，最大为64）。
     
 ```CPP
 vec2 baseCoord = vec2(0.0);
@@ -215,7 +215,7 @@ fragment shader中，使用input attribute作为采样坐标去采样的次数�
   
 
 - 
-create VkDevice时使能VkPhysicalDeviceProtectedMemoryFeatures::protectedMemory(或者VkPhysicalDeviceVulkan11Features::protectedMemory)。
+create VkDevice时使能VkPhysicalDeviceProtectedMemoryFeatures::protectedMemory（或者VkPhysicalDeviceVulkan11Features::protectedMemory）。
   
 
 - 
@@ -273,13 +273,13 @@ App如果需要提前使用vkCreateGraphicsPipelines进行场景预热，建议c
 []()[]()
 #### [h2]Shader编译
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/cNDEBQaiTuq-KyCA7x7HYA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/BlHL76A1ReSR8_wGwwDnpA/note_3.0-en-us.png) 
  
 仅适用于[OpenGL ES](https://www.khronos.org/opengles/)。
   
 
  
-Shader的首次编译（glCompileShader，glLinkProgram）耗时长，若在应用运行时进行实时编译，容易引起卡顿和丢帧，影响用户体验。
+Shader的首次编译（glCompileShader、glLinkProgram）耗时长，若在应用运行时进行实时编译，容易引起卡顿和丢帧，影响用户体验。
  
 【推荐】
  
@@ -315,19 +315,19 @@ Command buffer usage flags会影响command buffer的执行性能。当使用了S
  
 
 - 
-使用shader相同，资源不同
+使用shader相同，资源不同。
  
 所使用的vertex buffers或者texture等资源变化，这些draw可以通过合并vertex buffer或使用texture arrays等方式来合并。
   
 
 - 
-使用shader和Mesh相同
+使用shader和Mesh相同。
  
 通常绘制石头、树、灌木丛等情况，游戏会使用多个相同几何形状的instance去绘制，这种情况建议使用instance draw来完成。
   
 
 - 
-使用Multi-Draw indirect功能
+使用Multi-Draw indirect功能。
   
 
  
@@ -432,7 +432,7 @@ Overdraw作为影响GPU性能的核心问题之一，开发者可以对于不透
  
 Maleoon GPU内部有一套针对Depth Test的硬件优化，主要功能是对传统图形管线Depth Test的补充优化，目的是在更早期阶段，以较粗的粒度区块，提前剔除掉一些无效的绘制，从而更好的减少后级管线的开销。
  
-Renderpass整体的CompareOp是以第一次满足“可进行深度剔除”时的Op为主要方向，例如，一段Renderpass有3个draw，它们的Depth Test通过条件分别为less (不满足剔除条件) 、 greater (满足剔除约束) 、 greater (不满足剔除约束)，则该段Renderpass以greater为主要方向进行深度剔除。
+Renderpass整体的CompareOp是以第一次满足“可进行深度剔除”时的Op为主要方向，例如，一段Renderpass有3个draw，它们的Depth Test通过条件分别为less（不满足剔除条件）、 greater（满足剔除约束）、 greater（不满足剔除约束），则该段Renderpass以greater为主要方向进行深度剔除。
  
 【推荐】
  
@@ -865,7 +865,7 @@ Maleoon GPU上，Blend可以通过Fixed Function（硬件加速）的方式，�
 - 
 Blend mode为add、sub。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/3-uhVXRcQAm7iHRkYC3n_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Ggt4u4tISS-4FYcT-IPPNw/note_3.0-en-us.png) 
  
 仅适用于Maleoon 910 GPU。
   
@@ -915,7 +915,7 @@ App本身不需要使能blend时，如果color attachment的format是B10G11R11_U
 - 
 Blend mode为min、max。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/YHKNxEC1S3Gt43RxXF9sgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/SJJY2z80QCOSILzdbGDStQ/note_3.0-en-us.png) 
  
 仅适用于Maleoon 910 GPU。
   
@@ -951,7 +951,7 @@ App本身需要开启blend时，color attachment为以下format：
 - 
 Shader中大量使用EXT_shader_framebuffer_fetch，会影响GPU的执行效率。建议开发者识别如果是Maleoon GPU时，请关闭framebuffer fetch功能。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/-klLOkzcS_61GU8X4p_iJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/DsKgFBWiTZ6qPKty0e59LA/note_3.0-en-us.png) 
  
 
 - 
@@ -971,9 +971,9 @@ Maleoon 920及以上的GPU，在单个三角形覆盖全屏区域的场景下，
 []()[]()
 #### [h2]Transfer
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/iOc7gCJdTUKrIvFpepGD3w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/fB_7YqmBR7iLVjM2nY2DZA/note_3.0-en-us.png) 
  
-仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
+仅适用于[Vulkan API Specifications](https://registry.khronos.org/vulkan/#apispecs)。
   
 
  
@@ -1019,11 +1019,11 @@ Workgroup size为32/64，Maleoon GPU运行效率更佳。
  
 1.2 Barrier
  
-不管是数据并行和任务并行有时候不可避免存在相关性，需要等待其他任务或者数据才能进行下一步计算，这时要用到同步机制，OpenCL同步机制称为Barrier。
+不管是数据并行还是任务并行，有时候不可避免存在相关性，需要等待其他任务或者数据才能进行下一步计算，这时要用到同步机制，OpenCL同步机制称为Barrier。
  
 【推荐】
  
-如果Workgroup size小于32(simd32)，硬件可以保证workgroup中的所有线程在一个warp中。因此开发者可以省略workgroup级别的Barrier，从而提升性能。
+如果Workgroup size小于32（simd32），硬件可以保证workgroup中的所有线程在一个warp中。因此开发者可以省略workgroup级别的Barrier，从而提升性能。
  
 1.3 Loop Reduction
  
@@ -1037,25 +1037,25 @@ Loop Reduction是用OpenCL有效实现数组求和，Maleoon GPU支持Vulkan与O
  
 2.1 API使用
  
-[OpenCL](https://registry.khronos.org/OpenCL/)作为一个支持多种计算设备的框架，提供了多个标准API以应对不同场景，使用具有很大的灵活性。为了引导OpenCL API使用者在Maleoon GPU上获取更好性能，给出以下OpenCL API的使用推荐。
+[Khronos OpenCL Registry](https://registry.khronos.org/OpenCL/)作为一个支持多种计算设备的框架，提供了多个标准API以应对不同场景，使用具有很大的灵活性。为了引导OpenCL API使用者在Maleoon GPU上获取更好性能，给出以下OpenCL API的使用推荐。
  
 【推荐】
  
 
 - 
-对于相同的Kernel算子，需要在应用开始阶段编译一次
+对于相同的Kernel算子，需要在应用开始阶段编译一次。
  
 OpenCL的算子在应用开始阶段，只编译一次，然后把binary保存下来，后面在应用中直接使用，减少多次编译引起的耗时。
   
 
 - 
-clEnqueueNDRangeKernel的work-items数量尽可能大
+clEnqueueNDRangeKernel的work-items数量尽可能大。
  
 GPU的shader优点是多核多线程操作，clEnqueueNDRangeKernel的work-items数量应该尽可能的大，充分发挥多warps的优势。
   
 
 - 
-使用异步操作，避开任务提交和任务执行导致CPU侧阻塞
+使用异步操作，避开任务提交和任务执行导致CPU侧阻塞。
  
 在调用一个或者多个clEnqueueNDRange()后，再执行clFlush()，最后调用clWaitForEvent()。同步操作需要在任务下发后在CPU侧进行等待，阻塞CPU任务执行。
   
@@ -1096,7 +1096,7 @@ Kernel算子是OpenCL的核心模块，算子的写法会影响OpenCL程序的�
 - 
 使用合理的内建函数
  
-通常在精度允许的情况下，可以使用half_or native_等内建函数版本，这样可以获取比数学函数更好的性能。
+通常在精度允许的情况下，可以使用half_或native_等内建函数版本，这样可以获取比数学函数更好的性能。
     
 ```CPP
 native_sin();
@@ -1110,7 +1110,7 @@ half_sqrt();
   
 
 - 
-编译优化选项
+编译优化选项。
  
 对于精度不高，计算单元负载大的场景，可以使用-cl-fast-relaxed-math。
   
@@ -1122,19 +1122,19 @@ half_sqrt();
   
 
 - 
-拆分一些复杂算子
+拆分一些复杂算子。
  
 如果一些算子逻辑中有大量的barrier，或者寄存器使用量太大，可以考虑对这类算子进行拆分，降低单个算子使用寄存器的数目，以提升warp的并行度。
   
 
 - 
-在算子中使用向量化操作，避免标量化处理加载数据
+在算子中使用向量化操作，避免标量化处理加载数据。
  
 使用向量化的逻辑提升数据加载的效率和EU的指令数目，可以考虑vload16()等操作。
   
 
 - 
-使用正确的数据类型
+使用正确的数据类型。
   
 
 - 使用尽可能小的数据类型，使得加载的数据量小。
@@ -1144,31 +1144,31 @@ half_sqrt();
   
 
 - 
-OpenCL算子中临时变量尽可能集中，防止寄存器的溢出
+OpenCL算子中临时变量尽可能集中，防止寄存器的溢出。
  
 需要避免在OpenCL算子中使用大量的临时变量，而且使用尽可能集中，减少寄存器的使用，汇编指令中寄存器的使用量超过64时，会大大降低warp的并行度。
   
 
 - 
-在算子中使用常量寄存器（可以对输入buffer使用restrict和const的关键字）
+在算子中使用常量寄存器（可以对输入buffer使用restrict和const的关键字）。
  
 算子中使用const关键字等，方便编译时优化为常量寄存器。
   
 
 - 
-使用离线编译binary的方式替换在线编译
+使用离线编译binary的方式替换在线编译。
  
 使用hv_clcc离线编译binary的方式替换在线编译的方式，减少编译器编译binary的时间，提升整体性能。
   
 
 - 
-Vload3的数据操作需要进行vector4对齐
+Vload3的数据操作需要进行vector4对齐。
  
 通过vload3加载global memory时，内存需要按照vector4的格式进行数据对齐。
   
 
 - 
-使用constant和__attribute__((max_constant_size(字节数)))，使用FAU常量寄存器
+使用constant和__attribute__((max_constant_size(字节数)))，使用FAU常量寄存器。
  
 针对uniform的buffer，使用constant和max_constant_size关键字，把相关参数存入到FAU常量寄存器中，节省多个线程加载数据的执行时间。
   
@@ -1178,25 +1178,25 @@ Vload3的数据操作需要进行vector4对齐
  
 
 - 
-算子中进行不必要的类型转换
+算子中进行不必要的类型转换。
  
 在算子中对数据进行类型转换，可能会导致数据的对齐格式发生变化，那么在加载数据时需要额外的操作，会拉低执行效率。
   
 
 - 
-算子中对数据进行类型转化，无法使用只读buffer的优化
+算子中对数据进行类型转化，无法使用只读buffer的优化。
  
-对于global内存，不要在算法内部进行数据的转换。例如，输入的全局内存是int*或者short *，不要让它转换为char*再作一个偏移，然后又转换为int*或者short*的类型，这样只读buffer优化就无法使用，无法将只读buffer带宽大的优势体现出来。
+对于global内存，不要在算法内部进行数据的转换。例如，输入的全局内存是int*或者short*，不要让它转换为char*再作一个偏移，然后又转换为int*或者short*的类型，这样只读buffer优化就无法使用，无法将只读buffer带宽大的优势体现出来。
   
 
 - 
-算子中使用大量分支逻辑
+算子中使用大量分支逻辑。
  
 Warp中的多个线程尽可能走同一跳转分支，如果算法中包含的分支数太多，例如switch，if，while等操作，使得warp中各个线程会走不同的分支逻辑。这样会导致ALU把所有的分支逻辑都走一遍，降低算子的性能。
   
 
 - 
-算子中使用大量atomic操作
+算子中使用大量atomic操作。
  
 在算子中使用大量global memory的atomic操作，会拉低warp的并行度，建议使用shared memory的atomic。
   
@@ -1206,9 +1206,9 @@ Warp中的多个线程尽可能走同一跳转分支，如果算法中包含的�
 []()[]()
 #### [h2]Window System Integration
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RMyVcAbsQsO49HNLZBHyJA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/mc7ZZOKUQQeEPn5y-B1ZnA/note_3.0-en-us.png) 
  
-仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
+仅适用于[Vulkan API Specifications](https://registry.khronos.org/vulkan/#apispecs)。
   
 
  
@@ -1472,7 +1472,7 @@ OpenGL ES
  
 通过glBindImageTexture绑定到image unit的已经被压缩的纹理，在被imageLoad/imageStore访问时，驱动侧会触发解压缩流程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/k77V4Z5NQEOzemVEzSELcg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/uFnDLyC4TtyxX7gCKSnhCQ/note_3.0-en-us.png) 
  
 解压缩后的纹理在之后的渲染过程中不会被重新压缩，都是以非压缩的状态存在。
   
@@ -1502,7 +1502,7 @@ OpenGL ES
  
 1.3 三通道Texture Buffer
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/oyvcXeI5TAGu60am1Lve3A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/AS07ZJMLR16_N53_nTKh8A/note_3.0-en-us.png) 
  
 仅适用于[OpenGL ES](https://www.khronos.org/opengles/)。
   
@@ -1524,13 +1524,13 @@ OpenGL ES
  
 2. Buffer
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/eXLcl6U6TkqlEs-fm6IHrQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CSToGraJT5en9nXtrtfoUQ/note_3.0-en-us.png) 
  
 仅适用于[OpenGL ES](https://www.khronos.org/opengles/)。
   
 
  
-如果glMapBufferRange包含MAP_UNSYNCHRONIZED_BIT 标记位，GPU驱动无需关注buffer内存状态，直接将该buffer地址返回给用户。即使buffer内存正在被使用，也不会报错，后续该buffer内存读写操作所导致的结果都是未定义的。这个标志允许开发者在不等待之前操作完成的情况下映射buffer，可能会提高性能，但同时也带来了数据错误的风险。
+如果glMapBufferRange包含MAP_UNSYNCHRONIZED_BIT标记位，GPU驱动无需关注buffer内存状态，直接将该buffer地址返回给用户。即使buffer内存正在被使用，也不会报错，后续该buffer内存读写操作所导致的结果都是未定义的。这个标志允许开发者在不等待之前操作完成的情况下映射buffer，可能会提高性能，但同时也带来了数据错误的风险。
  
 【推荐】
  
@@ -1544,9 +1544,9 @@ OpenGL ES
 []()[]()
 #### [h2]Synchronization
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/nyy9dPVaRReWgI4fOK-bgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/vu7gL39UTZ2fH7zv2EsIAg/note_3.0-en-us.png) 
  
-仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
+仅适用于[Vulkan API Specifications](https://registry.khronos.org/vulkan/#apispecs)。
   
 
  
@@ -1570,27 +1570,27 @@ graphics等待的transfer/compute jobs尽早提交、尽早解除对graphics的�
   
 
 - 
-如果compute/transfer jobs与某个graphics存在依赖，尽量使之与其他graphics jobs并发执行，从而提升graphics这类重载job的并发度。
+如果compute/transfer jobs与某个graphics job存在依赖，尽量使之与其他graphics jobs并发执行，从而提升graphics这类重载job的并发度。
   
 
  
 例如以下序列，compute执行时graphics是闲置的，导致graphics并发度低。
  
 ```CPP
-vkCmdBeginRenderPass(renderpass1)；
-vkCmdDraw()；
-vkCmdEndRenderPass()；
-vkCmdPipelineBarrier(src: rendering, dst:compute)；
-vkCmdDispatch()；
-vkCmdPipelineBarrier(src: compute, dst:rendering)；
-vkCmdBeginRenderPass(renderpass2)；
-vkCmdDraw()；
-vkCmdEndRenderPass()；
+vkCmdBeginRenderPass(renderpass1);
+vkCmdDraw();
+vkCmdEndRenderPass();
+vkCmdPipelineBarrier(src: rendering, dst:compute);
+vkCmdDispatch();
+vkCmdPipelineBarrier(src: compute, dst:rendering);
+vkCmdBeginRenderPass(renderpass2);
+vkCmdDraw();
+vkCmdEndRenderPass();
 ```
  
 Job的执行顺序如下图所示，可见graphics jobs之间存在较大空隙，compute和graphics jobs为串行执行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/D1zKmsEHRyK2dTWYqLvS5A/zh-cn_image_0000002838671697.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/qPhdAXgNRh-pmMFI6Ie7Jg/en-us_image_0000003600201605.jpg)
  
 为了避免以上情况出现，compute执行时，尽量让可以并行的graphics任务与compute同时执行。API序列如下所示：
  
@@ -1611,7 +1611,7 @@ vkCmdEndRenderPass();
  
 Job的执行顺序如下图所示，此时compute和graphics jobs可以并发执行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/LNSrh7qYSCK-l7lmYiuxOA/zh-cn_image_0000002838551683.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/2hQvTxDTSna1Zc_2QaLk0Q/en-us_image_0000003600082117.jpg)
  
 【不推荐】
  
@@ -1625,7 +1625,7 @@ SrcStageMask中包含VK_PIPELINE_STAGE_VERTEX_* Bit。如果必须使用它们�
   
 
  
-影响
+【影响】
  
 不恰当的同步操作可能会使Maleoon GPU不同类型的Jobs并行度变差，从而导致GPU性能受损。
  
@@ -1633,9 +1633,9 @@ SrcStageMask中包含VK_PIPELINE_STAGE_VERTEX_* Bit。如果必须使用它们�
 []()[]()
 #### [h2]Subpass Merge
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/A3qu7IIaTUSuU1CMTRydhg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/NQabQh3jRbGlvI3oc3T2Uw/note_3.0-en-us.png) 
  
-仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
+仅适用于[Vulkan API Specifications](https://registry.khronos.org/vulkan/#apispecs)。
   
 
  
@@ -1677,7 +1677,7 @@ depthstencil attachment只能有一次写操作。
 - 
 Input attachment的format不能是srgb格式。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/UuFY8-vvSqObQC0JL5z-vA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0XTdF6bXQtagbyF7lNno8A/note_3.0-en-us.png) 
  
 仅适用于Maleoon 910 GPU。
   
@@ -1689,7 +1689,7 @@ Input attachment的format不能是srgb格式。
   
 
 - 
-SrcAccessMask和dstAccessMask只包含以下BIT:
+SrcAccessMask和dstAccessMask只包含以下BIT：
   
 
 - INPUT_ATTACHMENT_READ_BIT
@@ -1725,7 +1725,7 @@ Input attachment的storeOp配置为STORE_OP_STORE。
 []()[]()
 #### [h2]不要使用较复杂shader
 
-相比于CPU优化，在做GPU优化时，需要特别关注shader并发执行的情况，发挥GPU并行计算的能力，这个比做好单个shader的优化更加重要。这种并发分两个层面，一方面是不同的shader之间，如果无依赖，要尽量并发的执行，另一方面是同一个shader，不同的线程（vertex/pixel…）要尽可能的并发执行。
+相比于CPU优化，在做GPU优化时，需要特别关注shader并发执行的情况，发挥GPU并行计算的能力，这个比做好单个shader的优化更加重要。这种并发分两个层面，一方面是不同的shader之间，如果无依赖，要尽量并发的执行，另一方面是同一个shader，不同的线程（vertex/pixel……）要尽可能的并发执行。
  
 Shader执行所需的资源，在GPC/EU等层级上可能会有独占的情况，即如果一个shader申请了过多的资源，那其它shader可能无法并发执行，例如如果一个shader使用了过多GPR资源，那么在一个EU里并发一个warp任务，导致GPU算力发挥不了。移动端GPU资源更加紧凑，需要更加注意。
  
@@ -1815,11 +1815,11 @@ mediump vec2 var2 = (var0 + var1) / 2.0f;
  
 
 - 
-Position计算
+Position计算。
   
 
 - 
-Coordinate计算，尤其是采样坐标
+Coordinate计算，尤其是采样坐标。
   
 
  
@@ -1946,7 +1946,7 @@ if (_61.x) {
  
 
 - 
-分支使得一个warp内的线程会出现分叉，同一时刻可能只有一部分线程是active的，线程利用率降低。Maleoon GPU是大核结构（SIMD32/SIMD64），分支越多性能，利用率会越低。
+分支使得一个warp内的线程会出现分叉，同一时刻可能只有一部分线程是active的，线程利用率降低。Maleoon GPU是大核结构（SIMD32/SIMD64），分支越多，利用率会越低。
   
 
 - 
@@ -1966,7 +1966,7 @@ uniform branch相比普通的branch，可以避免分叉的产生，但还是会
  
 
 - 
-尽量减少复杂的分支结构，减少嵌套深度， 嵌套深度尽量控制在8层以内。
+尽量减少复杂的分支结构，减少嵌套深度，嵌套深度尽量控制在8层以内。
   
 
 - 
@@ -2065,7 +2065,7 @@ for循环的循环次数优先使用常量，uniform变量次之。
 推荐shader：
  
 ```CPP
-for (i = 0; i < 2 ; i++) {}
+for (i = 0; i < 2; i++) {}
 ```
  
 【不推荐】
@@ -2075,7 +2075,7 @@ for (i = 0; i < 2 ; i++) {}
 ```CPP
 i = 0;
 for (;;) {
-    if (((i * 2 ) + 1 >=4)) {
+    if (((i * 2) + 1 >= 4)) {
         break;
     }
     i++;

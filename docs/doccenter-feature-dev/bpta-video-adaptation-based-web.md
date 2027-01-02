@@ -35,7 +35,7 @@
  
 图1 默认情况下进入视频全屏播放效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/jzOdP9zBQeys47Nv-UF_9w/zh-cn_image_0000002810445376.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/zornz0gXRxuyGONht1gD1A/en-us_image_0000003600141434.gif)
  
   
 []()[]()
@@ -43,7 +43,7 @@
 
 图2 Web页面适配全屏播放视频流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/418xpXEFQYanpUqHT9DN9g/zh-cn_image_0000002838605273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/cAG5MsxOR52gKyNIRsxTuQ/en-us_image_0000003600199976.png)
  
 全屏播放视频首先需要Web页面做沉浸式展示，才能保证在进入全屏显示后，视频能够在非安全区展示。具体实现可以参考[开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-develop-apply-immersive-effects)。
  
@@ -65,7 +65,7 @@
  
 图3 Web页面适配全屏播放效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/1UEDDkZ1R8eSXYmSgACZdg/zh-cn_image_0000002838725279.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/K_p56ggXQqGjqfl6Z8QPiA/en-us_image_0000003600081488.gif)
  
   
 []()[]()
@@ -209,7 +209,7 @@ onBackPress(): boolean | void {
  
 图4 长按复制视频链接地址效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/D6qW1oYSTfiLB4Z1961vKg/zh-cn_image_0000002810605356.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IafsJMC2R2arNeGEpbFyOA/en-us_image_0000003600141435.gif)
  
   
 []()[]()
@@ -405,7 +405,7 @@ export function copyLink(uri: string) {
 
 图5 长按下载视频整体适配流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Yn8jOtR5QHqtkGP2VFgIrg/zh-cn_image_0000002810445378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZsKKrq9hTqabKmxSzVPsCQ/en-us_image_0000003600199977.png)
  
 长按视频区域后，可通过在[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#oncontextmenushow9)接口中事件参数的[getSourceUrl()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-webcontextmenuparam#getsourceurl9)方法获取到视频链接地址。
  
@@ -433,7 +433,7 @@ export function copyLink(uri: string) {
  
 图6 长按下载视频效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/UDTlnENqR1K-l4h7dhc3LA/zh-cn_image_0000002838605275.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/1dbFZ9WHQpG0AEJMJrxCWw/en-us_image_0000003600081489.gif)
  
   
 []()[]()

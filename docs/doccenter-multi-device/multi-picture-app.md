@@ -13,7 +13,7 @@
  
 应用当前已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/ZCZtg59dRC-SDAxIhns3Xw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/NPS1OX_YQq-jE6CnyAyapQ/note_3.0-en-us.png) 
  
 阅读本文前，开发者需熟悉[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -41,7 +41,7 @@
 
 图片美化应用的UX设计可参考社交通讯类多设备响应式设计指南的[拍摄美化类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples3-0000001746498074)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1dKdRotXQGO0ERSbhrZLBw/zh-cn_image_0000002810491796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nLnct_h_QCajbVfyRH_muQ/en-us_image_0000003600201253.png)
  
   
 []()[]()
@@ -63,7 +63,7 @@
  
 
 - 
-products层：图片美化应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“pc”的HAP包作为电脑端的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备的界面布局整体相似，部分差异可通过“一多”[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)适配，因此在products层创建名称为“default”的HAP包作为这些设备的应用入口。
+products层：图片美化应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“pc”的HAP包作为电脑端的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备的界面布局整体相似，部分差异可通过“一多”[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)适配，因此在products层创建名称为“default”的HAP包作为这些设备的应用入口。
   
 
 - 
@@ -167,7 +167,7 @@ common层：为提升代码复用性、减少冗余，在common层集中存放�
 
  | 横向断点  | sm/md（横/纵断点）  | sm  | md  | lg、xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/K5C6lKLPR-qEWONV8iGrIg/zh-cn_image_0000002810651788.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/peXsnLdnRWGI2wYJ3InowQ/zh-cn_image_0000002838651707.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/ZAKazjFyR-6lBNsgG_no0w/zh-cn_image_0000002838771731.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/o9pXWVTlQSylqdVG-tbLaw/zh-cn_image_0000002810491798.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/eR-72m01T-ie_YBQzS98Ig/en-us_image_0000003600081765.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/60n9Dlx3SwaRQfjw2eWRYw/en-us_image_0000003600141712.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3VO-gbulQUWF0xOHbXssxQ/en-us_image_0000003600201254.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/05p_Ab9xSEWWKzAliz__fQ/en-us_image_0000003600081766.png) 
   
  
  
@@ -181,7 +181,7 @@ common层：为提升代码复用性、减少冗余，在common层集中存放�
   
  | 1  | 侧边导航栏  | 使用[HdsNavigation（导航根视图容器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation)组件实现，通过监听窗口宽度变化，动态修改mode单双栏显示。 
  
- | 2  | 顶部标题栏  | 使用[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)组件设置[titleBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 
+ | 2  | 顶部标题栏  | 使用[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)组件设置[titleBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件适应性占满一屏。 
  
  | 3  | 底部导航栏  | 使用[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件实现，通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#barfloatingstyle)属性设置页签悬浮样式。 
  
@@ -199,7 +199,7 @@ common层：为提升代码复用性、减少冗余，在common层集中存放�
 
  | 横向断点  | sm/md（横/纵断点）  | sm  | md  | lg 
   
- | 照片编辑页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/lMQ-HhY5SIm-vt6zOVc6Gg/zh-cn_image_0000002810651790.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/nM2Vrp-MQxauTxTQiBpN2w/zh-cn_image_0000002838651709.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/fVK79uvKRWqCcoBakH5YPQ/zh-cn_image_0000002838771733.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/JYMIphABS1if685JPB6Z-A/zh-cn_image_0000002810491800.png) 
+ | 照片编辑页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/WDGZKEB3TmGlqBnjqEPI-Q/en-us_image_0000003600141713.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/4igCtGO5Tn-NMOpqn4vFTg/en-us_image_0000003600201255.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/93qHnwnaQxu1XptVrmcTUg/en-us_image_0000003600081767.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/BF3WKrB3SqydgavoznxA2g/en-us_image_0000003600141714.png) 
   
  
  
@@ -211,7 +211,7 @@ common层：为提升代码复用性、减少冗余，在common层集中存放�
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 顶部标题栏  | 使用[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)组件自定义TitleView实现。在不同的设备宽度下组件自适应占满一屏。 
+ | 1  | 顶部标题栏  | 使用[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)组件自定义TitleView实现。在不同的设备宽度下组件适应性占满一屏。 
  
  | 2  | 底部/侧边工具栏  | 使用[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)组件实现，通过窗口宽度与高宽比，控制窗口变化时，子组件排列方向为Row或Column。 
  
@@ -227,7 +227,7 @@ common层：为提升代码复用性、减少冗余，在common层集中存放�
 
 在照片浏览页面，用户可通过双指缩放手势动态调整图片宫格布局的显示大小。双指向外张开时，宫格放大，每行图片数量减少；双指向内捏合时，宫格缩小，每行图片数量增多。效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/rKH6KaYBSxe__6IWYUWUFQ/zh-cn_image_0000002810651792.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/mKMxwy8fTKuQSKhTPRz1yQ/en-us_image_0000003600201256.gif)
  
 使用[PinchGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pinchgesture)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#手势事件)或[示例代码](#示例代码)。
  
@@ -267,7 +267,7 @@ common层：为提升代码复用性、减少冗余，在common层集中存放�
 
 图片美化应用的照片浏览页主要用于展示照片及分类导航，以满足用户查看不同相册照片的需求。根据功能设计，将照片浏览页相关内容划分为3个区域，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Ygaxi1ouQe-6KXsZQSiaKw/zh-cn_image_0000002838651711.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/nXTLqA9_TRGBYUoJ7Owm_A/en-us_image_0000003600081768.png)
  
 界面开发
  
@@ -291,7 +291,7 @@ common层：为提升代码复用性、减少冗余，在common层集中存放�
 
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为3个区域，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XwgvtJM0SwCCRgwwTcr2nw/zh-cn_image_0000002838771735.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/DFP-eMHDSam_UMXddIlsqA/en-us_image_0000003600141715.png)
  
 界面开发
  

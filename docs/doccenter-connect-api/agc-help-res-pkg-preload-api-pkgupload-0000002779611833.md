@@ -146,7 +146,7 @@ uploadFileApplyReq
    | 
 M
    | 
-[GWOpUploadFileApplyReq](#ZH-CN_TOPIC_0000002793453941__zh-cn_topic_0000002328236376_li19444185912162)
+[GWOpUploadFileApplyReq](#ZH-CN_TOPIC_0000002806531338__zh-cn_topic_0000002328236376_li19444185912162)
    | 
 上传文件请求体。
   
@@ -232,17 +232,45 @@ Int
   
  
  | 
+fileId
+   | 
+O
+   | 
+String
+   | 
+文件ID。
+ 
+若分批上传，请在非首批上传申请时传入文件ID。
+ 
+取值范围[1, 50]。
+  
+ 
+ | 
+totalPartSize
+   | 
+O
+   | 
+Int
+   | 
+总分段文件数。
+ 
+若分批上传，请务必传入当前参数值。
+ 
+取值范围[0, 10000]。
+  
+ 
+ | 
 filePartApplyInfo
    | 
 O
    | 
-List<[GWFilePartApplyInfo](#ZH-CN_TOPIC_0000002793453941__zh-cn_topic_0000002328236376_li74031824101717)>
+List<[GWFilePartApplyInfo](#ZH-CN_TOPIC_0000002806531338__zh-cn_topic_0000002328236376_li74031824101717)>
    | 
 分段上传信息，分段数取值[0,1000]。
  
 要求待上传的资源包文件不能低于5MB。
  
-若待上传的资源包文件超过5GB，建议分段上传文件。
+若待上传的资源包文件超过5GB，需要分段上传文件。
   
   
  
@@ -269,6 +297,8 @@ O
 String
    | 
 分段序号。最大长度为1024个字符。
+ 
+若分批上传，则每批分段序号需要全局连续。
   
  
  | 
@@ -288,7 +318,11 @@ O
    | 
 Long
    | 
-分段升级包文件大小（字节数）。
+升级包文件大小，单位：字节。
+ 
+分段大小范围为10M-1G。
+ 
+仅最后一段的最小值可以小于10M，但至少为1Byte。
   
   
  
@@ -313,7 +347,9 @@ requestId: *****
     "fileName": "Demo",
     "fileSHA256": "06***d762",
     "fileLength": 100,
-    "fileType": 127,
+    "fileType": 0,
+    "fileId": "12",
+    "totalPartSize": 10,
     "filePartApplyInfo": [
       {
         "partNo": "23",
@@ -345,7 +381,7 @@ ret
    | 
 M
    | 
-[GbasRet](#ZH-CN_TOPIC_0000002793453941__zh-cn_topic_0000002328236376_li1750915382310)
+[GbasRet](#ZH-CN_TOPIC_0000002806531338__zh-cn_topic_0000002328236376_li1750915382310)
    | 
 包含返回码及描述信息的JSON字符串，格式为{"code":retcode, "msg": "description"}，retcode为返回码，description为返回码描述信息。
   
@@ -355,7 +391,7 @@ data
    | 
 M
    | 
-[GWPackageUploadApplyInfo](#ZH-CN_TOPIC_0000002793453941__zh-cn_topic_0000002328236376_li121095061719)
+[GWPackageUploadApplyInfo](#ZH-CN_TOPIC_0000002806531338__zh-cn_topic_0000002328236376_li121095061719)
    | 
 文件上传返回体。
   
@@ -437,7 +473,7 @@ filePartUploadInfos
    | 
 O
    | 
-List<[GWFilePartUploadInfo](#ZH-CN_TOPIC_0000002793453941__zh-cn_topic_0000002328236376_li13859181319182)>
+List<[GWFilePartUploadInfo](#ZH-CN_TOPIC_0000002806531338__zh-cn_topic_0000002328236376_li13859181319182)>
    | 
 升级文件信息。
   
@@ -483,7 +519,7 @@ uploadInfo
    | 
 O
    | 
-List<[GWPackageUploadInfo](#ZH-CN_TOPIC_0000002793453941__zh-cn_topic_0000002328236376_li10194439181816)>
+List<[GWPackageUploadInfo](#ZH-CN_TOPIC_0000002806531338__zh-cn_topic_0000002328236376_li10194439181816)>
    | 
 上传信息。
   
@@ -529,7 +565,7 @@ uploadHeaders
    | 
 M
    | 
-List<[GWUploadHeader](#ZH-CN_TOPIC_0000002793453941__zh-cn_topic_0000002328236376_li193391676196)>
+List<[GWUploadHeader](#ZH-CN_TOPIC_0000002806531338__zh-cn_topic_0000002328236376_li193391676196)>
    | 
 文件上传请求头列表。
   
@@ -626,11 +662,13 @@ public static JSONObject uploadFileApply(String domain, String client_id, String
     JSONObject keyString = new JSONObject();
     //Request Body
     keyString.put("appId", "12345678");
-    keyString.put("versionId", "0");
+    keyString.put("versionId", 0);
     keyString.put("fileName", "Demo");
     keyString.put("fileSHA256", "06***d762");
     keyString.put("fileLength", 100L);
     keyString.put("fileType", 0);
+    keyString.put("fileId", "12");
+    keyString.put("totalPartSize", 10);
     GWFilePartApplyInfo gwFilePartApplyInfo = new GWFilePartApplyInfo();
     gwFilePartApplyInfo.setPartNo("100");
     gwFilePartApplyInfo.setFileSHA256("37***0b45");

@@ -430,7 +430,7 @@ devecocli build --modules library@phone
 devecocli build --product oversea --modules entry --build-mode release
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/NperymVET0WlgV9asOa_BA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/z-Qb-dCwROevkkkCCZFPzQ/note_3.0-zh-cn.png)       
        
         
 - 选定模块的依赖会被自动解析和构建。
@@ -576,7 +576,7 @@ devecocli run --module <module> --device <device> --product <product> --build-mo
           |           
 --build-mode
                    |           
-可选，构建模式名称，默认为debug。更多请可参考[buildModeSet](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section137297344398)。
+可选，构建模式名称，默认为debug。更多请参考[buildModeSet](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section137297344398)。
                  
         
           |           
@@ -1081,7 +1081,7 @@ devecocli emulator start Phone
 devecocli emulator start Phone1 Phone2
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/otb4v49vQRy-wCzhybWjHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/UNDNsE1aTjuI238g0ZELNA/note_3.0-zh-cn.png)       
        
 emulator start命令仅支持启动release版本的模拟器。
       
@@ -1365,7 +1365,7 @@ devecocli emulator image download --device-type phone --os-version "HarmonyOS 6.
 devecocli emulator image download --device-type phone --os-version "HarmonyOS 6.1.1(24)" --force
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LJ64PmPSQZuVc7SJZWZJnw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ro3miAF2QkqxCswhvSErow/note_3.0-zh-cn.png)       
        
 emulator image download命令仅支持下载release版本的模拟器镜像。
       
@@ -1396,13 +1396,13 @@ devecocli emulator image remove --device-type <type> --os-version <version>
           |           
 --device-type
                    |           
-必选，模拟器产品类型，与[下载镜像](#section7190115134818)的--device-type参数一致。
+必选，模拟器产品类型，与[下载镜像](#section1440920311048)的--device-type参数一致。
                  
         
           |           
 --os-version
                    |           
-必选，模拟器镜像版本，与[下载镜像](#section7190115134818)的--os-version参数一致。
+必选，模拟器镜像版本，与[下载镜像](#section1440920311048)的--os-version参数一致。
                  
              
      
@@ -1789,7 +1789,7 @@ devecocli emulator geolocation --longitude <value> --latitude <value> --altitude
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/MVMHYkYqTQqhJYVbE85e-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/T19rRgehRgSoO1crKauHIg/note_3.0-zh-cn.png)       
        
 当前仅支持设置经度、纬度、海拔高度、方向角中的一种。
       
@@ -1916,7 +1916,7 @@ devecocli emulator sensor --light-intensity <value> --humidity <value> --tempera
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/2a_-Uv1lSqeGyPm9CFvUyw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Xu04u2k0S_WHyupkFe7oTw/note_3.0-zh-cn.png)       
        
 当前仅支持设置一种传感器。
       
@@ -2269,7 +2269,7 @@ devecocli skills remove --skill skillname --agent agentname  # skillname需替�
      
 从1.3.0版本开始，支持以字符树的形式查看应用的界面布局，包括控件类型、控件ID、控件坐标边界（[left,top,right,bottom]） 、控件文本和交互标志（clickable、longClickable、scrollable、checkable）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/tWE4dL7vRQ-z-rR5dv338A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/gwWgqX1USyyoyXem0J7gKw/note_3.0-zh-cn.png)       
        
 设备系统要求：API 20及以上版本。
       
@@ -3125,7 +3125,7 @@ ArkTS、C/C++仅支持调用方
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mDMq2okVQaeESyISXJVejg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/qnuN_Tv0RqC6gRJpsdrh_Q/note_3.0-zh-cn.png)       
        
         
 - 环境要求：DevEco Studio 26.0.0 Release及以上版本，DevEco CLI 1.3.0及以上版本。
@@ -3147,7 +3147,7 @@ ArkTS、C/C++仅支持调用方
      
 MCP服务基于DevEco Studio自带的ArkTS语言服务完成语法分析与语言特性查询。当语言服务支持socket传输时（启动时自动探测，无需配置），语言服务以共享模式运行：首个启动的实例在本地端口监听，并将端口记录到工程 .idea/.deveco/arkts/.cache/ 目录下的端口文件中；多个智能体或多个 devecocli serve mcp 实例打开同一工程时，自动复用该语言服务，不再重复启动进程和索引工程，从而降低内存占用、提升启动速度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/rXWn8l2ASHSd2jZPgNZzQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Fpx0NZp9R_SCYoKDlLG4Pw/note_3.0-zh-cn.png)       
        
         
 - 共享按工程路径（PROJECT_PATH）区分：仅同一工程的实例共享同一语言服务，不同工程各自独立。

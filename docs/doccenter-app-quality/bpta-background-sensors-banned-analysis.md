@@ -37,13 +37,13 @@
 - 方法一：通过DevEco软件日志栏中实时过滤(搜索栏支持正则匹配搜索)：(bundleName).*open the sensor|(bundleName).*close the sensor
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/mEqnND-hRJarcZePIvZ_Sg/zh-cn_image_0000002838671359.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/yWSqpUJSRF-_qHsP6HTHog/en-us_image_0000003600201670.png)
   
 
 - 方法二：本地使用命令行控制台实时过滤日志：hdc shell hilog | grep -i "(bundleName).*open the sensor|(bundleName).*close the sensor"
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Q011G5YOQmy0lr6b0oWa2A/zh-cn_image_0000002838671361.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Js6JMsHhT0CrD4Axt5ZKxg/en-us_image_0000003600082182.png)
   
 
 - 
@@ -57,13 +57,13 @@
 - 应用后台不存在长时任务
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/U5ttuhyoQMyEMAHhKc9vSQ/zh-cn_image_0000002810551428.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Tx53jQm8Sg67nGjApbDG3g/en-us_image_0000003600142129.png)
   
 
 - 应用后台存在长时任务
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/q2D0iooATH6kBmb_SyLlzQ/zh-cn_image_0000002810551424.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/R4dWdwcJT6KcObhRqBNsjg/en-us_image_0000003600201671.png)
   
 
   
@@ -134,7 +134,7 @@ export default class EntryAbility extends UIAbility {
 - 过滤日志关键词：(bundleName).*open the sensor|(bundleName).*close the sensor
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/o0fll7QoTkmTTkq7keGXcA/zh-cn_image_0000002810391418.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/oazpBJ19RIuR5mdwMHbtDA/en-us_image_0000003600082183.png)
   
 
 - 

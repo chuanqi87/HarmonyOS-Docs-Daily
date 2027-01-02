@@ -7,7 +7,7 @@
 系统监控应用申请的线程数量，当应用线程数量超过系统阈值时，会抓取维测信息，并对应用进行管控。本文旨在为开发者介绍系统的线程泄漏检测机制，并提供开发态与运维态的问题分析思路。此外，本文还提供线程泄漏问题分析与定位实践系列文章，旨在系统梳理线程泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的线程使用习惯。文章如下：
  
 
-- [线程泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-threadleak-fault-mode)：线程是应用并发执行的核心资源，可通过pthread_create()、std::thread()等方式创建。若管理不当（如线程未正常退出、线程任务阻塞），会导致线程持续堆积，最终触发系统管控，用户感知应用闪退。同时，此文为开发者提供了开发态和运维态两种场景的分析思路，构造典型线程泄漏案例并展示分析过程。
+- [应用线程泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-threadleak-fault-mode)：线程是应用并发执行的核心资源，可通过pthread_create()、std::thread()等方式创建。若管理不当（如线程未正常退出、线程任务阻塞），会导致线程持续堆积，最终触发系统管控，用户感知应用闪退。同时，此文为开发者提供了开发态和运维态两种场景的分析思路，构造典型线程泄漏案例并展示分析过程。
 
   
 []()[]()
@@ -76,7 +76,7 @@ Threads:        39
 
 - 订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)，资源泄漏事件中包含应用申请的线程数量，同时也包含维测日志。开发者可以结合故障事件提供的信息与维测日志进一步分析后续改进方向。
 
-- 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-killed-events)，若应用因线程泄漏发生终止，事件的reason字段会上报ResourceLeak(ThreadLeak)或者ThreadKiller。 开发者可以通过监听此事件，快速识别本次应用终止的故障类型，也可以汇总其他应用终止事件，分析线程泄漏故障在所有故障中的占比。
+- 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-killed-events)，若应用因线程泄漏发生终止，事件的reason字段会上报ResourceLeak(ThreadLeak)或者ThreadKiller。开发者可以通过监听此事件，快速识别本次应用终止的故障类型，也可以汇总其他应用终止事件，分析线程泄漏故障在所有故障中的占比。
 
  
   
@@ -263,7 +263,7 @@ Tid:1527, Name:xxx
 - 
 结合调用栈对代码进行分析，找到泄漏原因。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Zq0qtyqiSQOD85F08GtNuQ/zh-cn_image_0000002810391472.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/nKrFjjCzRZeDXuFERAFTJw/en-us_image_0000003600142256.png)
   
 
  
@@ -310,7 +310,7 @@ DevEco Profiler调优工具：开发者可使用DevEco Studio的Profiler调优�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/8jdDWB2yQWeR39yg6eI-wA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/BQvru_MxR8qzHkLhcoWSew/note_3.0-en-us.png) 
  
 开发阶段：推荐使用DevEco Studio的Profiler调优功能，不仅支持图形化展示应用的线程增长趋势，也支持抓取录制过程中应用申请的线程数量和线程调用栈。
   
@@ -338,13 +338,13 @@ DevEco Profiler调优工具：开发者可使用DevEco Studio的Profiler调优�
 - 应用执行可能发生线程泄漏的业务，等待业务执行完成，停止录制，获得录制结果。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/PTqejRsXR9GptLuthohG0Q/zh-cn_image_0000002838671413.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/DxyOfqlERR6mnnZKMz1EcA/en-us_image_0000003600201798.png)
   
 
 - 
 获得录制结果如下图所示：单击下图1处展开Threads泳道，再单击下图2处的Call Trees，即可在图3中查看线程数量。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/UB4-p5_1RA6YRYjEDwx9Uw/zh-cn_image_0000002838551399.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/FIynFea5Q1SXUjwluMQd1w/en-us_image_0000003600082310.png)
   
 
 - 

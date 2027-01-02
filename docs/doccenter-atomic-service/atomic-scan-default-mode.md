@@ -13,9 +13,9 @@
      
 默认界面扫码UX：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/U1t6OPIJSw2FjHG6tG3WPA/zh-cn_image_0000002834468357.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Zq7DczjaRDaxKmuVcarWSQ/zh-cn_image_0000002810527118.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/zreOxzVtT4KWy3ZTUxr_FA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/W5Hi4FWQTAyRsAbYE4TYLg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -85,7 +85,7 @@
      
 使用默认界面扫码的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/33tlgbSGRmSRblDZtG3UlA/zh-cn_image_0000002806148602.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ge1rc5WwSCWKxPji8DVp9g/zh-cn_image_0000002838487051.png)
      
       
 -        
@@ -135,7 +135,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/sDReSLAXTz2zMKHC3VnB2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/dKi48OmiSvKjKyXhKIqXsA/note_3.0-zh-cn.png)       
        
 startScanForResult()接口需要在页面和组件的生命周期内调用。若需要设置扫码页面为全屏或沉浸式，请参见[开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-develop-apply-immersive-effects)。
       

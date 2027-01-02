@@ -47,7 +47,7 @@ let session = rcp.createSession();
  
 场景1运行效果：使用uploadFromFile方法上传文件content-type系统默认为'application/octet-stream'，运行日志如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/pZu5g54cRIOnjUgPUSvu5A/zh-cn_image_0000002768139480.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/kmYxJgaRQVOAmC7ly2Jh4A/zh-cn_image_0000002818251196.png)
  
 
  
@@ -102,19 +102,19 @@ uploadMultiPartFormFileForCommon(multiForm: rcp.MultipartForm) {
  
 使用沙箱路径上传表单文件，系统默认会根据文件名类型匹配content-type，此为图片类型文件上传，即为image/jpeg，运行日志如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/3U2S-T5NTS2LwBSSR7EY9g/zh-cn_image_0000002797580145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3FwSdB5MSHyosYz6bE8EfA/zh-cn_image_0000002846291023.png)
  
 场景2：使用文件数据上传表单文件。
 
 - 基于文件URI将文件数据读取到ArrayBuffer中，并构建类型为FileContent的contentOrPath参数。
 ```ts
 const srcFile = fileIo.openSync(uri, fileIo.OpenMode.READ_ONLY);
-    let stat = fileIo.statSync(srcFile.fd);
-    console.log('文件长度:' + stat.size);
-    let buf = new ArrayBuffer(stat.size);
-    fileIo.readSync(srcFile.fd, buf);
-    console.log('文件转换二进制数组:' + buf);
-    let content: rcp.FileContent = { content: buf };
+let stat = fileIo.statSync(srcFile.fd);
+console.info(`文件长度:${stat.size}`);
+let buf = new ArrayBuffer(stat.size);
+fileIo.readSync(srcFile.fd, buf);
+console.info(`文件转换二进制数组:${buf}`);
+let content: rcp.FileContent = { content: buf };
 ```
  
 
@@ -133,11 +133,11 @@ let remoteFileName: string = 'test.jpg';
 场景2运行效果：
 
 - 如果配置参数remoteFileName，系统默认会根据文件名类型匹配content-type，此为图片类型文件上传，即为'image/jpeg'，运行日志如下图所示。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/_U6UZuHpSrm8GQpM7sRffw/zh-cn_image_0000002797461851.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/nERC02UjQXWN0piPw255OA/zh-cn_image_0000002846211047.png)
  
 
 - 如果不配置参数remoteFileName，或者设置为undefined，系统无法识别为图片类型文件，即使设置contentType参数为'image/jpeg'，上传数据依然无法识别，运行日志如下图所示：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/W-dYYS6iRNuoK-UAld8pGQ/zh-cn_image_0000002797581829.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/DKwaSO5JRQ6WG_qxajLJPw/zh-cn_image_0000002797581829.png)
  
 
  

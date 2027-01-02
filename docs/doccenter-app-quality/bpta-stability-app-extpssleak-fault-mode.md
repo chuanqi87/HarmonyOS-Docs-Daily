@@ -163,7 +163,7 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
 - 
 将内存栈日志导入DevEco Studio中Profiler工具，并按照[运维态问题分析思路](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-nativeheap-fault-mode#section151162273105)找到异常申请的内存及其调用栈如下图所示。从筛选出的内存调用栈可以看出这份内存共申请了12次，总共申请了4.5GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/gFV5f_CsS4-n6V2XXiqGcg/zh-cn_image_0000002810551746.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Xv2px3lmQd2EHFwE6BUdPg/en-us_image_0000003600201781.png)
   
 
   
@@ -171,7 +171,7 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
 - 
 分析内存调用栈指向的代码段，发现应用循环申请超大内存未释放，最终导致了泛PSS内存泄漏：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/PbqLgVJ3S4KIUyHkfO0EWQ/zh-cn_image_0000002838551667.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/IuKRDirESIS7x5kpxgUvCg/en-us_image_0000003600082293.png)
   
 
  
@@ -187,19 +187,19 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
 - 
 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ZusMLIVRRU23uLjzpZfGJg/zh-cn_image_0000002810391742.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Kq3dokHjSaeGYCbBzBaejA/en-us_image_0000003600142240.png)
   
 
 - 
 参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section94641340515)点击Native Heap泳道，找到可疑的内存调用栈如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/usx9gvz3S-mtp5vImc5ywg/zh-cn_image_0000002810551750.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Pzgd5wNgRH6NIlpL9uJWig/en-us_image_0000003600201782.png)
   
 
 - 
 分析内存调用栈指向的代码段，发现应用正在循环申请超大内存未释放，最终导致了泛PSS内存泄漏：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ANBW8UGyTXOReDJo37oj_A/zh-cn_image_0000002838671681.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/qhAXuhkhTx2gI6X7jyccnQ/en-us_image_0000003600082294.png)
   
 
  

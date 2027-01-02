@@ -14,6 +14,6 @@
 
  
  
-具体操作方法为：在任务列表中单击Allocation任务后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/YgiSy5--SWG1_x3HY9OtWQ/zh-cn_image_0000002810591504.png)按钮。
+具体操作方法为：在任务列表中单击Allocation任务后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/v7uSAEGwTseNSZ2JRKZXCQ/zh-cn_image_0000002793022670.png)按钮。
  
 在分析结束后，呈现出的数据类型以及相应的处理方法，与非启动过程的分析相同，请参考[内存分析介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations-memory)、[内存分析数据筛选](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations-data-filtering)。

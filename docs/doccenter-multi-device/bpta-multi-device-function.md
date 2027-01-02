@@ -27,7 +27,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/GbIBud1tSMeFm-wE8ITKGQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/_CwTgh0CR12SvygRX8MZJA/note_3.0-en-us.png) 
  
 
 - 
@@ -75,7 +75,7 @@ if (canIUse('SystemCapability.Communication.NFC.Core')) {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/8zAMJ8ChQpO4kJNMES68MQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ZbnRl3I3TZmeN0GhHNW4mA/note_3.0-en-us.png) 
  
 
 - 
@@ -120,7 +120,7 @@ DevEco Studio会根据创建的工程所支持的设备自动配置联想能力�
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/u_1zvWu4SJ6bSatBqnoMvQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/7Fzxy28sQiaVyerdAZBs7Q/note_3.0-en-us.png) 
  
 
 - 

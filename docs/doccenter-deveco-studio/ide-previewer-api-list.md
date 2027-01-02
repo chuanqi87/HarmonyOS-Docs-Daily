@@ -1129,7 +1129,7 @@ ValueType
 
 从DevEco Studio 6.0.0 Beta5版本开始，仅支持在预览/预览调试Stage模型的HAP/HSP时，使用文件管理的相关API，并且需要先打开Enable file operation开关。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/CIcN3WuOR3qpnNZkFtnXyw/zh-cn_image_0000002838712045.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/zmQIIeKLSyiga5VOspS-Nw/zh-cn_image_0000002793023858.png)
   
 
 

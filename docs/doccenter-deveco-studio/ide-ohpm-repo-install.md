@@ -41,7 +41,7 @@ ohpm-repo install [options]
  
 可以在install命令后面配置--config <string>参数，指定配置文件路径。支持相对路径，以当前命令行工作路径作为根目录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/7DJBogGJRjqmYPyY6UIhpA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/WxtD1tXYRHi-L290mCvzdg/note_3.0-zh-cn.png) 
 
 执行install成功后，会在<deploy_root>/conf中生成一个运行时配置文件config.yaml，作为后续命令的配置文件，其中<deploy_root>为[ohpm-repo部署目录](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#section77641227123)。
  
@@ -61,7 +61,7 @@ ohpm-repo install [options]
  
 在install命令后面配置-s或者--skip-db，指定是否跳过对mysql数据库中数据表的初始化；默认会读取ohpm-repo解压目录中的schema.sql文件，对mysql数据库中的表进行初始化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/xfGOA1OJQX-ZPxa8c31ZFw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/cPHepVnpS0-lwoftOlMBLA/caution_3.0-zh-cn.png) 
 
 1. 在ohpm-repo配置文件config.yaml中，配置项db.type只有为mysql时，此参数才生效。
  
@@ -95,7 +95,7 @@ ohpm-repo install  --config D:\config.yaml
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/p3UtYLUaSWiSTXnwDv2T9w/zh-cn_image_0000002810589862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/aYpb4rUhTYC5Pk_YEZYFXw/zh-cn_image_0000002793023628.png)
  
  
 []()[]()
@@ -103,7 +103,7 @@ ohpm-repo install  --config D:\config.yaml
 
 安装成功后，必须根据给出的提示信息刷新环境变量，针对Windows系统和Linux/Mac系统，有不同处理方式：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/BdDRKksASqi2fcxlD_rA8Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/T1j-J94bQMCLUWMi7d_-jg/note_3.0-zh-cn.png) 
 
 
 - Windows系统： 关闭当前窗口，重新开启一个窗口。

@@ -65,7 +65,7 @@ API异步回调插桩：支持API异步回调函数的前置、后置和替换�
 
 开发者要使用Aspect插件对HarmonyOS工程进行插桩，需要进行编写切面类和注册切面类两个步骤。其中切面类的编写会因场景不同而略有差异，本文将在[不同应用场景的切面类开发](#不同应用场景的切面类开发)中详细介绍。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/VbCfobntQGWJFV2pZVdgNw/zh-cn_image_0000002838605269.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/d63kN5bhTaqZIWwfeL_Aug/en-us_image_0000003600199961.png)
  
   
 []()[]()
@@ -210,7 +210,7 @@ struct CompA {
  
 开发步骤
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/XCZk66GqSPeWN0URbIVM1Q/zh-cn_image_0000002838725275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/580Id22SRaS33z43Q0kz4A/en-us_image_0000003600081473.png)
  
 
 - 
@@ -292,7 +292,7 @@ getLocation(): void {
  
 开发步骤
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/f5ZoxdWQRcOPnNzXV_qptg/zh-cn_image_0000002810605352.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/KM3C6iFYR4WSz0ts3Rui-Q/en-us_image_0000003600141420.png)
  
 
 - 
@@ -378,7 +378,7 @@ getLocationAddress(): void {
  
 开发步骤
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/HvsQG1rcTmmoomP8wcmnyA/zh-cn_image_0000002810445374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/AYKew9HRQsW4WGEWK6ThBw/en-us_image_0000003600199962.png)
  
 
 - 
@@ -388,7 +388,7 @@ getLocationAddress(): void {
 - 
 在切面类MyCallAspect中定义方法replaceGetLocation()，使用@Replace将其标记为替换插桩切面方法。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/sxrmcArWQn-nY9YDRwp0jA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/7bIJu9VyTaiuBtVHmq5oDA/caution_3.0-en-us.png) 
   
 切面方法的参数和返回类型需要与目标方法保持一致。
   
@@ -470,7 +470,7 @@ getLocation(): void {
  
 开发步骤
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/72KRVhwUT6uGGOJ6rKcthQ/zh-cn_image_0000002838605271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/FppkKgYyRP6DWBxci1UCvQ/en-us_image_0000003600081474.png)
  
 
 - 
@@ -480,7 +480,7 @@ getLocation(): void {
 - 
 在切面类MyCallbackAspect中定义方法getAddress()，使用@Replace将其标记为替换插桩切面方法。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/kqoYabsqTDy1mHt5SEeQ-w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/RX1su6yoQmC7yQOh20rFlw/caution_3.0-en-us.png) 
   
 切面方法的参数和返回类型需要与目标方法保持一致。
   
@@ -567,7 +567,7 @@ Button($r('app.string.event_onclick'))
  
 开发步骤
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/lD-S6wvSSUaY8TbFko2fAA/zh-cn_image_0000002838725277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/EvvBCxHdQfyt0z6gBXs-WA/en-us_image_0000003600141421.png)
  
 
 - 

@@ -14,7 +14,7 @@ ohpm list [options] [[<@group>/]<pkg>[@<version>]]
 alias: ls
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/VcL_xpziSBet5ICsxskQTg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/AOb-tT9hRcS4WtZOkJzjiA/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -54,7 +54,7 @@ alias: ls
  
 由于DevEco Studio控制台默认最多输出5000行，对于大工程建议通过 ohpm list -d <number> > fileName.txt 命令，将内容输出到指定文件中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/F4HFAcMiSVKzkGJP_-pgjA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Vv24_9EcSRGU-PERRFhdsA/note_3.0-zh-cn.png) 
 
 若输出出现乱码问题，请执行 powershell -Command "(Get-Content 'fileName.txt') -replace ([char]27 + '\[[0-9;]*m'), ''" > result.txt，将内容输出到result.txt文件中。
  
@@ -122,7 +122,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 - 类型：string
 
  
-可以在 list 命令后面配置 --target_path <string> 参数，用来指定在特定目标产物target语境下各模块的依赖配置文件（oh-package.json5）的路径。在执行ohpm list时，ohpm会优先安装<target_path>/<moduleName>/oh-package.json5文件中依赖。详情参见[target_path](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-install#section79331822125611)。
+可以在 list 命令后面配置 --target_path <string> 参数，用来指定在特定目标产物target语境下各模块的依赖配置文件（oh-package.json5）的路径。在执行ohpm list时，ohpm会优先读取<target_path>/<moduleName>/oh-package.json5文件中依赖。详情参见[target_path](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-install#section79331822125611)。
  
  
 []()[]()
@@ -164,7 +164,7 @@ ohpm list
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/gRhH0vHSTqa00WnTBbhSOw/zh-cn_image_0000002810432046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/mQvRCm9BQ0KwPCLFnMAz7Q/zh-cn_image_0000002793023886.png)
  
 
 - 
@@ -178,7 +178,7 @@ ohpm list universalify
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/x2tNG_nJSmugyihV-t4m6Q/zh-cn_image_0000002838591959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/-UMFpCilREShE_pkJ_GkfA/zh-cn_image_0000002792863930.png)
  
 
 - 查看当前项目所有module安装的所有三方库及依赖关系。

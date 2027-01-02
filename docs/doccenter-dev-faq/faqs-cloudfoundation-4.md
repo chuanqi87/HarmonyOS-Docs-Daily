@@ -27,6 +27,6 @@
 - 一旦HarmonyOS 开发者中心认证信息失效，端侧用户将暂时失去“认证用户”身份，此时对云数据库的更新（upsert）权限会立即被收回，无法再执行任何需要“认证用户”身份的数据更新操作。详细请参考[权限管理](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-clouddb-aboutclouddb-0000001080975612#section13972247121)。
 
 - 判断失效的核心方法推荐“主动+被动”双保险做法。
-[]()[]()主动检测：（App启动或写库前）先取currentUser，再调silentSignIn()拉起华为帐号授权页。
+[]()[]()主动检测：（App启动或写库前）先取currentUser，再调silentSignIn()拉起华为账号授权页。
  
 被动兜底：（调用云端接口时）捕获executeUpsert()等接口返回的401/403或PERMISSION_DENIED。

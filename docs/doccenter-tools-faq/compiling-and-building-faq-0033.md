@@ -4,13 +4,13 @@
 # 构建任务与文件冲突报错
  
 
-Q：构建报错"Cannot read properties of undefined(reading 'XXX')"时如何排查和解决？
+Q：构建报错“Cannot read properties of undefined(reading 'XXX')”时如何排查和解决？
  
 A：请先根据XXX的值从以下场景排查，没解决问题再参考最终方案。
  
 
 - 场景一：
-[]()[]()问题现象：编译构建时，出现报错"Cannot read properties of undefined(reading 'setEnabled')"。
+[]()[]()问题现象：编译构建时，出现报错“Cannot read properties of undefined(reading 'setEnabled')”。
  
 问题确认：
  
@@ -34,13 +34,13 @@ export default {
  
 
 - 场景二：
-[]()[]()问题现象：编译构建时，出现报错"Cannot read properties of undefined(reading 'isSO')"。
+[]()[]()问题现象：编译构建时，出现报错“Cannot read properties of undefined(reading 'isSO')”。
  
 解决措施：升级到DevEco Studio 5.1.0.840及以上的版本。
  
 
 - 场景三：
-[]()[]()问题现象：编译构建时，出现报错"Cannot read properties of undefined(reading 'getPluginId')"。
+[]()[]()问题现象：编译构建时，出现报错“Cannot read properties of undefined(reading 'getPluginId')”。
  
 解决措施：
  
@@ -60,15 +60,15 @@ export default {
  
 
 - 场景四：
-[]()[]()问题现象：执行hap覆盖率测试时，出现报错："Error Message: Cannot read properties of undefined (reading 'module')"。
+[]()[]()问题现象：执行hap覆盖率测试时，出现报错：“Error Message: Cannot read properties of undefined (reading 'module')”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/407-MTJyQ22SfFb8xDlFLA/zh-cn_image_0000002774299982.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/UHRNH3kbT32D4jrrRbSc-g/zh-cn_image_0000002774299982.png)
  
 可能原因：工程下hap和hsp模块的build-profile.json5中targets包含ohosTest，但是ohosTest目录不存在，导致构建过程获取模块的ohosTest信息失败。
  
 解决措施：检查工程所有模块，如果build-profile.json5下targets里配置了ohosTest，模块内确保有src/ohosTest目录及目录对应结构；如不需要ohosTest，则在targets内删除ohosTest。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/n3Gv6S9aQ7CU-VMgeQVqZQ/zh-cn_image_0000002774459966.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/3UUkoLhlQLSBSHarnWN0gg/zh-cn_image_0000002774459966.png)
  
 
  
@@ -91,11 +91,9 @@ export default {
  
 如果上述文件中并未排查出问题，请及时提单反馈。
  
-请按照如下步骤进行操作：[提单链接](https://developer.huawei.com/consumer/cn/support/)，在线提单 -> 问题分类选择"HarmonyOS NEXT / 开发工具 / DevEco Studio"。
+请按照如下步骤进行操作：[提单链接](https://developer.huawei.com/consumer/cn/support/)，在线提单 -> 问题分类选择“HarmonyOS NEXT / 开发工具 / DevEco Studio”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/C07biiJ0SyaHj6nhVZTOTA/zh-cn_image_0000002803779695.png)
- 
-Q：命令行手动执行构建命令时，如果构建失败并提示"ERROR: Task xxx was not found in the project xxx"，应该如何处理？
+Q：命令行手动执行构建命令时，如果构建失败并提示“ERROR: Task xxx was not found in the project xxx”，应该如何处理？
  
 A：请检查以下内容：
  
@@ -107,14 +105,14 @@ A：请检查以下内容：
 - 确认项目路径是否正确。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/mX7YPlkLQLiq575peNm6vg/zh-cn_image_0000002803619777.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/-aAOkBijRhSh-GQcDP2iaw/zh-cn_image_0000002803619777.png)
  
 问题确认：
  
 
 - 执行hvigor tasks命令，查看该命令是否存在。
 
-- 查看对应工程中module.json5文件中"type"字段是否为命令执行模块。比如图中执行assembleHar命令，是对工程中的har模块进行打包，若module.json5文件中的"type"字段不是"har"类型，则会出现上述错误提示。
+- 查看对应工程中module.json5文件中“type”字段是否为命令执行模块。比如图中执行assembleHar命令，是对工程中的har模块进行打包，若module.json5文件中的“type”字段不是“har”类型，则会出现上述错误提示。
 
  
 解决措施：
@@ -122,14 +120,14 @@ A：请检查以下内容：
 
 - 执行正确命令。
 
-- 查看工程中 module.json5 文件的"type"字段，执行相应命令。
+- 查看工程中 module.json5 文件的“type”字段，执行相应命令。
 
  
-Q：编译构建时，出现错误信息"Duplicated files found in module xxx. This may cause unexpected errors at runtime"。
+Q：编译构建时，出现错误信息“Duplicated files found in module xxx. This may cause unexpected errors at runtime”。
  
 A：构建时存在不同版本的同名SO文件会导致问题。例如，将har模块产物中的SO文件拷贝到entry模块的libs目录下，此时har模块和entry模块中都有一个名为libhar.so的文件。如果再配置entry依赖har，构建entry时就会出现错误。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-PFcxDnMSaWqyah44VALXg/zh-cn_image_0000002774299996.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/1mW9VgCYSbK7pRUqy6B2yg/zh-cn_image_0000002774299996.png)
  
 使用select、pickFirsts、pickLasts等配置项选择要使用的.so文件。select提供对 native 产物的精准选择，优先级高于excludes、pickFirsts等配置项。pickFirsts和pickLasts按照.so文件的优先级顺序打包，优先级顺序基于依赖收集的顺序，越晚被收集的优先级越高。
  
@@ -137,4 +135,26 @@ A：构建时存在不同版本的同名SO文件会导致问题。例如，将ha
  
 在entry/build-profile.json5中，配置select选中har模块中的so文件，package选中包名为har的模块，include选中libhar.so文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/BxzPlPfvS2W0x1F-xq8kew/zh-cn_image_0000002774300002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/5w6aryXPS1ar9ztht4Qufw/zh-cn_image_0000002774300002.png)
+ 
+Q：Hvigor编译构建时报错“Error Code: 11204004，Error: File Resource Error”如何解决？
+ 
+A：执行Hvigor编译时提示“Tools execution failed”，报错“Error Code: 11204004，Error: File Resource Error”，报错信息形如“Failed to copy the file from '.../xxx/src/main/resources/rawfile/xxx.png' to '.../entry/build/.../intermediates/res/default/resources/rawfile/xxx.png', No error”。该问题多见于clean后首次全量构建，且为间歇性出现。
+ 
+问题原因：[restool](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restool)工具多线程并行编译资源时，所有依赖模块的[rawfile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/resource-categories-and-access)文件会统一拷贝到entry模块构建产物目录下的rawfile目录。Windows下多线程并发写入同一目录时存在文件系统竞态条件，文件拷贝API返回失败但GetLastError()为0，因此报错信息末尾显示“No error”。clean后首次全量构建时，资源编译任务检测到resConfig.json不存在，触发全量资源编译，多个线程同时向同一目标目录拷贝rawfile文件，线程调度时序的不确定性导致间歇性竞态失败；增量编译时构建中间产物已存在，restool无需全量重新拷贝rawfile文件，因此不会触发该竞态。跨模块rawfile重名文件会加剧并发写入冲突的概率。
+ 
+解决措施：
+ 
+方案一（快速规避）：遇到报错时，手动删除entry模块的资源中间产物目录（entry/build/product/intermediates/res/default/resources/rawfile）后重新编译。此操作会清除残留的半成品目录，使下次拷贝从干净状态开始。
+ 
+方案二：消除跨模块rawfile重名文件，对重名文件添加模块前缀重命名（如my_end.png）。
+ 
+方案三（降低竞态概率）：在工程根目录的[hvigor-config.json5文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-set-options)中关闭Hvigor并行执行，关闭后编译时间会有所增加，配置如下：
+ 
+```json
+{
+  "execution": {
+    "parallel": false
+  }
+}
+```

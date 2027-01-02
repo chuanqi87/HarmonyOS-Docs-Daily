@@ -3,7 +3,13 @@
 []()[]()  
 # 开发态性能检测
  
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/0FvZZxGNQ0aSclCysxEunA/note_3.0-en-us.png) 
  
+本文章依赖的AppAnalyzer工具仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+  
+
+  
 []()[]()
 #### 简介
 
@@ -15,7 +21,7 @@
  
 本文将介绍调优的方法和常用工具，帮助开发者更好地分析和解决应用程序中的性能问题，提升用户体验，实现应用程序的高效稳定运行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/riElqMFcTCu5p1yPyyKRxg/zh-cn_image_0000002838671517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/eEKhwr-NQ6-Myat30B8sQA/en-us_image_0000003600141955.png)
  
 性能调优贯穿于HarmonyOS应用开发的整个生命周期中，开发前有性能最佳实践和指南等赋能套件让开发者快速上手学习，开发过程中有性能工具开发套件覆盖应用开发各阶段，应用开发完成上架后有专业的性能测试工具检查测试应用性能指标。目前DevEco Studio主要集成了四种性能工具，在不同的开发阶段各有侧重，主要分为性能问题检测类工具和性能问题分析类工具。本文重点介绍使用性能问题检测类工具来检测应用性能问题。
  
@@ -35,7 +41,7 @@
  
 在已打开的代码编辑器窗口单击右键点击Code Linter，或在工程管理窗口中鼠标选中单个或多个工程文件/目录，右键选择Code Linter > Full Linter执行代码全量检查。如图所示输入@performance，过滤性能检查结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/zdoq3Gz_RYCJUw_fjkC0cA/zh-cn_image_0000002838551517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/SriSrkzGSTaEkoH0r8uN0A/en-us_image_0000003600201497.png)
  
 详细使用指导见：
  
@@ -45,7 +51,7 @@
  
 [性能规则@performance](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-performance)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/kxSReAfWT7md0nLQZg5r8w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/shqlLU3HQ7aWpvdqFC-0SQ/note_3.0-en-us.png) 
  
 
 - 
@@ -75,7 +81,7 @@
  
 启动DevEco Studio，连接设备，打开应用，依次执行以下操作：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZiGThN8ESbidlMJPkxjH3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/zDwkv6vdQFqgH2mE684qpg/note_3.0-en-us.png) 
  
 在使用AppAnalyzer工具前，请确保完成以下准备工作：
   
@@ -87,7 +93,7 @@
   
 4、将编译模式Build Mode设置为release。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/wP_57D3-QpGlckV-B9SRuQ/zh-cn_image_0000002810391594.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/oQE4F5u9RgegNxICR_2YEA/en-us_image_0000003600082009.png)
   
 
  
@@ -95,43 +101,43 @@
 - 
 点击菜单栏Tools，选择AppAnalyzer进入AppAnalyzer页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JJof6_g9TjOwB7y64sfyAQ/zh-cn_image_0000002838551513.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZPnl2CjSS-KchWDiSihQ1g/en-us_image_0000003600141956.png)
   
 
 - 
 在AppAnalyzer页面，默认选择场景化体检。以页面间转场场景为例，点击“手动性能页面间转场体检”即可进入体检界面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/vvBwSN0WRPa8Ro5r4w-ltg/zh-cn_image_0000002838551523.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/54Li3o6YQkKIqr9F4JDKMA/en-us_image_0000003600201498.png)
   
 
 - 
 在准备体检时，开发者需要保持手机解锁状态，待被检测应用自动安装并运行后，即表示准备完成。然后操作手机至检测页面，点击开始按钮开始体检。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BL-6IRPJRlWR8qmYzPRxTg/zh-cn_image_0000002810391586.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/1UprEIi0QiawdguzJGqY5w/en-us_image_0000003600082010.png)
   
 
 - 
 等待界面出现“体检中，请操作手机”时，开始操作手机，等待体检工具录制和分析。操作完成后，可以点击结束按钮结束体检。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/y5zzCfmTS-ycRvUPunCQQw/zh-cn_image_0000002838551519.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gooCZSeVTlyHm-2U3PhT0A/en-us_image_0000003600141957.png)
   
 
 - 
 等待体检工具生成报告。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/GYaDX9HAR6iMkWIAGIWmXA/zh-cn_image_0000002838671527.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9uFmm9XQSfSCDNYOR6Q6Dg/en-us_image_0000003600201499.png)
   
 
 - 
 查看检测结果报告，点击展开检测报告中的“页面间转场”，如果体检不为满分100，点击展开体检检测结果，若显示诊断异常（如下图中出现黄色、红色警告），则表示存在页面间转场的性能问题。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PHC7LR70QbSy8ziKyHFwhQ/zh-cn_image_0000002810391592.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/UiYRSupzSpKhnaSPQ3nj3w/en-us_image_0000003600082011.png)
   
 
 - 
 检测存在故障时，开发者可通过点击“可能故障原因”，查看详细测试结果及优化建议。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/kMhxrK-yRtOmsLR2Q9ogyg/zh-cn_image_0000002810391596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/7cdy4Nt-RW24qEyoUSpTpw/en-us_image_0000003600141958.png)
   
 
  
@@ -151,7 +157,7 @@
  
 图1 Testing测试报告导入体检工具分析流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/lxh1j7UnQ4ai08MmsmUa9A/zh-cn_image_0000002810391590.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/1Q5I3mqXQR6x20yJtg13iw/en-us_image_0000003600201500.png)
  
 Testing测试报告导入体检工具分析的过程主要包括以下步骤。
  
@@ -161,19 +167,19 @@ DevEco Testing测试
   
 使用DevEco Testing进行场景化性能测试，支持编写测试脚本和自定义测试场景对应用性能进行评估。具体使用方法和指导请见：[场景化性能测试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V13/perf-testing-V13#section12324184817324)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/TQu7PoPFQ5qWjn95wDFF2w/zh-cn_image_0000002810391584.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/QcW-Ay6PT0yfzTYZfo0b3g/en-us_image_0000003600082012.png)
   
 查看测试结果
   
 根据DevEco Testing检测结果，查看是否存在页面间转场等场景不达标的问题。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7JHWqJbKQYK5aS6kxKefzA/zh-cn_image_0000002810551588.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/rtZ-olojQbW0zCgORZbZKA/en-us_image_0000003600141959.png)
   
 获取测试报告
   
 点击导出IDE体检文件按钮，跳转至报告文件本地路径，获取DevEco Testing体检测试报告。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/n_et3zB0RNCcvuaZTlJfAg/zh-cn_image_0000002838551521.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/xCFIFjWuTm27_HN-oKg4eA/en-us_image_0000003600201501.png)
   
 
 - 
@@ -181,17 +187,17 @@ DevEco Testing测试
   
 通过DevEco Testing发现问题后，为深入分析问题，可将获取的体检报告导入体检工具AppAnalyzer进行具体定位和优化。打开DevEco Studio，点击AppAnalyzer图标进入AppAnalyzer页面，随后点击“体检历史”按钮，跳转至历史记录页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/2bdHXIH4SbejAIHPdsbecQ/zh-cn_image_0000002838551511.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/2HCzNLpWRhW4NcsW_R81nQ/en-us_image_0000003600082013.png)
   
 点击“导入报告”，即可将Testing测试诊断出的体检文件导入体检工具进行解析。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GSuOsPVCSf6D25HM0GduLQ/zh-cn_image_0000002838671519.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/l6wVTH3YQxSZfFsNh2cHPw/en-us_image_0000003600141960.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Pw9Vu6nKQ_2mfo4ZT7fMOA/zh-cn_image_0000002810551586.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/7fk2vAqRSqix83R8BkMzAg/en-us_image_0000003600201502.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kxIJU01WS0CANIf4TEKnwA/zh-cn_image_0000002838671521.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/mWr5xSBYTgy_qC2BLc477w/en-us_image_0000003600082014.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/n4kHuYU3QKuv0JzIZDImYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/BW78GXSFRNWuy4Of526WSA/note_3.0-en-us.png) 
  
 检测报告导入前注意事项：
   
@@ -223,7 +229,7 @@ DevEco Testing测试
 
  | 规则ID（@规则集/规则）  | 针对的性能场景  | 级别  | 规则描述与参考优化方案链接 
   
- | @performance/sparse-array-check  | 通用性能场景-ArkTs编程规范  | suggestion  | 建议[避免造成稀疏数组](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-arkts-high-performance#section986811417525)。 
+ | @performance/sparse-array-check  | 通用性能场景-ArkTs编程规范  | suggestion  | 建议[避免造成稀疏数组](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-arkts-high-performance#避免造成稀疏数组)。 
  
  | @performance/number-init-check  | 通用性能场景-ArkTs编程规范  | suggestion  | 该规则将检查[number类型变量避免整型和浮点型混用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-high-performance-programming#number类型变量避免整型和浮点型混用)。 
  
@@ -231,11 +237,11 @@ DevEco Testing测试
  
  | @performance/hp-arkui-image-async-load  | 丢帧-通用丢帧  | suggestion  | 建议[并发优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-click-to-click-response-optimization#并发优化)。 
  
- | @performance/hp-arkui-load-on-demand  | 丢帧-滑动丢帧  | warn  | 建议使用[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list#section69931513103314)。 
+ | @performance/hp-arkui-load-on-demand  | 丢帧-滑动丢帧  | warn  | 建议使用[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list#lazyforeach)。 
  
  | @performance/hp-arkui-remove-container-without-property  | 丢帧-通用丢帧  | suggestion  | 建议尽量[布局优化指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-optimization-guidance)。 
  
- | @performance/hp-performance-no-closures  | 通用性能场景-ArkTs编程规范  | suggestion  | 建议[函数内部变量尽量使用参数传递](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-arkts-high-performance#section493912404613)。 
+ | @performance/hp-performance-no-closures  | 通用性能场景-ArkTs编程规范  | suggestion  | 建议[函数内部变量尽量使用参数传递](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-arkts-high-performance#函数内部变量尽量使用参数传递)。 
  
  | @performance/hp-arkui-avoid-empty-callback  | 通用性能场景-ArkUI编程规范  | suggestion  | [常见冗余操作](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#常见冗余操作)。 
  
@@ -249,7 +255,7 @@ DevEco Testing测试
  
  | @performance/hp-arkui-no-func-as-arg-for-reusable-component  | 丢帧-滑动丢帧  | warn  | [避免使用函数方法作为复用组件的入参](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component_reuse#避免使用函数方法作为复用组件的入参)。 
  
- | @performance/hp-arkui-set-cache-count-for-lazyforeach-grid  | 丢帧-滑动丢帧  | suggestion  | 建议在Grid下使用LazyForEach时[缓存列表项](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list#section11667144010222)。 
+ | @performance/hp-arkui-set-cache-count-for-lazyforeach-grid  | 丢帧-滑动丢帧  | suggestion  | 建议在Grid下使用LazyForEach时[缓存列表项](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list#缓存列表项)。 
  
  | @performance/hp-arkui-use-object-link-to-replace-prop  | 丢帧-通用丢帧  | warn  | 建议[使用@Link/@ObjectLink替代@Prop以减少深拷贝](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component_reuse#使用linkobjectlink替代prop以减少深拷贝)。 
  
@@ -257,13 +263,13 @@ DevEco Testing测试
  
  | @performance/hp-arkui-use-scale-to-replace-attr-animateto  | 丢帧-动效丢帧  | warn  | 建议[使用图形变换属性变化组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-animation-usage-guide#使用图形变换属性变化组件)。 
  
- | @performance/hp-arkui-use-word-break-to-replace-zero-width-space  | 通用性能场景-ArkUI编程规范  | suggestion  | 建议[避免使用耗时接口](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section193673511440)。 
+ | @performance/hp-arkui-use-word-break-to-replace-zero-width-space  | 通用性能场景-ArkUI编程规范  | suggestion  | 建议[避免使用耗时接口](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#避免使用耗时接口)。 
  
  | @performance/hp-arkui-remove-redundant-nest-container  | 丢帧-通用丢帧  | suggestion  | [组件嵌套优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-component-nesting-optimization)。 
  
- | @performance/high-frequency-log-check  | 通用性能场景-高耗时函数处理  | warn  | [高频回调场景](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section10112623611)。 
+ | @performance/high-frequency-log-check  | 通用性能场景-高耗时函数处理  | warn  | [高频回调场景](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#高频回调场景)。 
  
- | @performance/hp-arkui-use-grid-layout-options  | 丢帧-通用丢帧  | warn  | 建议[Grid组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve_grid_performance)。 
+ | @performance/hp-arkui-use-grid-layout-options  | 丢帧-通用丢帧  | warn  | 建议[Grid组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve-grid-performance)。 
  
  | @performance/hp-arkui-avoid-update-auto-state-var-in-aboutToReuse  | 丢帧-通用丢帧  | suggestion  | [避免对@Link/@ObjectLink/@Prop等自动更新的状态变量，在aboutToReuse()中重复赋值](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component_reuse#避免对linkobjectlinkprop等自动更新的状态变量在abouttoreuse中重复赋值)。 
  
@@ -271,7 +277,7 @@ DevEco Testing测试
  
  | @performance/hp-arkui-suggest-reuseid-for-if-else-reusable-component  | 丢帧-滑动丢帧  | warn  | 建议[使用reuseId标记布局发生变化的组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component_reuse#使用reuseid标记布局发生变化的组件)。 
  
- | @performance/hp-arkui-use-onAnimationStart-for-swiper-preload  | 丢帧-滑动丢帧  | warn  | 建议[提前加载数据](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper_high_performance_development_guide#提前加载数据)。 
+ | @performance/hp-arkui-use-onAnimationStart-for-swiper-preload  | 丢帧-滑动丢帧  | warn  | 建议[提前加载数据](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper-high-performance-development-guide#提前加载数据)。 
  
  | @performance/hp-arkui-no-stringify-in-lazyforeach-key-generator  | 丢帧-滑动丢帧  | warn  | [键值生成规则和组件创建规则](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-lazyforeach-optimization#键值生成规则和组件创建规则)。 
  
@@ -281,13 +287,13 @@ DevEco Testing测试
  
  | @performance/hp-arkui-use-attributeUpdater-control-refresh-scope  | 丢帧-通用丢帧  | suggestion  | 建议[使用attributeUpdater实现组件属性的部分刷新](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component_reuse#使用attributeupdater实现组件属性的部分刷新)。 
  
- | @performance/hp-arkui-use-id-in-get-resource-sync-api  | 通用性能场景-高耗时函数处理  | suggestion  | 建议[避免使用耗时接口](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section193673511440)。 
+ | @performance/hp-arkui-use-id-in-get-resource-sync-api  | 通用性能场景-高耗时函数处理  | suggestion  | 建议[避免使用耗时接口](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#避免使用耗时接口)。 
  
  | @performance/hp-arkui-use-transition-to-replace-animateto  | 丢帧-动效丢帧  | warn  | 建议[转场动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-animation-transition)。 
  
  | @performance/hp-arkui-remove-redundant-state-var  | 丢帧-通用丢帧  | suggestion  | 建议[学习UI范式状态管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management)。 
  
- | @performance/hp-arkui-use-taskpool-for-web-request  | 完成时延-应用内点击完成时延  | warn  | 建议[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section32971936174416)。 
+ | @performance/hp-arkui-use-taskpool-for-web-request  | 完成时延-应用内点击完成时延  | warn  | 建议[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#使用多线程能力)。 
  
  | @performance/hp-arkui-remove-unchanged-state-var  | 丢帧-通用丢帧  | suggestion  | 建议[学习UI范式状态管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management)。 
  

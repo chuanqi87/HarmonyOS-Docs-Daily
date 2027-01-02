@@ -9,7 +9,7 @@
 
 以HAP为例，release模式的构建产物一般包含以下文件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/SeLi5TlASUyFYzj3mMpSGw/zh-cn_image_0000002810431482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/I3c9wGs1TNSHYCSZGEjU9A/zh-cn_image_0000002793022662.png)
  
 
 - resources：构建产物中的资源文件目录，如图片、媒体资源、配置文件等。
@@ -25,7 +25,7 @@
 - pkgContextInfo.json：构建产物中的语境信息表文件，用于运行时查找依赖库信息。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/gqA_CrVoTgaQw1h4LLvKfg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/wmRKIFGvQaq7_QpAifJarw/caution_3.0-zh-cn.png) 
 
 
 - resources.index文件中可以看到明文信息，为防止泄露，请勿将敏感信息直接明文配置在如string.json等资源文件中。
@@ -51,7 +51,7 @@
 
 APP构建产物如下，其中包名取决于个人项目中的模块名，与下图可能不同：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/aYL3wjztSt2Hq5v91MUxSw/zh-cn_image_0000002838591395.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/5DblykK5SQCIOSgwFeZoGQ/zh-cn_image_0000002821742601.png)
  
 
 - entry-default.hap：由字节码、资源、三方库、配置文件等打包生成的entry类型的hap包，是App应用安装和运行的基本单元，application-default.hap是feature类型的hap包。

@@ -12,7 +12,7 @@
 - Project Rules：需开发者自行导入或创建规则；规则仅对当前工程有效；仅支持添加一个自定义规则，添加后即生效。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/dNLvYIx8RMi24Txje20rQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/koAeLAOESDycTeWsu6IhbQ/note_3.0-zh-cn.png) 
 
 
 - 规则文件：扩展名为.md的Markdown文件，.md文件中仅二级标题及以下的规则内容生效。
@@ -26,10 +26,10 @@
 #### Global Rules配置
 
 
-- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Wtr0KjUeTTKcj3XrW2j16Q/zh-cn_image_0000002838591755.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/2_v0tBGtQiGVuUoF5P95Qg/zh-cn_image_0000002838711771.png)按钮，选择Rules，进入配置页面。
+- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/K8TUGuOPTTyFzhpvn87BYg/zh-cn_image_0000002821742517.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/U3pA6AunSzy-C-v1b1P-LA/zh-cn_image_0000002821822513.png)按钮，选择Rules，进入配置页面。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/hin6sDUOQQmSDjTHq0pTAw/zh-cn_image_0000002810431840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/9r1dGKGeQEanVOwY4627IA/zh-cn_image_0000002821742503.png)
  
 
 
@@ -43,15 +43,15 @@
 - Token efficiency first：生成代码时优先考虑Token长度，节省Token数量。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/f3-Qs55UQKy90MrxesMkXg/zh-cn_image_0000002838591749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Y9deG8jZSv6NHg_4R4wKRg/zh-cn_image_0000002792862608.png)
  
 
 
 
-- 以有网络环境为例，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Nulk8oowSe-tUFZMMjzCrA/zh-cn_image_0000002810591830.png)图标导入规则文件。无网络时操作界面可能存在差异，以实际为准。
+- 以有网络环境为例，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/mdVF8fbLTOu74x4cKZqnMg/zh-cn_image_0000002821822505.png)图标导入规则文件。无网络时操作界面可能存在差异，以实际为准。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/VuAOCjv1RbCD5Wmhq8dmWQ/zh-cn_image_0000002838711763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/5KWzvkgSTgy8nOUWFMcNAw/zh-cn_image_0000002792862592.png)
  
 
 
@@ -60,12 +60,12 @@
 
 
 
-- 将鼠标悬停在默认规则上，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/rJQp8iWsTQSaQdYW1rlqXQ/zh-cn_image_0000002810591828.png)编辑图标，开发者可查看具体规则内容。
+- 将鼠标悬停在默认规则上，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Za7wS_I9QxmrhQ_vfMJt8g/zh-cn_image_0000002793022566.png)编辑图标，开发者可查看具体规则内容。
 
 - 将鼠标悬停在自定义规则上，会出现编辑和删除按钮，方便开发者管理自定义规则。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/BD-w7etTTTiV42wSPQalLQ/zh-cn_image_0000002838711761.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/OJH9PexmTJS7LS4P2ifadg/zh-cn_image_0000002821822507.png)
  
 
 
@@ -76,7 +76,7 @@
 #### Project Rules配置
 
 
-- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/gsAvQ2X9SSaR19aELl9PwQ/zh-cn_image_0000002810591834.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/CYc_hmVATr-NzeNfGgZW9A/zh-cn_image_0000002838711765.png)按钮，选择Rules，进入配置页面。
+- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/TdJhJK3SQ1iN_1FJEnVs2Q/zh-cn_image_0000002793022572.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/f-BgZuW3TgC_yFej6e1Xfw/zh-cn_image_0000002792862594.png)按钮，选择Rules，进入配置页面。
 
 - 创建或导入Rule文件。
 
@@ -87,7 +87,7 @@
 - 导入Rule文件方法：点击Import Rule，工程目录中会新增/.codegenie/project_rule.md文件，project_rule.md文件内容即为导入的规则文件内容。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ozIFFeD9SvikRZbYm_q25g/zh-cn_image_0000002810591836.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Vnqqmyq4TZimOmm9aSS0VA/zh-cn_image_0000002821742505.png)
  
 
 
@@ -95,4 +95,4 @@
 - 管理规则文件。将鼠标悬停在工程文件上，会出现编辑和删除按钮，方便开发者管理工程规则文件。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/hJEeSUwtR6OjjBzuLi21tw/zh-cn_image_0000002838591753.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Fs95mCNhRoyDCnDPnvRZ2g/zh-cn_image_0000002793022570.png)

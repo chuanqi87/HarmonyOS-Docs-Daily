@@ -3,157 +3,85 @@
 []()[]()  
 # 基于PixelMap实现图片编辑
  
-
+ 
 []()[]()
 #### 概述
 
 在移动应用开发中，图片编辑功能是用户日常使用的高频场景，例如：相册的图片编辑、社交媒体中对图片的滤镜美化等。
  
-PixelMap（参考[Interface（PixelMap）](https://developer.huawei.ditamap)）是HarmonyOS中用于表示图像像素数据的核心类。它提供了一种无压缩的位图格式，允许开发者直接读取、写入像素数据，并获取图像信息，是进行图像处理、变换和绘制的基础。本文主要介绍如何使用PixelMap对图片进行编辑处理，如获取图片信息、裁剪、缩放、偏移、旋转、翻转、设置透明度、读写像素数据等。
+PixelMap（参考[Interface（PixelMap）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)）是HarmonyOS中用于表示图像像素数据的核心类。它提供了一种无压缩的位图格式，允许开发者直接读取、写入像素数据，并获取图像信息，是进行图像处理、变换和绘制的基础。本文主要介绍如何使用PixelMap对图片进行编辑处理，如获取图片信息、裁剪、缩放、偏移、旋转、翻转、设置透明度、读写像素数据等。
  
 相关功能场景描述及关键技术点如下表所示：
  
 
 - 
 图片基础编辑功能。
-  
+   
 
 
- | 
-功能描述
-   | 
-场景描述
-   | 
-关键技术点
+ | 功能描述  | 场景描述  | 关键技术点 
   
-  
- | 
-[图片信息展示](#图片信息展示)
-   | 
-查看图片元数据，包括图片尺寸、像素格式、HDR属性等信息，帮助用户在编辑图片前了解图片基础属性。
-   | 
-通过[getImageInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#getimageinfo-1)获取图片元数据。
+ | [图片信息展示](#图片信息展示)  | 查看图片元数据，包括图片尺寸、像素格式、HDR属性等信息，帮助用户在编辑图片前了解图片基础属性。  | 通过[getImageInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#getimageinfo-1)获取图片元数据。 
+ 
+ | [图片按比例裁剪](#图片按比例裁剪)  | 按比例裁剪图片，适配不同平台要求，例如：头像（1:1）、广告（4:3）、视频封面（16:9）。  | 计算图片裁剪宽高比，通过PixelMap.[crop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#crop9-1)裁剪。 
+ 
+ | [图片平移](#图片平移)  | 沿水平/垂直方向调整图片位置，用于构图微调。  | 计算图片横纵方向偏移量，通过PixelMap.[translate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#translate9-1)执行图片在横纵方向上进行平移。 
+ 
+ | [图片旋转](#图片旋转)  | 图片逆时针旋转，修正拍摄角度偏差，适配不同显示方向。  | 计算图片旋转角度，调用PixelMap.[rotate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#rotate9-1)对图片进行旋转。 
+ 
+ | [图片镜像翻转](#图片镜像翻转)  | 图片水平翻转，创建对称效果，用于创意设计、制作倒影效果。  | 通过变量控制翻转方向，调用PixelMap.[flipSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#flipsync12)翻转图片。 
+ 
+ | [图片等比缩放](#图片等比缩放)  | 图片按照80%~120%范围进行缩放，适配不同设备屏幕尺寸。  | 等比缩放比例计算，通过PixelMap.[scale()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#scale9-1)执行图片缩放。 
   
  
- | 
-[图片按比例裁剪](#图片按比例裁剪)
-   | 
-按比例裁剪图片，适配不同平台要求，例如：头像（1:1）、广告（4:3）、视频封面（16:9）。
-   | 
-计算图片裁剪宽高比，通过PixelMap.[crop()](https://developer.huawei.ditamap)裁剪。
   
- 
- | 
-[图片平移](#图片平移)
-   | 
-沿水平/垂直方向调整图片位置，用于构图微调。
-   | 
-计算图片横纵方向偏移量，通过PixelMap.[translate()](https://developer.huawei.ditamap)执行图片在横纵方向上进行平移。
-  
- 
- | 
-[图片旋转](#图片旋转)
-   | 
-图片逆时针旋转，修正拍摄角度偏差，适配不同显示方向。
-   | 
-计算图片旋转角度，调用PixelMap.[rotate()](https://developer.huawei.ditamap)对图片进行旋转。
-  
- 
- | 
-[图片镜像翻转](#图片镜像翻转)
-   | 
-图片水平翻转，创建对称效果，用于创意设计、制作倒影效果。
-   | 
-通过变量控制翻转方向，调用PixelMap.[flipSync()](https://developer.huawei.ditamap)翻转图片。
-  
- 
- | 
-[图片等比缩放](#图片等比缩放)
-   | 
-图片按照80%~120%范围进行缩放，适配不同设备屏幕尺寸。
-   | 
-等比缩放比例计算，通过PixelMap.[scale()](https://developer.huawei.ditamap)执行图片缩放。
-  
-  
- 
- 
 
 - 
 图片调节功能。
-  
+   
 
 
- | 
-功能描述
-   | 
-场景描述
-   | 
-关键技术点
+ | 功能描述  | 场景描述  | 关键技术点 
   
-  
- | 
-[图片亮度调节](#图片亮度调节)
-   | 
-通过滑块调节图片整体明暗程度，适用于光线不足或过强的图片。
-   | 
-像素级RGB数据处理，通过线性缩放算法RGB_new = RGB * factor，结合Worker线程（参考[Worker简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)）异步处理避免卡顿。
+ | [图片亮度调节](#图片亮度调节)  | 通过滑块调节图片整体明暗程度，适用于光线不足或过强的图片。  | 像素级RGB数据处理，通过线性缩放算法RGB_new = RGB * factor，结合Worker线程（参考[Worker简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)）异步处理避免卡顿。 
+ 
+ | [图片透明度调节](#图片透明度调节)  | 通过滑块调节图片透明度，创建半透明叠加效果，用于UI遮罩或背景虚化。  | 通过PixelMap.[opacity()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#opacity9-1)接口，直接修改Alpha通道。 
+ 
+ | [图片饱和度调节](#图片饱和度调节)  | 通过滑块调节图片饱和度，增强或降低色彩鲜艳程度，实现图片艺术风格调整。  | 像素级RGB数据处理，通过亮度公式结合饱和度算法，并结合Worker线程异步处理。 
+ 
+ | 图片滤镜添加（参考[图片黑白滤镜](#图片黑白滤镜)）  | 为图片添加预置滤镜效果，用于图片艺术创作、风格化处理。  | 通过[effectKit.createEffect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#effectkitcreateeffect)创建filter图像效果对象，并结合对应接口实现滤镜效果添加。 
   
  
- | 
-[图片透明度调节](#图片透明度调节)
-   | 
-通过滑块调节图片透明度，创建半透明叠加效果，用于UI遮罩或背景虚化。
-   | 
-通过PixelMap.[opacity()](https://developer.huawei.ditamap)接口，直接修改Alpha通道。
   
- 
- | 
-[图片饱和度调节](#图片饱和度调节)
-   | 
-通过滑块调节图片饱和度，增强或降低色彩鲜艳程度，实现图片艺术风格调整。
-   | 
-像素级RGB数据处理，通过亮度公式结合饱和度算法，并结合Worker线程异步处理。
-  
- 
- | 
-图片滤镜添加（参考[图片黑白滤镜](#图片黑白滤镜)）
-   | 
-为图片添加预置滤镜效果，用于图片艺术创作、风格化处理。
-   | 
-通过[effectKit.createEffect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#effectkitcreateeffect)创建filter图像效果对象，并结合对应接口实现滤镜效果添加。
-  
-  
- 
- 
 
  
- 
+  
 []()[]()
 #### 图片信息展示
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 获取图片信息展示在页面中。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ahDQujIoRTeg7GT4TRY97Q/zh-cn_image_0000002839126715.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/6gmxMxvFTZ2Pfib_iT1WJg/en-us_image_0000003600081922.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 通过ImageSource的[getImageInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#getimageinfo-1)方法获取图片大小、像素格式、色彩空间、透明度、图片格式、是否为HDR等信息，并结合基础组件将图片信息展示在页面中。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 创建ImageSource实例，并调用[getImageInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#getimageinfo-1)方法获取图片信息。
- 
-```screen
+     
+```TypeScript
 this.imageSource = await createImageSourceFromResource(this.getUIContext());
 // ...
 this.imageSource.getImageInfo((err, imageInfo) => {
@@ -178,12 +106,12 @@ this.imageSource.getImageInfo((err, imageInfo) => {
   });
 });
 ```
- 
+  
 
 - 
 展示图片信息。
- 
-```screen
+     
+```TypeScript
 List() {
   ForEach(this.imageInfoArr, (item: ImageInfoItem) => {
     ListItem() {
@@ -210,48 +138,48 @@ List() {
 })
 // ...
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片按比例裁剪
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 在编辑图片时，将图片按照1:1、4:3或16:9进行裁剪。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/IsDTjTefRZ2LuuObOY6zow/zh-cn_image_0000002811006814.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/_mOQUYs2TVqNNZbcRh8jDw/en-us_image_0000003600141869.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
-通过[crop()](https://developer.huawei.ditamap)方法，根据输入的尺寸对图片进行裁剪。
+通过[crop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#crop9-1)方法，根据输入的尺寸对图片进行裁剪。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/qV4LhMcqROm3Ezt5qSxgBw/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/1iGPYQzySdKGfTq_kblWjg/note_3.0-en-us.png) 
+ 
 图片裁剪尺寸取值范围不能超过图片的宽高。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 自定义square()方法，按照1:1进行裁剪：
- 
+  
 
 - width < height（竖图）：裁剪宽高均为图片原始宽度；x = 0，y垂直居中。
 
 - width >= height（横图/正方形图片）：裁剪宽高均为图片原始高度；x水平居中，y = 0。
 
- 
-```screen
+     
+```TypeScript
 /**
  * Crop image to 1:1 square ratio. The crop region is centered.
  *
@@ -286,20 +214,20 @@ export async function square(pixelMap: PixelMap, width: number, height: number) 
   }
 }
 ```
- 
+  
 
 - 
 自定义banner()方法，按照4:3进行裁剪：
- 
+  
 2.1 width <= height（竖图）：裁剪宽度 = 图片宽度；裁剪高度 = width * 3/4；x = 0，y垂直居中。
- 
+  
 2.2 width > height，且width * 3/4 >= height（横图但高度较小）：裁剪高度 = 图片高度；裁剪宽度 = height / (3/4)；y = 0，x水平居中。
- 
+  
 2.3 width > height，但width * 3/4 < height（横图但高度偏大）：同情况a，以图片宽度为基准进行裁剪。
- 
+  
 2.4 调用cropCommon()方法，执行pixelMap.crop()完成图片裁剪。
- 
-```screen
+     
+```TypeScript
 export async function cropCommon(pixelMap: PixelMap, cropWidth: number, cropHeight: number, cropPosition: RegionItem) {
   try {
     await pixelMap.crop({
@@ -316,8 +244,8 @@ export async function cropCommon(pixelMap: PixelMap, cropWidth: number, cropHeig
   }
 }
 ```
- 
-```screen
+     
+```TypeScript
 /**
  * Crop image to 4:3 ratio. The crop region is centered.
  *
@@ -347,12 +275,12 @@ export async function banner(pixelMap: PixelMap, width: number, height: number) 
   await cropCommon(pixelMap, cropWidth, cropHeight, cropPosition);
 }
 ```
- 
+  
 
 - 
 自定义rectangle()方法，按照16:9进行裁剪，实现方式同4:3。
- 
-```screen
+     
+```TypeScript
 /**
  * Crop image to 16:9 ratio. The crop region is centered.
  *
@@ -382,36 +310,36 @@ export async function rectangle(pixelMap: PixelMap, width: number, height: numbe
   await cropCommon(pixelMap, cropWidth, cropHeight, cropPosition);
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片平移
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 通过滑动Slider，在横向/纵向调节图片位置。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ZYDk2-pDSiSF6wDxGJF0tQ/zh-cn_image_0000002811166806.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/EVhviqmnTnazajtvro2HVw/en-us_image_0000003600201411.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
-通过[translate()](https://developer.huawei.ditamap)方法，根据输入的坐标对图片进行位置变换。
+通过[translate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#translate9-1)方法，根据输入的坐标对图片进行位置变换。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 在Slider的onChange()事件中，传入Slider进度值及状态。
- 
-```screen
+     
+```TypeScript
 TabContent() {
   TranslateView({
     onTranslateChange: (value: number, mode: SliderChangeMode) => {
@@ -420,8 +348,8 @@ TabContent() {
   })
 }
 ```
- 
-```screen
+     
+```TypeScript
 Slider({
   value: this.editState.currentTranslateData[this.editState.currentTranslateMode],
   step: 1,
@@ -436,12 +364,12 @@ Slider({
     }
   })
 ```
- 
+  
 
 - 
 在滑动结束时且值有变化时，计算偏移量moveValue，并更新状态。再根据平移方向（currentTranslateMode为0时为水平平移，否则为垂直平移），调用translateImage()传入偏移量moveValue执行平移。
- 
-```screen
+     
+```TypeScript
 async handleTranslateChange(value: number, mode: SliderChangeMode): Promise<void> {
   if (mode === SliderChangeMode.End &&
     value !== this.editState.currentTranslateData[this.editState.currentTranslateMode]) {
@@ -458,18 +386,18 @@ async handleTranslateChange(value: number, mode: SliderChangeMode): Promise<void
   }
 }
 ```
- 
+  
 
 - 
-在getStartEditPixelMap()中，根据编辑模式通过[cloneSync()](https://developer.huawei.ditamap)拷贝PixelMap对象并返回。
- 
+在getStartEditPixelMap()中，根据编辑模式通过[cloneSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#clonesync18)拷贝PixelMap对象并返回。
+  
 
 - 基于PixelMap起点：适用类型包括图片的裁剪、调节（亮度/透明度/饱和度）、滤镜（黑白/高亮/翻转/模糊等）、缩放，基于同一起点重新计算PixelMap。例如：图片亮度从50%调整至80%，均从原图计算。
 
 - 基于PixelMap结果：适用类型包括图片的旋转、镜像、平移，基于上次编辑结果进行累加。例如：图片从90°旋转至180°，基于上次旋转后的结果再次旋转。
 
- 
-```screen
+     
+```TypeScript
 getStartEditPixelMap(mode: EditType): PixelMap | undefined {
   if (this.editMode !== mode) {
     this.editMode = mode;
@@ -510,8 +438,8 @@ getStartEditPixelMap(mode: EditType): PixelMap | undefined {
   return undefined;
 }
 ```
- 
-```screen
+     
+```TypeScript
 // Copy the current Pixelmap object.
 clonePixelMap(pixelMap: PixelMap): PixelMap {
   try {
@@ -523,12 +451,12 @@ clonePixelMap(pixelMap: PixelMap): PixelMap {
   }
 }
 ```
- 
+  
 
 - 
-在translateImage()方法中获取PixelMap，调用[translate()](https://developer.huawei.ditamap)方法对图片进行横向/纵向平移，并保存平移结果，将编辑后的PixelMap传入notifyPreviewUpdate()，通知页面更新预览图片，实现图片在横向/纵向上位置的变换。
- 
-```screen
+在translateImage()方法中获取PixelMap，调用[translate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#translate9-1)方法对图片进行横向/纵向平移，并保存平移结果，将编辑后的PixelMap传入notifyPreviewUpdate()，通知页面更新预览图片，实现图片在横向/纵向上位置的变换。
+     
+```TypeScript
 async translateImage(moveValue: TranslateValue) {
   const px = this.getStartEditPixelMap(EditType.TRANSLATION);
   if (px === null || px === undefined) {
@@ -544,35 +472,35 @@ async translateImage(moveValue: TranslateValue) {
   this.notifyPreviewUpdate(px);
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片旋转
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 单击图片旋转按钮，改变图片显示方向。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/SWN5e8PCQDCkX4fU25Iltw/zh-cn_image_0000002811166800.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/tNceDh5BSgmuC8bG-_Zuug/en-us_image_0000003600081923.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
-通过[rotate()](https://developer.huawei.ditamap)方法，根据输入的角度对图片进行旋转。
+通过[rotate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#rotate9-1)方法，根据输入的角度对图片进行旋转。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 单击图片旋转图标时，调用rotateImage()方法更新图片旋转角度：旋转角度 = (当前角度 - 90 + 360) % 360，使图片每次逆时针旋转90°。
- 
+     
 ```TypeScript
 rotateImage(): void {
   this.editState.rotationAngle = (this.editState.rotationAngle - 90 + 360) % 360;
@@ -580,11 +508,11 @@ rotateImage(): void {
     this.editState.isMirrored);
 }
 ```
- 
+  
 
 - 
-在cropImage()方法中，调用applyTransforms()执行[rotate()](https://developer.huawei.ditamap)方法传入旋转角度对图片进行旋转，并更新预览图片。
- 
+在cropImage()方法中，调用applyTransforms()执行[rotate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#rotate9-1)方法传入旋转角度对图片进行旋转，并更新预览图片。
+     
 ```TypeScript
 async cropImage(proportion: CropType, rotationAngle: number, isMirrored: boolean) {
   // ...
@@ -594,7 +522,7 @@ async cropImage(proportion: CropType, rotationAngle: number, isMirrored: boolean
   this.notifyPreviewUpdate(px);
 }
 ```
- 
+     
 ```TypeScript
 private async applyTransforms(px: PixelMap, rotationAngle: number, isMirrored: boolean): Promise<void> {
   if (rotationAngle !== 0) {
@@ -607,45 +535,45 @@ private async applyTransforms(px: PixelMap, rotationAngle: number, isMirrored: b
   // ...
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片镜像翻转
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 单击镜像翻转图标，使图片进行水平翻转。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/hVXAWvLIT6a-ytRhef95Pg/zh-cn_image_0000002839206721.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/RPZX7dE8Su-waq8s33PJ2g/en-us_image_0000003600141870.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
-通过[flipSync()](https://developer.huawei.ditamap)方法，根据输入的条件对图片进行翻转：
+通过[flipSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#flipsync12)方法，根据输入的条件对图片进行翻转：
  
 
 - 
 horizontal：true表示进行水平翻转；false表示不进行水平翻转。
- 
+  
 
 - 
 vertical：true表示进行垂直翻转；false表示不进行垂直翻转。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 单击图片翻转图标时，调用mirrorImage()方法修改图片翻转状态。
- 
+     
 ```TypeScript
 mirrorImage(): void {
   this.editState.isMirrored = !this.editState.isMirrored;
@@ -653,11 +581,11 @@ mirrorImage(): void {
     this.editState.isMirrored);
 }
 ```
- 
+  
 
 - 
-在cropImage()方法中，调用applyTransforms()执行[flipSync()](https://developer.huawei.ditamap)方法传入(true, false)水平翻转，并重新渲染图片。
- 
+在cropImage()方法中，调用applyTransforms()执行[flipSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#flipsync12)方法传入(true, false)水平翻转，并重新渲染图片。
+     
 ```TypeScript
 async cropImage(proportion: CropType, rotationAngle: number, isMirrored: boolean) {
   if (this.originCropPixelMap !== null && this.originCropPixelMap !== undefined) {
@@ -669,7 +597,7 @@ async cropImage(proportion: CropType, rotationAngle: number, isMirrored: boolean
   }
 }
 ```
- 
+     
 ```TypeScript
 private async applyTransforms(px: PixelMap, rotationAngle: number, isMirrored: boolean): Promise<void> {
   // ...
@@ -682,35 +610,35 @@ private async applyTransforms(px: PixelMap, rotationAngle: number, isMirrored: b
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片等比缩放
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 滑动Slider，图片按照比例进行缩小或放大。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/jRjFUztcSQGM5wzgwU9ZBQ/zh-cn_image_0000002811006816.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/o8O2lYGNQwWwXFTYfCJgQA/en-us_image_0000003600201412.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
-通过[scale()](https://developer.huawei.ditamap)方法，根据输入宽高的缩放倍数对图片进行缩放。
+通过[scale()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#scale9-1)方法，根据输入宽高的缩放倍数对图片进行缩放。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 滑动Slider时，调用handleZoomChange()方法，在滑动结束时且值发生变化后，将value除以100作为缩放系数传入editImageScale()中。
- 
+     
 ```TypeScript
 async handleZoomChange(value: number, mode: SliderChangeMode): Promise<void> {
   if (mode === SliderChangeMode.End && value !== this.editState.currentZoom) {
@@ -719,11 +647,11 @@ async handleZoomChange(value: number, mode: SliderChangeMode): Promise<void> {
   }
 }
 ```
- 
+  
 
 - 
-执行[scale()](https://developer.huawei.ditamap)方法对图片进行缩小/放大，并更新预览图片。
- 
+执行[scale()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#scale9-1)方法对图片进行缩小/放大，并更新预览图片。
+     
 ```TypeScript
 async editImageScale(scale: number) {
   const px = this.getStartEditPixelMap(EditType.SCALE);
@@ -740,22 +668,22 @@ async editImageScale(scale: number) {
   this.notifyPreviewUpdate(px);
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片亮度调节
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 滑动Slider，调节图片显示亮度。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/HZ03wHMEQnKV05CmPZb4SQ/zh-cn_image_0000002839206727.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/2G762HIXT0GFiGUzmEz2Hg/en-us_image_0000003600081924.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -776,25 +704,25 @@ factor = 当前调节值 / 100
 
 - 
 当factor > 1时，RGB值增大，图像变亮。
- 
+  
 
 - 
 当factor < 1时，RGB值减小，图像变暗。
- 
+  
 
 - 
 当factor = 1时，保持原始亮度。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 定义adjustBrightness()方法计算亮度值，结合Math.max(0, Math.min(255, Math.round(...)))确保RGB值在0~255范围内。
- 
+     
 ```TypeScript
 function adjustBrightness(pixelData: Uint8ClampedArray, adjustedData: Uint8ClampedArray, i: number,
   factor: number): void {
@@ -807,11 +735,11 @@ function adjustBrightness(pixelData: Uint8ClampedArray, adjustedData: Uint8Clamp
   adjustedData[i + 2] = Math.max(0, Math.min(255, Math.round(b)));
 }
 ```
- 
+  
 
 - 
 定义execColorInfo()函数，遍历图片像素，根据调节类型调用adjustBrightness()计算亮度值。
- 
+     
 ```TypeScript
 export function execColorInfo(bufferArray: ArrayBuffer, last: number, cur: number, hsvIndex: number) {
   // ...
@@ -839,11 +767,11 @@ export function execColorInfo(bufferArray: ArrayBuffer, last: number, cur: numbe
   }
 }
 ```
- 
+  
 
 - 
 在Worker线程中处理像素操作，返回处理后的buffer。
- 
+     
 ```TypeScript
 workerPort.onmessage = (event: MessageEvents) => {
   // ...
@@ -860,15 +788,15 @@ workerPort.onmessage = (event: MessageEvents) => {
   }
 };
 ```
- 
+  
 
 - 
 在PixelMapManager类中：
- 
+  
 
 - 
 定义processAdjustWorker()方法，获取像素buffer发送至Worker子线程，实现Worker通信。
- 
+      
 ```TypeScript
 private async processAdjustWorker(value: number, buffer: ArrayBuffer, adjustType: AdjustType): Promise<ArrayBuffer> {
   await this.adjustLock;
@@ -876,25 +804,30 @@ private async processAdjustWorker(value: number, buffer: ArrayBuffer, adjustType
   return new Promise((resolve) => {
     this.adjustLock = new Promise<void>((release) => {
       const message = new MessageItem(buffer, CommonConstants.SLIDER_MAX, value, adjustType);
-      try {
-        this.adjustWorker.postMessage(message);
-      } catch (error) {
-        Logger.error(TAG, `postMessage failed, code is ${error.code}, message is ${error.message}`);
-        release();
-      }
       this.adjustWorker.onmessage = (event: MessageEvents) => {
         resolve(event.data);
         release();
       };
+      this.adjustWorker.onerror = () => {
+        resolve(buffer);
+        release();
+      };
+      try {
+        this.adjustWorker.postMessage(message);
+      } catch (error) {
+        Logger.error(TAG, `postMessage failed, code is ${error.code}, message is ${error.message}`);
+        resolve(buffer);
+        release();
+      }
     });
   });
 }
 ```
- 
+  
 
 - 
 定义adjustImage()方法，调用processAdjustWorker()并传入当前亮度滑块值、像素buffer、调节类型（亮度），将处理后的buffer写回PixelMap。
- 
+      
 ```TypeScript
 async adjustImage(currentAdjustData: number[]) {
   // Obtain the cloned baseline pixel image.
@@ -927,13 +860,13 @@ async adjustImage(currentAdjustData: number[]) {
   this.notifyPreviewUpdate(px); // Update Preview.
 }
 ```
- 
+  
 
- 
+  
 
 - 
 定义sliderChange()方法并执行adjustImage()。在Slider组件的onChange()事件中调用sliderChange()，当离手时触发，避免频繁计算，实现亮度调节。
- 
+     
 ```TypeScript
 async sliderChange(value: number, mode: SliderChangeMode) {
   if ((mode === SliderChangeMode.End) && (value !== this.editState.currentAdjustData[this.currentAdjustType])) {
@@ -952,7 +885,7 @@ async sliderChange(value: number, mode: SliderChangeMode) {
   }
 }
 ```
- 
+     
 ```TypeScript
 Slider({
   value: this.editState.currentAdjustData[this.currentAdjustType],
@@ -966,35 +899,35 @@ Slider({
     this.sliderChange(value > this.max ? this.max : value, mode);
   })
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片透明度调节
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 滑动Slider，调节图片透明度。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/qOTvABAqQwO7EbiZv9tdNQ/zh-cn_image_0000002811006822.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/LGS1ZL6fTDGR-cOKW-xVKg/en-us_image_0000003600141871.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
-通过[opacity()](https://developer.huawei.ditamap)设置PixelMap的透明度。透明度值通过滑块值归一化得到：opacity = sliderValue / 100。
+通过[opacity()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#opacity9-1)设置PixelMap的透明度。透明度值通过滑块值归一化得到：opacity = sliderValue / 100。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
-通过PixelMap的[opacity()](https://developer.huawei.ditamap)方法实现透明度调节，并更新预览。
- 
+通过PixelMap的[opacity()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#opacity9-1)方法实现透明度调节，并更新预览。
+     
 ```TypeScript
 async adjustImage(currentAdjustData: number[]) {
   // Obtain the cloned baseline pixel image.
@@ -1025,26 +958,26 @@ async adjustImage(currentAdjustData: number[]) {
   this.notifyPreviewUpdate(px); // Update Preview.
 }
 ```
- 
+  
 
 - 
 在Slider组件的onChange()事件中调用sliderChange()，实现透明度调节，参考：图片亮度调节[开发步骤](#开发步骤-6)。
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片饱和度调节
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 滑动Slider，调节图片饱和度。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/NIcozq5NTCOEtgrRG3Xc7w/zh-cn_image_0000002839126717.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/sJa2gFHhR_6G2PmkWiiJYw/en-us_image_0000003600201413.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -1057,17 +990,17 @@ async adjustImage(currentAdjustData: number[]) {
 计算像素亮度：
  
 luminance = 0.2126 * r + 0.7152 * g + 0.0722 * b
- 
+  
 
 - 
 调整RGB分量（factor = 滑块当前值 / 100）：
  
 adjustedR = luminance + (r - luminance) * factor
- 
+  
 adjustedG = luminance + (g - luminance) * factor
- 
+  
 adjustedB = luminance + (b - luminance) * factor
- 
+  
 
  
 原理说明：
@@ -1077,25 +1010,25 @@ adjustedB = luminance + (b - luminance) * factor
 
 - 
 当factor > 1时，颜色偏离灰度值更远，饱和度增加。
- 
+  
 
 - 
 当factor < 1时，颜色向灰度值靠近，饱和度降低。
- 
+  
 
 - 
 当factor = 0时，所有颜色等于亮度值，图像变为灰度图。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 定义adjustSaturation()方法，计算图片饱和度。将RGB值除以255归一化到[0, 1]区间进行计算。使用标准亮度公式，对亮度进行计算，将计算结果乘以255并四舍五入转回0~255范围内。
- 
+     
 ```TypeScript
 function adjustSaturation(pixelData: Uint8ClampedArray, adjustedData: Uint8ClampedArray, i: number,
   factor: number): void {
@@ -1114,11 +1047,11 @@ function adjustSaturation(pixelData: Uint8ClampedArray, adjustedData: Uint8Clamp
   adjustedData[i + 2] = Math.max(0, Math.min(255, Math.round(adjustedB * 255)));
 }
 ```
- 
+  
 
 - 
 在execColorInfo()中，根据调节类型调用adjustSaturation()计算图片饱和度。
- 
+     
 ```TypeScript
 export function execColorInfo(bufferArray: ArrayBuffer, last: number, cur: number, hsvIndex: number) {
   // ...
@@ -1146,15 +1079,15 @@ export function execColorInfo(bufferArray: ArrayBuffer, last: number, cur: numbe
   }
 }
 ```
- 
+  
 
 - 
 Worker线程处理及Worker通信，参考：图片亮度调节[开发步骤](#开发步骤-6)。
- 
+  
 
 - 
 在adjustImage()方法中，获取PixelMap的像素数据到Buffer，调用处理图片饱和度，并更新预览图像。
- 
+     
 ```TypeScript
 async adjustImage(currentAdjustData: number[]) {
   // Obtain the cloned baseline pixel image.
@@ -1189,32 +1122,32 @@ async adjustImage(currentAdjustData: number[]) {
   this.notifyPreviewUpdate(px); // Update Preview.
 }
 ```
- 
+  
 
 - 
 在Slider组件的onChange()事件中调用sliderChange()，实现图片饱和度调节，参考：图片亮度调节[开发步骤](#开发步骤-6)中的步骤5。
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片黑白滤镜
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 选中黑白滤镜，图片显示黑白效果。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/mT_KbmM3Sv2LPSTYI73U5Q/zh-cn_image_0000002811006818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/OkFjxumoQ9mZhwFgveYkcg/en-us_image_0000003600081925.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 通过[effectKit.createEffect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#effectkitcreateeffect)创建滤镜效果器，调用[grayscale()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#grayscale)方法为图片添加灰度效果。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
@@ -1223,7 +1156,7 @@ async adjustImage(currentAdjustData: number[]) {
 获取编辑用的PixelMap，通过[effectKit.createEffect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#effectkitcreateeffect)创建filter图像效果对象，根据传入的滤镜类型应用对应效果。
  
 当type为FilterType.GRAYSCALE时，调用[grayscale()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#grayscale)给图片添加灰度效果，通过getEffectPixelMap()获取处理后的PixelMap，再通过notifyPreviewUpdate()方法更新预览。
- 
+     
 ```TypeScript
 async handleFilter(type: FilterType) {
   // Obtain the cloned baseline pixel image.
@@ -1233,23 +1166,32 @@ async handleFilter(type: FilterType) {
   }
   let px: PixelMap = startMap;
 
-  switch (type) {
-    case FilterType.GRAYSCALE:
-      px = await filter.grayscale().getEffectPixelMap();
-      break;
-    // ...
-    default:
-      break;
+  try {
+    let filter = effectKit.createEffect(px); // Create filter object.
+    switch (type) {
+      case FilterType.GRAYSCALE:
+        const grayscaleResult = await filter.grayscale().getEffectPixelMap();
+        this.releasePixelMap(px);
+        px = grayscaleResult;
+        break;
+      // ...
+      default:
+        break;
+    }
+    this.finalEditPixelMap = this.replaceWith(this.finalEditPixelMap, px);
+    this.notifyPreviewUpdate(px);
+  } catch (err) {
+    let error = err as BusinessError;
+    Logger.error(TAG, `handleFilter failed: ${error.code}, ${error.message}`);
+    this.releasePixelMap(px);
   }
-  this.notifyPreviewUpdate(px); // Update Preview.
-  this.finalEditPixelMap = px; // Save edited pixelMap.
 }
 ```
- 
+  
 
 - 
 在点击事件中调用handleFilter()并传入当前点击item的索引，应用黑白滤镜效果。
- 
+     
 ```TypeScript
 ForEach(this.filterData, (item: filterDataType, index: number) => {
   Flex({
@@ -1269,35 +1211,35 @@ ForEach(this.filterData, (item: filterDataType, index: number) => {
   })
 }, (item: filterDataType) => item.key)
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片高亮滤镜
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 选中高亮滤镜，图片显示高亮效果。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/wUL9U94uSNegJ-BsEqF78Q/zh-cn_image_0000002839126713.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/PBbNEQINTlmbUfN0YEKu_g/en-us_image_0000003600141872.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 通过effectKit效果器，调用[brightness()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#brightness)方法为图片添加高亮效果。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 当type为FilterType.BRIGHTNESS时，调用[brightness()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#brightness)给图片添加高亮效果，再获取处理后的PixelMap，并更新预览图片。
- 
+     
 ```TypeScript
 async handleFilter(type: FilterType) {
   // Obtain the cloned baseline pixel image.
@@ -1321,39 +1263,39 @@ async handleFilter(type: FilterType) {
   this.finalEditPixelMap = px; // Save edited pixelMap.
 }
 ```
- 
+  
 
 - 
 在点击事件中调用handleFilter()并传入当前点击item的索引，应用高亮滤镜效果，参考黑白滤镜[开发步骤](#开发步骤-9)中的步骤2。
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片反转滤镜
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 选中反转滤镜，图片显示反转效果。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/uIih7wBbRSepQKCiEH86RA/zh-cn_image_0000002811166804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/VudDj7VxRJeOTN5HIObHGA/en-us_image_0000003600201414.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 通过effectKit效果器，调用[invert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#invert12)方法为图片添加反转效果。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 当type为FilterType.INVERT时，调用[invert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#invert12)给图片添加反转效果，再获取处理后的PixelMap，并重新渲染图片。
- 
+     
 ```TypeScript
 async handleFilter(type: FilterType) {
   // Obtain the cloned baseline pixel image.
@@ -1364,52 +1306,61 @@ async handleFilter(type: FilterType) {
   let px: PixelMap = startMap;
   let filter = effectKit.createEffect(px); // Create filter object.
 
-  switch (type) {
-    // ...
-    case FilterType.INVERT:
-      px = await filter.invert().getEffectPixelMap();
-      break;
-    // ...
-    default:
-      break;
+  try {
+    let filter = effectKit.createEffect(px); // Create filter object.
+    switch (type) {
+      // ...
+      case FilterType.INVERT:
+        const invertResult = await filter.invert().getEffectPixelMap();
+        this.releasePixelMap(px);
+        px = invertResult;
+        break;
+      // ...
+      default:
+        break;
+    }
+    this.finalEditPixelMap = this.replaceWith(this.finalEditPixelMap, px);
+    this.notifyPreviewUpdate(px);
+  } catch (err) {
+     let error = err as BusinessError;
+     Logger.error(TAG, `handleFilter failed: ${error.code}, ${error.message}`);
+     this.releasePixelMap(px);
   }
-  this.notifyPreviewUpdate(px); // Update Preview.
-  this.finalEditPixelMap = px; // Save edited pixelMap.
 }
 ```
- 
+  
 
 - 
 在点击事件中调用handleFilter()并传入当前点击item的索引，应用反转滤镜效果，参考黑白滤镜[开发步骤](#开发步骤-9)中的步骤2。
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片模糊滤镜
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 选中模糊滤镜，图片显示模糊效果。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Cv7D4pDBTGOA9OCUeV3nBw/zh-cn_image_0000002839206725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/sD0ssvkaSX-HVJ-efpdy7g/en-us_image_0000003600081926.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 通过effectKit效果器，调用[blur()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#blur)方法为图片添加模糊效果。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
 - 
 当type为FilterType.BLUR时，调用[blur()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#blur)给图片添加模糊效果，再获取处理后的PixelMap，并重新渲染图片。
- 
+      
 ```TypeScript
 async handleFilter(type: FilterType) {
   // Obtain the cloned baseline pixel image.
@@ -1418,28 +1369,36 @@ async handleFilter(type: FilterType) {
     return;
   }
   let px: PixelMap = startMap;
-  let filter = effectKit.createEffect(px); // Create filter object.
 
-  switch (type) {
-    // ...
-    case FilterType.BLUR:
-      px = await filter.blur(5).getEffectPixelMap();
-      break;
-    default:
-      break;
+  try {
+    let filter = effectKit.createEffect(px); // Create filter object.
+    switch (type) {
+      // ...
+      case FilterType.BLUR:
+        const blurResult = await filter.blur(5).getEffectPixelMap();
+        this.releasePixelMap(px);
+        px = blurResult;
+        break;
+      default:
+        break;
+    }
+    this.finalEditPixelMap = this.replaceWith(this.finalEditPixelMap, px);
+    this.notifyPreviewUpdate(px);
+  } catch (err) {
+    let error = err as BusinessError;
+    Logger.error(TAG, `handleFilter failed: ${error.code}, ${error.message}`);
+    this.releasePixelMap(px);
   }
-  this.notifyPreviewUpdate(px); // Update Preview.
-  this.finalEditPixelMap = px; // Save edited pixelMap.
 }
 ```
- 
+  
 
 - 
 在点击事件中调用handleFilter()并传入当前点击item的索引，应用模糊滤镜效果，参考黑白滤镜[开发步骤](#开发步骤-9)中的步骤2。
- 
+  
 
  
- 
+  
 []()[]()
 #### 示例代码
 

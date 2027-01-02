@@ -9,7 +9,7 @@
 
 本章介绍一多应用在工程结构设计及应用上架配置中的方法。在开发“一多”应用时，除了需要针对手机、平板、电脑、智能穿戴、智慧屏等不同设备的硬件特性进行适配外，还需合理组织代码工程，以提升开发效率与部署灵活性。为保障多设备间一致的用户体验，系统提供了相应的配置能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/3WBfbWAMQPqZl3bt-hnlZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/xbXcPCCVQnO3DK6DHT4PeA/note_3.0-en-us.png) 
  
 本章的内容基于DevEco Studio 6.0.0 Release版本进行介绍，如使用DevEco Studio其它版本，可能存在文档与产品功能界面不一致、操作不一致的情况，请以实际功能界面为准。
   
@@ -40,11 +40,11 @@
  
 建议使用DevEco Studio直接创建出三层架构的新工程。在编译器创建工程弹框中选择Flexible Layout Ability工程模板，该模板可以创建跨设备应用开发的三层工程结构。更多工程模板介绍内容可参考[工程模板介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-template)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pYl2W4kWRTyeojtBr2H6XA/zh-cn_image_0000002810491652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/yeUuRZ88TGCs73JRd5lSmw/en-us_image_0000003600141730.png)
  
 配置工程名称、包名等基本信息，选择目标支持设备，完成设置后即可创建项目。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1pzx0iNBS5SxaeRAuJ6KBQ/zh-cn_image_0000002810651646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/UiFGA7yPQPGYp2_TY3V0tA/en-us_image_0000003600201272.png)
  
 创建后的工程目录如下图所示：
  
@@ -62,11 +62,11 @@ products层创建一个entry类型的[HAP](https://developer.huawei.com/consumer
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/D5WQYPB3QuynfJVra3bmnQ/zh-cn_image_0000002838651565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/VTpXwmBWTOSBJe0d5ScvGQ/en-us_image_0000003600081784.png)
  
 根据业务需求，应用可以灵活规划新增或删除Module，具体操作步骤可以参考[添加和删除模块](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-add-new-module)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/4HhED1ILQnGkT_a_JLq1gA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/bTUZkjHtSEW5WkX_58nJVg/note_3.0-en-us.png) 
  
 在一多应用开发中，可以根据设备类型的设计差异选择是否创建独立HAP包。例如，手机和平板的布局与功能设计类似，可共用一个HAP包；而智慧屏（TV）和智能穿戴设备（Wearable）因与其他设备相比差异较大，建议分别创建独立的HAP包。
   
@@ -80,15 +80,15 @@ products层创建一个entry类型的[HAP](https://developer.huawei.com/consumer
  
 在新增Module时，可选择不同类型的Module进行创建。若需修改已创建Module的类型，只需编辑其module.json5配置文件中的"type"字段即可。"type"支持"entry/feature/har/shared"四个取值，分别表示应用的主模块、动态特性模块、静态共享包模块、动态共享包模块，开发者可参考[应用程序包开发与使用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/application-package-dev)，根据具体使用场景来选择或修改Module的类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/zJs1vH3DQzioEoD-94W9vA/zh-cn_image_0000002838771587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/6EzbkYTGSoiAwnnvC3YE7g/en-us_image_0000003600141731.png)
  
 修改设备类型
  
 在新增Module时，可指定该Module支持运行的设备类型；对于已创建的Module，可通过修改其module.json5配置文件中的[deviceTypes标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#devicetypes标签)，修改支持运行的设备类型，支持"phone/tablet/2in1/tv/wearable/car"，分别对应手机、平板、电脑、智慧屏、智能穿戴、智能座舱设备。修改后需要点击右上角的"Sync Now"，否则改动不会生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/pipaUzFJSLm0u4R05ZvqdQ/zh-cn_image_0000002810491656.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/pIZikI87RiKfvPCR_-jnFA/en-us_image_0000003600201273.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/bzFXXaiWSWGgFS6_T0G9Kg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/avhdrdD8SIWmhQ4eNOTSWw/note_3.0-en-us.png) 
  
 module.json5配置文件中定义了Module的各项基本配置信息，更多字段的详细说明可参考[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)。
   
@@ -108,7 +108,7 @@ module.json5配置文件中定义了Module的各项基本配置信息，更多�
  
 修改oh-package.json5文件后，请点击右上角的"Sync Now"，否则改动不会生效。更多详情参考[引用及管理共享包](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-har-import)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/grsDFKWgSGOMyYUnq1YU2w/zh-cn_image_0000002810651648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/hhTqhn-ZQnamlatKRNznUg/en-us_image_0000003600081785.png)
  
   
 []()[]()
@@ -120,7 +120,7 @@ module.json5配置文件中定义了Module的各项基本配置信息，更多�
 
  | 横向断点  | sm  | md  | lg  | xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/fcH-P2tnQhmBdKyOQxSP6Q/zh-cn_image_0000002838651567.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/RCSgTmt9SQaC38jBYWcnNw/zh-cn_image_0000002838771589.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/35Dw3RY3SLCh2JPjn_Ayow/zh-cn_image_0000002810491658.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/q20ePthRQ7uceu3V9TjVuA/zh-cn_image_0000002810651650.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/2qOCYYEETEe4HOhXRFGyuw/en-us_image_0000003600141732.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/8oA9Sx3pQ7aQbyuJsaXTYg/en-us_image_0000003600201274.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/7rszb90ETFWAVTOeeijDow/en-us_image_0000003600081786.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/7RZHn_EcStinHtnRx89yYQ/en-us_image_0000003600141733.png) 
   
  
  
@@ -128,7 +128,7 @@ module.json5配置文件中定义了Module的各项基本配置信息，更多�
  
 增强启动页通过配置json文件的方式实现，json文件需要由开发者自行创建并放置到工程目录下，配置文件中可设置图标、插画、背景颜色、背景图片、品牌标识等多元化元素，有助于提升用户对产品的认知。详细的配置步骤可参考[配置增强启动页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/launch-page-config#配置增强启动页)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/K5HOoBkPQLu_8mhjjxohJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/saSLCpJmRXugmWLhO5q8pA/note_3.0-en-us.png) 
  
 增强启动页从API version 19开始支持，低版本下配置不会生效。
   
@@ -140,13 +140,13 @@ module.json5配置文件中定义了Module的各项基本配置信息，更多�
 
 发布一多应用时，可以配置应用分发至多种设备。默认分发设备为创建项目时所选的设备类型，但可根据实际需求调整。只需发布一次，用户即可在所有支持的设备上安装和使用您的应用。详细的发布流程可参考[发布HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-0000002271695230)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/UbRGnF-qTeWkNAL9Z0B6aw/zh-cn_image_0000002838651569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/MW7Wjwz8RTmx47jBo7Evzw/en-us_image_0000003600201275.png)
  
 构建的一多工程若包含多个根据设备区分的HAP，且在[配置支持设备](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-devicetype-0000002271592112)时一并勾选了相关设备，应用程序（.app文件）在流水线或应用市场上被解包为N个Entry类型的HAP，根据HAP中的deviceTypes声明的设备类型，分发到不同设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Ybgg4Zn-SBCtbN2sJennGg/zh-cn_image_0000002838771591.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/CSsmfuTYTdq6qr7NcJAIow/en-us_image_0000003600081787.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/I_kEBB9NQQKoCfHbivacTg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/lazkcD0uS8utpJpbdGrxAg/note_3.0-en-us.png) 
  
 
 - 

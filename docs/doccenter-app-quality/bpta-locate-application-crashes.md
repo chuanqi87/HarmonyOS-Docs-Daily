@@ -71,7 +71,7 @@
  
 通过上述流程，HWASan与BinXO可高效定位内存越界等底层崩溃，为复杂崩溃问题的排查提供标准化操作路径，详细流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/6Jnaa_TKSyawmJB7hCoYAA/zh-cn_image_0000002838671509.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/9IFYSrhhRWiZ9EfXDgV34A/en-us_image_0000003600082328.png)
  
   
 []()[]()
@@ -103,15 +103,15 @@
  
 1、设置Build Mode为debug模式打开DevEco Studio，以debug模式运行示例工程，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/aFjWsY2GRvGUq-YoVsUlFg/zh-cn_image_0000002810391568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/J20yGSGwRki5lo__CZxwIQ/en-us_image_0000003600142275.png)
   
 2、运行应用，反复滑动图片触发索引值超出范围，索引值大于7或者小于0的时候会低概率使应用崩溃产生CppCrash日志，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Bu2NBitUTn6DuITPq7jiUw/zh-cn_image_0000002838551501.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/UUtXOhJCTQ2hYRRGekiaZg/en-us_image_0000003600201817.gif)
   
 3、分析CppCrash日志，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/iAub-la-SSG46xe81_AO4w/zh-cn_image_0000002838671505.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/MAdXSQ_vSD2oxmN5qoFQzg/en-us_image_0000003600082329.png)
   
 应用出现“SIGSEGV(SEGV_MAPERR)”信号，表示访问了无效内存地址。该类崩溃通常由以下内存操作错误引发：
   
@@ -133,23 +133,23 @@
  
 1、开启HWASan工具，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/z1jeEzkxTyizYJOdRyroTA/zh-cn_image_0000002838671503.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wQRLDRKgSBK6atu-PmfYSw/en-us_image_0000003600142276.png)
   
 2、运行应用，左滑图片超出索引（>7），应用必崩溃（HWASan工具会立即捕获本地代码数组越界访问），触发HWASan日志，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/eFJub_W2SU6jShcpMqQHbQ/zh-cn_image_0000002810551574.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/4sx3bRk3RKuj2k8Q5ltrxw/en-us_image_0000003600201818.gif)
   
 3、分析HWASan日志，日志中显示堆栈信息，并且蓝色链接单击跳转到具体踩内存的方法中，方便开发者定位修改，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/I6jam7ntRI-IcAf-MTRp_Q/zh-cn_image_0000002838551499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/3dR0nYkTQSSVQnZ9jP87kA/en-us_image_0000003600082330.png)
   
 4、重新运行应用，右滑图片超出索引（<0），应用低概率崩溃（HWASan工具不会立即捕获三方库so中的数组越界访问），崩溃产生HWASan日志，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/FvgJfpamTaed_9X9WjrEgw/zh-cn_image_0000002810391564.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/fKPrYpDSQdudgcWDGcHpHg/en-us_image_0000003600142277.gif)
   
 5、分析HWASan日志时发现，其输出的堆栈信息无法有效定位到具体的越界访问代码行。原因在于，HWASan工具对第三方动态库（so）中的数组越界错误，往往不能即时捕获；即便捕获到异常，生成的日志也因堆栈信息不完整或缺乏符号解析，难以协助开发者追溯问题源头，具体现象如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/9mjmj8b5RoisrF0if0XMjQ/zh-cn_image_0000002810551572.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/eqMIVSvUS8Was1H_mpWftQ/en-us_image_0000003600201819.png)
   
 
 - 
@@ -157,15 +157,15 @@
  
 1、在HWASan基础上打开BinXO开关，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/T4BciD4mRrmmO54Hlld71Q/zh-cn_image_0000002810551570.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/VIfFWPUQQSOEZD2-KZ4ZXA/en-us_image_0000003600082331.png)
   
 2、重新运行应用，右滑图片超出索引（<0），应用必崩溃（BinXO工具会立即捕获三方库so中数组越界访问），触发HWASan日志，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/QN3leoZeQA6uMmhI5DFdzQ/zh-cn_image_0000002838671501.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Q-EmfLFXTgmtjkUOLa4DQQ/en-us_image_0000003600142278.gif)
   
 3、分析HWASan日志，日志中显示堆栈信息，并且蓝色链接单击跳转到具体踩内存的方法中，方便开发者定位修改，堆栈第0帧是调用的三方库so信息，第1帧蓝色链接单击跳转到具体踩内存的方法，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/LVFJCNAMRqWMzvppUlri8Q/zh-cn_image_0000002810551568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/64ArgKh4SbuTJ0cpvuscIg/en-us_image_0000003600201820.png)
   
 
  

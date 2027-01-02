@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faq-stability-29)
 
 []()[]()  
-# 使用手机验证码登录帐号后，应用闪退
+# 使用手机验证码登录账号后，应用闪退
  
 
 []()[]()
@@ -70,7 +70,7 @@ Cannot get SourceMap info, dump raw stack:
  
 
 - 在平板横屏时，最后一个验证码输入框失去焦点后，触发了组件区域变化，导致应用重新将焦点设置到第一个输入框上，发生闪退。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/K2oEPYZlTeOO1L6h7D7yXQ/zh-cn_image_0000002658914201.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yP2PqXwkQvK8fgX085gvWg/zh-cn_image_0000002658914201.png)
 ```screen
 07-14 18:07:48.228   25150-25150   com.hx.example  I  [(100000:100000:scope)] TextField 653 OnBlur
 07-14 18:07:48.228   25150-25150   com.hx.example  I  [(100000:100000:scope)] transition start, disableAllAnimation: 0, animated: 1, isPopPage: 1, isDialog: 0

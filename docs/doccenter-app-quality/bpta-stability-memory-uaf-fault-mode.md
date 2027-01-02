@@ -157,7 +157,7 @@ previously allocated by thread 8815 here:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/poDACYe_SQeuyRadlIpURw/zh-cn_image_0000002810391158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/3REuLYVQQQuUvEAFAcejuQ/en-us_image_0000003600201746.png)
   
 1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过*ptr读取堆内存。
   
@@ -247,7 +247,7 @@ previously allocated by thread 13222 here:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/xVTYaIzFQFaxZbjQHgZV6g/zh-cn_image_0000002838671103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/jbfysi8LQGKARURbMxC6Yg/en-us_image_0000003600082258.png)
   
 1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
   
@@ -299,7 +299,7 @@ previously allocated by thread 13222 here:
 []()[]()
 #### [h2]问题分析思路
 
-此类问题的常见原因与[HWASan堆内存释放后访问](#HWASan堆内存释放后访问)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于ASan，问题分析步骤如下：
+此类问题的常见原因与[HWASan堆内存释放后访问](#hwasan堆内存释放后访问)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于ASan，问题分析步骤如下：
  
 
 - 查看ASan故障日志，确认故障类型。重点关注是否包含关键字heap-use-after-free，若存在则可确认是堆内存释放后访问。
@@ -411,7 +411,7 @@ previously allocated by thread T0 (xample.dfx_test) here:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/mi2NocOXRjOr6kMnN3rYwA/zh-cn_image_0000002838551079.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/qvQGWB4nS7CItC4yIrSfqg/en-us_image_0000003600142205.png)
   
 1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过*ptr读取堆内存。
   
@@ -533,7 +533,7 @@ previously allocated by thread T0 (e.myapplication) here:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/YfjYlbsEROyKvGSXJ0CEDw/zh-cn_image_0000002838551083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/q6MTtDXoTxCrNdAVpnaHgw/en-us_image_0000003600201747.png)
   
 1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
   
@@ -597,7 +597,7 @@ Shadow bytes around the buggy address:
 []()[]()
 #### [h2]问题分析思路
 
-此类问题的常见原因与[HWASan堆内存释放后访问](#HWASan堆内存释放后访问)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于GWP-ASan，问题分析步骤如下：
+此类问题的常见原因与[HWASan堆内存释放后访问](#hwasan堆内存释放后访问)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于GWP-ASan，问题分析步骤如下：
  
 
 - 查看GWP-ASan故障日志，确认故障类型。重点关注是否包含关键字Use After Free，若存在则可确认是堆内存释放后访问。
@@ -668,7 +668,7 @@ Use After Free at 0x5afbce5000 (0 bytes into a 1024-byte allocation at 0x5afbce5
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/5gIzPwI0RTeNtmZwWbqUfQ/zh-cn_image_0000002810391162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/MmMpmgNqSU-EkBt_9No5YQ/en-us_image_0000003600082259.png)
   
 1号位置对应分配栈，通过malloc(1024)申请1024字节堆内存；2号位置对应释放栈，通过free(ptr)释放该内存；3号位置对应报错栈，通过ptr[0] = 1再次访问已经释放的内存。
   
@@ -735,7 +735,7 @@ Use After Free at 0x5ab7f93fc0 (0 bytes into a 50-byte allocation at 0x5ab7f93fc
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/2nlK2K1gQq-VfbxEhCjSEA/zh-cn_image_0000002810551168.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/AyrfOe-JT4GJMt0q7txbbw/en-us_image_0000003600142206.png)
   
 1号位置通过new char[UAF_ALLOC_SIZE]申请50字节堆内存，2号位置提交异步任务，3号位置通过delete[]释放堆内存，4号位置对应报错栈，在异步回调中通过ctx->freed_ptrs[i][0] = 42再次访问已经释放的内存。
   
@@ -904,7 +904,7 @@ Previously allocated frames:
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/p9ad0rC4TaK11Prus5gSgQ/zh-cn_image_0000002810391166.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/p4XGfpwISsKnmRE95m0xpA/en-us_image_0000003600201748.png)
   
 
 - 定义函数内局部指针ptr。
@@ -991,7 +991,7 @@ stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/vz2ojm8hSwG-iHCG3t1Lig/zh-cn_image_0000002810551164.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/gD6otz3TRE-XI_dhWjQ5qw/en-us_image_0000003600082260.png)
   
 
 - 定义全局指针gp。
@@ -1076,7 +1076,7 @@ stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Q1tKJem1QrKo02yPQZS39Q/zh-cn_image_0000002810551160.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/muodtiJpRMiAk7m3qCeL1A/en-us_image_0000003600142207.png)
   
 
 - 定义指针heapP，并通过new int[100]申请堆内存。
@@ -1112,7 +1112,7 @@ stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 []()[]()
 #### [h2]问题分析思路
 
-此类问题的常见原因和[HWASan局部变量在代码块返回后被访问](#HWASan局部变量在代码块返回后被访问)一致，不再赘述。对于ASan，问题分析步骤如下：
+此类问题的常见原因和[HWASan局部变量在代码块返回后被访问](#hwasan局部变量在代码块返回后被访问)一致，不再赘述。对于ASan，问题分析步骤如下：
  
 
 - 查看ASan故障日志，确认故障类型。重点关注是否包含关键字stack-use-after-scope，若存在则可确认属于局部变量在代码块返回后被访问。
@@ -1208,7 +1208,7 @@ This frame has 2 object(s):
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/zfhnMguXSDSGSZBU823G0w/zh-cn_image_0000002838551081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/XHOR6R40T3mZ_jr0ojXCRQ/en-us_image_0000003600201749.png)
   
 
 - 定义函数内局部指针对象ptr。
@@ -1346,7 +1346,7 @@ record_addr:0x59feb689b8 record:0x7e3f0064393244c0  (TriggerStackUseAfterReturn(
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5P82JEJPQeOqObLIWPUUVQ/zh-cn_image_0000002810551172.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/kjBoRdHQSVu1hVixo7XUvg/en-us_image_0000003600082261.png)
   
 
 - TriggerStackUseAfterReturn()调用LeafFuncOfTriggerStackUseAfterReturn()。
@@ -1435,7 +1435,7 @@ FunctionThatEscapesLocalObject() at .../entry/src/main/cpp/napi_init.cpp:348
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3ZuRJkLBTb6ByW3sYqA5FA/zh-cn_image_0000002838551077.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/pl9K1hW5QLepjhm9s5IW4A/en-us_image_0000003600142208.png)
   
 
 - 在StackUseAfterReturn()中定义局部指针ptr，并通过new int申请堆内存，使ptr初始指向该堆对象。

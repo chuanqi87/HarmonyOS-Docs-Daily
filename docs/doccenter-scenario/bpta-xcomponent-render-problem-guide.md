@@ -15,15 +15,15 @@
 
 XComponent组件负责创建Surface，并通过回调将Surface的相关信息告知应用。应用可以通过一系列接口设定Surface的属性。该组件本身不对所绘制的内容进行感知，亦不提供渲染绘制的接口。XComponent渲染的架构图如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/W4nCJg9qSIGn35QQPEIhOA/zh-cn_image_0000002811166808.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-Fo6b3qSTpe728W99bXnrQ/en-us_image_0000003600141875.jpg)
  
 XComponent持有一个Surface，开发者能通过调用[NativeWindow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-nativewindow)模块的接口，申请并提交Buffer至图形队列，以此方式将自绘制内容传送至该Surface，其主体流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/89M1iV25Q92EX5glYD2LQw/zh-cn_image_0000002839206729.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/9165v_SWQ-uj9mq6o033eQ/en-us_image_0000003600201417.jpg)
  
 数据流向图如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/YUzhs2QLSe-RUbdCoO7H3A/zh-cn_image_0000002811006824.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/27c6ZkAUTFmRe-lyIEU8Xg/en-us_image_0000003600081929.jpg)
  
 经过上述流程，应用自绘制的内容就可以显示在XComponent持有的Surface区域，而XComponent则负责将此Surface整合进UI界面，其中展示的内容正是开发者发送的自绘制内容。Surface的默认位置与大小与XComponent组件一致，开发者可利用[setXComponentSurfaceRect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#setxcomponentsurfacerect12)接口自定义调整Surface的位置和大小。
  
@@ -41,7 +41,7 @@ XComponent组件关键日志信息
  
 在日志里面搜索XComponent，可以获取组件id信息、[onSurfaceCreated()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#onsurfacecreated12)和[onLoad()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#onload)的触发信息、通过[getXComponentSurfaceId()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#getxcomponentsurfaceid9)获取的Surface id信息，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ElHBxCdhRniC2u1koXyjWg/zh-cn_image_0000002839126719.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/l1zhXvvhRJ-f6PAr_6EMqg/en-us_image_0000003600141876.png)
   
 
 - 
@@ -49,7 +49,7 @@ XComponent组件关键日志信息
  
 在日志中搜索C01401或Bufferqueue，可以获取图形渲染异常信息和对应的错误码。错误码可参考[OHNativeErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-graphic-error-code-h#ohnativeerrorcode)，异常信息如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/xC7hX1NnTCSMdzbFZsXvqw/zh-cn_image_0000002811166810.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/G75G6ADpTSCsx7-Y8Ww1DQ/en-us_image_0000003600201418.png)
   
 
  
@@ -63,7 +63,7 @@ XComponent组件关键日志信息
  
 参考[获取期望应用组件树](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#获取期望应用组件树)获取组件树信息，然后搜索XComponent，可获取XComponent组件信息，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/BSXS9KvTRyaN8sbgqG9XGw/zh-cn_image_0000002839206731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/vBXTtHc5Q6aT3G0-IIKH9g/en-us_image_0000003600081930.png)
   
 
 - 
@@ -71,7 +71,7 @@ XComponent组件关键日志信息
  
 参考[获取系统服务详细信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#获取系统服务详细信息)获取Render Service信息，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/EgCNC0JITkuf2WXhgAKf5w/zh-cn_image_0000002811006826.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/bHwHQy9YQnispVQqpOxQFQ/en-us_image_0000003600141877.jpg)
   
 
 - 
@@ -85,7 +85,7 @@ XComponent组件关键日志信息
   
  RS树是Render Service根据UI组件树转换成的渲染树信息。使用hdc shell "hidumper -s RenderService -a RSTree" > RSTree.dump命令获取RS树信息，然后搜索SURFACE_NODE，可获取XComponent组件对应的节点信息，如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/uSZXKT-JQdmHNJu3Y1akxg/zh-cn_image_0000002839126721.jpg)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/8L4tI6kXSP2n4xh8KDYqDQ/en-us_image_0000003600201419.jpg)
   
 
 - 
@@ -93,7 +93,7 @@ XComponent组件关键日志信息
   
  使用hdc shell "hidumper -s RenderService -a surface" > surface.dump命令获取Surface信息，然后根据XComponent id或者XComponent的Surface id搜索，可获取XComponent组件对应的Surface信息和图形队列信息，如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/yRZKP9wXSVG4kxQD7FNQeA/zh-cn_image_0000002811166812.jpg)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/n8n0yA6nQ-anIgciz4Poew/en-us_image_0000003600081931.jpg)
   
 
   

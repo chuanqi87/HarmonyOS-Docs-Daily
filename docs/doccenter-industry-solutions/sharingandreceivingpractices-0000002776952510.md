@@ -9,7 +9,7 @@
 
 H5活动页、资讯页与ArkTS详情页阅读后，需把链接、正文、长图或附件分享到第三方应用，并在接收侧继续处理。
  
-本示例基于Share Kit的[systemShare](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-introduction)实现H5与ArkTS两种分享入口，经ArkWeb的[javaScriptProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-web)把分享能力注入H5页面，用Navigation统一跳转；接收侧经getSharedData读取内容，用表格解析与Core Vision Kit的[通用文字识别](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-text-recognition-api)提取表格与发票字段。
+本示例基于Share Kit的[systemShare](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-introduction)实现H5与ArkTS两种分享入口，经ArkWeb的[javaScriptProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#javascriptproxy)把分享能力注入H5页面，用Navigation统一跳转；接收侧经getSharedData读取内容，用表格解析与Core Vision Kit的[通用文字识别](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-text-recognition-api)提取表格与发票字段。
  
 本示例适用于下述场景：
  
@@ -29,7 +29,7 @@ H5活动页、资讯页与ArkTS详情页阅读后，需把链接、正文、长�
 []()[]()
 #### 效果预览
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/LRSLaqGVTaOYDqvOrKOngA/zh-cn_image_0000002792682702.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/WW4826O7R5Cj49FcrzJRzQ/zh-cn_image_0000002792682702.png)
  
  
 []()[]()
@@ -610,7 +610,7 @@ private static analyzeInvoice(lines: ParsingLine[],
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/wTmUOGlvQIefI7YycW7cYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/CMOmqZbvRwGUywEMKtgx7w/note_3.0-zh-cn.png) 
 
 
 - 对话记录经preferences持久化，写入走串行队列避免并发覆盖，flush失败时把旧值写回；图片消息先复制到应用沙箱再落库，防止原授权失效后图片不可用。
@@ -706,7 +706,7 @@ private static analyzeInvoice(lines: ParsingLine[],
 
 - [Share Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-introduction)
 
-- [Web组件与javaScriptProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-web)
+- [Web组件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-web)
 
 - [通用文字识别](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-text-recognition-api)
 

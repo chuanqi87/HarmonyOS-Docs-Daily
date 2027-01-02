@@ -22,11 +22,11 @@
 
  | 产品名称  | 示意图 
   
- | Mate TV  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PA-fcrKaQimmB3mvjoR1-w/zh-cn_image_0000002838771103.png) 
+ | Mate TV  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/wogmz1nZRNu8jkBkrdZpmQ/en-us_image_0000003600141793.png) 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/PzTi4jSaRc2LRiwl9AAnZQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/MODceC69RB2R66G6tJwC4g/note_3.0-en-us.png) 
  
 本文聚焦于智慧屏应用的体验提升开发指导。如需多设备开发的基础通用能力指导，请参考“[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)”系列文章。
   
@@ -47,7 +47,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
  | 屏幕旋转角度(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
- | 示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ohKkS8SSS-OGkEFpxUfVvw/zh-cn_image_0000002810651174.png)  | 不支持  | 不支持  | 不支持 
+ | 示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/7VJLl7J-R0mB4Oj0wMI5Ng/en-us_image_0000003600201335.png)  | 不支持  | 不支持  | 不支持 
  
  | 屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10))  | 横屏LANDSCAPE  | 不支持  | 不支持  | 不支持 
  
@@ -71,7 +71,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
  | 屏幕旋转角度(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
- | 示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/AlV8Ol6MSx6O2wgUZgbxZQ/zh-cn_image_0000002810491172.png)  | 不支持  | 不支持  | 不支持 
+ | 示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/x44r21DLS3WQ6ixIHmfVgQ/en-us_image_0000003600081847.png)  | 不支持  | 不支持  | 不支持 
  
  | 后置相机镜头角度  | 0度  | 不支持  | 不支持  | 不支持 
  
@@ -83,7 +83,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/VQOEWW-iRD-t47rP5DRcMA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/1I-WBkP9TS62dpRoCEJvEg/note_3.0-en-us.png) 
  
 
 - 
@@ -107,7 +107,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 采用光标指向交互时，使用的是灵犀指向遥控器，相比传统的焦点导航遥控器，点选方式更加轻松自如。操控方式如同激光笔，可精准指向并选中目标，无需逐级切换图标，所指即所得，高效便捷、操控流畅。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZXnesSCSRLyiyhstOzG6-Q/zh-cn_image_0000002838651093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/vxYiXZGETkK1OZDbWvfm5g/en-us_image_0000003600141794.png)
  
 以下是对灵犀指向遥控按键的说明：
   
@@ -163,7 +163,7 @@ Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](h
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/eG1PfXBJRT6yr_iPDcNZ3w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/pO7QNJqESgKtGTseXI-oOw/note_3.0-en-us.png) 
  
 
 - 
@@ -185,7 +185,7 @@ Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](h
  
 应用接续的核心机制，是将应用当前的完整任务（涵盖页面路由、控件状态及业务数据等）无缝迁移至目标设备，从而保障用户体验的连续性。具体的开发指导可参考应用接续数据迁移的[开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-data#开发步骤)章节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/CoyYmgH4SAOxvJE4kU7xEw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/RfkjtjYwRniQhANMGt_vwQ/note_3.0-en-us.png) 
  
 同一应用在不同设备类型上可能使用不同的BundleName，若需支持应用接续，需进行额外配置以确保接续正常。详情可参考[支持同应用不同BundleName的Ability跨端迁移（适用于同一开发者）](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#支持同应用不同bundlename的ability跨端迁移适用于同一开发者)。
   
@@ -285,7 +285,7 @@ Mate TV交互默认使用遥控器进行控制，应用可通过[按键事件](h
  
 
 - 
-统一HAP多端部署：对于页面结构与交互逻辑与平板高度相似的应用（如布局可通过响应式设计适配，核心功能一致），推荐使用同一HAP包，依托HarmonyOS的多设备自适应与响应式布局能力，实现跨端（如手机、平板、智慧屏）协同部署，有助于降低维护成本，提升发布与迭代效率。
+统一HAP多端部署：对于页面结构与交互逻辑与平板高度相似的应用（如布局可通过响应式设计适配，核心功能一致），推荐使用同一HAP包，依托HarmonyOS的多设备适应性与响应式布局能力，实现跨端（如手机、平板、智慧屏）协同部署，有助于降低维护成本，提升发布与迭代效率。
   
 
 - 

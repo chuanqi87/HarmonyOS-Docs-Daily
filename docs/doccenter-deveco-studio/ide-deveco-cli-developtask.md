@@ -15,7 +15,7 @@
 
 输入自然语言“将devecocli的skills或mcp服务配置到opencode中”，让Agent调用鸿蒙开发相关能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/YQOHrINSTqGH6cLGF0ANSw/zh-cn_image_0000002810431986.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/_KcjJax6Q_ygjBBlmmL4Rg/zh-cn_image_0000002810431942.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/M1RzhzrZRGGZiwOqJJqE1g/zh-cn_image_0000002838591897.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/yQcY5mtNRr-Qi3IzLMwG-w/zh-cn_image_0000002792863158.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/oq4NG0hsRZ-uzTkoXyFJkg/zh-cn_image_0000002821743025.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/X5_-Ut5UQiyyAp2I7hgTEQ/zh-cn_image_0000002792863162.png)
  
 
  
@@ -25,7 +25,7 @@
 
 登录华为账号，以便进行签名配置、构建或发布等需要账号权限的操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/MwDn4MEzTHuffEh2ax7cqQ/zh-cn_image_0000002810591940.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/gxp0h-sORCCJiHT1xpW-BQ/zh-cn_image_0000002810431982.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ko4ccDReSZKpueemBjP-UA/zh-cn_image_0000002821743069.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/uER0k1TQTayoKANcZDNKqQ/zh-cn_image_0000002821743075.png)
  
 
  
@@ -35,7 +35,7 @@
 
 搜索并查看鸿蒙开发文档，了解指定组件或API的用法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ePI3LETRR-6FqVzqhazKhg/zh-cn_image_0000002810432004.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/5b3Kv2FTTSSk0suPjKMzYw/zh-cn_image_0000002810591994.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/xfO70kEBR0S0ix_cS-39pw/zh-cn_image_0000002821823029.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/6DdFoBvJRGqn68qbABqC3g/zh-cn_image_0000002793023052.png)
  
 
  
@@ -51,7 +51,7 @@
 
 创建一个音乐类型的应用工程，自动生成基础目录结构和示例代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/4RAtfMbtTbucpzhgPi4I4Q/zh-cn_image_0000002810431954.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/xp6WkQz5Q5SebpjGzJMMeA/zh-cn_image_0000002810431950.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/R_rKKSC_QY6oVdDNxXyp1g/zh-cn_image_0000002821743021.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Sh5ltPVkRSKqnuT6Iout1A/zh-cn_image_0000002821823043.png)
  
 
  
@@ -61,7 +61,7 @@
 
 配置调试签名，使应用可以安装到真机或模拟器上进行调试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/xkibhJGVQ-mS5eHBWziAww/zh-cn_image_0000002838711869.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/5IZM-HGJTxm4wQA712dzIQ/zh-cn_image_0000002792863140.png)
  
 
  
@@ -75,7 +75,7 @@
 
 编写音乐播放器的核心功能代码，并在编写代码过程中自动查看相关API的用法，对生成的功能代码进行检查。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/BSBn1lFTSPCK-FbYj71Log/zh-cn_image_0000002838711935.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/UcwYrPqiQMqSKQ75P1ADpQ/zh-cn_image_0000002810591960.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vVkxxgPRRxmSbd71CPAvHg/zh-cn_image_0000002793023094.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UHIf5CCCT_O2fXbrywdSpA/zh-cn_image_0000002793023108.png)
  
 
  
@@ -85,7 +85,7 @@
 
 检查代码是否符合ArkTS编码规范，并给出改进建议。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/MD0xlynaT02KX8K7cuOYuA/zh-cn_image_0000002838591843.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/qqo2RDEASyipOKKPCutVsQ/zh-cn_image_0000002792863144.png)
  
 
  
@@ -95,7 +95,7 @@
 
 检查项目在目标设备上的兼容性，排查潜在的兼容问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/HMf_D7KFSlCjC3VJv8tmDg/zh-cn_image_0000002810591980.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/RcpuQWr9TEaBrEAkgLV-5w/zh-cn_image_0000002821743073.png)
  
 
  
@@ -109,7 +109,7 @@
 
 执行调试构建，将应用安装到设备或模拟器上进行调试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/92NlxUyTS_-aJKnWpkks_w/zh-cn_image_0000002838711905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/UMFRrPOsR-SfGAcYal8MQQ/zh-cn_image_0000002793023140.png)
  
 
  
@@ -119,7 +119,7 @@
 
 清理构建产生的中间文件和产物，释放磁盘空间。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/s0suLLTiQyS5y8dGnr50tw/zh-cn_image_0000002838591903.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/QMPMTfCeSr6DhttEGD2Wvg/zh-cn_image_0000002821823063.png)
  
 
  
@@ -129,7 +129,7 @@
 
 将主题色改为亮色，通过热重载在不重启应用的情况下验证UI改动生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/qvHalsaURLWEzhJdO2cK1w/zh-cn_image_0000002838591885.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/NbIDFGY_T1W4osA1pHusAA/zh-cn_image_0000002838591887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/s9c48P7ETNKb9W64PmL_2w/zh-cn_image_0000002792863086.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/9q_6RvVvT-y7a7xIvdlOEQ/zh-cn_image_0000002792863164.png)
  
 
  
@@ -143,7 +143,7 @@
 
 查询适用于当前工程的模拟器镜像。Agent读取工程的API配置，调用DevEco CLI的镜像查询能力，检查手机镜像的系统版本和下载状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/JU8odO92R4G62E4ujuvzZw/zh-cn_image_0000002810591992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/HAsSXs_GTl2sFSP0kqCQeg/zh-cn_image_0000002821823023.png)
  
 
  
@@ -155,7 +155,7 @@ Agent选择本地已下载的HarmonyOS 7.0手机镜像，供后续创建测试�
 
 为音乐应用创建专用测试模拟器。确定名称后，Agent调用 DevEco CLI的实例创建能力，再查询实例列表，确认MusicApp_Phone已创建成功。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/sKmbeMCCSNq99jPxx1vZ_w/zh-cn_image_0000002810591998.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/LbHF8ffLQxS4Wx3PO85amg/zh-cn_image_0000002793023098.png)
  
 
  
@@ -165,13 +165,13 @@ Agent选择本地已下载的HarmonyOS 7.0手机镜像，供后续创建测试�
 
 启动测试实例。Agent调用 DevEco CLI启动模拟器，并查询运行状态和连接信息，为后续部署应用确定目标设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/vQLDZzoYRZm67PPLLZim_A/zh-cn_image_0000002838711887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/JmZ-v0wMRN6wPNLaoetibw/zh-cn_image_0000002792863138.png)
  
 
  
 启动完成后，模拟器显示系统界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/pLYxfw8VR0eh2XK_RF7oog/zh-cn_image_0000002838591849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/NPzxLqJuSC-V2OPsjthpRg/zh-cn_image_0000002793023082.png)
  
 
  
@@ -181,13 +181,13 @@ Agent选择本地已下载的HarmonyOS 7.0手机镜像，供后续创建测试�
 
 将音乐应用运行到已启动的模拟器。Agent结合工程模块和目标设备，调用DevEco CLI完成调试构建、安装和启动，并根据返回结果反馈部署状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/WxiNoNyKRVi4fFc6ideI3g/zh-cn_image_0000002838591855.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/sIspEA6mTOCp6sGtqe6yDA/zh-cn_image_0000002792863180.png)
  
 
  
 应用启动后，可在模拟器上查看首页的推荐歌单和歌曲列表。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4DSgOlrpT4KgOgjIcuM0pg/zh-cn_image_0000002810431948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/I4KGUrjYSX2aMexOhmLcyQ/zh-cn_image_0000002793023078.png)
  
 
  
@@ -197,13 +197,13 @@ Agent选择本地已下载的HarmonyOS 7.0手机镜像，供后续创建测试�
 
 在测试过程中，调整模拟器音量。Agent调用DevEco CLI的模拟器控制能力，将音量操作应用到当前测试实例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/5H1w8h3NS1GtSrTBBoKdEQ/zh-cn_image_0000002838591867.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/qDNX-OakQRC2cJqLzdEqNA/zh-cn_image_0000002821823003.png)
  
 
  
 结合系统音量面板，观察播放器页面和应用首页的显示效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/vTQFh0Y-TQyKxTfkJnpV0g/zh-cn_image_0000002810431968.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RH-PMGCTQ_Sxk1vCYIjN0g/zh-cn_image_0000002821743033.png)
  
 
  
@@ -217,7 +217,7 @@ Agent选择本地已下载的HarmonyOS 7.0手机镜像，供后续创建测试�
 
 获取测试设备最近的日志。Agent调用DevEco CLI的日志采集能力，读取最近100行内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hgy-k8N5TCqiCD81PCNC_g/zh-cn_image_0000002810592004.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/LppI1xTNQFSKT9twOynlCA/zh-cn_image_0000002793023090.png)
  
 
  
@@ -229,7 +229,7 @@ Agent选择本地已下载的HarmonyOS 7.0手机镜像，供后续创建测试�
 
 只查看当前音乐应用的日志。Agent根据工程包名调用DevEco CLI的应用日志筛选能力，提取应用启动和页面加载等信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/w3wzL3rkRqCWQa4aCxOehA/zh-cn_image_0000002838711867.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/zmpezxH2RAii8y1sitvm1g/zh-cn_image_0000002793023040.png)
  
 
  
@@ -241,7 +241,7 @@ Agent将生命周期日志解释为应用创建、窗口创建、进入前台和
 
 持续跟踪应用日志，同时操作播放、暂停和切歌。Agent使用DevEco CLI的实时日志能力采集运行信息，将新产生的日志与界面操作对应起来。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/bwkHE6zrTPWoL425OOLghQ/zh-cn_image_0000002810591958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/46a3p8wlRYqTOzEU1s2Ewg/zh-cn_image_0000002821823007.png)
  
 
  
@@ -251,7 +251,7 @@ Agent将生命周期日志解释为应用创建、窗口创建、进入前台和
 
 查询指定时间段内的应用日志，例如当前时刻10分钟前至5分钟前这段时间。Agent 将时间范围转换为日志查询条件，调用DevEco CLI获取对应记录，并解释该时段发生的操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/fT3LbfjLRvODgU2WmRr6KA/zh-cn_image_0000002810431974.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/J7usCjvyTFuASZp8P2IIeQ/zh-cn_image_0000002821823039.png)
  
 
  
@@ -263,13 +263,13 @@ Agent将生命周期日志解释为应用创建、窗口创建、进入前台和
 
 在测试代码中加入越界访问，点击“下一首”触发崩溃，用于演示故障定位流程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/RaBsYsGNSTa-3QzIToT6XA/zh-cn_image_0000002838591877.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/wM-ss7guQ0W268iure_ipw/zh-cn_image_0000002821823081.png)
  
 
  
 应用崩溃后，分析原因。Agent调用DevEco CLI获取崩溃日志，提取异常类型和调用栈，再读取对应源码进行定位。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/xwEBoYJrRUqZgM_rqilS6A/zh-cn_image_0000002838591917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/PB25CvzQQYm-uNrjK0udSg/zh-cn_image_0000002821743087.png)
  
 
  
@@ -285,7 +285,7 @@ Agent定位到“下一首”逻辑中的歌单越界访问：读取不存在的
 
 查询HarmonyOS应用开发可用的技能。Agent调用DevEco CLI的技能查询能力，获取skill列表，并按ArkUI开发、崩溃分析、多设备适配等用途进行整理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/HEOGn4TbQYOiDqKFTHUjKQ/zh-cn_image_0000002838711873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/GR-LONGJTcGf9YvrwNptFg/zh-cn_image_0000002821823085.png)
  
 
  
@@ -293,13 +293,13 @@ Agent定位到“下一首”逻辑中的歌单越界访问：读取不存在的
 []()[]()
 #### [h2]查找所需Skills
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Kl2g2M_eRgCEn9R5OLXOHw/zh-cn_image_0000002838711861.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ed_m504JSZyAecsNCspmyA/zh-cn_image_0000002821823011.png)
  
 
  
 Agent结合各项技能的描述，选择多设备适配入口，以及折叠状态、窗口尺寸、屏幕方向和交互方式相关技能，并说明选择理由。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/HM_B68nyQ3qzOR3TUvXV5Q/zh-cn_image_0000002810591938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/e3wKFIaJSquqh9Fx3FlcYQ/zh-cn_image_0000002821742997.png)
  
 
  
@@ -309,13 +309,13 @@ Agent结合各项技能的描述，选择多设备适配入口，以及折叠状
 
 将选定skill安装到当前工程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/9b4Fn46qSPm-X9nwzVrtDw/zh-cn_image_0000002838711855.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/b6LsCl36QsevdwmS3tSBYw/zh-cn_image_0000002821743057.png)
  
 
  
 Agent调用DevEco CLI的skill安装能力，完成五项技能的安装，并反馈安装结果。Agent可加载对应技能，依据其中的指导开展适配开发。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/7ejIZuHvSZitoUSjNwC8IA/zh-cn_image_0000002810431992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/VY29qSLVReqVbHwkznUdbg/zh-cn_image_0000002792863156.png)
  
 
  
@@ -329,13 +329,13 @@ Agent调用DevEco CLI的skill安装能力，完成五项技能的安装，并反
 
 检查当前代码的系统版本兼容性。Agent先调用 DevEco CLI查询可用的检查版本，再结合工程配置确定源版本和目标版本，执行工程扫描。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Bzc4wpXsR-eekT2j5Obl6g/zh-cn_image_0000002810591928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/_2IdbiBCSFCWzRmsGHPQtA/zh-cn_image_0000002821743017.png)
  
 
  
 DevEco CLI返回API变更及代码位置，Agent据此整理接口定义、视觉布局和接口行为等方面的影响，指出需要关注的调用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/NWxZiakETnavBzSeZVVs7w/zh-cn_image_0000002838711917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/zo8Qg3_nTYq7RZAS3gMDTQ/zh-cn_image_0000002821743047.png)
  
 
  
@@ -345,13 +345,13 @@ DevEco CLI返回API变更及代码位置，Agent据此整理接口定义、视�
 
 检查工程签名配置和材料，确认是否满足构建及发布要求。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ct8KiSH3TImOQX5mbhRy8A/zh-cn_image_0000002838711927.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/XlIHAGuxRP6yIVnETIN4iw/zh-cn_image_0000002821823027.png)
  
 
  
 Agent读取工程配置，检查构建产品与签名配置的关联，再核对证书、密钥库、profile、应用包名和有效期，汇总检查结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/wf7ntB_zRDW_JawvfmnTxA/zh-cn_image_0000002810431952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/gE0rkQVQRTaAF192NUDC7Q/zh-cn_image_0000002821822993.png)
  
 
  
@@ -361,7 +361,7 @@ Agent读取工程配置，检查构建产品与签名配置的关联，再核对
 
 执行发布构建。Agent根据工程配置调用DevEco CLI的release构建能力，检查构建结果，并查找生成的应用包。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Ehmqndf1RNuIA_SZNGuOZw/zh-cn_image_0000002838711895.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/SpEOn8-cT32Zhd2jDpBwrQ/zh-cn_image_0000002793023104.png)
  
 
  

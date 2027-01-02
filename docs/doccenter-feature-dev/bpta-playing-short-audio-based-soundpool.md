@@ -11,7 +11,7 @@ SoundPool提供短音频的播放能力，当需要播放一些急促简短的�
  
 本文是音频播放系列文章的第5篇，实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fpRVr8sWRBCsr4KIjlR71Q/zh-cn_image_0000002810605386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/f6ZdGcyTS-mXHyvxUZHCuQ/en-us_image_0000003600081502.png)
  
   
 []()[]()
@@ -73,7 +73,7 @@ SoundPool当前支持播放解码后1MB以下的音频资源，解码后大小�
 
 通过创建SoundPool实例，加载和播放对应的音频资源。支持设置音频流的播放速率、音量、循环模式等播放参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/V2BJaGZiTtC4I9fSOCL14Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/4uXNV67TSzGvbty0-y-kNw/note_3.0-en-us.png) 
  
 使用SoundPool播放短音频，且[StreamUsage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#streamusage)指定为Music、Movie、AudioBook等类型时，其申请焦点时默认为并发模式，不会影响其他音频，若开发过程中涉及焦点管理的问题，请参考[短音中断先播音频不恢复问题](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-focus-management#短音中断先播音频不恢复问题)。
   

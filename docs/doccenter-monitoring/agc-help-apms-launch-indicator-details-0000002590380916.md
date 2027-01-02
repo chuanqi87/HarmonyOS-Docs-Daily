@@ -9,12 +9,12 @@
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击“应用管理”。
 
-- 在左上角的应用列表中选择对应应用/元服务。
+- 在左上角的应用列表中选择对应HarmonyOS应用/元服务。
 
 - 左侧导航栏选择“质量和运维 > APMS >故障指标”，进入故障指标主界面。
 
 - 选择“启动”页签，进入启动页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hNvHeUQxQAOCBpuegtcEHw/zh-cn_image_0000002718929504.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/8vePa8BgRWuiqdEPeNCBsQ/zh-cn_image_0000002845212021.png)
  
 以下为启动指标图表对应的筛选条件说明：
   
@@ -26,6 +26,44 @@
 说明
   
   
+ | 
+应用版本
+   | 
+应用的版本号
+  
+ 
+ | 
+系统版本
+   | 
+应用运行的系统版本
+  
+ 
+ | 
+设备类型
+   | 
+应用运行的设备类型，例如：phone
+  
+ 
+ | 
+设备型号
+   | 
+设备型号代码，例如：“ALN-AL00”对应“Mate 60 Pro”
+  
+ 
+ | 
+系统发布类型
+   | 
+鸿蒙OS系统的发布类型，候选值如下：
+ 
+
+- Canary：早期预览版本
+
+- Beta：公开发布的测试版本
+
+- Release：正式发布版本
+
+  
+ 
  | 
 启动方式
    | 
@@ -41,24 +79,6 @@
   
  
  | 
-应用版本
-   | 
-应用的版本号
-  
- 
- | 
-系统版本
-   | 
-应用运行的系统版本
-  
- 
- | 
-设备型号
-   | 
-设备型号代码，例如：“ALN-AL00”对应“Mate 60 Pro”
-  
- 
- | 
 进程名称
    | 
 应用的运行时的进程名称
@@ -68,20 +88,6 @@
 慢启动阈值
    | 
 超过阈值的启动视为慢启动
-  
- 
- | 
-系统发布类型
-   | 
-鸿蒙OS系统的发布类型，候选值如下：
- 
-
-- Canary：早期预览版本
-
-- Beta：公开发布的测试版本
-
-- Release：正式发布版本
-
   
  
  | 
@@ -102,7 +108,7 @@
  
 
 - 点击“慢启动阈值”右侧的齿轮，可以为当前选中的设备型号（如未选择则是全部设备型号）配置“冷启动”、“温启动”、“慢启动”阈值。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/xJ_piGGpR6mDinRrdQ7nEA/zh-cn_image_0000002719089430.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/UGdtQT9qQm-urcf0EfdYEA/zh-cn_image_0000002845252055.png)
  
 
  
@@ -111,7 +117,7 @@
 
 启动趋势呈现启动与慢启动数据随时间的变化情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/irlBxlcUSBqAnQviWe8bMA/zh-cn_image_0000002748609409.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/X_loZ2v5Rlms9QkLOwRmzQ/zh-cn_image_0000002817252362.png)
  
 
 - 左图“启动耗时&启动次数”图表，呈现了启动耗时的平均值、P50、P75、P90、P99分位数曲线趋势图，启动次数与慢启动次数的柱形趋势图。
@@ -119,7 +125,7 @@
 - 右图“慢启动趋势”图表呈现了慢启动率随时间变化的曲线图。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/WeTJ96FdTsi9xyNemwkdSw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/lxbPZDMFRymJ8M44h3vgRw/note_3.0-zh-cn.png) 
 
 指标统计方式：
 
@@ -185,7 +191,7 @@ extend_time - laun_to_start_ability_dur - startability_appforeground_dur
 
 启动维度分布呈现启动数据与应用版本等维度的集中分布关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ovG5f3ssTMiW6Wn-lRxb_A/zh-cn_image_0000002719089428.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/FcKmlTCpTQOSt3VbVFapCw/zh-cn_image_0000002817092400.png)
  
 
 - 维度分布图表默认展示“慢启动次数”在“应用版本”、“系统版本”、“设备型号”三个维度上的TOP5分布情况，展示对应维度值的占比。
@@ -199,4 +205,4 @@ extend_time - laun_to_start_ability_dur - startability_appforeground_dur
 
 启动阶段耗时呈现启动数据在如下各个阶段平均值与P75、P90、P99分位值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/TDknJe9YQZqwPihy4EaWEg/zh-cn_image_0000002748609407.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/jHq3MRLxR0uD01F_sMSnmA/zh-cn_image_0000002845212101.png)

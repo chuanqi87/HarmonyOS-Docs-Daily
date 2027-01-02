@@ -35,6 +35,7 @@ app
             └── appWithSignedPkg
             └── enableIncrementalSoCompress
             └── deduplicateSo
+            └── installerMode
         └── debuggable
         └── generateSharedTgz
         └── resOptions
@@ -1543,6 +1544,40 @@ OpenHarmony工程不支持配置此字段。
  
 
   
+ 
+ | 
+installerMode
+   | 
+布尔值
+   | 
+可选
+   | 
+构建APP时，是否产出[本地安装应用包](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)。
+ 
+
+- true：产出本地安装应用包，包内为Contents目录结构，不支持上架应用市场。
+
+- false（缺省默认值）：产出上架APP包。
+
+ 
+从26.0.1版本开始支持。
+ 
+ 说明： 
+
+
+- 仅PC/2in1设备支持本地安装应用。
+
+ 
+
+- 一次构建中，本地安装应用包与上架APP包只能产出一个。
+
+- 本地安装应用不支持配置fastBuildApp、buildAppSkipSignHap、appWithSignedPkg、ohos.align.deviceTypes。
+
+- 本地安装应用仅支持app.json5的bundleType配置为app。
+
+ 
+
+  
   
  
  
@@ -1788,7 +1823,7 @@ excludes
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-9_oYcRNQrmaY-8ZquikgA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/XuQQFD60SWib4uQdCMzPqA/caution_3.0-zh-cn.png) 
 
 
 - 模块的src/main/ets目录下，编译时仅处理.ets/.ts/.js文件，其他文件会被当作资源文件打包进产物中，不会进行混淆或加密，如需过滤请配置excludes字段。

@@ -26,12 +26,6 @@
 - 
 []()[]()[发布元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-atomic-0000002327731065)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/PJmSKqFzTGSPDX-0Ba-YGA/note_3.0-zh-cn.png) 
- 
-在发布元服务时，可以设置分发的软件包是否加密。由于元服务包体积较小，选择加密后涉及的启动时解密操作对启动耗时影响较大。为了保证快速启动元服务的体验，如果没有对安全性有特殊要求，不推荐加密元服务包。
-  
-
-  
 
   
 []()[]()
@@ -43,13 +37,13 @@
  
 修改build-profile.json5文件，新增release证书签名。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/srJyHHPuTtayr3UvQ5et0Q/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ahGJY1cST3K5c3w02U22Eg/caution_3.0-zh-cn.png) 
  
 调试和发布证书不能混用。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/FSkdauk2QV60Lyb2kMqXog/zh-cn_image_0000002835582917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/f6rklNBjRQO4BXHjFvOwNw/zh-cn_image_0000002839205605.png)
  
   
 []()[]()
@@ -91,13 +85,13 @@
 - 
 []()[]()点击工具链设置按钮，设置“Build Mode”为“release”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/H_nJPlMqRgawOF6v3iQxRw/zh-cn_image_0000002807143272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/cZ0ngvL3SGiK_ofYT8j6pA/zh-cn_image_0000002811005702.png)
   
 
 - 
 []()[]()选择Build>Build Hap(s)/APP(s)>Build APP(s)，构建发布包。构建后结果位于build目录下，参考[发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app)指导完成发布。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/OgqIhmsHTO-CN64UINho4Q/zh-cn_image_0000002807303206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/dDF5sWcARJOxRKUMmGmEEg/zh-cn_image_0000002811165672.png)
   
 
  
@@ -125,19 +119,19 @@ ascf build assembleApp
 - 
 []()[]()元服务提供了包成分分析功能，“ascf compile . -c -m --analyzeBundle”能分析包的依赖和每个分包的大小。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/w1u58dpwSe2M9DnFmGLTZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/q0NHMSPFQZeJNaclHh5yfQ/note_3.0-zh-cn.png) 
  
 包可能被压缩，请以最终打包的包大小，或是上传时的包大小校验结果为准。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/KLiui5JTT8C0qGYDkyuvwQ/zh-cn_image_0000002835422937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Tb1vaiL9QJuuCE0Ja1NULA/zh-cn_image_0000002839125589.png)
   
 
 - 
 []()[]()点击地址打开浏览器查看报告。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/YiVIGgdiRJOtSzI7vOdyBg/zh-cn_image_0000002835582919.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/UcZHJMPsQqS4UAZpnYrsTQ/zh-cn_image_0000002839205607.png)
   
 
  

@@ -3,7 +3,13 @@
 []()[]()  
 # 运维态高效处理ArkTS泄漏
  
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Yr_nSo25S5qf3lOWEFx6fg/note_3.0-en-us.png) 
  
+本文章依赖的应用质量管理服务（APMS）仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+  
+
+  
 []()[]()
 #### 概述
 
@@ -19,7 +25,7 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
 排查流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/PpaA2rX2Sje8Xe0LAR2VxQ/zh-cn_image_0000002810391322.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/xNaaf7T6SmmmZjiy4mUeHA/en-us_image_0000003600201870.png)
  
 排查步骤
  
@@ -53,7 +59,7 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
  
 故障分析表格会将相同根因类型的故障聚类并排序。表格会展示故障模块、发生次数（占比）、影响设备数（占比）等关键信息，开发者可以通过发生占比和故障模块结合业务实际情况找出高优先级的问题，并在问题状态和优先级这一栏做出标记，解决高优先级的问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/BocdYPLUSZSLYaJg6EYBBw/zh-cn_image_0000002810551330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/78hd9UjLQyOy4AZiPPoPzg/en-us_image_0000003600082382.png)
  
 关键指标说明如下：
  
@@ -87,25 +93,25 @@ Retained Size：表示当垃圾回收该对象时，能释放的总内存大小�
  
 故障详情页面可以通过证据链和现场数据进一步深入分析泄漏的原因。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/tE6lBiftQaSTk_6tFASu_A/zh-cn_image_0000002838551249.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Q5G25U33RUSTK2vSRCOTgQ/en-us_image_0000003600142329.png)
  
 证据链
  
 证据链表格根据泄漏类型的大小，可以查看主泄漏对象和次泄漏对象，以及对象泄漏大小的占比。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/vNS1g4TMQXCwxv-lev7vxw/zh-cn_image_0000002838551251.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/deQZDAA0Q_Ks-1rRGBP6FA/en-us_image_0000003600201871.png)
  
 持有链分布
  
 通过持有链可以查看各泄漏对象及其持有情况。一般来说应该从根节点入手，分析是否可以释放掉持有的子对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/BjGJFiPeQ9qVOEF1nxaWaA/zh-cn_image_0000002838551263.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/UuO-5nn5TIiDesJoF-bZ5A/en-us_image_0000003600082383.png)
  
 现场数据分析
  
 现场数据是堆快照中TOP10的相同最短引用链的聚合情况。开发者可以通过现场快照分析最短引用链，也可以下载日志，结合日志进一步分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/cMjiauQkSCqoK07NOwWmwQ/zh-cn_image_0000002810551346.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/qu0wHJYZSJe-nweL13tOKg/en-us_image_0000003600142330.png)
  
 关键指标说明：
  
@@ -151,15 +157,15 @@ Retained Size Ratio（%）：Retained Size百分占比。
 
 可以在故障预警平台的告警规则页面新建告警。根据实际的业务情况，选择合适监控时段、监控频率、告警触发条件以及其他告警指标，其中ArkTS泄漏对应的指标类型为MEMORY_LEAK。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/YODdVHelQwipVJbSQdTgow/zh-cn_image_0000002810391336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/FE6XmuMiRvOuuV-ZN77d5g/en-us_image_0000003600201872.png)
  
 创建告警之后，后台会开始收集数据。当泄漏达到告警阈值后，会触发故障预警。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/2TuvsfrNRy-2cHL-QNRq_w/zh-cn_image_0000002810391328.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/v7w1doj2RzGOmjKfZCA00Q/en-us_image_0000003600082384.png)
  
 通过操作查看选项可以跳转到故障指标页面查看故障详情。也可以在故障分析页面通过泄漏类型、应用版本等相关信息筛选出对应的泄漏信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/aKqMZY8MQPyqQHonqylZUA/zh-cn_image_0000002810551338.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/KOI92mg3R1yFKV1slNwAzg/en-us_image_0000003600142331.png)
  
   
 []()[]()
@@ -177,15 +183,15 @@ TOP问题查看
  
 1.通过故障预警的指引，在故障分析页面筛选出JS_LEAK的泄漏类型。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/fOhMTj4pQdCwZCq4q22Jkg/zh-cn_image_0000002810391326.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/mPYQdLqgS66ioGhzZzG5Sw/en-us_image_0000003600201873.png)
   
 2.开发者需要关注页面的故障模块、发生次数和最大泄漏数量。如果泄漏对象是开发者自定义对象，可以通过故障模块，确认自定义对象的位置，进一步缩小排查范围。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/w914F6tZRIWL8p0jIvWzzg/zh-cn_image_0000002810391332.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/bsQcGig8RpKP4bwDCxzw4w/en-us_image_0000003600082385.png)
   
 3.开发者可在问题状态、优先级、问题备注内填写信息，结合故障模块、异常发生占比与实际业务场景，筛选高优先级问题并完成标注。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ThiihtMNQGyiabve-ash9A/zh-cn_image_0000002810391324.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/veUu4iydTOiftBO7W9coPQ/en-us_image_0000003600142332.png)
   
 4.点击操作列的查看按钮，即可查看泄漏对象完整故障详情，进一步确认泄漏对象。
   
@@ -197,7 +203,7 @@ TOP ArkTS泄漏对象聚合
   
 当泄漏的对象为开发者自定义对象时，对象信息会显示出对应的对象名称，开发者可以通过名称找到业务代码中泄漏的对象，并优化相关代码。点击查看按钮可以查看当前泄漏对象故障详情，进一步确认泄漏对象。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/DIHSlPPfQC2XHwde0PZgCQ/zh-cn_image_0000002810551336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/_NcwDb3pQ1CXC0IWSC5SJA/en-us_image_0000003600201874.png)
   
 
  
@@ -209,7 +215,7 @@ TOP ArkTS泄漏对象聚合
  
 证据链分析
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/rB64T00cSkagkpiEBYl0QA/zh-cn_image_0000002810391330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/k3NZW5eQQbCTi5-GhrnrSQ/en-us_image_0000003600082386.png)
  
 
 - 
@@ -233,13 +239,13 @@ TOP ArkTS泄漏对象聚合
  
 以下是堆快照中TOP10的相同最短引用链的聚合情况，如果证据链中的泄漏信息不足以支持定位，可以查看最短引用链进一步分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/pnWWa9PHSuWzzM6aWYBoFw/zh-cn_image_0000002838551257.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/7WLuR6wqQH6oim4zGSNdUA/en-us_image_0000003600142333.png)
  
 下钻分析
  
 下钻分析是指从宏观汇总数据，逐层点进来看更细的明细数据，用来定位问题、找到原因。平台会根据当前问题的故障特征ID，进行筛选，并展示应用版本TOP5、系统版本TOP5、设备型号TOP5这三个维度的信息，帮助开发者进一步缩小版本排查范围。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/lnaiXQ0pQfSudbhBtP9fdw/zh-cn_image_0000002838551265.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/uO3tDXTiTGCTmLz1REk-YQ/en-us_image_0000003600201875.png)
  
   
 []()[]()
@@ -251,7 +257,7 @@ TOP ArkTS泄漏对象聚合
  
 一般来说，开发者需要根据引用链尝试定位并断开应用侧的引用链路，释放对应的可疑泄漏对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/TFURjf83SbChpvqIlGvFuQ/zh-cn_image_0000002810551332.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/e41ch_oGRD6BywKpdtSEFg/en-us_image_0000003600082387.png)
  
 如需修改global handle，请参考[开发态快速定位ArkTS泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-leak-in-develop)。
  
@@ -285,7 +291,7 @@ TOP ArkTS泄漏对象聚合
 []()[]()
 #### 基于Operation Analyzer平台分析
 
-Operation Analyzer平台是指DevEco Studio的Operation Analyzer 插件。在DevEco Studio上可以通过此插件查看到应用对应的故障数据，数据和APMS平台上一致，开发者在DevEco Studio上也可以使用相同的方式分析运维态的泄漏问题。
+Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevEco Studio上可以通过此插件查看到应用对应的故障数据，数据和APMS平台上一致，开发者在DevEco Studio上也可以使用相同的方式分析运维态的泄漏问题。
  
   
 []()[]()
@@ -293,7 +299,7 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer 插件。在Dev
 
 打开DevEco Studio后，在Tool Windows栏的Operation Analyzer进入平台，点击后根据包名选择应用，再点击资源泄漏（Resource Leak）即可查看该类故障相关数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/sKoDoD_sRSae-HcP1ZONuw/zh-cn_image_0000002838671263.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/MIbxRfb5R6Wi_5yIXeKJew/en-us_image_0000003600142334.png)
  
   
 []()[]()
@@ -303,10 +309,10 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer 插件。在Dev
  
 数据和流程同[根因定位与分析](#根因定位与分析)流程一致，开发者可查看故障分析与修复建议以排查问题，具体操作步骤如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/NWDN1quWSE-GQvKtyjGvSA/zh-cn_image_0000002838551253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/p-2rZsY1TfuV9ZZVqoYuNg/en-us_image_0000003600201876.png)
  
 分析现场数据
  
 数据和流程同[根因定位与分析](#根因定位与分析)流程一致，具体操作步骤如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SZVUTGK8StC3QgxcLKxaiw/zh-cn_image_0000002838671273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/LU5We2eyTKOHGmCdJx32wQ/en-us_image_0000003600082388.png)

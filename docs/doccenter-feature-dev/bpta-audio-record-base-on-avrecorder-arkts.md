@@ -11,7 +11,7 @@
  
 基于[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder)录制格式化音频（ArkTS）实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/u8S9b5oiTPeNfLBg-nVjKw/zh-cn_image_0000002838725311.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7MRewjs4Qcm3OWxeHliBDw/en-us_image_0000003600199992.gif)
  
 本文的主要内容如下：
  
@@ -31,7 +31,7 @@
  
 图1 录制状态变化示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/BxBKJqEQS1aZGwkxhvWsrw/zh-cn_image_0000002810605388.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/oWuQtGzfT_GEwOCSK_uiaw/en-us_image_0000003600081504.png)
  
   
 []()[]()

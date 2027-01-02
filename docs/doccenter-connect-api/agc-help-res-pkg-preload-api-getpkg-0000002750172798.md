@@ -168,7 +168,7 @@ Int
 #### 请求示例
 
 ```screen
-GET games-background-assets-service/v1/open/dev/1******7/package-versions?appId=6******67&page=1&limit=10 HTTP/1.1
+GET games-background-assets-service/v1/open-gw/dev/1******7/package-versions?appId=6******67&page=1&limit=10 HTTP/1.1
 Host: connect-api.cloud.huawei.com
 client_id: 41******68
 Content-Type: application/json
@@ -196,7 +196,7 @@ ret
    | 
 M
    | 
-[GbasRet](#ZH-CN_TOPIC_0000002793373725__zh-cn_topic_0000002362274745_li1750915382310)
+[GbasRet](#ZH-CN_TOPIC_0000002834891047__zh-cn_topic_0000002362274745_li1750915382310)
    | 
 包含返回码及描述信息的JSON字符串，格式为{"code":retcode, "msg": "description"}，retcode为返回码，description为返回码描述信息。
   
@@ -206,7 +206,7 @@ data
    | 
 M
    | 
-[GWOpGetPackageVersionsRspData](#ZH-CN_TOPIC_0000002793373725__zh-cn_topic_0000002362274745_li44142206420)
+[GWOpGetPackageVersionsRspData](#ZH-CN_TOPIC_0000002834891047__zh-cn_topic_0000002362274745_li44142206420)
    | 
 资源包版本数据。
   
@@ -352,7 +352,7 @@ resourceVersions
    | 
 O
    | 
-List<[GWOpPackageVersionBrief](#ZH-CN_TOPIC_0000002793373725__zh-cn_topic_0000002362274745_li8861101113818)>
+List<[GWOpPackageVersionBrief](#ZH-CN_TOPIC_0000002834891047__zh-cn_topic_0000002362274745_li8861101113818)>
    | 
 资源包版本信息。
   
@@ -441,6 +441,24 @@ O
 Int
    | 
 版本号。
+  
+ 
+ | 
+minDownloadVersion
+   | 
+O
+   | 
+String
+   | 
+为了提升CDN资源利用率，开发者可以限制下载游戏资源包的游戏版本。
+ 
+请填写app.json5配置文件中的versionCode字段值。app.json5配置文件介绍请参见[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)。
+ 
+若设备上已安装的游戏版本低于指定的端侧最小版本号，则无法下载游戏资源包。
+ 
+若未填写端侧最小版本号，所有游戏版本均可下载游戏资源包。
+ 
+游戏版本的取值范围[1, 64]。
   
  
  | 
@@ -585,7 +603,7 @@ String
 创建来源：
  
 
-- 1：在HarmonyOS开发者中心创建。
+- 1：在HarmonyOS 开发者中心创建。
 
 - 2：使用接口方式创建。
 
@@ -622,6 +640,7 @@ String
           "appName": "资源包",
           "devId": "10086000036108307",
           "version": 1,
+          "minDownloadVersion": "2",
           "vStatus": 0,
           "fStatus": 3,
           "fileTotalCount": 1,

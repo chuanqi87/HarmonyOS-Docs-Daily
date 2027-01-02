@@ -15,7 +15,7 @@
 []()[]()
 #### 问题定位流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/r8-5Q6bVQRuQ2TrxSgURZw/zh-cn_image_0000002810391052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/PBE_2EFrR6iG216-FP3FpQ/en-us_image_0000003600201568.png)
  
 
 - 录制并操作应用：使用DevEco Profiler的Network模板录制网络请求，执行操作复现网络请求问题。
@@ -45,7 +45,7 @@
  
 DevEco Profiler → 选择设备与应用进程 → 选择Network模板 → 创建Session → 启动录制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/C4163VK4TJeme2boyCSv1A/zh-cn_image_0000002810551058.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ebso5z4FTJy4IpwcALLQdQ/en-us_image_0000003600082080.png)
  
 第2步：查看Network Traffic泳道
  
@@ -65,23 +65,23 @@ DevEco Profiler → 选择设备与应用进程 → 选择Network模板 → 创�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/1atwtkx5R6GsfXb6R4cOWA/zh-cn_image_0000002838670985.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/rTNl4xj7SmGInsKwlKFeKw/en-us_image_0000003600142027.png)
  
 切换到Details标签页，查看按时间戳排序的周期上报网络数据。
  
 字段包括：上报时间戳（Timestamp）、持续时间（Duration）、下行流量（Bytes In）、下行流量包数（Packets In）、网络接口、上行流量（Bytes Out）、上行流量包数（Packets Out）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/KFqzoZQkTf61xsRt224MeA/zh-cn_image_0000002838670991.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/m7vIocSNTDS3JJQGZ0Ghmw/en-us_image_0000003600201569.png)
  
 选中Network Traffic泳道最高的柱子 → 选中ArkTS Callstack泳道 → 查看调用栈 → 双击调用栈跳转到具体代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/KOMmPrmSS7qyTvYQiQG0IA/zh-cn_image_0000002810551052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qmhz1wOWSDyzb1O73X27mg/en-us_image_0000003600082081.png)
  
 第3步：查看Network Request信息
  
 该泳道用于查看录制过程中发生的网络请求数量与耗时分布：选中Network Request泳道 → 查看Summary区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/SI0WYVpxSUSLFxTThx8XJw/zh-cn_image_0000002810551046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/0AUZ6AuKSM-8RpDZfJSx2w/en-us_image_0000003600142028.png)
  
 Summary标签页可用于查看按域名（Domain）维度统计的请求耗时，字段包括：
   
@@ -103,13 +103,13 @@ Summary标签页可用于查看按域名（Domain）维度统计的请求耗时�
  
 在Summary区域按“平均耗时”或“最大耗时”列降序排序，找出耗时最高的域名并记录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/V_77KOmaR8qmLaYmd8xOsg/zh-cn_image_0000002810391046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/WO-JJx8LQFWeCTe7IDaUCg/en-us_image_0000003600201570.png)
  
 第5步：定位高耗时请求
  
 选中高耗时域名泳道 → 查看Details区域 → 按“总耗时”列降序排序，找出耗时最高的请求并记录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/3XpE7FT_QfyUFMUSUgDpyw/zh-cn_image_0000002838550961.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/9MmlreOjRJyF4TebPMDc8w/en-us_image_0000003600082082.png)
  
 每条请求的信息含义如下：
   
@@ -145,7 +145,7 @@ Summary标签页可用于查看按域名（Domain）维度统计的请求耗时�
  
 如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/-c-49owKQb60oCqdCJ0PCg/zh-cn_image_0000002810391040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/NeQkoeygRZG8DtGlrYck0Q/en-us_image_0000003600142029.png)
  
 结论：总耗时约1s 374ms，请求等待和接收响应阶段耗时过长，即从请求发出到全部接收完成时间过长。
  
@@ -155,11 +155,11 @@ Summary标签页可用于查看按域名（Domain）维度统计的请求耗时�
  
 选择Details中某条数据后，泳道区域将以虚线框展示其耗时方块，右侧More区域展示该请求的Request Headers、Response Headers、Response Body。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ugBSY7LsTsiE3gpGTXKgPQ/zh-cn_image_0000002838550967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/aok0nePuQnijntNkFcaZCA/en-us_image_0000003600201571.png)
  
 通过Callstack定位到具体的请求代码：在具体的请求泳道中选中耗时长的部分 → 选中左侧ArkTS Callstack → 查看调用栈 → 双击跳转代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/FfK7HdBkSz6XD-aS7hNdOQ/zh-cn_image_0000002838670979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/qzZj4-mdTae4Sae3Wymgvw/en-us_image_0000003600082083.png)
  
 第8步：实施对应优化
  
@@ -197,7 +197,7 @@ Summary标签页可用于查看按域名（Domain）维度统计的请求耗时�
  
 如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/RX1EscKxReu6MEito3DFFQ/zh-cn_image_0000002838550973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WIZZTXLmTd-dC1xHTHtSpw/en-us_image_0000003600142030.png)
  
 
  

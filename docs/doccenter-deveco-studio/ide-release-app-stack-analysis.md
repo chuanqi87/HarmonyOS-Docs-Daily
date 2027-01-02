@@ -14,7 +14,7 @@ Release应用堆栈解析功能操作方法如下：
 - 单击菜单栏Code > Analyze Stack Trace，或在FaultLog页面异常堆栈信息处右键选择Analyze Stack Trace。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/hr3QKpllR3-tUKrwk-SY6g/zh-cn_image_0000002838711685.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Pgzezfy_QfKAPrSkVV5NHg/zh-cn_image_0000002793022492.png)
  
 
 
@@ -22,7 +22,7 @@ Release应用堆栈解析功能操作方法如下：
 - 在弹出的Analyze Stack Trace对话框中，粘贴Release应用的异常堆栈信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/wGFaRF-JTB-_Pl8e6g1nRQ/zh-cn_image_0000002838591669.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/wN7fEw0RSzK6dvl256z3Ag/zh-cn_image_0000002821742433.png)
  
 
 
@@ -34,7 +34,7 @@ Release应用堆栈解析功能操作方法如下：
  
 DevEco Studio将解析后的堆栈信息显示在右侧的输出框中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/o1PZmbyQRMiu3HgWvQMfcQ/zh-cn_image_0000002810431758.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/mF661-AdTeCRlt5WskAryg/zh-cn_image_0000002821822431.png)
  
 在构建Release应用时，so文件是默认不包含符号表信息的，如果需要在构建Release应用时生成包含符号表的so文件，需要在工程的[模块级build-profile.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp)文件的buildOption属性中，配置如下信息：
  

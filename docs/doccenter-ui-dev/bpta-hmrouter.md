@@ -120,7 +120,7 @@ HMRouterMgr.to('MainPage')
  
 图1 返回指定页面示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/QexBmP9NTTaooaf2RCvWZA/zh-cn_image_0000002838585721.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/dDpg_DI_QM2dE3eJM5otdg/en-us_image_0000003600081465.png)
  
   
 []()[]()
@@ -138,7 +138,7 @@ HMRouterMgr.to('MainPage')
   
 
 - 
-实现IHMInterceptor的intercept异步拦截器方法，在该方法中根据当前的登录状态来控制页面跳转的目标。
+实现IHMInterceptor的intercept()异步拦截器方法，在该方法中根据当前的登录状态来控制页面跳转的目标。
   
 
 - 
@@ -180,7 +180,7 @@ export class LoginCheckInterceptor implements IHMInterceptor {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/w7gVWCTESwqdekad0xVTmA/zh-cn_image_0000002838705735.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/PcfjdFyASTm6WWONSs3QXw/en-us_image_0000003600141412.gif)
  
   
 []()[]()
@@ -308,7 +308,7 @@ export struct PayDialogContent {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rTu0-Q7BRQu0H6NA8CYI3g/zh-cn_image_0000002810425816.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/hwXtVtTES9iheJpqlAdI1Q/en-us_image_0000003600199954.gif)
  
   
 []()[]()
@@ -367,7 +367,7 @@ export class ExitAppLifecycle implements IHMLifecycle {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/v_jp47UCTXGCKy11HYEyyw/zh-cn_image_0000002810585802.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/OBOv3q2LTk-4uwU1iAC9Yg/en-us_image_0000003600081466.gif)
  
   
 []()[]()
@@ -484,7 +484,7 @@ HMRouterMgr.to('ProductContent')
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/GJf10KF6QmibWCsdhVqLBw/zh-cn_image_0000002838585723.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/vyml6jGpQA-kcgIYnxgBXg/en-us_image_0000003600141413.gif)
  
   
 []()[]()
@@ -589,7 +589,7 @@ export struct CommentInput {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/1xOvpLEHTZ2mmJQXR9L0PA/zh-cn_image_0000002838705737.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/PGY-dqjhTiuqBNE2PXlcrQ/en-us_image_0000003600199955.gif)
  
   
 []()[]()
@@ -648,7 +648,7 @@ export class LiveInteractiveAnimator implements IHMAnimator {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VXcPMVh7S-WdakiUYk_2hg/zh-cn_image_0000002810425818.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/kMJ6NWcXSV6dj8JmKyzeCA/en-us_image_0000003600081467.gif)
  
   
 []()[]()
@@ -702,7 +702,7 @@ export class ExampleLifecycle implements IHMLifecycle {
  
 图2 数据请求预加载流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/1UQIoYEdTHOgRxlVPsKksw/zh-cn_image_0000002810585804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/sGj8ZPFGRpCqjWmvYCjTWQ/en-us_image_0000003600141414.png)
  
   
 []()[]()
@@ -787,7 +787,7 @@ export struct CommentInput {
  
 图3 页面重开数据恢复流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/5yV1UuyPRLSmZamdOsgikw/zh-cn_image_0000002838585725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/J-t0dQUpSTOPX4cwz10PCg/en-us_image_0000003600199956.png)
  
   
 []()[]()
@@ -831,7 +831,7 @@ export class PageDurationLifecycle implements IHMLifecycle {
  
 图4 页面埋点日志记录
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/qOzq10w7R1muoPQVFJnXAg/zh-cn_image_0000002838705739.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/7hEPDdmWQzK_z_1AR6ttyA/en-us_image_0000003600081468.png)
  
   
 []()[]()

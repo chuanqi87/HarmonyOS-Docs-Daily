@@ -100,13 +100,13 @@ xample.dfx_test	28812   	77      	131563520	5398    	1428    	allocator_host	src
 - 
 仅通过DMA内存标签无法直接定位到具体泄漏点，因此推荐开发者通过[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section2689241446)获取DMA内存栈日志后，将内存栈日志导入DevEco Studio参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section94641340515)定位到DMA内存调用栈如下：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/CDsqa3hhT--8ZEeDz6Kfmg/zh-cn_image_0000002838671133.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/MexwS56ETOOYYH010XuBww/en-us_image_0000003600142242.png)
   
 
 - 
 结合代码分析，发现当前应用通过createImageSource()函数申请了超大DMA内存但是未释放，最终导致DMA内存泄漏问题。内存调用栈指向的代码段如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2Rv0nZOtRa21UyBJ8WNeBQ/zh-cn_image_0000002838671135.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ECicAS6mQ66hUvpOkX6W-w/en-us_image_0000003600201784.png)
   
 
  
@@ -114,11 +114,11 @@ xample.dfx_test	28812   	77      	131563520	5398    	1428    	allocator_host	src
  
 对于开发态存在的问题，开发者大致能够推断出当前出现DMA内存泄漏的场景，那么可以参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section796854014215)抓取DMA内存调用栈如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/sk4tkjb0QOqCKDTprlZC2g/zh-cn_image_0000002810551202.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/sJVYIsdtQ5mN0nEbhWyZfw/en-us_image_0000003600082296.png)
  
 结合代码分析，发现当前应用通过createImageSource()函数申请了超大DMA内存但是未释放，最终导致DMA内存泄漏问题。内存调用栈指向的代码段如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/K-GChknqRxiLz8zZPr2qDA/zh-cn_image_0000002838671135.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/D_h9QRSUTQad9v_g9SppPA/en-us_image_0000003600201784.png)
  
   
 []()[]()
@@ -177,13 +177,13 @@ xample.dfx_test	52223   	597     	13418496	23466   	1301    	allocator_host	NULL
 - 
 通过[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section2689241446)获取内存调用栈后，按照[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section94641340515)找到可疑内存块及其调用栈如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/gRM1XeRMQC2M6-IJp0Xe9A/zh-cn_image_0000002810551204.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ipn6bYOIRLu6yk9wHVPWWw/en-us_image_0000003600142243.png)
   
 
 - 
 结合代码分析，发现应用通过RequestBufferBySurfaceId()函数拿到JS层下发的ArkWeb组件相关的SurfaceId，并申请了5个尺寸为5000×5000的超大buffer并循环导入到Surface组件中进行渲染，最终导致应用整体DMA内存冲高无法回落。内存调用栈指向的代码段如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/pDUNBz5DSYekv2E5ewHfiw/zh-cn_image_0000002810551200.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ddOft4AET0alCIsyr2-w_w/en-us_image_0000003600201785.png)
   
 
  
@@ -191,11 +191,11 @@ xample.dfx_test	52223   	597     	13418496	23466   	1301    	allocator_host	NULL
  
 对于开发态存在的问题，如果开发者大致能够推断出泄漏问题发生的场景，并且在问题复现过程中，发现当前allocation中DMA内存增长趋势最快，那么可以参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section796854014215)抓取DMA内存调用栈如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/-l5LDwckRb6qmvn5wjNOAg/zh-cn_image_0000002810551204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/S7lpnPqJQduxRACCTlXT_w/en-us_image_0000003600142243.png)
  
 结合代码分析，发现应用通过RequestBufferBySurfaceId()函数拿到JS层下发的ArkWeb组件相关的SurfaceId，申请了5个尺寸为5000×5000的超大buffer并循环导入到Surface组件中进行渲染，最终导致应用整体DMA内存冲高无法回落。内存调用栈指向的代码段如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/YvqO9WP0QtiVpfp1OTVdaQ/zh-cn_image_0000002810551200.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/y4u2Tz6sTcCheXZuIm7-jw/en-us_image_0000003600201785.png)
  
   
 []()[]()

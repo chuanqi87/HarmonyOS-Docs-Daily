@@ -13,7 +13,7 @@
  
 下文将从UX设计、工程管理、移动端页面和电脑端页面四个角度，介绍“一多”设置应用在开发过程中的最佳实践。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/baiJ9F6JS7K4OP8cIpsYqw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/0lF0dw5cS8aDk3QMT-8eGQ/note_3.0-en-us.png) 
  
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -39,7 +39,7 @@
 
 设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QarJ3NfMTBWEpJqEpULzJQ/zh-cn_image_0000002810651712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/U1DKfovPSuyCYAxBn7mByQ/en-us_image_0000003600081741.png)
  
   
 []()[]()
@@ -61,7 +61,7 @@
  
 
 - 
-products层：应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板及电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备的界面布局整体相似，部分差异可通过“一多”[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)适配，为此创建名为“default”的包作为这些设备的应用入口。
+products层：应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板及电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备的界面布局整体相似，部分差异可通过“一多”[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)适配，为此创建名为“default”的包作为这些设备的应用入口。
   
 
 - 
@@ -151,7 +151,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向断点  | sm  | md  | lg、xl 
   
- | 首页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Z_r2_XXUTK2LZPk3qctyxQ/zh-cn_image_0000002838651631.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/k9_QxgMuS5uYkG_-YyVFtw/zh-cn_image_0000002838771653.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/mCBuibpWQLuXla_oGEPUWQ/zh-cn_image_0000002810491722.png) 
+ | 首页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/D7CbfLr_SiyJjDtt4pFMgA/en-us_image_0000003600141688.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/C6kQxR1USDS8BcG66QYSSg/en-us_image_0000003600201230.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/CyHoHARSQ0-02-tY_Rnqtg/en-us_image_0000003600081742.png) 
   
  
  
@@ -209,7 +209,7 @@ HdsNavDestination组件用于构建HdsNavigation组件的子页面，组件中�
 
 设置应用导航与详情页主要展示列表按钮及对应详情页，点击导航按钮实现详情页跳转。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/TH6cRtf2Q5S2PCaw7M1qJQ/zh-cn_image_0000002810651714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/CEzUzOyYRSGeeHMD6x8lCA/en-us_image_0000003600141692.png)
  
 界面开发
  

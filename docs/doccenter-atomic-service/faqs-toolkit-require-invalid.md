@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-toolkit-require-invalid)
 
 []()[]()  
-# require的用法，出现功能失效的情况。
+# require的用法，出现功能失效的情况
  
 
 问题现象：

@@ -11,11 +11,11 @@
 
 在内存视图中，填写地址，点击“View”按钮，查看对应地址处的内存。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/2zdunpY8S0268H_UBb1fow/zh-cn_image_0000002838712205.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/5FDiAdttQvGbyrGSBVw95w/zh-cn_image_0000002821743437.png)
  
 点击“Settings”按钮，设置进制、偏移量和展示的内存字节数量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/OeFFKl26QD2m0SgdCj1O1A/zh-cn_image_0000002810432274.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/UfwEWcNfTOyD_xc76cH_PQ/zh-cn_image_0000002793023500.png)
  
  
 []()[]()
@@ -29,7 +29,7 @@
 
 在“Variables”变量列表中的某一个变量处右键，在弹出菜单中选择“Inspect Memory”，自动跳转到内存视图展示变量存储地址处的内存。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/j1s7A7EwQcOjKEtAXFcMdg/zh-cn_image_0000002838592189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kj6MpZpuRSCm4nsvxBWoqQ/zh-cn_image_0000002792863528.png)
  
  
 []()[]()

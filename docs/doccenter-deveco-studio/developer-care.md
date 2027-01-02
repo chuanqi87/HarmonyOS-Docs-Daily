@@ -12,7 +12,7 @@
 考虑到您的设备可能处于不同的网络环境，我们提供了在线解锁与离线解锁2种方法，二者最大的区别在于您的设备是否能联网，以及解锁过程中是否需要您的协助。联网情况下，设备将自动上传解锁请求给AGC（AppGallery Connect，华为应用市场），并根据AGC下发的解锁凭据自动解锁设备的开发者选项；未联网情况下，上传解锁请求和下载解锁凭据将需要您的协助，具体如下图所示：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/-6k4hIqeRGOolEXQgw2z5g/zh-cn_image_0000002838711453.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/cbPL0U96Q8SrYeBMZHJn-g/zh-cn_image_0000002821742593.jpg)
  
 []()[]()
 #### 使用流程
@@ -34,7 +34,7 @@
  
 图1 解锁操作流程示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/VmSntYWERsaGOPDJIlfdYg/zh-cn_image_0000002838591449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/C02SVdwmTw-YWi0YwB0R7Q/zh-cn_image_0000002793022646.png)
  
 []()[]()
 #### [h2]在线解锁
@@ -49,7 +49,7 @@
 
 点击“取消”按钮，打开设备WiFi或数据流量，确保设备可联网。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/r4qxRccwTMmr60iYYH9gsQ/zh-cn_image_0000002810591530.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/h6zSnH-CS7-jVSXUI7nChA/zh-cn_image_0000002821822585.png)
  
 
 
@@ -85,7 +85,7 @@
 
 点击“离线解锁设备”按钮，触发离线解锁，在弹窗“导出成功”后，设备会在Download/SecurityGuardAssistant路径生成解锁申请文件panic.json，导出此文件到电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/v7ISREgIRlWIvLeQEm512Q/zh-cn_image_0000002838711461.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/FpZkIaBoRJKlEWohYSBhyw/zh-cn_image_0000002838591445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/_PhH_49jRLC1cVUwlBVnWA/zh-cn_image_0000002792862678.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/N2XaxVn2TsyhlVBKzB7Ztw/zh-cn_image_0000002792862682.png)
  
 
  
@@ -101,23 +101,23 @@
 - AGC网址：[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/myProject/461323198430420904/97458334310914890?extrainfo=)，登录您的华为开发者账户，进入后选择或者创建一个项目。
 
 - 登录AGC网站后，选择【开发与服务】页面，如果您之前没有创建过项目，请点击【添加项目】，输入项目名称后点击【完成】。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ijmuEwMIRJyUNFxDIl3pVw/zh-cn_image_0000002810431530.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/DAY2GoUfSICO3P8YMG-McA/zh-cn_image_0000002793022644.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/YPmYVYSuT5-WNaW0IaHO0A/zh-cn_image_0000002838711457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/O-ayqGdvTNGOFOU0nQLb6w/zh-cn_image_0000002821822593.png)
  
 
 - 登录AGC网站后，选择【开发与服务】页面，如果您之前创建过项目，选择已存在的项目即可。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/JVRjvgAoQOSlQqZYDYLWHA/zh-cn_image_0000002810431534.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/tgZJc2PGSp2y3VVTbHLiWg/zh-cn_image_0000002821822581.png)
  
 
 - 在【开发与服务-项目】页面，【质量】栏目下即可看到【开发者关怀】菜单，具体如下图所示。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/JEqArpVoR2yYBUv7thRjPA/zh-cn_image_0000002838591441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/8CtbQrrSSA2EQiSa8Ibpeg/zh-cn_image_0000002821742595.png)
  
 
  
 
 - 进入开发者关怀界面，上传解锁申请文件后，页面会生成1个解锁凭据文件panic.unlock，请下载该文件到电脑，具体如下图所示。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/pwW5cyCjTGqoRvKZhhNwlA/zh-cn_image_0000002810591528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/gCBOLYu3TEamHSe2xqnUIA/zh-cn_image_0000002793022650.png)
  
 
  

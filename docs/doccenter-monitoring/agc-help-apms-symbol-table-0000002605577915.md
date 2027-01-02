@@ -14,7 +14,7 @@
 - 左侧导航栏选择“质量和运维 > APMS >配置管理”，进入配置管理主界面。
 
 - 选择“符号表”页签，进入符号表管理页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/osEQfKqwT6e9db9m9XMN8Q/zh-cn_image_0000002748609783.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tpU6JvtlTmauV7tOkI-QVw/zh-cn_image_0000002836312647.png)
  
 以下为符号表页面对应的筛选条件说明：
   
@@ -74,14 +74,14 @@ Native(C/C++)符号表文件的构建产生唯一标识，可用于还原其对�
  
 
 - 点击操作栏的“下载”按钮可以下载指定符号表文件，点击“删除”按钮可以删除指定的符号表文件。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/XYwP9v7BRzyCANoJe5UDPg/zh-cn_image_0000002719089804.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/wNuUhOMVQByz2byB3OjalA/zh-cn_image_0000002836192635.png)
  
 
  
 []()[]()
 #### 符号表上传
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/BdEL6HhdTQODEZU3mppy9w/zh-cn_image_0000002718929884.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/4R52gjzaS8eedt8OyMCWCg/zh-cn_image_0000002808112642.png)
  
 
 - 点击右上角的“点击上传”按钮，可以将符号表文件上传至后台，用于后续崩溃等故障问题分析的堆栈和日志的还原。
@@ -91,7 +91,7 @@ Native(C/C++)符号表文件的构建产生唯一标识，可用于还原其对�
 - 同时支持将相同版本的符号表文件打包成zip文件批量上传，但需确保所有so文件位于zip压缩包的根目录，且压缩后的zip文件小于3G。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/xDnRp4RdSumCS-HuWT_i6w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/MI_AFzj-TMitHkhD43g90A/note_3.0-zh-cn.png) 
 
 如果上传过相同文件名+应用版本的符号表文件，继续上传将会覆盖之前上传的文件。
  
@@ -103,9 +103,10 @@ Native(C/C++)符号表文件的构建产生唯一标识，可用于还原其对�
 
 方式：DevEco Studio构建生成
  
-DevEco Studio是HarmonyOS应用的官方开发工具，在构建应用（尤其是Release包）时，从DevEco Studio NEXT Developer Beta2（5.0.3.502）版本开始不会自动生成符号表文件，需要手动开启。具体配置和路径如下：
+DevEco Studio是HarmonyOS应用的官方开发工具，当前在默认构建Release版本会默认生成app-symbol.zip文件，如下图所示。
  
-
-- 构建配置：需确保项目的build-profile.json5或模块的build.json5中“开启符号表生成”开关处于开启状态（默认已关闭，需要手动开启配置，详情请参见“[配置CPP](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp)” ）。
-
-- 生成路径：经DevEco编译构建，生成在工程的/build/default/intermediates/libs目录下，默认是不带符号的版本。可通过Linux file命令查询二进制文件的BuildID以核对是否匹配。其中，BuildID是用于标识二进制文件的唯一标识符，通常由编译器在编译时生成，not stripped表示该动态库是包含符号表的。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/5uV9KwYJT6CcIl5D99d-jQ/zh-cn_image_0000002847191989.png)
+ 
+请参考[发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app#section106871996150)，通过IDE的“构建 > 上传产品”功能，上传应用.app包以及symbol目录下的app-symbol.zip文件；或者参考[符号表上传](#section186261531213)，通过页面直接上传app-symbol.zip的符号表文件。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/kjLRSsStRJug6FTU7Lxk_g/zh-cn_image_0000002847112041.png)

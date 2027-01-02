@@ -66,7 +66,7 @@
 - [应用发布签名证书与配置文件常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0019)
  
  
-- [鸿蒙上架证书公钥指纹appId常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0020)
+- [上架证书公钥指纹appId常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0020)
  
  
 - [开发者账号证书申请共用与生命周期常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/appgallery-kit-faq-0022)

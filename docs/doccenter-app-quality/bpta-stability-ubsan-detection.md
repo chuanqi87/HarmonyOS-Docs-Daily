@@ -31,7 +31,7 @@ DevEco Studio场景
  
 点击Run > Edit Configurations > Diagnostics，勾选UndefinedBehaviorSanitizer开启检测。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/lzcKnSmIQIGIMysW4wCPPA/zh-cn_image_0000002838551819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XKK-PfaKR_SGGAqZGUHyEw/en-us_image_0000003600201740.png)
  
 流水线场景
  
@@ -53,7 +53,7 @@ DevEco Studio场景
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/EnOCZHyITXGD_cr5rVvTYg/zh-cn_image_0000002810551900.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/lj6ELcz2SW6VzoWc-WZ39A/en-us_image_0000003600082252.png)
  
 流水线场景
  
@@ -63,7 +63,7 @@ DevEco Studio场景
 hvigorw [taskNames...]  <options> 
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/tWEZxuN7Q7iq4ai3MW3llw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/In3k2rxATIGuV5SdUgN2TA/note_3.0-en-us.png) 
  
 方式一的勾选操作会覆盖app.json5中的配置项，因此即使设置为false，UBSan仍会生效。
   
@@ -299,7 +299,7 @@ int m = (int)n;
  
 定位思路
  
-开启UBSan检测后，触发demo中的函数，faultlog报UBSAN，错误信息为：runtime error: 1e+51 超出 'int' 类型的表示范围。
+如果工程包含代码，直接启用UBSAN检测，以debug模式运行并复现错误。触发UBSAN后，点击堆栈中的超链接可直接定位到错误代码行，查看错误代码的具体位置。通过日志分析得到1e+51超出'int'类型的表示范围。
  
 ```screen
 Reason:UBSAN
@@ -343,11 +343,11 @@ for (int i = 0; i < 64; ++i) {
  
 程序存在安全漏洞，并有崩溃的风险。
  
-开启UBSan检测后，触发demo中的函数，faultlog报UBSAN，字段：runtime error: division by zero。
+开启UBSan检测后，触发demo中的函数，faultlog报UBSAN，错误信息：runtime error: division by zero。
  
 定位思路
  
-如果工程包含代码，直接启用UBSAN检测，以Debug模式运行并复现错误。触发UBSAN后，点击堆栈中的超链接可直接定位到错误代码行，查看错误代码的具体位置。
+如果工程包含代码，直接启用UBSAN检测，以debug模式运行并复现错误。触发UBSAN后，点击堆栈中的超链接可直接定位到错误代码行，查看错误代码的具体位置。
  
 ```screen
 Reason:UBSAN

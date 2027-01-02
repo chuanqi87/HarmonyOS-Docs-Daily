@@ -117,7 +117,7 @@ Size         Rss        Swap                Category      Counts    Name
 - 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Llb7uzKmT4ivmowLmI6DGQ/zh-cn_image_0000002838672277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/XqAoVn6-Rcmsx2ot1Gtrvg/en-us_image_0000003600082287.png)
   
 
 - 
@@ -127,13 +127,13 @@ Size         Rss        Swap                Category      Counts    Name
 - 
 ArkTS层函数如下图所示：响应按钮点击动作，调用Native层的MmapMemoryLeak()函数：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/LVvf3IFqTb-4ljajVHYPZQ/zh-cn_image_0000002810552344.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/fluLX2PrSkStxloS-P9d3A/en-us_image_0000003600142234.png)
   
 
 - 
 Native层函数实现如下图所示：每次执行都会通过mmap()创建匿名页内存，并且退出前未释放：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/DxxjvM2ZRRWlUjH6H9M0IQ/zh-cn_image_0000002810392336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/qgFkPI2wTC-uoZBU2F1QZw/en-us_image_0000003600201776.png)
   
 
   
@@ -147,13 +147,13 @@ Native层函数实现如下图所示：每次执行都会通过mmap()创建匿�
 - 
 完成录制后，在下图①处Memory的options按钮中选择下图②处AnonPage Other复选框，观察下图③处AnonPage Other内存增长趋势，发现AnonPage Other内存的增长趋势最明显：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/PWadu9_lQfeoezPvsNdjaA/zh-cn_image_0000002838672275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/-HUmxtHiQqqN_qKE1oKXqA/en-us_image_0000003600082288.png)
   
 
 - 
 选择①处ALL Anonymous VM中的VM:others泳道如②处，单击③处Call Trees查看内存申请调用栈，单击④处筛选Created & Existing可以找到内存增长点的内存申请调用栈，内存申请调用栈如下图⑤、⑥处框中所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/PibuuLfgSpW_VrFGSuIuDA/zh-cn_image_0000002838552259.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/53iV2F-wROm1O19a9RUTBA/en-us_image_0000003600142235.png)
   
 
 - 
@@ -163,13 +163,13 @@ Native层函数实现如下图所示：每次执行都会通过mmap()创建匿�
 - 
 ArkTS层函数如下图所示，响应按钮点击动作，调用Native层的MmapMemoryLeak()函数：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/4xRXPZt7QSqR6u8ooo_-2A/zh-cn_image_0000002810552344.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/mpwmPqesTl-yiZHWqVwPrw/en-us_image_0000003600142234.png)
   
 
 - 
 Native层函数实现如下图所示，每次执行都会通过mmap()创建匿名页内存，并且退出前未释放：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/7GAHhTfCRDKn6QULaMxbvg/zh-cn_image_0000002810392336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/CS1EYQ76RC6ClozoKN-UCw/en-us_image_0000003600201776.png)
   
 
   

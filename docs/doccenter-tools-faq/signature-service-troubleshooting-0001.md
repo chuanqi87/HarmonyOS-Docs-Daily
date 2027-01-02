@@ -95,7 +95,7 @@
 []()[]()
 #### [h2]分析结论
 
-HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一个开发者帐号，在最近30天使用自动化签名功能使用次数不能超过3000次。
+HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一个开发者账号，在最近30天使用自动化签名功能使用次数不能超过3000次。
  
  
 []()[]()
@@ -104,9 +104,9 @@ HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一�
 
 - 方案一：建议相同BundleName的应用，如果设备无变化，请使用同一套签名文件信息，不要反复进行重签名操作。
 
-- 方案二：更换其它开发者帐号进行登录，然后进行签名。
+- 方案二：更换其它开发者账号进行登录，然后进行签名。
 
-- 方案三：HarmonyOS开发者中心平台限制同一个帐号，在近30天使用自动化签名的次数不能超过3000次。因此，可以等待一段时间后，重新使用该帐号进行签名。
+- 方案三：HarmonyOS开发者中心平台限制同一个账号，在近30天使用自动化签名的次数不能超过3000次。因此，可以等待一段时间后，重新使用该账号进行签名。
 
  
  
@@ -119,7 +119,7 @@ HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一�
 
 签名时在DevEco Studio的build-profile.json5文件中无法生成签名信息或出现如下报错。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/VBt3zRiBSaGARcrHbwbCqQ/zh-cn_image_0000002837980761.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/f5ZeNTk0SLC0Kcc-CjoWoQ/zh-cn_image_0000002837980761.png)
  
  
 []()[]()
@@ -219,15 +219,15 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 - 关闭自动签名弹窗；
 
 - 右键点击电脑右下角时间，选择（调整日期、时间）；
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/o4c5cq8VTZauqpNC7lRXmw/zh-cn_image_0000002837980815.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/tSODb79cRgazHrx_0I5lMw/zh-cn_image_0000002837980815.png)
  
 
 - 点击立即同步；
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/97b_oV8iR06WKMN3JbGtog/zh-cn_image_0000002837900827.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/pz-OdX0HTzWlqjHdG40JfA/zh-cn_image_0000002837900827.png)
  
 
 - 同步完成后会有√。此操作需要电脑联网。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/YbotqnvaTXaPrhoqR7IBpw/zh-cn_image_0000002837980825.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/xRkgq8-_TeaupV4H2pT2og/zh-cn_image_0000002837980825.png)
  
 
 - 重新自动签名即可。
@@ -279,7 +279,7 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 
 自动签名失败，无法生成密钥：Error occurred while generating the key. Unable to generate the key.
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/msYEIr2IQy-kmLkKz5Q28w/zh-cn_image_0000002809740960.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/McUOF5j-QUef1u5PYqfYgA/zh-cn_image_0000002809740960.png)
  
  
 []()[]()

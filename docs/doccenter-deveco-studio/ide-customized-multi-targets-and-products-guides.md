@@ -17,7 +17,7 @@
 []()[]()
 #### 构建原理
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/raum1RxGRwuR9jY-Gh9jXQ/zh-cn_image_0000002810592118.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/yjmm53UHTY2_21aNOSPJLQ/zh-cn_image_0000002808268892.png)
  
 
 - HarmonyOS应用开发中，一个应用通常包含多个HAR/HAP/HSP模块。
@@ -931,7 +931,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
  
 在定制product时，必须存在"default"的product，否则编译时会出现错误。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/n0qWy35qT5uGjLXEx4Zzkw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/85iF5z4_RL-2WPFmbQTBuA/note_3.0-zh-cn.png) 
 
 在编译构建流程中，default product或者default target都承载着兜底机制，其中，default target可以缺省。当某个模块的default target缺省时，Hvigor会默认加上default target并挂载到default product中，因此，构建default product时，默认会构建出default target。如果不想构建出default target，建议参考[定义product中包含的target](#section7613106105114)，自定义product以及包含的target。
  
@@ -1126,7 +1126,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
  
 通常情况下，您首先需要在签名配置界面或工程的build-profile.json5文件中配置签名信息。例如在File > Project Structure > Project > Signing Configs界面，分别配置default、productA和productB的签名信息，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/IrXpIEWVRq2CyDWQ5hSMOg/zh-cn_image_0000002810592112.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/m2jnWSNOTju9N8qymbsUwQ/zh-cn_image_0000002821823271.png)
  
  
 
@@ -1179,7 +1179,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 针对每个定义的product，均可以定制不同的icon和label，如果product未定义icon和label，则采用工程默认的icon和label。示例如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/p_ZYMopNRpGtRTpcigL6jg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/azi5vYmwRReO11P-_va9uw/note_3.0-zh-cn.png) 
 
 products中的icon和label字段在编译时会替换[app.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)中对应的字段，app.json5和module.json5均可以配置这两个字段，如果都配置，优先级顺序请参考[配置优先级](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/layered-image#配置优先级和生成策略)。
  
@@ -1296,7 +1296,7 @@ products中的icon和label字段在编译时会替换[app.json5](https://develop
 
 每个target对应一个HAP，每个product对应一个APP包，在编译构建时，如果存在多product或多target时，您可以指定编译具体的包。
  
-单击右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/m-TRn-MuTDi0GyhhJnk2BA/zh-cn_image_0000002838592029.png)图标，指定需要打包的Product及Target，然后单击Apply保存。例如选择"ProductA"中，entry模块对应的"free" Target。
+单击右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/BDjgEATXS9iaZGORqd96eQ/zh-cn_image_0000002821743265.png)图标，指定需要打包的Product及Target，然后单击Apply保存。例如选择"ProductA"中，entry模块对应的"free" Target。
  
 
 - Product：选择需要构建的APP包。
@@ -1308,7 +1308,7 @@ products中的icon和label字段在编译时会替换[app.json5](https://develop
 - Target Select：选择各个模块的Target，该Target需要包含在定义的Product中才能选择，如果未包含则显示"No Target to apply"。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/611lYNZQSDG-gtH1N9NhfA/zh-cn_image_0000002810592114.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/JbrZpdxxQ6amFRYsb4FP9Q/zh-cn_image_0000002792863352.png)
  
 然后执行编译构建APP/HAP的任务：
  
@@ -1320,21 +1320,21 @@ products中的icon和label字段在编译时会替换[app.json5](https://develop
  
 如果您想将某个模块下的指定target打包生成HAP，可以在工程目录中，单击模块名，然后再单击Build > Make Module ‘模块名 ’，此时DevEco Studio将构建生成模块下指定target对应的包。例如，按照上述配置，此时DevEco Studio将构建生成entry模块下free的HAP。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/LkOgCXY7ThOodg9IUhykiA/zh-cn_image_0000002810432116.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/rPpNSvDTTsSRHdJrcsFCbw/zh-cn_image_0000002821823261.png)
  
  
 []()[]()
 #### 调试和运行指定的Target
 
-使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/zgq4te-zRyWn06vYJSAw1Q/zh-cn_image_0000002838712047.png)图标，指定需要调试或运行的Product下对应的Module Target，然后单击Apply保存。
+使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ij9EhR6NRoWCtIA-r3il6A/zh-cn_image_0000002793023326.png)图标，指定需要调试或运行的Product下对应的Module Target，然后单击Apply保存。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/TmFwMnjbRjKYYfdu4LpVAw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/nFL-MNwHT46g7b5t3s3ocA/note_3.0-zh-cn.png) 
 
 在选择需要调试或运行的target时，需要注意选择该target所属的Product，否则将找不到可调试和运行的target。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/JUiiSfdjTVqHCl0i8KjY1g/zh-cn_image_0000002838712049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/HHNYkl2pRlOrzDduX60s5w/zh-cn_image_0000002821823265.png)
  
  
 []()[]()
@@ -1388,7 +1388,7 @@ hvigorw -c properties.ohos.fallback.target=target1,target2 assembleHap
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/0ql9LtmmQk2FIOln7W8vsg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/R1uzohH6RQeMmdfjs7fIXw/note_3.0-zh-cn.png) 
 
 
 - align target和fallback target配置方式命令行优先级高于配置文件。
@@ -1402,7 +1402,7 @@ hvigorw -c properties.ohos.fallback.target=target1,target2 assembleHap
  
 多个target的优先级顺序为：align target > 命令行指定模块target > 父级模块target > fallback target > default。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/8WJfh9etT2WfeF68gbcv9w/zh-cn_image_0000002838712051.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/0_qHqt45ReSJlXV7C9jOAQ/zh-cn_image_0000002793023328.png)
  
 举例说明：
  
@@ -1422,7 +1422,7 @@ hvigorw --mode module -p module=entry -c properties.ohos.align.target=A -c prope
  
 编译的target选择就是：entry@A, lib1@C, lib2@A。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/JPgLgIqwRKCcmNqeRaEUyw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/1-g4DuyBS9aWAuhPPcUpEw/note_3.0-zh-cn.png) 
 
 以上所有说明仅针对非ohosTest模式。在ohosTest模式下，依赖的target固定为default，其他target均不生效。
  
@@ -1470,7 +1470,7 @@ export default {
  
 
 - 再次执行Sync即可导入插件。导入成功后，可在Hvigor任务树中看到以Seq结尾的新增任务。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/HMZ9ph0oS-m0MaIgZK4llA/zh-cn_image_0000002810592116.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/QXfNTVdrThe-QQbATqiYWg/zh-cn_image_0000002821743269.png)
  
 
  

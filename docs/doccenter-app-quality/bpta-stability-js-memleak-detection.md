@@ -15,7 +15,7 @@
 - 
 创建Snapshot场景调优分析任务，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/kGWywWXFSE6hmDrrJPcLeg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/keEAbqx_RdmRHSyZL1-Lng/note_3.0-en-us.png) 
  
 
 - 
@@ -45,19 +45,19 @@
 - 
 设置Snapshot泳道。
  
-单击任务左上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/sy-nenaGQZO2xHoU34ewjw/zh-cn_image_0000002810391906.png)进行泳道的新增和删除，再次单击此按钮可关闭设置并生效。
+单击任务左上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ExZrfuYpSA-AZN_TSNYGzg/en-us_image_0000003600082230.png)进行泳道的新增和删除，再次单击此按钮可关闭设置并生效。
   
 
 - 
-开始录制后可观察Memory泳道的内存使用情况，在需要定位的时刻单击任务左上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/A--3SSXdQWSYnymNJCssGw/zh-cn_image_0000002810391904.png)启动一次快照。
+开始录制后可观察Memory泳道的内存使用情况，在需要定位的时刻单击任务左上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/noK01saFQ8iPpQ5N-7THQA/en-us_image_0000003600142177.png)启动一次快照。
  
 “ArkTS Snapshot”泳道的紫色区块表示一次快照完成。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/WD48m3wNTPOjcl2h1WssKw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Gqu2Znp5Qm2MM1mcQHCy9A/note_3.0-en-us.png) 
  
 
 - 
-在任务录制过程中，单击分析窗口左上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/YMD5fS_PSjCQ4IGvb_rwMQ/zh-cn_image_0000002838671871.png)可启动内存回收机制。
+在任务录制过程中，单击分析窗口左上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/LX0AiDuXSS6pua-7ABf9hg/en-us_image_0000003600201719.png)可启动内存回收机制。
   
 
 - 
@@ -67,7 +67,7 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/qKwQcssMRbmWLqiQNKlCQw/zh-cn_image_0000002838671863.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/qQXdtVYZQYajxRvUv0smgw/en-us_image_0000003600082231.png)
   
 
  
@@ -107,9 +107,9 @@ Retained Native Size：当前对象释放时，总共可以释放的Native内存
   
 
 - 
-带![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ZSXqyTBITyWM35p-xLxEWg/zh-cn_image_0000002838551831.png)标识的对象，表示其为全局对象，可以通过全局window对象直接访问。
+带![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/EH-mlEelQ46EgI2DTdbHXw/en-us_image_0000003600142178.png)标识的对象，表示其为全局对象，可以通过全局window对象直接访问。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/SU5o9MWdTEOcuxgSP4ifEQ/zh-cn_image_0000002838671845.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/J_uM2_4dT5GcKjXy4Ga1HA/en-us_image_0000003600201720.png)
   
 
  
@@ -121,7 +121,7 @@ Retained Native Size：当前对象释放时，总共可以释放的Native内存
  
 在“Snapshot”的More区域则展示“Fields”和“References”两个页签，分别代表Detail区域所选择对象的属性以及引用链信息，方便快捷查看所选中对象的属性等详细信息，而不需要跳转至对应对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Y3gpO7vcQuilFFDnbaocxg/zh-cn_image_0000002810551932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/DyHG4iQOSoeakU4_rHP2Tg/en-us_image_0000003600082232.png)
  
   
 []()[]()
@@ -129,7 +129,7 @@ Retained Native Size：当前对象释放时，总共可以释放的Native内存
 
 在“Snapshot”的“Comparison”页签中，查看内存对象、对象属性及其引用链时，若要查看某一对象的详细信息，可以单击该对象所在行行尾的跳转图标跳转至该对象所在的“Statistics”页签并定位至该对象所在的位置，以查看该对象的详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/bCEege7RR-CW53BGktDVvw/zh-cn_image_0000002838551845.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/LASmrhChRWWXRIWIpAoKAQ/en-us_image_0000003600142179.png)
  
   
 []()[]()
@@ -137,7 +137,7 @@ Retained Native Size：当前对象释放时，总共可以释放的Native内存
 
 当在“Comparison”和“Statistics”之间进行节点跳转后，单击详情区域左下角的左右箭头可以前进或者后退至下一个或上一个历史节点，以便快速在多个历史节点之间跳转查看。当箭头为激活状态时，表示前进/后退功能可用，当箭头为灰色状态时则代表无法使用该功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ztMTNyGfQrCG8XnMil6UDA/zh-cn_image_0000002810551920.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/2NXbHgrtQ9GJbgan12awfA/en-us_image_0000003600201721.png)
  
   
 []()[]()
@@ -145,9 +145,9 @@ Retained Native Size：当前对象释放时，总共可以释放的Native内存
 
 在“Snapshot”的“Comparison”页签中，以当前选择的快照为base，下拉框选择的快照为Target，即可得到两次快照信息的比较结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/1h5Ed1lsQau71GF80LO-9w/zh-cn_image_0000002838551829.png)在“Snapshot”的“Comparison”页签中，可进行两次快照的差异比较，比较内容包括新增数、删除数、个数增量、分配大小、释放大小、大小增量等等。通过不断对比，可快速分析和定位内存问题的具体位置。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/yLCjEhsFQw6Vy78fxLCfIw/en-us_image_0000003600082233.png)在“Snapshot”的“Comparison”页签中，可进行两次快照的差异比较，比较内容包括新增数、删除数、个数增量、分配大小、释放大小、大小增量等等。通过不断对比，可快速分析和定位内存问题的具体位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/_UlqFcDrQKydZxtssoV51Q/zh-cn_image_0000002838671859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/JIv5uE2-S8qYxKGl1idM_g/en-us_image_0000003600142180.png)
  
   
 []()[]()
@@ -157,7 +157,7 @@ DevEco Profiler提供Heap Snapshot离线导入能力，可导入一个或多个.
  
 您可以在DevEco Profiler主界面的“Create Session”区域中，单击“Open File”，导入.heapsnapshot文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/lSUTiAqMQYCEjE7Bjiz9yg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ylg4HyTUQtOCt8v5Z9AL0Q/note_3.0-en-us.png) 
  
 
 - 
@@ -175,9 +175,9 @@ DevEco Profiler提供Heap Snapshot离线导入能力，可导入一个或多个.
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/IJPSZIGUTDS6rNtk-FfBvA/zh-cn_image_0000002810551906.png)可以导入与heapsnapshot文件匹配的.jsleaklist文件，展示jsleakwatcher监控采集到的内存泄漏对象。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/hVtPs30XSres47NrE5omfw/en-us_image_0000003600201722.png)可以导入与heapsnapshot文件匹配的.jsleaklist文件，展示jsleakwatcher监控采集到的内存泄漏对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/J68IS8HVTdimyh1kb9q57A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/YBB64my0Qz65fXILvh4_DQ/note_3.0-en-us.png) 
  
 
 - 
@@ -199,7 +199,7 @@ DevEco Profiler提供Heap Snapshot离线导入能力，可导入一个或多个.
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/GKGBrqC5Q0uGvyrdGef9HQ/zh-cn_image_0000002838551837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/2oGBzDD7Te6rMNhruPMJKA/en-us_image_0000003600082234.png)
  
   
 []()[]()
@@ -213,15 +213,15 @@ DevEco Profiler提供Heap Snapshot离线导入能力，可导入一个或多个.
  
 
 - 
-在内存泄漏前拍摄快照；
+在内存泄漏前拍摄快照。
   
 
 - 
-触发内存泄漏操作后，再次拍摄快照；
+触发内存泄漏操作后，再次拍摄快照。
   
 
 - 
-对比两次快照的数据，可快速找到泄漏对象并做进一步分析；
+对比两次快照的数据，可快速找到泄漏对象并做进一步分析。
   
 
 - 
@@ -237,31 +237,31 @@ DevEco Profiler提供Heap Snapshot离线导入能力，可导入一个或多个.
 - 
 连接好设备后启动应用，点击应用选择框(下图中①处)选择需要录制的应用，选择Snapshot模板(下图中②处)，点击Create Session或双击Snapshot图标即可创建一个Snapshot的录制模板。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Rq1jIvAzQf6qJg2cPrqahQ/zh-cn_image_0000002838551823.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ElgNWgYrT3qQI0xcvSqWDg/en-us_image_0000003600142181.png)
   
 
 - 
 创建好模板后，点击三角按钮即开始录制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/iu3xZBURRGuyjguHQnVbqQ/zh-cn_image_0000002810391912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/vkHGPcnISOOkOQqn5qAzmg/en-us_image_0000003600201723.png)
   
 
 - 
 待右侧泳道全部显示recording后则表明正在录制中，此时点击下图中方块按钮或者左侧暂停按钮都可结束录制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/rjC86QTZToWjvOj0NGMWdA/zh-cn_image_0000002810551936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UPjLixR8ReitBwbYZEx8Yw/en-us_image_0000003600082235.png)
   
 
 - 
 拍摄快照：开始录制后，待右侧泳道全部显示recording后点击图中①处拍摄按钮，待②处显示出紫色条块表示快照拍摄完成。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/qhNzQoIiQpupKfp2FXIUbw/zh-cn_image_0000002838671853.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/eZiZkdQ-QAytmt0flFV8rw/en-us_image_0000003600142182.png)
   
 
 - 
 录制完成后可点击下图①处按钮将录制文件导出，而点击下图②处的按钮即可导入之前录制好的导出件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/lUv-RR9bQPWQfeoDzcJATw/zh-cn_image_0000002810391898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/S39sEUUPS76JCkCkXUv-Tw/en-us_image_0000003600201724.png)
   
 
  
@@ -273,7 +273,7 @@ JSObject
  
 JSObject展开后为内部的各个属性如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/5n7iE0BgR_6mKuEXdWI5Sw/zh-cn_image_0000002810551938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/-ALvJIh0Qu-cxyFk9bRw_g/en-us_image_0000003600082236.png)
  
 以下通过具体代码来介绍下实例化对象、声明对象、构造函数间的关系：
  
@@ -297,7 +297,7 @@ let p = new People(20, "Tom");
  
 采集到的snapshot数据如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/vBkSSJkLTA6C0jQs9wT4yw/zh-cn_image_0000002838671875.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/eV1TcMs5R3-pJjB0qFrg0A/en-us_image_0000003600142183.png)
  
 92729对象对应的是People，其主要声明了对象的属性和方法。
  
@@ -307,23 +307,23 @@ JSFunction
  
 目前所有JSFunction都在（closure）标签中，展开即可看到所有JSFunction：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/1IQCgq-6QQWV9o_E-NGc7A/zh-cn_image_0000002838551833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/oCXGgpV_RxC-UN4Gd1zXuQ/en-us_image_0000003600201725.png)
  
 每个函数展开后为函数内的各个属性：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/n5-3PBXzSGGta5Shcp5fUA/zh-cn_image_0000002838671873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/qROJHdEKTvKiu3UmCckIeQ/en-us_image_0000003600082237.png)
  
 其中HomeObject表示父类对象，即该方法属于哪个对象；_proto_表示原型对象；LexicalEnv表示该函数的闭包上下文；name是内置属性访问器，可获取函数名；FunctionExtraInfo表示额外信息，比如一些napi接口会在这里记录函数地址；ProtoOrHClass表示原型或者隐藏类。
  
 如果函数显示为anonymous()，则表示为匿名函数；如果函数显示为JSFunction()，则表示该函数可能为框架层函数，创建函数的时候未设置函数名。对于这两种函数名不可见的情况，可以通过查看其引用来间接确认其名称：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/v9dFI8OOTyWgWibJ6TeIcA/zh-cn_image_0000002810391922.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/KNeMVEKyQZydfaZrjADFJw/en-us_image_0000003600142184.png)
  
 LexicalEnv
  
 闭包变量上下文；闭包是一个链状结构，如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/TDAQs_gBRRe5sJefbPoz3A/zh-cn_image_0000002810551928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/znwvEVyUQ9Oanrs8qIHsnA/en-us_image_0000003600201726.png)
  
 733这个节点本身是一个闭包数组，其中0号元素是调用者（或者再往上的调用者，以此类推）的闭包；1号元素存储的是调试信息；2号及以后的元素存储的就是闭包传递的变量，上例传递了一个变量。
  
@@ -337,16 +337,16 @@ InternalAccessor
  
 对于声明对象，可以通过constructor属性来确定对象名称。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/smJVmRDbT4m7XlhSV7YPZw/zh-cn_image_0000002810391902.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/K8Nh49y9QaKXGhP5doLvhg/en-us_image_0000003600082238.png)
  
 对于实例化对象，一般没有constructor，则需要展开_proto_属性后查找constructor；
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/vpZE7iXERUieTrK2oAaq5Q/zh-cn_image_0000002810551940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/QT9E5X5eRzi6za-KqfUvEQ/en-us_image_0000003600142185.png)
  
 若对象里有一些标志性属性，可以通过在代码里搜索属性名称来找到具体是哪个对象。
  
 如果对象间有继承关系，则可以继续展开_proto_：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/_A6VdtKwRiyg6vEPJgN57Q/zh-cn_image_0000002838551849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Ztczx01hQC6sZbclIr5T_g/en-us_image_0000003600201727.png)
  
 如上图则表明Man对象继承自People对象。

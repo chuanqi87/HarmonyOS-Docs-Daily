@@ -37,7 +37,7 @@
 
 标准系统支持规范内受约束的后台任务，包括短时任务、长时任务、延迟任务、代理提醒。开发者可以根据如下介绍，选择合适的[后台任务类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/background-task-overview#后台任务类型)，以满足应用退至后台后继续运行的需求。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/cIBLEW2-S8aHjY2WIV7PpA/zh-cn_image_0000002838672717.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/AyIwuzS4RmWBMy2EQUfZrQ/en-us_image_0000003600142149.png)
  
 以下表格对比总结了各类后台任务的概念、适用场景以及任务执行过程中的应用状态。
   
@@ -67,7 +67,7 @@
 
 在应用进行小文件下载、缓存、信息发送等业务场景时，如果应用短暂退至后台导致进程被挂起，重新切换到前台，可能因应用的前后台周期回调中存在业务代码逻辑，导致应用使用状态异常。此时，可以申请短时任务作为解决方案。以下示例展示了如何使用ApplicationContext订阅应用前后台切换的回调，以在应用切后台时申请短时任务，解决因短暂切换前后台导致的消息发送异常问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/l7DlQ7IaRZypLUhFe46rUg/zh-cn_image_0000002838552697.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/J2YmRq5FSMWhA-5QOuMckA/en-us_image_0000003600201691.png)
  
 
 - 
@@ -93,7 +93,7 @@ NavDestination() {
   this.shortTermTaskModel.subscribeStateChange();
   this.taskTimer = setInterval(() => {
     this.messageCount++;
-    hilog.info(0x0000, TAG, `already sent ：${this.messageCount} messages`);
+    hilog.info(0x0000, TAG, `already sent:${this.messageCount} messages`);
   }, 2000);
 })
 ```
@@ -207,11 +207,11 @@ cancelSuspendDelay(id: number): boolean {
  
 
 - 
-系统息屏场景/应用置于后台场景： 前台应用在自动息屏后，会被识别为置于后台。此时，应用可以申请短时任务，剩余时长上限为3分钟（如下图所示，delayTime为180000ms）。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/E-pN1QmqRUKhQVNYwtprFA/zh-cn_image_0000002810552788.png)
+系统息屏场景/应用置于后台场景：前台应用在自动息屏后，会被识别为置于后台。此时，应用可以申请短时任务，剩余时长上限为3分钟（如下图所示，delayTime为180000ms）。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/wQlB2fsURPu--4BeAkRTVA/en-us_image_0000003600082203.png)
   
 
 - 
-当短时任务的剩余时间不足时，系统会触发回调，停止任务。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/MZBs_NsZQJ-fmsMLRbybpw/zh-cn_image_0000002838672719.png)
+当短时任务的剩余时间不足时，系统会触发回调，停止任务。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/T9AQIrXySqGR4ubw-lgN4g/en-us_image_0000003600142150.png)
   
 
  
@@ -221,7 +221,7 @@ cancelSuspendDelay(id: number): boolean {
 
 当应用涉及数据传输、音频播放、录音操作、定位导航、蓝牙和WLAN相关应用、多设备互联、音视频通话、复杂计算任务等场景时，需要应用在后台长时间运行。为了确保应用在这些情况下正常运作，可以申请后台长时任务来实现。以下示例展示了如何使用长时任务管理应用的定位服务，以实现应用在后台长时间运行时，持续获取设备位置信息的功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/vruUJ3MlTb2Et534q9TckQ/zh-cn_image_0000002810392770.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/qZLjnLEYTlWJU-SRxpFwZA/en-us_image_0000003600201692.png)
  
 
 - 
@@ -380,11 +380,11 @@ stopLongTask(): void {
  
 
 - 
-在定位和导航应用场景中，应用前台运行时开启位置订阅，控制台定期打印位置信息。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/i1Kmt2AtTK-WfrhJXTSo3Q/zh-cn_image_0000002810552782.png)
+在定位和导航应用场景中，应用前台运行时开启位置订阅，控制台定期打印位置信息。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/uro-EQqtTQebmTjDgVOW6Q/en-us_image_0000003600082204.png)
   
 
 - 
-在定位和导航应用场景中，应用退至后台持续运行，控制台日志定时打印位置信息。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/P_mTqa8MS5an8MUQV_qXdA/zh-cn_image_0000002810392774.png)
+在定位和导航应用场景中，应用退至后台持续运行，控制台日志定时打印位置信息。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/BHeTawGaQYC3LgDUFqTu_A/en-us_image_0000003600142151.png)
   
 
  

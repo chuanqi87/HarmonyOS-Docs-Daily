@@ -32,4 +32,4 @@ ohpm-repo -v
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/0pH5tjdZQgmqzuqLDe78Sw/zh-cn_image_0000002810589994.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/71V8GbKiT8Ox2GWutia9tw/zh-cn_image_0000002793023486.png)

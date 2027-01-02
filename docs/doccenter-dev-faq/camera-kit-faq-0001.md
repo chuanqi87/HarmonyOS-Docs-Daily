@@ -39,9 +39,27 @@ A：解决方案如下：
  
 
 - 如何使用USB相机/分布式相机起流拍摄？
-[]()[]()以选择USB相机为例，在getSupportedCameras接口返回的设备列表中选择ConnectionType为CAMERA_CONNECTION_USB_PLUGIN的设备初始化相机资源，然后起流拍摄即可。后续的初始化资源、起流拍摄的过程与使用内置相机的流程完全一致，可参考：[拍照实践(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-shooting-case)。
+```ts
+private selectDevice(manager: camera.CameraManager) {
+  const cameras = manager.getCameraDevices(
+    camera.CameraPosition.CAMERA_POSITION_UNSPECIFIED,
+    [],
+    camera.ConnectionType.CAMERA_CONNECTION_REMOTE);
+  let device = cameras.find((value) => {
+    return value.hostDeviceType === camera.HostDeviceType.GLASSES;
+  });
+  if (!device) {
+    throw new Error('未找到可用相机');
+  }
+  return device;
+}
+```
  
-API23之后，如想使用分布式相机，需要通过getCameraDevices接口去查找相机设备，将接口入参connectType指定为ConnectionType.CAMERA_CONNECTION_REMOTE即可。后续初始化、起流拍摄的流程也与内置相机流程一致。
+以选择分布式相机（华为眼镜的相机）为例，设备选择的核心代码如上，使用getCameraDevices接口查询所有分布式相机，再从设备列表中选择hostDeviceType为GLASSES的设备初始化相机资源，然后起流拍摄即可。后续的初始化资源、起流拍摄的过程与使用内置相机的流程完全一致，可参考：[拍照实践(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-shooting-case)。
+ 
+分布式相机是指在同一个无线组网环境中的相机设备，可能是另一台手机或者平板设备。API23之后，如想使用分布式相机，需要通过getCameraDevices接口去查找相机设备，将接口入参connectType指定为ConnectionType.CAMERA_CONNECTION_REMOTE即可。后续初始化、起流拍摄的流程也与内置相机流程一致。
+ 
+需要注意的是，并非所有搭载相机的华为设备都能作为远端设备被识别到，目前已知支持调用的远端设备类型包括PHONE、TABLET和GLASSES，详见[HostDeviceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e?docScope=all#hostdevicetype15)，其他类型的远端设备即便能被识别到，也无法显式指定调用其相机。如果对更多类型的远端相机调用感兴趣，可关注官网版本更新说明以及CameraKit相关接口文档。
  
 如果接口返回的设备列表中不存在CAMERA_CONNECTION_USB_PLUGIN/CAMERA_CONNECTION_REMOTE的设备，则说明当前设备不支持对应的外接USB相机或分布式相机设备。
  
@@ -53,9 +71,7 @@ API23之后，如想使用分布式相机，需要通过getCameraDevices接口�
  
 
 - PC上探测到外接设备之后，能否通过外接设备的商品传播名去选择设备？
-[]()[]()外接设备分为两种，即USB连接的相机（CAMERA_CONNECTION_USB_PLUGIN）和分布式相机（CAMERA_CONNECTION_REMOTE）。USB连接的相机可以通过cameraId字段拿到相机的商品传播名，分布式相机则可以通过hostDeviceName字段获取对应相机设备的传播名。
- 
-需要注意的是，分布式相机是指在同一个无线组网环境中的相机设备，可能是另一台手机或者平板设备。目前分布式相机的远端设备类型仅支持PHONE和TABLET，其他类型的远端设备（如AI眼镜等）即便能识别到其摄像头，也无法显式指定调用。另外，非分布式相机的hostDeviceName字段为空。
+[]()[]()外接设备分为两种，即USB连接的相机（CAMERA_CONNECTION_USB_PLUGIN）和分布式相机（CAMERA_CONNECTION_REMOTE）。USB连接的相机可以通过cameraId字段拿到相机的商品传播名，分布式相机则可以通过hostDeviceName字段获取对应相机设备的传播名，但需注意，非分布式相机的hostDeviceName字段为空。
  
 
  

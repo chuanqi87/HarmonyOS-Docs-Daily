@@ -29,7 +29,7 @@ HarmonyOS传感器包含如下四个模块：Sensor API、Sensor Framework、Sen
  
 图1 HarmonyOS传感器
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/CnpT7IUjS0iKI1Zt0iKM6Q/zh-cn_image_0000002834388319.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/0ER5yTolSmKsBG9jCFgn6A/zh-cn_image_0000002810367082.png)
  
 
 - 

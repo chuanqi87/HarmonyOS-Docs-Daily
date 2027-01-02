@@ -158,7 +158,7 @@ hvigorw jsonSync
 
 - 
 获取网络数据后，可使用TJSON提供的fromBuffer()或fromString()方法进行反序列化，生成相应的业务对象。
-    
+     
 ```typescript
 const response = await session.fetch(request);
 if (response && response.body) {
@@ -288,14 +288,14 @@ let jsonNode = TJSON.toJsonNodeFromBuffer(buffer);
 
 - 
 通过JsonNode提供的JsonPointer局部访问功能，调用JsonNode的at()方法读取当前需解析的部分。
-    
+     
 ```typescript
 // json structure {features: [{ ... }]}
 const featureJsonNode = jsonNode.at('/features/0');
 ```
   
 或者使用get()获取子节点，使用此方法前需先判断jsonNode的类型，该方法仅适用于JSON_ARRAY和JSON_OBJECT类型。
-    
+     
 ```typescript
 private get(methodParam: string): ResourceStr {
   if (this.jsonNode.jsonType() === JsonNodeType.JSON_OBJECT) {
@@ -321,7 +321,7 @@ private get(methodParam: string): ResourceStr {
 将读取的部分JsonNode转化为业务所需对象，其他部分保持未解析状态。
  
 CityLots类型定义：
-    
+     
 ```typescript
 @Serializable()
 export class CityLots {
@@ -354,7 +354,7 @@ const obj: ESObject = await jsonNode.toPlainObjectAsync();
 
 测试用例输入包括4KB、53KB、467KB、2765KB大小的四个JSON文件，分别对应数据集small json、medium json、large json、huge json，以测试JSON大小对序列化以及反序列化速度的影响。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/kLjNeknlQw2r_wGJp54-Ww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/LQTVBv8aSEulvH2XowTDHw/note_3.0-en-us.png) 
  
 以下性能数据中，使用ohos.util.json提供的反序列化方法，仅将数据反序列化为简单对象（Object），而非自定义类；QuickTransformer是基于class-transformer库实现。
   
@@ -376,7 +376,7 @@ const obj: ESObject = await jsonNode.toPlainObjectAsync();
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ZpVk0-46QdWKFarntqcBDg/zh-cn_image_0000002838671663.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/-D8JuYMySuWu5_B1h6y_mw/en-us_image_0000003600142109.png)
  
 反序列化性能对比
   
@@ -394,7 +394,7 @@ const obj: ESObject = await jsonNode.toPlainObjectAsync();
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PLTqmdujTPqmFWZi8OoOAw/zh-cn_image_0000002838551649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iNG3QZlmQ8m99DJJSOI6Xg/en-us_image_0000003600201651.png)
  
 通过上述比对数据发现：
  

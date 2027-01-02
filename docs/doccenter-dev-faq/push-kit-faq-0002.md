@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/push-kit-faq-0002)
 
 []()[]()  
-# 鸿蒙推送版本兼容与令牌鉴权问题排查
+# 推送版本兼容与令牌鉴权问题排查
  
 
 Q：HarmonyOS 3.x/4.x已接入过[推送服务（Push Kit）](https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/service-introduction-0000001050040060)，现在需要给HarmonyOS Next/5.x及之后的系统版本推送通知，应用需要如何升级适配？

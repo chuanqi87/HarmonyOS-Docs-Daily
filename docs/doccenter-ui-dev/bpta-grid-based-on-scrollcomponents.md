@@ -13,27 +13,27 @@ ScrollComponents作为高性能滑动解决方案，主要解决组件复用的�
  
 
 - 
-支持List，WaterFlow，Grid三种常见复杂页面的流畅滑动
+支持List，WaterFlow，Grid三种常见复杂页面的流畅滑动。
   
 
 - 
-默认支持懒加载，开发者不用使用[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)和定义IDataSource数据源，减少一定的代码量
+默认支持懒加载，开发者不用使用[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)和定义IDataSource数据源，减少一定的代码量。
   
 
 - 
-支持组件复用，解决滑动丢帧，提升滑动性能
+支持组件复用，解决滑动丢帧，提升滑动性能。
   
 
 - 
-支持复用池共享，满足跨页面跨父组件复用能力
+支持复用池共享，满足跨页面跨父组件复用能力。
   
 
 - 
-支持预创建，减少冷启动首次滑动丢帧，提升滑动性能
+支持预创建，减少冷启动首次滑动丢帧，提升滑动性能。
   
 
 - 
-支持预加载，滑动过程提前加载数据，提升浏览体验
+支持预加载，滑动过程提前加载数据，提升浏览体验。
   
 
  
@@ -65,7 +65,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
  
 图1 RecyclerView整体流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/YBoKoYRfRyuPvbqM3K6oNQ/zh-cn_image_0000002838705753.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/crCRq6cJQg6nwNa6zpwzTg/en-us_image_0000003600141394.jpg)
  
   
 []()[]()
@@ -73,7 +73,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 
 - 
-自定义网格的视图管理器
+自定义网格的视图管理器。
  
 GridManager仅具备基础的视图能力，开发者需要使用组件复用能力，需定义一个继承自GridManager的类，并实现onWillCreateItem()接口，具体可参考步骤4注册子节点模板。核心代码如下：
        
@@ -97,7 +97,7 @@ class GridViewManager extends GridManager {
 };
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/tOROh548S4OA2vOvYh0apw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/puZLBc5uQgmwNKOvA2qgXQ/note_3.0-en-us.png) 
   
 如果开发者想通过ScrollComponents快速创建网格，方便使用懒加载、预创建等提升滑动效率的能力，而不考虑组件复用，则直接使用ScrollComponents库提供的GridManager创建网格视图管理器即可。具体可参考[通过GridManager实现网格视图](https://gitcode.com/openharmony-sig/scroll_components#通过gridmanager实现网格视图)。
   
@@ -105,7 +105,7 @@ class GridViewManager extends GridManager {
   
 
 - 
-网格组件初始化
+网格组件初始化。
  
 页面初始化时，开发者通过视图管理器的setViewStyle()接口，给视图设置对应的视图属性。
        
@@ -123,7 +123,7 @@ aboutToAppear(): void {
   
 
 - 
-设置数据源并渲染组件
+设置数据源并渲染组件。
   
 
 - 
@@ -182,7 +182,7 @@ export default class WordGridViewModel {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/qNzmZouJSf6h_22pDRPt4g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Gi53BdfrTIyvf3d3lI6Bsw/note_3.0-en-us.png) 
   
 
 - 
@@ -200,7 +200,7 @@ export default class WordGridViewModel {
   
 
 - 
-注册子节点模板
+注册子节点模板。
  
 开发者自定义模板后，在定义视图管理器时需要实现onWillCreateItem()接口，并在此接口中通过dequeueReusableNodeByType()获取可复用node，实现组件复用，同时也需要在复用组件的aboutToReuse生命周期中，对数据进行更新。
   
@@ -247,19 +247,19 @@ class GridViewManager extends GridManager {
   
 
 - 
-单元格内子组件可拆分组合
+单元格内子组件可拆分组合。
  
  如果复用的单元格组件结构基本相同，存在部分差异，差异的部分会复用失效。ScrollComponents提供了PartReuse来保证命中组件复用。
   
  图2 可拆分组件复用创建流程图
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/DozT9Tt4Q0a7KVhinJPkEA/zh-cn_image_0000002810425834.jpg)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/zrGGxcs3SnG06EMoXF7xdg/en-us_image_0000003600199936.jpg)
   
  开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
   
  图3 日志效果图
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/vykDgA3MRUSOJh5oHkHfqA/zh-cn_image_0000002810585820.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/dMSRI_2aSoi1HF2EpB9Dkw/en-us_image_0000003600081448.png)
   
  子组件1：
         
@@ -399,7 +399,7 @@ class GridViewManager extends GridManager {
   
 
 - 
-单元格结构类型不同
+单元格结构类型不同。
  
  如果GridItem结构差异较大，包括布局差异大、差异的组件数量较多、组件类型不同等因素，导致直接复用GridItem困难，则可定义多个复用模板。
         
@@ -452,7 +452,7 @@ class GridViewManager extends GridManager {
 
 
 - 
-定义复用池单例
+定义复用池单例。
  
 RecyclerView默认会生成一个RecycledPool，通过定义复用池单例存储该pool，提供跨页面使用。以下单例仅做参考，开发者可自行封装。
        
@@ -469,7 +469,7 @@ export class Utils {
   
 
 - 
-复用池单例保存RecycledPool
+复用池单例保存RecycledPool。
  
 GridManager提供getRecyclePool()方法可获取RecycledPool，然后存储在全局单例中。
        
@@ -494,7 +494,7 @@ export default struct WorkComponent {
   
 
 - 
-跨页面共享单例中的RecycledPool
+跨页面共享单例中的RecycledPool。
  
 跨页面使用registerRecyclePool，将全局单例中的RecyclePool注册到该页面定义的Grid视图类对象上，实现跨页面不同RecyclerView视图的复用池共享。
        
@@ -559,19 +559,19 @@ public aboutToAppear(): void {
 []()[]()
 #### [h2]性能测试
 
-加载相同数据冷启动场景完成时延情况，通过延迟1s模拟冷启动后网络请求场景
+加载相同数据冷启动场景完成时延情况，通过延迟1s模拟冷启动后网络请求场景。
  
-@Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长
+@Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长。
  
 图4 @Reusable测试结果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IndQfNNmQb-UozbCqVWItA/zh-cn_image_0000002838585741.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/22_5R4BgQfqFUjQcmZnSCA/en-us_image_0000003600141395.png)
  
-ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
+ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短。
  
 图5 ScrollComponents测试结果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/E45AFeafQOqv9XkrGy6fow/zh-cn_image_0000002838705755.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/7oj9nKp5T7u_RErvoBo7Ew/en-us_image_0000003600199937.png)
  
 表1
   
@@ -632,7 +632,7 @@ export default struct WorkComponent {
   
 
 - 
-接收回调后触发数据刷新
+接收回调后触发数据刷新。
        
 ```TypeScript
 @Observed
@@ -684,7 +684,7 @@ export default class WorkGridViewModel {
 
 
 - 
-增加监听事件onScrollIndex()
+增加监听事件onScrollIndex()。
        
 ```TypeScript
 @Component
@@ -709,7 +709,7 @@ export default struct WorkComponent {
   
 
 - 
-触发回调，请求数据并追加到数据源
+触发回调，请求数据并追加到数据源。
        
 ```TypeScript
 @Observed
@@ -765,11 +765,11 @@ export default class WorkGridViewModel {
 
 
 - 
-通过设置行列数量与尺寸占比可以确定网格布局的整体排列方式
+通过设置行列数量与尺寸占比可以确定网格布局的整体排列方式。
   
 
 - 
-通过layoutDirection设置网格布局的主轴方向
+通过layoutDirection设置网格布局的主轴方向。
   
 
  
@@ -1118,19 +1118,19 @@ export default class WorkGridViewModel {
  
   
 []()[]()
-#### 网格自适应场景
+#### 网格适应性场景
 
   
 []()[]()
 #### [h2]场景描述
 
-通过layoutDirection、maxCount、minCount、cellLength实现自适应效果。rowsTemplate、columnsTemplate都不设置layoutDirection、maxCount、minCount、cellLength才生效。效果参考：[示例6（自适应Grid）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例6自适应grid)。
+通过layoutDirection、maxCount、minCount、cellLength实现适应性效果。rowsTemplate、columnsTemplate都不设置layoutDirection、maxCount、minCount、cellLength才生效。效果参考：[示例6（自适应Grid）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例6自适应grid)。
  
   
 []()[]()
 #### [h2]开发步骤
 
-通过设置maxCount、minCount、cellLength实现自适应。
+通过设置maxCount、minCount、cellLength实现适应性。
  
 ```TypeScript
 public aboutToAppear(): void {
@@ -1149,19 +1149,19 @@ public aboutToAppear(): void {
  
   
 []()[]()
-#### 网格自适应列数场景
+#### 网格适应性列数场景
 
   
 []()[]()
 #### [h2]场景描述
 
-通过属性columnsTemplate中auto-fill、auto-fit和auto-stretch实现列数自适应效果。效果参考：[示例8（设置自适应列数）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例8设置自适应列数)。
+通过属性columnsTemplate中auto-fill、auto-fit和auto-stretch实现列数适应性效果。效果参考：[示例8（设置自适应列数）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例8设置自适应列数)。
  
   
 []()[]()
 #### [h2]开发步骤
 
-通过设置columnsTemplate为repeat(auto-fill, 70)实现自适应列数。
+通过设置columnsTemplate为repeat(auto-fill, 70)实现适应性列数。
  
 ```TypeScript
 aboutToAppear(): void {
@@ -1268,7 +1268,7 @@ public aboutToAppear(): void {
 
 
 - 
-绑定长按手势
+绑定长按手势。
        
 ```TypeScript
 // item component
@@ -1303,7 +1303,7 @@ export default struct CardComponent {
   
 
 - 
-响应删除事件
+响应删除事件。
        
 ```TypeScript
 public aboutToAppear(): void {
@@ -1326,7 +1326,7 @@ public aboutToDisappear(): void {
   
 
 - 
-通过this.gridViewManager?.nodeAdapter.deleteData()删除数据及组件
+通过this.gridViewManager?.nodeAdapter.deleteData()删除数据及组件。
        
 ```TypeScript
 /**

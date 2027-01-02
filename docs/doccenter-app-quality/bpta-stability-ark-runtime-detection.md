@@ -114,7 +114,7 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
  
 当前线程号为3550，而使用的JavaScript线程是由3096线程创建的，这表明虚拟机环境（vm/env）被跨线程使用，从而导致了多线程安全问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/J4H7QnmhRXSNXlvQZN8J-g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/T28PKAooQHuCTvsAL7c1-Q/note_3.0-en-us.png) 
  
 若未开启多线程检查开关，即使存在错误的多线程写法，运行时也不一定报错。
   
@@ -138,7 +138,7 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
  
 点击Run > Edit Configurations >  Diagnostics，勾选Multi Thread Check。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/f39GajdnS_afg2VHPZCRew/zh-cn_image_0000002838671427.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/nKsxUELZT26PhqNps5BCQw/en-us_image_0000003600201738.png)
   
 
 - 
@@ -149,6 +149,12 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 ```screen
 hdc shell aa start -a {abilityName} -b {bundleName} -R
 ```
+  
+
+- 
+方式三
+ 
+通过调用[setMultithreadingDetectionEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-util#setmultithreadingdetectionenabled23)接口开启。
   
 
  
@@ -162,7 +168,23 @@ hdc shell aa start -a {abilityName} -b {bundleName} -R
   
 
 - 
-当程序出现多线程安全问题时，会弹出Crash log信息，点击信息中的链接即可跳转至引起多线程安全问题的代码处。
+当程序出现多线程安全问题时，会弹出Crash log信息，点击信息中的链接即可跳转至引起多线程安全问题的代码处。关于多线程安全问题的分析方法请参考[使用Node-API接口产生的异常日志/崩溃分析](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-crash)。
+ 
+如果是通过方式三调用setMultithreadingDetectionEnabled()接口开启，发生多线程安全问题时，该接口支持应用崩溃和不崩溃两种场景。
+  
+
+ 
+
+- 
+若设置为崩溃，则应用退出并生成cppcrash日志。
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/rrs6RIJtQRSkgtJLq5tYBg/en-us_image_0000003600082250.png)
+  
+
+- 
+若设置为不崩溃，应用不会退出，同时生成arktsenvsan日志，此时应用可通过[hiAppEvent订阅地址越界事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-address-sanitizer-events-arkts)来感知多线程安全问题，并生成hilog日志。
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/KkC57p2uQw2PaWM5Dj92Zw/en-us_image_0000003600142197.png)
   
 
  
@@ -172,4 +194,4 @@ hdc shell aa start -a {abilityName} -b {bundleName} -R
 
 若fatal信息为Fatal: ecma_vm cannot run in multi-thread! thread:20296 currentThread:19953，则发生了多线程安全问题，意为：当前线程号为19953，而使用的JavaScript线程是20296创建出来的，跨线程使用VM。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/SoAKVO1hRvKvT2Uh4NsVdA/zh-cn_image_0000002810551494.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/h3i9Z60BQ2WoP6tOxxi_VA/en-us_image_0000003600201739.png)

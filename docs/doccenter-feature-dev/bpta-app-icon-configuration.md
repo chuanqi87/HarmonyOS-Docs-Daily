@@ -43,15 +43,15 @@
   
 
 - 
-[上架HarmonyOS开发者中心时的图标规范](#上架HarmonyOS开发者中心时的图标规范)：介绍应用上架时软件包中应用图标应满足的标准，以及上传至HarmonyOS开发者中心平台的应用图标需遵循的规范，旨在帮助开发者了解相关要求，缩短应用审核与上架时间。
+[上架HarmonyOS开发者中心时的图标规范](#上架harmonyos开发者中心时的图标规范)：介绍应用上架时软件包中应用图标应满足的标准，以及上传至HarmonyOS开发者中心平台的应用图标需遵循的规范，旨在帮助开发者了解相关要求，缩短应用审核与上架时间。
   
 
  
 在开始阅读之前，建议开发者先了解[应用图标](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/application-icon-0000001953444009)和[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/qaDGe-uaQoOzztE_SLvKyw/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/rMemk6ZNR4OLHdF1Frdupg/notice_3.0-en-us.png) 
  
-在应用图标设计阶段，建议开发者依据[通用应用UX体验标准](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/ux-guidelines-general-0000001760708152)与[上架HarmonyOS开发者中心时的图标规范](#上架HarmonyOS开发者中心时的图标规范)，准备相应格式的图标资源。
+在应用图标设计阶段，建议开发者依据[通用应用UX体验标准](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/ux-guidelines-general-0000001760708152)与[上架HarmonyOS开发者中心时的图标规范](#上架harmonyos开发者中心时的图标规范)，准备相应格式的图标资源。
   
 
  
@@ -65,7 +65,7 @@
 
 若开发者需将分层图标生成为单层图标，可使用DevEco Studio的Image Asset功能，具体操作可参考[生成单层图标](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-apply-generated-icon)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/LpgAKWPpRCOKa94ZQFUIRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/x3tOYMivT0SYMuk5-AKNbQ/note_3.0-en-us.png) 
  
 发布应用时，phone-xxxldpi/media（设备类型为phone时生成）目录下的icon.png（216*216px）图片可用于在HarmonyOS开发者中心上传应用图标。
   
@@ -107,15 +107,15 @@
 
  | 设备桌面  | 应用列表  | 通知栏 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/vrZ2TFr2QiutJuvd6VrobQ/zh-cn_image_0000002838605287.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/uts8rRSZRrGDhDFJxeaOqQ/zh-cn_image_0000002838725293.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/mdkYAMyqTRuOSdmUkY7CWg/zh-cn_image_0000002810605370.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/N9Lcq99PT4K9RNwdsmV0Ug/en-us_image_0000003600199964.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/eUsIOCz1TJCTyUismEfaFQ/en-us_image_0000003600081476.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/oYVkgQvMR9i69soaW_385Q/en-us_image_0000003600141423.png) 
   
  
  
 应用图标可通过单层图标或分层图标两种方式进行配置，具体操作可参考[配置单层图标和应用名称](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/layered-image#配置单层图标和应用名称)与[配置分层图标和应用名称](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/layered-image#配置分层图标和应用名称)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/dQuXbtEoToqVPCL9jMOHUw/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/nksPG_yfTQyCfhw-GQT23A/notice_3.0-en-us.png) 
  
-轻量级智能穿戴应用在entry/src/main/config.json文件的abilities标签下配置icon和label字段。相关要求请查看[上架HarmonyOS开发者中心时的图标规范](#上架HarmonyOS开发者中心时的图标规范)。
+轻量级智能穿戴应用在entry/src/main/config.json文件的abilities标签下配置icon和label字段。相关要求请查看[上架HarmonyOS开发者中心时的图标规范](#上架harmonyos开发者中心时的图标规范)。
   
 
  
@@ -143,7 +143,7 @@
 
  | 应用冷启动  | 启动页阶段退出到后台  | 应用主动销毁 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/-xAgeMtXS5aXInIm_G7l3w/zh-cn_image_0000002810445392.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Wvh76paoQzi49go_w74WpA/zh-cn_image_0000002838605289.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/qsTv78AkSZqlXBvc8tn59Q/zh-cn_image_0000002838725295.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/eroQQLktR1C1u7kOwZgQ1A/en-us_image_0000003600199965.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/vT38KJiPQsO-yGuOzhQ6fQ/en-us_image_0000003600081477.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/58XFifLKQTuZ0Xge02fq_w/en-us_image_0000003600141424.gif) 
   
  
  
@@ -415,8 +415,8 @@ HarmonyOS开发者中心平台规范
  
 app.json5文件：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/2-oOF6vtT3WXFz0SHb6MgA/zh-cn_image_0000002810605372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/iuIjJANVTwSr-GebBjExfw/en-us_image_0000003600199966.png)
   
 module.json5文件的abilities标签：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KPVXGN4qRYirdxyj7gasKA/zh-cn_image_0000002810445394.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ZVgnBmd4RWG-pc7tRlZhMQ/en-us_image_0000003600081478.png)

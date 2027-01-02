@@ -87,4 +87,4 @@ hvigorw customTask
 - 查看任务执行结果。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ANLBWt9LRDOUysM4jv67kQ/zh-cn_image_0000002838710951.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ub25hPSlQjiq1xVkvANY6A/zh-cn_image_0000002792863348.png)

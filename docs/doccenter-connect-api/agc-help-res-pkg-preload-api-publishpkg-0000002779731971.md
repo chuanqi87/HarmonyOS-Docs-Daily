@@ -166,7 +166,7 @@ Long
 #### 请求示例
 
 ```screen
-POST games-background-assets-service/v1/open/dev/1******7/package-versions/publish?appId=6******67&versionId=1 HTTP/1.1
+POST games-background-assets-service/v1/open-gw/dev/1******7/package-versions/publish?appId=6******67&versionId=1 HTTP/1.1
 Host: connect-api.cloud.huawei.com
 client_id: 41******68
 Content-Type: application/json
@@ -194,7 +194,7 @@ ret
    | 
 M
    | 
-[GbasRet](#ZH-CN_TOPIC_0000002764134732__zh-cn_topic_0000002362394637_li1750915382310)
+[GbasRet](#ZH-CN_TOPIC_0000002806531618__zh-cn_topic_0000002362394637_li1750915382310)
    | 
 包含返回码及描述信息的JSON字符串，格式为{"code":retcode, "msg": "description"}，retcode为返回码，description为返回码描述信息。
   

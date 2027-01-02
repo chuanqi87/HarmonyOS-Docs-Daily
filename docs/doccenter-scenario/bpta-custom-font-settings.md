@@ -41,7 +41,7 @@ ArkUI提供了全面的字体控制能力，如自定义设置字体大小和字
 
 在字体设置中，点击选择字体列表中的某个字体后，页面的字体样式会发生变化。在退出应用重新进入后，默认显示退出前选择的字体样式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Tph55_AuR0--CgWkQp4sOQ/zh-cn_image_0000002811006770.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/oSusGTl-RnC8rmG-E1eodQ/en-us_image_0000003600141801.gif)
  
   
 []()[]()
@@ -214,7 +214,7 @@ Column() {
 
 在应用设置页面的字体设置中，点击选择系统默认字体，首页和设置页顶部的字体样式变为系统默认。退出应用并重新进入应用后，仍会显示系统默认字体。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/2axqLQLkQzO9a4b-aKPPGw/zh-cn_image_0000002839126665.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/HtYd_8zuQxClL3NxJ-ueHQ/en-us_image_0000003600201343.gif)
  
   
 []()[]()
@@ -272,7 +272,7 @@ Text($r('app.string.preview_text'))
 
 在设置页面中，点击打开跟随系统按钮，使页面字体大小跟随系统设置发生变化。此时，自定义字体大小和字重的Slider将被禁用，无法滑动或点击。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5VHU8RcDQ46Hrs_ubrmxtw/zh-cn_image_0000002811166756.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ohtc8lIASD6k-Y7Sel8lZQ/en-us_image_0000003600081855.gif)
  
   
 []()[]()
@@ -370,7 +370,7 @@ Slider({
 
 在设置页中点击关闭跟随系统按钮，通过Slider组件可以调整页面字体大小。在系统设置中调整字体大小，页面字体大小不会发生变化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SkEl3usARueSNaGcXbJ-1A/zh-cn_image_0000002839206677.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/LXTOieHIQgezzbwSCLwxug/en-us_image_0000003600141802.gif)
  
   
 []()[]()

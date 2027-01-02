@@ -227,7 +227,7 @@ ret
    | 
 M
    | 
-[GbasRet](#ZH-CN_TOPIC_0000002793373407__zh-cn_topic_0000002362274749_li1750915382310)
+[GbasRet](#ZH-CN_TOPIC_0000002806531340__zh-cn_topic_0000002362274749_li1750915382310)
    | 
 包含返回码及描述信息的JSON字符串，格式为{"code":retcode, "msg": "description"}，retcode为返回码，description为返回码描述信息。
   
@@ -237,7 +237,7 @@ data
    | 
 M
    | 
-[GWOpGetPackageFilesRspData](#ZH-CN_TOPIC_0000002793373407__zh-cn_topic_0000002362274749_li4691840161518)
+[GWOpGetPackageFilesRspData](#ZH-CN_TOPIC_0000002806531340__zh-cn_topic_0000002362274749_li4691840161518)
    | 
 查询资源包文件返回体。
   
@@ -299,7 +299,7 @@ resourceFiles
    | 
 O
    | 
-List< [GWOpPackageFile](#ZH-CN_TOPIC_0000002793373407__zh-cn_topic_0000002362274749_li1491672513168)>
+List< [GWOpPackageFile](#ZH-CN_TOPIC_0000002806531340__zh-cn_topic_0000002362274749_li1491672513168)>
    | 
 文件列表。
   

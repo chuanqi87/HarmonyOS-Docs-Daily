@@ -61,7 +61,7 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
  
 业务关联如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/OUPdLamXRG-GMB3cH3QrAw/zh-cn_image_0000002834468333.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-qEa_P78Q-qh0SAz55CU9A/zh-cn_image_0000002810527094.jpg)
  
   
 []()[]()
@@ -101,13 +101,13 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 
  | 场景  | 支持设备 
   
- | 应用设备状态检测  | Phone、Tablet、PC/2in1、Wearable、TV。 
+ | 应用设备状态检测  | Phone、Tablet、PC/2in1、Wearable、TV、Car 
  
- | 安全检测  | Phone、Tablet、PC/2in1、Wearable。 
+ | 安全检测  | Phone、Tablet、PC/2in1、Wearable 
  
- | 可信应用服务  | Phone、Tablet、PC/2in1。 
+ | 可信应用服务  | Phone、Tablet、PC/2in1 
  
- | 数字盾服务  | Phone、Tablet、PC/2in1。 
+ | 数字盾服务  | Phone、Tablet、PC/2in1 
   
  
  

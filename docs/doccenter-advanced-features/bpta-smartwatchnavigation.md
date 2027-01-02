@@ -45,9 +45,9 @@
 
  | 手机侧页面  | 效果图（手机）  | 效果图（智能穿戴设备） 
   
- | 首页（地图展示页）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bGIljq6FQEKTohljOleO6g/zh-cn_image_0000002838707045.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Siyf-gaPRoG73eNDdQBHDw/zh-cn_image_0000002810427118.png) 
+ | 首页（地图展示页）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/fzDvP2QpTei6L6oHXAaW1g/en-us_image_0000003600141925.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/VLLcT9GLRVWNvK7E9En9VA/en-us_image_0000003600201467.png) 
  
- | 导航页  | 不涉及  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5io90HFTQ1CuaFIAnkx3KQ/zh-cn_image_0000002838587031.png) 
+ | 导航页  | 不涉及  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/v1tS2BsHSDWHatvOrOgAdQ/en-us_image_0000003600081979.png) 
   
  
  
@@ -85,7 +85,7 @@
 []()[]()
 #### [h2]实现方案
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/66Nnv9sFRpC8rahI2Av59g/zh-cn_image_0000002810587112.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/X8quu62yR5-5BpIzjaomfw/en-us_image_0000003600141926.jpg)
  
   
 []()[]()
@@ -109,7 +109,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Twzq8n-yQGqaxBls1222eQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pbxfANKJQCKpWJ2TKvnUAg/note_3.0-en-us.png) 
  
 沉浸式地图展示，开发者可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。
   
@@ -133,7 +133,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/lbVd84kuSECvaMbwpp6WRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/4o4wVqcJShWD0xPJMc5ixw/note_3.0-en-us.png) 
  
 智能穿戴设备界面开发具体可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)。
   
@@ -149,15 +149,15 @@
 []()[]()
 #### [h2]地图操作
 
-地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](https://developer.huawei.ditamap)。
+地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-presenting)。
  
-智能穿戴设备协同导航的地图绘制功能通过[Class (MapComponentController)](https://developer.huawei.ditamap)实现，具体包含以下核心操作：
+智能穿戴设备协同导航的地图绘制功能通过[Class(MapComponentController)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller)实现，具体包含以下核心操作：
  
 地图点击（目的地标记）：
  
 图1 地图点击操作时序图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/wos80kYYQoeKGQWGcG5mZQ/zh-cn_image_0000002838707047.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/G9X4on5zQK-jqfeQSKBowg/en-us_image_0000003600201468.jpg)
  
 开发步骤如下：
  
@@ -209,7 +209,7 @@ aboutToAppear(): void {
   
 
 - 
-监听destination_Position变化，调用[addMarker()](https://developer.huawei.ditamap)动态更新目的地地图标记。
+监听destination_Position变化，调用[addMarker()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#addmarker)接口动态更新目的地地图标记。
     
 ```TypeScript
 // Destination location information obtained based on the map click event.
@@ -280,7 +280,7 @@ Button($r('app.string.DrawRoute'))
   
 
 - 
-通过调用[addPolyline()](https://developer.huawei.ditamap)接口，结合导航路线信息，绘制可视化路径。
+通过调用[addPolyline()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#addpolyline)接口，结合导航路线信息，绘制可视化路径。
   
 
  
@@ -330,9 +330,9 @@ Button($r('app.string.DrawRoute'))
   }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/khQ2UDG1Tne78aDCClC_cA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ZAds3Z-1Q0O5sgH_PSgJvA/note_3.0-en-us.png) 
  
-地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](https://developer.huawei.ditamap)。
+地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-config-agc)。
   
 
  
@@ -396,7 +396,7 @@ private onMsgCallback: Callback<wearEngine.P2pMessage> = (data: wearEngine.P2pMe
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/6zRRNs4oTc6M5BJikmKcgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/VGAxW33AS2-7oSvuBRQUxQ/note_3.0-en-us.png) 
  
 手机手表互联通信的具体实现，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)与[应用间消息通信](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/p2p_communication)。
   
@@ -439,7 +439,7 @@ notifyMessage() {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/7KnFb8XfTyeYu2g18veETQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/9VMTLrrnS2e7IDDGLg5Itw/note_3.0-en-us.png) 
  
 消息通知依赖WearEngine服务，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)与[穿戴设备模板化通知](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device_notification)。
   
@@ -481,7 +481,7 @@ export class VibratorUtil {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/KQN16NuKRyGI-qG5Kyviaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/PS-BgZWdTeGf0Bow-lmfjw/note_3.0-en-us.png) 
  
 使用振动需要进行权限申请，详情可参考[振动开发指导(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/vibrator-guidelines)。
   

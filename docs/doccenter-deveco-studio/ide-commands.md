@@ -81,7 +81,7 @@ C:\Users\<username>\AppData\Roaming\Huawei\DevEcoStudioxx\codegenie\xxx\commands
 - 点击界面右上方Settings按钮，选择Commands，进入配置页面。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eeBrY7JHSC63bxqn45V8Wg/zh-cn_image_0000002838712075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/_ngvUMJSSliuI_Y4Yn-AQQ/zh-cn_image_0000002792863760.png)
  
 
 
@@ -89,7 +89,7 @@ C:\Users\<username>\AppData\Roaming\Huawei\DevEcoStudioxx\codegenie\xxx\commands
 - 在Global  Commands或Project Commands下，点击Create Command或手动在存储目录下创建指令文件（.md），文件名仅可包含小写字母、数字、中划线，且不以中划线结尾；点击Import Command上传指令文件。文档以创建指令文件为例说明。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Qu7vSmfCRUyspGvfBBgjiQ/zh-cn_image_0000002810592140.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/UQ4x65clQ8ypw1ScBn5yoA/zh-cn_image_0000002821743661.png)
  
 
 
@@ -97,7 +97,7 @@ C:\Users\<username>\AppData\Roaming\Huawei\DevEcoStudioxx\codegenie\xxx\commands
 - 在代码编辑区填写完整的指令内容后，点击√保存。
 
 
-点击指令文件的开启和关闭按钮，控制是否使用；将鼠标悬浮在指令文件上会显示编辑、删除操作按钮，方便开发者管理。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/_kMy3mPST8uz4h6tuA9cIA/zh-cn_image_0000002810592142.png)
+点击指令文件的开启和关闭按钮，控制是否使用；将鼠标悬浮在指令文件上会显示编辑、删除操作按钮，方便开发者管理。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/nWQ8cZ89RQGJv-df839iqw/zh-cn_image_0000002821823669.png)
  
 
 
@@ -105,7 +105,7 @@ C:\Users\<username>\AppData\Roaming\Huawei\DevEcoStudioxx\codegenie\xxx\commands
 - 返回会话，选择HarmonyOS Ack智能体或自定义智能体，在对话框内输入`/`指令（如test-test）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/0nY92T9HQzygbGZMVWtB2g/zh-cn_image_0000002838712073.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/UZoP90EiSTuaR0brRBE3sQ/zh-cn_image_0000002793023720.png)
  
 
 

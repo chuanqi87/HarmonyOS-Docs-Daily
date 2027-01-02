@@ -10,15 +10,19 @@ AI分析与传统日志分析的核心区别在于传统分析是基于规则和
  
 
 - 应用冻屏问题一直是定位过程中的一大难题，往往需要掌握较多的分析技巧和知识才能准确定位。现在，借助AI分析能力，不仅可以大幅降低问题定位的门槛，还能基于故障库中的大数据给出常见的解决方案。只需点击故障详情中的“AI分析”按钮，即可在右侧弹出会话窗口，获取AI分析结果。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/wa8m0uebTq65i6gIy9hBWw/zh-cn_image_0000002748609045.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/0xgG9yDXRdGWsewJUB-Icw/zh-cn_image_0000002843856609.png)
  
 
 - 以流式方式持续输出AI分析的结果，由浅到深逐步分析故障的根因给出相关的分析结果，包含【故障基本信息】、【根因分析】、【三级根因定位】、【证据链】、【根本原因】、【根因模块】、【修复建议】分析模块，使用者可以逐步掌握该类型的分析过程及关键点。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/4WoyHWfkRJa3lhE6nr_5rw/zh-cn_image_0000002719089064.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/Wnsbip-cTQOXLoecWwdYXA/zh-cn_image_0000002808272476.png)
  
 
 - AI分析会结合鸿蒙系统的故障知识库给出对应的故障根因、根因模块和修复建议，使用者可以根据修复建议结合自身工程源码进行问题修复。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/PRAyn-oqRZOEoZBbTui6sQ/zh-cn_image_0000002748528967.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/6I4LQz0WSUmVEqqKzHmKxQ/zh-cn_image_0000002836192449.png)
+ 
+
+- 可以点击重试重新进行分析
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/_ou5Yc2pScWmoQTrClRwEg/zh-cn_image_0000002843789409.png)
  
 
 - 使用结束后可以通过点击空白处或右侧的“x”按钮能够关闭该对话框。

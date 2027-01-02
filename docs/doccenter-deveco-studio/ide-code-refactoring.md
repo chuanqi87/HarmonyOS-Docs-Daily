@@ -13,7 +13,7 @@
 
 在编辑器中支持将函数内、类方法内等区域代码块或表达式，提取为新方法/函数（Method）、常量（Constant）、接口（Interface）、变量（Variable）或类型别名（Type Alias）。准确便捷的将所选区域代码从当前作用域内进行提取，提升编码效率。选中所需要提取的代码块，右键单击Refactor，选择需要提取的类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/w0FaoB4TRz6WvRFqrk6w1A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/kJiptPI-Tdi0fVblYv0Mnw/note_3.0-zh-cn.png) 
 
 Refactor-Extract代码提取为类型别名（Type Alias）能力仅TS语言支持。
  
@@ -21,25 +21,25 @@ Refactor-Extract代码提取为类型别名（Type Alias）能力仅TS语言支�
  
 方法/函数（Method）支持选中代码块或完整语句进行提取：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/2V8zIoYpRtGLpRB6avQiBA/zh-cn_image_0000002810591780.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/NwLfppGhQ4Sh83swjybtYg/zh-cn_image_0000002792864024.gif)
  
 在ArkTS语言中，支持将组件调用代码块提取为@Builder装饰器装饰的方法，组件属性调用表达式可提取为@Styles或@Extend装饰器装饰的方法。
  
 使用方式：选中需要提取的组件或属性，右键单击Refactor，选择Extract Method...，组件私有属性可提取为@Extend装饰的方法，通用属性可提取为@Styles或@Extend装饰的方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/FHJumjvJTKS--DLbrsru0g/zh-cn_image_0000002838711721.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Nz-eIwQDQb2oY03PHazHYA/zh-cn_image_0000002821743933.gif)
  
 常量（Constant）支持选中单行表达式进行提取：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/MXNwZ-gHT96MkqTy4FB8ug/zh-cn_image_0000002838711715.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/eS5PS74nRgmwOfB5_RGsWg/zh-cn_image_0000002821823931.gif)
  
 接口（Interface）支持选中对象自变量进行提取：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ykBBj_uSSpi12N8lKc5EDg/zh-cn_image_0000002810431782.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/kp0g8MRFTTqYyfMfJaroTA/zh-cn_image_0000002821743931.gif)
  
 支持选中表达式提取为变量（Variable）：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/cDbqmGhZTkmwehdiM35kJw/zh-cn_image_0000002810591784.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/61RN0ndNQeuaTp5sr6Dq5Q/zh-cn_image_0000002821823927.gif)
  
  
 []()[]()
@@ -175,13 +175,13 @@ JS/TS/ArkTS
  
 使用方式：选中需要重新命名的标识符（变量、类、接口、自定义组件等），右键单击Refactor，选择Rename...（或使用快捷键Shift+F6），在弹框中输入新的标识符名称，并在Scope中选择替换的范围，点击Refactor完成重新命名。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ETk1AMgBSXKgnjxJq_5gPg/zh-cn_image_0000002838711719.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/3Fvai9azQq6OqCGW6IHncA/zh-cn_image_0000002821823929.png)
  
 代码编辑支持筛选并过滤不需要rename的引用位置。在Rename...弹窗中点击Preview，在弹出预览窗口中，用户选中无需Rename的选项，单击右键菜单Exclude/Remove进行过滤/删除，完成筛选后点击左下角Refactor，重新执行Rename操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/851YjmjoSmWvkse5sGIXKw/zh-cn_image_0000002838711717.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/H37RZuwOSOGPI7hf_CVylQ/zh-cn_image_0000002821743929.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/oMN0TBBUSSW7EbAYuZ54BA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/S9TgT20-QheML10NnEkamA/note_3.0-zh-cn.png) 
 
 若ArkTS文件中存在C++接口调用，使用Rename进行重命名时，C++文件中涉及的函数名也会被重命名。
  
@@ -195,7 +195,7 @@ JS/TS/ArkTS
  
 从26.0.0版本开始，针对跨模块移动文件场景优化了移动符号的导入方式，移入、移出模块时Index.ets会适配改动。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/HGQOU3QBRD-E-xZb_2bFCA/zh-cn_image_0000002810591790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/y1vNvmcXRq-m-SFeMcPK_Q/zh-cn_image_0000002793023988.png)
  
  
 []()[]()
@@ -205,7 +205,7 @@ JS/TS/ArkTS
  
 使用方式：在编辑器内选中需要删除的标识符对象或在工程目录选择待删除的文件，右键单击Refactor，选择Safe Delete，单击OK将自动检查当前对象在代码中被引用的情况，点击Open in Find Window可查看具体使用的代码内容，点击Refactor Anyway将直接删除该对象的定义。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/qgl475G3Smm9dCpF8ueTTQ/zh-cn_image_0000002838591695.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/L28oMajiS2i3nPcWbixnWw/zh-cn_image_0000002793023986.png)
  
  
 []()[]()
@@ -219,7 +219,7 @@ JS/TS/ArkTS
 
 支持在当前宏引用处展开宏。将光标移动至需要展开的宏，右键单击Refactor，选择Inline，展开此处引用的宏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/y6-9Cv8xSauyJGAmzDex2w/zh-cn_image_0000002838591697.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vtwhVbglQW2b50FUudLyQQ/zh-cn_image_0000002793023982.gif)
  
  
 []()[]()
@@ -241,7 +241,7 @@ JS/TS/ArkTS
  
 编辑器内选择需要转换的代码区域，右键单击Refactor，选择Swap If Branches，对原有if条件取反，并交换if-else原代码块顺序。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/z3AvUG3BTNqcKlt-mu_Lkw/zh-cn_image_0000002838711709.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/rxy_e4C9QRK8dhLD0BoKeA/zh-cn_image_0000002792864026.gif)
  
  
 []()[]()
@@ -249,7 +249,7 @@ JS/TS/ArkTS
 
 编辑器支持将函数体从源文件移动到头文件中，提高代码可读性。编辑器内选中函数名，右键单击Refactor，选择Move to Declaration，源文件中的函数实现将移动至头文件中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/wx0N8ihMSQKABWBC2WH2ng/zh-cn_image_0000002838591709.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/BywaB4LNQrm3nGDdysm2LQ/zh-cn_image_0000002821743927.gif)
  
  
 []()[]()
@@ -257,7 +257,7 @@ JS/TS/ArkTS
 
 在编辑器内将光标放在或选中函数名，右键单击Refactor，选择Move to Implementation，选择移动到的文件，将函数定义移动到该文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/NabIiQquQneasN0Q2O9dJA/zh-cn_image_0000002810591786.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/7vAXBuQuSF2cOD-RI3hH6A/zh-cn_image_0000002821823935.gif)
  
 
  
@@ -269,7 +269,7 @@ JS/TS/ArkTS
  
 在编辑器内选择字符串代码区域，右键单击Refactor，选择Convert To Raw String，将语句转换为原始字符串。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/8Xd0NGDHR--6PYSPDuEdug/zh-cn_image_0000002810431780.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/4_CU7sMNT8KS03p61LKW9A/zh-cn_image_0000002792864028.gif)
  
  
 []()[]()
@@ -289,7 +289,7 @@ JS/TS/ArkTS
  
 使用方法：在类的定义的类名处，右键单击Generate...，选择Constructor，在弹框中点击Define，为成员变量定义一个构造函数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/esdren08Sc21pYwjRFNS7w/zh-cn_image_0000002838711713.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/-FjhfqCiSIOx5MO9hyC9bA/zh-cn_image_0000002792864022.gif)
  
  
 []()[]()
@@ -297,7 +297,7 @@ JS/TS/ArkTS
 
 在编辑器内，选中需要提取的表达式范围，右键单击Refactor，选择Extract Variable，支持提取表达式到变量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/NRNMAB5ASVeu6HAkQ2zWNg/zh-cn_image_0000002810591788.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/QBVR_M4eTSee6cKMzYrInw/zh-cn_image_0000002792864020.gif)
  
  
 []()[]()
@@ -305,7 +305,7 @@ JS/TS/ArkTS
 
 光标停留在需要移除的namespace处，右键单击Refactor，选择Remove Using Namespace进行移除，可以避免命名冲突，提高代码可读性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/-ZRaWMe-TpGKsKt6bT9sXw/zh-cn_image_0000002810591776.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/BeIE2dRSR0eJRQyF59Xoew/zh-cn_image_0000002793023984.gif)
  
  
 []()[]()
@@ -313,7 +313,7 @@ JS/TS/ArkTS
 
 编辑器内，光标停留在需要添加using声明处，右键单击Refactor，选择Add Using完成使用using定义类型别名。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/DvX_vn7rQR2DQScj7nJLPA/zh-cn_image_0000002810591782.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/2ctLZuhEQ3moO-iEOegUlQ/zh-cn_image_0000002821823933.gif)
  
  
 []()[]()
@@ -321,7 +321,7 @@ JS/TS/ArkTS
 
 在auto关键字处右键单击Refactor，选择Expand Auto Type，可以使用推断类型替换auto类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Rt7_08vPSJKNPCMI1i_6YA/zh-cn_image_0000002838711723.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/gPFHkXcoSx-fjs6rq5Dirw/zh-cn_image_0000002821743925.gif)
  
  
 []()[]()
@@ -329,4 +329,4 @@ JS/TS/ArkTS
 
 编辑器支持在类中声明隐式复制/移动成员。光标停留在需要生成的类处，右键单击Generate..., 选择Copy/Move Members。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/jq_S-k9gQGekcySQ6yJHuQ/zh-cn_image_0000002810431786.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/NgJWwIZiQriTmSF17qJgTQ/zh-cn_image_0000002793023990.gif)

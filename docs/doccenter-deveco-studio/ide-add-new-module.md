@@ -22,7 +22,7 @@
 - 方法2：选中工程目录中任意文件，然后在菜单栏选择File > New > Module...，开始创建新模块，此时该模块将创建在工程根目录下。
 
 - 方法3：在工程根目录下创建一个新的Directory，可在该目录下单击鼠标右键，选择New > Module...，创建新模块，此时模块将创建在该文件目录下，方便开发者对模块进行分类管理。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/5eFJpM20SAK6eY8DeluKnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/td21sjQcRXa4CpzdbXxH4g/note_3.0-zh-cn.png) 
 
 当前暂不支持在AppScope、hvigor、oh_modules、build、以点开头的目录（如：.hvigor、.idea）下通过单击鼠标右键创建模块。
  
@@ -36,7 +36,7 @@
 - 在New Project Module界面中，选择需要创建的模板，单击Next。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/_2mnydL0Q82iisGuvQ-KaQ/zh-cn_image_0000002810431628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/VA3469mxR3GlwjJ6lPtoog/zh-cn_image_0000002821822983.png)
  
 
 
@@ -48,7 +48,7 @@
 - Module name：新增模块的名称，Module name不可与工程名称/工程中其他模块名称相同。
 
 - Module type：仅在Ability模板存在该字段，可以选择Feature和Entry类型。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/oIsnmy2cR3OpdK55Q8EAwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/EU-aIEacQQi0PCTBhBf2XQ/note_3.0-zh-cn.png) 
 
 
 - 同一工程通过新增模块仅支持创建一个entry模块。如需构建entry类型模块，可在module.json5文件中修改相应module下的type字段。
@@ -66,7 +66,7 @@
 - C++ Standard：C++标准库，取值包括：Toolchain Default、C++11、C++14。从DevEco Studio 6.0.1 Beta1开始支持。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/MFOxupTFQTOltVIK1csdQQ/zh-cn_image_0000002838711551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/XMNjMRlfR4OQllN66HtPnA/zh-cn_image_0000002792863068.png)
  
 
 

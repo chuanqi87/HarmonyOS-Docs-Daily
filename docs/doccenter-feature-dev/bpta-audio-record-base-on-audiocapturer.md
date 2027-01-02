@@ -11,7 +11,7 @@ AudioCapturer（[Interface (AudioCapturer)](https://developer.huawei.com/consume
  
 基于AudioCapturer录制PCM音频（ArkTS）实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3Mstoa84QS-W6HEB-k5e4g/zh-cn_image_0000002810445408.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ozPtLeGwSfWidAlq7kcRCA/en-us_image_0000003600141449.gif)
  
 本文的主要内容如下：
  
@@ -29,7 +29,7 @@ AudioCapturer可以录制PCM（Pulse Code Modulation）音频数据，能够快�
  
 图1 AudioCapturer状态变化示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/wKBG37K3Q4KOqigzfN3MRw/zh-cn_image_0000002838605305.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/iH4axR3EQb2FpsAClQDIYg/en-us_image_0000003600199991.jpg)
  
   
 []()[]()

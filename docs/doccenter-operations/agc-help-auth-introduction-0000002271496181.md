@@ -4,13 +4,13 @@
 # 业务介绍
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/tZn4HyBaRtilTs8IWqtqjQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/SJ_tNycMS269RU4WozsBxQ/note_3.0-zh-cn.png) 
 
-关于认证服务停止新开发者接入的公告：
+关于认证服务停止服务的公告：
  
-尊敬的开发者，您好！感谢您一直以来对认证服务的信任与支持。
+尊敬的开发者，您好！因业务调整，认证服务将于2027年6月30日停止服务。
  
-由于认证服务接入政策的调整，自2026年10月28日起，我们将不再支持新的开发者接入服务，当前已接入使用的开发者暂不受影响。
+为避免业务受到影响，请您在2027年6月30日23:59:59前完成认证服务相关数据的导出和迁移。>>>[公告详情](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-serverless-announcement-0000002822115893)
  
 
  
@@ -81,7 +81,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/u4DJNZHTTu-YNOBvJYKciQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/FiNQQBVCSESzm-KWu9VR1A/caution_3.0-zh-cn.png) 
 
 如果您的游戏集成华为联运服务，请遵守与华为游戏联运有关账号的相关约定，请参见[联运游戏开发](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/joint-operation-game-0000002024369570)。
  
@@ -103,7 +103,7 @@
 - 如果您向用户提供华为账号认证方式，那么认证服务会帮助您的应用完成在云侧与第三方认证系统的交互。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/x1y5LgmMROSItmh8EcMGIg/zh-cn_image_0000002763975528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/bhjVnJBKRDOXAnbMn0sRug/zh-cn_image_0000002818836011.png)
  
  
 []()[]()
@@ -161,7 +161,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/5NvQ6l8BSbWFlaE0MSXGow/zh-cn_image_0000002793374065.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/CrkugAcATO-PlsItz8fUSw/zh-cn_image_0000002818955929.png)
  
  
 []()[]()
@@ -177,7 +177,7 @@
 - 您也可以在云数据库和云存储中直接基于用户信息来编辑安全规则，实现基于用户和用户属性的数据和文件访问安全控制。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/qUeY3qhdQgGT24JVhfbxjw/zh-cn_image_0000002793374063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wOZgNTv-RtWNgGMmnR9qYA/zh-cn_image_0000002789636612.png)
  
  
 []()[]()

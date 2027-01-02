@@ -3,7 +3,7 @@
 []()[]()  
 # 基于媒体能力实现直播连麦功能
  
-
+ 
 []()[]()
 #### 概述
 
@@ -13,53 +13,53 @@
  
 因此，本文将聚焦于客户端开播侧的音视频流解码播放，详细介绍对应的技术实现方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播连麦系统的处理链路可参考下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yIDdubmUSImQpk1KiDgB4A/zh-cn_image_0000002811006854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Z66iB5j6R2y5jhQgQ1c51A/en-us_image_0000003600081888.png)
  
- 
+  
 []()[]()
 #### 直播连麦架构
 
 以两路主播连麦场景为例，云端、应用客户端及系统的分层技术架构图如下图所示。实际直播场景支持多路连麦，每一路客户端的技术方案和基本原理均相似。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/cWo4rEUbQO65y4E_JQezYQ/zh-cn_image_0000002839126749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/XCD569YOSZiTn2JOVoV5xQ/en-us_image_0000003600141835.png)
  
 由上图可见，直播连麦的整个流程可以分为发起连麦、连麦建立和观众观看三个主要阶段。
  
 
 - 
 第一阶段“发起连麦”：主播1通过其应用客户端发起连麦申请，云端业务服务器接收到连麦申请后，向主播2发送连麦请求，主播2通过其应用客户端向云端业务服务器发送同意连麦申请。
- 
+  
 
 - 
 第二阶段“连麦建立”：主播1的客户端应用SDK采集主播1的音视频信息，编码后发送至云端信令服务器，同时从云端服务器拉取主播2的音视频码流，在本地客户端进行解码和渲染后，根据应用业务层设计的连麦UI布局在本端手机屏幕上合成画面后，同时展示主播1和主播2的连麦画面。主播2的流程与此类似。
- 
+  
 
 - 
 第三阶段“观众观看”：云端信令服务器接收到主播1和主播2的音视频信息后，在云端进行合流操作，包括根据连麦UI布局合成主播1和主播2的画面为视频帧，以及将两路音频流混音为一路音频流。合流后，最终通过CDN分发至各观众客户端，观众客户端依据传输协议拉取连麦后的音视频码流，并通过本地播放器解码播放。
- 
+  
 
  
 由上述流程可见，业务调度、信令通信等云端服务是可以跨端通用的。与基础单播场景相比，连麦场景的主要差异在于开播端需要新增音频和视频的解码播放能力，该能力可通过系统底座的[Audio Kit（音频服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-kit)、[AVCodec Kit（音视频编解码服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avcodec-kit)、[Graphics Accelerate Kit（图形加速服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-kit-guide)等接口进行开发实现。一般而言，看播端拉流的音频和视频数据来源于云端，并在云端完成了合流操作。因此，连麦场景看播端解决方案与单播场景一致，开发者可参考媒体直播单播场景的[看播端解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-hmos-live-stream-solution#看播端解决方案)。
  
- 
+  
 []()[]()
 #### 开播端解决方案
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 以两路主播连麦场景为例，主播1在录制的过程中，设备从云端服务器拉取主播2的音频和视频码流，并与主播1的预览画面同步播放。同理，主播2的流程与此类似。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 主播1客户端从云端拉取主播2的视频码流（通常为H.264或H.265格式）并解码，与连麦UI布局XComponent创建的Surface ID关联后，即可直接渲染上屏显示。其原理示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/HQC5NhAeSceEdDxC0Qk8pQ/zh-cn_image_0000002811166840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/4GCLjSa2RzqkVAO_MVfWHQ/en-us_image_0000003600201377.png)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
@@ -73,7 +73,7 @@
 - 创建视频解码器实例。
 
  
-```screen
+```CPP
 int32_t VideoDecoder::Create(const std::string &videoCodecMime) {
     // Create a video decoder instance
     decoder = OH_VideoDecoder_CreateByMime(videoCodecMime.c_str());
@@ -86,7 +86,7 @@ int32_t VideoDecoder::Create(const std::string &videoCodecMime) {
 - 配置视频解码器。
 
  
-```screen
+```CPP
 int32_t VideoDecoder::Configure(const SampleInfo &sampleInfo) {
     // Configure the video decoder
     OH_AVFormat *format = OH_AVFormat_Create();
@@ -158,13 +158,13 @@ int32_t VideoDecoder::Start() {
 }
 ```
  
- 
+  
 []()[]()
 #### 看播端解决方案
 
 由[直播连麦架构](#直播连麦架构)看出，看播端拉流的音频和视频数据来源于云端，并在云端完成了合流操作。因此，看播端解决方案与基础单播场景一致，开发者可参考媒体直播单播场景的[看播端解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-hmos-live-stream-solution#看播端解决方案)。
  
- 
+  
 []()[]()
 #### 示例代码
 

@@ -7,9 +7,9 @@
 []()[]()
 #### 概述
 
-场景动效类型互动卡片（本文后续简称为互动卡片），是一种支持动态动画和实时交互的卡片形态，区别于动态卡片，互动卡片能够在用户触发时展示流畅的帧动画、3D变换效果，并支持陀螺仪等传感器交互，还能将动效渲染区域扩展到卡片自身边界之外，营造“破框”效果。互动卡片包含非激活态和激活态两种状态：非激活态下，卡片与普通卡片行为一致，由[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionability)管理；激活态下，由[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)加载动态UI页面展示动画和交互内容。详细信息请参考[场景动效类型互动卡片开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-sceneanimation-development)
+场景动效类型互动卡片（本文后续简称为互动卡片），是一种支持动态动画和实时交互的卡片形态，区别于动态卡片，互动卡片能够在用户触发时展示流畅的帧动画、3D变换效果，并支持陀螺仪等传感器交互，还能将动效渲染区域扩展到卡片自身边界之外，营造“破框”效果。互动卡片包含非激活态和激活态两种状态：非激活态下，卡片与普通卡片行为一致，由[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionability)管理；激活态下，由[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)加载动态UI页面展示动画和交互内容。详细信息请参考[场景动效类型互动卡片开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-sceneanimation-development)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/tFzAf9ANRZ63PXRMzARrIw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/WjZdn-gDTsu8HWVWroSeLA/note_3.0-en-us.png) 
  
 互动卡片（参考[互动卡片概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-overview)）包含趣味交互类型互动卡片和场景动效类型互动卡片两种类型，本文仅介绍场景动效类型互动卡片。
   
@@ -51,7 +51,7 @@
  
 效果预览
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/RaxP4z8aT3Sw6l3cvujGoA/zh-cn_image_0000002810427160.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/0ND0fphLTeyCAeDBzt0Yng/en-us_image_0000003600141931.gif)
  
   
 []()[]()
@@ -67,7 +67,7 @@
  
 效果预览
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/5my0EnqzRmOtOBt7U-Xrkg/zh-cn_image_0000002838587073.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/q9hIUhpsQNKaHAl0UyiunQ/en-us_image_0000003600201473.gif)
  
   
 []()[]()
@@ -95,13 +95,13 @@
 - 
 开始运动
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/0G7BaujhSzGUtUMdbK9mgA/zh-cn_image_0000002810587154.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/P1a6PRmfTv2lNfDHbiMz7Q/en-us_image_0000003600081985.gif)
   
 
 - 
 结束运动
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/SavZHMfaTqWCknVw9uHWSA/zh-cn_image_0000002838707089.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Yn4oZkiUQoGMi8TuKt---w/en-us_image_0000003600141932.gif)
   
 
  
@@ -131,13 +131,13 @@
 - 
 播放：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ymUIRoePQXyauAOuzzu1ww/zh-cn_image_0000002810427162.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/qhRPcIbHQTaVVbIrtTGzOw/en-us_image_0000003600201474.gif)
   
 
 - 
 切歌：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/JzMDFbWOQneHmEpRs_T74w/zh-cn_image_0000002838587075.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/PqWiLbW1SLuuJY1VFibysg/en-us_image_0000003600081986.gif)
   
 
  
@@ -160,7 +160,7 @@
 互动卡片的配置和触发涉及三个关键部分：
  
 
-- 在module.json5的extensionAbilities中声明LiveFormExtensionAbility（参考[@ohos.app.form.LiveFormExtensionAbility (LiveFormExtensionAbility)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability)），type设置为liveForm，声明为互动卡片。
+- 在module.json5的extensionAbilities中声明LiveFormExtensionAbility（参考[@ohos.app.form.LiveFormExtensionAbility（LiveFormExtensionAbility）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability)），type设置为liveForm，声明为互动卡片。
 
  
 ```TypeScript
@@ -186,7 +186,7 @@
  
 
 - 
-点击触发：用户点击卡片时，卡片通过postCardAction(MESSAGE)（参考[postCardAction()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction)）发送requestOverflow消息到FormExtensionAbility，FormExtensionAbility调用[formProvider.requestOverflow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderrequestoverflow20)激活互动卡片。
+点击触发：用户点击卡片时，卡片通过postCardAction(MESSAGE)（参考[postCardAction()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction#postcardaction-1)）发送requestOverflow消息到FormExtensionAbility，FormExtensionAbility调用[formProvider.requestOverflow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderrequestoverflow20)激活互动卡片。
   
 
 - 
@@ -216,7 +216,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/mbdD0OI5RaCY5wH5kCDiBQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/kIy42tyTS9mQ3ESTBzI5fA/note_3.0-en-us.png) 
  
 摇一摇激活互动卡片能力仅在HarmonyOS 7.0 及以上版本触发。
   
@@ -226,7 +226,7 @@
 []()[]()
 #### [h2]通信方式
 
-[动态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#动态卡片)、应用和[互动卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-overview)三者之间存在多种通信方式，不同通信方向使用不同的API和数据传递机制：
+[动态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#动态卡片)、应用和互动卡片（参考[互动卡片概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-overview)）三者之间存在多种通信方式，不同通信方向使用不同的API和数据传递机制：
   
 
 
@@ -240,7 +240,7 @@
  
  | 应用 → 动态卡片  | 数据推送  | [formProvider.updateForm()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderupdateform) + [FormBindingData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formbindingdata#formbindingdata)  | 键值对自动映射到[@LocalStorageProp](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-localstorage#localstorageprop) 
  
- | 应用 → 互动卡片  | 数据持久化  | [@ohos.data.preferences (用户首选项)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-preferences)/ [@ohos.data.relationalStore (关系型数据库)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-relationalstore) / 文件存储  | 跨进程通信，[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)读取 
+ | 应用 → 互动卡片  | 数据持久化  | [@ohos.data.preferences（用户首选项）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-preferences)/ [@ohos.data.relationalStore（关系型数据库）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-relationalstore) / 文件存储  | 跨进程通信，[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)读取 
  
  | 互动卡片内部  | 共享存储  | [LocalStorage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management#localstorage9)  | 同一进程内，[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability) → 互动卡片UI 
  
@@ -268,7 +268,7 @@
 
 以快递卡片为例，演示完整的互动卡片开发流程。快递卡片需要实现点击触发出框动画、陀螺仪交互驱动憨憨移动、摇一摇激活等功能。效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/JdHsPZuGQaKDkLOZvz_2BQ/zh-cn_image_0000002810587156.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Y61rstSPRwqXW99s58N4VQ/en-us_image_0000003600141933.gif)
  
   
 []()[]()

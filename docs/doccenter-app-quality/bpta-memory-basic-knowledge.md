@@ -9,7 +9,7 @@
 
 内存组成关系图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/vfj3cXCkTNOZudn1Fbin7w/zh-cn_image_0000002838671253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/B5WGyjztSVe5vLGnHxMiwA/en-us_image_0000003600142012.png)
  
 上图展示了内存基础的组成部分（RSS，PSS，VSS，物理内存，Swap）之间的关系,下表对内存各组成部分进行详细介绍。
   
@@ -25,7 +25,7 @@
  
  | USS（Unique Set Size）  | 仅属于该进程的私有内存，不包含任何共享部分。  | 杀死进程后可释放的实际物理内存。  | - 
  
- | Graph  | Graph代表图形内存，即DMA内存  | -  | - 
+ | Graph  | Graph代表图形内存，即DMA内存。  | -  | - 
  
  | VMA（Virtual Memory Area）  | 用来描述进程虚拟地址空间中一段连续、属性相同的虚拟内存区域的核心数据结构。  | 内核管理虚拟内存的基本单元，决定内存权限、共享、文件映射属性。  | VSS是所有VMA长度的简单加和，不考虑物理内存是否分配。操作系统一般都会对VMA的个数做限制，超过限制会导致无法创建新的虚拟地址映射。 
  
@@ -51,7 +51,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/y_KTbZuMRdaC0vzh-qT9tw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/3kDeWY4RTjiME5nE9k1Ntw/note_3.0-en-us.png) 
  
 私有内存是指由特定进程独立拥有、供其独占使用且无法被其他进程直接共享或修改的物理内存区域。
   
@@ -67,7 +67,7 @@
 
 应用内存组成图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/wuA3czhwQk2-MrYSyWGweA/zh-cn_image_0000002810551322.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/0twlI1QrTeiAXimgVEiEBg/en-us_image_0000003600201554.png)
  
 上图展示了应用进程映射的虚拟内存空间基本的组成部分，下表对内存各组成部分进行详细介绍。
   

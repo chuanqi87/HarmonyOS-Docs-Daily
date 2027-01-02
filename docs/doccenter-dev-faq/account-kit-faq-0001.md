@@ -10,7 +10,7 @@ Q：华为账号登录报错，常见错误码是1001500001，主要报错信息
 Failed to auth, errorCode=1001500001, errorMsg=Failed to check the fingerprint of the app bundle.Fingerprint verification error.
 ```
  
-A：问题一：错误码1001500001的含义为应用指纹证书验证失败。
+A：错误码1001500001的含义为应用指纹证书验证失败。
  
 可能原因：应用的指纹证书未配置或配置错误（HarmonyOS 6.0后不再要求配置公钥指纹）。
  
@@ -18,11 +18,11 @@ A：问题一：错误码1001500001的含义为应用指纹证书验证失败。
  
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)查看[配置公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933)：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/5gS8P2DKRU-9Mb_q0RSUTA/zh-cn_image_0000002796158892.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/MXnkv9TDTuKs7G6ByRqW3g/zh-cn_image_0000002796158892.png)
  
 
 - 使用DevEco Studio打开项目工程，打开File->Project Structure->Project->Signing Configs界面，不能勾选"Automatically generate signature"进行自动签名，需要手动配置签名。可以按照开发准备里面的说明配置：[配置签名信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview#配置签名信息)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/C23xtWwXTqqTbezB2qCEyg/zh-cn_image_0000002795998944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/SM9huq25TF-wjOff0_eQRA/zh-cn_image_0000002795998944.png)
  
 
 - 查看应用签名证书指纹，安装应用后执行：
@@ -52,7 +52,7 @@ certutil -hashfile F:\\SHA.txt SHA256
 - Client ID配置：
 []()[]()检查module type为entry的模块下module.json5中的client_id是否配置错误，请参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-client-id)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/JyJzbZNvTWiHvWqADq9GRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/BMAfMnvTTb-1JpaohlNpUg/note_3.0-zh-cn.png) 
 
 此处client_id的获取路径为：HarmonyOS 开发者中心中开发与服务->常规->应用->OAuth 2.0客户端ID（凭据->Client ID）。
  
@@ -76,7 +76,7 @@ Q：华为账号一键登录获取手机号码，常见错误码是1001500003，
 Failed to login, errorCode=1001500003, errorMessage is The scopes or permissions are not supported.
 ```
  
-A：问题二：错误码1001500003的原因是当前登录华为账号或者设备不支持应用请求的数据。
+A：错误码1001500003的原因是当前登录华为账号或者设备不支持应用请求的数据。
  
 可能原因：
  
@@ -112,7 +112,7 @@ Q：错误码1001502014，主要报错信息如下：
  Failed to auth. Code: 1001502014, message: The app does not have the required scopes or permissions.no scope permission.
 ```
  
-A：问题三：错误码1001502014的含义为应用未申请scopes或permissions权限。
+A：错误码1001502014的含义为应用未申请scopes或permissions权限。
  
 可能原因和解决方法：[AuthorizationWithHuaweiIDRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#authorizationwithhuaweiidrequest)中scopes配置与已申请的账号权限不匹配，具体参照[开发前提](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-phonenumber#开发前提)。详细排查步骤参考[1001502014 应用未申请scopes或permissions权限的可能原因和解决方法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-faq-2)。
  
@@ -122,7 +122,7 @@ Q：通过"/oauth2/v6/quickLogin/getPhoneNumber"获取手机号码报错，常�
 scope not contain quickLoginMobilePhone.
 ```
  
-A：问题四：错误码60180007的含义是通过Authorization Code无法获取到华为账号一键登录手机号。
+A：错误码60180007的含义是通过Authorization Code无法获取到华为账号一键登录手机号。
  
 可能原因：
  
@@ -152,7 +152,7 @@ sub_error=20001, error_description=missing required parameter: client_id, error=
 sub_error=20154，error_description=client_id not match，error=1101.
 ```
  
-A：问题五：错误码1101、1102、1103的含义是使用oauth2/v3/token接口时入参错误。
+A：错误码1101、1102、1103的含义是使用oauth2/v3/token接口时入参错误。
  
 可能原因：
  
@@ -178,7 +178,7 @@ Q：使用华为账号服务报错，错误码1001502003：
 1001502003 Invalid input parameter value. Invalid clientId or profile.
 ```
  
-A：问题六：错误码1001502003的含义为输入参数值无效。
+A：错误码1001502003的含义为输入参数值无效。
  
 可能原因及解决方案：
  
@@ -204,7 +204,7 @@ Q：后端一键登录通过token换取手机号调用报错，报错信息如�
 GOpen.User.getInfo service is not found
 ```
  
-A：问题七：后端调用接口通过token换取手机号时报"GOpen.User.getInfo service is not found"。
+A：后端调用接口通过token换取手机号时报"GOpen.User.getInfo service is not found"。
  
 可能原因：调用接口的URL中存在大小写错误，且URL中包含多余的回车符。
  
@@ -242,7 +242,7 @@ A：服务端处理Authorization Code时，必须使用对应应用的Client ID/
  
 Q：华为账号一键登录获取公钥指纹报错：Failed to login with LoginWithHuaweiIDButton. errorCode=1001500001, errorMsg is Failed to check the fingerprint of the app bundle.Incomplete response information from gateway.？
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-zFGX5VJRKC_WhWJU0_rCg/zh-cn_image_0000002824637095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/y3vuXBQXQ9uqmP1pcDWC9A/zh-cn_image_0000002824637095.png)
  
 A：首先排查是否企业开发者，个人开发者暂不支持一键登录，再根据当前知识解决方案思路依次排查。
  
@@ -284,11 +284,11 @@ A：客户端能拉起账号登录流程但服务端返回403，属于服务端�
  
 Q：登录授权模拟器时，若提示华为账号需要实名制认证，请在账号中心检查账号状态。若状态显示"已实名"，请核对相关信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/b9v7U5XvSNa_Kyqi1T_YBg/zh-cn_image_0000002824518945.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/r-HVTrwkR4Gnh5syTIARsA/zh-cn_image_0000002824518945.png)
  
 A：华为账号实名分两种，一个是账号实名认证，即上图展示的状态，还有一个是开发者实名认证。这两种实名认证方式是不一样的，模拟器的登录授权是需要开发者实名认证，请根据[实名认证指导](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-verification-introduction-0000002752607793)进行处理。开发者实名认证后的结果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/tIF1E1b0QIa3rPH_L2pg8A/zh-cn_image_0000002824638945.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/XLKEQakURcyEkiKFVCI-_g/zh-cn_image_0000002824638945.png)
  
 Q：使用浏览器登录华为账号后，如果账号已实名认证但未出现授权的"允许"按钮，界面也未跳转或提示，该如何处理？
  
@@ -300,21 +300,21 @@ A：该问题由浏览器兼容性问题导致。模拟器登录授权已在Chro
 - Windows平台：以Windows 10为例，打开"控制面板 > 程序 > 默认程序 > 设置默认程序"，更改或设置默认浏览器。
 
 - macOS平台：以macOS 15为例，打开系统设置，选择"桌面与程序坞"，再选择"默认网页浏览器"，更改或设置默认浏览器。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/8xTNOvjsTDu6pIBPnr6DGw/zh-cn_image_0000002796158916.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/AJosa02ZRhyj6yqFvI85uQ/zh-cn_image_0000002796158916.png)
  
 
  
 使用Safari浏览器时，点击Safari 浏览器 > 偏好设置>隐私/高级，取消"防止跨站跟踪"和"阻止所有Cookie"设置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/jj4vVS6bRn-lbRV5-jD9wQ/zh-cn_image_0000002795998972.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/VIhZCDRHRNaLYAN9oXz64w/zh-cn_image_0000002795998972.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/vmzF6oWHQ56wVxspjiMYLw/zh-cn_image_0000002824518947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RKtpReMeT36kBA7tfIkzrA/zh-cn_image_0000002824518947.png)
  
 
  
 
 - 在DevEco Studio界面，点击Cancel按钮，然后重新登录授权。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/B14c4rw7RD6mhXDOqe8ODw/zh-cn_image_0000002824638947.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/jbYDMO2ZQPyiT3uMDtCipA/zh-cn_image_0000002824638947.png)
  
 
  
@@ -481,7 +481,7 @@ Q：同一应用在其他平台端和HarmonyOS端分别接入华为账号登录�
 A：接入方案和身份识别方式如下：
  
 
-- 其他平台端应用接入华为帐号服务，参考[其他平台帐号服务开发指南](https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/android-introduction-0000001098842325)。HarmonyOS 5及以上版本应用接入华为账号服务，参考[Account Kit开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-introduction)。
+- 其他平台端应用接入华为账号服务，参考[其他平台账号服务开发指南](https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/android-introduction-0000001098842325)。HarmonyOS 5及以上版本应用接入华为账号服务，参考[Account Kit开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-introduction)。
 
 - 使用UnionID作为跨平台同一身份的标识。UnionID由用户账号和应用开发者账号签名生成，同一开发者账号下的应用无论在哪个平台，同一个华为账号返回的UnionID相同。参考[OpenID和UnionID的格式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-faq-9)。
 

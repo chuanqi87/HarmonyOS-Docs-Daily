@@ -11,7 +11,7 @@
  
 音频渲染流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/LfTHeGDaTkWrNRqoBYdnZA/zh-cn_image_0000002811166832.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8qT9_rTlSVaUne72fpS6wA/en-us_image_0000003600201389.png)
  
 
 - 
@@ -322,7 +322,7 @@ schedule_service/TASK_DETECTION: [audio_detect.cpp (UpdateAudioRecord:76)] Get A
 - 
 针对数据读取异常的情况，可通过可视化PCM dump数据来进行佐证，发现应用给过来的数据有问题。如下图所示PCM音频数据中确实有一段无声：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/bXbQP4oLSTuS22IkCERECA/zh-cn_image_0000002811166832.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/SnZ06TIHSni2L-fSlSOcdw/en-us_image_0000003600201389.png)
   
 
  
@@ -357,7 +357,7 @@ schedule_service/TASK_DETECTION: [audio_detect.cpp (UpdateAudioRecord:76)] Get A
 - 
 同时，可以通过trace日志进一步佐证AudioRenderer实例异常释放（可选操作）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/5e7eYDS1Spyw0CYbf1VArA/zh-cn_image_0000002839206753.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ktK8XbrUTEC2c55p9hHgVg/en-us_image_0000003600081901.png)
   
 
  

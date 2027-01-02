@@ -35,7 +35,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/sHMsdt2tT9WebXhru7baeQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/MPgd8PHVTP-sDdWBJlKMMA/note_3.0-en-us.png) 
  
 开发者可通过阅读[AppFreeze（应用冻屏）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines)了解关于应用冻屏（AppFreeze）问题的检测原理和日志说明。
   
@@ -176,7 +176,7 @@ state=S, utime=741, stime=24, priority=-54, nice=-10, clk=100
  
 证据3：故障栈帧所在的代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/HoSmFD0uSTaO0FHpGXGRtA/zh-cn_image_0000002810391714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Oc3QQTDQRtm1M2dGpj5mBQ/en-us_image_0000003600201762.png)
   
 代码中创建了多个子线程，并且子线程中循环竞争锁资源，导致主线程繁忙。
   
@@ -312,7 +312,7 @@ state=S, utime=570, stime=127, priority=-54, nice=-10, clk=100
  
 证据3：故障栈帧所在的代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/8-iBlu-TSzyWlclEO4A4vQ/zh-cn_image_0000002838551641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/YfPl8zyaTxSEAivZ0moB0Q/en-us_image_0000003600082274.png)
   
 业务中循环调用系统音频服务接口导致主线程繁忙。
   
@@ -466,7 +466,7 @@ state=R, utime=677, stime=57, priority=-54, nice=-10, clk=100
  
 证据3：故障栈帧所在的代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/2nwezXf9TxCObqMUXijvbA/zh-cn_image_0000002810551722.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/gLk8TQQCQnmTX1XbMTcpGw/en-us_image_0000003600142221.png)
   
 业务中循环进行文件读写操作导致主线程繁忙。
   
@@ -598,7 +598,7 @@ state=R, utime=1024, stime=102, priority=-54, nice=-10, clk=100
  
 证据3：故障栈帧关联的代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/0T47AAQ8SMqLEaOqMG0rNA/zh-cn_image_0000002838671659.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Lxuy9AjOQCGAHjAHsoPtkw/en-us_image_0000003600201763.png)
   
 业务中循环刷新Text组件导致主线程繁忙。
   
@@ -720,7 +720,7 @@ state=R, utime=942, stime=23, priority=-54, nice=-10, clk=100
  
 证据3：故障栈帧所在的代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/auxFG3jNQTapRWofEJ4TBQ/zh-cn_image_0000002838671657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CCTfyb6zQuyhcloglFdYfA/en-us_image_0000003600082275.png)
   
 业务中循环处理计算任务导致主线程繁忙。
   
@@ -822,7 +822,7 @@ state=R, utime=1529, stime=92, priority=-54, nice=-10, clk=100
  
 证据2：故障栈帧所在的代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/ilvrt5SXTR-TkkzA9lNCgA/zh-cn_image_0000002810551720.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/XOQB36eZQ4qfjmIAZZlHjw/en-us_image_0000003600142222.png)
   
 业务中循环处理多个不同类型的耗时子任务导致主线程繁忙。
   

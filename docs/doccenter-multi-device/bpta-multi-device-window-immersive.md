@@ -23,7 +23,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/LRxLmxZRQweVzk7fELboVQ/zh-cn_image_0000002810651920.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/wt2yQg6pRs-CaDzN75fHoA/en-us_image_0000003600081553.jpg)
  
 本文将介绍沉浸式原理、实现方案，并提供常见沉浸式页面开发场景下适配问题的解决方案。
  
@@ -83,11 +83,11 @@
 
  | 原始布局（设置backgroundColor()效果）  | 组件设置背景沉浸 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/t9ZxeERkRtGMmshPdWUWBA/zh-cn_image_0000002838651839.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/5H63wpW_T6S6x0U8vAfkSQ/zh-cn_image_0000002838771861.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/KeGEzIKvS625XzOM0tG1Cw/en-us_image_0000003600141500.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/2roAa5iVS_mBm88mM5pEMQ/en-us_image_0000003600200042.gif) 
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ODczzWekRvK66HKBr0ObgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/GtUyl3a4RLqvFSIpXycbDA/note_3.0-en-us.png) 
  
 [backgroundColor()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)：背景颜色限定在安全区内。
   
@@ -105,7 +105,7 @@
 
  | 原始布局  | 组件设置页面沉浸 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/-N-5OKUDQ0im3oSPkQwm7w/zh-cn_image_0000002810491930.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/o3L--Kb6QYm3daGWOqbUvA/zh-cn_image_0000002810651922.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/QAEaFs6eQ62vWLIyjSvxlw/en-us_image_0000003600081554.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/KZWCUu7WSG6D2_czd8IWTA/en-us_image_0000003600141501.jpg) 
   
  
   
@@ -119,11 +119,11 @@
 
  | 原始布局  | 扩展至状态栏和导航条  | 仅扩展至状态栏  | 仅扩展至导航条 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/fM0cOcv3TD2laQ_HQbsaGQ/zh-cn_image_0000002838651841.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/CarkeMurQUOfycJRy2FDAw/zh-cn_image_0000002838771863.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/BR603eVWQw2uGIZC6Q8N_A/zh-cn_image_0000002810491932.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/iiZmHdfKQe6B8gB1ifkQ4Q/zh-cn_image_0000002810651924.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/W3pBsuejRNaT95sJfYA5wA/en-us_image_0000003600200043.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/dNhleNpYTh-_fJMftmunsg/en-us_image_0000003600081555.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/_ISYFL21TNqUW_2vNFeSRw/en-us_image_0000003600141502.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ED-uILEMRH2TdsNCSU0UQg/en-us_image_0000003600200044.png) 
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/fA3X3q64T_qsYUrVIU7jjg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/39X1_JMST6i0iZ9f0A4Uzw/note_3.0-en-us.png) 
  
 
 - 
@@ -215,7 +215,7 @@
 
  | 显示状态栏和导航条  | 隐藏状态栏和导航条 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/1XFR_TenQV6Ds7Ra6eqpmw/zh-cn_image_0000002838651843.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Li0LNOM6Tpuk_LV7SaZ3eA/zh-cn_image_0000002838771865.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/SX3xolLbT4igyzaepUZ9kg/en-us_image_0000003600081556.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/lZX25OnPT9CL_ZpdoQX8wg/en-us_image_0000003600141503.png) 
   
  
  
@@ -227,7 +227,7 @@
 
  | 避让前  | 避让后 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/3Yx6vWt2Q7mkFfHqZrpfxw/zh-cn_image_0000002810491934.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ykccjdTwTjOy3bh16wp6Ww/zh-cn_image_0000002810651926.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ZMgdDubaRQiNAhNpW0Xv4Q/en-us_image_0000003600200045.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/I-_ceMrNREqzXMA_fwSVxw/en-us_image_0000003600081557.png) 
   
  
  
@@ -273,7 +273,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/NUdeOi0dSEiJDoEj25Kjmw/zh-cn_image_0000002838651845.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Lf7oArQFQEyvZdrZGMX0yQ/en-us_image_0000003600141504.jpg)
  
   
 []()[]()
@@ -289,7 +289,7 @@
 
  | 全屏  | 分屏  | 悬浮窗 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iLLqZLdsQ4qRvUaTnYJD8w/zh-cn_image_0000002838771869.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/BJaJFl1CSzuAo6EJTsLHrw/zh-cn_image_0000002810491936.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/W85vWMBmQi-pQXWs2uWWLw/zh-cn_image_0000002810651928.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/1Q8ruvAVTaGvYVgqKYBGEA/en-us_image_0000003600200046.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ytShOAB9RaaElcVqakUsNw/en-us_image_0000003600081558.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/sV2DpN_2TJWYN-KyxO-RRg/en-us_image_0000003600141505.png) 
   
  
  
@@ -418,7 +418,7 @@ Column() {
 
  | 竖屏-挖孔区在顶部  | 横屏-挖孔区在左侧  | 反向竖屏-挖孔区在底部  | 反向横屏-挖孔区在右侧 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/cC8KWOn1RdWhWkG1Fjd20w/zh-cn_image_0000002838651847.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/qankr20CTUCoog9JVYRtCA/zh-cn_image_0000002838771871.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/tfLMzNyYTcufvjIZ_r5dwA/zh-cn_image_0000002810491938.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/CRjTo94YR1-7AYSOloLR7w/zh-cn_image_0000002810651930.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/nPH2uqBvRCWjvmmg55a2Fg/en-us_image_0000003600200047.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/woKl4lKbRmyVdreqFqdoxA/en-us_image_0000003600081559.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/KfV_Jd7pQFGWU1RJZxFjjA/en-us_image_0000003600141506.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/6BUiYj5PTI2D0VgrL3tfBQ/en-us_image_0000003600200048.png) 
   
  
  
@@ -545,7 +545,7 @@ Column() {
 
 自由窗口模式下，需隐藏默认标题栏，保留关闭、最小化、最大化三键区，使页面延伸至原标题栏区域，实现窗口沉浸式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/cfINFSyvT0uJBEQn2bVAQw/zh-cn_image_0000002838651849.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/JNsQLFEKT1SnXeNu3vjqow/en-us_image_0000003600081560.jpg)
  
   
 []()[]()

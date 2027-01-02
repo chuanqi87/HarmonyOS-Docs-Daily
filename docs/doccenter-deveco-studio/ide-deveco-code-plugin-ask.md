@@ -18,10 +18,10 @@
  
 
 - 选择Ask模式。Ask的具体介绍请参考[Agent模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-agent)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/S7eN-KvgSl20fUsfhTysMA/zh-cn_image_0000002838592161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/nZH6m9kSTp6lb9cm5fJQDA/zh-cn_image_0000002839355089.png)
  
 
-- 在对话框中输入问题描述，按Enter或者点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/dqsiUpyZTk20GZNOSf-AHA/zh-cn_image_0000002810432250.png)发送。
+- 在对话框中输入问题描述，按Enter或者点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/yV8xbCE1QQWJIiypx-ycCA/zh-cn_image_0000002821743159.png)发送。
 
 - 等待Agent自主执行，输出整合后的回答。
 
@@ -31,4 +31,4 @@
 
 ArkTS如何实现多线程？
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/PtA2NoB2TNW_ENPF64Dg5g/zh-cn_image_0000002810432248.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/7ItCVv2xT2OnEB641Jomqw/zh-cn_image_0000002811471144.gif)

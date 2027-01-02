@@ -57,7 +57,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 根据设备安全能力，如是否有TEE和安全存储芯片等，将设备安全等级分为SL1、SL2、SL3、SL4和SL5五个等级。例如，智能穿戴设备通常为低安全的SL1设备，手机和平板通常为高安全的设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/bCgBfOD4RhGslSU726H5nQ/zh-cn_image_0000002838552885.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/OOZboLptQbC-hf030qoK0w/en-us_image_0000003600199922.png)
  
 设备从SL1到SL5分级，在完整性保护、加密及数据保护、权限及访问控制、可信执行环境和漏洞防利用这几个维度对应的安全能力要求逐渐提高。
  
@@ -87,7 +87,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
  
  | 个人/敏感数据  | 年龄生辰数据  | 中  | 年龄，出生日期 
  
- | 个人/敏感数据  | 虚拟网络身份标识  | 中  | 华为帐号、宽带帐号、其他网络帐号（电话号码、邮箱） 
+ | 个人/敏感数据  | 虚拟网络身份标识  | 中  | 华为账号、宽带账号、其他网络账号（电话号码、邮箱） 
  
  | 个人/敏感数据  | 一般社会识别标识  | 中  | 姓名 
  
@@ -105,7 +105,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
  
 除了对数据进行内容分类，开发者还需遵守相关法律法规，例如通用数据保护条例（GDPR）和个人信息保护法，以保护用户隐私和数据安全。具体的数据分类图如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BnSNhyP_QheVjye-AC8Zlw/zh-cn_image_0000002838672897.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/rPEDwclRRs6dT3gAIWf65g/en-us_image_0000003600081434.png)
  
 按照个人数据分类分级规范要求，可将数据分为S1、S2、S3、S4四个安全等级。
  
@@ -205,7 +205,7 @@ getEl1Path(): void {
 
  | 分级加密  | 策略 
   
- | el4  | 用户锁定设备后 10 秒钟，解密的数据保护类密钥会被从内存丢弃，此类的所有数据都无法访问，除非用户再次输入密码或使用指纹或面容解锁设备。 
+ | el4  | 用户锁定设备后10秒钟，解密的数据保护类密钥会被从内存丢弃，此类的所有数据都无法访问，除非用户再次输入密码或使用指纹或面容解锁设备。 
  
  | el3  | 用户锁定设备后，如果文件已经被打开，则文件始终可以被继续访问，一旦文件关闭（锁屏），文件将不能被再次访问，除非用户再次输入密码或使用指纹或面容解锁设备。 
  
@@ -239,7 +239,7 @@ getEl1Path(): void {
  
 图1 场景设计图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WKfcXNy6TtS5AaPkyWD_-w/zh-cn_image_0000002810392952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/aDBIPCYhQui7owqKpQPK7Q/en-us_image_0000003600141381.png)
  
   
 []()[]()
@@ -323,7 +323,7 @@ function readFile(filePath: string): string {
     option.length = arrayBuffer.byteLength;
     let readLen = fileIo.readSync(file.fd, arrayBuffer, option);
     let buf = buffer.from(arrayBuffer, 0, readLen);
-    hilog.info(0x0000, 'AppDataSecurity', `The length of of file: ${readLen}`);
+    hilog.info(0x0000, 'AppDataSecurity', `The length of file: ${readLen}`);
     fileIo.closeSync(file);
     return buf.toString();
   } catch (error) {
@@ -499,7 +499,7 @@ async function DecryptData(): Promise<void> {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/cQSoXPvuSM6A9DeZ4OwmPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ibT0fy_IQ-iBE7b5QT4H1A/note_3.0-en-us.png) 
  
 在体检报表中存在敏感数据，因此需要对数据进行二次加密和分级加密。解密过程与加密顺序相反，先读取分级加密的数据，再进行解密。当涉及不同密级的敏感数据时，可以按密级分别封装序列化，避免高密级数据在数据流动过程中泄露到低密级设备中。
   
@@ -519,7 +519,7 @@ async function DecryptData(): Promise<void> {
   
 
 - 
-采用分级数据保护和合适的加密算法规格 ，避免敏感数据泄露。
+采用分级数据保护和合适的加密算法规格，避免敏感数据泄露。
   
 
  

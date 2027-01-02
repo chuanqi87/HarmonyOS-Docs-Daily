@@ -3,7 +3,13 @@
 []()[]()  
 # 意图框架习惯推荐场景
  
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/KgV7mEqZSXCEq0Kh1I_S8A/note_3.0-en-us.png) 
  
+本文章依赖的Intents Kit相关能力仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+  
+
+  
 []()[]()
 #### 概述
 
@@ -33,16 +39,16 @@
 
 以“音乐播放”为例，从意图注册、意图共享以及意图调用三大块介绍意图运行的开发过程。如果应用支持播放功能并且需要实现推荐播放接续，例如音乐、长视频以及课程的播放接续，可以参考本文。首先需要在设置中开启意图框架调试，如下图所示。确保意图框架调试开启且在界面成功展示设备支持测试应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/hTk-uAtoTDqMf5AR-r2B1Q/zh-cn_image_0000002810419494.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/p_D16tKOSqmzbKUnCgG1iA/en-us_image_0000003600141945.png)
  
 开发步骤
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/fNK7158NQ-KtaSDKbdJcSw/zh-cn_image_0000002838579401.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/bQ-_Y75bRsuNdQS24uDKkg/en-us_image_0000003600201487.png)
  
 
 - 
 在应用工程中新增PROJECT_HOME/entry/src/main/resources/base/profile/insight_intent.json文件注册意图，指定意图名称和所属垂域，并且指定一个意图调用逻辑入口。比如在本示例中将调用逻辑放在了EntryAbility下的InsightIntentExecutorImpl文件中。
-  
+    
 ```json
 {
   "insightIntents": [
@@ -78,8 +84,8 @@
   
 
 - 
-新增PROJECT_HOME/entry/src/main/resources/rawfile/config/shareIntent.json文件，定义共享数据。数据体除了意图名、版本和标识前三个公共字段外，必选字段还包括动作模式、当前播放百分比、实体名称和ID、音乐名、logo、歌手以及音乐时长等。以下是“音乐播放”的完整数据。具体意图共享字段含义可参考[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)中的音乐垂类。  
-  
+新增PROJECT_HOME/entry/src/main/resources/rawfile/config/shareIntent.json文件，定义共享数据。数据体除了意图名、版本和标识前三个公共字段外，必选字段还包括动作模式、当前播放百分比、实体名称和ID、音乐名、logo、歌手以及音乐时长等。以下是“音乐播放”的完整数据。具体意图共享字段含义可参考[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)中的音乐垂类。
+    
 ```json
 [
   {
@@ -198,7 +204,7 @@
 - 
 调用[shareIntent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/intents-arkts-api-insightintent#shareintent)接口将意图对象输入到HarmonyOS，用于学习用户的行为规律。成功共享后“小艺建议”会展示对应应用的音乐模板卡片。展示效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/HRhnVwmCQTCdqUgwY3vWKA/zh-cn_image_0000002810579492.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/GfmXslBlR1CCQQc41f8BOQ/en-us_image_0000003600081999.png)
      
 ```TypeScript
 static async shareIntent(context: Context, input: string): Promise<string> {
@@ -233,11 +239,11 @@ static async shareIntent(context: Context, input: string): Promise<string> {
   
  | foreground  | 冷启动  | onCreate->onWindowStageCreate->onExecuteInUIAbilityForegroundMode 
  
- |    | 热启动  | onNewWant->onExecuteInUIAbilityForegroundMode 
+ | foreground  | 热启动  | onNewWant->onExecuteInUIAbilityForegroundMode 
  
  | background  | 冷启动  | onCreate->onExecuteInUIAbilityBackgroundMode 
  
- |    | 热启动  | onExecuteInUIAbilityBackgroundMode 
+ | background  | 热启动  | onExecuteInUIAbilityBackgroundMode 
   
  
   
@@ -329,11 +335,11 @@ private playMusic(param: Record<string, Object>,
   
 如果想删除掉意图，可以调用[deleteIntent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/intents-arkts-api-insightintent#deleteintent)，在注册文件只有一个意图的情况下卡片入口会消失。运行效果如下图所示。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/e6PhxJzITKCqiEBahinQhA/zh-cn_image_0000002838699427.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/bmtj43OwTp2WYoePIlw2aA/en-us_image_0000003600141946.gif)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/d7Q5nur3Qo-JWCr4Hc9Rxw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/w9tvQV1dRlWuXlqfyPC-eQ/note_3.0-en-us.png) 
  
 在真机设备上，小艺建议卡片不会实时刷新。可以通过点击卡片中的服务，重新返回到桌面后，进行卡片刷新。
   

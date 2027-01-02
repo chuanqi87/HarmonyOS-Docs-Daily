@@ -11,7 +11,7 @@
      
 应用所能操作的用户数据，是用户授权和运动健康服务审批通过的数据权限的交集。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/-3KaDMDjRpmEThCTxUzlgA/zh-cn_image_0000002805988636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/HUjbClnHS-KdnWu7fU0YuA/zh-cn_image_0000002838526991.png)
     
     
      []()[]()     

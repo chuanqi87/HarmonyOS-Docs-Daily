@@ -35,4 +35,4 @@ ohpm -v
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/rSz9mFIMQNmBa1oYbBclTA/zh-cn_image_0000002838592141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/zO7l_PffR7ShEc4whvWuNQ/zh-cn_image_0000002821742991.png)

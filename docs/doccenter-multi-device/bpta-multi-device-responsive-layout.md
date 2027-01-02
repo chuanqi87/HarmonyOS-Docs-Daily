@@ -15,11 +15,11 @@
  
 图1 响应式布局示意图1
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/9gGkbO8PT3yYVMWXVkF53A/zh-cn_image_0000002838771935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/4dDzdRTeQNGfy1_8-zZKFg/en-us_image_0000003600141507.png)
  
 图2 响应式布局示意图2
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/GN8hWa7uRza7bX5zCfln_g/zh-cn_image_0000002810492002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/5Sr9hJyDS4S36hmS2MC0IA/en-us_image_0000003600200049.png)
  
 本文将详细介绍实现响应式布局的四种响应式布局能力，帮助开发者实现响应式布局效果。
   
@@ -33,7 +33,7 @@
  
  | [栅格](#栅格)  | 栅格组件将其所在的区域划分为有规律的多列，通过调整不同断点下的栅格组件的参数以及其子组件占据的列数等，实现不同的布局效果。 
  
- | [响应式组件](#响应式组件)  | HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。 
+ | [响应式组件](#响应式组件)  | HarmonyOS提供的一些组件支持响应式布局，例如：Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。 
   
  
  
@@ -113,9 +113,9 @@
  
 图3 HarmonyOS常用设备断点区间表
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/1xVmURPgRTaDJsKUtRFdAQ/zh-cn_image_0000002810651994.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/827wpmcaQU6QvGw4DMRDHQ/en-us_image_0000003600081561.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/DEZVeUjrQ7a3u0uk8BPZ3g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ke8RV3s5TfmaKIdsXkTxag/note_3.0-en-us.png) 
  
 
 - 
@@ -127,7 +127,7 @@
   
 
 - 
-部分手机、小折叠屏机型横屏/反向横屏时横向断点会落入lg，如Pura70 Pro/Ultra、Pocket 2 系列、nova Flip/Filp S和Mate 70 Air等机型。横向断点根据设备实际窗口宽度（vp）进行取值，开发者可参考说明1及横向断点定义进行验证。
+部分手机、小折叠屏机型横屏/反向横屏时横向断点会落入lg，如Pura70 Pro/Ultra、Pocket 2系列、nova Flip/Filp S和Mate 70 Air等机型。横向断点根据设备实际窗口宽度（vp）进行取值，开发者可参考说明1及横向断点定义进行验证。
   
 
 - 
@@ -200,7 +200,7 @@
 
 - 
 横竖屏或折叠状态切换时，窗口的横纵向断点刷新，断点环境变量将同步更新。
-  
+ 
 断点环境变量具体使用方式请参考@Env：环境变量[使用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-env-system-property#使用场景)。环境变量初始化流程请参考[@Env初始化流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-env-system-property#env初始化流程)。
   
 
@@ -298,9 +298,9 @@ onWindowStageCreate(windowStage: window.WindowStage): void {
 
   windowStage.loadContent('pages/Index', (err) => {
     // ...
-    this.windowUtil!.setUIContext();
-    this.windowUtil!.setImmersiveType(ImmersiveType.IMMERSIVE);
-    this.windowUtil!.updateWindowInfo();
+    this.windowUtil?.setUIContext();
+    this.windowUtil?.setImmersiveType(ImmersiveType.IMMERSIVE);
+    this.windowUtil?.updateWindowInfo();
   });
 }
 ```
@@ -370,11 +370,11 @@ export struct GridView {
 
  | sm  | md  | lg 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/F1H_zNOiTS2_jJvg5Yq0Hw/zh-cn_image_0000002838651913.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/qbQtrMQGTvWMAtlAnauu0A/zh-cn_image_0000002838771937.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/YYzXbjjVSbOnh46oIFGqqA/zh-cn_image_0000002810492004.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/m1TJTMdyTguTGfzDb3wBlA/en-us_image_0000003600141508.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zgj_Qb3RTFip1zo-zZHg4w/en-us_image_0000003600200050.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/A98NhZPTSMqmJvpT-KrYng/en-us_image_0000003600081562.png) 
   
  
  
-在实际应用开发中，可能不会涉及到全部的横向断点。开发者可以根据应用的实际需求，灵活选用并整理工具类，为响应式布局的属性赋值。例如，如果应用仅需适配手机、双折叠和平板设备，可以设计工具类 “WidthBreakpointType”，覆盖三个横向断点下的成员变量，从而实现具体的响应式布局。
+在实际应用开发中，可能不会涉及到全部的横向断点。开发者可以根据应用的实际需求，灵活选用并整理工具类，为响应式布局的属性赋值。例如，如果应用仅需适配手机、双折叠和平板设备，可以设计工具类“WidthBreakpointType”，覆盖三个横向断点下的成员变量，从而实现具体的响应式布局。
  
 ```TypeScript
 export class WidthBreakpointType<T> {
@@ -432,7 +432,7 @@ Text('Test')
 
  | 窗口类型  | 横向窗口  | 类方形窗口 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/EYPWNF0ZQbiwhfljKmro3A/zh-cn_image_0000002838651913.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/7RtwMWeNQQ-ja54ZfVxywQ/zh-cn_image_0000002810651996.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/dLcOZ49xQqaFByys1bYpYA/en-us_image_0000003600141508.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/5F8zs0YqQMGfD-gKflE-1g/en-us_image_0000003600141509.png) 
  
  | 判断条件  | 纵向断点为sm或窗口高宽比小于0.8  | 纵向断点为md或窗口高宽比在[0.8, 1.2)之间 
   
@@ -455,7 +455,7 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
  
 为了提供独特的用户体验，类方形小窗口设计为独特布局。常见场景为手机上下1:1分屏或小方形屏（如Pura X的外屏），可使用横向断点为sm，纵向断点为md进行区分，示意图如下。更多详情和示例代码请参考[阔折叠/阔直板应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-purax-guide)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/yV-xoypASMS4grsJA31HxQ/zh-cn_image_0000002838651915.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/oUDeGPyFSamrhTBgl_j1Kg/en-us_image_0000003600200051.png)
  
 其他特殊场景
  
@@ -463,7 +463,7 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
  
 本章节以视频类应用的全屏播放页为例。在手机横屏时，不支持旋转；在双折叠展开态和平板竖屏时，支持旋转。由于这三种场景的横向断点都在md范围内，无法区分，因此需要结合横向断点和纵向断点进行区分，以兼容多种设备的全屏播放窗口旋转方案。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/KhB3k1XuSDWhyLJm2Hh34g/zh-cn_image_0000002838771939.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/6ajlkwF5RP-kLwfy8DJmeg/en-us_image_0000003600081563.jpg)
  
 
 - 
@@ -475,11 +475,11 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
  
 图4 手机效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/AjCaOa0gSGqaoM1K_Qridg/zh-cn_image_0000002810492006.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BL91jbslRsy3NUAOrF4Q7A/en-us_image_0000003600141510.jpg)
   
 图5 双折叠屏（X系列）半折态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-2WA3clkQdGwAsS5HGKaeA/zh-cn_image_0000002810651998.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/e-K3Or6VTE6cuRODS1cb6w/en-us_image_0000003600200052.jpg)
   
 反例：
     
@@ -522,7 +522,7 @@ if (this.isFullScreen) {
 - 
 手机与双折叠屏（X系列）折叠态横屏时的横向断点为md，纵向断点为sm，此时如果退出全屏播放，则竖屏展示布局。将窗口显示方向设置为PORTRAIT。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/eTtDTm3pTLWwM_6Zc9MUQw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/MWZTO82yRyWHpnwmN7Rr_w/note_3.0-en-us.png) 
   
 本案例未覆盖部分手机（如Pocket 2、Pura 70Pro）横屏时横向断点落入lg的情况。
   
@@ -562,7 +562,6 @@ private onFullScreenChange(): void {
     }
   }
 }
- }
 ```
   
 
@@ -587,7 +586,7 @@ private onFullScreenChange(): void {
 
  | sm  | md  | lg 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/68a1oMGzTkacOgeFLCbnvA/zh-cn_image_0000002838651917.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/7ll2X2LcRg60x8yWbbuZuQ/zh-cn_image_0000002838771941.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/4jwFR08qRd2Dl2QfUJiuPQ/zh-cn_image_0000002810492008.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Zy1X0xpuTuKPGrhkEeBU1A/en-us_image_0000003600081564.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/e0yYyNKjSueGKvLYuThhDg/en-us_image_0000003600141511.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Luop5FHKQC6ueH9giLq6Cw/en-us_image_0000003600200053.jpg) 
   
  
  
@@ -785,13 +784,13 @@ HarmonyOS的栅格系统采用了12列设计，因为12可以被2、3、4、6整
   
 
 - 
-自动换行和自适应：栅格布局可以完成一对多布局的自动换行和自适应。当页面元素的数量超出了一行或一列的容量时，它们会自动换到下一行或下一列，并且在不同的设备上自适应排版，使得页面布局更加灵活和适应性强。
+自动换行和适应性：栅格布局可以完成一对多布局的自动换行和适应性。当页面元素的数量超出了一行或一列的容量时，它们会自动换到下一行或下一列，并且在不同的设备上适应性排版，使得页面布局更加灵活和适应性强。
   
 
  
 图6 栅格示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ifDzQzyQTh-LCCC0Qs9cHA/zh-cn_image_0000002810652000.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/DwT9gdmWTMCkujVdUADAFw/en-us_image_0000003600081565.png)
  
 栅格的样式由Margin、Gutter、Columns三个属性决定。
  
@@ -859,11 +858,11 @@ Gutter： 24vp
 
  | sm断点  | md断点 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/9mgAJ2UURDavI8ylrPKfjw/zh-cn_image_0000002838651919.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/DutGF1nJQZSbU93Yne50Lw/zh-cn_image_0000002838771943.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Z0njDCyMRkSpEZxHbtpr-g/en-us_image_0000003600141512.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/PMI2gx_NSrSaUVXite8JaQ/en-us_image_0000003600200054.jpg) 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/OY3eSCHQRc6GTCESGrTkvA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/PYHaccsxTGesvgNfKfu97Q/note_3.0-en-us.png) 
  
 
 - 
@@ -893,7 +892,7 @@ ArkUI在API version 9对栅格组件做了重构，推出了新的栅格组件[G
 - 
 栅格组件支持开发者修改断点的取值范围，除了默认的四个断点，还支持开发者启用xl和xxl两个额外的断点。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Hd4K5JTyR0eoHqVPon_MqA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/DBqZ1NlbST2fQF4EYQbSIg/note_3.0-en-us.png) 
  
 断点并非越多越好，通常每个断点都需要开发者“精心适配”以达到最佳显示效果。
   
@@ -907,7 +906,7 @@ ArkUI在API version 9对栅格组件做了重构，推出了新的栅格组件[G
  
 图片左下角显示了当前设备屏幕的尺寸（即应用窗口尺寸），可以看到随着窗口尺寸发生变化，栅格的断点也相应发生了改变（为了便于理解，下图中将设备的DPI设置为160，此时1vp=1px）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/GCPNe0qLSMCmOxRqcgCcHA/zh-cn_image_0000002810492010.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8l4J2L2aTEO_zrtsThACQQ/en-us_image_0000003600081566.gif)
  
 ```TypeScript
 @Entry
@@ -1045,7 +1044,7 @@ margin区域在栅格组件的边界外，padding区域在栅格组件的边界�
 
  | sm  | md  | lg 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/T2beiVKMRfO7iP7g6NUNhg/zh-cn_image_0000002810652002.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/hgZcgnY0Rx-neH2dMvqUig/zh-cn_image_0000002838651921.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/QaU8OLitSgSpayPtoHjtOg/zh-cn_image_0000002838771945.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/WNxRJZYSTL2pb9_b4xOGJw/en-us_image_0000003600141513.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/GFjcjH2LTkqgyWim7mkJfg/en-us_image_0000003600200055.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/nQhLY3JDQTimgPwg6VjGzg/en-us_image_0000003600081567.jpg) 
   
  
  
@@ -1088,7 +1087,7 @@ struct GridRowSample3 {
  
 通过通用属性margin或者padding，均可以控制栅格组件与其父容器左右两侧的距离，但padding区域计算在栅格组件内而margin区域计算在栅格组件外。此外，借助onBreakpointChange事件，还可以改变不同断点下margin或padding值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/jYvDmu29T96kdpiK39Isvg/zh-cn_image_0000002810492012.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NRHLjfVITI6lvS3dNsdxEw/en-us_image_0000003600141514.png)
  
 ```TypeScript
 @Entry
@@ -1190,7 +1189,7 @@ struct GridRowSample4 {
 
  | sm  | md  | lg 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/KDIo-PwyTASlvPrlYuyoLw/zh-cn_image_0000002810652004.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LGL-eZ6CTfeb1O4mNe9uyg/zh-cn_image_0000002838651923.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Ewbi0smFSFmKSZIjNtgLOQ/zh-cn_image_0000002838771947.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/JQoX6AhoToSWFmbPawtR5g/en-us_image_0000003600200056.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/eeO60NLpSIWtFRiLAmnwfg/en-us_image_0000003600081568.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/SVn_6isHQbSHjE1aHpDhMA/en-us_image_0000003600141515.jpg) 
   
  
  
@@ -1234,7 +1233,7 @@ struct GridRowSample5 {
 
  | sm  | md  | lg 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/oMEZqUFkR2qDIsryHIkCbw/zh-cn_image_0000002810492014.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/VZS9zZm5QV2kKKqHAHnT_A/zh-cn_image_0000002810652006.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/557GjGazREO75qTj8JLPFw/zh-cn_image_0000002838651925.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/L8FifduRRoycLBiSigcuDw/en-us_image_0000003600200057.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pnumtznZStSuaHVyxJ-uvw/en-us_image_0000003600081569.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/aQQWTM9kRTyWPTAQsweevw/en-us_image_0000003600141516.jpg) 
   
  
  
@@ -1281,7 +1280,7 @@ struct GridRowSample6 {
 
  | sm  | md  | lg 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/2Ovcun9zS5CRgXnHyb6Pug/zh-cn_image_0000002838771949.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/OrXj1hXXQQmbBHvq1EsnMw/zh-cn_image_0000002810492016.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sjUiiL9jTs-SdBG_1Y4QAw/zh-cn_image_0000002810652008.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/HttJWwgwRYaOwa4OMooURg/en-us_image_0000003600200058.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/A7YDpPJ_Qj2kLR7YqfNhMg/en-us_image_0000003600081570.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/G_f14n4MTA6IKIKKB0D3sg/en-us_image_0000003600141517.jpg) 
   
  
  
@@ -1328,7 +1327,7 @@ struct GridRowSample7 {
 
  | sm  | md  | lg 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/T0Ohg8Z-SVWj-yVuSOGmpQ/zh-cn_image_0000002838651927.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/BJOKBNPzSCu8oBpvA7VDsw/zh-cn_image_0000002838771951.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GYbufkTNQsmdSmqsuAiuxA/zh-cn_image_0000002810492018.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/NHNRhHcgTpiKw4Et4EYalw/en-us_image_0000003600200059.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/LmcOLqLDTPSjgXQONWsY8Q/en-us_image_0000003600081571.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/MPTtw1oaT2SujQy8_eGStw/en-us_image_0000003600141518.jpg) 
   
  
  
@@ -1381,7 +1380,7 @@ struct GridRowSample8 {
 
  | sm  | md  | lg 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mQ3pJP95TFmqFfRVeb4vGA/zh-cn_image_0000002810652010.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/NaYnMCT-Se2sqXJSF50wDA/zh-cn_image_0000002838651929.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/YOpyxJdrR7uqxigdCZfgQQ/zh-cn_image_0000002838771953.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/0zoQH7LbTLSXOZZx6detEQ/en-us_image_0000003600200060.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qjB9cdbeSDePD2bOEpBkWA/en-us_image_0000003600081572.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/XBVZAWlUSrGqYzflYS1eVQ/en-us_image_0000003600141519.jpg) 
   
  
  
@@ -1430,9 +1429,9 @@ struct GridRowSample9 {
 []()[]()
 #### 响应式组件
 
-HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。
+HarmonyOS提供的一些组件支持响应式布局，例如：Tabs、Swiper、Grid、List、GridRow，通过断点设置可以实现不同的展示效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/LfXleBnUTrCNByXN5GUgOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/pa8fgsXrSVCONe0wEO1M1g/note_3.0-en-us.png) 
  
 响应式组件的实现原理与开发步骤，可参考[组件布局场景](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-component-layout)。
   
@@ -1442,7 +1441,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 []()[]()
 #### 响应式布局样式
 
-当基本的自适应布局无法满足多终端上屏幕的体验要求时，我们需要针对不同终端的屏幕特点进行响应式的布局。常见的响应式布局样式有：分栏布局、重复布局、挪移布局和缩进布局。
+当基本的适应性布局无法满足多终端上屏幕的体验要求时，我们需要针对不同终端的屏幕特点进行响应式的布局。常见的响应式布局样式有：分栏布局、重复布局、挪移布局和缩进布局。
  
   
 []()[]()
@@ -1452,7 +1451,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
  
 当横向vp大于等于600vp时，显示分栏布局。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/F_ByODdiQN6mAmBYKGetPA/zh-cn_image_0000002810492020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ZZSJw1wnR26XpzJYBMmUTQ/en-us_image_0000003600200061.png)
  
   
 []()[]()
@@ -1462,7 +1461,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
  
 重复布局适用于对宽高比敏感的图片和组合内容，当内容放大以后导致原图放大超过150%的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/hMQ457MnQDaULdYFOmzYwA/zh-cn_image_0000002810652012.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/PGHO0eBGQRGqfvoPeQ5F1Q/en-us_image_0000003600081573.png)
  
   
 []()[]()
@@ -1470,11 +1469,11 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 利用屏幕的宽度优势，将原先的上下布局切换成左右布局。
  
-挪移布局适用于横竖屏切换，以及类似的宽高比明显变化 (大于 200%) ，同时希望保证内容完整的场景。
+挪移布局适用于横竖屏切换，以及类似的宽高比明显变化（大于200%），同时希望保证内容完整的场景。
  
 例如上下布局的插画和文字，横屏后左右布局。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/kmL9x5EvSzadD4XZGoKI4g/zh-cn_image_0000002838651931.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/bL2n37jXRl-Xtk0_sFzlRA/en-us_image_0000003600141520.png)
  
   
 []()[]()
@@ -1484,11 +1483,11 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
  
 缩进布局适用于纯段落文本/上图下段落文本/卡片的布局结构的场景，在其对应的栅格规格下，缩进的规则占用栅格数量进行布局。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/hHegiQTbSuumlHLiyvk2Ew/zh-cn_image_0000002838771955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/WvvbLDPTQGOSWpT_3eYJyw/en-us_image_0000003600200062.png)
  
 当栅格为8 columns或12 columns时可以使用6 columns和8 columns的缩进布局。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/VmuUu38IRwi9lnXDZ5KSuw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/tEUtp_17S-meFDRr-YB_-Q/note_3.0-en-us.png) 
  
 关于响应式布局样式的UX设计，可参考[响应式布局方法](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449)。
   
@@ -1582,7 +1581,7 @@ vp具体计算公式为：vp = px/(DPI/160)
  
 [VP](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#vp10)（虚拟像素单位）：vp，屏幕密度相关像素，根据屏幕像素密度转换为屏幕物理像素，当数值不带单位时，默认单位vp。vp与px的比例与屏幕像素密度有关。
  
-[FP](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#fp10)（字体像素单位）：fp，字体像素大小默认情况下与vp相同，即默认情况下1fp = 1vp。如果用户在设置中选择了更大的字体，字体的实际显示大小就会在vp的基础上乘以scale系数，即 1fp = 1vp * scale。
+[FP](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#fp10)（字体像素单位）：fp，字体像素大小默认情况下与vp相同，即默认情况下1fp = 1vp。如果用户在设置中选择了更大的字体，字体的实际显示大小就会在vp的基础上乘以scale系数，即1fp = 1vp * scale。
  
 常见像素单位之间的转换请参考[vp2px()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#vp2px12)/[px2vp()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#px2vp12)/[fp2px()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#fp2px12)/[px2fp()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#px2fp12)/[lpx2px()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#lpx2px12)/[px2lpx()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#px2lpx12)等接口。
  

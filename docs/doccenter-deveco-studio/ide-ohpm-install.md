@@ -16,7 +16,7 @@ ohpm install [options] <har file>
 alias: i
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/gXrnicKWSuG56TF_hlRjYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/JBUI8R9JRWazF1QA9mPYJA/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -137,7 +137,7 @@ ohpm install ./package.har
 #### [h2]no-save
 
 
-- 默认值：true
+- 默认值：false
 
 - 类型：boolean
 
@@ -422,7 +422,7 @@ ohpm install @ohos/lottie
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zqzH6vlCR1u_gohV4dToWQ/zh-cn_image_0000002810432260.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fIsM_WNaTn-a6fEzkLtjcA/zh-cn_image_0000002821743865.png)
  
  
 []()[]()
@@ -489,6 +489,6 @@ ohpm install指定target_path时依赖配置优先级说明：
  
 4、overrides中的依赖版本优先级高于<target_path>/moduleName/oh-package.json5中对应的依赖版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/MsZwY2obTq27ZqLSoWFmsQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Jo7vk2INSc6VhVgySQqSaA/caution_3.0-zh-cn.png) 
 
 仅当<target_path>/dependencyMap.json5中targetName的值不为空且不等于'default'时，<project_root>/moduleName目录下生成的lock文件名才会变更为：oh-package-targetName-lock.json5。

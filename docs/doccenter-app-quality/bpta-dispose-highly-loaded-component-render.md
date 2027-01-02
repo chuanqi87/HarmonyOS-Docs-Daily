@@ -21,7 +21,7 @@
 
 单帧内绘制多个特点各不相同的组件时，会同时创建数量较多的Graphics Pipelines，引发后续整个Flush阶段的耗时延长，从而导致单帧耗时超长。对于这种单帧内组件负载重、加载数据多和绘制耗时长的问题场景，开发者可以根据实际的业务逻辑、应用页面布局和数据量，提前计算规划出需要通过多少帧完成加载以及每帧具体加载的数据。应用页面实际加载绘制的时候，结合页面的布局，使用帧回调监听修改状态变量或补充数据到数据结构等方式，对每一帧需要处理的渲染数据进行计算和设置，保证每一帧内只处理提前设置好的数据。通过预先设置的帧回调监听，组件加载时可直接基于状态变量或数据结构实现分帧加载。这样就达到了原本在一帧中加载的数据分到多帧加载的目的，有效减少了首帧的耗时，避免首帧卡顿现象的出现。如下图所示，将一帧数据拆分到三帧示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/fDfBKT4QRqWoN5tkyNy31Q/zh-cn_image_0000002810392108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/F9jx1jCwRMSShVQwbZM4Dg/en-us_image_0000003600082098.png)
  
   
 []()[]()
@@ -45,7 +45,7 @@ If[更新机制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabili
  
 具体操作流程如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/IYgdwvfXT8OzuKhYWtGTrA/zh-cn_image_0000002810392104.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/KG-xV1WWQb2hI25GC0WaHA/en-us_image_0000003600142045.png)
  
   
 []()[]()
@@ -53,7 +53,7 @@ If[更新机制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabili
 
 由于业务需求，从当前页面进入一个新页面时，会有转场动画播放，并且在动画首帧中加载新页面所需要的数据。如果数据量较多，那么动画首帧的响应时延就会变长，导致后面动画帧延迟播放的情况。从一个页面到新页面转场流程图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/pSW8v8poR_SJmT-Ua5tB4A/zh-cn_image_0000002810552118.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/gmEzdBW8RP24fxkmwBvOfQ/en-us_image_0000003600201587.png)
  
   
 []()[]()
@@ -65,11 +65,11 @@ If[更新机制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabili
  
 转场场景效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/VQEnQ9e3SJKyrD1lXlhiow/zh-cn_image_0000002838552033.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/I4y8eamXTz2ukB6xpXkRmA/en-us_image_0000003600082099.gif)
  
 在分帧前会在转场动画的首帧将层叠组件和列表可见区域与缓存区域的数据全部加载，而分帧后在首帧加载层叠组件和列表前两项的数据，在第二帧加载缓存区域的列表数据。分帧前后示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/0r-uNBztT9Ov6KMQOrEpKA/zh-cn_image_0000002810392098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/MVgzIU1lRkWTIMGkLaU2IQ/en-us_image_0000003600142046.png)
  
   
 []()[]()
@@ -101,9 +101,9 @@ export struct TransitionScene {
  
 这段代码里，在组件即将出现时回调aboutToAppear()接口，将数据放入productData中，并通过瀑布流加载。编译运行后，可以通过Trace图看到，转场动画的首帧耗时21ms左右，这是因为在点击进入页面时将数据全部放入瀑布流，在235970帧中需要计算每个子组件的尺寸，导致了响应时间增长。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/7X347xKdThibVW1O49IkBQ/zh-cn_image_0000002810552114.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/TTar2h9bQGef75RBEbwE7A/en-us_image_0000003600201588.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FsFWehqiRkG-pJMVke3AlA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/uSwsgB_eTU2mo2LrtLJygw/note_3.0-en-us.png) 
  
 
 - 
@@ -132,81 +132,45 @@ Trace图帧分析详情请参考：[Frame分析](https://developer.huawei.com/co
 在aboutToAppear()接口中添加displaySync的帧回调，并将数据拆分进行加载。
  
 ```typescript
-@Entry
-@Component
-struct TransitionScene {
-  @State currentIndex: number = 0;
-  private readonly LIST_SPACE: number = 10;
-  private readonly FRAME_60: number = 60;
-  private readonly FRAME_120: number = 120;
-  private readonly SWIPER_CACHE: number = 2;
-  private readonly HORIZONTAL_LIST_CACHE: number = 2;
-  private swiperDataSource: SwiperDataSource = new SwiperDataSource();
-  private midListDataSource: MidListDataSource = new MidListDataSource();
-  private productDetailSource: ProductDetailSource = new ProductDetailSource();
-  private displaySync: displaySync.DisplaySync | undefined = undefined;
-  private frame: number = 1;
+ aboutToAppear(): void {
+   this.swiperDataSource.getProductData();
+   this.midListDataSource.getProductData();
 
-  aboutToAppear(): void {
-    this.swiperDataSource.getProductData();
-    this.midListDataSource.getProductData();
+   // Creating a DisplaySync Object
+   this.displaySync = displaySync.create();
 
-    // Creating a DisplaySync Object
-    this.displaySync = displaySync.create();
+   // Set the expected frame rate
+   let range: ExpectedFrameRateRange = {
+     expected: this.FRAME_120,
+     min: this.FRAME_60,
+     max: this.FRAME_120
+   };
+   this.displaySync.setExpectedFrameRateRange(range);
 
-    // Set the expected frame rate
-    let range: ExpectedFrameRateRange = {
-      expected: this.FRAME_120,
-      min: this.FRAME_60,
-      max: this.FRAME_120
-    };
-    this.displaySync.setExpectedFrameRateRange(range);
-
-    // Add Frame Callback
-    this.displaySync.on('frame', () => {
-      if (this.frame === 1) {
-        hiTraceMeter.startTrace('firstFrame', 1);
-        this.productDetailSource.getProductData(0, 2);
-        this.frame += 1;
-        hiTraceMeter.finishTrace('firstFrame', 1);
-      } else if (this.frame === 2) {
-        hiTraceMeter.startTrace('secondFrame', 2);
-        this.productDetailSource.getProductData(2, 10);
-        hiTraceMeter.finishTrace('secondFrame', 2);
-        this.frame += 1;
-        this.displaySync?.stop();
-      }
-    });
-
-    // Enable frame callback listening
-    this.displaySync.start();
-  }
-
-  aboutToDisappear(): void {
-    if (this.displaySync) {
-      this.displaySync.stop();
-      this.displaySync.off('frame');
-      this.displaySync = undefined;
+   // Add Frame Callback
+   this.displaySync.on('frame', () => {
+     if (this.frame === 1) {
+       hiTraceMeter.startTrace('firstFrame', 1);
+       this.productDetailSource.getProductData(0, 2);
+       this.frame += 1;
+       hiTraceMeter.finishTrace('firstFrame', 1);
+     } else if (this.frame === 2) {
+       hiTraceMeter.startTrace('secondFrame', 2);
+       this.productDetailSource.getProductData(2, 10);
+       hiTraceMeter.finishTrace('secondFrame', 2);
+       this.frame += 1;
+       this.displaySync?.stop();
     }
-  }
+   });
 
-  build() {
-    Column() {
-      Search({ placeholder: $r('app.string.search_title') })
-      this.typeSwiper();
-      this.typeList();
-      this.typeWaterFlow();
-    }
-    .padding({
-      left: 16,
-      right: 16
-    })
-  }
+   // Enable frame callback listening
+   this.displaySync.start();
+ }
 ```
  
 在这段代码中，aboutToAppear()接口中并没有一次性加载全部数据，而是将数据拆分，在帧回调中分成2次进行加载，编译运行后，通过Trace图可以看到，动画首帧的耗时是12ms。相较于优化前的代码，不再是首帧占据大量的时间，而是将耗时分摊到了后面的动画帧中。当数据量更大时，可以将数据进行更多次拆分，将不会直接出现在屏幕上的数据放到第二帧或者第三帧中进行加载，降低首帧的响应时延。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/oarw5w4rTTS-WMCJN_Ri3A/zh-cn_image_0000002838672047.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/aSQRtoBuRyCjCc1Fcei9JQ/en-us_image_0000003600082100.png)
  
 对使用分帧前后进行分析，得到的数据如下表所示：
  
@@ -240,11 +204,11 @@ struct TransitionScene {
  
 滑动场景效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/lYFjQI5CThiBrpWzEa47iw/zh-cn_image_0000002838552039.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ce0NcyrtR6iDks7lD3yPUg/en-us_image_0000003600142047.gif)
  
 分帧前后示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Bh67Rop7R-OPk1nRu_RIxA/zh-cn_image_0000002810392094.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/u7FPPVB2TrWDjM3ksZzcUA/en-us_image_0000003600201589.png)
  
   
 []()[]()
@@ -284,7 +248,7 @@ export struct DateItemView {
  
 在上面的代码中，通过组件复用，在ItemView的aboutToReuse()接口中，将一个月的数据直接设置到状态变量monthItem中，这样下面的Flex就会收到状态变量变更的消息通知，从而刷新组件中的数据。编译运行后，进入日历页面，然后滑动列表到最底端，分析下图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/er7w2kQWRdeG06zRyaa4nw/zh-cn_image_0000002810552106.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/oF8DTTxKRQSLNWAjfQkS7g/en-us_image_0000003600082101.png)
  
 
 - 
@@ -381,13 +345,13 @@ aboutToReuse(params: Record<string, Object>): void {
  
 结合代码可以看到，在211620中放入了5天的日期数据，由于前一帧（211619）只是设置了2条数据，并且只有1条会更新，所以这一帧的绘制时间也不会超时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/cHLv3PseRp6Zn8GyPKfaZQ/zh-cn_image_0000002810552110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/E53ZxsT1QFm3ib23uoYJrA/en-us_image_0000003600142048.png)
  
 和前一帧（211620）一样，此帧（211621）中更新了5天的日期数据，并且会重新测量上一帧中更新数据的5个Text组件尺寸（标记1），而其余的组件由于数据并没有变动，所以测量被略过了（标记2）。
  
 后面的帧是类似的，每次只会放入5天的数据，并且更新上一帧中设置的数据所关联的Text组件。由于每次更新的组件数量较少，每帧基本上都能在规定的时间内（1秒120帧，即8ms一帧）绘制完成，所以延长帧就会较少。这样不论列表中数据多还是少，都不会引起掉帧现象的发生。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/JPMf4_XqSsyF8DBVnZzrNw/zh-cn_image_0000002838672051.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/NymhP7g2RzSKD8EpkF87Ew/en-us_image_0000003600201590.png)
  
 表2 使用分帧前后对比
   

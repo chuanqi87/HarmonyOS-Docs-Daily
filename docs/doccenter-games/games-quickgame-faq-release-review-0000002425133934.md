@@ -39,15 +39,15 @@
      
 在提交游戏时，出现如下提示信息：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/XgRgVEKKQWG0Ou1LTcc-Iw/zh-cn_image_0000002425135210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qf8J4hcAShSlclpQioZEJQ/zh-cn_image_0000002425135210.png)
      
 返回应用信息又出现如下提示信息：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/AAeGd-LzQvGkkeK8FfgQnA/zh-cn_image_0000002425295078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/bZXeKf8eTEOhg12ZPwWPNw/zh-cn_image_0000002425295078.png)
      
 一般对已有应用进行升级时，会出现此类问题。这是由于后台未能读取历史版本的“兼容设备”信息，所以进入应用信息页面，重新修改“兼容设备”信息后，再次保存，然后就能顺利提交了。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/VElDy8kHT0GOgBs470ytKQ/zh-cn_image_0000002458813789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RjLid7ajSPas5gj3klyuzw/zh-cn_image_0000002458813789.png)
     
     
      []()[]()     
@@ -65,7 +65,7 @@
 - 点击“分发 > 应用上架 > 版本信息”下需要查看的版本信息，查看审核意见。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/jASfmSwLSD-Diogsglgz9g/zh-cn_image_0000002458773933.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/CTU2c1LlTFCXCfMcG-3SRw/zh-cn_image_0000002458773933.png)
     
     
      []()[]()     
@@ -109,15 +109,15 @@
      
       
 - 设计一个过渡场景，添加相应的label标签，写上对应的内容，如下图：       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/heE0a3QQSUO1n-CqpsrdHw/zh-cn_image_0000002425135222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jA_aZeW4TSWvS1vUOReZ_g/zh-cn_image_0000002425135222.png)
 
       
 - 根据游戏本身的设计宽高，来选择等高还是等宽，适配所有机型。如下图是选择等高适配，在设计尺寸的宽高比与手机宽高比不同时，除了需要设置文本水平居中外，有时还需要缩小字体来适配不同宽高比的手机。       
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/7mf3H77vTVSDLsYHZoGDNQ/zh-cn_image_0000002425295086.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/dhxgq80VSACW4DDI2ZKZRQ/zh-cn_image_0000002425295086.png)
 
       
 - 除了上述步骤，有些元素还需要在对应的元素节点上添加 Widget 组件，使其相对于父容器（一般是canvas）间隔多少像素或者百分比。       
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/uKu32hl5TiGe9OJeVBSbgQ/zh-cn_image_0000002458813797.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Tp6bIi4vQ9-qpgDUk0reQw/zh-cn_image_0000002458813797.png)
 
       
 - 布局设计完成后，在该过渡场景上添加定时器方法，展示2s~3s后跳转下一个场景。       
@@ -269,7 +269,7 @@
      
 请登录HarmonyOS 开发者中心提交申请时，根据游戏实际情况在“应用内资费”区域勾选对应的应用内资费类型。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/npbsUGjtRHSBxgNzTSLUVw/zh-cn_image_0000002425135230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/uO2ed7uxT_ak2ECAPQU-cw/zh-cn_image_0000002425135230.png)
     
     
      []()[]()     
@@ -463,7 +463,7 @@ cancel: function() {
 ```screen
 gamelogin() {
   console.log("Sign-in");
-  qg.gameLoginWithReal({
+  qg.gameLogin({
     forceLogin: 1,
     appid: applicationID,
     success: function (data) {

@@ -9,12 +9,12 @@
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击“应用管理”。
 
-- 在左上角的应用列表中选择对应应用/元服务。
+- 在左上角的应用列表中选择对应HarmonyOS应用/元服务。
 
 - 左侧导航栏选择“质量和运维 > APMS >故障指标”，进入故障指标主界面
 
 - 选择“应用终止”页签，进入应用终止页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/K9OkaanaTta1EF63xBCzWw/zh-cn_image_0000002748529157.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Ye4r1z_lTdS1TdZh-scQ_w/zh-cn_image_0000002845249431.png)
  
 以下为应用终止指标图表对应的筛选条件说明：
   
@@ -36,6 +36,12 @@
 系统版本
    | 
 应用运行的系统版本
+  
+ 
+ | 
+设备类型
+   | 
+设备类型，例如：phone
   
  
  | 
@@ -94,7 +100,7 @@ ROM版本
  
 
 - 点击右下角“展开”按钮可以展开全部的条件筛选区，点击“收起”按钮则将条件筛选区折叠为两行。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yHtQnzzwR8u08i3r-76LrA/zh-cn_image_0000002718929330.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/uwtPTExqQZqc0vD0FmhHBA/zh-cn_image_0000002817249676.png)
  
 
  
@@ -103,13 +109,13 @@ ROM版本
 
 应用终止趋势分析呈现应用终止数据随时间的变化情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/yQdbVgzbTLayCoV6O0Toxw/zh-cn_image_0000002719089258.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/vSFGaJxoSN63-EwhfIBoKQ/zh-cn_image_0000002817089718.png)
  
 
-- 点击左上角的“应用终止率”、“应用终止次数”、“应用终止设备数”按钮，可以切换应用终止数据的指标计算方式。
+- 点击左上角的“应用终止率”、“应用终止次数”、“应用终止设备数”、“设备总数”按钮，可以切换应用终止数据的指标计算方式。
 
 - 点击右上角的“↓”按钮，可以下载当前趋势图表的指标数据。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/DIl47df0RbClnl_VfSIIwg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/f-Z0A0LtRLi8iSwlS7BH6w/note_3.0-zh-cn.png) 
 
 指标统计方式：
 
@@ -118,6 +124,8 @@ ROM版本
 - 应用终止次数：因系统管控而导致的前台PROCESS_KILL次数。
 
 - 应用终止次设备数：应用终止次数基于设备标识符（系统升级会重置）去重得到。
+
+- 设备总数：所有设备数量。
 
  
  
@@ -129,15 +137,15 @@ ROM版本
 []()[]()
 #### 版本对比
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/A6rasBcNTAW8t52A1q7kJg/zh-cn_image_0000002748529155.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/uFK80ZSPTqi-OhpaE8Kgfw/zh-cn_image_0000002845209417.png)
  
 
 - 趋势图表默认开启版本对比功能，使用该功能可以对比当前版本与对比版本间的崩溃趋势变化。鼠标悬停在趋势图上时，会展示当前位置的对应时间段的对比数据与优劣化百分比。
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/YX8hNy5QTNGLT_XP0w5Gcw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/FbqBq0FeQUOgC6FeIBgZrg/note_3.0-zh-cn.png) 
 
 当前版本为筛选区指定的应用版本，若筛选区未选择，则为全部版本。
+ 
+
  
 
  
@@ -153,12 +161,20 @@ ROM版本
 
 应用终止维度分析呈现应用终止数据与应用版本等维度的集中分布关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/spPdTUJeRlCCt2KlKRMdAA/zh-cn_image_0000002718929334.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/PX9IErENQ0OMwttPHaZ8rg/zh-cn_image_0000002845249433.png)
  
 
 - 维度分布图表默认展示应用终止的“发生次数”在“应用版本”、“系统版本”、“设备型号”三个维度上的Top5分布情况，展示对应维度值与占比。
 
 - 切换右上角下拉筛选可以更新维度分布的计算依据，支持“发生次数”与“影响设备数”。
+
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/gCMhFnjATp2-xxoqZ4eWmA/note_3.0-zh-cn.png) 
+
+发生次数占比：当前应用版本/系统版本/设备型号的应用终止发生次数占总应用终止次数的占比。
+ 
+影响设备数占比：当前应用版本/系统版本/设备型号的设备数占总设备数的占比。
+ 
 
  
  
@@ -167,7 +183,7 @@ ROM版本
 
 应用终止分布呈现应用终止数据与应用终止原因（图中为应用终止原因说明）的集中分布关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Rbrj5ZL_TPqHp6zfcYyKDA/zh-cn_image_0000002718929332.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/G8eRJuBLQ86BTZQ90eIlDQ/zh-cn_image_0000002817249680.png)
  
 
 - 应用终止分布图表默认展示应用终止的“发生次数”在“应用终止原因”上的分布情况，展示对应的应用终止次数与占比。左侧饼图展示Top 10应用终止原因，右侧表格展示全部应用终止原因。
@@ -175,6 +191,6 @@ ROM版本
 - 切换右上角下拉筛选可以更新应用终止分布的计算依据，支持“发生次数”与“影响设备数”。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/7T0vIZegTYml5TLsMsOpbg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/prV1JyK4Ra6yTTM48Oi_Zw/note_3.0-zh-cn.png) 
 
 关于应用终止常见原因，请参见“[App Killed（应用终止）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appkilled-guidelines)”。

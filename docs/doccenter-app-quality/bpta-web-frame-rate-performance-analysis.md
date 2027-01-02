@@ -15,7 +15,7 @@
 []()[]()
 #### Web滑动渲染流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/CQc19hdxSras_xZeeS21cA/zh-cn_image_0000002838552545.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/aDwUzJxwQ7GqJLMXqfwjsw/en-us_image_0000003600201547.png)
  
 ArkWeb（HarmonyOS的Web引擎，负责Web页面的渲染、JS执行与交互处理）子泳道聚合了Web相关线程的trace信息，通过分析Web渲染过程关键函数的trace点，可以分析出每一帧的执行流程，图为[异步渲染模式（默认）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-render-mode#异步渲染模式默认)下ArkWeb滑动过程中的渲染流程图，其聚合的Web线程信息如下：
  
@@ -59,7 +59,7 @@ Web应用Render线程：以Render结尾的线程，主要用于图形渲染任�
 []()[]()
 #### Web滑动丢帧分析方法
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ftyMsYBTQbeEXRw4nR90yw/zh-cn_image_0000002810392614.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/ip1_2U1LQcWwx7eLICYnYQ/en-us_image_0000003600082059.png)
  
 
 - 
@@ -99,7 +99,7 @@ InputRouterImpl::FilterAndSendWebInputEvent | type=GestureScrollEnd代表终点�
  
 RenderWidgetHostInputEventRouter::DispatchTouchscreenGestureEvent | type=GestureFlingStart代表抛滑起始点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/NccLKdxYShSms58jJ0aI5Q/zh-cn_image_0000002838672555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/qP_UiioeQ6ecjrPK6_D1Xg/en-us_image_0000003600142006.png)
  
   
 []()[]()
@@ -107,7 +107,7 @@ RenderWidgetHostInputEventRouter::DispatchTouchscreenGestureEvent | type=Gesture
 
 Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当VSyncGenerator生成RS信号时，若RosenWeb泳道标识的buffer个数为0，则说明发生丢帧；有缓存时则不视为丢帧。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/mHmjhZwPT5q64HcawWsh9g/zh-cn_image_0000002810392604.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/E5dbpWvyQeKjqJaiE2It9w/en-us_image_0000003600201548.png)
  
   
 []()[]()
@@ -139,7 +139,7 @@ Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当
   
 问题trace
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/fsW-Tg8DROOV7KM6k_eWXQ/zh-cn_image_0000002810552626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/PiRiuwt6QWyT-WJ_0TU8lw/en-us_image_0000003600082060.png)
   
 根因分析
   
@@ -165,7 +165,7 @@ d. 下一个Vsync信号下发时，RosenWeb = 0，图形侧无法获取buffer进
   
 问题trace
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/hPnlZScRTCa9cibtk7tQeQ/zh-cn_image_0000002810392620.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/301RJnM-Rl-0ymWH5nDFDg/en-us_image_0000003600142007.png)
   
 根因分析
   
@@ -193,7 +193,7 @@ JSView: ExecuteRerender（ArkUI中执行组件重渲染的函数，在应用主�
   
 问题trace
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/2eA936blRTmQpk4xBJoPhg/zh-cn_image_0000002838672553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/a5_1Nka2QXClAjsRB_KtIA/en-us_image_0000003600201549.png)
   
 根因分析
   
@@ -223,7 +223,7 @@ ExecuteJSs（ArkUI中执行JS回调的函数，在应用主线程上运行）长
   
 问题trace
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/iLkAB933SIiWJfZfYdGLog/zh-cn_image_0000002810552620.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QFhDGJr5STadtUP9a8yBzQ/en-us_image_0000003600082061.png)
   
 根因分析：
   
@@ -249,7 +249,7 @@ b. 尝试使用异步方式处理耗时逻辑。
   
 问题trace
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/PTCXEF-bTgWTwHVGFF2cmQ/zh-cn_image_0000002810552624.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ENlU2TOIQsG8mF1vELZltQ/en-us_image_0000003600142008.png)
   
 根因分析：
   
@@ -279,11 +279,11 @@ c. 下一个Vsync信号下发时，RosenWeb = 0，图形侧无法获取buffer进
   
 图1
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/qCdQo_S1TVivCUnSUxt-OQ/zh-cn_image_0000002810392618.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/73uqpm_BTouZ_LPbpSYODw/en-us_image_0000003600201550.png)
   
 问题trace
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/aF35aBBQTKWr7PB0AnxbfQ/zh-cn_image_0000002810392608.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/-QP4iAZMSVOZQAkG9spcQQ/en-us_image_0000003600082062.png)
   
 根因分析
   
@@ -309,7 +309,7 @@ b. 有复杂3D渲染动效不支持页面上下滑动有复杂3D渲染动效的�
   
 问题trace
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/0SkWcyiIR06x7ySf2Mdflg/zh-cn_image_0000002838552547.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/QDdZRIG_TbWXtOvA1slhog/en-us_image_0000003600142009.png)
   
 根因分析
   

@@ -100,7 +100,7 @@ ArkTS崩溃日志中的其他字段及含义，详见[日志规格](https://deve
 []()[]()
 #### [h2]案例分析
 
-案例一： ArkTS侧空值访问
+案例一：ArkTS侧空值访问
  
 问题日志
  
@@ -181,7 +181,7 @@ public updateGestureValue(screenWidth: number, recentScale: number,
 }
 ```
  
-案例二： 对象被混淆后导致报错
+案例二：对象被混淆后导致报错
  
 在官方文档的混淆问题场景中，由于开启混淆导致"Cannot read property <property-name> of undefined"错误案例详见[典型报错案例及解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-questions#典型报错案例及解决方案)。
  
@@ -282,7 +282,7 @@ Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映�
 []()[]()
 #### [h2]案例分析
 
-案例一： 非空断言失效：访问null对象的属性
+案例一：非空断言失效：访问null对象的属性
  
 问题日志
  
@@ -549,7 +549,7 @@ ArkTS崩溃日志中的关键字段及含义，可查看[日志规格](https://d
 []()[]()
 #### [h2]案例分析
 
-案例一： number类型误调字符串方法
+案例一：number类型误调字符串方法
  
 问题日志
  
@@ -892,7 +892,7 @@ struct Index {
  
 修复方法
  
-修复的核心思路是在调用Object.getOwnPropertyNames()前增加防御性检查，确保userInfo已有效初始化。具体实现为：在getPropertyNames()方法开头判断this.userInfo是否为undefined或null，若是则返回一个占位提示字符串（如Data not loaded），避免将无效值传入原生API，从而保证仅在数据存在时才获取属性名列表并拼接返回。这种处理不仅解决了崩溃问题，还提升了用户体验------在数据加载完成前显示友好提示，而非空白或报错。此外，若未来数据来源可能为其他假值（如空对象），也可按需扩展判断逻辑，但当前场景下针对undefined和null的检查已足够。
+修复的核心思路是在调用Object.getOwnPropertyNames()前增加防御性检查，确保userInfo已有效初始化。具体实现为：在getPropertyNames()方法开头判断this.userInfo是否为undefined或null，若是则返回一个占位提示字符串（如Data not loaded），避免将无效值传入原生API，从而保证仅在数据存在时才获取属性名列表并拼接返回。这种处理不仅解决了崩溃问题，还提升了用户体验——在数据加载完成前显示友好提示，而非空白或报错。此外，若未来数据来源可能为其他假值（如空对象），也可按需扩展判断逻辑，但当前场景下针对undefined和null的检查已足够。
  
 ```typescript
 getPropertyNames(): string {
@@ -1114,7 +1114,7 @@ static napi_value GetValue(napi_env env, napi_callback_info info) { return objVa
 
 - 追踪objValues的赋值，发现Add()函数将其赋值为一个新建数组。
 
-- 查看Add()函数，发现函数内实现是先打开HandleScope创建jsArray，然后关闭HandleScope，此时JsArray句柄对应的JavaScript对象引用计数减少，可能被垃圾回收，但全局变量objValues仍然保存着该句柄值（实际已悬空）。
+- 查看Add()函数，发现函数内实现是先打开HandleScope创建jsArray，然后关闭HandleScope，此时jsArray句柄对应的JavaScript对象引用计数减少，可能被垃圾回收，但全局变量objValues仍然保存着该句柄值（实际已悬空）。
 
 - ArkTS侧在调用Add()后立即调用ArkTools.hintGC()强制触发垃圾回收，垃圾回收器回收jsArray对象。此时objValues彻底成为悬空指针。
 
@@ -1279,7 +1279,7 @@ Error message:Unexpected XXX Text in JSON at position XXX, XXX
 
 - 结构字符保留：以下字符保持原样，不做脱敏：{ } [ ] " : , \r \t \n 空格符。
 
-- 非结构字符脱敏：其余字符按"保留一位、脱敏一位"的方式从左到右交替处理。首个非结构字符保留原文，后续第2、4、6......个非结构字符替换为*。
+- 非结构字符脱敏：其余字符按"保留一位、脱敏一位"的方式从左到右交替处理。首个非结构字符保留原文，后续第2、4、6……个非结构字符替换为*。
 
   
   
@@ -1304,7 +1304,7 @@ ArkTS崩溃日志中的其他字段及含义，可查看[日志规格](https://d
 []()[]()
 #### [h2]案例分析
 
-案例一： Unexpected end Text in JSON（JSON字符串提前结束）
+案例一：Unexpected end Text in JSON（JSON字符串提前结束）
  
 问题日志
  
@@ -1340,7 +1340,7 @@ let str1 = "{\"name\":\"value\",\"age\":21}";
 JSON.parse(str1)
 ```
  
-案例二： 对象被混淆后导致报错
+案例二：对象被混淆后导致报错
  
 问题日志
  
@@ -1456,7 +1456,7 @@ let parsed = JSON.parse(str);
 []()[]()
 #### [h2]根因描述
 
-Stack Overflow（栈溢出）是指程序运行时，调用栈（Call Stack）所使用的内存空间超出了系统为该线程分配的栈容量上限，导致程序崩溃的异常现象。在ArkTS开发中，该异常通常表现为Error message: Stack overflow!
+Stack overflow（栈溢出）是指程序运行时，调用栈（Call Stack）所使用的内存空间超出了系统为该线程分配的栈容量上限，导致程序崩溃的异常现象。在ArkTS开发中，该异常通常表现为Error message: Stack overflow!
  
   
 []()[]()
@@ -1858,7 +1858,7 @@ Release构建的应用包安装后，JS异常栈缺少与源码行号的映射�
 []()[]()
 #### [h2]案例分析
 
-案例一： .js文件中直接调用class构造函数缺少new
+案例一：.js文件中直接调用class构造函数缺少new
  
 问题日志
  
@@ -2078,7 +2078,7 @@ Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映�
 []()[]()
 #### [h2]案例分析
 
-案例一： 登录表单向空数组越界下标写入属性
+案例一：登录表单向空数组越界下标写入属性
  
 问题日志
  
@@ -2357,7 +2357,7 @@ Release构建的应用包安装后，JS异常栈缺少与源码行号的映射�
 []()[]()
 #### [h2]案例分析
 
-案例一： 模块重构后类名变更，导入方未同步更新
+案例一：模块重构后类名变更，导入方未同步更新
  
 问题日志
  

@@ -45,7 +45,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
  
 图1 时间-像素映射示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GULYz8o-SlycNYiUs1Ot1A/zh-cn_image_0000002839126755.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/FVl4V_nCSMeL216_TmpvAw/en-us_image_0000003600201398.png)
  
   
 []()[]()
@@ -73,7 +73,7 @@ leftTime：表示画布最左侧边缘对应的实际时间戳（毫秒）。
   
 时间轴根据画布大小、缩放比例动态调整显示的时间范围，同时始终以中心点为视觉锚点，确保交互的连贯性。
     
-````TypeScript
+```TypeScript
 // Number of small divisions visible
 const scaleNum = Math.floor(viewWidth / this.intervalWidth) + 2;
  
@@ -83,7 +83,7 @@ const middleLineDuration = (viewWidth / 2) * (TimeMsUnit.TEN_MINUTE / this.inter
  
 // Time at the far left edge
 this.leftTime = this._currentTime - middleLineDuration;
-````
+```
   
 
   
@@ -91,7 +91,7 @@ this.leftTime = this._currentTime - middleLineDuration;
   
    以10分钟为最小单位生成刻度，在小时模式（MODE_HOUR）下，每60分钟绘制一次大刻度及时间文本；在分钟模式（MODE_MINUTE）下，将10分钟划分为10个细分刻度，因此循环10次绘制刻度线。drawTickLine()方法用于绘制大、小刻度，drawTimeText()方法用于绘制大刻度对应的时间文本。
        
-````TypeScript
+```TypeScript
 // Find the first tick (aligned to 10 minutes)
 let minuteNum = Math.floor(this.leftTime / TimeMsUnit.TEN_MINUTE);
 let xPosition =
@@ -122,16 +122,13 @@ for (let i = 0; i < scaleNum; i++) {
   }
   minuteNum++;
 }
-````
+```
   
  1.2 中间指示线绘制
   
- 中间线是时间轴上的当前时间标记，固定在画布中央，用于标识当前选中或播放的时间点。
-  
-````screen
-<!-- @[draw_middleLine](https://gitcode.com/HarmonyOS_Samples/timebar/blob/master/time_bar/src/main/ets/components/TimeBarView.ets) -->
-
-``` TypeScript
+中间线是时间轴上的当前时间标记，固定在画布中央，用于标识当前选中或播放的时间点。
+    
+```TypeScript
 /** Draw middle indicator line at canvas center. */
 private drawMiddleLine() {
   this.context.beginPath();
@@ -142,7 +139,6 @@ private drawMiddleLine() {
   this.context.stroke();
 }
 ```
-````
   
  1.3 视频区域绘制
  
@@ -158,7 +154,7 @@ private drawMiddleLine() {
 - 
 预渲染规则：使用[OffscreenCanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-offscreencanvasrenderingcontext2d)构造离屏Canvas画布对象offPaint，按1vp等于1分钟的比例绘制所有视频片段，调用offPaint.getPixelMap()方法生成videoPixelMap像素图。
     
-````TypeScript
+```TypeScript
 // Offscreen canvas (height uses current view height option)
 const offSettings: RenderingContextSettings = new RenderingContextSettings(false);
 const offCanvas: OffscreenCanvas = new OffscreenCanvas(videoAreaWidth, this.timeBarOption.height);
@@ -183,7 +179,7 @@ segArr.forEach((recordSegment) => {
 });
   
 const data = offPaint.getPixelMap(0, 0, videoAreaWidth, this.timeBarOption.height);
-````
+```
   
 
   
@@ -191,7 +187,7 @@ const data = offPaint.getPixelMap(0, 0, videoAreaWidth, this.timeBarOption.heigh
   
   缩放时，通过矩阵变换（缩放）将预渲染图适配当前画布比例，避免重复绘制。
       
-````TypeScript
+```TypeScript
 // Disable smoothing to keep crisp edges on narrow color bars
 this.context.imageSmoothingEnabled = false;
   
@@ -207,7 +203,7 @@ this.context.save();
 this.context.scale(videoZoomSize, 1);
 this.context.drawImage(this.videoPixelMap, bitmapLeftBase, 0);
 this.context.restore();
-````
+```
   
 
 - 
@@ -229,7 +225,7 @@ this.context.restore();
   
 将有效位移（effectiveDelta）通过刻度密度（intervalWidth）属性转换为时间偏移量，更新时间轴当前时间（_currentTime属性），同步至TimeBarModel组件控制器，供外部获取。调用scheduleRedraw()方法，延迟绘制至下一帧，减少频繁绘制引起的性能消耗，确保滑动过程的视觉流畅性。
     
-````TypeScript
+```TypeScript
 // Capture raw delta for accumulation.
 const rawDelta = event.offsetX - this._touchDownPosition;
 this._touchDownPosition = event.offsetX;
@@ -252,7 +248,7 @@ this.model.currentTime = this._currentTime;
 // Redraw and notify
 this.scheduleRedraw(); // Defer redraw to next frame for smoother visuals.
 this._onTimeBarMoveListener?.onMoveScaleCallback(this._currentTime, PlayStatus.PLAYING);
-````
+```
   
 
 - 
@@ -282,9 +278,9 @@ this._onTimeBarMoveListener?.onMoveScaleCallback(this._currentTime, PlayStatus.P
   
 图2 缩放时间轴示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/CRBfeElRTdaR_K94PlOhqQ/zh-cn_image_0000002811166846.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/TSHMbG7sQByhjaJm6Rhr2w/en-us_image_0000003600081910.png)
     
-````TypeScript
+```TypeScript
 // Update per-division width
 if (this.zoomSize > 1) {
   this.intervalWidth += 10;
@@ -304,7 +300,7 @@ if (this.intervalWidth < 60) {
   this.divisorMode = ScaleMode.MODE_MINUTE;
   this.intervalWidth = 180;
 }
-````
+```
   
 
 - 
@@ -316,7 +312,7 @@ if (this.intervalWidth < 60) {
 - 
 timeRange：当外部传入录像片段时，自动对timeRange排序并计算有效时间边界（minTime/maxTime），确保时间轴仅显示有录像的时段。
      
-````TypeScript
+```TypeScript
 set timeRange(segments: RecordSegment[]) {
   if (!segments || segments.length === 0) {
     this._timeRange = [];
@@ -342,13 +338,13 @@ set timeRange(segments: RecordSegment[]) {
   // Notify external listeners of the data change
   this.notifyDataChange('timeRange');
 }
-````
+```
   
 
 - 
 currentTime：通过getter和setter机制实现双向同步，既接收外部视频播放进度的更新，也在时间轴滑动时将最新时间输出给外部。
      
-````TypeScript
+```TypeScript
 set currentTime(time: number) {
   if (!Number.isFinite(time) || time <= 0) {
     return;
@@ -362,17 +358,17 @@ set currentTime(time: number) {
   this._currentTime = clampedTime;
   this.notifyDataChange('currentTime');
 }
-````
+```
   
 
 - 
 数据变更通知：通过onDataChange()回调，监听timeRange和currentTime的变化，简化了开发者调用。
      
-````TypeScript
+```TypeScript
 private notifyDataChange(type: 'timeRange' | 'currentTime') {
   this._onDataChange && this._onDataChange(type);
 }
-````
+```
   
 
   
@@ -392,7 +388,7 @@ TimeBarView时间轴与视频播放联动，滑动时间轴可快速定位至目
  
 图3 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Ms2-QmhURVaYwfHRU1MbKw/zh-cn_image_0000002839206767.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xzW8IfyaTJKyoqOAcM73cA/en-us_image_0000003600141857.gif)
  
   
 []()[]()
@@ -404,7 +400,7 @@ TimeBarView时间轴与视频播放联动，滑动时间轴可快速定位至目
  
 创建TimeBarModel实例作为数据载体，实例对象viewModel通过组件参数传入TimeBarView时间轴组件，即可渲染基本的时间轴。核心代码如下：
     
-````TypeScript
+```TypeScript
 import {
   TimeBarView,
   TimeBarModel,
@@ -434,9 +430,9 @@ struct TimeBarVideoLinkage {
     .title($r('app.string.route_title2'))
   }
 }
-````
+```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/xl7OcitpTxSg95sYvpL7Bg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/yewaGsATQna8vG3kffscdA/note_3.0-en-us.png) 
   
 TimeBarView组件属性参考：[TimeBarView接口信息](https://gitcode.com/harmonyos_samples/timebar#具体实现)。
   
@@ -448,7 +444,7 @@ TimeBarView组件属性参考：[TimeBarView接口信息](https://gitcode.com/ha
  
 开发者处理视频片段，生成RecordSegment类型的集合。通过viewModel对象的timeRange属性传递给组件，在时间轴上即可绘制视频区域。核心代码如下：
     
-````TypeScript
+```TypeScript
 async getTimeInfoFromVideo() {
   if (this.videosInfo.length === 0) {
     try {
@@ -475,9 +471,9 @@ async getTimeInfoFromVideo() {
   });
   this.viewModel.timeRange = fileInfoList;
 }
-````
+```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/IR1ewL1BTAaCE5rRsiK1XA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/2wkCdACgQXqRpKIUK8-oQg/note_3.0-en-us.png) 
   
 可向TimeBarView组件传递videoAreaOption属性，以修改时间区域的背景色及在时间轴垂直方向的位置；传递timeScaleOption属性，以修改时间轴刻度的长度、颜色及对齐方式。
   
@@ -489,7 +485,7 @@ async getTimeInfoFromVideo() {
  
 在onContextReady()回调中，获取TimeBarView实例并绑定setTimeBarMoveListener()方法，监听时间轴滑动事件，实时同步当前选中时间（curTime）与操作状态（timeBarStatus）。核心代码如下：
     
-````TypeScript
+```TypeScript
 private handleContextReady = (_ctx: CanvasRenderingContext2D, component: TimeBarView) => {
   this.timeBarRef = component;
   this.timeBarRef.setTimeBarMoveListener({
@@ -499,18 +495,18 @@ private handleContextReady = (_ctx: CanvasRenderingContext2D, component: TimeBar
     }
   })
 }
-````
+```
     
-````TypeScript
+```TypeScript
 Column() {
   TimeBarView({
     model: this.viewModel,
     onContextReady: this.handleContextReady
   })
 }
-````
+```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/JxPcQxpUTNWjI631_vDIiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Jy8tqsoPQ7imtOExiIr6XQ/note_3.0-en-us.png) 
   
 onMoveScaleCallback()回调会在时间轴开始滑动（START）、滑动过程中（PLAYING）、松手后（STOP）触发，curTime为时间轴中间线对应的绝对时间戳，是视频跳转的核心依据。
   
@@ -533,65 +529,57 @@ onMoveScaleCallback()回调会在时间轴开始滑动（START）、滑动过程
  4.1 计算目标视频位置（时间映射与边界处理）
   
   从时间轴拖动的currentTime（选中时间）出发，通过“时间偏移计算→片段定位→进度校正”，确定视频需跳转的目标进度。核心代码如下：
-  
-````screen
-   <!-- @[postion](https://gitcode.com/HarmonyOS_Samples/timebar/blob/master/entry/src/main/ets/components/VideoView.ets) -->
+     
+```TypeScript
+const totalTimelineMs = this.totalTimelineMs || 0;
+const rawOffset = (this.curTime ?? this.initialTime) - this.initialTime; // relative offset (ms)
+const clampedOffset = clamp(rawOffset, 0, totalTimelineMs);
 
-   ``` TypeScript
-   const totalTimelineMs = this.totalTimelineMs || 0;
-   const rawOffset = (this.curTime ?? this.initialTime) - this.initialTime; // relative offset (ms)
-   const clampedOffset = clamp(rawOffset, 0, totalTimelineMs);
-   
-   // Resolve segment index (including gaps) and derive target segment window
-   const info = findSegmentIndexByTimeline(this.timelineOffsets ?? [], this.videosInfo, clampedOffset);
-   const prevIndex = this.curIndex;
-   const nextIndex = info.index !== -1 ? info.index : prevIndex;
-   
-   // Start time and duration of the target segment
-   const segStartMs = this.timelineOffsets?.[nextIndex] ?? 0;
-   const segDurMs = Number(this.videosInfo[nextIndex]?.duration) || 0;
-   
-   // Whether dragged to the "absolute end"
-   const playEnd = (nextIndex === this.videosInfo.length - 1) && (clampedOffset === totalTimelineMs);
-   
-   // Compute the preview/target progress inside the segment (seconds)
-   const videoProgressSec = this.computeProgressSeconds(clampedOffset, segStartMs, segDurMs, info, playEnd);
-   
-   const prevSrc = this.videoSrcArray[prevIndex] ?? '';
-   const nextSrc = this.videoSrcArray[nextIndex] ?? '';
-   const indexChanged = nextIndex !== prevIndex;
-   const willReload = indexChanged && nextSrc !== prevSrc;
-   
-   // Decide whether player source must reload (URL change) and apply index switch side-effects
-   this.decideAndApplyIndexChange(indexChanged, willReload, nextIndex, segStartMs);
-   ```
-````
+// Resolve segment index (including gaps) and derive target segment window
+const info = findSegmentIndexByTimeline(this.timelineOffsets ?? [], this.videosInfo, clampedOffset);
+const prevIndex = this.curIndex;
+const nextIndex = info.index !== -1 ? info.index : prevIndex;
+
+// Start time and duration of the target segment
+const segStartMs = this.timelineOffsets?.[nextIndex] ?? 0;
+const segDurMs = Number(this.videosInfo[nextIndex]?.duration) || 0;
+
+// Whether dragged to the "absolute end"
+const playEnd = (nextIndex === this.videosInfo.length - 1) && (clampedOffset === totalTimelineMs);
+
+// Compute the preview/target progress inside the segment (seconds)
+const videoProgressSec = this.computeProgressSeconds(clampedOffset, segStartMs, segDurMs, info, playEnd);
+
+const prevSrc = this.videoSrcArray[prevIndex] ?? '';
+const nextSrc = this.videoSrcArray[nextIndex] ?? '';
+const indexChanged = nextIndex !== prevIndex;
+const willReload = indexChanged && nextSrc !== prevSrc;
+
+// Decide whether player source must reload (URL change) and apply index switch side-effects
+this.decideAndApplyIndexChange(indexChanged, willReload, nextIndex, segStartMs);
+```
   
  4.2 执行视频跳转与播放控制
   
-````screen
- 根据视频进度属性（目标进度）videoProgressSec，结合视频加载状态执行跳转，并控制播放行为。核心代码如下：
+  根据视频进度属性（目标进度）videoProgressSec，结合视频加载状态执行跳转，并控制播放行为。核心代码如下：
+     
+```TypeScript
+private performSeek(videoProgressSec: number, willReload: boolean) {
+  if (willReload) {
+    // Source will reload: cache and let onPrepared execute precise seek
+    this.pendingSeekSec = videoProgressSec;
+    return;
+  }
 
-   <!-- @[performSeek](https://gitcode.com/HarmonyOS_Samples/timebar/blob/master/entry/src/main/ets/components/VideoView.ets) -->
-
-   ``` TypeScript
-   private performSeek(videoProgressSec: number, willReload: boolean) {
-     if (willReload) {
-       // Source will reload: cache and let onPrepared execute precise seek
-       this.pendingSeekSec = videoProgressSec;
-       return;
-     }
-   
-     // No reload (or no segment change): attempt immediate precise seek
-     if (this.durationTime === 0) {
-       // Duration is not available yet: still cache the seek
-       this.pendingSeekSec = videoProgressSec;
-     } else {
-       this.controller.setCurrentTime(videoProgressSec, SeekMode.Accurate);
-     }
-   }
-   ```
-````
+  // No reload (or no segment change): attempt immediate precise seek
+  if (this.durationTime === 0) {
+    // Duration is not available yet: still cache the seek
+    this.pendingSeekSec = videoProgressSec;
+  } else {
+    this.controller.setCurrentTime(videoProgressSec, SeekMode.Accurate);
+  }
+}
+```
   
 
  
@@ -605,12 +593,12 @@ onMoveScaleCallback()回调会在时间轴开始滑动（START）、滑动过程
 
 在Canvas画布进行缩放操作时，尤其是在处理手势缩放时，可能会出现画面闪烁的问题。这是由于缩放操作导致画布上的图形重新计算和绘制，引起视觉上的闪烁效果。为减少这种现象，可采取以下方法：设置临界点，在手势捏合持续回调中，不是每次移动都重新绘制图形，而是设定特定条件，当满足这些条件时才重新绘制。例如，可检查手势移动的距离，当移动超过特定阈值时才更新画面。
  
-````TypeScript
+```TypeScript
 if (Math.abs(offsetX - this.lastOffsetX) < 0.5 && Math.abs(offsetY - this.lastOffsetY) < 0.5) {
     return;
 }
 this.lastOffsetX = offsetX;
-````
+```
  
 此段代码表示仅当X轴与Y轴的位移均超过0.5时，才更新画布，从而减少不必要的重绘。
  

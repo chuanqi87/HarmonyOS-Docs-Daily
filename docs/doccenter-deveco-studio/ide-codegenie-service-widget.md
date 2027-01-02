@@ -77,11 +77,11 @@ HarmonyOS官网提供的四种卡片尺寸：1*2（微卡片）、2*2（小卡�
 - 在输入框左下角的下拉框选择Service Widget。DevEco Studio 6.0.1 Beta1版本新增。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/qnQhAzr0RKStnQdvdQZnkA/zh-cn_image_0000002810431790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hUbfDQAASuySWC1tC-w_VQ/zh-cn_image_0000002792862918.png)
  
 
 - 需求描述完成后，可以根据提示信息进一步细化卡片尺寸、用途、展示元素等，以及预览卡片效果图。生成效果示例：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Yzo6RM4kTiGBrq2Q7bXaPw/zh-cn_image_0000002838591705.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/owMD_VvVSBC_sAeQSlP0Dg/zh-cn_image_0000002821742823.gif)
  
 
  
@@ -90,7 +90,7 @@ HarmonyOS官网提供的四种卡片尺寸：1*2（微卡片）、2*2（小卡�
 #### 万能卡片保存
 
 
-- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/rSvVFh8RRiWFr-zVRCfiNw/zh-cn_image_0000002838591707.png)，可查看生成卡片的UI代码、配置信息和下载静态资源文件。
+- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/nVS5YZT4Q3--eU-YevLkxQ/zh-cn_image_0000002793022878.png)，可查看生成卡片的UI代码、配置信息和下载静态资源文件。
 
 - 保存卡片工程有两种方式：
 方式一：使用代码/配置查看窗口的“复制”、“插入”或“创建文件”等按钮，手动保存卡片代码和配置信息。
@@ -99,11 +99,11 @@ HarmonyOS官网提供的四种卡片尺寸：1*2（微卡片）、2*2（小卡�
  
 流程示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/gPxm8L9SQeaQIURtSvp3LA/zh-cn_image_0000002810431794.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Qh8FX2m6QjyG5o5dQM22Tw/zh-cn_image_0000002821742815.gif)
  
 工程保存完成后，工程中会新增如下卡片相关文件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/vWIXjdBARMagsAfxSESpXg/zh-cn_image_0000002810431788.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pLahR2B5RU6WeIe3GGjB-A/zh-cn_image_0000002792862908.png)
  
 
  
@@ -125,7 +125,7 @@ HarmonyOS官网提供的四种卡片尺寸：1*2（微卡片）、2*2（小卡�
 
 在module > src > main > ets 路径下， formcommon目录用于存放生成卡片的逻辑代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/LN4-ZaT7Qky6Mi5rQO2aSQ/zh-cn_image_0000002810431792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Z5ljiILjRUiL3WaotyOXGQ/zh-cn_image_0000002821822823.png)
  
 
 - formsetting：存放用户可配置的文件。
@@ -145,7 +145,7 @@ HarmonyOS官网提供的四种卡片尺寸：1*2（微卡片）、2*2（小卡�
 - UserSettings.ets：可以自定义卡片刷新时从URL获取数据的规则、数据解析规则、message内容刷新规则。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/SlTA9kfLRxyXgPKeK7DaYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Ecli7MdJTMSQRvW6sa4LcA/note_3.0-zh-cn.png) 
 
 如需使用网络请求方式刷新卡片页面，需在EntryFormAbility.ets文件中将FormDbUpdate的接口注释掉，并将启用FormHttpUpdate接口。
  
@@ -163,14 +163,14 @@ HarmonyOS官网提供的四种卡片尺寸：1*2（微卡片）、2*2（小卡�
 []()[]()
 #### [h2]自定义配置卡片事件
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/hpPs8SVaTziGoRDD51VZBg/zh-cn_image_0000002838591699.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/sPf_uXYqTeueQHhpfKVHYg/zh-cn_image_0000002793022884.png)
  
 1. 在FormAction.ets文件中，配置触发卡片router事件时具体的页面分发规则。
  
  
 2. 在EntryAbility.ets文件的onWindowStageCreate方法中，会插入页面分发接口的调用，示例如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/CSfcbDjqQYiD1Npt21Z9EA/zh-cn_image_0000002838591701.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/NJu3-X4kSi6CmANyAIpX1A/zh-cn_image_0000002793022880.png)
  
 
  

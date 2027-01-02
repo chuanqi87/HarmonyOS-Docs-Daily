@@ -149,7 +149,7 @@ ohpm version
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/9UZUOaKHQp-VXree9aX0qw/zh-cn_image_0000002838711697.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/lWNmGRwzT-mWQkExJjXf0Q/zh-cn_image_0000002792862738.png)
  
 接着执行：
  
@@ -159,7 +159,7 @@ ohpm version 1.0.1-beta.1
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/bhLsDUxFSZSa4jcyuAA9HQ/zh-cn_image_0000002810591768.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/FqkMV21YS7m-TwtrXSItQA/zh-cn_image_0000002821742645.png)
  
 接着执行：
  
@@ -169,4 +169,4 @@ ohpm version major
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/xIQCSj77QYCGWdtdvZSwAA/zh-cn_image_0000002838711699.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/1BcGNMdOSf6wNapatsBLyw/zh-cn_image_0000002792862734.png)

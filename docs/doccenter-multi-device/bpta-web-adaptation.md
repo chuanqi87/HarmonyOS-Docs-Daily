@@ -45,7 +45,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/nquxq2K-QIudNOOntRBnJA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/kfLuZgH8QayMYVFOwYX2Gw/note_3.0-en-us.png) 
  
 CSS中设置的px单位会自动通过设备像素比（devicePixelRatio）进行换算，这使得px单位在视觉效果上与HarmonyOS中的vp单位相同。此特性可以消除设备物理像素的差异，便于Web应用迁移到HarmonyOS。
   
@@ -57,7 +57,7 @@ CSS中设置的px单位会自动通过设备像素比（devicePixelRatio）进�
 
 媒体查询允许开发者根据设备特性（如屏幕尺寸、分辨率、方向等）应用不同的样式规则。这确保了网页在不同设备和屏幕尺寸下都能有良好的显示效果，从而提升用户体验。在Web页面适配HarmonyOS侧一多时，横纵向断点对应的尺寸范围与HarmonyOS侧推荐的[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)划分范围保持一致。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/rDIVUnBFRI2jOyWyL0j7vQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/9fNPM0wYT4Cm_S9V4jAe_w/note_3.0-en-us.png) 
  
 在使用HarmonyOS侧纵向断点时，需要注意Web侧区分纵向断点时使用宽高比。而HarmonyOS侧定义的纵向断点使用高宽比。
   
@@ -230,7 +230,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
  
 图1 宫格布局示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ICTg8x-ISLOHvOCW9DLNHQ/zh-cn_image_0000002838651961.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/T2d0DpAwSSu6riaV6CdJiA/en-us_image_0000003600201121.png)
  
 关于宫格布局，有几个关键概念需要了解。更多详细信息，开发者可以查阅CSS Grid的相关资料。
  
@@ -304,7 +304,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
  
 图2 示例代码效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/DoU29a8LSnu-Z495N5vguA/zh-cn_image_0000002838771985.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/CGj7LtMORZik-jPukFtn0g/en-us_image_0000003600081633.png)
  
 当元素个数较少时，可以通过逐个书写（如grid-template-columns: 100px 100px 100px）的方式进行排列指定。然而，当元素数量较多，例如一行有十列时，这种写法的可读性会变差。此时，可以使用repeat()函数来简化书写。该函数接收两个参数：第一个参数为重复的次数，第二个参数为要重复的值。例如，上述写法可以改写为grid-template-columns: repeat(3, 100px)，效果相同。在多列情况下，repeat()函数能显著提高代码的可读性和简洁性。
  
@@ -316,7 +316,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 
  | 断点  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/D71KzoV1SamR58tjgmO49w/zh-cn_image_0000002810492052.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/z02uTut4Q66k0Wut6E_H8Q/zh-cn_image_0000002810652046.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/0NGv6JHfQgyorb6aIY81TQ/zh-cn_image_0000002838651963.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8zCbg4k4Q2S-yphJl_GSew/en-us_image_0000003600141580.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/DULs2r73SgWxTdj7CifyZA/en-us_image_0000003600201122.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/tvyZHMe5QMq6x4MRllBnLQ/en-us_image_0000003600081634.png) 
   
  
  
@@ -371,7 +371,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 
  | 断点  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/VjXtCMIkQ_qD68bNeavsag/zh-cn_image_0000002838771987.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/B-eIQ7t7SYqeoEnrc868aQ/zh-cn_image_0000002810492054.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/GgGfxmLlTY2IdFR-oec74Q/zh-cn_image_0000002810652048.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tSFoanL2R2mNVgRcLYe_rw/en-us_image_0000003600141581.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/1suagcSmS0mMpLSQfias7g/en-us_image_0000003600201123.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/XDYgCZUUTgC0QhQsihJFIA/en-us_image_0000003600081635.png) 
   
  
  
@@ -393,7 +393,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 在md断点下，设置弹窗尺寸为360px*378px。
     
 ```CSS
-@media (600px<=width<800px) {
+@media (600px<=width<840px) {
   .custom-dialog {
     width: 360px;
     height: 378px;
@@ -406,7 +406,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 在lg断点下，设置弹窗尺寸为393px*412px。
     
 ```CSS
-@media (800px<=width) {
+@media (840px<=width) {
   .custom-dialog {
     width: 393px;
     height: 412px;
@@ -416,7 +416,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/EvcMKZtBQc23TbYJ8My1YQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/3JV_DAIbQVmVDFkO2c0K9g/note_3.0-en-us.png) 
  
 需要注意的是，不仅需要对弹窗的尺寸进行响应式适配，还需要对弹窗的内容进行响应式适配。由于弹窗内容高度定制，难以提供统一的适配方式，因此需要开发者根据弹窗内容采用合适的适配方案自行适配。
   
@@ -450,7 +450,7 @@ CSS中提供了grid布局，与[栅格布局](https://developer.huawei.com/consu
 
  | 断点  | sm  | md  | lg 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/4lUvNU3iRlC2JOYWlWHUqg/zh-cn_image_0000002838651965.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/6CkoCg9MS4qancJ39adL6w/zh-cn_image_0000002810652046.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/pvc25jhtTRm-94YL5VFejw/zh-cn_image_0000002838651963.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/aEqIVJceRpiwlcqtiBi58Q/en-us_image_0000003600141582.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/3cjHOKYHT2uS_apKIIFq-w/en-us_image_0000003600201122.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/4VnKkYkbR7GP4QfEvmVhmg/en-us_image_0000003600081634.png) 
   
  
  

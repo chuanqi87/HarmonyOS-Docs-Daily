@@ -1,20 +1,20 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)
 
 []()[]()  
-# 自适应布局
+# 适应性布局
  
 
-针对常见的开发场景，方舟开发框架提炼了七种自适应布局能力，这些布局可以独立使用，也可多种布局叠加使用。
+针对常见的开发场景，方舟开发框架提炼了七种适应性布局能力，这些布局可以独立使用，也可多种布局叠加使用。
   
 
 
- | 自适应布局类别  | 自适应布局能力  | 使用场景  | 实现方式 
+ | 适应性布局类别  | 适应性布局能力  | 使用场景  | 实现方式 
   
- | 自适应拉伸  | [拉伸能力](#拉伸能力)  | 容器组件尺寸发生变化时，增加或减小的空间全部分配给容器组件内指定区域。  | [Flex布局](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-flex-layout)的flexGrow和flexShrink属性 
+ | 适应性拉伸  | [拉伸能力](#拉伸能力)  | 容器组件尺寸发生变化时，增加或减小的空间全部分配给容器组件内指定区域。  | [Flex布局](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-flex-layout)的flexGrow和flexShrink属性 
  
  |    | [均分能力](#均分能力)  | 容器组件尺寸发生变化时，增加或减小的空间均匀分配给容器组件内所有空白区域。  | [Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)、[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)或[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)的justifyContent属性设置为FlexAlign.SpaceEvenly 
  
- | 自适应缩放  | [占比能力](#占比能力)  | 子组件的宽或高按照预设的比例，随容器组件发生变化。  | 
+ | 适应性缩放  | [占比能力](#占比能力)  | 子组件的宽或高按照预设的比例，随容器组件发生变化。  | 
 基于通用属性的两种实现方式：
  
 - 将子组件的宽高设置为父组件宽高的百分比
@@ -24,7 +24,7 @@
  
  |    | [缩放能力](#缩放能力)  | 子组件的宽高按照预设的比例，随容器组件发生变化，且变化过程中子组件的宽高比不变。  | [布局约束](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints)的aspectRatio属性 
  
- | 自适应延伸  | [延伸能力](#延伸能力)  | 容器组件内的子组件，按照其在列表中的先后顺序，随容器组件尺寸变化显示或隐藏。  | 
+ | 适应性延伸  | [延伸能力](#延伸能力)  | 容器组件内的子组件，按照其在列表中的先后顺序，随容器组件尺寸变化显示或隐藏。  | 
 基于容器组件的两种实现方式：
  
 - 通过[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)实现
@@ -34,11 +34,11 @@
  
  |    | [隐藏能力](#隐藏能力)  | 容器组件内的子组件，按照其预设的显示优先级，随容器组件尺寸变化显示或隐藏。相同显示优先级的子组件同时显示或隐藏。  | [布局约束](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints)的displayPriority属性 
  
- | 自适应折行  | [折行能力](#折行能力)  | 容器组件尺寸发生变化时，如果布局方向尺寸不足以显示完整内容，自动换行。  | [Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)组件的wrap属性设置为FlexWrap.Wrap 
+ | 适应性折行  | [折行能力](#折行能力)  | 容器组件尺寸发生变化时，如果布局方向尺寸不足以显示完整内容，自动换行。  | [Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)组件的wrap属性设置为FlexWrap.Wrap 
   
  
  
-下面我们依次介绍这几种自适应布局能力。
+下面我们依次介绍这几种适应性布局能力。
   
 []()[]()
 #### 拉伸能力
@@ -63,7 +63,7 @@ flexBasis属性不是必需的，通过width或height也可以达到同样的效
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/R0NXklQgQCGtRVlueNvFpA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/EZFjTZOsRMyrM5jk473-vQ/note_3.0-en-us.png) 
  
 
 - 
@@ -109,7 +109,7 @@ flexBasis属性不是必需的，通过width或height也可以达到同样的效
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EHkhIX-fTL--sU7j7pYSYg/zh-cn_image_0000002838651591.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/B1ta_tBKQGGHG_JzPLO9Rw/en-us_image_0000003600141572.gif)
  
 ```TypeScript
 @Entry
@@ -170,7 +170,7 @@ struct FlexibleCapability1 {
  
 文字和开关的尺寸固定，仅有中间空白区域（Blank组件）随父容器尺寸变化而伸缩。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/WdROfP1SSGK99yMV1y8JsA/zh-cn_image_0000002838771613.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Hf8fVsUOT0eBDjcG9w9MpQ/en-us_image_0000003600201114.gif)
  
 ```TypeScript
 @Entry
@@ -230,7 +230,7 @@ struct FlexibleCapability2 {
  
 均分能力可以通过将[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)组件、[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)组件或[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)组件的justifyContent属性设置为FlexAlign.SpaceEvenly实现，即子元素在父容器主轴方向等间距布局，相邻元素之间的间距、第一个元素与行首的间距、最后一个元素到行尾的间距都完全一样。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/e7Oja-iWTR-USOi-jjUAwQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/9SehrN1nSimPQAL9EeFXhA/note_3.0-en-us.png) 
  
 
 - 
@@ -248,7 +248,7 @@ struct FlexibleCapability2 {
  
 父容器尺寸变化过程中，图标及文字的尺寸不变，图标间的间距及图标离左右边缘的距离同时均等改变。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/9Dk_44FDS1G4hzjLLBG6NQ/zh-cn_image_0000002810491682.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/eO_uppxMS6-QPJADelnBLQ/en-us_image_0000003600081626.gif)
  
 ```TypeScript
 @Entry
@@ -352,7 +352,7 @@ struct EquipartitionCapability {
  
 layoutWeight存在使用限制，所以实际使用过程中大多通过将子组件宽高设置为父组件的百分比来实现占比能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/VpQ9hTP1SvSyPHb18Yb10Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/3oxaZwLbQRKiolt5sOZ-nw/note_3.0-en-us.png) 
  
 
 - 
@@ -376,7 +376,7 @@ layoutWeight存在使用限制，所以实际使用过程中大多通过将子�
  
 将三个按钮的.layoutWeight(1)分别替换为.width('33%')、.width('34%')、.width('33%')，也可以实现与当前同样的显示效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/PQuOVZ9hQsi2oNGISES7Uw/zh-cn_image_0000002810651674.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nN7NzsKqQxeOeDlDzQ0AmQ/en-us_image_0000003600141573.gif)
  
 ```TypeScript
 @Entry
@@ -387,7 +387,7 @@ struct ProportionCapability {
   // Bottom slider - adjust container size through slider drag interaction.
   @Builder
   slider() {
-    Slider({ value: 100, min: 25, max: 50 })
+    Slider({ value: 50, min: 25, max: 50 })
       .blockColor(Color.White)
       .width('60%')
       .height(50)
@@ -451,11 +451,11 @@ struct ProportionCapability {
 
 缩放能力是指子组件的宽高按照预设的比例，随容器组件发生变化，且变化过程中子组件的宽高比不变。
  
-缩放能力通过使用百分比布局配合固定宽高比（aspectRatio属性）实现当容器尺寸发生变化时，内容自适应调整。
+缩放能力通过使用百分比布局配合固定宽高比（aspectRatio属性）实现当容器尺寸发生变化时，内容适应性调整。
  
 可以访问[布局约束](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints)，了解aspectRatio属性的详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/S_rb2fMMTCKTGgF1gUVQ0g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zcQovBb7T4ikhqfffSvBLw/note_3.0-en-us.png) 
  
 类Web开发范式同样提供了[固定比例](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-common-atomic-layout#固定比例)，用于固定组件的宽高比。
   
@@ -465,7 +465,7 @@ struct ProportionCapability {
  
 为方便查看效果，示例中特意给Column组件加了边框。可以看到Column组件随着其Flex父组件尺寸变化而缩放的过程中，始终保持预设的宽高比，其中的图片也始终正常显示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/2MpqwE2dTAm7eeqxguL3Dw/zh-cn_image_0000002838651593.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ijr5ySKmR1WaVJHet7slmw/en-us_image_0000003600201115.gif)
  
 ```TypeScript
 @Entry
@@ -553,7 +553,7 @@ struct ScaleCapability {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/PS4HQXBdSkKyrjosBB7eHg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/VcipAU-HTeqQBmqJ5yp4vQ/note_3.0-en-us.png) 
  
 
 - 
@@ -577,7 +577,7 @@ List、Row或Column组件中子节点在页面显示时就已全部完成布局�
  
 分别通过List组件实现及通过Scroll组件配合Row组件实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1ZSpqysCSImwXigo8kHz1A/zh-cn_image_0000002838771615.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/sYnAMX-tQbyMMkKYsUEAsw/en-us_image_0000003600081627.gif)
  
 （1）通过List组件实现。
  
@@ -720,7 +720,7 @@ struct ExtensionCapability1 {
  
 可以访问[布局约束](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints)，了解displayPriority属性的详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/6qkeNYbhRoS26S1I3m2XxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/5mOtybB8SbuHxwDocsaEgQ/note_3.0-en-us.png) 
  
 类Web开发范式同样支持[隐藏能力](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-common-atomic-layout#隐藏能力)，用于设置布局优先级。
   
@@ -730,7 +730,7 @@ struct ExtensionCapability1 {
  
 父容器尺寸发生变化时，其子元素按照预设的优先级显示或隐藏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QFM74jhMSo6vcQNXVI_ogA/zh-cn_image_0000002810491684.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/C_RvFIG5QnyMI4K88KMXbw/en-us_image_0000003600141574.gif)
  
 ```TypeScript
 @Entry
@@ -826,11 +826,11 @@ struct HiddenCapability {
 
 折行能力是指容器组件尺寸发生变化，当布局方向尺寸不足以显示完整内容时自动换行。它常用于横竖屏适配或默认设备向平板切换的场景。
  
-折行能力通过使用 Flex折行布局 （将wrap属性设置为FlexWrap.Wrap）实现，当横向布局尺寸不足以完整显示内容元素时，通过折行的方式，将元素显示在下方。
+折行能力通过使用Flex折行布局（将wrap属性设置为FlexWrap.Wrap）实现，当横向布局尺寸不足以完整显示内容元素时，通过折行的方式，将元素显示在下方。
  
 可以访问[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)组件，了解Flex组件的详细用法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KJhehhjpRhaa45czyNalvA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/4T51VJ5yRBOpSOqDn1QVuA/note_3.0-en-us.png) 
  
 类Web开发范式通过将[div](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-container-div)组件的flex-wrap样式设置为wrap来使用折行能力。
   
@@ -838,9 +838,9 @@ struct HiddenCapability {
  
 示例：
  
-父容器中的图片尺寸固定，当父容器尺寸发生变化，其中的内容做自适应换行。
+父容器中的图片尺寸固定，当父容器尺寸发生变化，其中的内容做适应性换行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/05MSqDlKTw2h7cEK8CnFlg/zh-cn_image_0000002810651676.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/e5Ce7p0KSbqkB1b3iZlK5g/en-us_image_0000003600201116.gif)
  
 ```TypeScript
 @Entry

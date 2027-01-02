@@ -9,7 +9,7 @@
 
 - 工程级oh-package.json5文件：位于工程根目录下，主要用来描述全局配置，如：依赖覆盖（overrides）、依赖关系重写（overrideDependencyMap）和参数化配置（parameterFile）等，详情请见：[工程级oh-package.json5 字段说明](#section02162312018)；
 
-- 模块级oh-package.json5文件：位于工程各个模块的根目录下，用来描述包名、版本、入口文件（类型声明文件）和依赖项等信息，详情请见：[模块级oh-package.json5 字段说明](#zh-cn_topic_0000001792256137_oh-packagejson5-字段说明)。
+- 模块级oh-package.json5文件：位于工程各个模块的根目录下，用来描述包名、版本、入口文件（类型声明文件）和依赖项等信息，详情请见：[模块级oh-package.json5字段说明](#section13378134951212)。
 
  
 开发者可将标准的DevEco Studio工程下的各个模块打成HAR包后，发布到OpenHarmony三方库中心仓；所有发布到仓库的包必须包含模块级oh-package.json5文件，以描述当前包基本信息。
@@ -134,7 +134,7 @@ overrides
    | 
 {}
    | 
-支持将依赖树中的包替换为另一个指定版本，详情见[overrides](#zh-cn_topic_0000001792256137_overrides)。
+支持将依赖树中的包替换为另一个指定版本，详情见[overrides](#section13977152601510)。
   
  
  | 
@@ -243,7 +243,7 @@ properties
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/r4T2FTiVTqO4nNr7LRQTfA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/dEGOGqnMQrGj7ZzuBrS0aQ/caution_3.0-zh-cn.png) 
 
 不建议在工程级依赖中配置非devDependencies的依赖，即一个Hsp/Har模块的非开发态依赖都要在相应模块的dependencies和dynamicDependencies中声明。
  
@@ -753,7 +753,7 @@ false
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/q3x7tT5FRQaAKfG9M0oCbA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/hCSmtsOmQJWFvFrZO2ZXIg/caution_3.0-zh-cn.png) 
 
 依赖名使用要求：
  
@@ -862,7 +862,7 @@ ohpm init --yes
 
 ohpm 存在 dependencies，devDependencies和dynamicDependencies 三种依赖类型。同时支持具体版本号，范围版本号，tag标签，本地har/tgz文件路径、本地源码目录和使用@module通过模块名指向模块目录（示例："module_key": "@module:module_name"）多种方式引入依赖。当依赖的三方库版本号配置为 * 时，表示当前依赖的包版本为该三方库的最新包版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/HS-KJpTRSL6hM2eRZ98cOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/MmuKljzxR7y_K-uxdQzXsg/note_3.0-zh-cn.png) 
 
 1、从DevEco Studio 6.0.0 Beta1开始支持@module配置方式；从DevEco Studio 6.0.2 Beta1开始，通过devDependencies引入的依赖，不校验循环依赖。
  
@@ -952,7 +952,7 @@ ohpm客户端在1.4.0版本开始支持Override机制，可以在项目级别的
  
 例如，想要确保foo始终安装1.0.0版本，可以在项目级的oh-package.json5中增加如下配置：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/nlbjHhgVSH-kLziT5EWh2A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/3cCDDds3RzCkxS0AlgqitQ/note_3.0-zh-cn.png) 
 
 
 - overrides必须配置在项目级别的oh-package.json5中，配置在模块级别的oh-package.json5中将不会生效。
@@ -1128,12 +1128,12 @@ OHPM客户端在1.6.0版本开始支持参数化配置。可以在项目级别�
 
 - 配置文件内容采用json5格式，支持多层json对象嵌套；
 
-- 参数化key支持的字符与包名一致，请见[模块级oh-package.json5字段说明](#zh-cn_topic_0000001792256137_oh-packagejson5-字段说明)中name字段要求，大小写敏感；
+- 参数化key支持的字符与包名一致，请见[模块级oh-package.json5字段说明](#section13378134951212)中name字段要求，大小写敏感；
 
 - 参数化value类型为是"string"或"object"。 value类型为string时，可以是符合[semver规范](https://semver.org/)的版本号，也可以使用本地相对路径（相对于parameterFile文件所在目录）或本地绝对路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/0Fb4xkDSSX-6uN1OiSJrEA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/gK0ExXZ0Ry-VtailmVzzVg/note_3.0-zh-cn.png) 
 
 
 - parameterFile字段必须配置在项目级别的oh-package.json5中，否则将不会生效或产生报错提示。
@@ -1357,7 +1357,7 @@ OHPM客户端在1.7.0版本开始支持使用overrideDependencyMap机制重写�
 
  
 
-- key中@version部分可选，未指定@version时，替换所有名称为@group/libname的依赖的直接子依赖；指定@version时，替换所有名称为@group/libname且版本为version的依赖的直接子依赖，同时，version需符合semver规范，不支持tags标签、范围版本号。
+- key中@version部分可选，未指定@version时，替换所有名称为@group/libname的依赖的直接子依赖；指定@version时，替换所有名称为@group/libname且版本为version的依赖的直接子依赖，同时，version需符合semver规范，不支持tag标签、范围版本号。
 
  
 

@@ -13,7 +13,7 @@
  
 当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ECrcwIOnSXS22Yy8in76Nw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/OFFF4nShQt6KIiG-B_4ahg/note_3.0-en-us.png) 
  
 在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -41,7 +41,7 @@
 
 短视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[短视频](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples1-0000001957369849#section286164710457)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/uBBXmZoORy2QOmi-xESgeg/zh-cn_image_0000002810491814.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/VQMnk_m6Qeq8myDyydm3WA/en-us_image_0000003600081770.png)
  
   
 []()[]()
@@ -63,7 +63,7 @@
  
 
 - 
-products层：短视频应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。由于手表、电脑及智慧屏设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“wearable”、“pc”及“tv”的HAP包，分别作为手表、电脑及智慧屏设备的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可通过“一多”[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
+products层：短视频应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。由于手表、电脑及智慧屏设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“wearable”、“pc”及“tv”的HAP包，分别作为手表、电脑及智慧屏设备的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可通过“一多”[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
   
 
 - 
@@ -234,7 +234,7 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
 - 
 窗口沉浸式
  
-根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
+根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避让以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
   
 
  
@@ -248,13 +248,13 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
 
  | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg 
   
- | 首页-推荐页Tab  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/MzfroOVISzaRvVEIJywfZw/zh-cn_image_0000002810651806.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Kja7qeUQTs2w8J8T_0Qmag/zh-cn_image_0000002838651725.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/wz84pDkJRQWMHP0cy4mPTw/zh-cn_image_0000002838771749.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3_NaenAKTWaiSmg57YlRtQ/zh-cn_image_0000002810491816.png) 
+ | 首页-推荐页Tab  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/bPAb8f7WSQOWMetHbCAx5w/en-us_image_0000003600141717.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/YeLUAqTzR3CdnV1ImMbbqw/en-us_image_0000003600201259.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/7ZxhgzhDSF2nqWBFbRBGEA/en-us_image_0000003600081771.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/AdL75SdBTGu3EvXpuinB1w/en-us_image_0000003600141718.png) 
   
  
  
 界面开发
  
-首页借助“一多”自适应布局的延伸能力、缩放能力和响应式布局的栅格系统，实现不同断点下的布局效果，具体介绍及实现方案如下表所示：
+首页借助“一多”适应性布局的延伸能力、缩放能力和响应式布局的栅格系统，实现不同断点下的布局效果，具体介绍及实现方案如下表所示：
   
 
 
@@ -282,7 +282,7 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
 
  | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg 
   
- | 评论页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SXh8pu9xRr-wkdZqqYl-Ew/zh-cn_image_0000002810651808.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kUISkcWESzalln2lnDceVg/zh-cn_image_0000002838651727.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/7rsZjiMtQzGKFlcaE_0Azw/zh-cn_image_0000002838771751.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/pjqnnN9TRuyQ5HDtD0w5Wg/zh-cn_image_0000002810491818.png) 
+ | 评论页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/luHnz8lNQyqX2hhCGUVUdg/en-us_image_0000003600201260.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/2L88hNLbT8SEG5dPjoH0CQ/en-us_image_0000003600081772.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Y35YlE6QQEiz_A185JebVg/en-us_image_0000003600141719.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/BEjSmdSBSuOAVvmAwzmMbQ/en-us_image_0000003600201261.png) 
   
  
  
@@ -298,7 +298,7 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
  
  | 2  | 评论区  | 使用响应式组件[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)及[Repeat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-repeat)循环渲染实现评论展示。 
  
- | 3  | 输入区  | 使用[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件实现。通过[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性实现自适应拉伸，确保在不同断点下均横向铺满屏幕。 
+ | 3  | 输入区  | 使用[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件实现。通过[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性实现适应性拉伸，确保在不同断点下均横向铺满屏幕。 
   
  
  
@@ -312,9 +312,9 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
 
  | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg 
   
- | 个人作品页-切换页签进入  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/5gwfeGUDTR2OuHl8qyKylQ/zh-cn_image_0000002810651810.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/KOfXWTdASxSDiK3EalKCqQ/zh-cn_image_0000002838651729.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/TLs_kI4VTJeDARYkT1oVpg/zh-cn_image_0000002838771753.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/tRKfogBnRIC0SL71HWbqow/zh-cn_image_0000002810491820.png) 
+ | 个人作品页-切换页签进入  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/DYLcox9MQb-pBxFSmCg4iA/en-us_image_0000003600081773.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/_BU6mCeuStaxy6Lnn4Z76w/en-us_image_0000003600141720.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Nv2Qh6ytR3avAEqnr-pHdw/en-us_image_0000003600201262.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/hZ48QX9PQNScXwGawd6b4Q/en-us_image_0000003600081774.png) 
  
- | 个人作品页-点击头像进入  | 同上  | 同上  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/h0GTGQr3Ryq__FJvBNkv6g/zh-cn_image_0000002810651812.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ftn1pK8kRaq8ET2dbkpWqQ/zh-cn_image_0000002838651731.png) 
+ | 个人作品页-点击头像进入  | 同上  | 同上  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/fTD4GWaTSMqVcAQW8DgE9g/en-us_image_0000003600141721.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/taNnGfYHQLOYk6JjkjcxfA/en-us_image_0000003600201263.png) 
   
  
  
@@ -330,11 +330,11 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
  
  | 2  | 作者简介  | 使用[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件实现作者信息的展示。 
  
- | 3  | 作品区  | 使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)实现。通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#columnstemplate)属性，动态调整不同断点下的显示列数。结合[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)属性，实现视频预览图在不同断点下的自适应缩放。 
+ | 3  | 作品区  | 使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)实现。通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#columnstemplate)属性，动态调整不同断点下的显示列数。结合[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)属性，实现视频预览图在不同断点下的适应性缩放。 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/zLNyN0bMROek6dtgJMFPvQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/lZtoJVB_RLufrX0W1e_NlQ/note_3.0-en-us.png) 
  
 在md/lg断点下，点击头像从侧边面板分栏展示个人作品，并且不展示区域2的作者简介。
   
@@ -352,7 +352,7 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
 
 短视频应用首页主要为推荐精品短视频。根据功能设计，将应用首页相关内容划分为5个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/SU7vjmdORm-K1VJHC818uA/zh-cn_image_0000002838771755.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ho4PiApxTNmwddhGKv1krg/en-us_image_0000003600081775.png)
  
 界面开发
  
@@ -376,7 +376,7 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/3f4vKGIcT5STDkaVJQHBWQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/01e_CPF2T4Kw7L-89XV9VA/note_3.0-en-us.png) 
  
 电脑端页面因导航采用侧边页签设计，需进行单独适配。评论页及个人作品页均引用features目录下的核心模块HAR包，实现多端共用相同的核心模块代码。
   
@@ -394,7 +394,7 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/M-U4aQaVS7SjDpCAxeK_lQ/zh-cn_image_0000002810491822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/QwRYsVX6R_-1ThHffJ2vjQ/en-us_image_0000003600141722.png)
  
 界面开发
  
@@ -414,7 +414,7 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/XmEleszMSqGcBCcRCw-OlQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/3wnNmZCeQyuWedoFi94uhQ/note_3.0-en-us.png) 
  
 智慧屏页面仅需一级页签并悬浮于屏幕上方，因此需进行单独适配。评论页及个人作品页均引用features目录下的核心模块HAR包，以实现多端共用相同的核心模块代码。
   
@@ -432,7 +432,7 @@ common层：为实现代码复用、减少冗余，在common层创建了一个�
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/VDIudaHgTYqJm7DcgFlNPw/zh-cn_image_0000002810651814.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6srXlbPqTkqQcKRGqIrRfA/en-us_image_0000003600201264.png)
  
 界面开发
  

@@ -4,6 +4,12 @@
 # RSS内存泄漏故障模式概述
  
 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/krigWhetRZ6giO3jB07ZgQ/note_3.0-en-us.png) 
+ 
+本文章依赖的Performance Analysis Kit中应用灰度采集相关能力仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+  
+
+ 
 系统会监控应用RSS内存的使用情况，如果应用RSS内存使用超过阈值并且整机处于低内存状态时，系统会抓取维测数据并对应用进行管控。本文旨在为开发者介绍系统的RSS内存泄漏检测机制，并提供开发态与运维态的问题分析思路。
  
 此外，本文还提供了RSS内存泄漏问题分析与定位实践系列文章，旨在系统梳理泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的内存使用习惯。文章如下：
@@ -20,7 +26,7 @@
 - [组合使用过大导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-association-fault-mode)：NativeHeap过大、匿名映射过大、文件映射过大等单类问题各自未必触发RSS泄漏管控，但叠加累积后极易突破系统阈值，同样会引发RSS内存泄漏。此文提供开发态与运维态的分析思路，并构造NativeHeap与匿名映射组合过大导致RSS内存泄漏的典型案例以展示分析方法。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/iXenJKm_SK2AXZP5JJIJFA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7RXRjlg1TH6v12tCHClGrQ/note_3.0-en-us.png) 
  
 开发者可通过阅读[内存基础知识](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-basic-knowledge)了解内存基础概念。
   
@@ -95,7 +101,7 @@ VmSwap:     1484 kB
  
 只有在上述条件均成立时，系统才会对问题应用执行管控操作（终止进程），从而优先保障整机稳定性，避免因资源耗尽导致黑屏、卡死等严重故障。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/dR4VRnv0TD2Qrw4nmM-Kzg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/0m4H-6LiQ9ObX-v9E5nglg/note_3.0-en-us.png) 
  
 
 - 低端设备的内存总量较小，更容易进入低内存状态。
@@ -114,7 +120,7 @@ VmSwap:     1484 kB
 
 - 订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)，故障事件中包含应用申请的RSS内存以及NativeHeap、ArkTSHeap等子类型内存信息，同时会附带Smaps等维测日志。开发者可以结合故障事件提供的信息与维测日志进一步分析后续改进方向。
 
-- 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-killed-events)，如果应用发生了RSS内存泄漏故障，那么事件的Reason会显示RssThresholdKiller。 开发者可以通过监听此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
+- 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-killed-events)，如果应用发生了RSS内存泄漏故障，那么事件的Reason会显示RssThresholdKiller。开发者可以通过监听此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
 
  
   
@@ -139,7 +145,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"p
 HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{"app_running_unique_id":"616930575450354120","bundle_version":"1.0.1","foreground":true,"reason":"RssThresholdKiller","time":1777877700534}}
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/fKM_3ywlS8y12Zgqqd_drw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/1z6SQi28Rt6IuFxi2KVBMg/note_3.0-en-us.png) 
  
 如果应用在同一个生命周期内触发多次故障上报，那么这几次故障事件会持有相同的app_running_unique_id，开发者可以根据app_running_unique_id对应用发生的多个故障进行关联。
   
@@ -196,7 +202,7 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
 开发者重点关注size和allocated两列：
   
 
-- size：应用申请的内存经过对齐后的大小，size向下取整，查看所有size的块中哪个size申请的总内存较大， 一般情况下优先分析较大的内存对应的size。
+- size：应用申请的内存经过对齐后的大小，size向下取整，查看所有size的块中哪个size申请的总内存较大，一般情况下优先分析较大的内存对应的size。
 
 - allocated：size申请的NativeHeap内存大小。
 
@@ -221,7 +227,7 @@ RSS内存泄漏的运维态维测仅包含轻量化Smaps作为基础维测，如
 - 通过用户描述、资源泄漏事件中的页面切换信息或流水日志等信息推测故障复现路径，参考[开发态问题分析方法](#开发态问题分析方法)使用DevEco Studio的Profiler调优功能抓取相关内存调用栈日志。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/jtZg_84OQXGr044yDk3qdg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/g3E1renfSSSErfsz_zagaw/note_3.0-en-us.png) 
  
 
 - 应用内存栈受到应用内存泄漏的速度影响较大，对于快速泄漏问题，推荐开发者参考[订阅资源泄漏事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events-arkts)，在订阅资源泄漏事件的同时，使用setEventConfig()方法补充订阅应用页面切换信息，以此分析泄漏场景，并在开发态对泄漏问题进行复现和定位。
@@ -374,7 +380,7 @@ LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
 - 
 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/CReflIAxS5CjMl9guj2y9g/zh-cn_image_0000002838672291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/b7rHqUk0SlCFW3zo0tg6BQ/en-us_image_0000003600201772.png)
   
 
 - 
@@ -497,19 +503,19 @@ Size        Rss         Pss         Clean       Dirty       Clean       Dirty   
 - 
 开发者在调试过程中，如果遇到应用闪退问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，如果原因为“RssThresholdKiller”如下图④所示，说明应用在调试过程中发生了RSS内存泄漏故障。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/aE2v96j3TJaRC8YwZV2SEg/zh-cn_image_0000002810392348.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/dH3bYac-QDieGd4Kk5eebw/en-us_image_0000003600082284.png)
   
 
 - 
 确认问题为RSS内存泄漏后，开发者可以使用DevEco Studio中Profiler工具的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations)。如果发现应用内存占用超出开发者预期，那么可以初步断定存在内存泄漏问题。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ZicJo1uIQjm3zE-jWeWqMA/zh-cn_image_0000002838552277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/mr25G8wuSHSifS-x9WOTdQ/en-us_image_0000003600142231.png)
   
 
 - 
 展开Memory泳道，如果发现Native Heap、AnonPage Other、Dev、Guard、.so、.ttf、Stack等泳道增长明显，那么可以初步定界为RSS内存泄漏问题，并且能精确到是哪种二级根因。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/rwIZ1ZFWSyGoY716rkjDgg/zh-cn_image_0000002838552279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/9s2-513JRoma4AaiIUjtbw/en-us_image_0000003600201773.png)
   
 
 - 

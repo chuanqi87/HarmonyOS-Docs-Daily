@@ -41,7 +41,7 @@
  
 base目录默认存在，而限定词目录需要开发者自行创建，其名称可以由一个或多个表征应用场景或设备特征的限定词组合而成。应用使用某资源时，系统会根据当前设备状态优先从相匹配的限定词目录中寻找该资源。只有当resources目录中没有与设备状态匹配的限定词目录，或者在限定词目录中找不到该资源时，才会去base目录中查找。rawfile是原始文件目录，它不会根据设备状态去匹配不同的资源，故不在本文的讨论范围内。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/-LoicWEER76LwWF_dzS-JA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Wecsde6UTqi2q3VxKFoJzw/note_3.0-en-us.png) 
  
 
 - 
@@ -134,7 +134,7 @@ element目录中的文件名称建议与下面的文件名保持一致。每个�
 
 在工程中，通过"$r('app.type.name')"的形式引用应用资源。app代表是应用模块内resources目录中定义的资源；type 代表资源类型（或资源的存放位置），可以取color、float、string、plural和media，name代表资源命名，由开发者添加资源时确定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/HdcG8eYOTwy0THi_c8pzSA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Kz5vWw-PSFWzqkK-8xaGag/note_3.0-en-us.png) 
  
 可以查看声明式范式的[资源访问](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/resource-categories-and-access#资源访问)，了解资源访问的更多细节。
   
@@ -162,7 +162,7 @@ element目录中的文件名称建议与下面的文件名保持一致。每个�
  
 在代码中通过"$r('app.type.name')"的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/iPNMXqQESwyq_jjdb0tWlw/zh-cn_image_0000002838651599.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/zWqBmVe3QbyMfpSU3ZU1pw/en-us_image_0000003600141590.png)
  
 ```TypeScript
 @Entry
@@ -193,7 +193,7 @@ struct ResourceQualifier {
  
 在开发过程中，分层参数的用法与资源限定词基本一致。开发者可以通过"$r('sys.type.resource_id')"的形式引用系统资源。sys代表是系统资源；type代表资源类型，值可以取color、float、string和media；resource_id代表资源id。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Q1seu9dGTSKDli1IDzj_4A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/6ngJ55KiTM2xMmeVXY1lDA/note_3.0-en-us.png) 
  
 
 - 

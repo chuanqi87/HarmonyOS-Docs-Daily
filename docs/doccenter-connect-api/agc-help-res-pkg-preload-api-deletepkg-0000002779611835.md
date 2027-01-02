@@ -196,7 +196,7 @@ ret
    | 
 M
    | 
-[GbasRet](#ZH-CN_TOPIC_0000002763975212__zh-cn_topic_0000002328396228_li1750915382310)
+[GbasRet](#ZH-CN_TOPIC_0000002834851155__zh-cn_topic_0000002328396228_li1750915382310)
    | 
 包含返回码及描述信息的JSON字符串，格式为{"code":retcode, "msg": "description"}，retcode为返回码，description为返回码描述信息。
   

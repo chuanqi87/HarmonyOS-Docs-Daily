@@ -37,7 +37,7 @@ ForEach循环渲染的过程如下：
   
 图1 ForEach渲染过程示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/zegoPFDHTmuQ1-pSMOURzw/zh-cn_image_0000002810551462.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/YXsYS2vXS8e2vH5eXPuHqg/en-us_image_0000003600082088.png)
   
 如果列表数据较少，数据一次性全量加载不是性能瓶颈时，可以直接使用ForEach；但是当数据量大、组件结构复杂的情况下ForEach会出现性能瓶颈。这是因为要一次性加载所有的列表数据，创建所有组件节点并完成组件树的构建，在数据量大时会非常耗时，从而导致页面启动时间过长。另外，屏幕可视区外的组件虽然不会显示在屏幕上，但是仍然会占用内存。在系统处于高负载的情况下，更容易出现性能问题，极限情况下甚至会导致应用异常退出。
   
@@ -52,14 +52,14 @@ LazyForEach懒加载的原理和渲染过程如下：
 
 - 根据加载的数据量创建组件，挂载在组件树上，构建出一棵短小的组件树。即，屏幕可以展示多少列表项组件，就按需创建多少个ListItem组件节点挂载在List组件树根节点上。
 
-- 屏幕可视区只展示部分组件。当可视区外的组件需要在屏幕内显示时，需要从头完成数据加载、组件创建、挂载组件树这一过程，直至渲染到屏幕上。
+- 屏幕可视区只展示部分组件。当可视区外的组件需要在屏幕内显示时，需要重新完成数据加载、组件创建、挂载组件树这一过程，直至渲染到屏幕上。
 
   
 其数据加载、组件树挂载、页面渲染的示意图如下所示：
   
 图2 LazyForEach渲染过程示意图
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Dk12q4apSwSaC6TrObSV0g/zh-cn_image_0000002838551385.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/iIWrvqyVTeWtasQHemalPQ/en-us_image_0000003600142035.png)
   
 
  
@@ -69,7 +69,7 @@ LazyForEach实现了按需加载，针对列表数据量大、列表组件复杂
 []()[]()
 #### [h2]键值生成规则和组件创建规则
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/GYgiVVybQiS9IS35KGLSyA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/i67NrX5qT3GLckE3Ogji1Q/note_3.0-en-us.png) 
  
 建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-no-stringify-in-lazyforeach-key-generator](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-no-stringify-lazyforeach-key)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
   
@@ -77,7 +77,7 @@ LazyForEach实现了按需加载，针对列表数据量大、列表组件复杂
  
 在使用LazyForEach时，我们需要分别实现数据源dataSource、键值生成函数keyGenerator、子组件生成函数itemGenerator。其中，数据源为[IDataSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach#idatasource)类型，需要开发者实现该接口。keyGenerator是一个函数，用于为每个item生成一个唯一且持久的键值以标识对应的组件，开发者可以通过它自定义键值的生成规则，关于键值生成规则，详情可参考[键值生成规则](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach#键值生成规则)。LazyForEach的itemGenerator函数会根据键值生成规则为数据源的每个数组项创建组件，组件的创建分为首次渲染和非首次渲染两种情况，详情可参考[组件创建规则](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach#组件创建规则)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/cN5Da-OuS4Oc4rgEL7IPuA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/xDEfswYgRs2tHHHxTofBLQ/note_3.0-en-us.png) 
  
 在使用LazyForEach进行组件复用时，键值生成函数keyGenerator中不推荐使用stringify。在复杂的业务场景中，使用stringify会对item对象进行序列化，最终把item转换成字符串，这过程需要消耗大量的时间和计算资源，从而导致页面性能降低。
   
@@ -222,7 +222,7 @@ LazyForEach(this.data, (lazyForEachItem: string) => {
 - 
 通过Profiler调优工具抓取Trace，可以判断子组件创建的次数。如下图所示，在该帧中出现大量的BuildLazyItem切片，每一次BuildLazyItem对应一次子组件的创建，对比数量可知LazyForEach按需加载失效。关于调优的内容可参考[性能分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-tool-practice)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7osbXcrYRQ6bE6N7wdN1ag/zh-cn_image_0000002810391456.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/HzomE8eDTW-4ELY32Aqnzw/en-us_image_0000003600201577.png)
   
 
 - 

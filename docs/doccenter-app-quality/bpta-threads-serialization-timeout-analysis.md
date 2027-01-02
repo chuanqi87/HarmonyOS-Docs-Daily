@@ -43,7 +43,7 @@ DevEco Studio新增主线程序列化和反序列化检测能力，支持配置�
 
 图1 主线程序列化/反序列化开销检测流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/BPg89IsfS6WG0Kcd9M3stQ/zh-cn_image_0000002838672725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/2Ps9MdhFRnWo7E3d_y2S8w/en-us_image_0000003600201551.png)
  
 超时检测的使能和关闭通过方舟Profiler提供的CDP协议控制，默认关闭。使用DevEco Profiler录制时会自动开启：
  
@@ -103,7 +103,7 @@ serialization/deserialization
  
 图2 录制Frame insight场景数据
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/htkOyGdTRxm69GC8U_6Gbw/zh-cn_image_0000002838672733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/X9QsLRsfRuGpKoGn0-KrRg/en-us_image_0000003600082063.png)
   
 
 - 
@@ -111,7 +111,7 @@ serialization/deserialization
  
 图3 主线程序列化/反序列化超时情况
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/sl1rki0dRgibAXkF6ptRrg/zh-cn_image_0000002838552713.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/RH0X1Zz3Q4SlarEhNS861g/en-us_image_0000003600142010.png)
   
 
 - 
@@ -119,7 +119,7 @@ serialization/deserialization
  
 图4 序列化/反序列化耗时阶段调用栈
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/r0QdhgzIS_GpxSmGR7tjAw/zh-cn_image_0000002838552719.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/cnN2vRVRSz-25nt1Riq38g/en-us_image_0000003600201552.png)
   
 
 - 
@@ -139,7 +139,7 @@ serialization/deserialization
  
 图5 序列化、反序列化阈值配置
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/mm1kWCM6ST-imh9chCy9FA/zh-cn_image_0000002810552806.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Mst7gZ_jQdeyrOPR59Pg6w/en-us_image_0000003600082064.png)
   
 
 - 
@@ -205,7 +205,12 @@ function prepareBooksInfo() {
     // ...
     dbInfo.books_?.push(book);
   }
-  let res = taskpool.execute(doDBOperations, dbInfo); // Passing across concurrent instances through taskpool
+  try {
+    let res = taskpool.execute(doDBOperations, dbInfo); // Passing across concurrent instances through taskpool
+    console.info(`DB operations done:${JSON.stringify(res)}`);
+  } catch (err) {
+    console.error(`DB operations failed:${JSON.stringify(err)}`);
+  }
 }
 @Concurrent
 function doDBOperations(info : BookDBInfo) {
@@ -218,13 +223,13 @@ function doDBOperations(info : BookDBInfo) {
  
 图6 未使用Sendable时序列化耗时结果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/eY1l_LXIQhKifPFo0YfMEg/zh-cn_image_0000002810392786.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/-Ow6bZnpQ7ujI2Iy_ev45A/en-us_image_0000003600142011.png)
  
 通过点击下方ArkTS Callstack泳道，选取这个序列化和反序列化超时发生的时间段后，可以通过下方的Callstack信息定位到此时正在执行Index.ts文件中的prepareBooksInfo()方法，由上方伪代码可知该方法内调用了taskpool.execute()方法，向子线程中传递对象dbInfo，触发了主线程序列化和反序列化过程。
  
 图7 未使用Sendable时序列化超时阶段ArkTS Callstack调用栈
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ssk4cDzERfmJoCB4kfWbFQ/zh-cn_image_0000002838672737.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/gkohh6pJQzW-IN6R77TLYA/en-us_image_0000003600201553.png)
  
 为了解决该场景的序列化超时问题，将上述示例中dbInfo相关的class进行[Sendable对象简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)，将单个书本信息的类型定义为Sendable类型，并改造内部成员属性类型为Sendable类型。
  
@@ -232,7 +237,7 @@ function doDBOperations(info : BookDBInfo) {
  
 图8 使用Sendable方式优化后序列化耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/sY-CT0faQUeNKtMFPdYSQQ/zh-cn_image_0000002838672731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/rq0aSytzTjKp6Oe4NRdVaA/en-us_image_0000003600082065.png)
  
 **表3 **序列化耗时对比
   

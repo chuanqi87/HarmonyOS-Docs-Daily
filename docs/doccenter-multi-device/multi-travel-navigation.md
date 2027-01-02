@@ -13,7 +13,7 @@
  
 当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/T-DjCxZJQPmHM4lZsyycHg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/_0jaxOK_Tj2VbDYUpzPqHg/note_3.0-en-us.png) 
  
 开发者在开发地图导航应用前，需要进行前置开发准备：
   
@@ -23,7 +23,7 @@
   
 
 - 
-开通地图服务，可参考Map Kit指南中的[开发准备](https://developer.huawei.ditamap)；
+开通地图服务，可参考Map Kit指南中的[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-config-agc)；
   
 
 - 
@@ -81,7 +81,7 @@
  
 地图导航应用的UX设计可参考[出行导航类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/travel-and-navigation-0000001957391017)多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/HtKUK5GSQDukjbtsvDNWcw/zh-cn_image_0000002838771781.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/t-mwUK4zQ3enYFjtuFpkUQ/en-us_image_0000003600141649.png)
  
   
 []()[]()
@@ -115,7 +115,7 @@ features层：地图容器、地点探索和实况窗能力相互独立，根据
   
 
 - 
-products层：多设备地图导航应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备有一定差异。因此单独创建“pc”的HAP包作为电脑设备应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板界面布局整体相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
+products层：多设备地图导航应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备有一定差异。因此单独创建“pc”的HAP包作为电脑设备应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板界面布局整体相似，部分差异可以通过“一多”的[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
   
 
  
@@ -214,7 +214,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
  | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg、xl 
   
- | 地图容器  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/NHf1G_rYQcmVu19xZjGDfA/zh-cn_image_0000002810491848.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ASdMPkTVQcaSJRazwHyVGg/zh-cn_image_0000002810651842.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/yaQjiynLTfSfWKGh2AeLNg/zh-cn_image_0000002838651759.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/v-G-NZR0TO61SFLASXtaSQ/zh-cn_image_0000002838771783.png) 
+ | 地图容器  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/6qECxIyVRSikLg97bg88fw/en-us_image_0000003600201191.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/iRDUklDVRBiIBCmm6FQ6wA/en-us_image_0000003600081703.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/pXZmqWY3RF-ss_rjfQpIKw/en-us_image_0000003600141650.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/KBkFKAcHTbO-egwFN7QBjA/en-us_image_0000003600201192.png) 
   
  
  
@@ -226,7 +226,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 地图画布  | 使用[Map Kit（地图服务）](https://developer.huawei.ditamap)的[MapComponent](https://developer.huawei.ditamap)创建地图，并通过[MapComponentController](https://developer.huawei.ditamap)更新定位、标记和路线。 
+ | 1  | 地图画布  | 使用[Map Kit（地图服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-kit-guide)的[MapComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-mapcomponent#mapcomponent)创建地图，并通过[MapComponentController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#mapcomponentcontroller)更新定位、标记和路线。 
  
  | 2  | 信息面板  | 自定义信息面板承载业务内容，使用[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)组件覆盖在地图上展示。 
   
@@ -254,7 +254,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 - 面板档位/位置切换：底部面板支持上下拖动切换高度档位，悬浮面板除了支持高度档位切换外，还支持左右拖动切换吸附位置。面板交互完成后，地图容器根据面板高度、侧边位置和可见状态重新计算地图可视区域，使地图Logo、定位控件和路线内容避开面板区域。
 
  
-底部面板通过[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)监听上下拖动，悬浮面板通过PanGesture监听上下和左右拖动；面板高度或位置变化后，地图容器重新计算地图Padding，并调用MapComponentController的[setPadding()](https://developer.huawei.ditamap)更新地图可视区域。
+底部面板通过[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)监听上下拖动，悬浮面板通过PanGesture监听上下和左右拖动；面板高度或位置变化后，地图容器重新计算地图Padding，并调用MapComponentController的[setPadding()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#setpadding)更新地图可视区域。
  
 面板档位/位置切换示意图如下所示（以首页为例）：
   
@@ -262,13 +262,13 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
  | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg、xl 
   
- | 低档位  | /  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/plw_oK6MSdew1vW9kDREMQ/zh-cn_image_0000002810491850.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/LSGW8DNhTnWwsH0yPittYg/zh-cn_image_0000002810651844.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/uSpAFCspQEOkDdYoiv9Ecw/zh-cn_image_0000002838651761.png) 
+ | 低档位  | /  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/eFvW0tVPTeuk9V1TYBlA0Q/en-us_image_0000003600081704.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/S5z_NnibTsGEyxosPF0EkQ/en-us_image_0000003600141651.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/zR5J9Ow0RvyWvK882iempQ/en-us_image_0000003600201193.png) 
  
- | 中档位  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/xl8r9DvnT4OQjNCyLiJiuA/zh-cn_image_0000002838771785.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/o6oL3wJqQwGDgXd2kS6p4w/zh-cn_image_0000002810491852.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/XObS_9COQma9AhKpTq5F0g/zh-cn_image_0000002810651846.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/wJ9VEf0XTH2RJIR3N7p0kQ/zh-cn_image_0000002838651763.png) 
+ | 中档位  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/s1DOH45ZSByoUMHxlUa0NA/en-us_image_0000003600081705.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/OfL6Yu0MQNSPbZExYUz7wA/en-us_image_0000003600141652.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/f08UTMbQR6ixTujL0L3FFg/en-us_image_0000003600201194.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/SqxnAMtxR2uCGykE3SCSeQ/en-us_image_0000003600081706.png) 
  
- | 高档位  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/610wFtN7R2W97kLdP8j4uQ/zh-cn_image_0000002838771787.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/dvfRS-v9Rhq1jfDmVT7SUg/zh-cn_image_0000002810491854.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/aV1NrXLiRlaHlDMrqjXN1A/zh-cn_image_0000002810651848.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/cAe8QIKDS5-EAsCQbVawug/zh-cn_image_0000002838651765.png) 
+ | 高档位  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/hh9ARWojTUOO5TFAmx7cuA/en-us_image_0000003600141653.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/oRdftHtOS3CQbiMDXPYxnw/en-us_image_0000003600201195.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/bExcz3OiTGO9SOXJ73wOjA/en-us_image_0000003600081707.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/TOJYXO8QT0-ybDeTlgRXcw/en-us_image_0000003600141654.png) 
  
- | 位置切换  | /  | /  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/LPC80uALS92iwIixzBk47g/zh-cn_image_0000002838771789.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Gj6zkif8Rj2maIbpdJbHGQ/zh-cn_image_0000002810491856.png) 
+ | 位置切换  | /  | /  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/VUcE2VQ4Qa6kojdGbkSRig/en-us_image_0000003600201196.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/zx_x4-J5TNWXa48cb23FNw/en-us_image_0000003600081708.png) 
   
  
  
@@ -278,17 +278,17 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
  
 地图容器页功能开发流程如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kZaTngrHSSW8xsBctXpNgA/zh-cn_image_0000002810651850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Uq_S9uCDQGKDKXnmPQnvvw/en-us_image_0000003600141655.png)
  
 地图容器页主要包含以下功能：
  
 
 - 
-创建地图组件：使用[Map Kit（地图服务）](https://developer.huawei.ditamap)的[MapComponent](https://developer.huawei.ditamap)创建地图实例，并通过回调获取[MapComponentController](https://developer.huawei.ditamap)，为后续定位、标记、路线绘制和地图避让提供控制入口。获取MapComponentController后，开启我的位置、复位按钮、实时路况和建筑物显示等地图基础能力；其中，复位按钮用于快速回到当前位置，底部面板场景下可隐藏缩放控件，避免控件与面板重叠。
+创建地图组件：使用[Map Kit（地图服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-kit-guide)的[MapComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-mapcomponent#mapcomponent)创建地图实例，并通过回调获取[MapComponentController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#mapcomponentcontroller)，为后续定位、标记、路线绘制和地图避让提供控制入口。获取MapComponentController后，开启我的位置、复位按钮、实时路况和建筑物显示等地图基础能力；其中，复位按钮用于快速回到当前位置，底部面板场景下可隐藏缩放控件，避免控件与面板重叠。
   
 
 - 
-设置当前位置：定位成功后，地图容器通过MapComponentController.[setMyLocation()](https://developer.huawei.ditamap)设置当前位置，并在坐标转换后通过[animateCamera()](https://developer.huawei.ditamap)移动地图镜头，保证用户进入页面后能快速看到当前位置附近的地图内容。
+设置当前位置：定位成功后，地图容器通过MapComponentController.[setMyLocation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#setmylocation)设置当前位置，并在坐标转换后通过[animateCamera()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#animatecamera)移动地图镜头，保证用户进入页面后能快速看到当前位置附近的地图内容。
   
 
 - 
@@ -312,7 +312,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
   
  | 面板类型  | 底部Mini面板  | 底部面板  | 悬浮面板  | 悬浮面板 
  
- | 首页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/mWPSwBpAQYGctlguIHNd_g/zh-cn_image_0000002838651767.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/yKm5LFpCQHKpBOnZSy3h_w/zh-cn_image_0000002838771791.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/zLWWTZDETCGVdREG61md2g/zh-cn_image_0000002810491858.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/nOdPy7YIQQqdGNFxO9rjJg/zh-cn_image_0000002810651852.png) 
+ | 首页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/m4fOHUL9QOut-N91AKRbPA/en-us_image_0000003600201197.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/QE_IZ8msQ8iJUN5_4XptWQ/en-us_image_0000003600081709.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/q3Z3P-B9Qv-Rt64jC3LpCA/en-us_image_0000003600141656.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/X6GUXMiHRXy5OT_WwUSUzQ/en-us_image_0000003600201198.png) 
   
  
  
@@ -346,7 +346,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 - 
 搜索入口交互：用户点击搜索框时，通过点击事件触发回调自动将面板提升到高档位；以直板机为例，点击搜索框面板自动升高示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/o8I_zEGFSX-OqHU0cRnuBg/zh-cn_image_0000002838651769.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/LcrNwAZjSUSuyd6h72ABew/en-us_image_0000003600081710.gif)
  
 
  
@@ -362,7 +362,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
   
  | 面板类型  | 底部Mini面板  | 底部面板  | 悬浮面板  | 悬浮面板 
  
- | 默认面板  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/unf29SvqR_SCAWxBiRZsBg/zh-cn_image_0000002838771793.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/dJ4xHNmgSyyTANdihq4s3A/zh-cn_image_0000002810491860.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/P4mPJ_-MRNy8bAkT3vv4JQ/zh-cn_image_0000002810651854.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/cOdZX6-DTESklo21TjSGrg/zh-cn_image_0000002838651771.png) 
+ | 默认面板  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Mq4dZloWSXyuKNEYlh-Omg/en-us_image_0000003600141657.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/prxSDYBgQSCjtvOQsFUrVA/en-us_image_0000003600201199.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/O66E08JtQp-ssNivNap0Gw/en-us_image_0000003600081711.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Tj0RwLfPQBGZ3orMjDopEQ/en-us_image_0000003600141658.png) 
   
  
  
@@ -378,7 +378,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
  
  | 2  | 结果列表  | 使用List组件展示搜索结果，高档位中支持纵向滚动浏览。 
  
- | 3  | 地图标记  | 使用MapComponentController.[addMarker()](https://developer.huawei.ditamap)添加搜索结果标记，并通过[MarkerOptions](https://developer.huawei.ditamap)配置标记的图标、位置和标题。 
+ | 3  | 地图标记  | 使用MapComponentController.[addMarker()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#addmarker)添加搜索结果标记，并通过[MarkerOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-common#markeroptions)配置标记的图标、位置和标题。 
   
  
  
@@ -394,7 +394,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
   
  | 面板类型  | 底部Mini面板  | 底部面板  | 悬浮面板  | 悬浮面板 
  
- | 地点详情页（含长截图）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/sLcR3Br0T8K9Ey3P1MYsVA/zh-cn_image_0000002838771795.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FZqTOCifR-GHnGAVtm1IBw/zh-cn_image_0000002810491862.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MjGpsQl1RmucArvbMp9koQ/zh-cn_image_0000002810651856.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/w5RrLEQrRoWDX6S-3bM-eA/zh-cn_image_0000002838651775.png) 
+ | 地点详情页（含长截图）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/a_IWwN4YS8yRQCDXIaU-uA/en-us_image_0000003600201200.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/nog7WNdHQkqJ1ToG_K0Yng/en-us_image_0000003600081712.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/HFkX9em7TImFD7BlVVaWRg/en-us_image_0000003600141659.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/LJdSAxfrSDiGbxrfAlXfwA/en-us_image_0000003600201201.png) 
   
  
  
@@ -428,7 +428,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
   
  | 面板类型  | 底部Mini面板  | 底部面板  | 悬浮面板  | 悬浮面板 
  
- | 路线规划页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/y36Z2_enRnCYQSxOXOiA7g/zh-cn_image_0000002838771797.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/maNZbB83Sa2DEC9IAvkDVw/zh-cn_image_0000002810491864.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/dNi3RQEbSO-d68ZStW5bEw/zh-cn_image_0000002810651858.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/UKTUaquhSimNXnulMr5-XA/zh-cn_image_0000002838651777.png) 
+ | 路线规划页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/j-vuR8QCQ5W1Jvbd0osODQ/en-us_image_0000003600081713.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/F29Q0thBRxO0ug6aoHDneA/en-us_image_0000003600141660.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/P8D1z4atTvW-IlNME7RIAQ/en-us_image_0000003600201202.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Chr8KSU2Q92QV_QrwaDsxg/en-us_image_0000003600081714.png) 
   
  
  
@@ -442,7 +442,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 地图路线区  | 调用MapComponentController.[addPolyline()](https://developer.huawei.ditamap)绘制路线折线，并通过animateCamera()将地图镜头聚焦于路线图。 
+ | 1  | 地图路线区  | 调用MapComponentController.[addPolyline()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#addpolyline)绘制路线折线，并通过animateCamera()将地图镜头聚焦于路线图。 
  
  | 2  | 起终点信息  | 使用[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件展示起点和终点，其中终点回显当前选中的地点名称。 
  
@@ -466,7 +466,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
  
 以直板机为例，返回清除路线并恢复地点标记的示意图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/gcc9e0qzSBqvYxuzasB6Pw/zh-cn_image_0000002838771799.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ERJ4UMRXRKaO_yC_IjkWfQ/en-us_image_0000003600141661.gif)
   
 
  
@@ -476,15 +476,15 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
  
 
 - 
-路线请求：页面进入时将地图状态切换为路线规划状态，并清理旧路线；随后优先使用当前定位作为起点，如果当前定位尚未就绪，则等待定位结果。起点坐标会通过map.[convertCoordinateSync()](https://developer.huawei.ditamap)完成坐标系转换，再使用Map Kit的[getDrivingRoutes()](https://developer.huawei.ditamap)发起驾车路线规划，通过[DrivingRouteParams](https://developer.huawei.ditamap)传入起点origins、终点destination等参数。
+路线请求：页面进入时将地图状态切换为路线规划状态，并清理旧路线；随后优先使用当前定位作为起点，如果当前定位尚未就绪，则等待定位结果。起点坐标会通过map.[convertCoordinateSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-functions#convertcoordinatesync)完成坐标系转换，再使用Map Kit的[getDrivingRoutes()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-navi-api#getdrivingroutes)发起驾车路线规划，通过[DrivingRouteParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-navi-api#drivingrouteparams)传入起点origins、终点destination等参数。
   
 
 - 
-路线结果处理：路线规划成功后，页面保存路径[RouteResult.routes](https://developer.huawei.ditamap)，并从首条路线的信息steps中提取[RouteRoad](https://developer.huawei.ditamap)数据，用于地图侧绘制路线；同时通过路线步骤中的duration和distance汇总总耗时与总距离，并在路线列表中展示不同路线方案。
+路线结果处理：路线规划成功后，页面保存路径[RouteResult.routes](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-navi-api#routeresult)，并从首条路线的信息steps中提取[RouteRoad](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-navi-api#routeroad)数据，用于地图侧绘制路线；同时通过路线步骤中的duration和distance汇总总耗时与总距离，并在路线列表中展示不同路线方案。
   
 
 - 
-路线地图同步：路线道路数据准备完成后，页面通过路线就绪回调将[RouteRoad](https://developer.huawei.ditamap).polyline传递给地图容器。地图容器将RouteRoad.polyline转换为路线点位集合，调用MapComponentController.[addPolyline()](https://developer.huawei.ditamap)接口绘制路线折线，并通过[MapPolylineOptions](https://developer.huawei.ditamap)配置折线样式和箭头纹理；随后根据路线点位计算东北角和西南角边界，传入map.[newLatLngBounds()](https://developer.huawei.ditamap)生成镜头更新对象，并调用MapComponentController.[animateCamera()](https://developer.huawei.ditamap)将路线完整展示在当前地图可视区域内。
+路线地图同步：路线道路数据准备完成后，页面通过路线就绪回调将[RouteRoad](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-navi-api#routeroad).polyline传递给地图容器。地图容器将RouteRoad.polyline转换为路线点位集合，调用MapComponentController.[addPolyline()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#addpolyline)接口绘制路线折线，并通过[MapPolylineOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-common#mappolylineoptions)配置折线样式和箭头纹理；随后根据路线点位计算东北角和西南角边界，传入map.[newLatLngBounds()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-functions#newlatlngbounds)生成镜头更新对象，并调用MapComponentController.[animateCamera()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#animatecamera)将路线完整展示在当前地图可视区域内。
   
 
  
@@ -494,7 +494,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
 导航类应用退到后台后，用户仍希望查看距离、车辆信息或导航状态。实况窗可以在通知中心和胶囊区域展示关键状态，减少用户频繁回到应用的操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/_S-MsqjqSxK2ePuQci2J5g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/FCWnAFQ7TSiN87c-bml9VA/note_3.0-en-us.png) 
  
 阅读本章节前，开发者需熟悉[Live View Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-introduction)及[实况窗支持对接的场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-introduction#实况窗支持对接的场景)，并进行[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-preparations)。下面将详细介绍实况窗在“一多”开发中的实践。
   
@@ -508,7 +508,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
  | 场景  | 实况卡片  | 实况胶囊 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/m3IZw9yeSzus8rzuABJ7xA/zh-cn_image_0000002810491866.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fWoNv_5JQm6a0tozzDMyQQ/zh-cn_image_0000002810651860.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/_ekdmod1Ru-aA6IdpdA0LA/en-us_image_0000003600201203.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gq6Mw8EuTfi_f3XovTxg7g/en-us_image_0000003600081715.png) 
   
  
  
@@ -554,7 +554,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
 电脑端地图容器页与移动端功能一致，信息面板固定在侧边栏，面板右侧承载地图画布和电脑端装饰工具栏。效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/FumRYQfJQsW0ene_dGoWQw/zh-cn_image_0000002838651779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/7tHMJMixQV2IiEIUMNIO_Q/en-us_image_0000003600141662.png)
  
 界面开发
  
@@ -572,7 +572,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/t3PswLyhRMe2RyHVCIIjHA/zh-cn_image_0000002838771801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xouOhaGIRSK5muov4AR2tQ/en-us_image_0000003600201204.png)
  
   
 []()[]()
@@ -602,7 +602,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
 电脑端地点搜索页在侧栏中展示搜索结果列表，在地图主区域同步展示搜索结果标记。运行效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/g10sRDmSQz6g5FFdjVbaeg/zh-cn_image_0000002810491868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/brveQh1dTmasLtoubB4Deg/en-us_image_0000003600081716.png)
  
 界面开发
   
@@ -624,7 +624,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
 电脑端地点详情页固定在侧栏中，用户可以在确认地点信息的同时查看地图中的目的地位置。运行效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dQktF1L-TZG33fuq695K6g/zh-cn_image_0000002810651862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jr-uzPXNRGqI9YTy7ktj_A/en-us_image_0000003600141663.png)
  
 界面开发
  
@@ -648,7 +648,7 @@ products层：多设备地图导航应用需要适配的设备包括直板机、
 
 电脑端路线规划页在侧栏中展示起终点和路线方案，在地图主区域展示完整路线走向。运行效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/EpPxmzvrQiiR1O7_QRt3Fg/zh-cn_image_0000002838651781.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/pXxSQSWMQmaUXcqgo5biUg/en-us_image_0000003600201205.png)
  
 界面开发
  

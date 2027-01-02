@@ -13,7 +13,7 @@
  
 应用当前已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/FSpusGJmSl-zYA3yTZknRw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/gpTzw-9GQYOJ4xXg8aAh3w/note_3.0-en-us.png) 
  
 阅读本文前，开发者需熟悉[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -41,7 +41,7 @@
 
 即时通讯应用的UX设计可参考社交通讯类多设备响应式设计指南的[社交通讯类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples2-0000001793536901)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/FYJ-YLYCRM6wmwyBxNucqQ/zh-cn_image_0000002838771665.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KOWx8lE-RFCTudarbUcYvQ/en-us_image_0000003600141707.png)
  
   
 []()[]()
@@ -63,7 +63,7 @@
  
 
 - 
-products层：即时通讯应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“pc”的HAP包作为电脑端的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
+products层：即时通讯应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“pc”的HAP包作为电脑端的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可以通过“一多”的[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
   
 
 - 
@@ -171,7 +171,7 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
 
  | 横向断点  | sm  | md  | lg 
   
- | 消息页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-Qc79J1NQ3-MJZte-1DTIg/zh-cn_image_0000002810491734.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/yXwqmzJjRJKkzlsMurPbcQ/zh-cn_image_0000002810651726.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AS7MTlPMQheVPXqJwJeYcA/zh-cn_image_0000002838651645.png) 
+ | 消息页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/HOAgf6zCS2CRP2q8DFla6g/en-us_image_0000003600201249.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/spUjXu8HQFOc44qWYmvXow/en-us_image_0000003600081761.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/hIfBqh-PQH-B0CCET4NQDA/en-us_image_0000003600141708.png) 
   
  
  
@@ -183,7 +183,7 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 顶部标题栏  | 使用响应式组件[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 
+ | 1  | 顶部标题栏  | 使用响应式组件[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件适应占满一屏。 
  
  | 2  | 消息列表  | 使用响应式组件[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)实现。通过[响应式环境变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/responsive-env-system-property)监听窗口尺寸布局断点（[WindowSizeLayoutBreakpointInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-observer#windowsizelayoutbreakpointinfo22)）变化，动态调整列表边距。 
  
@@ -191,7 +191,7 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
  
  | 4  | 消息详情  | 使用响应式组件[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性，当设备高度小于内容高度时，可滑动查看消息信息。 
  
- | 5  | 消息输入区域  | 使用沿水平方向布局容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)嵌套媒体组件[image](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-image)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性，消息输入框在不同断点下自适应拉伸。 
+ | 5  | 消息输入区域  | 使用沿水平方向布局容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)嵌套媒体组件[image](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-image)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性，消息输入框在不同断点下适应拉伸。 
   
  
  
@@ -205,7 +205,7 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
 
  | 横向断点  | sm  | md  | lg 
   
- | 通讯录页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/bdNGV1C9SXKPs8BTqIca3g/zh-cn_image_0000002838771667.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/h_eX9vvlRfSCxpgvz-tUtQ/zh-cn_image_0000002810491736.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/HEnPhVx_QseQliyKZWdi_A/zh-cn_image_0000002810651728.png) 
+ | 通讯录页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/kRPHSUe4SN6gu5KHf9VBpQ/en-us_image_0000003600201250.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/9Xa_dzGrTU2G7PZy2rA7gQ/en-us_image_0000003600081762.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/c8BOXpuESrqvT38Ycy303Q/en-us_image_0000003600141709.png) 
   
  
  
@@ -217,15 +217,15 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 顶部标题栏  | 使用响应式组件[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 
+ | 1  | 顶部标题栏  | 使用响应式组件[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件适应占满一屏。 
  
- | 2  | 搜索栏  | 使用沿水平方向布局容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性，搜索框在不同断点下自适应拉伸。通过监听断点变化，实现响应式排列。 
+ | 2  | 搜索栏  | 使用沿水平方向布局容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)实现。通过设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性，搜索框在不同断点下适应性拉伸。通过监听断点变化，实现响应式排列。 
  
  | 3  | 通讯录列表  | 使用堆叠容器[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)嵌套响应式组件[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)和[AlphabetIndexer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-alphabet-indexer)实现。通过监听断点变化，动态调整列表边距。 
  
  | 4  | 底部导航栏  | 使用响应式组件[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)实现。通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#barfloatingstyle)属性设置页签悬浮样式。 
  
- | 5  | 联系人主页  | 使用响应式组件[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)嵌套网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)实现。通过Grid的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)约束和设置image组件[objectFit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#objectfit)，使得Grid保持3列并横向自适应一屏。 
+ | 5  | 联系人主页  | 使用响应式组件[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)嵌套网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)实现。通过Grid的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)约束和设置image组件[objectFit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#objectfit)，使得Grid保持3列并横向适应一屏。 
   
  
  
@@ -239,7 +239,7 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
 
  | 横向断点  | sm  | md  | lg 
   
- | 朋友圈页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/RWoMi7MIR9y_A5bh8qKZyw/zh-cn_image_0000002838651647.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/OPH0jx7oQ1Gmkhv57lgfmg/zh-cn_image_0000002838771669.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GlhkG-ktRoK7Buz-Jj4Cqg/zh-cn_image_0000002810491738.png) 
+ | 朋友圈页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/1JIZLMmAT1aLYAS9SVzPkw/en-us_image_0000003600201251.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/WBimibrxQuikn2vaKKnaqg/en-us_image_0000003600081763.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/31isX91JQ9SRimlCx2eL3g/en-us_image_0000003600141710.png) 
   
  
  
@@ -251,9 +251,9 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 顶部标题栏  | 使用响应式组件[HdsNavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 
+ | 1  | 顶部标题栏  | 使用响应式组件[HdsNavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件适应性占满一屏。 
  
- | 2  | 朋友圈列表  | 使用响应式组件[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)嵌套网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)实现。通过Grid的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)约束和设置image组件[objectFit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#objectfit)，使得Grid保持3列并横向自适应一屏。 
+ | 2  | 朋友圈列表  | 使用响应式组件[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)嵌套网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)实现。通过Grid的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)约束和设置image组件[objectFit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#objectfit)，使得Grid保持3列并横向适应一屏。 
  
  | 3  | 底部导航栏  | 使用响应式组件[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)实现。通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#barfloatingstyle)属性设置页签悬浮样式。 
   
@@ -271,7 +271,7 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
 
 即时通讯应用消息页主要用于展示消息列表、消息详情，满足用户聊天需求。根据功能设计，将消息页相关内容划分为5个区域，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/rwzqNSKqTsmUtnPmLAmLGg/zh-cn_image_0000002810651730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/U3UswoirQ3qZONc5qmYe2Q/en-us_image_0000003600201252.png)
  
 界面开发
  
@@ -299,7 +299,7 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
 
 即时通讯应用通讯录页主要用于展示通讯录列表、联系人主页，满足查看联系人需求。根据功能设计，将通讯录页相关内容划分为5个区域，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/v9O-nvi4QleeuDWweYqUzA/zh-cn_image_0000002838651649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/k6ur8-3QTuy8JrrSKfEQxg/en-us_image_0000003600081764.png)
  
 界面开发
  
@@ -327,7 +327,7 @@ common层：为实现代码复用、减少冗余，在common层集中存放公�
 
 即时通讯应用朋友圈页主要用于展示朋友圈列表，满足查看朋友动态分享的需求。根据功能设计，将朋友圈页相关内容划分为3个区域，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/3vEz_fgfRGqeJ48Mr2iTSg/zh-cn_image_0000002838771671.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/__cY5uQTRFOfluqyVUJsew/en-us_image_0000003600141711.png)
  
 界面开发
  

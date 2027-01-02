@@ -21,7 +21,7 @@
 
 图文编创操作流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/MJyaAAaWQCSOa8vazhsT7g/zh-cn_image_0000002811006832.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/oHT1mMvUQBGpkTWloXAuwQ/en-us_image_0000003600141863.gif)
  
   
 []()[]()
@@ -136,7 +136,7 @@ photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessH
 
 长按图片可识别文字并实现物体抠图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3gmU65swRY6adG2Bt3jcog/zh-cn_image_0000002839126727.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/HHrhBf9bTNq4VJwrHkzxAQ/en-us_image_0000003600201405.gif)
  
   
 []()[]()
@@ -392,7 +392,7 @@ build() {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/P2BGO-ZHRZmp2UWnGKQtTg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/yXwPwt_zTF-_YQxiXrt_pQ/note_3.0-en-us.png) 
  
 本章节只介绍主干流程的关键代码，要实现自定义相机还需要其他配置，可详细关注封装模块CameraService文件，Moving Photo的使用可查看相关API说明：[@ohos.multimedia.movingphotoview（动态照片）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-movingphotoview)。
   
@@ -408,7 +408,7 @@ build() {
 
 跨端相册获取新的图片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/_egNfxgmSJ-SZWnN5894ew/zh-cn_image_0000002811166818.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/EQM_F6HnTlGX6LxU75RhjQ/en-us_image_0000003600081917.gif)
  
   
 []()[]()
@@ -422,7 +422,7 @@ build() {
 
 （1）使用跨设备互通组件需要连接网络并登录相同账号。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/9pFpfFr-QWyfkEnxgtnM8w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/13zt16rORESCZ6LbbRKM6Q/caution_3.0-en-us.png) 
  
 当前跨设备互通能力仅支持“重”设备调用“轻”设备，其中“重”设备指重量较大、便携性较差的设备，“轻”设备指重量较轻、便携性较好的设备。设备间可跨端调用关系如下说明：
   
@@ -516,7 +516,7 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 
 自由流转，接续编辑图文内容的功能已启用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/L0aoHjC8TnOZ9hsqaeyHOw/zh-cn_image_0000002839206739.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/f3g3rA6ERfKoo_sBeqIIlQ/en-us_image_0000003600141864.gif)
  
   
 []()[]()
@@ -642,7 +642,7 @@ private getAssetInfo(append: ImageInfo): commonType.Asset | undefined {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/TCI-AuGHQCuqcYBJ_YjVEA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/v-yiOTguSDKUxTRorrIelQ/note_3.0-en-us.png) 
  
 这部分代码写在EntryAbility中，而不是Page页中。使用AppStorage进行数据的持续保存和双向绑定，当数据变化时更新视图。
   

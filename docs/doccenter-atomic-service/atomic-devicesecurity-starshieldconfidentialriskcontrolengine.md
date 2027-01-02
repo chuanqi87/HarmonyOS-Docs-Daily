@@ -37,7 +37,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/8m9HKhCJSSyAaL7T-kML0Q/zh-cn_image_0000002806148584.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/OObJG7UPT6qcCYg7mmCDCQ/zh-cn_image_0000002838487033.png)
      
 流程说明：
      
@@ -47,7 +47,7 @@
        
 元服务应用在调用[importRiskFactors](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolengineimportriskfactors)和[getRiskControlResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolenginegetriskcontrolresult)接口时，需传入随机生成的nonce值。返回的检测结果中将包含该nonce值，开发者可通过校验此值确认响应与请求的对应关系，并防范重放攻击。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/rxgY_mc1RBy-hxoYa0sbrA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/xQAsPRvQSCSO2KgiAsIW9Q/note_3.0-zh-cn.png)         
          
           
 -            

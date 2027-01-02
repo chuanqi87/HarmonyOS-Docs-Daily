@@ -9,12 +9,12 @@
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击“应用管理”。
 
-- 在左上角的应用列表中选择对应应用/元服务。
+- 在左上角的应用列表中选择对应HarmonyOS应用/元服务。
 
 - 左侧导航栏选择“质量和运维 > APMS >故障指标”，进入故障指标主界面
 
 - 选择“应用冻屏”页签，进入应用冻屏页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/4Bje-TBnRd27HthQ3LD_1Q/zh-cn_image_0000002768087199.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/kVkka3txQjOhsN4WxZo6Kg/zh-cn_image_0000002817084880.png)
  
 以下为应用冻屏指标图表对应的筛选条件说明： 
 
@@ -35,6 +35,12 @@
 系统版本
    | 
 应用运行的系统版本
+  
+ 
+ | 
+设备类型
+   | 
+设备类型，例如：phone
   
  
  | 
@@ -104,9 +110,9 @@ ROM版本
  
  
  
-
-- 点击右下角“展开”按钮可以展开全部的条件筛选区，点击“收起”按钮则将条件筛选区折叠为两行。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/cbxWnAUkSyWVIrml1YMQHQ/zh-cn_image_0000002738608552.png)
+点击右下角“展开”按钮可以展开全部的条件筛选区，点击“收起”按钮则将条件筛选区折叠为两行。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/z5Jc9TMSTMqtDJKeSS6qUQ/zh-cn_image_0000002817245064.png)
  
 
  
@@ -115,13 +121,13 @@ ROM版本
 
 应用冻屏趋势分析呈现应用冻屏数据随时间的变化情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/j1bJEY6LSKGnoajAJ25bjQ/zh-cn_image_0000002719090262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/IHEoRkYHR2KHl8W4t8L2NA/zh-cn_image_0000002845204833.png)
  
 
-- 点击左上角的“应用冻屏率”、“应用冻屏次数”、“应用冻屏设备数”按钮，可以切换应用冻屏数据的指标计算方式。
+- 点击左上角的“应用冻屏率”、“应用冻屏次数”、“应用冻屏设备数”、“设备总数”按钮，可以切换应用冻屏数据的指标计算方式。
 
 - 点击右上角的“↓”按钮，可以下载当前趋势图表的指标数据。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/UWvZr5HhSZe8B8k_zBb_ug/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7Ee-15ZkQgaOThFinNzrUw/note_3.0-zh-cn.png) 
 
 
 - 指标统计方式：
@@ -131,6 +137,8 @@ ROM版本
 - 应用冻屏次数：APP_FREEZE故障次数。
 
 - 应用冻屏设备数：应用冻屏次数基于设备标识符（系统升级会重置）去重得到。
+
+- 设备总数：所有设备数量。
 
  
 
@@ -143,13 +151,13 @@ ROM版本
 []()[]()
 #### 版本对比
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/nRI5uVGUSe-ym87SF_cIkQ/zh-cn_image_0000002748610245.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/XiHScq5ORLiBe3CLTCN7Fw/zh-cn_image_0000002817085276.png)
  
 
 - 趋势图表默认开启版本对比功能，使用该功能可以对比当前版本与对比版本间的崩溃趋势变化。鼠标悬停在趋势图上时，会展示当前位置的对应时间段的对比数据与优劣化百分比。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/yu82rHLsQ8SfvGLpoCzAsQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/QCZNifYvSTS0vRpGQCTIjg/note_3.0-zh-cn.png) 
 
 当前版本为筛选区指定的应用版本，若筛选区未选择，则为全部版本。
  
@@ -167,12 +175,20 @@ ROM版本
 
 应用冻屏维度分析呈现应用冻屏数据与应用版本等维度的集中分布关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/W590isZJSrCancu4Fchd6w/zh-cn_image_0000002719090264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/dxlCMPDOR9KfB5lhQtnCbw/zh-cn_image_0000002808112270.png)
  
 
 - 维度分布图表默认展示应用冻屏的“发生次数”在“应用版本”、“系统版本”、“设备型号”三个维度上的Top5分布情况，展示对应维度值与占比。
 
 - 切换右上角下拉筛选可以更新维度分布的计算依据，支持“发生次数”与“影响设备数”。
+
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/rOhj9Ii3Ta2GACFBKXlWvA/note_3.0-zh-cn.png) 
+
+发生次数占比：当前应用版本/系统版本/设备型号的应用冻屏发生次数占总应用冻屏次数的占比。
+ 
+影响设备数占比：当前应用版本/系统版本/设备型号的设备数占总设备数的占比。
+ 
 
  
  
@@ -181,13 +197,13 @@ ROM版本
 
 应用冻屏Top问题呈现的是出现频率最高、最具代表性的故障问题集合。其展示了问题的特征ID、发生次数等基础信息，并且支持跳转查看问题分析报告。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/gD65mTgvT-GhpH0ONDqpRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Rbxu9fyBQRa6blg2Y1EjVA/note_3.0-zh-cn.png) 
 
 应用冻屏问题是将同类故障及其上报的日志文件进行聚合分析，从而形成统一的问题记录。但是，应用应用冻屏日志文件上报策略为半小时聚合上报一次。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/clxTIlBpTPWaUfFhGQnSZw/zh-cn_image_0000002748530167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/lBOMXXoLSl-NokmrMrZx9Q/zh-cn_image_0000002808272288.png)
  
 
 - 点击某一问题右侧操作栏的“查看”，可以跳转“故障分析”，查看当前问题的故障分析报告。

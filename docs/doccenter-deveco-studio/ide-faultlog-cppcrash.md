@@ -8,7 +8,7 @@
  
 
 - 打开FaultLog窗口，双击cppcrash日志，Fault Info右侧会出现Fault Analysis页签。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/YSRs22MQTqSGkcmDxxzf8Q/zh-cn_image_0000002810431426.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/tgj13ly6ShCqFZUTwxhfZw/zh-cn_image_0000002792862836.png)
  
 
 - 点击Fault Analysis页签，会展示结构化的日志信息。
@@ -24,7 +24,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/cpCkczW1R5q1vEKL_HnOIQ/zh-cn_image_0000002810591424.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/M79OX56FQcuswVl9tv6elA/zh-cn_image_0000002792862832.png)
  
 
  
@@ -109,7 +109,7 @@ Abnormal signal
 
 Stacks页面包含了FaultLog中的堆栈信息，并以线程为单元进行折叠，点击展开按钮，可以展开对应线程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ueqELWwrS4W_EATdxeSrpg/zh-cn_image_0000002810431424.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/1thinkWvRnOY45gTMZvyVg/zh-cn_image_0000002821822739.png)
  
 图中标注1的勾选框是展开应用堆栈，标注2的勾选框是展开系统堆栈，两个勾选框一共组成了四种状态，具体如下表。
   
@@ -153,4 +153,4 @@ Stacks页面包含了FaultLog中的堆栈信息，并以线程为单元进行折
 
 Logs页面展示了FaultLog中的HiLog日志，支持日志级别的过滤和搜索。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/P5GYBlmwQ2ONrWyYFbtuYA/zh-cn_image_0000002838591339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/GP60ugXFSOqby2Blii1Jew/zh-cn_image_0000002821742743.png)

@@ -9,7 +9,7 @@
 
 本文将介绍如何在音乐播放类应用的实际开发过程中实现“一次开发，多端部署”。收听音乐是大众最受欢迎的日常娱乐方式之一，而音乐播放应用是其核心载体。多设备音乐播放案例围绕首页、歌单详情页和全屏播放页等核心页面展开，覆盖了用户从音乐浏览、歌单查看到沉浸式播放的完整音乐欣赏链路。文章重点介绍关键布局能力及对应实现。当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和智能穿戴。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/e4gDd3oaQUKgHIGjVNr41Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/RLKmTlsrS1yh-4JI2zeItA/note_3.0-en-us.png) 
  
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -37,7 +37,7 @@
 
 应用的UX设计可参考[音乐听书](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples1-0000001957369849#section12973333171715)的多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Dvw_8Q54TECJepvE5pKWqA/zh-cn_image_0000002838771641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/gAHK0mjKTtSuD9sFzLABhw/en-us_image_0000003600081675.png)
  
   
 []()[]()
@@ -119,7 +119,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
     │       │   ├── pages                                   // 页面路由（主导航与壳层）
     │       │   └── phonebackupextability                   // 手机侧备份扩展Ability
     │       └── resources                                   // 权限声明、页面profile、图标与多语言
-    ├── pc                                                  // PC/2in1应用入口
+    ├── pc                                                  // 电脑应用入口
     │   └── src/main                                        // 模块标准源码与资源根目录
     │       ├── ets                                         // ArkTS入口与页面根目录
     │       │   ├── pages                                   // PC主页与路由页面
@@ -168,7 +168,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 - 
 窗口沉浸式
  
-根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。推荐开发者使用[实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive#实现沉浸式效果)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用window.[setWindowDecorVisible](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)(false)隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
+根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。推荐开发者使用[实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive#实现沉浸式效果)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用window.[setWindowDecorVisible](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)(false)方法隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
   
 
  
@@ -184,7 +184,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向（/纵向）断点  | sm/md  | sm  | md  | lg、xl 
   
- | 首页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ZklYhUEfQDmumAkWQ1faLg/zh-cn_image_0000002810491710.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cOe3NTuLRXq64CtFaJIOBw/zh-cn_image_0000002810651702.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8davxBhgTCSGzoPoEo746A/zh-cn_image_0000002838651621.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/I8Apjy9STziQVm0iHj9ddA/zh-cn_image_0000002838771643.png) 
+ | 首页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/8yM5u2ZPR1SqNMgvJycCUQ/en-us_image_0000003600141622.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Kp-n5G5hQneUHBbNaeRR4w/en-us_image_0000003600201164.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/1ChtEzc7T_Szz-RFagYF6w/en-us_image_0000003600081676.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/9ITwlgg2Q3ymH9SBtobEiA/en-us_image_0000003600141623.png) 
   
  
  
@@ -222,7 +222,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向（/纵向）断点  | sm/md  | sm  | md  | lg、xl 
   
- | 列表页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/ce0F2IA7QtOEIo0Tep3JbA/zh-cn_image_0000002810491712.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/BfwQV5qaS2a4_UnbtT0h0A/zh-cn_image_0000002810651704.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/rxelKYUwQueNGA-2la4DSg/zh-cn_image_0000002838651623.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/MZZOHuHSQkyHwQjFRAKh7A/zh-cn_image_0000002838771645.png) 
+ | 列表页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/B8ZEK1lCRYKmE_oIQ3kd1A/en-us_image_0000003600201165.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Ac9jnjekSR2jGQ3EpNOfpg/en-us_image_0000003600081677.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/WMP0yZV1Tii3UE1iN18NdQ/en-us_image_0000003600141624.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/AMPOPFcoRQWgr74ly49FzA/en-us_image_0000003600201166.png) 
   
  
  
@@ -268,9 +268,9 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向（/纵向）断点  | sm/md  | sm  | md  | lg、xl 
   
- | 播放页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/PYIroCHmSbqxgDYLrc5gQg/zh-cn_image_0000002810491714.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/28TJUripQQeVGYQYk0rFcw/zh-cn_image_0000002810651706.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/pXMuWvruSJab5PmGZoHTnw/zh-cn_image_0000002838651625.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/oclQH1OVQSqMb10tEL1K1Q/zh-cn_image_0000002838771647.png) 
+ | 播放页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/qOmc7qV7Tz-NPtNhYxfsPA/en-us_image_0000003600081678.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/7uUL5BoYT3Szex4IREa3jQ/en-us_image_0000003600141625.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/uE064acsT_SXXmr4LagxZA/en-us_image_0000003600201167.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ymjyvyjiQ2iDiSKUDqTAPg/en-us_image_0000003600081679.png) 
  
- | 歌词页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/QM2MWHWtQrSBvAzagCGGJg/zh-cn_image_0000002810491716.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/kPsjMsMIRWGcUvWCDE7d0w/zh-cn_image_0000002810651708.png)  |    |   
+ | 歌词页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/92-odC1pQM24c3laTolCfw/en-us_image_0000003600141626.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/PM9fggt1Q2yui4ZyFwhoIA/en-us_image_0000003600201168.png)  |    |   
   
  
  
@@ -318,7 +318,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
  
 效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/K7P64OsyRbOdK1ONhfIeag/zh-cn_image_0000002838651627.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/y5Rj-Je5REajkk1OM8-SDQ/en-us_image_0000003600081680.png)
  
 界面开发
  
@@ -352,7 +352,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
  
 效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Odn5YqHTS_ObjPj30HRSDQ/zh-cn_image_0000002838771649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/O_wfEvQlQTOZhaUcTpVL3g/en-us_image_0000003600141627.png)
  
 界面开发
  
@@ -394,7 +394,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
  
 效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/aeXFwJ56SK-o3tt9IF3j4g/zh-cn_image_0000002810491718.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/T4N2ztjcQfuFE4OnBZNo2Q/en-us_image_0000003600201169.png)
  
 界面开发
  
@@ -422,7 +422,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
  
 效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qkDALeHtTWGJFXFGBu8-Cw/zh-cn_image_0000002810651710.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/8dHO21wHQEKH6L5L0dudtg/en-us_image_0000003600081681.png)
  
 界面开发
  
@@ -456,7 +456,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 穿戴首页通过[ArcSwiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arcswiper)实现首页与歌单列表的横向切换，并在首页显示当前播放的音乐以方便用户操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/g4rI5zH5RNOHkTh__-iJQw/zh-cn_image_0000002838651629.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/PAsxZRNUTp-fiSlo681l1Q/en-us_image_0000003600141628.png)
  
 实现方案如下表：
   
@@ -478,7 +478,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 穿戴列表页主要展示歌曲列表内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/1Q3M-p-mTuGD0Z9w3ZN61w/zh-cn_image_0000002838771651.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/a8DsCKTiQN2E-EoMdMwQZg/en-us_image_0000003600201170.png)
  
 实现方案如下表：
   
@@ -496,7 +496,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 穿戴播放页划分为三个区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/nMiKo2UdTkK5UEzz0wYyeA/zh-cn_image_0000002810491720.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ql27EAndQVWwIsg-ApeE8A/en-us_image_0000003600081682.png)
  
 实现方案如下表：
   

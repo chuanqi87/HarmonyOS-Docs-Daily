@@ -9,13 +9,13 @@
 
 当元服务需要获取用户发票抬头时，可使用[选择发票抬头Button](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-button-invoice-title)，帮助用户打开发票抬头选择页面进行选择或管理发票抬头。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dC7com-7Qf6nt2omUjOcWw/zh-cn_image_0000002834388353.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/5GFrp538R0GABq5x2gNahw/zh-cn_image_0000002810367116.png)
  
   
 []()[]()
 #### 业务流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/SqQfkabXR165hY4AkSkJZA/zh-cn_image_0000002805988660.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/PSvk8ulMSMe7nHzm4hCxRA/zh-cn_image_0000002838527015.png)
  
 流程说明：
  

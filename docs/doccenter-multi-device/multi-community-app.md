@@ -9,7 +9,7 @@
 
 本文从当前常见的多设备应用场景中，选取社区评论应用作为典型案例，详细阐述“一多”理念在实际开发中的应用。社区评论应用的核心功能包括关注首页和热点页查看。基于这些核心功能，案例实现了关注页、热点页、社交详情、图片详情图片查看和输入评论等典型页面。文章重点介绍关键布局能力及对应实现。当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/EDP_kJ11RY6y4kAQDea1Kg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/DvgLABtWQoSJEfvjxwJMKQ/note_3.0-en-us.png) 
  
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
   
@@ -37,7 +37,7 @@
 
 应用的UX设计可参考[社交通讯类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples2-0000001793536901)的多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-xkxOSKzTeqOoZ63ZR3RwQ/zh-cn_image_0000002810491740.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/nCF4uVCpQ62zpcevbuVxmA/en-us_image_0000003600201235.png)
  
   
 []()[]()
@@ -59,7 +59,7 @@
  
 
 - 
-products层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
+products层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[适应性布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
   
 
 - 
@@ -162,7 +162,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向断点  | sm  | md  | lg 
   
- | 关注页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/cQTSGsxNRs-gfxlQ4w515Q/zh-cn_image_0000002810651732.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/zKZwoFteSr6cTouhNTPcyg/zh-cn_image_0000002838651651.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/NhVoTIj8Tfa7dEQAdi0RgQ/zh-cn_image_0000002838771673.png) 
+ | 关注页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/PuUun3cqQj2bI1NRbTjf9w/en-us_image_0000003600081747.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Kn13AtwDQ1abPElpAfE_1g/en-us_image_0000003600141694.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/EJ5O-CnYTji1Zs-dzmevlg/en-us_image_0000003600201236.png) 
   
  
  
@@ -194,7 +194,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向断点  | sm  | md  | lg 
   
- | 热点页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/0eIG6s3DR2CGZepbbC4vzA/zh-cn_image_0000002810491742.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/j68CYGHYQAStN4tflJKpKw/zh-cn_image_0000002810651734.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/MViY5IpJRZGkMEUCugOTpw/zh-cn_image_0000002838651653.png) 
+ | 热点页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/8QAvfrbnQtyYCT09NFLgwA/en-us_image_0000003600081748.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Z35rsfHhRZKkyjylejdcmQ/en-us_image_0000003600141695.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/6ZZ6sLQNSnGfULKuaYhADQ/en-us_image_0000003600201237.png) 
   
  
  
@@ -224,7 +224,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向断点  | sm  | md  | lg 
   
- | 社交详情页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/3IMhCyh1QE-0N9-95N-1CA/zh-cn_image_0000002838771675.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xCVSqYpnRnmXqcHwZZIZnA/zh-cn_image_0000002810491744.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/NVwPVIRpQwiHbRyPslAICA/zh-cn_image_0000002810651736.png) 
+ | 社交详情页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/c_qmRfmkRayiMgvr36TveA/en-us_image_0000003600081749.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ciijhgnkTbubNZptYu6u-A/en-us_image_0000003600141696.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/8z3rTy0ORd28Uk-095de5Q/en-us_image_0000003600201238.png) 
   
  
  
@@ -236,7 +236,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 顶部标题栏  | 使用响应式组件[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)设置[title](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#title)属性实现。在不同的设备宽度下组件自适应占满一屏。 
+ | 1  | 顶部标题栏  | 使用响应式组件[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)设置[title](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#title)属性实现。在不同的设备宽度下组件适应占满一屏。 
  
  | 2  | 社交内容区+图片展示区  | 常用基础组件+使用嵌套网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)实现。通过设置[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#columnstemplate22)布局列数，以实现在不同设备上展示不同列数。 
  
@@ -256,7 +256,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 横向断点  | sm  | md  | lg 
   
- | 图片详情页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/FYyTtpHIRU2Lu_VZJcGZfQ/zh-cn_image_0000002838651655.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/VJZF21mzRRegLXRHZ9mDIw/zh-cn_image_0000002838771677.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/J4sRBOBzQbiuxcKxW7eb9Q/zh-cn_image_0000002810491746.png) 
+ | 图片详情页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/LrNu-RU-S3CTb_4POQPcxg/en-us_image_0000003600081750.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/wzHH2TskRBuNtYlZieTUTQ/en-us_image_0000003600141697.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/JIu0fIPqT5eVwU79xP5OXg/en-us_image_0000003600201239.png) 
   
  
  
@@ -268,7 +268,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
  | 区域编号  | 简介  | 实现方案 
   
- | 1  | 图片展示页  | 图片自适应并占据整个页面展示。 
+ | 1  | 图片展示页  | 图片适应并占据整个页面展示。 
   
  
  
@@ -284,7 +284,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 社区评论应用首页作为业务入口，关注页相关内容划分为4个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/THmxvvpCSC6PqCXPxNJcFw/zh-cn_image_0000002810651738.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/TTxsu8XfSp6OW4YzQEHUaw/en-us_image_0000003600081751.png)
  
 界面开发
  
@@ -310,7 +310,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 热点页用于展示当前实时热点内容。根据功能设计，热点页相关内容划分为3个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/JozsZ0NwSKy5lZ8yH0u8Yg/zh-cn_image_0000002838651657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/WNtB-AFUSfyoUF4MDa9nQw/en-us_image_0000003600141698.png)
  
 界面开发
  
@@ -334,7 +334,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 根据功能设计，社交详情页相关内容划分为5个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PSuekOc8T7OaA_ywmWthcw/zh-cn_image_0000002838771679.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/v3eA0ZtjR9OVX8L4wzAD6g/en-us_image_0000003600201240.png)
  
 界面开发
  
@@ -362,7 +362,7 @@ common层：为实现代码复用并减少冗余，集中存放公共常量、�
 
 图片详情页相关内容划分为1个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/aSSLDZmuTQyaN8x1Elp6gg/zh-cn_image_0000002810491748.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9WIABFzfSVO7XPe4V7NA2w/en-us_image_0000003600081752.png)
  
 界面开发
  

@@ -33,7 +33,7 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
   
  | 多设备适配总场景入口  | [hmos-multidevice-scenario-entry](https://gitcode.com/HarmonyOS_Skills/harmonyos-agent-skills/tree/main/06-solutions/multi-device/hmos-multidevice-scenario-entry)  | 意图识别和场景路由的总入口  | phone/tablet/tv/2in1/wearable 
  
- | 屏幕窗口尺寸适配  | [hmos-multidevice-screen-window-size](https://gitcode.com/HarmonyOS_Skills/harmonyos-agent-skills/tree/main/06-solutions/multi-device/hmos-multidevice-screen-window-size)  | 响应式布局、自适应布局、窗口变化监听  | phone/tablet/tv/2in1/wearable 
+ | 屏幕窗口尺寸适配  | [hmos-multidevice-screen-window-size](https://gitcode.com/HarmonyOS_Skills/harmonyos-agent-skills/tree/main/06-solutions/multi-device/hmos-multidevice-screen-window-size)  | 响应式布局、适应性布局、窗口变化监听  | phone/tablet/tv/2in1/wearable 
  
  | 设备折叠状态适配  | [hmos-multidevice-fold-state](https://gitcode.com/HarmonyOS_Skills/harmonyos-agent-skills/tree/main/06-solutions/multi-device/hmos-multidevice-fold-state)  | 开合连续、折痕避让、悬停适配  | phone/tablet/tv/2in1/wearable 
  
@@ -79,9 +79,9 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 
  | 状态  | 直板机效果图  | 双折叠展开态效果图  | 平板效果图 
   
- | 使用AI Skill适配前  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Um-yTmPWQGiv3v4SjiDGiQ/zh-cn_image_0000002810491646.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/-pw5Lt27TwmshVpXtOSb_w/zh-cn_image_0000002810651640.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_oCsdq4nQN-yHptTRJ4G-g/zh-cn_image_0000002838651559.png) 
+ | 使用AI Skill适配前  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/o5osilv2SxOZyTygFJZ6KQ/en-us_image_0000003600141734.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/wKRyNWk-QeKBRbFWoV65wg/en-us_image_0000003600201276.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/1lozVODuSH29bSn1yr84nA/en-us_image_0000003600081788.png) 
  
- | 使用AI Skill适配后  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/NQriX5kIS1OnNZ-ji8ttqg/zh-cn_image_0000002838771581.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/yM_-dDaVSdWlovNes-aiUA/zh-cn_image_0000002810491648.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/2Bd5lHtNSJ2m8dkwUIChXQ/zh-cn_image_0000002810651642.png) 
+ | 使用AI Skill适配后  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/hr-TE8BwQIOW7hg9Y_gsYw/en-us_image_0000003600141735.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/3Pjo-eKlSLOA7AVx5s6a_A/en-us_image_0000003600201277.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/_6hrIoutSkC6VFbm_VSRiw/en-us_image_0000003600081789.png) 
   
  
  
@@ -97,7 +97,7 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 
 1、使用DevEco Code作为AI工具，启动DevEco Code并选择[Agent模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-agent)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Yj8qZbvUTX2-58OqOGBNqg/zh-cn_image_0000002838651561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/8OFctOoZSNyozSfuttp9lQ/en-us_image_0000003600141736.png)
  
 对于刚接触多设备适配的开发者，建议选择Build模式，通过自然语言描述需求，由入口Skill自动路由到对应的场景Skill进行处理，快速完成适配。
  
@@ -119,7 +119,7 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
  
 具体放置流程可参考[创建自定义Skill](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-common-configure#section4684243316)，通过在DevEco Code对话框输入**/skills**可查看所有Skill，下图为多设备Skill配置成功的效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/vBQSNASFRVScGggV4db2Mg/zh-cn_image_0000002838771583.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/jrwDG5PQSkyV4tSJ7IlrBg/en-us_image_0000003600201278.png)
  
 3、在DevEco Code中用自然语言描述多设备适配需求。
  
@@ -137,19 +137,19 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 - 所有设备应当选择合理的窗口旋转策略。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/9OQq0JaERoOwpGSElAPUNA/zh-cn_image_0000002810491650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Z6ZE3XicT5q5m7Y2bNbW_A/en-us_image_0000003600081790.png)
  
 4、由AI自动完成多端适配代码的编写与修改。
  
 入口Skill自动分析需求，判定适配阶段，路由到对应的场景Skill，由场景Skill结合源码完成适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Y0SrIV0wSe2fyATiQcVX6A/zh-cn_image_0000002810651644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/07_PWmIFTfmlpfxBSz1Ebw/en-us_image_0000003600141737.png)
  
 5、由AI自动执行多端适配测试并预返工。
  
 多端批量检测布局适配问题、编译问题、开合问题等，提前修复。涉及折叠屏开合的内容，会连接至多设备验证指南，对折叠态、展开态、三屏态、悬停态进行额外的布局适配验证。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/7bsbHsNTQfW36sshAbhFew/zh-cn_image_0000002838651563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ByHId_beTbqS777YuWaxmQ/en-us_image_0000003600201279.png)
  
   
 []()[]()

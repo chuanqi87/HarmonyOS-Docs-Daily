@@ -9,7 +9,7 @@
 
 音频波形动画是音频数据的线性波形显示，其中，水平X轴用于衡量时间，垂直Y轴用于衡量振幅，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/59hrkmEUQp2XUrD8IQZa7g/zh-cn_image_0000002811006848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/BQw44n7AR9KV9MuYg793PQ/en-us_image_0000003600201395.png)
  
 由于音频波形可以清晰地显示振幅变化，因此非常适合于直观显示声音、音乐等的音量大小变化，常用于用户在录音或播放录音过程中实时展示音量大小的场景。
  
@@ -31,7 +31,7 @@
 
 dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示中，通常使用dBFS衡量数字音频中的信号强度。其计算公式如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bQadJESqSA6_Pa0byjcbdw/zh-cn_image_0000002839126743.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/qsdO8r-fRUWsrhK6_Sme2Q/en-us_image_0000003600081907.png)
  
 其中，A表示当前采样点的振幅值（即该时刻音频数据的瞬时数值）。Amax表示在当前位深下，系统所能表示的最大振幅值。
  
@@ -47,7 +47,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 开发者在开发录音播放等场景时，为了体现当前播放音量的大小，需要实现音频播放波形，下面将介绍如何基于AudioRenderer实现音频播放波形。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/1U8S832fTxmmQiH44rQCHQ/zh-cn_image_0000002811166834.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/4-O6cnvyRtSJTB7-mGb0Og/en-us_image_0000003600141854.gif)
  
   
 []()[]()
@@ -88,7 +88,7 @@ this.renderer.on('writeData', (buffer: ArrayBuffer) => {
 });
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/SK9CmRBVQ2qBVoWASX5nJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0f46cksKR6u7vyKEPhNAjQ/note_3.0-en-us.png) 
   
 为了后续波形显示，此处在处理音频数据时，将当前获取的位深进行了平方。
   
@@ -155,7 +155,7 @@ drawOnPlay(): void {
 
 开发者在开发通讯软件的语音录制发送、音乐录制等场景时，为了体现当前录制音量的大小，需要实现音频录制波形。下面将介绍如何基于AudioCapturer实现音频录制波形。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/EGn5CJBcRHq6X8AF6evIOQ/zh-cn_image_0000002839206755.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/tjzlxY8PRWmeaoO6r5OmMg/en-us_image_0000003600201396.gif)
  
   
 []()[]()

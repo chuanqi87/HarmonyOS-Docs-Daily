@@ -82,9 +82,6 @@
 - [元服务隐私协议弹框同意后展示业务页面](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-product-25)
  
  
-- [元服务卡片添加至桌面或负一屏](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-26)
- 
- 
 - [元服务打包大小限制](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-product-27)
  
  
@@ -92,9 +89,6 @@
  
  
 - [元服务是否支持通过扫码直接进行功能验证](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-product-29)
- 
- 
-- [小程序如何转换元服务](https://developer.huawei.com/consumer/cn/doc/atomic-faqs/faqs-product-30)
  
  
 - [元服务中Navigation替换AtomicServiceNavigation](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-product-31)

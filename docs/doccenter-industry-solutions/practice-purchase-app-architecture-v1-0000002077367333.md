@@ -21,7 +21,7 @@
 []()[]()
 #### 应用布局
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/BDLTkXAaT6eXPH3Nvngg-w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/fm3P2bBuTcuImdrM8eKY-A/note_3.0-zh-cn.png) 
 
 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
  
@@ -42,7 +42,7 @@
    | 
 图 1 应用主要页面与布局
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MsNpL5WrSEGxpIpfynQTBw/zh-cn_image_0000002786509064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/NOG-lsv0QkGCp4TmhEK0NA/zh-cn_image_0000002818540690.png)
   
   
  
@@ -94,13 +94,19 @@
  | 
 我的
    | 
-订单管理、收货地址、隐私声明、消息、关于、登录/退出
+订单管理、收货地址、隐私声明、关于、登录/退出
   
  
  | 
 消息
    | 
 查看消息、删除消息
+  
+ 
+ | 
+登录
+   | 
+密码登录、短信验证码登录、滑块/语音人机验证、注册、登录态保持
   
   
  
@@ -119,7 +125,7 @@
  
 图 2 软件视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/NsXOIA-8S3O5AesUfU7NCQ/zh-cn_image_0000002815549745.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/81VgaemWT3WyftwL7KY8Yw/zh-cn_image_0000002846540511.png)
  
  
 []()[]()
@@ -129,7 +135,7 @@
  
 图 3 逻辑视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_S5lPEhHToSTIyh21WVQgA/zh-cn_image_0000002815389951.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/dYmQg9-pRC-GwRBIlQZM9Q/zh-cn_image_0000002818380996.png)
  
  
 []()[]()
@@ -151,7 +157,7 @@
  
 图 4 购物比价类应用扫码功能入口
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/tHxGkiiLRAmT71vXX_w2lA/zh-cn_image_0000002815550021.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/MgYlpl7XRSqX_Pa-f9JcEA/zh-cn_image_0000002846580789.png) 
  
 方案设计
  
@@ -195,7 +201,7 @@ customScan (自定义界面扫码)
  
 图 5 以图识物功能页面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/9_uo5TjSTdGUu52vmnTkfQ/zh-cn_image_0000002815390515.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/DAP54hD8SRyKgrZ3dWyUuQ/zh-cn_image_0000002818541160.png) 
  
 方案设计
  
@@ -215,7 +221,7 @@ customScan (自定义界面扫码)
  
 图 6 消息消除功能页面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/x08CX5DTSy6iDa2VeqM7OA/zh-cn_image_0000002786511348.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/4N-yI2eeQmCETLZH4X242A/zh-cn_image_0000002846541201.png) 
  
 方案设计
  
@@ -227,9 +233,43 @@ customScan (自定义界面扫码)
  
  
 []()[]()
+#### [h2]无障碍适配
+
+功能设计
+ 
+本案例所有页面均已适配无障碍屏幕朗读能力，各页面交互组件均按ArkUI无障碍规范提供朗读焦点、朗读文本与自定义朗读操作，关键操作后主动播报状态变化。本节介绍其中的典型适配案例：
+ 
+
+- 聊天页面（位于消息模块）：文本、图片、语音消息气泡按消息类型朗读发送方与内容/时长；
+
+- 购物车列表页：列表项朗读选中状态并提供“选择/取消选择、加数量、减数量、删除”自定义朗读操作；
+
+- 商品详情页视频播放器：屏幕朗读开启时常显播放按钮与控制条，播放/暂停切换后主动播报；
+
+- 相机页面：“扫码/识物”页签聚合为朗读焦点并可切换；
+
+- 登录模块：针对视障人群推出语音验证功能，常见页面路径：我的-登录-短信验证码登录，进入语音验证后通过设备TTS逐位朗读四位数字验证码，输入匹配后通过验证并发送短信验证码，如下图所示：
+
+ 
+图 7 登录模块语音验证功能页面
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/j7sFYQUTRLi8YKLlV1pZjw/zh-cn_image_0000002846581495.png) 
+ 
+方案设计
+ 
+基于ArkUI组件无障碍能力为屏幕朗读器提供焦点聚合、朗读文本与自定义操作；公共模块AccessibilityAnnouncer封装无障碍事件发送，在关键操作后主动播报状态变化；ScreenReaderMonitor监听屏幕朗读开关状态并写入AppStorage，视频播放器据此在屏幕朗读开启时调整控件可见性策略。
+ 
+登录模块语音验证基于[Core Speech Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/core-speech-introduction)的文本转语音能力，TtsService封装TTS引擎的创建、朗读与释放，逐位朗读验证码数字。
+ 
+代码参考
+ 
+代码详情参见[无障碍适配代码实现](#section1359743664819)。
+ 
+ 
+[]()[]()
 #### 行业创新设计
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/MZ7WiNIqQeSguV4suCh9cQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Z3GvE0diTIqM-hNTlIljig/note_3.0-zh-cn.png) 
 
 结合HarmonyOS生态，针对行业的创新场景设计，开发者可以参考行业创新设计方案，实现创新场景代码。
  
@@ -255,7 +295,7 @@ customScan (自定义界面扫码)
 []()[]()
 #### 应用框架代码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/mS1H1qmzTSm9x-b1HBSiIA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/JiFzNUAvQpyN-dgXooc5pg/note_3.0-zh-cn.png) 
 
 本篇代码非应用的全量代码，只包括应用的部分框架代码。
  
@@ -268,9 +308,9 @@ customScan (自定义界面扫码)
 软件要求
  
 
-- DevEco Studio版本：DevEco Studio 5.0.1 Release及以上。
+- DevEco Studio版本：DevEco Studio 26.0 Release及以上。
 
-- HarmonyOS SDK版本：HarmonyOS 5.0.1 Release SDK及以上。
+- HarmonyOS SDK版本：HarmonyOS SDK 26.0.0（API 26 Release）及以上。
 
  
 硬件要求
@@ -278,7 +318,7 @@ customScan (自定义界面扫码)
 
 - 设备类型：手机。
 
-- HarmonyOS系统：HarmonyOS 5.0.1 Release及以上。
+- HarmonyOS系统：HarmonyOS 26.0.0及以上。
 
 - 特殊硬件：摄像头。
 
@@ -291,7 +331,7 @@ customScan (自定义界面扫码)
  
 历史工程迁移
  
-开发者使用HarmonyOS 5.0.1 Release及以上版本导入代码，使用一体化的[历史工程迁移能力](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/agc-harmonyos-project-migration)，帮助开发者快速完成工程转换。
+开发者使用HarmonyOS 26.0.0及以上版本导入代码，使用一体化的[历史工程迁移能力](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/agc-harmonyos-project-migration)，帮助开发者快速完成工程转换。
  
  
 []()[]()
@@ -299,13 +339,13 @@ customScan (自定义界面扫码)
 
 本篇代码非应用的全量代码，只包主要应用框架代码，开发者可以通过链接下载全量的框架代码。
  
-整个框架代码结构分为9个HAR包，所有的HAR在同一个IDE工程中维护开发。
+整个框架代码结构分为10个HAR包，所有的HAR在同一个IDE工程中维护开发。
  
-图 7 包结构图
+图 8 包结构图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/s54lKUGFSQujZ0aj5Ku5PQ/zh-cn_image_0000002815392381.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/18wdYi1PTOeBNzb0VKei4w/zh-cn_image_0000002818542398.png)
  
-9个HAR分别为common，camera，commoditydetail，conversation，home，orderdetail， personal，search，shopcart。
+10个HAR分别为common，camera，commoditydetail，conversation，home，login，orderdetail， personal，search，shopcart。
  
 ```ts
 ├── common/src/main/ets                                // 公共模块
@@ -318,18 +358,21 @@ customScan (自定义界面扫码)
 │   │   └── ShippingAddress.ets                        // 收货地址页
 │   ├── constants
 │   │   ├── BreakpointConstants.ets
+│   │   ├── CameraConstants.ets
 │   │   ├── GridConstants.ets
 │   │   └── StyleConstants.ets
 │   ├── service
 │   │   └── AlbumService.ets                           // 相册选图服务
 │   ├── utils
+│   │   ├── AccessibilityAnnouncer.ets                 // 无障碍播报工具
 │   │   ├── BreakpointSystem.ets                       // 断点监听系统
 │   │   ├── CommonDataSource.ets
 │   │   ├── LocalDataManager.ets                       // 本地数据管理
 │   │   ├── LocationManager.ets
 │   │   ├── Logger.ets
 │   │   ├── PermissionsRequest.ets
-│   │   └── Utils.ets                                  // 通用工具（joinSpecValues 等）
+│   │   ├── ScreenReaderMonitor.ets                    // 屏幕朗读开关监听
+│   │   └── Utils.ets                                  // 通用工具（joinSpecValues等）
 │   └── viewmodel
 │       ├── AddressData.ets                            // 预设地址数据
 │       ├── CommodityModel.ets
@@ -338,6 +381,8 @@ customScan (自定义界面扫码)
 │       └── ShopData.ets                               // 本地化种子数据
 ├── features
 │   ├── camera/src/main/ets                            // 扫码/识图模块
+│   │   ├── accessibility
+│   │   │   └── CameraPageAccessibility.ets            // 相机页无障碍辅助
 │   │   ├── components
 │   │   │   ├── CameraPage.ets
 │   │   │   ├── CustomCamera.ets                       // 自定义拍照识图
@@ -346,19 +391,27 @@ customScan (自定义界面扫码)
 │   │   └── service
 │   │       └── CameraService.ets                      // 相机服务封装
 │   ├── commoditydetail/src/main/ets                   // 商品详情模块
+│   │   ├── accessibility
+│   │   │   └── VideoPlayerViewAccessibility.ets       // 视频播放器无障碍辅助
 │   │   ├── components
 │   │   │   ├── CapsuleGroupButton.ets
 │   │   │   ├── CommodityDetail.ets
 │   │   │   ├── CommodityDetailPage.ets
-│   │   │   └── SpecificationDialog.ets                // 规格选择弹窗
+│   │   │   ├── SpecificationDialog.ets                // 规格选择弹窗
+│   │   │   └── VideoPlayerView.ets                    // 视频播放器
 │   │   ├── constants
 │   │   │   └── CommodityConstants.ets
 │   │   ├── utils
 │   │   │   └── ShareOperations.ets                    // 分享能力
 │   │   └── viewmodel
 │   │       ├── CommodityDetailData.ets
-│   │       └── TypeModel.ets
+│   │       ├── TypeModel.ets
+│   │       └── VideoPlayerController.ets              // 视频播放控制器
 │   ├── conversation/src/main/ets                      // 消息模块
+│   │   ├── accessibility
+│   │   │   ├── ConversationListAccessibility.ets      // 消息列表无障碍辅助
+│   │   │   ├── MessageBubbleAccessibility.ets         // 消息气泡无障碍辅助
+│   │   │   └── VoiceComponentAccessibility.ets        // 语音组件无障碍辅助
 │   │   ├── components
 │   │   │   ├── ButtonWithWaterRipples.ets
 │   │   │   ├── ConversationDetail.ets
@@ -372,6 +425,7 @@ customScan (自定义界面扫码)
 │   │   │   ├── IntroduceText.ets
 │   │   │   ├── MessageBubble.ets
 │   │   │   ├── NormalText.ets
+│   │   │   ├── SimpleImageViewer.ets                  // 图片查看器
 │   │   │   ├── StandardIcon.ets
 │   │   │   └── VoiceComponent.ets
 │   │   ├── constant
@@ -381,7 +435,7 @@ customScan (自定义界面扫码)
 │   │   └── viewmodel
 │   │       ├── AudioRecorder.ets
 │   │       ├── AVPlayer.ets
-│   │       ├── ConversationModel.ets
+│   │       ├── ConversationModel.ets                  // 会话模型
 │   │       └── ConversationViewModel.ets
 │   ├── home/src/main/ets                              // 首页模块
 │   │   ├── components
@@ -391,6 +445,16 @@ customScan (自定义界面扫码)
 │   │   │   └── PictureRecognize.ets
 │   │   └── viewmodel
 │   │       └── HomeData.ets
+│   ├── login/src/main/ets                             // 登录模块
+│   │   ├── accessibility
+│   │   │   └── LoginAccessibility.ets                 // 登录无障碍辅助
+│   │   ├── components
+│   │   │   ├── Login.ets                              // 登录页
+│   │   │   └── Register.ets                           // 注册页
+│   │   └── viewmodel
+│   │       ├── AccountDataBase.ets
+│   │       ├── AccountManager.ets                     // 账号管理
+│   │       └── TtsService.ets                         // TTS语音合成服务
 │   ├── orderdetail/src/main/ets                       // 订单模块
 │   │   ├── components
 │   │   │   ├── AddressInfo.ets
@@ -427,6 +491,8 @@ customScan (自定义界面扫码)
 │   │   └── viewmodel
 │   │       └── SearchHistoryViewModel.ets             // 搜索历史管理
 │   └── shopcart/src/main/ets                          // 购物车模块
+│       ├── accessibility
+│       │   └── ShopCartAccessibility.ets              // 购物车无障碍辅助
 │       ├── components
 │       │   └── ShopCart.ets
 │       └── constants
@@ -575,40 +641,48 @@ async init() {
 
 - 会话模型ConversationModel维护会话列表与未读总数，提供单条消除、一键全部清除与删除会话三类消除操作。单条消除与删除会话均先做索引边界校验，每次操作后调用statisticMessage重新汇总未读总数：
 ```ts
-/**
- * Clean the unread count of the conversation by index.
- *
- * @param index index of the conversation
- */
-cleanSingleMessageByIndex(index: number): void {
-  if (index < 0 || index >= this.conversationList.length) {
-    return;
-  }
-  this.conversationList[index].numbers = 0;
-  this.statisticMessage();
-}
+@ObservedV2
+export class ConversationModel {
+  @Trace conversationList: ConversationData[] = [];
+  @Trace totalUnread: number = 0;
 
-/**
- * Clean the unread counts of all conversations.
- */
-cleanAllUnread(): void {
-  this.conversationList.forEach((item: ConversationData) => {
-    item.numbers = 0;
-  });
-  this.statisticMessage();
-}
+  // ...
 
-/**
- * Delete the conversation by index.
- *
- * @param index index of the conversation
- */
-deleteConversationByIndex(index: number): void {
-  if (index < 0 || index >= this.conversationList.length) {
-    return;
+  /**
+   * Clean the unread count of the conversation by index.
+   *
+   * @param index index of the conversation
+   */
+  cleanSingleMessageByIndex(index: number): void {
+    if (index < 0 || index >= this.conversationList.length) {
+      return;
+    }
+    this.conversationList[index].numbers = 0;
+    this.statisticMessage();
   }
-  this.conversationList.splice(index, 1);
-  this.statisticMessage();
+
+  /**
+   * Clean the unread counts of all conversations.
+   */
+  cleanAllUnread(): void {
+    this.conversationList.forEach((item: ConversationData) => {
+      item.numbers = 0;
+    });
+    this.statisticMessage();
+  }
+
+  /**
+   * Delete the conversation by index.
+   *
+   * @param index index of the conversation
+   */
+  deleteConversationByIndex(index: number): void {
+    if (index < 0 || index >= this.conversationList.length) {
+      return;
+    }
+    this.conversationList.splice(index, 1);
+    this.statisticMessage();
+  }
 }
 ```
  
@@ -631,6 +705,312 @@ HomeTopSearch({
     lg: '10%'
   }).getValue(this.currentBreakpoint));
 ```
+ 
+聊天页面支持录制语音消息，录制前需要动态申请麦克风权限，并在配置文件module.json5里添加ohos.permission.MICROPHONE，参见[应用权限列表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-permissions)。
+ 
+
+ 
+ 
+[]()[]()
+#### [h2]无障碍适配代码实现
+
+本案例所有页面均已适配无障碍屏幕朗读能力，本节介绍聊天页面（位于消息模块）、购物车列表页、商品详情页视频播放器、相机页面的屏幕朗读适配，以及登录模块针对视障人群推出的语音验证功能。
+ 
+
+- 聊天页面屏幕朗读适配
+
+- 消息气泡按消息类型提供朗读文本，文本消息朗读“发送方+内容”，图片消息朗读“发送方”，语音消息聚合为单个朗读焦点并朗读“发送方+时长”：
+```ts
+@Builder
+MessageContent() {
+  if (this.type === HomeConstants.CONTENT_TYPE_WORD) {
+    Text(this.content)
+      // ...
+      .accessibilityText(MessageBubbleAccessibility
+        .getTextA11yText(this.getUIContext().getHostContext(), this.content, this.isReceived));
+  } else if (this.type === HomeConstants.CONTENT_TYPE_IMAGE) {
+    Image(this.content)
+      // ...
+      .onClick(() => {
+        this.onPreviewImg(this.content);
+      })
+      .accessibilityText(this.isReceived ? $r('app.string.peer_message') : $r('app.string.your_message'));
+  } else if (this.type === HomeConstants.CONTENT_TYPE_VOICE) {
+    Row() {
+      Image($r('app.media.ic_public_voice'))
+        .width($r('app.float.voice_record_dynamic_effect_width_image'))
+        .height($r('app.float.voice_record_dynamic_effect_height_image'));
+      Text(`${this.content}"`)
+        .fontSize($r('app.float.voice_record_dynamic_effect_font_size_text'))
+        .margin($r('app.float.voice_record_message_margin'));
+    }
+    // ...
+    .onClick(() => {
+      if (this.voicePath.length > 0) {
+        this.avPlayer.playRecord(this.voicePath);
+      }
+    })
+    .accessibilityGroup(true)
+    .accessibilityText(MessageBubbleAccessibility
+      .getVoiceMessageA11yText(this.getUIContext().getHostContext(), this.content, this.isReceived));
+  } else {
+    Blank();
+  }
+}
+```
+ 
+
+
+
+- 辅助类MessageBubbleAccessibility按消息类型构建朗读文本，将本地化的发送方文案与消息内容或语音时长拼接：
+```ts
+export class MessageBubbleAccessibility {
+  /** Builds the spoken text for a text message bubble: sender plus content. */
+  static getTextA11yText(context: common.Context | undefined, content: string, isReceived: boolean): string {
+    if (!context) {
+      return `${content}`;
+    }
+    return `${context.resourceManager.getStringSync(isReceived ? $r('app.string.peer_message').id : $r('app.string.your_message').id)} ` + `${content}`;
+  }
+
+  /** Builds the spoken text for a voice message bubble: sender plus duration. */
+  static getVoiceMessageA11yText(context: common.Context | undefined, content: string, isReceived: boolean): string {
+    if (!context) {
+      return `${content}"`;
+    }
+    return `${context.resourceManager.getStringSync(isReceived ? $r('app.string.peer_message').id : $r('app.string.your_message').id)} ` + `${context.resourceManager.getStringSync($r('app.string.voice_message_duration').id, Number(content))}`;
+  }
+}
+```
+ 
+
+ 
+
+- 购物车列表页屏幕朗读适配
+
+- 列表项聚合为一个朗读焦点，通过accessibilityChecked朗读选中状态，并通过accessibilityNextFocusId保证删除条目后焦点顺序正确：
+```ts
+.accessibilityLevel('yes')
+.accessibilityGroup(true, { accessibilityPreferred: true })
+.id(`CartItem${index}`)
+.accessibilityNextFocusId(ShopCartAccessibility.getNextFocusId(index, this.products.length,
+  this.hasSelectedProduct()))
+.accessibilityCustomActions(ShopCartAccessibility.getCartCustomActions(
+  this.getUIContext().getHostContext(), this.isItemSelected(item),
+  this.getCounterController(item.id),
+  (): void => {
+    this.toggleSelect(item);
+  },
+  (): number => {
+    this.products = this.localDataManager.deleteShopCart([item.id]);
+    return this.products.length;
+  }))
+.accessibilityChecked(this.isItemSelected(item));
+```
+ 
+
+- 购物车列表项暴露“选择/取消选择、加数量、减数量、删除”自定义朗读操作，数量变化与选中变化后主动播报：
+```ts
+static getCartCustomActions(context: common.Context | undefined, isSelected: boolean,
+  controller: CounterProductController, onToggleSelect: () => void,
+  onDelete: () => number): AccessibilityCustomAction[] {
+  const actions: AccessibilityCustomAction[] = [];
+  actions.push({
+    name: isSelected ? $r('app.string.deselect_item') : $r('app.string.select_item'),
+    onAction: (): void => {
+      onToggleSelect();
+      AccessibilityAnnouncer.announce(context,
+        isSelected ? $r('app.string.address_unchecked') : $r('app.string.address_checked'));
+    }
+  });
+  actions.push({
+    name: $r('app.string.quantity_increase'),
+    onAction: (): void => {
+      controller.increase();
+      ShopCartAccessibility.announceQuantity(context, controller.getCount());
+    }
+  });
+  if (controller.getCount() > 1) {
+    actions.push({
+      name: $r('app.string.quantity_decrease'),
+      onAction: (): void => {
+        controller.decrease();
+        ShopCartAccessibility.announceQuantity(context, controller.getCount());
+      }
+    });
+  }
+  actions.push({
+    name: $r('app.string.delete'),
+    onAction: (): void => {
+      ShopCartAccessibility.announceQuantity(context, onDelete());
+    }
+  });
+  return actions;
+}
+```
+ 
+
+ 
+
+- 商品详情页视频播放器屏幕朗读适配
+
+- 视频播放器监听屏幕朗读开关，开启时中央播放按钮常显（随时可聚焦发起播放），控制条保持可见，避免依赖“点击唤出”的隐式交互：
+```ts
+isCenterButtonVisible(): boolean {
+  // Screen reader on: always visible so playback can be started/focused
+  // at any time; original auto-hide logic when it is off.
+  if (this.isScreenReaderOn) {
+    return true;
+  }
+  return !this.hasStarted || !this.isPlaying || this.showControls;
+}
+
+isBottomRowVisible(): boolean {
+  if (this.isScreenReaderOn) {
+    return this.hasStarted;
+  }
+  return this.hasStarted && (!this.isPlaying || this.showControls);
+}
+```
+ 
+
+- 视频播放/暂停切换后，通过辅助类主动播报当前状态：
+```ts
+static togglePlayAnnounce(context: common.Context | undefined, isPlaying: boolean): void {
+  AccessibilityAnnouncer.announce(context,
+    isPlaying ? $r('app.string.video_pause_playback') : $r('app.string.video_start_playing'));
+}
+```
+ 
+
+ 
+
+- 相机页面屏幕朗读适配
+
+- “扫码/识物”两个页签分别聚合为朗读焦点，以accessibilityChecked播报选中态并暴露切换自定义操作：
+```ts
+Row() {
+  Text($r('app.string.scan_code'))
+    .fontColor(this.currentIndex === 0 ? '#E6000000' : '#99FFFFFF')
+    .fontSize(14)
+    .fontWeight(this.currentIndex === 0 ? 500 : 400)
+    .textAlign(TextAlign.Center)
+    .width(134);
+}
+.width(243)
+.justifyContent(FlexAlign.Start)
+.accessibilityGroup(true)
+.accessibilityLevel('yes')
+.accessibilityChecked(this.currentIndex === 0)
+.accessibilityCustomActions(CameraPageAccessibility.getScanCodeActions(
+  this.getUIContext().getHostContext(), this.tabsController, this.currentIndex));
+
+Row() {
+  Text($r('app.string.identify_image'))
+    .fontColor(this.currentIndex === 1 ? '#E6000000' : '#99FFFFFF')
+    .fontSize(14)
+    .fontWeight(this.currentIndex === 1 ? 500 : 400)
+    .textAlign(TextAlign.Center)
+    .width(134);
+}
+.width(243)
+.justifyContent(FlexAlign.End)
+.accessibilityGroup(true)
+.accessibilityLevel('yes')
+.accessibilityChecked(this.currentIndex === 1)
+.accessibilityCustomActions(CameraPageAccessibility.getIdentifyImageActions(
+  this.getUIContext().getHostContext(), this.tabsController, this.currentIndex))
+.accessibilityNextFocusId(this.currentIndex === 0 ? 'album_scan' : 'album_camera');
+```
+ 
+
+- 相机页辅助类构建“切换到扫码/识物”自定义朗读操作，切换完成后主动播报：
+```ts
+static getScanCodeActions(context: common.Context | undefined, tabsController: TabsController,
+  currentIndex: number): AccessibilityCustomAction[] {
+  if (currentIndex === 0) {
+    return [];
+  }
+  return [{
+    name: $r('app.string.switch_to_scan_code'),
+    onAction: (): void => {
+      CameraPageAccessibility.switchToScanCode(context, tabsController, currentIndex);
+    }
+  }];
+}
+
+static getIdentifyImageActions(context: common.Context | undefined, tabsController: TabsController,
+  currentIndex: number): AccessibilityCustomAction[] {
+  if (currentIndex === 1) {
+    return [];
+  }
+  return [{
+    name: $r('app.string.switch_to_identify_image'),
+    onAction: (): void => {
+      CameraPageAccessibility.switchToIdentifyImage(context, tabsController, currentIndex);
+    }
+  }];
+}
+```
+ 
+
+ 
+
+- 登录模块语音验证
+
+- 进入语音验证后生成四位随机数字，点击“播放语音”可重复朗读，输入匹配后通过验证：
+```ts
+startVoiceCaptcha(): void {
+  this.clearVerifyTimer();
+  this.captchaStep = CAPTCHA_STEP_VOICE;
+  this.voiceDigits = this.generateVoiceDigits();
+  this.voiceInput = '';
+}
+
+async replayVoice(): Promise<void> {
+  await this.speakVoiceDigits();
+}
+
+confirmVoiceCaptcha(): void {
+  if (this.voiceDigits !== '' && this.voiceInput === this.voiceDigits) {
+    LoginAccessibility.announceVoiceVerified(this.getUIContext().getHostContext());
+    this.passCaptcha();
+    return;
+  }
+  this.showToast($r('app.string.voice_verify_failed'));
+  this.voiceDigits = this.generateVoiceDigits();
+  this.voiceInput = '';
+}
+```
+ 
+
+- TtsService封装Core Speech Kit文本转语音引擎，逐位朗读验证码数字：
+```ts
+/**
+ * Speaks the given text. Any speech in progress is stopped first.
+ * Resolves false when the engine is unavailable or speaking fails.
+ */
+async speak(text: string): Promise<boolean> {
+  const ready = await this.ensureEngine();
+  if (!ready || this.engine === undefined) {
+    return false;
+  }
+  this.stop();
+  this.requestSeq++;
+  try {
+    this.engine.speak(text, {
+      requestId: `tts${Date.now()}${this.requestSeq}`
+    });
+    return true;
+  } catch (error) {
+    const err = error as BusinessError;
+    console.error(`tts speak failed, code: ${err.code}, message: ${err.message}`);
+    return false;
+  }
+}
+```
+ 
+
  
 
  

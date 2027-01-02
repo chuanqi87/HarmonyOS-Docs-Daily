@@ -57,7 +57,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 
  | 横向断点  | sm  | md  | lg 
   
- | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/-cS73LzVTkCI4Hw77LOjcA/zh-cn_image_0000002810651942.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/cddIyaUlTWuzdC7k4XUXeQ/zh-cn_image_0000002838651861.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/t1cdOPZlQVGXykVsOitK4A/zh-cn_image_0000002838771885.png) 
+ | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/QNGCdqLsSLyxtsq8cuMn3Q/en-us_image_0000003600141543.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/QZ5vx7aASfGhTnci_XDmkA/en-us_image_0000003600201085.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/1T01fXvTSnm4fUBzGRUbAw/en-us_image_0000003600081597.png) 
   
  
  
@@ -85,7 +85,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 
  | 横向断点  | sm  | md  | lg 
   
- | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/6jJmcThcSQev6ZOSm2gKtQ/zh-cn_image_0000002810491952.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/wqL1bvXcRqmGp6uQa6hARA/zh-cn_image_0000002810651944.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/eSji6WYqTkakk-frQdsuAQ/zh-cn_image_0000002838651863.png) 
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_wkYouzYSrCtI6iURMtV_g/en-us_image_0000003600141544.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/O2_MYEStShKtMOw3_qBG8w/en-us_image_0000003600201086.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/-m8rh_fURXmUqXknRfgdEw/en-us_image_0000003600081598.png) 
   
  
  
@@ -117,7 +117,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 
  | 横向断点  | sm  | md  | lg 
   
- | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/q76uPcauTXGd4uttRA3MpA/zh-cn_image_0000002838771887.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/PdpGvPugT2O6zCUl0_G8oA/zh-cn_image_0000002810491954.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/8IdfcRpsQb2Ju28YAUHQRw/zh-cn_image_0000002810651946.png) 
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/D3U1-0PnREONQ2yp0Yil6A/en-us_image_0000003600141545.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/BkhAf3yGRNuvOdO9etPAuQ/en-us_image_0000003600201087.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/If3Hah6xTbirEWYgqME4_w/en-us_image_0000003600081599.png) 
   
  
  
@@ -145,7 +145,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 
  | 横向断点  | sm  | md  | lg 
   
- | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/JyynlfpwR6up1TSyD295OQ/zh-cn_image_0000002838651865.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/P4ApRvXXTuK154ZB0sRQsQ/zh-cn_image_0000002838771889.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8ao6zeTbQPSEaFTC5qzpkw/zh-cn_image_0000002810491956.png) 
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/IsFyROi9Tm6ra1CYDwUvjg/en-us_image_0000003600141546.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/kPBGH4XWTyuHOksn6z7dqw/en-us_image_0000003600201088.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/FcG_syvpTpG9X3eKcftP_Q/en-us_image_0000003600081600.png) 
   
  
  
@@ -175,7 +175,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 
  | 横向断点  | sm  | md  | lg 
   
- | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/WClv4nXsTsCypgAX9V0Swg/zh-cn_image_0000002810651948.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/6QcIJFMCQy6Md5OYIa07CA/zh-cn_image_0000002838651867.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/KJw0TrkgTNGgmoUb1ism8A/zh-cn_image_0000002838771891.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/_Gx6vcQsTQSbD-BcF30Q9g/zh-cn_image_0000002810491958.png) 
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/COjDTyvHQQi_Ew-Y7W0NrA/en-us_image_0000003600141547.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/PAmOr-45TtWHwMWGIAmaSQ/en-us_image_0000003600201089.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/mww2uJAtSH6zRBzaREyd2g/en-us_image_0000003600081601.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/hWzZPHDaT52xlg02l2jYug/en-us_image_0000003600141548.png) 
   
  
  
@@ -209,7 +209,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 导航栏宽度50%
   
  
- | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/yUqtqS3WQhe9r2GHvVpTFA/zh-cn_image_0000002810651950.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/rT4NmdHuSbOVehDkc6AfnA/zh-cn_image_0000002838651869.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/LbpJcTkvTRGgHjMZhn_vmg/zh-cn_image_0000002838771893.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/UIR8ZbqjTsuDYUry61MVHA/zh-cn_image_0000002810491960.png) 
+ | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8CeizBziQCqqT_w4yX2_3Q/en-us_image_0000003600201090.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/yqIo1fyWSJWHqxYDudtBLw/en-us_image_0000003600081602.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/BCSj-cKGSmeblzWE9RmcBg/en-us_image_0000003600141549.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-rDw59uOTIWPzGMueE1_Pg/en-us_image_0000003600201091.png) 
   
  
  
@@ -247,7 +247,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 
  | 横向断点  | sm  | md  | lg 
   
- | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/CgJngDy-TnqXIjHBFCGwog/zh-cn_image_0000002810651952.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/SDm2Qq8mR-ibWnxdcCy8rg/zh-cn_image_0000002838651871.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/dRlHgi1bR0e4sgA2oFnm-Q/zh-cn_image_0000002838771895.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/MlSfU9OEQtiED3U0fXugGg/zh-cn_image_0000002810491962.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/RYgqst-iTv6Ez0sr6wGYLg/zh-cn_image_0000002810651954.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/JiSVjGjGSeGlY511_zdEqA/zh-cn_image_0000002838651873.png) 
+ | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/j6OvRQweT0u6-9VXjUEtJQ/en-us_image_0000003600081603.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/-2yQF8TbTg-8q2yxHyH4FQ/en-us_image_0000003600141550.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/OqWszow4Q4Cz3cu-t4DGLA/en-us_image_0000003600201092.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/YXAaOespT_6RhiuoCjqJZg/en-us_image_0000003600081604.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ixUqKdOtSqmTaaYDYwNdLA/en-us_image_0000003600141551.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/OsDStD3NRQ2SzbGh7r5Pug/en-us_image_0000003600201093.png) 
   
  
  
@@ -277,7 +277,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 
  | 横向断点  | sm  | md  | lg 
   
- | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/QOHfCwEPTUmqbTQm6SHYsg/zh-cn_image_0000002838771897.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/SZd_oxzSSUqKQMItBCV0XA/zh-cn_image_0000002810491964.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ye3u46ZGTM6RWe76vlNnYQ/zh-cn_image_0000002810651956.png) 
+ | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/e4gPvUd5TBug5xFVt1frrw/en-us_image_0000003600081605.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/2xpSDmQXR3i1dhplWsSbMw/en-us_image_0000003600141552.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/PH58AFdiTBOjg5frp9U4dw/en-us_image_0000003600201094.png) 
   
  
  
@@ -317,7 +317,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 
  | 横向断点  | sm  | md  | lg 
   
- | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/3Wj66V-8Qyi3oQMCcKfVJA/zh-cn_image_0000002838651875.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/mbfWJcAySiyrRDZYikKuhA/zh-cn_image_0000002838771899.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/WF2bvr-xQtCBlyWYEDjwwg/zh-cn_image_0000002810491966.png) 
+ | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/4GbCrVH-RWaQm2sVwyrQSA/en-us_image_0000003600081606.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/okVYjiZkQrWXfM8Wex1fOQ/en-us_image_0000003600141553.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/UDaqsZIFQRa28R83_BXjMA/en-us_image_0000003600201095.png) 
   
  
  
@@ -329,7 +329,7 @@ ArkUI框架常用的响应式组件及能够实现的布局场景的对应关系
 
  | 横向断点  | sm  | md  | lg 
   
- | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/PWLs_ISWQrmjUNUS3sKCaQ/zh-cn_image_0000002810651958.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/tzRvTTwLR16DArrktOexpA/zh-cn_image_0000002838651877.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/7PZWa3H7RkafVHpc5tFChA/zh-cn_image_0000002838771901.png) 
+ | 布局效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Sx49ZbPWRUSOnZPso7Xm2A/en-us_image_0000003600081607.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/CmZwTVOURpeaYS0lcAiYlA/en-us_image_0000003600141554.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/yk4BZ_07SPyCakDTisRxsg/en-us_image_0000003600201096.png) 
   
  
  

@@ -875,7 +875,7 @@ Maps:
 .text:000000000000C514                 MOV             W1, WZR
 ````
   
-故障指令为STR W0, [SP, #0x420+var_41C]，其操作是将W8寄存器的值进行压栈，而故障地址为0x0000007e6f57afb4，其地址不在栈空间7e6f57b000-7e6fd79000的范围内，属于栈溢出问题。
+故障指令为STR W0, [SP,#0x420+var_41C]（实际偏移为 SP+0x4），其操作是将函数参数寄存器W0的值写入当前栈帧的局部变量位置；由于此前SUB SP, SP, #0x410指令已使栈指针越过栈底边界，该写入指令访问的故障地址0x0000007e6f57afb4不在栈空间7e6f57b000-7e6fd79000范围内，从而触发栈溢出。
   
 
 - 
@@ -1420,7 +1420,7 @@ pstate:0000000020001000 esr:0000000092000047
   
 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具对0000000000019fd0偏移地址进行解析（本例中也可以使用DevEco Studio故障日志的直接跳转功能），代码指向函数return所在行，这也符合步骤2中分析的在进行后向cfi检查。
   
-继续分析函数实现，char buff[16]申请栈16字节栈内存，但是memset修改了64KB的内存。由于栈内存布局是向下生长，所以缓冲区的内存地址是小于进入函数时压栈的寄存器地址，在进行越界写操作时，修改了栈上内存导致的故障。
+继续分析函数实现，char buff[16]仅在栈上分配了16字节缓冲区，而随后的循环向其写入了64字节（0x41），发生了48字节的栈缓冲区越界写。由于栈内存布局是向下生长，所以缓冲区的内存地址是小于进入函数时压栈的寄存器地址，在进行越界写操作时，修改了栈上内存导致的故障。
   
 
  
@@ -1656,7 +1656,7 @@ CPU的MMU（Memory Management Unit）在进行地址转换时，会检查页表�
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/QBgxgHeWROO4rCD5O4UnIQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Fu8hRCMGRfqK-5g0mJa2HA/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   
@@ -1798,7 +1798,7 @@ napi_value AccessStringFixed(napi_env env, napi_callback_info info)
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/YsxLleIKTJWOjNPfVINUiA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/oehyYjDCSgKQvS3N95-ELg/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   
@@ -1968,7 +1968,7 @@ napi_value WriteReadableMemFixed(napi_env env, napi_callback_info info)
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/pIDEeg7XS76tUlCtcIf0YA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/LOO3j6v6SJeQdQYEH6Jq9Q/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   
@@ -2117,7 +2117,7 @@ void* mem = mmap(NULL, 4096, PROT_READ| PROT_WRITE | PROT_EXEC, MAP_PRIVATE | MA
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/-6VQ5gw2SOCThc3prCtFuw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/wiGIvPqaRbGuBs_9a8xbpg/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   

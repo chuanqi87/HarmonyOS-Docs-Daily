@@ -151,11 +151,11 @@
          
 若应用支持横竖屏旋转，则横竖屏的界面布局均需满足以上挖孔适配要求。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/8m7TMh7GRzONZjsQ73ps8A/zh-cn_image_0000001926611874.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/LN_LHofgT-md5Gy7gNPadQ/zh-cn_image_0000001926611874.png)
          
 输入框/按钮避让挖孔的示例
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/a3cMRKcaRDmKBJ7oImJZ3w/zh-cn_image_0000001953818185.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/UoNFSofxRUiOOXbNE0JZog/zh-cn_image_0000001953818185.png)
          
 挖孔区没有遮挡交互或核心信息，无需避让的示例
                
@@ -411,7 +411,7 @@
                  |          
 用户主要交互的滑动控件高度不低于屏幕高度的20%
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/z16GI5N-Qru_JgOgzz0w9w/zh-cn_image_0000002616350313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/bqRuH8tsReKZH9fH4teaow/zh-cn_image_0000002616350313.png)
                
        
          |          
@@ -619,11 +619,11 @@
          
 应用图标资源必须分为前景图和背景图两层，尺寸要求必须为 1024 px * 1024 px，资源不允许自行裁切圆角，不允许在资源内添加内间距，应用图标的背景图不允许含有透明像素。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/l-nuWfT2T5m82rE9LoY8Bw/zh-cn_image_0000001932344958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/mlWS5ZMoQEWrurmeHM5dfg/zh-cn_image_0000001932344958.png)
          
 上图为正确资源示例
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/rJQIogI4QCasjqjldYAK-w/zh-cn_image_0000001932185970.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/SCQ2c0dURtCxEs0WxtoIGQ/zh-cn_image_0000001932185970.png)
          
 上图为错误资源示例
          
@@ -1315,7 +1315,7 @@ navigation 实现页面转场，请参阅[Navigation](https://developer.huawei.c
          |          
 标准描述
                  |          
-对于转场前后持续存续的的元素，建议通过淡入淡出，或者共享元素的手法进行容器内转场，不应左右上下平移或者单帧直接切换。
+对于转场前后持续存续的元素，建议通过淡入淡出，或者共享元素的手法进行容器内转场，不应左右上下平移或者单帧直接切换。
          
 
                
@@ -2115,7 +2115,7 @@ navigation 实现页面转场，请参阅[Navigation](https://developer.huawei.c
                  |          
 视频类、会议类、视频通话类、直播类应用支持以画中画模式运行
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/7bw_9g1kQB6YwR288SQbiQ/zh-cn_image_0000002585832714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/XnPBegZuTKGm46D_VzIFaw/zh-cn_image_0000002585832714.png)
                
        
          |          
@@ -2241,11 +2241,11 @@ navigation 实现页面转场，请参阅[Navigation](https://developer.huawei.c
                
        
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/rHkcHvjSRFKVAO0fs0YtAA/zh-cn_image_0000001926636300.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/UE0qbOm4SzmY_6KGZZqHdg/zh-cn_image_0000001782135916.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/M1E_mAxwQ9SJ6MvrCsv3Vw/zh-cn_image_0000001926636300.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/QdApFEGYS-Ca2cJ2i4Nmbw/zh-cn_image_0000001782135916.png)
          
 Do
                  |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ybz19pcqR3WHNGN2FXNsOQ/zh-cn_image_0000001953716437.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/CNCwyIolQAGinlfiOIjaYw/zh-cn_image_0000001782295576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/O3-djNbhRpOHLDHE6c_kng/zh-cn_image_0000001953716437.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/zANzh2AkQsqyDs_DHAdd_g/zh-cn_image_0000001782295576.png)
          
 Don't
                
@@ -2255,11 +2255,11 @@ Don't
                
        
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/dZeSxlQsT3aKGPsoISfm2Q/zh-cn_image_0000001926637148.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/4QJBCjYnTiWy_QDYiilEMw/zh-cn_image_0000001782137432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/KhW097QrRTiLuxlyB_CVTg/zh-cn_image_0000001926637148.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/IY7ZSdX9Rwe8jFJ6hjR2lg/zh-cn_image_0000001782137432.png)
          
 Do
                  |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/GZKUyYkvRNiMDWXpKYpWOg/zh-cn_image_0000001953836829.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/pSgNn_dMQbC7_llZBb4VaA/zh-cn_image_0000001828856885.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/SAo8LTCDSPGdiZO2njBlHQ/zh-cn_image_0000001953836829.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/fiogadWiQ8-yA7nIx4drsg/zh-cn_image_0000001828856885.png)
          
 Don't
                
@@ -2269,15 +2269,15 @@ Don't
                
        
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/n3ngZZ7MRHGA5g4sWtmGKg/zh-cn_image_0000001926488300.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/JThiRH-8Qdqdbr_tauCC1g/zh-cn_image_0000001926488300.png)
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0bJJ-bQtRx-I5ccKOXw6Fw/zh-cn_image_0000001829016813.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/NECwcH9WR96UbYlEiLOKmA/zh-cn_image_0000001829016813.png)
          
 Do
                  |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/_UZKY7RnTOukN6-RVdt9-g/zh-cn_image_0000001953728913.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/5Lod1B5PS52hyTxZ7l_jNA/zh-cn_image_0000001953728913.png)
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Gn3kg8nyTqiAN33xofH-4A/zh-cn_image_0000001782297092.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/HRLCWLRlS2mICqSS6_jajQ/zh-cn_image_0000001782297092.png)
          
 Don't
                
@@ -2403,7 +2403,7 @@ Don't
                  |          
 针对短视频场景，在确保核心信息完整的情况下，尽量减少边距缩进
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/otVN7sBvTt6v0oHzvqO2WA/zh-cn_image_0000002616358931.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/pg3G28nGSvSxsLLF-K_3ag/zh-cn_image_0000002616358931.png)
                
        
          |          

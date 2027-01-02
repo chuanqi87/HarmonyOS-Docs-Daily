@@ -16,4 +16,4 @@
 - [应用冻屏类问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-freeze-detection)
  
  
-- [应用异常退出类问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-exception-exit-detection)
+- [应用异常退出问题检测方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-runtime-exception-exit-detection)

@@ -21,17 +21,17 @@
 - 
 点击快捷方式入口列表中的“回家”项，即可快速打开地图应用，开启从当前位置到家的导航路线选择。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/iyV__0QjQreVF0kezGzcgA/zh-cn_image_0000002838605291.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Gc1GqXYgS5yF1lcyp2pdsA/en-us_image_0000003600081475.gif)
   
 
 - 
 长按快捷方式入口列表中的“回家”项，可将其拖动至桌面，点击桌面对应图标，即可开启从当前位置到家的导航路线选择。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5QExLaj2RRKPB_aqA6LcFA/zh-cn_image_0000002838725297.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8FbM-hl-Qw2h3jNb_rIIJg/en-us_image_0000003600141422.gif)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/5fRz3q7LSbqNN9YDacV05Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/ZuNneyiSQkq34tliTxUusw/note_3.0-en-us.png) 
  
 本文以单[HAP](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hap-package)包为场景，讲述了快捷方式的实现步骤。多[HAP](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hap-package)包的场景下，步骤与单[HAP](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hap-package)包一致，都是在entry文件夹下进行shortcuts_config.json的创建和module.json5的配置。
   
@@ -113,7 +113,7 @@ wants：标识快捷方式内定义的目标wants信息集合，[wants标签](ht
  
 [shortcuts标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#shortcuts标签)配置完成后，还需要在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中配置metadata字段（参考[metadata标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#metadata标签)）来指定应用的快捷方式配置文件，从而完成快捷方式的基本配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/_X0NozJaRmutoqNdrH9LRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/_2_oguLyRbaD7QSPqqmS5Q/note_3.0-en-us.png) 
  
 通过在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中配置metadata字段的快捷方式是一种在系统中创建的可以快速访问应用程序或特定功能的链接，与卡片（参考[卡片使用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/formkit-overview#卡片使用场景)）的区别在于：快捷方式只允许跳转至某个具体的UIAbility，无法直接跳转至非入口页面。
   

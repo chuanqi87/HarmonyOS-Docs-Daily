@@ -4,7 +4,7 @@
 # 资源泄漏类问题案例
  
 
-本文按照[资源泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way)的流程展开，以实际案例的形式指导开发者如何从泄漏维测日志出发，分析、定位具体泄漏点。开发者可阅读[Resource Leak（资源泄漏）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-guidelines)了解系统检测资源泄漏问题的机制与日志规格。
+本文按照[其他资源泄漏问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way)的流程展开，以实际案例的形式指导开发者如何从泄漏维测日志出发，分析、定位具体泄漏点。开发者可阅读[Resource Leak（资源泄漏）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-guidelines)了解系统检测资源泄漏问题的机制与日志规格。
   
 []()[]()
 #### 内存泄漏-JS内存泄漏类案例
@@ -27,7 +27,7 @@
 
 代码中定时器没有增加停止逻辑导致组件一直没有释放，出现泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/o1gDT7xXS1G8EOklfQQFRQ/zh-cn_image_0000002838551979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/YaRMRwkBQueskUPxJjWxrg/en-us_image_0000003600082472.png)
  
   
 []()[]()
@@ -39,11 +39,11 @@
 []()[]()
 #### [h2]分析步骤
 
-某应用AppIconCalendar对象大量泄漏触发虚拟机OOM，打开heapdump，按照RetainedSize排序后发现AppIconCalendarEvent.ts18对象存在307.54MB，该对象及其引用的内存占用81%内存 。
+某应用AppIconCalendar对象大量泄漏触发虚拟机OOM，打开heapdump，按照RetainedSize排序后发现AppIconCalendarEvent.ts18对象存在307.54MB，该对象及其引用的内存占用81%内存。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/iuiCuk-7QNmMd3q58ncDow/zh-cn_image_0000002838672001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/yUaqgpJdRriRAB73nnZ2Jg/en-us_image_0000003600142419.png)
  
-结合代码分析 ： 这两个定时器没有停止逻辑导致组件对象一直未析构。
+结合代码分析：这两个定时器没有停止逻辑导致组件对象一直未析构。
  
   
 []()[]()
@@ -103,21 +103,21 @@ void DemoCase(int length)
 - 
 某应用发生PSS泄漏，分析采样文件，发现峰值内存TopPssMemory为2.9GB左右，且内存一直增长。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/226W4a8PTKOnV0FhRbrvmw/zh-cn_image_0000002810392048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ZUXeysssTVmk8SMtCzSuOw/en-us_image_0000003600201961.png)
   
 
 - 
 分析smaps日志，发现本例当前应用jemalloc大小2.6GB（Pss 1.5GB + SwapPss 1.1GB），占总内存的90%+，因此怀疑堆内存泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/l2Wu-YViTECe1cpAHsg1FA/zh-cn_image_0000002838671987.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8xOWQh-CTdqUCvv8vL4J8w/en-us_image_0000003600082473.png)
   
 
 - 
-按照[资源泄漏类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way)基于NMD和profiler继续分析：
+按照[其他资源泄漏问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way)基于NMD和profiler继续分析：
  
 观察NMD信息发现，size=12582912字节的内存块占用最多（allocated值最大），优先怀疑该内存块。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/mNbusMcFQFqCo2U4nO2nAw/zh-cn_image_0000002810552056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/DItMC_ySSVmbz0U3DzAUgA/en-us_image_0000003600142420.png)
   
 
 - 
@@ -125,15 +125,15 @@ void DemoCase(int length)
   
 
 - 
-方法一：将获取到的profiler文件导入DevEco Studio Profiler插件中进行分析，通过将profile框选All Heap，解析profiler，选择Created & Existing，内存块会按照占用比例排序，此处展开的栈中，存在内存占用比例为98%的可疑点，展开可疑点发现其中大头是“operator new(unsigned long)”申请了89次。此时，将步骤3中NMD找到的size=12582912字节的内存块乘以89再对齐是GB单位，大小恰好是1.04G左右，由此可确认进程的真正泄漏点。
+方法一：将获取到的profiler文件导入DevEco Studio Profiler插件中进行分析，通过将profile框选All Heap，解析profiler，选择Created & Existing，内存块会按照占用比例排序，此处展开的栈中，存在内存占用比例为98%的可疑点，展开可疑点发现其中大头是“operator new(unsigned long)”申请了89次。此时，将步骤3中NMD找到的size=12582912字节的内存块乘以89再对齐是GB单位，大小恰好是1.04GB左右，由此可确认进程的真正泄漏点。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Nj1JMg0oS_6Rsq2H2JV5Kw/zh-cn_image_0000002810552062.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MXrIPAlZSziLqeMOaHtjMg/en-us_image_0000003600201962.png)
  
 
 - 
-方法二：本地搭建[Smartperf](https://gitcode.com/openharmony-sig/smartperf)环境，并导入profiler日志进行解析，框选All Heap，解析profiler，选择Created & Existing，在搜索框中搜索12582912字节，并查看调用栈，确认泄漏点。
+方法二：本地搭建[Smartperf-Host](https://gitcode.com/openharmony-sig/smartperf)环境，并导入profiler日志进行解析，框选All Heap，解析profiler，选择Created & Existing，在搜索框中搜索12582912字节，并查看调用栈，确认泄漏点。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/CDXYVM_nTOSIOtZmv_Qu6A/zh-cn_image_0000002838671991.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/UcvEiCRRSWSz3TI7Aaoi3A/en-us_image_0000003600082474.png)
  
 
   
@@ -179,19 +179,19 @@ void DemoCase(int length)
 - 
 分析sample文件，可确认整机ION内存在16:37-16:52期间内存波动较明显。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/fEalCUIgQAmn_ERXLkl7MA/zh-cn_image_0000002810552054.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/pO-ZT8k5QjqP5ehYceNGkw/en-us_image_0000003600142421.png)
   
 
 - 
-根据memleak-kernel-[module]-0-[timestamp].txt中ION节点信息，看到上报进程process7的ION内存占用3.3G，基本可以确定第一步中的内存增长时间段就是process7进程泄漏时间段。
+根据memleak-kernel-[module]-0-[timestamp].txt中ION节点信息，看到上报进程process7的ION内存占用3.3GB，基本可以确定第一步中的内存增长时间段就是process7进程泄漏时间段。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/H7DTjsA_SwKEe9Z7nP4Ung/zh-cn_image_0000002810552058.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/7am042lMRxSCKXW69FAQLw/en-us_image_0000003600201963.png)
   
 
 - 
-进一步查看process7进程详细ION内存信息，主要是192512000和48128000 bytes大小的内存块占用，再结合内存增长时间段的日志，以及这些buffer都设定了pixelmap name，确认是ImageEditorCallback存在ION泄漏。
+进一步查看process7进程详细ION内存信息，主要是192512000和48128000bytes大小的内存块占用，再结合内存增长时间段的日志，以及这些buffer都设定了pixelmap name，确认是ImageEditorCallback存在ION泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/MoEd5yvaSr26udtHmkYmPg/zh-cn_image_0000002810392062.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/2lnLnL0wRuiPRyovC25hEA/en-us_image_0000003600082475.png)
   
 
 - 
@@ -205,7 +205,7 @@ void DemoCase(int length)
 
 
 - 
-使用image等组件申请pixmap，需严格关注对象的生命周期，在使用结束后直接使用release或destroy等API接口释放，而非依赖于GC回收。
+使用image等组件申请pixelmap，需严格关注对象的生命周期，在使用结束后直接使用release()或destroy()等API接口释放，而非依赖于GC回收。
   
 
 - 
@@ -297,25 +297,25 @@ END
   
 
 - 
-获取这些so的符号表（libfdleak_tracker.so是维测用的so，可忽略），通过[addr2line](https://llvm.org/docs/CommandGuide/llvm-symbolizer.html)获取调用栈。
+获取这些so的符号表（libfdleak_tracker.so是维测用的so，可忽略），通过[llvm-symbolizer - convert addresses into source code locations](https://llvm.org/docs/CommandGuide/llvm-symbolizer.html)获取调用栈。
   
 
 - 
 对应的代码调用顺序如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/mv27ojaOQS63UsVgatFFKA/zh-cn_image_0000002838671997.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/WoTw9sTvRu6j3DL6z9Oe9w/en-us_image_0000003600142422.png)
   
 dlopen获取的句柄的位置如下，fd存在saProfile，需要进一步查看saProfile的释放时机。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Vg_8XLIwTfCoSv2B-Iz_gQ/zh-cn_image_0000002810392060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/3uk7fmYrQGO0MbXmglgGdg/en-us_image_0000003600201964.png)
   
 搜索saProfile的释放位置，发现只有在ParseUtil对象析构时才会释放fd资源。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/roEJAiZwTpm9lHWbRtcUPQ/zh-cn_image_0000002810552066.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/m5oFfRZ9QqaN_3jxeSpLdg/en-us_image_0000003600082476.png)
   
 找到调用者的位置，发现定义了一个类内的私有变量，而这个类的对象一直没析构，导致profileParser_一直没析构，从而导致fd资源一直未释放。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ZxicbIIxS7-4Zn0Gr1pMeg/zh-cn_image_0000002838551989.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/mZk_3tVJSRutepLQZ6MIlw/en-us_image_0000003600142423.png)
   
 
  
@@ -394,17 +394,17 @@ Top 10 Thread Name:
 []()[]()
 #### [h2]修复方法
 
-导入@ohos.net.http使用url请求能力的应用，一定要释放线程
+导入@ohos.net.http使用url请求能力的应用，一定要释放线程。
  
 
 - 
-HttpClient.getRequestSize()接口判断当前是否还有未结束的请求
+HttpClient.getRequestSize()接口判断当前是否还有未结束的请求。
   
 
 - 
-HttpClient.releaseHttpClient()接口释放线程
+HttpClient.releaseHttpClient()接口释放线程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/M_M-XwENSReX4DoAht-nLA/zh-cn_image_0000002810552064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/qI0-cy21QUOyl2lK3jGDDQ/en-us_image_0000003600201965.png)
   
 
  

@@ -233,23 +233,23 @@ static void SignalHandlerEx(int signo, siginfo_t* si, void* context) // Signal p
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/k32O8VWYQcia1NNTaYvR9w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/zQf5ix45Q2eux1huCXsp8g/caution_3.0-en-us.png) 
  
 信号处理函数直接或间接调用的对象或函数需确保异步安全。
   
-malloc是非异步安全函数，因此在信号处理函数中，
+malloc是非异步安全函数，因此在信号处理函数中：
   
 
 - 
-禁止在堆上申请内存
+禁止在堆上申请内存。
   
 
 - 
-禁止使用STL类对象，比如在堆动态分配内存的string、vector、list、set、map...
+禁止使用STL类对象，比如在堆动态分配内存的string、vector、list、set、map...。
   
 
 - 
-调用的外部函数，需确保该函数异步安全，典型非异步安全的getproctid、fgets、fopen...
+调用的外部函数，需确保该函数异步安全，典型非异步安全的getproctid、fgets、fopen...。
   
 
   

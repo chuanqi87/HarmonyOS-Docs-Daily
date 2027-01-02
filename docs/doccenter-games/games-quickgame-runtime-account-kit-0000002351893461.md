@@ -24,11 +24,11 @@
 #### 开发指导
      
       
-- 快游戏启动时调用[qg.gameLoginWithReal](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-account-0000002365996984#section73325514166)发起防沉迷登录，并处理不同的登录结果。       
+- 快游戏启动时调用[qg.gameLogin](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-account-0000002365996984#section20934131615911)发起防沉迷登录，并处理不同的登录结果。       
 ```screen
 gamelogin(){
     console.log("Sign-in");
-    qg.gameLoginWithReal({
+    qg.gameLogin({
         forceLogin:1,
         appid:"103***5",
         success:function(data){ 
@@ -66,7 +66,7 @@ if (!localStorage.getItem('isAgree')) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/WVEPMQuaRbqqkyEP9X0hlg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/564RfTT_RxqejPWRQBBcmg/note_3.0-zh-cn.png)         
          
 玩家登录成功后建议调用[校验登录签名接口](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-server-login-signature-0000002399796769)对登录结果进行校验。
         
@@ -114,10 +114,6 @@ if (!localStorage.getItem('isAgree')) {
 - [游戏开通强制实名认证的流程是怎样的？](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-faq-account-0000002425293754#section16357429203813)
       
 - [如何控制未成年人的支付限额？](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-faq-account-0000002425293754#section721104111535)
-      
-- [调用qg.gameLoginWithReal接口出错，如何处理？](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-faq-account-0000002425293754#section1060163816219)
-      
-- [qg.gameLoginWithReal和qg.gameLogin相比成功回调结果中没有isAuth参数，那么每次登录还需要校验签名吗？](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-faq-account-0000002425293754#section1171113013380)
       
 - [快游戏在调用华为账号登录前需要先取得授权么？ HarmonyOS 开发者中心提交的证书指纹怎么生成？](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-faq-account-0000002425293754#section328205212614)
      

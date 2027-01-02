@@ -17,7 +17,7 @@ Web页面加载流程包括Web组件初始化，请求对应的网页资源后�
  
 图1 Web页面加载泳道图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/GE35AApXTEKkTs-GbQkjtw/zh-cn_image_0000002838551415.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/xXrdri8vSdaEIbQz4oy12A/en-us_image_0000003600142000.png)
  
 表1 Web页面加载关键Trace点
   
@@ -69,7 +69,7 @@ DevTools是一个Web前端开发调试工具，提供在电脑上调试移动设
 
 图2 Web加载完成时延分析流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1uAp_c3XQS6eBUfUtZlCoA/zh-cn_image_0000002838551411.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/hhxyiVhxQgeeBqnverhkog/en-us_image_0000003600201542.jpg)
  
 
 - 
@@ -101,19 +101,19 @@ a. 确定Web加载完成时延Trace起点。点击切换到新的Web页面，以
  
 图3 Web页面初始化加载起点
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/RjZgPG_LTsaRFgqrYfZc2w/zh-cn_image_0000002810391494.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/RmHIS7fbS2apXDIk6d7dbw/en-us_image_0000003600082054.png)
  
 b. 确定Web加载完成时延Trace结束点。最后一个SkiaOutputSurfaceImplOnGpu::SwapBuffers为终点。该Trace点位于CompositorGpuTh泳道内。该泳道负责GPU光栅化处理，生成信号送图形子系统执行渲染。对应图4的紫色旗标处。
  
 图4 Web页面初始化加载终点
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dUH4xtffTjebWH2-WphWZg/zh-cn_image_0000002810391486.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/UXMfw-wgSbyKXohPGhn3Eg/en-us_image_0000003600142001.png)
   
 
 - 
 缩小Trace图，找到起点和终点，选中起点到终点范围内的Trace图，可查看当前Web页面的点击完成时延。如果该区域内加载完成时延超过900毫秒，使用下文介绍的DevTools进行性能分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0VmLvvVyQu6iNC69T_kPnw/zh-cn_image_0000002838551413.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/3Ud_6rUZRUK2H1zMboZoXg/en-us_image_0000003600201543.png)
   
 
  
@@ -129,15 +129,15 @@ b. 确定Web加载完成时延Trace结束点。最后一个SkiaOutputSurfaceImpl
  
 图5 确定泳道起始点
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/VpKAK5EaS12jo2TXAdVeUw/zh-cn_image_0000002810551496.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Uy2fQ56kSxq7GSNg3lvRtQ/en-us_image_0000003600082055.png)
   
 图6 确定泳道结束点
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ATHSTGjkTqi8BDnEzkT3Ng/zh-cn_image_0000002838551421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/b1-9YrdlQbOj8cr-xb-CCw/en-us_image_0000003600142002.png)
   
 
 - 
-常用泳道概览。DevTools提供了多个泳道为开发者提供性能分析数据，常用泳道如下图所示。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/vb2ZlwIrSeuKWfzPEzflvA/zh-cn_image_0000002810391496.png)
+常用泳道概览。DevTools提供了多个泳道为开发者提供性能分析数据，常用泳道如下图所示。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/RY_CTKhdR1OSXmvvj6hISQ/en-us_image_0000003600201544.png)
  
 由于Web加载完成时延主要问题集中在静态资源请求与主线程任务执行，因此，需要重点关注以下泳道。
   
@@ -199,7 +199,7 @@ CSS文件加载缓慢会导致内容无样式或页面闪烁。页面渲染时�
  
 图7 网络请求阻塞UI渲染示意Trace图
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/ZxJIXmFiRmGkoCZWjXsdag/zh-cn_image_0000002810391484.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/bmmcO7R9QISbwAI3l9bAGw/en-us_image_0000003600082056.png)
   
 
 - 
@@ -215,15 +215,15 @@ d. 懒加载非首屏内容或用户交互后才需要加载的内容，减少�
   
 图8 网络请求数量过多示意Trace图
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/X3yC0wLASauV3CJQA8_q_w/zh-cn_image_0000002810391488.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/BcIaoW9pQLyr5YAyH4ufvA/en-us_image_0000003600142003.png)
   
 图9 服务器响应网络请求过慢示意Trace图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/p9LMVtu-RQ-GABMKsOuwZA/zh-cn_image_0000002838551425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/_9hEaRHjQIe_V-KWHf56vA/en-us_image_0000003600201545.png)
   
 图10 无强依赖接口串行请求示意Trace图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/QLfv4xbwSWWzd11U0LIctg/zh-cn_image_0000002838671437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Usk4V1OYSaucb4AutS_-Fw/en-us_image_0000003600082057.png)
   
 
  
@@ -235,13 +235,13 @@ JS编译与执行（分析Main泳道）
 - 
 主线程任务执行稀疏，频繁发生任务切换和上下文切换。如下图所示，红框内任务执行情况稀疏，而红框右侧存在任务执行，表明该区域内的主线程任务执行受到其他因素阻塞，通常是由于网络请求过慢或定时器导致的任务滞后。建议检查空白区域对应时间范围内的网络请求，以确定是否存在网络请求缓慢问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/I-XkdnWfSBKsWv6g-HoOFg/zh-cn_image_0000002810391492.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/jUlmtA68T3aZSdJfonRZbA/en-us_image_0000003600142004.png)
   
 
 - 
 长任务会阻塞UI渲染。JS脚本执行时会阻止HTML解析，导致页面白屏或显示未渲染完成的内容。脚本执行时间过长可能由脚本过大或算法时间复杂度过高引起。开发者需要排查脚本内容，延后不必要的脚本执行，优先保障视口内的内容加载。可采取的通用方案包括：[预编译JavaScript生成字节码缓存（Code Cache）](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预编译javascript生成字节码缓存code-cache)、减少冗余JavaScript代码，推迟非必要JavaScript代码执行，利用代码分割只加载当前页面需要的代码等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ZfpBb2ZJSrqF79uO7lXU_w/zh-cn_image_0000002838551423.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/apRRUK-2SeSeH9nkzh2QYg/en-us_image_0000003600201546.png)
   
 
  
@@ -259,7 +259,7 @@ JS编译与执行（分析Main泳道）
  
 问题Trace
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/93TXu4kURIaDcEsuTv2qYA/zh-cn_image_0000002838551419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/O-TyX1-lTsaYBskzKUj4bQ/en-us_image_0000003600082058.png)
  
 加载流程分析
  
@@ -329,7 +329,7 @@ c. Web缓存可优化200毫秒左右。此页面为模块详情页，页面布�
  
 问题Trace特点
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ZqmbTqY1Szipud_rgDtY2g/zh-cn_image_0000002838671429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ZBJT264sSlmpiVrin_EaYA/en-us_image_0000003600142005.png)
  
 加载流程分析
  

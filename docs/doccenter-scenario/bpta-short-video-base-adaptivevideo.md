@@ -43,15 +43,15 @@
 
  | 设备  | 直板机  | 双折叠展开态 
   
- | 实现效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/31OVxhfERWWLlsgBFsbiYA/zh-cn_image_0000002811006874.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Xb15FOxnQGyR7MGp0phFfg/zh-cn_image_0000002839126769.png) 
+ | 实现效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/KrNn8H04T8KOPHwqacu1Hg/en-us_image_0000003600081879.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/RqeItUjXQWKiup6zPktyeg/en-us_image_0000003600141826.png) 
  
  | 设备  | 阔直板  | 大阔折折叠态 
  
- | 实现效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/OK5gpgLGTY2NOTzQ9ObPXg/zh-cn_image_0000002811166860.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/hNe1oKAJRpKjdbT1Q-j35Q/zh-cn_image_0000002839206781.png) 
+ | 实现效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/yWJJ7EzrQIqWkj8dyr1cFw/en-us_image_0000003600201368.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/khXVqgPPTbqP4h7JeG5xAg/en-us_image_0000003600081880.png) 
  
  | 设备  | 平板  | 电脑 
  
- | 实现效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/aNb3PrMvTN-5vPqFR_cjEQ/zh-cn_image_0000002811006876.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/YCVvaZsoQtSbzrBa3Jb5pw/zh-cn_image_0000002839126771.png) 
+ | 实现效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ITk4cjTfRUiWbRHKgqxs3Q/en-us_image_0000003600141827.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/EE_yPtEwRD6qXbb_Hppplw/en-us_image_0000003600201369.png) 
   
  
  
@@ -73,7 +73,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Dw3wcuWpTjyzOq_F1nLTOg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/cNdMO_VGTMyLKlVzVyj14Q/note_3.0-en-us.png) 
  
 规则中判断视频是否为9:16竖屏视频时，采用的并非严格的9:16单一比值，而是一个宽容区间[9:16.1, 9:15.9]。
   
@@ -129,7 +129,7 @@
  
 按照上述沉浸规则进行适配后，视频的沉浸效果图如下（红色部分为视频可用区域）：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/HbX_0gUGSYWvfsPbs1YRtA/zh-cn_image_0000002811166862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/JrOlJHQeTq6VUJCJHoEO_w/en-us_image_0000003600081881.png)
  
   
 []()[]()
@@ -149,7 +149,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/twkIF9BdRBCcbpU-LfwAOw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Y69M_4M4TzKxrl8WIxkRxg/note_3.0-en-us.png) 
  
 OVERSCAN模式中采用了固定的宽度放大系数，使得视频在水平方向做有限放大，整体裁剪率控制在可接受范围（13%）以内。
   
@@ -177,7 +177,7 @@ r > 9:15.9或r < 9:16.1
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Mks-VbnjQ5aGbikWdnbMwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/PLD_2-IHQWqDMU7Sjp1oiw/note_3.0-en-us.png) 
  
 非9:16区间的视频，在填充层不考虑可用区域宽高比，统一使用CONTAIN，优先保证视频内容完整。
   
@@ -185,7 +185,7 @@ r > 9:15.9或r < 9:16.1
  
 视频宽高比处于9:16区间的短视频在不同可用宽高比区域的显示效果图如下（红色部分为视频显示区域，但超出可用区域即灰色区域时，会发生裁剪）：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/P-EyrYrEQsSvEP0HRGKNqg/zh-cn_image_0000002839206783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/OW2-1QDQRniFkJVm2uaZ9w/en-us_image_0000003600141828.png)
  
   
 []()[]()
@@ -201,41 +201,41 @@ r > 9:15.9或r < 9:16.1
 
  | 设备  | 竖屏  | 横屏 
   
- | 直板机  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/L4NRSDXaTTWBOZGo-s5_rg/zh-cn_image_0000002811006874.png)  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/oT42YHCyTHqji64hqDxV1A/zh-cn_image_0000002811006878.png)
+ | 直板机  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/QnoGyiu1R1eMbLzWyGgwHg/en-us_image_0000003600081879.png)  | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/JPmKTGOjQR6QvA1Oy4BeQQ/en-us_image_0000003600201370.png)
  
 非全屏播放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MRKR_lZrTIiS7KHb5rfMjg/zh-cn_image_0000002839126773.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/-0calNOrQUy0qL_lnwzzHg/en-us_image_0000003600081882.png)
  
 全屏播放
   
  
- | 阔直板  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/nCUbUqQFQyenkdfEwFSMwA/zh-cn_image_0000002811166864.png)  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/H2LrRjXYQ-aiXgej84zwCg/zh-cn_image_0000002839206785.png)
+ | 阔直板  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/EcgqcudWRG-la_pNDbRowA/en-us_image_0000003600141829.png)  | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/sgmpUDmKR_ik5X0FdwrkGw/en-us_image_0000003600201371.png)
  
 非全屏播放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/71kF3f8CRj6RUNEp6oYYxQ/zh-cn_image_0000002811006880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/iGiw4oUWSkuZhkH8l1xvAw/en-us_image_0000003600081883.png)
  
 全屏播放
   
  
- | 大阔折折叠态  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/teAMOLuBQpmJlj0KMQgllg/zh-cn_image_0000002839126775.png)  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/fdL74ovMTB2zW8qUOSXKvw/zh-cn_image_0000002811166866.png)
+ | 大阔折折叠态  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/C2t_sUEWRcOEvtEIC6eKfQ/en-us_image_0000003600141830.png)  | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/nc-JvP4FTgug2lCAalHs7Q/en-us_image_0000003600201372.png)
  
 非全屏播放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/x6podD_cRrCmPyohz1gLNg/zh-cn_image_0000002839206787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/RIxCNgwaQW6CBbsB7e--6A/en-us_image_0000003600081884.png)
  
 全屏播放
   
  
- | 双折叠展开态  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/iIq9uxuLTFuJKbqFbcsoWA/zh-cn_image_0000002839126769.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Z9hv6h_0Sky3TavurKvJiw/zh-cn_image_0000002811006882.png) 
+ | 双折叠展开态  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-1kfoQdOTVaeDwhp08qwGg/en-us_image_0000003600141826.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/1A-HQJlrRPqz-wtFvMx6wQ/en-us_image_0000003600141831.png) 
  
- | 平板  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/BK9qm1o7S2mj9RCA5rs_mg/zh-cn_image_0000002839126777.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/CkjbhNflQR2rCBrGEBCslQ/zh-cn_image_0000002839126777.png) 
+ | 平板  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/bGwzfJNRRx2NLZbJn2EcZA/en-us_image_0000003600201373.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/0J2mljYqQIWqw7TI4eok4A/en-us_image_0000003600201373.png) 
  
- | 电脑  | 无竖屏效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/MosB2FdORQmTfDmy_Q7SFg/zh-cn_image_0000002811166868.png) 
+ | 电脑  | 无竖屏效果  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/uIvuX80WRTmC-ET_IQU7Mg/en-us_image_0000003600081885.png) 
   
  
  
@@ -267,7 +267,7 @@ r > 9:15.9或r < 9:16.1
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/SG9Bp8RgSJC0-yXt1OMCdQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/GZHowDxMRUi_yqugacpBhQ/note_3.0-en-us.png) 
  
 displayLongEdgeVp：设备屏幕长边（固定为尺寸更大的边）尺寸，单位vp，数值不随设备旋转变化。
   

@@ -6,4 +6,4 @@
 
 在调试过程中，您可以在native调试窗口的lldb页面中执行lldb命令。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/eDKg_JwPSI-Ym1wqUzdVtA/zh-cn_image_0000002810592196.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/jWunzkqNTYintYDnYuzsmA/zh-cn_image_0000002792862922.png)

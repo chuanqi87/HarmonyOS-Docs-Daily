@@ -17,7 +17,7 @@
   
 分栏布局：分栏布局通过[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)实现，监听断点变化，根据不同断点或状态改变Navigation的mode属性，实现单双栏切换的效果。
   
-宫格卡片：用网格布局[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)组件，在不同断点下将父组件分为不同列数，来实现自适应布局的占比能力，可参考多设备长视频界面中首页的推荐视频实现方案，详细请见[推荐页](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-video-app#推荐页)。
+宫格卡片：用网格布局[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)组件，在不同断点下将父组件分为不同列数，来实现适应性布局的占比能力，可参考多设备长视频界面中首页的推荐视频实现方案，详细请见[推荐页](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-video-app#推荐页)。
   
 
 - 
@@ -33,7 +33,7 @@
  
 下面的章节将分别从[UX设计](#ux设计)、[架构设计](#架构设计)、[页面开发](#页面开发)三个角度给出推荐的参考样例，介绍“一多”商务办公类应用在开发过程中的最佳实践。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/iZMFDjHkQoyLro-YYDo_oA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/9I1DymmDR1qZ8tHlA2uUpA/note_3.0-en-us.png) 
  
 阅读本文前，开发者需熟悉[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和页面开发的“一多”能力（参考[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)）。下文将详细介绍它们在“一多”开发实践中如何使用。
   
@@ -45,7 +45,7 @@
 
 本示例中的商务办公应用包含入口、备忘录、笔记汇总、笔记、日历等页面。以平板端为例，应用的基本业务逻辑如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/HXWUfNBuR1abNzTVEvB62w/zh-cn_image_0000002838651633.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/MlXieXl_RRSIEkbozR3Wtg/en-us_image_0000003600081668.png)
  
   
 []()[]()
@@ -71,7 +71,7 @@ HarmonyOS的分层架构主要包括产品定制层、基础特性层和公共�
 
  | 横向断点  | sm  | md  | lg  | xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/pzgycLOzRiu5iOco3Qeqzg/zh-cn_image_0000002838771655.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/dpvH-T9DRX2XM5xF1KkXYA/zh-cn_image_0000002810491724.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/hytC_kntQ0SfLjvDv7_CQg/zh-cn_image_0000002810651716.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/T4A8KQmuTnWopeGDtuavKQ/zh-cn_image_0000002838651635.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/hrwzJgvIRHCPo8y8kWPchQ/en-us_image_0000003600141615.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/XCE2G5ZZT6uNg68O5BAVHg/en-us_image_0000003600201157.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/p2E1-kx7RI6g9BeGOO2V0Q/en-us_image_0000003600081669.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/vrEPFWh6QFWg_F0ohpaItw/en-us_image_0000003600141616.png) 
   
  
   
@@ -146,7 +146,7 @@ Column() {
 
  | 横向断点  | sm  | md  | lg  | xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/RgOinQ2HS0aGUSE8nJgQ8w/zh-cn_image_0000002838771657.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/RpDSsCP9Q7OEI8Sx360tZQ/zh-cn_image_0000002810491726.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/bJcEfNArQUyETw3LWd6ebA/zh-cn_image_0000002810651718.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/kJYEIHEWRfmP0SlHbnkzxg/zh-cn_image_0000002838651637.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/EalZsux9Q8Wwb1xsLA_1xw/en-us_image_0000003600201158.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/krbeoQLkSLeG2gRNWMOcDA/en-us_image_0000003600081670.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/GcJpzH7cSwi0YDXHjhKMDQ/en-us_image_0000003600141617.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/oxsETMM7RRSozTkZdBuuSg/en-us_image_0000003600201159.png) 
   
  
   
@@ -255,7 +255,7 @@ Row() {
 
  | 横向断点  | sm  | md  | lg  | xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/d7UPwE5TQEywIZCJwwiVeQ/zh-cn_image_0000002838771659.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/lnjWY10MQKiNFvqaHaT1eQ/zh-cn_image_0000002810491728.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/aL14kvkuSZudQCxmg6IlcA/zh-cn_image_0000002810651720.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/5c6oXzTWSzWzDf6SIATpsA/zh-cn_image_0000002838651639.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/oDTI5KUGQG6581H3IDNuPw/en-us_image_0000003600081671.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/PUMQpRALSXqeYd7CwhrleA/en-us_image_0000003600141618.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/BGvjQ9UWSaajpwHPYXa4tw/en-us_image_0000003600201160.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/fUrDxrvHTGWBAqfi_uj6Uw/en-us_image_0000003600081672.png) 
   
  
   
@@ -273,7 +273,7 @@ Row() {
  
  | 3  | 标题栏  | 空白部分使用[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)组件填充，实现拉伸能力。电脑设备需设置setWindowDecorVisible()接口，隐藏标题栏后避让系统绘制的右上角三键区域。 
  
- | 4  | 笔记汇总  | 使用网格布局[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)组件，在不同断点下将父组件分为不同列数，来实现自适应布局的占比能力，可参考多设备长视频界面中首页的推荐视频实现方案，详细请见[推荐页](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-video-app#推荐页)。 
+ | 4  | 笔记汇总  | 使用网格布局[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)组件，在不同断点下将父组件分为不同列数，来实现适应性布局的占比能力，可参考多设备长视频界面中首页的推荐视频实现方案，详细请见[推荐页](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-video-app#推荐页)。 
   
  
   
@@ -295,7 +295,7 @@ Row() {
 
  | 横向断点  | sm  | md  | lg  | xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/UrYQUWS-RUOUgH-2uKP24g/zh-cn_image_0000002838771661.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/AiqT-3M0TS-bzjFUPnT9pA/zh-cn_image_0000002810491730.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/DD7IAhypRNa21fR7jcVrng/zh-cn_image_0000002810651722.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/CRGMhuaSSUOqFrKmvGR08A/zh-cn_image_0000002838651641.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/d01rfHJeTNiK3Sena3ZJVw/en-us_image_0000003600141619.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bYsu11bgQo6kBEMSJzmUdg/en-us_image_0000003600201161.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/4Hy1up2MSXmQdqj6F4LNog/en-us_image_0000003600081673.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Zt1bBmxcSsK1QbmFW2PrQA/en-us_image_0000003600141620.png) 
   
  
   
@@ -329,7 +329,7 @@ Row() {
 
  | 横向断点  | sm  | md  | lg  | xl 
   
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/YfheKw8tTiShh-8CFpbKwA/zh-cn_image_0000002838771663.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/coMVy2FNQ3W1FeAHmhHACQ/zh-cn_image_0000002810491732.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/fqm4BbxGR66mjcsC9zzS_Q/zh-cn_image_0000002810651724.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/I99p7K_XTR2O4HDJp73ODQ/zh-cn_image_0000002838651643.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/oIvjdAF4QlmIOTutvsW21g/en-us_image_0000003600201162.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/F3KpDyDUSDu15Fd9pWdvog/en-us_image_0000003600081674.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/didoVFssQhaDrrbIpp6RIA/en-us_image_0000003600141621.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/NbGrgbafRxWYMI1iT6ecNg/en-us_image_0000003600201163.png) 
   
  
   
@@ -348,7 +348,7 @@ Row() {
  | 3  | 标题栏  | 空白部分使用[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)组件填充，实现拉伸能力。电脑设备需设置setWindowDecorVisible()接口，隐藏标题栏后避让系统绘制的右上角三键区域。 
  
  | 4  | navigation导航页  | 
-使用[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)组件设置columnsTemplate和rowsTemplate属性，实现五行七列的自适应布局。
+使用[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)组件设置columnsTemplate和rowsTemplate属性，实现五行七列的适应性布局。
  
 通过[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)路由栈[NavPathStack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathstack10)，将NavDestination页面信息入栈，并监听断点变化，根据不同断点或状态改变Navigation的mode属性，实现单双栏切换及navigation内容页显隐的效果。
   

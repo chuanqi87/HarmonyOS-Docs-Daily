@@ -137,7 +137,7 @@ HarmonyOS提供多种方式获取崩溃日志，包括开发态和运维态，�
 
 详见[崩溃事件介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/NdIotpo6T6uGbBCkW1Htdw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/SGRaphKfRiyJm2SsmLKd7A/note_3.0-en-us.png) 
  
 HiAppEvent定义的[崩溃事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crash-events)包含CppCrash故障和JS Crash故障，本文介绍的是CppCrash故障。
   

@@ -11,7 +11,7 @@
  
 本文旨在探讨如何使用[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)组件，在内容发布场景中实现自定义表情、@好友、添加话题等功能，并提供示例代码详细拆解细节逻辑，如@好友如何被视为一个整体，编辑器中内容如何获取并归一化处理等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/qqwEwi7aT_im6BVokPSOrg/zh-cn_image_0000002811006834.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/E4lVZNp-RoK8WpQobA0jcQ/en-us_image_0000003600201409.gif)
  
   
 []()[]()
@@ -87,7 +87,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/w1y1ZexcQs2HoUKSq9DIDg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/013n2qsaRZ2jhFvbS2UAYA/note_3.0-en-us.png) 
  
 为了方便表述，对通过addTextSpan()方法和addBuilderSpan()方法添加到编辑区域的内容分别命名为textSpan和builderSpan。
   
@@ -136,7 +136,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击下方表情按钮，系统键盘切换为表情面板。点击表情图标，会在编辑区域光标后方添加对应的表情内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/g49KkF4aS3KFiLlV50m5bg/zh-cn_image_0000002839126729.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/2oHfP3UeS56t-F05cJM_Lg/en-us_image_0000003600081921.gif)
  
   
 []()[]()
@@ -197,7 +197,7 @@ addImageSpan(value: ResourceStr) {
  
 添加话题、标题与@好友逻辑一致。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/c5ByCWNPTdqsmDBkjrnwuQ/zh-cn_image_0000002839126725.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ru0NAINDS_u1gPAlmT9EtA/en-us_image_0000003600201408.gif)
  
   
 []()[]()
@@ -250,15 +250,15 @@ addTextSpan(value: string, type: string, data: ESObject, style: RichEditorTextSt
 在编辑区域添加了@好友内容后，在其前后输入的文字会拥有@好友内容的样式，并与其合并成一个textSpan。
  
 在RichEditor组件[onReady()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#onready)事件回调函数中，为键盘输入内容设置默认样式，这样就能与@好友等自定义textSpan内容隔离开。
-     
+      
 ```TypeScript
 RichEditor({
   controller: this.richEditorController
 })
-  // ...
+// ...
   .onReady(() => {
     this.richEditorController.setTypingStyle({
-      fontColor: Color.Black,
+      fontColor: $r('sys.color.font_primary'),
     })
   })
 ```
@@ -274,30 +274,60 @@ RichEditor({
 通过键盘输入@符号的方式跳转好友列表，键盘默认行为会先在编辑区添加@符号，在选择好友后需要先删除默认行为添加@符号，再将@好友作为整体通过addTextSpan()方法添加。
  
 通过状态变量isKeyboardTriggered标志是否为键盘输入触发。在[aboutToIMEInput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#abouttoimeinput)键盘输入事件的回调函数中，判断插入字符是@，则更新标志位为true，并跳转联系人页面。在添加@好友内容时如果是键盘输入触发，则删除光标前一个字符，并将标志位重置为false。
-     
+      
 ```TypeScript
 @State isKeyboardTriggered: boolean = false;
 // ...
 deletePrevChar() {
   const controller = this.richEditorController;
   const offset = controller.getCaretOffset();
+  if (offset <= 0) {
+    return;
+  }
   const range: RichEditorRange = { start: offset - 1, end: offset };
   controller.deleteSpans(range);
 }
 // ...
 addTextSpan(value: string, type: string, data: ESObject, style: RichEditorTextStyle) {
   if (this.isKeyboardTriggered) {
-    this.deletePrevChar()
+    this.deletePrevChar();
     this.isKeyboardTriggered = false;
   }
   // ...
 }
 // ...
-aboutToIMEInput: (value: RichEditorInsertValue) => boolean = value => {
+  if (!contact) {
+    return;
+  }
+  const value = `@${getResourceString(contact.name, this.context)}`;
+  this.addTextSpan(value, 'contact', contact, {
+    fontColor: '#5291FF'
+  });
+}
+
+titleInfoChange(): void {
+  const value = `${this.titleInfo.titlePicUrl}${getResourceString(this.titleInfo.title, this.context)}`;
+  this.addTextSpan(value, 'graphicTitle', this.titleInfo, {
+    fontWeight: FontWeight.Bolder
+  });
+}
+
+topicInfoChange(): void {
+  const value = `#${getResourceString(this.topicInfo.title, this.context)}` + this.topicInfo.topicId + `#`;
+  this.addTextSpan(value, 'topic', this.topicInfo, {
+    fontColor: '#5291FF'
+  });
+}
+
+public aboutToIMEInput: (value: RichEditorInsertValue) => boolean = value => {
   if (value.insertValue === '@') {
     this.isKeyboardTriggered = true;
-    this.getUIContext().getRouter().pushUrl({ url: 'pages/ContactListPage' });
+    this.getUIContext().getRouter().pushUrl({ url: 'pages/ContactListPage' }).catch(() => {
+      Logger.error(TAG, 'aboutToIMEInput Failed to pushUrl ContactListPage.');
+    });
     // ...
+  } else {
+    return true;
   }
   return true;
 }
@@ -319,7 +349,7 @@ aboutToIMEInput: (value: RichEditorInsertValue) => boolean = value => {
 
 光标不可落入@好友文本的内部。当用户点击或选中@好友这种自定义内容时，光标应自动跳转到内容的开始或结束位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7bvheifyS22gVl0OHXA51g/zh-cn_image_0000002811166820.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8tjlegdoS269RfK0LSSdwA/en-us_image_0000003600141868.gif)
  
   
 []()[]()
@@ -328,18 +358,26 @@ aboutToIMEInput: (value: RichEditorInsertValue) => boolean = value => {
 
 - 
 判断当前光标位置是否在自定义内容的textSpan中间，是则根据就近原则返回textSpan的起始位置或结束位置，否则返回当前光标位置。
-     
+      
 ```TypeScript
 snapCaretToTextSpanBoundary(caretOffset: number, type?: 'start' | 'end') {
   const textSpan = this.textSpans.find(textSpan => {
     return caretOffset > textSpan.spanRange[0] && caretOffset < textSpan.spanRange[1];
   });
-  if (!textSpan) return caretOffset;
-  if (type === 'start') return textSpan.spanRange[0];
-  if (type === 'end') return textSpan.spanRange[1];
+  if (!textSpan) {
+    return caretOffset;
+  }
+  if (type === 'start') {
+    return textSpan.spanRange[0];
+  };
+  if (type === 'end') {
+    return textSpan.spanRange[1];
+  };
   const disToStart = caretOffset - textSpan.spanRange[0];
   const disToEnd = textSpan.spanRange[1] - caretOffset;
-  if (disToStart <= disToEnd) return textSpan.spanRange[0];
+  if (disToStart <= disToEnd) {
+    return textSpan.spanRange[0];
+  };
   return textSpan.spanRange[1];
 }
 ```
@@ -347,12 +385,13 @@ snapCaretToTextSpanBoundary(caretOffset: number, type?: 'start' | 'end') {
 
 - 
 当用户点击@好友内容时，在[onSelectionChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#onselectionchange12)事件的回调函数中重新计算并使用[setCaretOffset()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#setcaretoffset10)设置光标位置。
-     
+      
 ```TypeScript
-onSelectionChange: (range: RichEditorRange) => void = range => {
-  // When start and end values are the same, it indicates a cursor position change triggered by a click, with no selected area.
-  if (range.start === range.end) {
-    const targetCaretOffset = this.snapCaretToTextSpanBoundary(range.start!);
+public onSelectionChange: (range: RichEditorRange) => void = range => {
+  // When start and end values are the same, it indicates a cursor position change
+  // triggered by a click, with no selected area.
+  if (range.start !== undefined && range.end !== undefined && range.start === range.end) {
+    const targetCaretOffset = this.snapCaretToTextSpanBoundary(range.start);
     this.richEditorController.setCaretOffset(targetCaretOffset);
   }
 }
@@ -369,7 +408,7 @@ onSelectionChange: (range: RichEditorRange) => void = range => {
 
   
 最后通过setSelection()方法设置计算后的选中区域。
-      
+       
 ```TypeScript
 public onSelect: (selection: RichEditorSelection) => void = richEditorSelection => {
   const caretStart = richEditorSelection.selection[0];
@@ -405,7 +444,7 @@ public onSelect: (selection: RichEditorSelection) => void = richEditorSelection 
 
 点击软键盘删除按钮，光标前待删除的是@好友等自定义内容时，则作为整体删除。其余内容删除时无需额外处理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/tj6fQWyRQQ6cxSlqX5qJDA/zh-cn_image_0000002811166816.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/eRc9uvjGR5SpwVJhQZxG-g/en-us_image_0000003600081920.gif)
  
   
 []()[]()
@@ -430,7 +469,7 @@ public onSelect: (selection: RichEditorSelection) => void = richEditorSelection 
 
  
 ```TypeScript
-aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
+public aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
   // when enables pinyin preview on the screen,each input triggers the aboutToDelete Event.
   // in this case,the default deletion logic is directly applied.
   const previewText = this.richEditorController.getPreviewText().value;
@@ -448,7 +487,7 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
   });
   // delete all textSpans in selection
   this.textSpans = this.textSpans.filter(ts => {
-    const isInRange = ts.spanRange[0] >= snapStart && ts.spanRange[1] <= snapEnd
+    const isInRange = ts.spanRange[0] >= snapStart && ts.spanRange[1] <= snapEnd;
     return !isInRange;
   });
   this.updateTextSpans(snapStart, snapStart - snapEnd);
@@ -517,7 +556,7 @@ getData(): CustomSpan[] {
 - 
 图中内容通过getData()方法生成的数据序列化后的数据如下，如何与服务端交互或使用这些数据，根据业务需求调整即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XX671ax7SdG1TQ9FvSAhpQ/zh-cn_image_0000002839206741.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/KiDrMtKwRoWifbU6Hkv6FA/en-us_image_0000003600201410.png)
   
 ```json
 [{

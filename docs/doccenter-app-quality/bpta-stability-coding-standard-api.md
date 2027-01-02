@@ -13,7 +13,7 @@
  
 内外部多个应用在使用取色模糊时，AdaptiveColor参数选择了AVERAGE方式，导致出现帧率不达标问题。此参数已经标注在非DEFAULT方式下会产生耗时。典型trace如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/fDUe-4riRCe6a7Mf7RWn9w/zh-cn_image_0000002810551238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/U-cw2Z-3TA-f1pOz-3isWg/en-us_image_0000003600142399.png)
  
 【使用错误影响】
  
@@ -86,7 +86,7 @@ sessionController.off('playbackStateChange', this.playStateCallback);
  
 【使用建议】
  
-减少频繁调用setAVPlaybackState()和SetAVMetadata()的场景。
+减少频繁调用setAVPlaybackState()和setAVMetadata()的场景。
  
 【文档链接】
  
@@ -311,7 +311,7 @@ session.addOutput(previewOutput);
  
 【使用建议】
  
-Session调用beginConfig接口之后再添加Input和Output，最后记得调用commitConfig()。
+Session调用beginConfig()接口之后再添加Input和Output，最后记得调用commitConfig()。
  
 【文档链接】
  
@@ -608,7 +608,7 @@ AVImageGenerator或AVMetadataExtractor功能失效问题。
  
 [Interface (AVImageGenerator)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avimagegenerator)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/W9pbr7sSRpG4HH6Q_J_oiA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/aqlenfRyTGWPaI0CGi4ctw/note_3.0-en-us.png) 
  
 将资源句柄（fd）传递给AVImageGenerator实例后，请勿使用该句柄进行其他读写操作，包括传递给多个AVPlayer、AVMetadataExtractor、AVImageGenerator或AVTranscoder。同一时间通过该句柄读写文件会导致视频缩略图数据异常。
   
@@ -802,11 +802,11 @@ onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
  
 [自定义弹窗 (CustomDialog)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box)
  
-5、在懒加载、list与web场景下手动控制CheckboxGroup的状况变量。
+5、在懒加载、list与web场景下手动控制CheckboxGroup的状态变量。
  
 【问题描述】
  
-在懒加载、列表和Web场景下，需要手动控制CheckboxGroup的状态变量。
+在懒加载、List 和 Web 场景下，Checkbox 会按需创建或复用，CheckboxGroup 无法自动覆盖全部 Checkbox。此时若完全依赖系统自动管理，部分 Checkbox 的状态会与 CheckboxGroup 不一致。
  
 【使用错误影响】
  
@@ -999,7 +999,7 @@ struct StyleExample {
  
 【问题描述】
  
-使用Image组件申请pixmap或直接使用OH_pixmap()接口时，如果不设置编解码尺寸，单张图片可能占用数百MB甚至超过1GB的内存。多张图片申请后，可能会因系统限制导致应用闪退。
+使用Image组件申请pixmap时，如果不设置编解码尺寸，单张图片可能占用数百MB甚至超过1GB的内存。多张图片申请后，可能会因系统限制导致应用闪退。
  
 【使用错误影响】
  
@@ -1007,7 +1007,7 @@ struct StyleExample {
  
 【使用建议】
  
-使用Image组件时，建议通过autoSize或sourceSize降低编解码分辨率。
+使用Image组件时，建议通过autoResize或sourceSize降低编解码分辨率。
  
 9、GetRectangleById()接口可能存在组件不存在场景。
  
@@ -1432,7 +1432,7 @@ currentOffset()的返回值为空，导致应用出现异常。
  
 [Ashmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#ashmem8)
  
-[mapReadWriteAshmem()](https://developer.huawei.ditamap)
+[mapReadWriteAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#mapreadwriteashmem9)
  
 [writeDataToAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#writedatatoashmem11)
  
@@ -1492,11 +1492,11 @@ MessageSequence类中的读写方法：
  
 具体创建的typedArray跟写时传递的类型枚举值TypeCode不匹配，报错read data from message sequence failed。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/RxCkuCCnRzec5ZDF6HDmtg/zh-cn_image_0000002810391222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/bfuBKSJ2RziMJKcOJij__A/en-us_image_0000003600201941.png)
  
 字节不匹配，写入失败。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/VSOvviRSQgavXkYFPDlgGA/zh-cn_image_0000002810391216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/9mZyZBjBRz-ZkNrIDAdtOw/en-us_image_0000003600082453.png)
  
 7、onRemoteRequest()函数报错，返回错误码4。
  
@@ -1504,7 +1504,7 @@ MessageSequence类中的读写方法：
  
 客户端发送信息给服务端，服务端处理时出现错误，错误日志为：OnJsRemoteRequest failed, ret:4, time:xxxxx。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/dPOZUSCdSkabP0QAhooSOg/zh-cn_image_0000002810551226.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/f4c5ZexcRAWxOMCfwtr3lA/en-us_image_0000003600142400.png)
  
 【使用错误影响】
  
@@ -1540,13 +1540,13 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
  
 在使用上述方法时，确保在promise的.finally()回调中释放不再需要的对象，并且确保promise的.then()或.catch()回调中的逻辑先于释放对象的操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/IGVqrc28TjGi0c9vbfNvmg/zh-cn_image_0000002838671169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/WS3tjFJ6TDKKGQDHEvWgWQ/en-us_image_0000003600201942.png)
  
 sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption, callback: AsyncCallback<RequestResult>): void
  
 在使用此方法时，必须在AsyncCallback()回调中获取业务数据后才能释放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/NpLWZBo3TZS-vIve0m6auA/zh-cn_image_0000002810391218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/DDRnnMvZTI-R-WiKfQgLpA/en-us_image_0000003600082454.png)
  
   
 []()[]()
@@ -1576,7 +1576,7 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
  
 通过Native层接口调用时出现的崩溃问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/i4OrJxClQay3QS132KGoFw/zh-cn_image_0000002838671155.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Lk-VajeYSuGyBZ8dHdFANg/en-us_image_0000003600142401.png)
  
 【使用错误影响】
  
@@ -1616,7 +1616,7 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
  
 crash的栈顶在libsurface.z.so中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/RRYNUcqMS_qisUCv2It9jw/zh-cn_image_0000002838671157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-hqKH2SSQu-NuENXoLgclg/en-us_image_0000003600201943.png)
  
 【使用错误影响】
  
@@ -1624,11 +1624,11 @@ crash的栈顶在libsurface.z.so中。
  
 2、另一个线程触发了nativewindow的析构流程。在析构流程中，会将buffer进行unreference操作，随后触发buffer的析构，最后将sfbuffer置空。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ABF0-WVeSC-QZmtB_cC8ug/zh-cn_image_0000002810391226.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/CzYwMQWmRjKGPwscA7144A/en-us_image_0000003600082455.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/JUbxFzFMSMSQ6OpzehMtgg/zh-cn_image_0000002838551141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/6_f_zoLbT2CkD5Ri7Uie0w/en-us_image_0000003600142402.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/4bjZglhZTT2cIgeSLIiqbA/zh-cn_image_0000002810551246.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/g68bIQk1QxupaxrjPBb20Q/en-us_image_0000003600201944.png)
  
 【使用建议】
  
@@ -1660,15 +1660,15 @@ napi_async_work()使用不规范导致了UAF问题。涉及的接口主要包括
  
 打开某应用时发生闪退。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/SWPj3AeWSsWyiU6aMuQr8w/zh-cn_image_0000002810391232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/nwoGej00RgGhDl0EjcCO1g/en-us_image_0000003600082456.png)
  
 此栈主要由native开发者使用napi_async_work变量时，因生命周期管理不当导致UAF问题。难点在于这些栈都是系统栈，无法追踪到具体的调用方。然而，该问题是必然出现的，因此使用memtracker压测后，崩溃栈如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/zib_QiJ3TQ-69I7JyUUaSg/zh-cn_image_0000002838551149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/eT_2IsMiR9mbVHzAJTmGfg/en-us_image_0000003600142403.png)
  
 根据上面崩溃栈，发现是liblargelanguagemodel.z.so申请和释放的内存，看一下他们的代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/6MqkXe2SSRCUC_rUJOU1sg/zh-cn_image_0000002838551157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/WbSUwPHrSaKOI5YrPfOcXw/en-us_image_0000003600201945.png)
  
 开发者使用智能指针管理AsyncWorkData这块内存。在将任务插入到异步任务队列后，智能指针被重置，导致在析构函数中调用napi_delete_async_work()。这使得异步任务流程还未完成时，内存已被释放，从而产生了UAF问题：
  
@@ -1700,7 +1700,7 @@ static napi_value Add(napi_env env, napi_callback_info info)
     }, nullptr, &work);
     /* Triggering asynchronous task execution through napi_queue_ sync_ work */
     napi_queue_async_work(env, work);
-    return 0;
+    return nullptr;
 }
 
 EXTERN_C_START
@@ -1752,13 +1752,13 @@ napi_create_arraybuffer()、napi_create_sendable_arraybuffer()、napi_get_arrayb
  
 安装某应用后，如果搁置一段时间，会被强制退出，崩溃栈如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/-NPIgjOfTYu5pIDESl2c2Q/zh-cn_image_0000002838551161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/yw5b9DsSRS-jhqQkcMTsjw/en-us_image_0000003600082457.png)
  
 【案例分析】
  
 安装MemTracker地址越界检测工具后，发现问题是由于开发者手动释放了通过虚拟机创建的ArrayBuffer内存，而虚拟机在垃圾回收时再次尝试释放同一块内存，导致了double free。对于ArrayBuffer内存，应由虚拟机统一管理，无需开发者手动释放。如果开发者尝试手动释放这块内存，可能会引发double free问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/goXWint7TwCo6IkPeACllg/zh-cn_image_0000002838671175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/ehpkg-5bS3OGR63rDgRkfw/en-us_image_0000003600142404.png)
  
 【最佳实践】
  
@@ -1926,7 +1926,7 @@ hdc shell reboot
  
 也可在DevEco Studio中勾选多线程检测选项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/PbDgPyFWQcuR3WB30E8nFw/zh-cn_image_0000002810391224.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/EBBpD6lCTjCWch3ew-eCHA/en-us_image_0000003600201946.png)
  
 5、【multi-thread】跨线程使用napi_add_env_cleanup_hook()导致多线程安全问题。
  
@@ -1965,7 +1965,7 @@ Tid:9138, Name:OS_IPC_13_9138
  
 开发过程中可打开多线程安全检测开关。若存在napi_add_env_cleanup_hook()或napi_remove_env_cleanup_hook()的多线程问题，hilog会打印第一现场的调用栈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Gfut-f6SR4eKkf59RDe8Jg/zh-cn_image_0000002810391240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/B5xP9Hv-ThCkVItPFeglsA/en-us_image_0000003600082458.png)
  
 6、开发者使用napi_add_env_cleanup_hook()时，键值重复导致注册失败。
  
@@ -1987,13 +1987,13 @@ Tid:9138, Name:OS_IPC_13_9138
  
 修改方案：使用唯一的key。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ZGk1r6F-T-G8DxJIpLa4jw/zh-cn_image_0000002810391236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/1MwLimJGROe-l7yQWD0T3A/en-us_image_0000003600142405.png)
  
 【最佳实践】
  
 打开多线程检测开关后，hilog会打印注册失败的backtrace。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NLe_J5cSQfqGKxigCRPzcA/zh-cn_image_0000002810551236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/9NVRjfuqQYO1JcDyrr7pjQ/en-us_image_0000003600201947.png)
  
 7、【use after free】合理运用napi_handle_scope()，避免超napi_value生命周期导致崩溃。
  
@@ -2042,7 +2042,7 @@ static napi_value Test2(napi_env env, napi_callback_info info) {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ASo-eXeTSoKG1S6s_Eklcg/zh-cn_image_0000002838551145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/q4cv5afnQcS-Njc6s8oROw/en-us_image_0000003600082459.png)
  
 创建时是对象（obj），但超出作用域后再次使用时，类型变为字符串（string），导致行为异常。
  
@@ -2063,7 +2063,7 @@ static napi_value Test3(napi_env env, napi_callback_info info) {
 static napi_value Test4(napi_env env, napi_callback_info info) { return objvalues; }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Qp4Re671RNWSBqLTitUnPg/zh-cn_image_0000002838671177.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/CZjeO04GQhOijc5vEQFiww/en-us_image_0000003600142406.png)
  
 原因分析：
  
@@ -2103,7 +2103,7 @@ static napi_value Test2(napi_env env, napi_callback_info info) {
  
 以上代码，结果符合预期。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/c5An-x9bQAm5_QYBgX161A/zh-cn_image_0000002838551159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Cmfl1eUKSzmYQUtxoJbPUA/en-us_image_0000003600201948.png)
  
 
 - 针对案例2，使用napi_ref保存强引用。
@@ -2168,7 +2168,7 @@ Tid:3997, Name:PaEngineRunner1
  
 根据日志打印的env地址定位，发现env被释放后仍在使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/rC8RxbxuSRSN3J3q8WMSrw/zh-cn_image_0000002810391230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ohm5rsYwQZyVNjTjpS19mw/en-us_image_0000003600082460.png)
  
 9、【use after free】开发者使用napi_get_reference_value()时，napi_ref已被释放，导致UAF问题。
  
@@ -2188,13 +2188,13 @@ Tid:3997, Name:PaEngineRunner1
  
 napi_ref被释放后使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ABGX06aoRBenbr7Y0ThKUQ/zh-cn_image_0000002810391220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/yBK0NqxQS6K4D6mxdFF4fg/en-us_image_0000003600142407.png)
  
 10、【buffer overflow】napi_get_value_string_utf8()时，buffer长度不足导致越界问题。
  
 【问题描述】
  
-开发者在napi同理，接口如napi_get_cb_info()和napi_get_string_value_xxx有一个共同特点：需要开发者传入缓冲区及其对应的长度。如果开发者传入的缓冲区大小超过实际的缓冲区大小，就会发生越界问题。_ref已被释放的情况下使用napi_get_reference_value()，导致UAF问题。同理，接口如napi_get_cb_info()和napi_get_string_value_xxx有一个共同特点：需要开发者传入缓冲区及其对应的长度。如果开发者传入的缓冲区大小超过实际的缓冲区大小，就会发生越界问题。
+开发者在napi同理，接口如napi_get_cb_info()和napi_get_string_value_xxx有一个共同特点：需要开发者传入缓冲区及其对应的长度。如果开发者传入的缓冲区大小超过实际的缓冲区大小，就会发生越界问题。
  
 【使用错误影响】
  
@@ -2225,7 +2225,7 @@ static napi_value Test5(napi_env env, napi_callback_info info) {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/4EDP7dD7T9mx3MsCX2pa4g/zh-cn_image_0000002838671167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/5Fm6d4eMR9y_Y1oNFGZPCw/en-us_image_0000003600201949.png)
  
   
 []()[]()

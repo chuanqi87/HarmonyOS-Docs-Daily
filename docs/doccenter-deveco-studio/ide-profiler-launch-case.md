@@ -28,20 +28,20 @@
 
 - 连接设备后，点击应用选择框选择需要录制的应用，选择Launch模板，点击Create Session或双击Launch图标即可创建一个Launch录制模板。
 
-- 创建模板后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/NO7XsUAFTHKlUxmbgLlULQ/zh-cn_image_0000002838592015.png)切换启动模式为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/0SJe-zhVTYCwZuhb5ukpbw/zh-cn_image_0000002838591995.png)手动启动。
+- 创建模板后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/kE82IrEISEiVT5wHCufV_w/zh-cn_image_0000002793023370.png)切换启动模式为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ev7i2FqHRjqUWDpAVCe15A/zh-cn_image_0000002821823277.png)手动启动。
 
-- 在工具控制栏中点击齿轮图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/OKiFsOmxQESrwNl82HpsJQ/zh-cn_image_0000002838592009.png)后勾选Hitrace > multimodalinput。用于采集多模子系统的trace信息，这部分信息会包含硬件传递过来的离屏信号，即多模子系统收到点击离手事件。
+- 在工具控制栏中点击齿轮图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/BdqEkYF3S4uvNB9rtwt2Jg/zh-cn_image_0000002792863374.png)后勾选Hitrace > multimodalinput。用于采集多模子系统的trace信息，这部分信息会包含硬件传递过来的离屏信号，即多模子系统收到点击离手事件。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/CJcIINprR6iBhK7HUm8zag/zh-cn_image_0000002810432098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/2nv6Isr1S3mTCLuVBLXUsg/zh-cn_image_0000002793023334.png)
  
 
 
 
-- 点击三角按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/FLfVszrcQ9mdVLFqHMWCbA/zh-cn_image_0000002838592003.png)即开始录制。等待界面出现弹窗提示启动应用后，需要手动点击设备上的应用图标启动应用。
+- 点击三角按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/n95QIPraQaG-A0lYvTC-4Q/zh-cn_image_0000002821743295.png)即开始录制。等待界面出现弹窗提示启动应用后，需要手动点击设备上的应用图标启动应用。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/N94Nyn-bRsajWqqPC41I7Q/zh-cn_image_0000002838592007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/T7QPwbyrT2ClngSnJoKZJA/zh-cn_image_0000002792863376.png)
  
 
 
@@ -49,7 +49,7 @@
 - 待右侧泳道全部显示recording则表明正在录制中，等待应用冷启动结束后可以点击下图中方块按钮或者左侧停止按钮结束录制。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/tUx-ds7QQIuz7Khp8eQFMg/zh-cn_image_0000002810592086.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/nPJD7xAPTlus7zekO1lRcQ/zh-cn_image_0000002793023362.png)
  
 
 
@@ -71,20 +71,20 @@
 由于离屏信号对应的trace点耗时较短且不方便记忆。因此，需要优先找到桌面进程收到点击离手事件的trace点（H:DispatchTouchEvent）来辅助定位首帧完成时延的起点位置。具体步骤如下：
  
 
-- 找到桌面进程收到点击离手事件的trace点（H:DispatchTouchEvent）。在Profiler面板点击搜索框选项区选择Search Unit Data搜索泳道数据，在搜索框中输入H:DispatchTouchEvent后回车，通过点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/YZWgrpUnRmCjQcIPUqwf3A/zh-cn_image_0000002810592076.png)或者![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/uHipe6BeTq2dt5O6K26wyw/zh-cn_image_0000002838591989.png)按钮切换搜索结果，找到桌面进程泳道（ohos.sceneboard）中type=1（0：手指按下；1：手指抬起；2：滑动）的H:DispatchTouchEvent点并添加标记，为方便后续查找，可以通过双击标记，在弹出的标记属性框中修改标记描述为点击离手事件。该trace点就代表桌面进程收到点击离手事件。
+- 找到桌面进程收到点击离手事件的trace点（H:DispatchTouchEvent）。在Profiler面板点击搜索框选项区选择Search Unit Data搜索泳道数据，在搜索框中输入H:DispatchTouchEvent后回车，通过点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/OjgUUxbqSGywKzNCh4VPxw/zh-cn_image_0000002792863388.png)或者![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/aaTM4oCkTlmGbfi-JZlkcQ/zh-cn_image_0000002821743299.png)按钮切换搜索结果，找到桌面进程泳道（ohos.sceneboard）中type=1（0：手指按下；1：手指抬起；2：滑动）的H:DispatchTouchEvent点并添加标记，为方便后续查找，可以通过双击标记，在弹出的标记属性框中修改标记描述为点击离手事件。该trace点就代表桌面进程收到点击离手事件。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/xMXwI7nqTqCAwCR9cXe1Eg/zh-cn_image_0000002810592082.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/saNp9A0nSXWX1fgiirw6xw/zh-cn_image_0000002792863384.png)
  
 
  
 
 
 
-- 搜索多模子系统泳道（mmi_service）。点击搜索框选项区选择Search Units搜索泳道，在输入框中输入mmi_service后回车，该泳道可能有多条，需要通过点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ZAiY7v4WRqC5jP-6LcMkag/zh-cn_image_0000002838712031.png)或者![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/BQyl_J35Qo6ULv4rt9xxtA/zh-cn_image_0000002838712011.png)按钮切换搜索结果，找到包含trace片段的mmi_service泳道。
+- 搜索多模子系统泳道（mmi_service）。点击搜索框选项区选择Search Units搜索泳道，在输入框中输入mmi_service后回车，该泳道可能有多条，需要通过点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/uAimxJXGSWigJNMKNwFenw/zh-cn_image_0000002821823301.png)或者![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ZADurENJRFKoTRKUW_ubdw/zh-cn_image_0000002821743297.png)按钮切换搜索结果，找到包含trace片段的mmi_service泳道。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/C_F2ZJgDTMCjw1bufq2XIA/zh-cn_image_0000002810592074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/D3nrz_TjTyCKCLecnZX1lA/zh-cn_image_0000002792863368.png)
  
 
 
@@ -94,7 +94,7 @@
 
 在mmi_service泳道中找到位于点击离手事件标记位置前方的CPU Running条块（此段时间表示多模子系统正在运行），在该条块下方找到H:service report touchId:{id}, type: up（或H:service report pointerId:{id}, type: button-up）的trace点并添加标记，然后修改标记描述为首帧完成时延起点。该trace点代表的是多模子系统收到点击离手事件，即冷启动首帧完成时延的起点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/OU3Ta86jQXeVpGvgAWQA9w/zh-cn_image_0000002810432096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/5T2oqALUTKOaiMbgz95qpA/zh-cn_image_0000002821743287.png)
  
 
  
@@ -107,12 +107,12 @@
 首帧完成时延止点是应用进程启动后收到的首个硬件垂直同步信号的时间点，即Render Service（统一渲染服务进程）将应用首帧渲染结果呈现到屏幕上的结束点。定位首帧完成时延止点具体步骤如下：
  
 
-- 找到应用进程启动后的首个垂直同步信号trace点H:ReceiveVsync，这个trace点代表应用的首帧开始绘制。选择应用进程子泳道，点击搜索框选项区选择Search Unit Data搜索泳道数据，在输入框中输入H:ReceiveVsync后回车，找到第一个H:ReceiveVsync点。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/YeR2M7UUTSqjZcpy4TGGKg/zh-cn_image_0000002838591997.png)
+- 找到应用进程启动后的首个垂直同步信号trace点H:ReceiveVsync，这个trace点代表应用的首帧开始绘制。选择应用进程子泳道，点击搜索框选项区选择Search Unit Data搜索泳道数据，在输入框中输入H:ReceiveVsync后回车，找到第一个H:ReceiveVsync点。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/BgsoDIn9QoCNkdeS68rFSw/zh-cn_image_0000002793023364.png)
 
 - 应用进程启动后收到首个垂直同步信号时，会通知Render Service进程进行图形渲染，因此需要优先找到应用进程通知Render Service进程进行图形渲染的三个trace（H:FlushMessages > H:SendCommands > H:MarshRSTransactionData）。由于这三个trace耗时较短，不便查看，因此需要使用搜索功能来确定。框选H:ReceiveVsync trace点，点击搜索框选项区选择Search Units Data搜索泳道数据，在输入框中输入FlushMessages后回车。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/q3sEiTMtTEeRFHo-QC3JWg/zh-cn_image_0000002810432092.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/w83uDN9lSveGQd3NBpMT5g/zh-cn_image_0000002821823291.png)
  
 
 
@@ -120,15 +120,15 @@
 - 找到trace点H:FlushMessages（代表绘制消息） 后，继续在该trace点下方逐层分析，先找到trace点H:SendCommands（代表发送绘制指令给Render Service进程进行图形渲染），在下方再找到trace点H:MarshRSTransactionData（代表发送了绘制指令），这3个trace点就代表应用进程通知Render Service进程进行图形渲染的流程。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_prQI19kRn-v-iY-X2111w/zh-cn_image_0000002810432084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/1MJ64wDBT7SlzPX87S8OpA/zh-cn_image_0000002821743315.png)
  
 
 
 
-- 接着需要找Render Service进程收到应用进程首帧渲染通知的trace点，点击H:MarshRSTransactionData条块，“Slice Detail”区域可以查看该trace详情，包括trace名称、所属进程等。点击“Slice Detail”区域中Name后方跳转按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/2mS9zf1pTK2CtyQEqs2hQQ/zh-cn_image_0000002838712023.png)跳转到render_service泳道的H:RSMainThread::ProcessCommandUni trace点并添加标记，然后修改标记描述为收到渲染通知。该trace点就代表Render Service进程收到应用进程首帧渲染通知。
+- 接着需要找Render Service进程收到应用进程首帧渲染通知的trace点，点击H:MarshRSTransactionData条块，“Slice Detail”区域可以查看该trace详情，包括trace名称、所属进程等。点击“Slice Detail”区域中Name后方跳转按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/hrLtyuv8SvGiTpmorXyo7w/zh-cn_image_0000002821743289.png)跳转到render_service泳道的H:RSMainThread::ProcessCommandUni trace点并添加标记，然后修改标记描述为收到渲染通知。该trace点就代表Render Service进程收到应用进程首帧渲染通知。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/8VwzfzorSqmQm3n2Vfz8DQ/zh-cn_image_0000002810432094.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/XRUdvmxtR764yyX_2BeaJA/zh-cn_image_0000002792863378.png)
  
 
  
@@ -138,7 +138,7 @@
 - 接着找到Render Service将应用首帧提交硬件上屏的trace点，该操作在Render Service送显线程（CompThread）中完成。点击搜索框选项区选择Search Units搜索泳道，在输入框中输入CompThread后回车，查找位于收到渲染通知标记位置后方的第一个H:CommitLayers并添加标记，然后修改标记描述为提交硬件上屏。该trace点代表Render Service将应用首帧提交硬件上屏。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Fwlf2eqIRwml7hjTGnCM2w/zh-cn_image_0000002838712019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/PADAdJBdREOUG8wKJaKEhQ/zh-cn_image_0000002793023360.png)
  
 
  
@@ -148,7 +148,7 @@
 - 最后找到Render Service将应用首帧渲染结果呈现到屏幕上的trace点，该操作在PresentFence中完成。点击搜索框选项区选择Search Units搜索泳道，在输入框中输入PresentFence后回车，查找位于提交硬件上屏标记位置后方的第一个H:Waiting for PresentFence，该trace点代表Render Service将应用首帧渲染结果呈现到屏幕上，trace点的结束位置就是冷启动首帧完成时延的止点，在此处添加标记并修改标记描述为首帧完成时延止点。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/8zPdrEIMRDyAshpgXV4v3Q/zh-cn_image_0000002810432080.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/41f0xmgcTHKaz-ClgJHCnQ/zh-cn_image_0000002821823293.png)
  
 
  
@@ -159,7 +159,7 @@
 []()[]()
 #### [h2]案例：应用首页加载耗时较长导致应用冷启动首帧完成时延不达标
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/LIyk9jrLRS26tcIyXzyTTA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/1nInLkpMTL2k13tFyTw8Ww/note_3.0-zh-cn.png) 
 
 
 - 本案例基于应用进程启动过程中，在Ability的生命周期回调函数中做了耗时操作。
@@ -173,30 +173,30 @@
  
 切换到应用进程Process泳道，查看主线程（线程号与进程号一致）的trace。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rOWBWtqGRaSp8q3igXv6kA/zh-cn_image_0000002838592011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/xpnYk26kR5etrgyh7LdJpQ/zh-cn_image_0000002793023350.png)
  
 
  
 下方详情区展示Details信息，包括trace名称、起始时间、持续时长。将持续时间（Duration）降序排序，可以看到主要耗时在H:void OHOS::AbilityRuntime::UIAbilityThread::HandleAbilityTransaction，该阶段主要是AbilityStage/Ability的启动生命周期在执行相应的回调。从这里可以看出，是因为AbilityStage/Ability启动生命周期的回调执行时间较长。接下来需要分析调用栈，通过调用栈分析回调执行时间长的原因。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/pbD-1HxJQeiEQ74AtePuKA/zh-cn_image_0000002838712017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/gK3RdIlLToyNGfvXG7vEYw/zh-cn_image_0000002793023366.png)
  
 
  
 接着切换到ArkTS Callstack泳道分析ArkTS侧耗时函数。优先查看线程号与进程号一致的ArkVM子泳道（该泳道为主线程调用栈），可以看到ArkTS侧一些方法的耗时。从下图中可以看到ArkTS侧无函数执行，需要切换到Callstack泳道看ArkTS和Native混合函数调用栈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/h9OYCEJHSdaZXdzmBwpUUw/zh-cn_image_0000002810592084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8A0PtpnHRSCO3SfZvpFs7g/zh-cn_image_0000002821743279.png)
  
 
  
 最后切换到Callstack泳道，查看Callstack泳道的主线程（线程号与进程号一致）子泳道，查看下方Heaviest Stack区域，滑动观察权重占比最大的函数调用栈，定位到耗时主要是EntryAbility.ets文件下第79行代码引起，双击该栈帧可以直接跳转到源码文件的对应位置上。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/s0Ko3OfYTIuQrL7bYq75AQ/zh-cn_image_0000002810592096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/qAPmrmTGS6qv_yKrEkd8bQ/zh-cn_image_0000002821743281.png)
  
 
  
 结合业务代码查看，可以看到是因为在EntryAbility.ets文件下onCreate()中做了耗时操作。耗时操作建议通过异步任务延迟处理或者放到其他线程执行，以降低主线程负载，缩短应用冷启动首帧完成时延。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/FOpb852fRHyTy3OQBlKo9w/zh-cn_image_0000002810592090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/aASfETkPSQ6iFdQbycVBlw/zh-cn_image_0000002793023336.png)
  
 更多应用冷启动优化方案，请参考[应用冷启动时延优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization)。

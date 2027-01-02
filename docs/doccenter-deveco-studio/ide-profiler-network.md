@@ -16,7 +16,7 @@ Network模板支持的泳道包括：Network Traffic、Network Request、User Tr
 - User Trace、ArkTS Callstack、Callstack泳道的介绍请参考[基础耗时：Time分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-time)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/IQLmuRY-RYq6t42AspplmQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/4fDWIyEpRA-_yBo8Al8ZJg/note_3.0-zh-cn.png) 
 
 
 - 任务分析前，需创建Network分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-session)选择Open File，导入历史数据。
@@ -36,10 +36,10 @@ Network模板支持的泳道包括：Network Traffic、Network Request、User Tr
  
 
 - Summary区域可以查看按照网络接口（Network Interfaces）维度统计每个类型的流量消耗，展示信息包含平均下行流量、下行总流量、下行数据包数、网络接口、平均上行流量、上行总流量、上行数据包数。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ju0nhQWCSOqy4R1CSPjnKA/zh-cn_image_0000002838711847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/vsqJNo_kSH-2Tx5QGowOEA/zh-cn_image_0000002792862662.png)
  
 
-- Details区域将展示按时间戳排序的周期上报的网络数据，每个网络数据包含上报时间戳、持续时间、下行流量、下行流量包数、网络接口、上行流量、上行流量包数。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/qFOZoFE5TImCxLX1cyiX4g/zh-cn_image_0000002810591920.png)
+- Details区域将展示按时间戳排序的周期上报的网络数据，每个网络数据包含上报时间戳、持续时间、下行流量、下行流量包数、网络接口、上行流量、上行流量包数。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/RgIez4ZGT-yS0CBAbqsnow/zh-cn_image_0000002793022626.png)
 
  
 []()[]()
@@ -50,19 +50,19 @@ Network模板支持的泳道包括：Network Traffic、Network Request、User Tr
  
 
 - Summary区域可查看按照域名（Domain）维度统计展示网络请求耗时，展示信息包含域名、线程名称、数量、平均耗时、最大耗时、DNS解析/TCP连接/TLS连接/等待响应/接收数据平均耗时、DNS解析/TCP连接/TLS连接/等待响应/接收数据最大耗时。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/-P4AEY2pTUmhE0tfCUTXvw/zh-cn_image_0000002838591835.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/9ler9Zr5QRaY6zNlXV46dQ/zh-cn_image_0000002821822565.png)
  
 
 - 选择任意Domain，Details区域将展示请求该Domain的所有网络请求耗时，展示信息包含请求ID、线程名称、请求url、重定向url、IP地址、总耗时、DNS 解析耗时、TCP连接耗时、TLS连接耗时、等待响应耗时、接收响应耗时、请求类型、状态码、使用的版本。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/k7_ddck4Rs-fzuyv0KCc6Q/zh-cn_image_0000002810431922.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/x5rW9ZPtRGyMr9TSIb0fJw/zh-cn_image_0000002821822563.png)
  
 选择Details中某条数据，泳道区域将以虚线框展示其耗时方块，右侧More区域展示该请求的Request Headers、Response Headers、Response Body。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/-8rnPxTFShaivQhZ_2g5iw/zh-cn_image_0000002838591837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/sYf2YHP8RgurKxcUyFRIYQ/zh-cn_image_0000002821822567.png)
  
 定位到可能造成网络卡顿的网络请求，点选其耗时方块，可以看见该请求各阶段耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/kI_kGaJhS6mjdEveqSFHvg/zh-cn_image_0000002810591916.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/6Hqoq6SrQDSEfQbE8MytXg/zh-cn_image_0000002793022634.png)
  
 
  
@@ -79,6 +79,6 @@ DevEco Profiler的Network分析任务，提供了启动过程网络问题分析�
 
  
  
-具体操作方法为：在任务列表中单击Network任务后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/xd69tzwzQ6KiTqR7GPT7KA/zh-cn_image_0000002810431920.png)按钮。
+具体操作方法为：在任务列表中单击Network任务后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/rbr_-ndCQKW4gtRjILKXEg/zh-cn_image_0000002821822573.png)按钮。
  
 在分析结束后，呈现出的数据类型以及相应的处理方法，与非启动过程的分析相同。

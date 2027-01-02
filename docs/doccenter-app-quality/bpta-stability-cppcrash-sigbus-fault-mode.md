@@ -81,7 +81,7 @@ BUS_ADRALN
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/x_pyv7WHS6CMJt0yUzC7vA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/aYOwSAnlQx-Je5QKpEZO3w/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   
@@ -158,7 +158,7 @@ str x0, [sp]：尝试访问未对齐地址，直接触发SIGBUS(BUS_ADRALN)。
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/FacFoeIhT5qBetryav8tbQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/xYaJ-amNRumjPXcJW7OSFg/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   
@@ -312,7 +312,7 @@ BUS_OBJERR
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/D_Bgb74hRuGb8ZMbCGln9A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/iTRACLQiROm7B1xeFG1TQQ/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   
@@ -479,7 +479,7 @@ napi_value AccessMmapOverFlow(napi_env env, napi_callback_info info)
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/6sU8gd37T7-ngdmAc1B4RQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/F6iAqQPvRK6N8FYYMKhoYQ/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   
@@ -599,7 +599,7 @@ napi_value AccessMemWithoutCheck(napi_env env, napi_callback_info info)
         munmap(addr, mapSize);
     });
 
-    // Thread B: simulate the log clearing thread and continuously truncates the file to tuncated size.
+    // Thread B: simulate the log clearing thread and continuously truncates the file to truncated size.
     std::thread cleaner([=] () {
         while (true) {
             int fd = open(fileName, O_RDWR);
@@ -738,7 +738,7 @@ int CorrectMmapUsage()
     }
     fileSize = st.st_size;
 
-    // The mapped area dose not exceed the file size.
+    // The mapped area does not exceed the file size.
     size_t mapSize = fileSize;
     void* mapped = mmap(nullptr, mapSize, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     close(fd);

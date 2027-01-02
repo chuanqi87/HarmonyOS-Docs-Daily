@@ -35,7 +35,7 @@ DevEco Code存储根目录
  
 未配置CodeGenie数据，安装和打开DevEco Code插件后，出现迁移窗口。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/HgEFAQb5QIO3359twmiOIw/zh-cn_image_0000002838711555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/t6BlVR75Tjet9GWI03gxbQ/zh-cn_image_0000002793022502.png)
  
 解决措施
  
@@ -49,7 +49,7 @@ DevEco Code存储根目录
  
 迁移窗口提示中的DevEco Studio版本与本地打开的DevEco Studio版本号不一致。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/oMZFGjQKTgyU02Z9vm6DNw/zh-cn_image_0000002838591549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/-3eVP3tGTWuyEywUCAXM9g/zh-cn_image_0000002821822445.png)
  
 解决措施
  
@@ -74,7 +74,7 @@ DevEco Code存储根目录
 - 情况三：显示两个版本号（如Global Skill from DevEco Studio 26.0，MCP from DevEco Studio 6.1）
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/v56rq1aITNyyWFs-soCYSw/zh-cn_image_0000002838591555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/3Ch7VfFzQ9GQm_PUC1r8BA/zh-cn_image_0000002792862544.png)
  
 可能原因
  
@@ -135,7 +135,7 @@ Skill和MCP是两类独立的数据，迁移时独立判断数据来源，可能
 - Windows：C:\Users\<用户名>\AppData\Local\Huawei\DevEcoStudio<版本>\deveco-code\v1\config\codegenie-migration.json
 
  
-删除迁移标记文件，以及在工具左侧边栏点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RU1Z9K5ETdGfsYxAhb12wA/zh-cn_image_0000002810431640.png)按钮，折叠再展开DevEco Code，迁移窗口会再次出现。
+删除迁移标记文件，以及在工具左侧边栏点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/unC33_OrQyK4J_FNNr0MhQ/zh-cn_image_0000002792862534.png)按钮，折叠再展开DevEco Code，迁移窗口会再次出现。
  
 删除该文件不会影响已经迁移的数据。
  
@@ -147,7 +147,7 @@ Skill和MCP是两类独立的数据，迁移时独立判断数据来源，可能
  
 未配置MCP，迁移报告中有MCP解密失败、数据库不可读等相关报错，迁移失败，迁移窗口会再次出现，提示再次迁移。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/v1o3p69TSoyiXGtZji7ZpA/zh-cn_image_0000002810431644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/P_gWdPXoTfOAs4-OHvHdHw/zh-cn_image_0000002821822447.png)
  
 可能原因
  
@@ -163,7 +163,7 @@ CodeGenie把MCP配置加密存储在数据库中，解密需要本机的密钥�
  
 方式二：在失败项详情页确认不需要迁移失败条目，则点击Ignore Failed Items，以及点击Retry Migration/Don't remind me关闭迁移提示窗口。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/1qY8Wo06TmeajUaTKeAjSg/zh-cn_image_0000002838591547.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/FlJcpUrYS0aUESYGYovrog/zh-cn_image_0000002821822451.png)
  
  
 []()[]()
@@ -173,11 +173,11 @@ CodeGenie把MCP配置加密存储在数据库中，解密需要本机的密钥�
  
 现象一：已经完成迁移，打开另一个工程项目时，迁移窗口再次出现，提示Start Migration。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6xB6gbm7R4-O5dbEysmdCw/zh-cn_image_0000002838591559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/vd1lE0ATQo6EsIOxq0zK1Q/zh-cn_image_0000002821822435.png)
  
 现象二：迁移出现失败项，迁移窗口再次出现，提示Retry Migration。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ZKPKGAIaQAGz48DldSeYaQ/zh-cn_image_0000002838591551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/j_gxWsHsRGGxmDVkXp2YYQ/zh-cn_image_0000002821742447.png)
  
 可能原因
  
@@ -193,7 +193,7 @@ CodeGenie把MCP配置加密存储在数据库中，解密需要本机的密钥�
  
 现象二：对于失败项，可以在迁移详情窗口中选择忽略失败项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/brz8b_uARR-c66mXy-YxRA/zh-cn_image_0000002810431636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/YANxQAizQDCwuXZiulM60w/zh-cn_image_0000002793022508.png)
  
  
 []()[]()
@@ -213,16 +213,16 @@ Skill与MCP都存储在[DevEco Code 存储根](#section1772610318144)的config�
 - SKill
 全局Skill在<[存储根](#section1772610318144)>/config/skills/<技能名>
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ZgG2U9w5SxGkIsJUz8AVHw/zh-cn_image_0000002810591626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ROSphNVOQTGNiTjZzmMPaQ/zh-cn_image_0000002793022512.png)
  
 
  
 工程Skill在<[存储根](#section1772610318144)>/config/projects/<工程Hash>/.deveco/skills/<技能名>
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/RwSy8d3GSK6rNBwvfh1bqg/zh-cn_image_0000002810431634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/JmyYRAKjSgyyoVxP1SR5DQ/zh-cn_image_0000002821742457.png)
  
 
 - MCP 配置
 MCP配置信息存储在<[存储根](#section1772610318144)>/config/deveco.jsonc的mcp字段中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/um_eEK0KT-ubPzALQHUKtg/zh-cn_image_0000002810591628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/b6mCBc_DQSWni2-t0_vjyg/zh-cn_image_0000002821822439.png)

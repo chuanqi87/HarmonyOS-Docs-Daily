@@ -11,7 +11,7 @@
  
 执行安装命令或检验环境搭建等命令时，提示没有node权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Hkk6A1XLRs23T0PXHF9wRg/zh-cn_image_0000002810591714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/VefKupU6TvaxLR4Pj35Rgw/zh-cn_image_0000002821822629.png)
  
 可能原因
  
@@ -31,7 +31,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 问题现象
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ou2l4UcZR1qEO2FRxDJEsg/zh-cn_image_0000002838711653.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/DUNJdCSeR9-bwUf8-W7mjQ/zh-cn_image_0000002821822625.png)
  
 可能原因
  
@@ -69,7 +69,7 @@ export XDG_CONFIG_HOME=~/.config    # ~/.config用户可自定义为其它路径
  
 在鸿蒙电脑上执行npm install -g @deveco/deveco-code@stable命令安装DevEco Code时，有报错提示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/GzcjtmQNT82UEWB-xcXHDA/zh-cn_image_0000002838711655.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/m4IIzcrVTf-zWdiBlgQKBw/zh-cn_image_0000002821742627.png)
  
 可能原因
  
@@ -87,7 +87,7 @@ export XDG_CONFIG_HOME=~/.config    # ~/.config用户可自定义为其它路径
  
 在鸿蒙电脑DevEco Studio中安装DevEco Code时，弹窗提示“无法运行来自非应用市场的扩展程序”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/C8bR0OmWQVmVtiF71UaQqg/zh-cn_image_0000002838591631.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/X-AqjEXERbOy-Wth_ovKkQ/zh-cn_image_0000002793022688.png)
  
 可能原因
  
@@ -97,7 +97,7 @@ export XDG_CONFIG_HOME=~/.config    # ~/.config用户可自定义为其它路径
  
 点击弹窗中的去设置 > 隐私和安全，开启运行来自非应用市场的扩展程序后，重新安装DevEco Code。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/dOVFZ5srQGuqM2TKf2Ai1w/zh-cn_image_0000002810591718.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/NJHeJfd0Qd2FPHgo9IZxcg/zh-cn_image_0000002821742631.png)
  
  
 []()[]()
@@ -107,7 +107,7 @@ export XDG_CONFIG_HOME=~/.config    # ~/.config用户可自定义为其它路径
  
 在鸿蒙电脑DevEco Studio中安装DevEco Code时，报安装失败。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ZTZVN03ZT1aDGh7lmyYv2A/zh-cn_image_0000002838711649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/E-xiJHMvTay_GNnTjAo81g/zh-cn_image_0000002792862714.png)
  
 可能原因
  
@@ -142,11 +142,11 @@ npm install -g @deveco/deveco-code
  
 
 - 升级：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/BNm1GxupQH6r6Vcvc1Uf4g/zh-cn_image_0000002810431720.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/7h8CuGX1R5-Ux98rkHxZiw/zh-cn_image_0000002793022684.png)
  
 
 - 卸载：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/iBtUDV_ySfW7oCLhmHUPWA/zh-cn_image_0000002838711647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/0tNyef4YTQC5PVE6IL7CTw/zh-cn_image_0000002792862718.png)
  
 
  
@@ -166,7 +166,7 @@ npm install -g @deveco/deveco-code
  
 在鸿蒙电脑DevEco Code中，实名后依然无法通过实名制验证,  登录已经实名的账号后，界面依然进入到实名制界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/1NPCpetuQ2ax64L058annw/zh-cn_image_0000002810591722.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/BCQSkda6TpiNR7ZQBTztCA/zh-cn_image_0000002792862720.png)
  
 可能原因
  
@@ -176,4 +176,4 @@ npm install -g @deveco/deveco-code
  
 在终端中输入deveco auth reset重置认证信息后，重新登录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/vph3gZTNSbiho8n1OvLnbg/zh-cn_image_0000002810591720.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wepPagMNRdG-ybGWMvlU2Q/zh-cn_image_0000002793022690.png)

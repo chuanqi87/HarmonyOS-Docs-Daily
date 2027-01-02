@@ -313,7 +313,7 @@ A：应用如果要实现后台播放或锁屏播放，需要同时满足：根�
 
 - 媒体类应用应创建'audio'或'video'类型的AVSession；
 
-- 应用需正确通过setAVMetadata[设置元数据](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-access-scene#设置元数据)；至少完成一条[控制命令注册](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-access-scene#控制命令的处理)；否则播控中心界面不显示。
+- 应用需正确通过setAVMetadata[设置元数据](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-access-scene#设置元数据信息)；至少完成一条[控制命令注册](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-access-scene#控制命令的处理)；否则播控中心界面不显示。
 
 - 由于媒体类应用后台播放时需要依赖播控中心的界面对音视频后台播放进行播控操作，应用需注册相应的控制命令，应用播放状态（播放进度、状态、倍速等）也需及时通过setAVPlaybackState[更新播放相关的状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-access-scene#设置播放状态)。本地媒体播放场景下控制命令需要激活AVSession后才可以生效。
 

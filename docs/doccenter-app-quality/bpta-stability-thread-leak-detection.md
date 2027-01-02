@@ -41,6 +41,6 @@
 - 
 启动[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/)工具进行稳定性测试，开发者可以选择应用探索测试，如果检测到异常，从工具中能获取到异常日志。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/lHxLdDFHSgGxoeXsJ-VuCQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/UqlQeC53TqmI99BxRVdeyg/note_3.0-en-us.png) 
  
-需导入ohos.hidebug模块，该API从API version 12开始支持
+需导入ohos.hidebug模块，该API从API version 12开始支持。

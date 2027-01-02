@@ -103,4 +103,4 @@ ohpm-repo mirror_storage test_one_sftp test_two_sftp repo_sftp2_mirror_gxy07056@
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/GwxcP1LIST6rW1tqG_t9LA/zh-cn_image_0000002810589756.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/E9Gnv6f4SWOLSvgwB_F-dA/zh-cn_image_0000002792863620.png)

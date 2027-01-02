@@ -25,7 +25,7 @@
  
 图1 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/DedofQVjQn24ywp-na_Mhg/zh-cn_image_0000002839206733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/5Qcu0NezQSiRgsdq0DvBlw/en-us_image_0000003600201406.png)
  
 为方便阅读，下面表格对本文常出现的模块名称进行说明：
   
@@ -97,9 +97,9 @@
 - 软键盘动画不能自定义配置或获取，无法配合动画能力抵消顶起操作。
 
   
-[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialog12)与自定义弹窗呈现效果相同，不再赘述。
+[openCustomDialog()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialog12)与自定义弹窗呈现效果相同，不再赘述。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/woOdW2xZRNuOOBZcxi7DvA/zh-cn_image_0000002811006828.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/cbBvqptUQAaQcL6csP7-sA/en-us_image_0000003600081918.gif)
   
 
 - 
@@ -121,7 +121,7 @@
 - 设置dragBar为false时，bindSheet依然可以上下拖动，松手后回到原位，但此过程会暴露软键盘下方的表情面板区域。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/IKW7j3THRPuOWXBLKmk2rg/zh-cn_image_0000002839126723.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/62CeeI5iQiyGrH94diuA1A/en-us_image_0000003600141865.gif)
   
 
 - 
@@ -143,7 +143,7 @@ Navigation Dialog
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/nRVm_SaqRfeL0T_ReAXQLQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/bfZSHRCLSaO8VtesEIOd7Q/caution_3.0-en-us.png) 
  
 Navigation Dialog（即[页面显示类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-navdestination#页面显示类型)中的弹窗类型）在z轴的层级较低，评论模块如果基于该方案实现，那么在其他使用了CustomDialog、bindSheet的弹窗模块（例如评论列表）中调用评论模块，评论模块会在其他弹窗模块下层，所以其他弹窗模块也需要一同改为Navigation Dialog（即[页面显示类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-navdestination#页面显示类型)中的弹窗类型）实现，通过路由栈进行弹窗层级的控制。
   
@@ -153,17 +153,17 @@ Navigation Dialog（即[页面显示类型](https://developer.huawei.com/consume
 []()[]()
 #### [h2]编辑区域组件及方法选型
 
-编辑区域支持输入文字、表情、@好友等内容。目前支持图文混排和文本交互式编辑的组件，[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)是不二的选择。针对添加表情，可使用[addImageSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addimagespan)方法实现。@好友可使用[addTextSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addtextspan)和[addBuilderSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addbuilderspan11)两种方法实现，通过以下对两种方法的分析对比，最终选择addBuilderSpan实现@好友功能。
+编辑区域支持输入文字、表情、@好友等内容。目前支持图文混排和文本交互式编辑的组件，[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)是不二的选择。针对添加表情，可使用[addImageSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addimagespan)方法实现。@好友可使用[addTextSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addtextspan)和[addBuilderSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addbuilderspan11)两种方法实现，通过以下对两种方法的分析对比，最终选择addBuilderSpan()实现@好友功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/PXMHjzvCTxG-Mju8J7rFeg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/y90iDBlsR5u-Yp-uduFZnQ/note_3.0-en-us.png) 
  
-为了方便表述，下文对通过addTextSpan、addImageSpan、addBuilderSpan方法添加到编辑区域的内容分别命名为textSpan、imageSpan、builderSpan。
+为了方便表述，下文对通过addTextSpan()、addImageSpan()、addBuilderSpan()方法添加到编辑区域的内容分别命名为textSpan、imageSpan、builderSpan。
   
 
  
 
 - 
-使用addTextSpan实现@好友
+使用addTextSpan()实现@好友
   
 
 - 在textSpan前后通过软键盘输入的文字会自动与之合并成一个textSpan，而@好友具有特殊样式和逻辑，需要对前后文字进行分割，这些细节需要手动处理。
@@ -175,7 +175,7 @@ Navigation Dialog（即[页面显示类型](https://developer.huawei.com/consume
   
 
 - 
-使用addBuilderSpan实现@好友
+使用addBuilderSpan()实现@好友
   
 
 - builderSpan不会和前后文字合并。
@@ -197,7 +197,7 @@ Navigation Dialog（即[页面显示类型](https://developer.huawei.com/consume
 
 在视频页面点击消息按钮，弹出评论列表页面弹窗。在评论列表页点击写评论按钮，弹出评论模块弹窗。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/15395X_AQKiMyVJJSY-8TQ/zh-cn_image_0000002811166814.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/t8mKXBhmSumfI-tb7XOrwQ/en-us_image_0000003600201407.gif)
  
 基于Navigation的弹窗方案，Navigation的mode属性需要设置为NavigationMode.Stack。弹窗需要全屏显示，Navigation则需要添加在最外层组件上。
  
@@ -213,7 +213,7 @@ build() {
 }
 ```
  
-弹窗模块需要用NavDestination包裹，设置NavDestination的mode属性为NavDestinationMode.DIALOG弹窗类型，设置[expandSafeArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area#expandsafearea)属性为[SafeAreaType.KEYBOARD]扩展安全区域，不避让软键盘，以解决[自定义弹窗 (CustomDialog)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box)的问题。并在弹窗内容下层通过Stack添加遮罩，点击可关闭弹窗，考虑到多个弹窗模块要进行相同的处理，将弹窗模块封装为组件，评论列表和评论模块调用该组件则无需关注弹窗相关的交互，只需关注弹窗中需要展示的内容即可。
+弹窗模块需要用NavDestination包裹，设置NavDestination的mode属性为NavDestinationMode.DIALOG弹窗类型，设置[expandSafeArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area#expandsafearea)属性为[SafeAreaType.KEYBOARD]扩展安全区域，不避让软键盘，以解决[自定义弹窗（CustomDialog）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box)的问题。并在弹窗内容下层通过Stack添加遮罩，点击可关闭弹窗，考虑到多个弹窗模块要进行相同的处理，将弹窗模块封装为组件，评论列表和评论模块调用该组件则无需关注弹窗相关的交互，只需关注弹窗中需要展示的内容即可。
  
 ```TypeScript
 // features/home/src/main/ets/view/NavigationDialog.ets
@@ -261,7 +261,7 @@ export struct NavigationDialog {
 
 点击编辑区域表情按钮，软键盘切换为表情面板，表情按钮图标变成键盘图标。再次点击，表情面板切换回软键盘，按钮图标由键盘变回表情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/FBt8eweBQ5uwKUQp7tr1Sg/zh-cn_image_0000002839206735.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/VwO3vC5dTQGWe-l7szCKAw/en-us_image_0000003600081919.gif)
  
 本文选择自定义键盘来控制软键盘和表情面板的切换。通过设置[customKeyboard()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#customkeyboard)为表情面板组件的构建函数EmojiKeyboard，来展示表情面板，设置该属性为undefined，则展示默认软键盘。通过这种方式在软键盘与表情面板切换时也无需手动进行richEditor焦点的处理。
  
@@ -381,7 +381,7 @@ EmojiKeyboard() {
  
 在软键盘上方常用表情列表点击表情图片，或者切换到表情面板点击表情图片，会在编辑区域光标后方添加对应的表情内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/KiJr3nqiSRWf1w798kR33Q/zh-cn_image_0000002811006830.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/-WGfXbQZSJK787Yh-8EsjQ/en-us_image_0000003600141866.gif)
   
 在表情面板或常用表情列表中点击表情时可通过[addImageSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addimagespan)在编辑区域进行添加图片表情，注意需要设置offset属性为当前光标位置，当前光标的位置可通过[getCaretOffset()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#getcaretoffset10)获取。这样使得表情在当前光标后添加，否则默认在内容的最后方添加，后文类似的添加操作都遵循此规则。
      
@@ -402,9 +402,9 @@ onEmojiClick: (icon: Resource) => void = icon => {
  
 点击编辑区域@按钮，或在软键盘输入@符号，会展示好友列表。点击好友列表中好友头像，会在编辑区域添加@好友内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/KnCSU_ZQSLOgHMLsjc18CA/zh-cn_image_0000002839126725.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/DsAsWFE1RHi1I2Wh3qv63g/en-us_image_0000003600201408.gif)
   
-点击@按钮时，通过[addTextSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addtextspan)添加@符号，并显示好友列表。同时需要监听[aboutToIMEInput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#abouttoimeinput)事件 ，该事件在输入内容前触发回调，在回调中获取要输入的内容，如果输入的内容为@，则相当于点击了@按钮的效果，这样统一了点击@按钮和键盘输入@的逻辑，方便后续一些细节的处理。
+点击@按钮时，通过[addTextSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addtextspan)添加@符号，并显示好友列表。同时需要监听[aboutToIMEInput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#abouttoimeinput)事件，该事件在输入内容前触发回调，在回调中获取要输入的内容，如果输入的内容为@，则相当于点击了@按钮的效果，这样统一了点击@按钮和键盘输入@的逻辑，方便后续一些细节的处理。
      
 ```TypeScript
 // features/home/src/main/ets/view/CommentKeyboard.ets
@@ -449,7 +449,7 @@ AtSpan(nickname: string) {
  
 点击软键盘删除按钮，如果要编辑区域光标前删除的内容是builderSpan（@好友）且没有被选中，则进行选中，否则直接删除光标前的内容。选中内容会作为整体删除。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/GQIyJ7wRQUuW4cfB858y6Q/zh-cn_image_0000002811166816.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6FCbwQlkRaaLi8SVxu4jpg/en-us_image_0000003600081920.gif)
   
 监听[aboutToDelete()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#abouttodelete)事件，可通过回调中返回false阻止编辑区域默认的删除行为。在第一次删除builderSpan（@好友）的时候，先使用[setSelection()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#setselection11)对整体进行选中，再次点击删除键时选中内容在RichEditor中会默认被整体删除。
      
@@ -476,13 +476,13 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = value => {
  
 在编辑区域输入文字、表情、@好友内容，点击发送按钮，获取编辑区域内容，并弹窗展示内容以及@好友中好友的相关信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/RuvCrcHdToiUM0hgyAWKtQ/zh-cn_image_0000002839206737.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/XUioXSCwRdKChy1dR7sJHA/en-us_image_0000003600141867.png)
   
-可以通过[getSpans()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#getspans)来获取编辑区域所有的内容，获取到的内容在getSpans方法的返回值中表现为[RichEditorTextSpanResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditortextspanresult)和[RichEditorImageSpanResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditorimagespanresult)两种类型。上文中提到过文字、图片表情、@好友三种内容与这两种类型的对应关系如下表：
+可以通过[getSpans()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#getspans)来获取编辑区域所有的内容，获取到的内容在getSpans()方法的返回值中表现为[RichEditorTextSpanResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditortextspanresult)和[RichEditorImageSpanResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditorimagespanresult)两种类型。上文中提到过文字、图片表情、@好友三种内容与这两种类型的对应关系如下表：
    
 
 
- | 本文中的定义  | 对应编辑区域内容  | 添加方式  | getSpans方法返回值中对应的类型 
+ | 本文中的定义  | 对应编辑区域内容  | 添加方式  | getSpans()方法返回值中对应的类型 
   
  | textSpan  | 连续的文字  | 键盘输入或[addTextSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addtextspan)  | [RichEditorTextSpanResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditortextspanresult) 
  
@@ -535,7 +535,7 @@ getBuilderSpanCount(controller: RichEditorController, range: RichEditorRange) {
 }
 ```
   
-发送评论时，将获取到的内容用RichEditorSpan[]类型的数组richEditorSpans进行统一地表达。通过getSpans获取所有内容，如果是textSpan，通过value属性取出文字内容，设置RichEditorSpan.type为text，如果是imageSpan，通过valueResourceStr属性获取图片资源，设置RichEditorSpan.type为image。如果是builderSpan，按顺序从数组builderSpans中获取，并将他们按顺序添加到richEditorSpans中。
+发送评论时，将获取到的内容用RichEditorSpan[]类型的数组richEditorSpans进行统一地表达。通过getSpans()获取所有内容，如果是textSpan，通过value属性取出文字内容，设置RichEditorSpan.type为text，如果是imageSpan，通过valueResourceStr属性获取图片资源，设置RichEditorSpan.type为image。如果是builderSpan，按顺序从数组builderSpans中获取，并将他们按顺序添加到richEditorSpans中。
      
 ```TypeScript
 // features/home/src/main/ets/view/CommentKeyboard.ets

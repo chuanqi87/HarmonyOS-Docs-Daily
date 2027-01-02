@@ -27,7 +27,7 @@
  
 ，具体可参考[在线短视频类应用快速切换播放起播快](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/performance-delay#section12851131281914)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/kq7reFBYRfymEeMQ2b07Fg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/fJBWJDUART2PKRdj7dthXg/note_3.0-en-us.png) 
  
 如果使用自研播放器引擎而非AVPlayer，也可以参考该解决方案思路实现优化。
   
@@ -39,7 +39,7 @@
 
 图1 在线短视频滑动切换效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/nQtTQFChR7ipaGZG1c1vvg/zh-cn_image_0000002839206789.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/jrYTb90pRZSipG5NeqjAGg/en-us_image_0000003600201365.gif)
  
   
 []()[]()
@@ -159,7 +159,7 @@ AVPlayer：
  
 图2 功能时序图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hLCxBrcCR2SQG-JPXIKejg/zh-cn_image_0000002811006884.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/SRQIM3alQEucm8pj19mmkQ/en-us_image_0000003600081877.png)
  
   
 []()[]()
@@ -167,7 +167,7 @@ AVPlayer：
 
 图3 实现流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/vHsRdfSeTxuKCGE3fK0CaA/zh-cn_image_0000002839126779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/iygQDRwpTAKrssu2hRh5nA/en-us_image_0000003600141824.png)
  
 关键点
  
@@ -185,7 +185,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
  
 图4 视频懒加载示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3wXn0Sj9T4mXIr12EN0OXw/zh-cn_image_0000002811166870.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/TDLjbRUtQo-JgxO4weR3Ew/en-us_image_0000003600201366.png)
  
 异步视频预加载
  
@@ -195,13 +195,13 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
  
 图5 单视频加载示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/p3N5naddSI-DWkEQmdUjfg/zh-cn_image_0000002839206791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ndrXy_AWRbi2IkdJJ4V0Nw/en-us_image_0000003600081878.png)
  
 （2）播放视频A时，提前预加载视频B。切换短视频时，可以立即播放已预加载的视频B，从而减少切换时间，提升切换性能。
  
 图6 异步视频预加载示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZOznpQQzQPayxu0Yf32irw/zh-cn_image_0000002811006886.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/GlZFNbbSSJi4nYFLE00PPQ/en-us_image_0000003600141825.png)
  
 视频播放预启动接力
  
@@ -215,7 +215,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
  
 图7 视频播放预启动接力示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9xtYTQ6pQLOlZneFBY7Mkw/zh-cn_image_0000002839126781.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/LAjTU8RmRQCMlEpvGuCt7Q/en-us_image_0000003600201367.png)
  
 开发步骤
  
@@ -321,44 +321,43 @@ onIndexChange() {
     pauseVideo(this.avPlayer, this.curIndex, this.index);
     this.isPlaying = false;
     this.trackThicknessSize = Const.TRACK_SIZE_MIN;
-  } else {
-    hilog.info(DOMAIN, TAG,
-      `enter indexChange play. curIndex: ${this.curIndex}, index: ${this.index}, isPageShow: ${this.isPageShow}.`);
-    // Key point: When the index(curIndex) of the current window is the same as the index of the this, the playback starts.
-    if (this.flag === true) {
+  }
+  hilog.info(DOMAIN, TAG,
+    `enter indexChange play. curIndex: ${this.curIndex}, index: ${this.index}, isPageShow: ${this.isPageShow}.`);
+  // Key point: When the index(curIndex) of the current window is the same as the index of the this, the playback starts.
+  if (this.flag === true) {
+    playVideo(this.avPlayer, this.curIndex, this.index);
+    this.isPlaying = true;
+    this.trackThicknessSize = Const.TRACK_SIZE_MIN;
+    return;
+  }
+  let countNum = 0;
+  let intervalFlag = setInterval(() => {
+    countNum++;
+    if (this.curIndex !== this.index) {
+      hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. flag: ${this.flag},
+        curIndex: ${this.curIndex}, index: ${this.index}.`);
+      clearInterval(intervalFlag);
+    }
+    // Start playing when the video is prepared and the page is visible.
+    if (this.flag === true && this.isPageShow) {
+      countNum = 0;
       playVideo(this.avPlayer, this.curIndex, this.index);
       this.isPlaying = true;
       this.trackThicknessSize = Const.TRACK_SIZE_MIN;
+      clearInterval(intervalFlag);
     } else {
-      let countNum = 0;
-      let intervalFlag = setInterval(() => {
-        countNum++;
-        if (this.curIndex !== this.index) {
-          hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. flag: ${this.flag},
-        curIndex: ${this.curIndex}, index: ${this.index}.`);
-          clearInterval(intervalFlag);
-        }
-        // Start playing when the video is prepared and the page is visible.
-        if (this.flag === true && this.isPageShow) {
-          countNum = 0;
-          playVideo(this.avPlayer, this.curIndex, this.index);
-          this.isPlaying = true;
-          this.trackThicknessSize = Const.TRACK_SIZE_MIN;
-          clearInterval(intervalFlag);
-        } else {
-          hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. countNum: ${countNum},
+      hilog.info(DOMAIN, TAG, `enter indexChange play error, clearInterval. countNum: ${countNum},
          flag: ${this.flag}, curIndex: ${this.curIndex}, index: ${this.index}.`);
-          if (countNum > COUNT_MAX) {
-            hilog.info(0x0000, TAG,
-              `enter indexChange play error, reinit initAVPlayer. countNum: ${countNum}, flag: ${this.flag},
+      if (countNum > COUNT_MAX) {
+        hilog.info(DOMAIN, TAG,
+          `enter indexChange play error, reinit initAVPlayer. countNum: ${countNum}, flag: ${this.flag},
             curIndex: ${this.curIndex}, index: ${this.index}.`);
-            countNum = 0;
-            this.initAVPlayer();
-          }
-        }
-      }, INTERVAL_TIME);
+        countNum = 0;
+        this.initAVPlayer();
+      }
     }
-  }
+  }, INTERVAL_TIME);
 }
 ```
   

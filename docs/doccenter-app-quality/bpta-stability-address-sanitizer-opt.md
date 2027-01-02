@@ -130,7 +130,7 @@ void Start(std::shared_ptr<Task2> task)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/S9HvPKgxTNGJMFx4M7q8QA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/8fV9E_2vSWy_tRP9shBRuQ/caution_3.0-en-us.png) 
  
 
 - 
@@ -156,7 +156,7 @@ int* g_ptr1 = nullptr;
 void WorkerThread1()
 {
     std::this_thread::sleep_for(std::chrono::milliseconds(100));
-    *g_ptr1 = 24; // A child thread accessed a released object, a UAF issue
+    *g_ptr1 = 24; // 24：A child thread accessed a released object, a UAF issue
 }
 
 int Demo3()

@@ -16,7 +16,7 @@
 - 全量索引：构建全局符号索引，索引时长较长和资源开销较高，实现精准高效的语言服务。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Jvsr0AUDTNmNEYSLPP0uFg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Vlurd8EwQhC9oH-65UcPCg/note_3.0-zh-cn.png) 
 
 该配置对当前工程持续生效。
  
@@ -24,8 +24,8 @@
  
 点击菜单栏File > Settings（macOS为DevEco Studio > Preferences/Settings）> Advanced Settings > Clangd，进行索引模式切换。切换索引模式后，需要重启DevEco Studio。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/UoHRgp6nT1aOgoCffyoITQ/zh-cn_image_0000002838591543.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/pB6uxTA0QzKvQUDBGZuFbA/zh-cn_image_0000002793022866.png)
  
 打开C/C++大工程时，DevEco Studio右下角会弹出提示，建议切换索引模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/SPaAFbaBT1W22kebqxWnxA/zh-cn_image_0000002810431632.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/s_Etk5y7QQeLz2x4ORXFzA/zh-cn_image_0000002821742805.png)

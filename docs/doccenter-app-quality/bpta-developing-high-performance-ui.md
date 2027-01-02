@@ -4,8 +4,6 @@
 # 界面渲染性能优化
  
 
-
- 
  
  
  
@@ -30,10 +28,10 @@
 - [瀑布流加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-waterflow-performance-optimization)
  
  
-- [Grid组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve_grid_performance)
+- [Grid组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve-grid-performance)
  
  
-- [Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper_high_performance_development_guide)
+- [Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper-high-performance-development-guide)
  
  
 - [组件冗余刷新解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-redundancy-refresh-guide)

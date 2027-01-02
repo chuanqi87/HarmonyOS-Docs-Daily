@@ -25,7 +25,7 @@ A：当应用切换到后台时，启动长时任务。本次选择的长时任�
 ```
  
 
-- 声明后台任务类型，[backgroundModes字段设置为dataTransfer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task#stage模型)。配置如下：
+- 声明后台任务类型，[backgroundModes字段设置为dataTransfer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task#开发步骤)。配置如下：
 ```json
 "backgroundModes": ["dataTransfer"],
 ```

@@ -3,7 +3,13 @@
 []()[]()  
 # 运维态高效处理GPU内核泄漏
  
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/4TdcKl0cSFWs3Ot1sR2UXQ/note_3.0-en-us.png) 
  
+本文章依赖的应用质量管理服务（APMS）仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+  
+
+  
 []()[]()
 #### 概述
 
@@ -21,7 +27,7 @@ GPU内核泄漏是常见的泄漏类型，也是应用稳定性优化的重点�
  
 整体排查流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/_2z6u-o_TzKbQFB8hPCrRw/zh-cn_image_0000002838551105.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/4WnQ8tMbSJaEJa0TiLWHvA/en-us_image_0000003600142346.png)
  
 排查步骤
  
@@ -59,25 +65,25 @@ GPU内核泄漏是常见的泄漏类型，也是应用稳定性优化的重点�
  
 
 - 
-故障模块：发生GPU内核泄漏的模块或组件，用于定位问题范围
+故障模块：发生GPU内核泄漏的模块或组件，用于定位问题范围。
   
 
 - 
-发生次数（占比）：GPU内核泄漏发生的次数及占比，帮助判断问题出现的概率
+发生次数（占比）：GPU内核泄漏发生的次数及占比，帮助判断问题出现的概率。
   
 
 - 
-影响设备数（占比）：受影响的设备数量及占比，评估设备层面的影响
+影响设备数（占比）：受影响的设备数量及占比，评估设备层面的影响。
   
 
 - 
-最大泄漏数：GPU内核泄漏的内存大小
+最大泄漏数：GPU内核泄漏的内存大小。
   
 
  
 如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/cYi_UTjLSi-ReLyKdqC04g/zh-cn_image_0000002810391168.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/9JTU9B9ZSoyjJk2JtLbBGw/en-us_image_0000003600201888.png)
  
 TOP问题列表根据最大泄漏数进行排序，开发者可单击查看按钮进入故障详情页查看问题的详细信息，进一步分析问题。
  
@@ -91,7 +97,7 @@ TOP问题列表根据最大泄漏数进行排序，开发者可单击查看按�
  
 进入问题详情页后，单击下钻分析可设置筛选条件查看当前根因的GPU内核泄漏在不同时间、不同版本、不同设备维度的发生频率。例如，某次版本更新后该类泄漏量激增，可以提示新引入的问题。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/kCE9RTqUTH6DcRXEO5laOg/zh-cn_image_0000002838551109.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/_7DuPTUoSxmxZ2KN2GZW4A/en-us_image_0000003600082400.png)
   
 
 - 
@@ -99,7 +105,7 @@ TOP问题列表根据最大泄漏数进行排序，开发者可单击查看按�
  
 分析报告包括设备信息、系统版本、应用版本、ROM版本、前后台状态等，帮助开发者判断GPU内核泄漏发生的具体环境。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Z-FuSFlHTB2mERfE9-XqOw/zh-cn_image_0000002838671131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/7rYgTb1cQmOD5f3YLTwWUw/en-us_image_0000003600142347.png)
   
 
 - 
@@ -107,7 +113,7 @@ TOP问题列表根据最大泄漏数进行排序，开发者可单击查看按�
  
 开发者可以通过单击证据链查看主泄漏堆块、主泄漏方法以及分配栈信息，其中疑似泄漏点会高亮标注，帮助快速定位泄漏信息。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/b2S6QX78RMmpHMGIozphqg/zh-cn_image_0000002838671117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/M3h8qq6BTwKnMWwY-VCvKQ/en-us_image_0000003600201889.png)
   
 
 - 
@@ -115,7 +121,7 @@ TOP问题列表根据最大泄漏数进行排序，开发者可单击查看按�
  
 单击现场数据可查看GPU内核泄漏的具体泄漏类型、图片大小、图片数据量以及总泄漏大小。开发者可结合证据链中的堆栈信息，对比图片数据分析泄漏原因，从而定位具体泄漏位置。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/w9vulO7zTLyymP07A-dZUA/zh-cn_image_0000002810391164.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/BZhF7DGYRr2GAaYR5VhBGA/en-us_image_0000003600082401.png)
   
 
 - 
@@ -123,7 +129,7 @@ TOP问题列表根据最大泄漏数进行排序，开发者可单击查看按�
  
 通过上传.map或.so符号表文件，可将混淆后的堆栈地址还原为可读的代码行号与函数名。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/odHXR2RjQP6m_uLO4D6ZbQ/zh-cn_image_0000002838551107.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/lWoU5pUSQ6KnC5pqeulN4Q/en-us_image_0000003600142348.png)
   
 
  
@@ -145,13 +151,13 @@ TOP问题列表根据最大泄漏数进行排序，开发者可单击查看按�
  
 在故障预警平台的告警规则页面创建告警。根据实际业务情况，选择合适的监控时段、监控频率、告警触发条件等。平台将GPU_LEAK归属到MEMORY_LEAK，因此开发者在配置告警规则时指标类型需要选择MEMORY_LEAK。配置完告警规则后，平台才会触发告警。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/mDHPJYDkTzC2KVso-V4GtA/zh-cn_image_0000002810391194.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/OAUZAGwIRQu7nvd1BPbAWQ/en-us_image_0000003600201890.png)
  
 2. 查看告警
  
 配置告警规则后，当应用触发MEMORY_LEAK事件后设备会进行上报故障信息。APMS平台会开始收集后台数据，当满足告警触发条件后，会触发预警。收到预警后，单击查看可进入故障指标页面。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/PFGA_duYQsCI49gtuOPNHg/zh-cn_image_0000002810391176.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/OZ5QSTriQXeXRZBwdzNq4Q/en-us_image_0000003600082402.png)
  
 3. 查看故障数据
  
@@ -163,7 +169,7 @@ TOP问题列表根据最大泄漏数进行排序，开发者可单击查看按�
  
 故障指标页面包含了趋势分析、维度分布和TOP问题列表。开发者可以在界面选择GPU_LEAK泄漏类型并设置筛选条件，以过滤出GPU内核泄漏数据，从而进行个性化分析。TOP问题列表根据最大泄漏数进行排序，开发者可结合问题状态筛选需要优先处理的问题。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Pl0RU4p8TY-8dKSaQchw6A/zh-cn_image_0000002810391190.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/arUIBrKjSMW1UH4m0Jn1SQ/en-us_image_0000003600142349.png)
   
 
 - 
@@ -171,7 +177,7 @@ TOP问题列表根据最大泄漏数进行排序，开发者可单击查看按�
  
 开发者也可以直接单击故障分析页面，经过条件筛选后可查看具体的TOP问题列表。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/sNtcBrp0T_uc9elujFoHbA/zh-cn_image_0000002838551119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/4T0L1UHSTSy7LRfeT9Lb1g/en-us_image_0000003600201891.png)
   
 
  
@@ -187,13 +193,13 @@ TOP问题查看
  
 筛选GPU内核泄漏问题范围：在界面可以设置不同的筛选条件对GPU内核泄漏问题进行个性化分析。筛选条件设置完成后单击“查询”，即可查看指定时间范围和条件下的三类指标数据的变化趋势，包括泄漏率、泄漏次数、泄漏设备数。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/70nClKj5TUWwnXpB-iU-9w/zh-cn_image_0000002838551111.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/OJYipjjjSc29yHQrWPTuww/en-us_image_0000003600082403.png)
  
 TOP根因聚类
  
 完成筛选后，开发者可进一步查看TOP问题列表，在问题列表中，每个问题都是同一类问题的汇总。APMS平台会将具有相同特征ID的问题聚合成一个，并按照发生次数进行排序，开发者可高优先级处理TOP问题。单击“查看”进入问题详情页，进一步查看问题详情。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/h0dy7CdqQqavdvQjUB2wDg/zh-cn_image_0000002810391172.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/mt1BukgCTLWgBzY21hk8OQ/en-us_image_0000003600142350.png)
  
   
 []()[]()
@@ -207,43 +213,43 @@ TOP根因聚类
 - 查看问题概要：问题概要会展示问题的核心身份信息，包括问题特征ID、故障原因、故障模块，帮助开发者快速判断GPU内核泄漏的基本属性。如下图所示：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/s4GEprVQS5iTQhyibzHGOg/zh-cn_image_0000002838671127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/_1oGUdNfTEGX9uf-U6qO8Q/en-us_image_0000003600201892.png)
  
 
 - 查看分析报告：分析报告会提供问题发生时的完整上下文，包括环境信息（设备型号、系统版本、ROM版本、前后台状态等）、堆栈信息、日志文件，并基于分析结果给出修复建议，辅助开发者高效完成问题排查与闭环。如下图所示：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/_5KjU7b9QEaF9iqu5Zx8Jw/zh-cn_image_0000002810391192.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/MwNGMUrkTdS7sjBMYC3PfA/en-us_image_0000003600082404.png)
  
 
 - 查看故障详情：开发者可根据平台给出的修复建议定位代码问题，完成问题修复。如下图所示：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/EkbaRXY-Tfmk7hTWjUw2Qw/zh-cn_image_0000002810551196.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/K0Bx3S05RByk0NZS324sBQ/en-us_image_0000003600142351.png)
  
 
 - 查看证据链：开发者可以通过证据链查看主泄漏堆块、主泄漏方法以及分配栈信息，其中疑似泄漏点会高亮标注。开发者可结合分配栈中的方法信息定位到业务代码中的泄漏处。如下图所示：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/20GrrmPQTT610h6TKCOmUQ/zh-cn_image_0000002838551093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/v1ZVqqomQ9e90zSGnrOBgQ/en-us_image_0000003600201893.png)
  
 
 - 查看现场数据：现场数据展示了GPU内核泄漏的具体泄漏类型、图片大小、图片数据量以及总泄漏大小。开发者可结合证据链中的堆栈信息，对比图片数据分析泄漏原因，从而定位具体泄漏位置。如下图所示：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/H0UVU0BVRQa9mX1JFflo4A/zh-cn_image_0000002810391196.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/U7UP-2wySQm6ccpN9BusKw/en-us_image_0000003600082405.png)
  
 
 - 查看采样栈信息：通过上传SourceMap或.so符号表文件，可将混淆后的堆栈地址还原为可读的代码行号与函数名。如下图所示：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/VR1mnqJiRPOQO-cY4wpujw/zh-cn_image_0000002838551115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/DyQL8XVPTnWWt792wr5mKw/en-us_image_0000003600142352.png)
  
 下钻分析
  
 下钻分析的核心逻辑是从一个汇总的指标或表象问题出发，将其拆分成多个组成部分。然后筛选出最关键的线索继续向下拆分，不断重复这个过程，直到定位到具体的根因。平台会根据故障特征ID进行聚类并筛选TOP应用版本、系统版本以及设备型号。开发者可根据此重点关注问题高发的版本及设备，更精确地定位问题。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/hbXxW7F-SfS_dDK2knp85w/zh-cn_image_0000002810391186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/i2JjEM0ZQRmeFx1ctm2Svg/en-us_image_0000003600201894.png)
  
   
 []()[]()
@@ -253,7 +259,7 @@ TOP根因聚类
  
 故障详情页面会给到修复建议，开发者可以通过给出的建议优化代码。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/qIhfdI2BSBaM44doxlC8vg/zh-cn_image_0000002810551170.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/-CJO8DKjSWWZ2VWP6t6pfQ/en-us_image_0000003600082406.png)
  
 修复建议与闭环
  
@@ -267,7 +273,7 @@ TOP根因聚类
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/2tzjGXfNQyOssQ4o3vViYA/zh-cn_image_0000002838551117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/jl0ei9Z_STGmeZiljjbNTw/en-us_image_0000003600142353.png)
  
   
 []()[]()
@@ -279,11 +285,11 @@ Operation Analyzer平台入口
  
 打开DevEco Studio后，在左侧可看到Operation Analyzer图标，单击后选择应用，再单击资源泄漏，查看GPU_LEAK类型的数据。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/pINj0JKzQCu6fjyHHbk1tA/zh-cn_image_0000002838551091.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/LBJDwwFMQuCn9ycSbQi9bA/en-us_image_0000003600201895.png)
  
 如果左侧没有出现Operation Analyzer平台图标，也可通过上方导航栏的视图窗口进入。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/s2WWS5VkTWqz8cNnE5yHuw/zh-cn_image_0000002810551186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/A57XWonoTl6JZ8TLwAAqLA/en-us_image_0000003600082407.png)
  
 问题分析
  
@@ -293,15 +299,15 @@ Operation Analyzer平台入口
  
 开发者可自定义筛选条件，筛选需要查看的问题，单击TOP Issues，选择下方类型为GPU_LEAK的数据，单击即可查看当前GPU内核泄漏问题的详细信息。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/jItWdMVOQzydVGthFsWxsg/zh-cn_image_0000002838551085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/IySIeKEBRNiaCqSqpHNrGQ/en-us_image_0000003600142354.png)
  
 平台的问题详情页同APMS平台功能相同，开发者可参考修复建议进行修复。如果修复建议不能支撑解决，可进一步查看证据链、现场数据进行具体分析。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/IvHNyRznRVGVOt_IcUMARw/zh-cn_image_0000002810551190.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/hYm35IGcQUq38c0i-D51VQ/en-us_image_0000003600201896.png)
  
 开发者也可以查看问题分布图表，定位问题高发的应用版本、设备型号与系统版本，辅助进一步分析。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Y5_jQe_8SyeinSCIyLFUVA/zh-cn_image_0000002838671105.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/cJoAuaGPRuSyA2oAOnZK_w/en-us_image_0000003600082408.png)
  
 
 - Operation Analyzer关联离线符号表
@@ -311,11 +317,11 @@ Operation Analyzer平台提供了堆栈还原的能力，可以通过上传符�
  
 选择本地符号表，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/-nfvRziDTRWMU2Zz0oIxEA/zh-cn_image_0000002810391170.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/6Pum4ZY-S8WihrPmeTJPCg/en-us_image_0000003600142355.png)
  
 完成堆栈还原，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/sGwUL2r-SZawqLArbrRBVQ/zh-cn_image_0000002810391160.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/yUgf6ib2QzOdlQiLPqQJ7Q/en-us_image_0000003600201897.png)
  
 
 - Operation Analyzer关联代码
@@ -325,14 +331,14 @@ Operation Analyzer平台提供了堆栈还原的能力，可以通过上传符�
  
 关联项目代码，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/QZistvngRbyN0SteVynw-Q/zh-cn_image_0000002838671119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/NfWpf6WnQaaIYjaq9D6cIg/en-us_image_0000003600082409.png)
  
 关联效果确认，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/5SKEBNxgRTG7vjFAAN9rwQ/zh-cn_image_0000002838551095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/2ahI3Mz_Twe_X6_8SRDZ5Q/en-us_image_0000003600142356.png)
  
 问题修复
  
 Operation Analyzer平台会给出故障分析与修复建议，开发者可根据修复建议修复问题代码。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/FDFgJYxgS_WCkRIJ6LI77w/zh-cn_image_0000002838671113.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/CeV5EVScRjuxXwPJ9fNI8w/en-us_image_0000003600201898.png)

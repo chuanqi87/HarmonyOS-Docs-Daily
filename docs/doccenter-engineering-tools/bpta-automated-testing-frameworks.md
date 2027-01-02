@@ -7,7 +7,7 @@
 []()[]()
 #### 概述
 
-自动化测试框架（[自动化测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/arkxtest-guidelines)）是一套面向多设备、全场景的端侧测试体系。基于DevEco Studio开发环境和Hvigor（请参考Hvigor[概述](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor)）构建系统，整合了UI测试（[@ohos.UiTest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest)）、单元测试（[@ohos/hypium](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)）等能力。通过标准化的工程结构、编码规范与执行流程，支撑开发者实现高效高质量验证。
+自动化测试框架（[自动化测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/arkxtest-guidelines)）是一套面向多设备、全场景的端侧测试体系。基于DevEco Studio开发环境和Hvigor（请参考Hvigor[概述](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor)）构建系统，整合了UI测试（[@ohos.UiTest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest)）、单元测试（[@ohos/hypium(V1.0.30)](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)）等能力。通过标准化的工程结构、编码规范与执行流程，支撑开发者实现高效高质量验证。
  
 该框架涵盖单元测试框架（[单元测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines)）、UI测试框架（[UI测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/uitest-guidelines)）和白盒性能测试框架（[白盒性能测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/perftest-guideline)）。
  
@@ -27,7 +27,7 @@ UI测试框架：调用[@ohos.UiTest](https://developer.huawei.com/consumer/cn/d
  
 本文介绍了单元测试框架和UI测试框架的实现。旨在帮助开发者了解和掌握自动化测试框架的开发流程与实现细节。关键步骤如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/CCLQ_ODJSbagvUGWyDxFqw/zh-cn_image_0000002838672041.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/g6DHM7mOQl-J-kNUlT564A/en-us_image_0000003600082484.png)
  
   
 []()[]()
@@ -53,9 +53,9 @@ UI测试框架：调用[@ohos.UiTest](https://developer.huawei.com/consumer/cn/d
 
  | 特性  | 使用说明  | 使用场景 
   
- | [基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)  | 通过describe、it等基础流程接口定义测试套和测试用例，并为测试套和测试用例设置预置条件和清理条件。  | 定义测试套和测试用例，以及测试用例执行前需要预置条件和执行后需要清理条件的场景，如：设置定时器和清理定时器。 
+ | [基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)  | 通过describe()、it()等基础流程接口定义测试套和测试用例，并为测试套和测试用例设置预置条件和清理条件。  | 定义测试套和测试用例，以及测试用例执行前需要预置条件和执行后需要清理条件的场景，如：设置定时器和清理定时器。 
  
- | [断言能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)  | 使用如assertEqual等断言接口判断检验实际值是否等于预期值。  | 检验函数功能是否正常。 
+ | [断言能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)  | 使用如assertEqual()等断言接口判断检验实际值是否等于预期值。  | 检验函数功能是否正常。 
  
  | [Mock能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#mock能力)  | 使用Mock能力，Mock自定义对象的函数。  | 函数依赖外部资源或复杂逻辑，如：依赖网络请求返回值。 
  
@@ -66,7 +66,7 @@ UI测试框架：调用[@ohos.UiTest](https://developer.huawei.com/consumer/cn/d
 
 - 
 UI测试
-  
+ 
 通过[DevEco Testing](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/deveco-testing)的UIViewer获取屏幕坐标点信息，并使用UI测试框架接口对指定坐标点或指定控件注入模拟的输入事件（如点击、滑动等），实现界面交互和验证的自动化。本文针对不同UI测试场景提供如下实现方案：
    
 
@@ -77,7 +77,7 @@ UI测试
  
  | 模拟输入  | 通过[inputText()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#inputtext9)模拟文本输入。 
  
- | 模拟点击  | 通过[Component](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#component9)或[Driver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#driver9)中的click属性模拟点击。 
+ | 模拟点击  | 通过[Component](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#component9)或[Driver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#driver9)中的click()属性模拟点击。 
  
  | 模拟触摸屏手指滑动  | 通过[swipe()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#swipe9)方法模拟对轮播图的滑动。 
  
@@ -87,7 +87,7 @@ UI测试
   
 UI测试流程图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rkmz2jw5SviVnNUtqx3g_A/zh-cn_image_0000002838552027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/YmpgkCVET-aorBcsGd9bAg/en-us_image_0000003600142431.png)
   
 
  
@@ -107,9 +107,9 @@ UI测试流程图如下：
  
 Hypium是OpenHarmony上的测试框架，提供测试用例的编写、执行及结果显示功能，用于OpenHarmony系统应用接口和应用界面的测试。使用DevEco Studio打开测试项目，并按以下方案进行配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8vz_0IwbT6uXfLsjQCXZbA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aPX2ilC8SYyH2S0bOWBNfg/note_3.0-en-us.png) 
   
-本示例使用的Hypium版本为@ohos/hypium(V1.0.24)，若开发者需使用最新版本，请查看[@ohos/hypium](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)。
+本示例使用的Hypium版本为@ohos/hypium(V1.0.24)，若开发者需使用最新版本，请查看[@ohos/hypium(V1.0.30)](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)。
   
 
   
@@ -123,7 +123,7 @@ ohpm install @ohos/hypium@1.0.24 --save-dev
 - 
 方案二：在应用工程的[oh-package.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5)文件的devDependencies中配置版本号，然后点击编辑器窗口上方的“Sync Now”同步工程，即可使用对应版本的框架功能。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/omWLCKBsSJuzAbAMZl92RQ/zh-cn_image_0000002810392102.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/7rLYjhpYQfK8Rlh2pMIznA/en-us_image_0000003600201973.png)
  
 
   
@@ -135,7 +135,7 @@ ohpm install @ohos/hypium@1.0.24 --save-dev
   
 启动被测试页面，检查设备显示的页面是否为预期页面。流程图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Av0Nc10RRsuYXECezGTcYA/zh-cn_image_0000002810552108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/zxgk9hFjTHKCipnHZ3ytWg/en-us_image_0000003600082485.png)
   
 在自动化测试中，常用[基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)的it定义测试用例，其参数如下：
    
@@ -151,7 +151,7 @@ ohpm install @ohos/hypium@1.0.24 --save-dev
   
  
   
-使用it创建测试用例后，通过[@ohos.app.ability.abilityDelegatorRegistry(AbilityDelegatorRegistry)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitydelegatorregistry)获取应用包名，构造want启动对象、调用[startAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-abilitydelegator#startability-1)启动应用。在应用加载完成后，调用[getCurrentTopAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-abilitydelegator#getcurrenttopability-1)获取设备上前台显示页面，并使用expect()（[基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)）和assertEqual()（[断言能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)）断言当前页面是否为预期启动页面。
+使用it创建测试用例后，通过[@ohos.app.ability.abilityDelegatorRegistry (AbilityDelegatorRegistry)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitydelegatorregistry)获取应用包名，构造want启动对象、调用[startAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-abilitydelegator#startability-1)启动应用。在应用加载完成后，调用[getCurrentTopAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-abilitydelegator#getcurrenttopability-1)获取设备上前台显示页面，并使用expect()（[基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)）和assertEqual()（[断言能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)）断言当前页面是否为预期启动页面。
      
 ```TypeScript
 const delegator: abilityDelegatorRegistry.AbilityDelegator = abilityDelegatorRegistry.getAbilityDelegator();
@@ -285,7 +285,7 @@ it('getSwiperImages', 0, () => {
  
  数据驱动需要使用Ability能力，可参考[自定义Ability和Resources](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test#section760061533)。文件内容示例可在[运行测试用例](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test#section14415226122419)后，在对应模块的build/{productName}/intermediates/src/ohosTest下查看。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hI6ujTPWTyqqlhaRDP0xNA/zh-cn_image_0000002838672049.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/XVcSoyh8Qh2_AoevQ3iNCg/en-us_image_0000003600142432.png)
   
  定义Ability后需要在module.json5文件中补充配置字段mainElement、pages和abilities。关于字段的具体说明，请参考[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)。
       
@@ -318,7 +318,7 @@ it('getSwiperImages', 0, () => {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Oxztx9dsSX-LKFdRiuC9dw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Fd4Z7bEdTG-lBXzrF8IiWQ/note_3.0-en-us.png) 
   
 build/{productName}/intermediates/src/ohosTest目录下的resources不包含icon图标，需开发者自行添加。
   
@@ -510,7 +510,7 @@ it('setting', TestType.FUNCTION, async () => {
 
 自动化测试实现效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/1BL9sAqPQdajyXeyzJEspg/zh-cn_image_0000002810552112.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/0GVuows8R_yU0PqsIhtplA/en-us_image_0000003600201974.gif)
  
   
 []()[]()
@@ -524,7 +524,7 @@ it('setting', TestType.FUNCTION, async () => {
  
 使用[assertInstanceOf()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)检验自定义数据类型，脚本运行时报错“Error in getFirstGridData, [object Object] is [object Object]not ItemData”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vYZef_jMToyBLe6JX8ZBwA/zh-cn_image_0000002838552021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/q9unJdxWSY26A8XmbPYQOA/en-us_image_0000003600082486.png)
  
 可能原因
  

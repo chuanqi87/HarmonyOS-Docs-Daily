@@ -7,7 +7,7 @@
 []()[]()
 #### 概述
 
-在应用开发中，确保用户使用应用程序时体验无缝、自然、舒适。流畅体验能提高用户满意度，增强用户好感，影响应用成功。
+在应用开发中，开发者应确保用户使用应用程序时体验无缝、自然、舒适。流畅体验能提高用户满意度，增强用户好感，影响应用成功。
  
 感知流畅性不等同于系统性能。优秀的系统性能是保证用户感知流畅的必要条件，但良好的系统性能不一定带来优秀的感知流畅性。系统性能、资源调度能力、图形渲染技术、硬件启动速度等指标必须通过界面反馈才能影响用户感知。因此，应用程序的界面设计、交互体验及性能优化应当经过精心考量。例如，应用程序启动加载的流畅性，需要通过用户从点击动作到完全看到界面首页内容的体验来衡量，包括首页是否及时出现、画面绘制过程是否自然连贯等因素，这些都会综合影响用户的感知流畅性。
  
@@ -45,7 +45,7 @@
  
 图1 感知流畅性示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/lpAWx_xcSdidBFtYwgnkRQ/zh-cn_image_0000002810551960.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/7T9HK3ZQS_iICjdROX3QXQ/en-us_image_0000003600141954.png)
  
   
 []()[]()
@@ -81,7 +81,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3OneoxiHQD-4CylucHOzFg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/ZflUJo5lRTyi_pW8qnikQA/note_3.0-en-us.png) 
  
 表格中名词解释：
   
@@ -119,7 +119,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/QGDw8KsETDKAun1W6BDsyA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/1B0OJF7TROSmMQEhsbG8Nw/note_3.0-en-us.png) 
  
 表格中名词解释：
   
@@ -131,7 +131,7 @@
  
 图2 应用启动优化前后对比图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/A8YAn3yBRAqceElnPs6R9g/zh-cn_image_0000002838671897.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/_WU7Qk0oQlO3sGVlySZWkA/en-us_image_0000003600201496.gif)
  
   
 []()[]()
@@ -353,7 +353,7 @@
  
 图3 最大连续丢帧数优化前后对比图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xPPUF1vDTyqmsPSo0eP_7g/zh-cn_image_0000002838671895.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/KR9_pEUcSyyVzf00oLfkZQ/en-us_image_0000003600082008.gif)
  
   
 []()[]()

@@ -49,7 +49,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/noRA7088QPql90CTaUp_TQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/b770BTtyTVeH0RxK0Ge4aw/note_3.0-en-us.png) 
  
 掩码windowMask二维数组的大小需要与窗口初始宽、高一致，且每项值只能是0或1，否则设置的形状不会生效。
   
@@ -233,11 +233,11 @@ subWindow.showWindow();
 
 图1 圆形子窗口效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7pUa7t1sQWqim4riwxdAIQ/zh-cn_image_0000002810605374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/eRvZ7vNoRSGVmIihHfms7w/en-us_image_0000003600199968.png)
  
 图2 三角形子窗口效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/LCpgX1RLQOS7S5eBaQzI1w/zh-cn_image_0000002810445396.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/tyMB22LbS76V2iczQzDFYw/en-us_image_0000003600081480.png)
  
   
 []()[]()
@@ -251,7 +251,7 @@ subWindow.showWindow();
  
 图3 不规则示例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Y460RLq4TeKLfAVvjLtjBw/zh-cn_image_0000002838605293.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/V8mc7uFXRQW2AA6XSoayEw/en-us_image_0000003600141427.png)
  
 本节以上图为例说明不规则形状窗口的实现过程。
  
@@ -391,7 +391,7 @@ subWindow.showWindow();
 
 图4 不规则形状子窗口效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/a8MklwB6QxmZ-EWgIj5PMw/zh-cn_image_0000002838725299.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Mb1FP1xuT-G3ryeDPKwTUg/en-us_image_0000003600199969.png)
  
   
 []()[]()

@@ -15,7 +15,7 @@
 - 将当前执行指针（代表当前运行位置的橙色箭头）拖动到所需的代码行。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/S0aXbGiWSGCws4Ua8xxSxQ/zh-cn_image_0000002838711331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/kqPlv9NUQ7-TpfRN_4pRMQ/zh-cn_image_0000002792862680.png)
  
 
 
@@ -23,14 +23,14 @@
 - 在需要设置执行点的行，点击鼠标右键，在弹出菜单中选择“Set Execution Point to Cursor”。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/hLRq_mU3RVaLMvnQNheIyg/zh-cn_image_0000002810591406.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/JogDTYZfTLKYGRQvSyDx5g/zh-cn_image_0000002821742589.png)
  
 
 
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/y3b8qrf3QNKhpsdP3FVvew/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/JX8mjpsAQIK3s6BCdgvp8A/note_3.0-zh-cn.png) 
 
 使用“设置执行点”时，仅修改了程序计数器的值，未修改其他寄存器的值，这可能会导致不可预知的错误，例如：
  

@@ -13,7 +13,7 @@
 []()[]()
 #### 根因描述
 
-LocalHandle类型泄漏对象在内存快照中的根节点归类为 LocalHandleRoot。由于Native侧napi_value内的LocalHandle强持有该ArkTS对象，垃圾回收（GC）机制无法自动回收该内存。
+LocalHandle类型泄漏对象在内存快照中的根节点归类为LocalHandleRoot。由于Native侧napi_value内的LocalHandle强持有该ArkTS对象，垃圾回收（GC）机制无法自动回收该内存。
  
 LocalHandle的核心作用是管理临时对象的生命周期，确保在方法执行期间对象有效。主要应用场景包括：
  
@@ -25,7 +25,7 @@ LocalHandle的核心作用是管理临时对象的生命周期，确保在方法
 - 单次链式调用辅助：在复杂的Native方法内部，若需创建中间对象（如临时数组、工具类实例）辅助计算，这些对象的引用通常作为LocalHandle管理，随方法结束自动清理。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/MY2vUyV8TRaDHj9LwXU9Cg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/_YDxggroThOyGaeuiaUkNQ/caution_3.0-en-us.png) 
  
 LocalHandle需要napi_open_handle_scope()/napi_close_handle_scope()来管理对象的生命周期，其内存泄漏的根本原因就是未合理使用scope接口来规范LocalHandle对象作用域。
   
@@ -58,9 +58,9 @@ LocalHandle需要napi_open_handle_scope()/napi_close_handle_scope()来管理对�
 创建LocalHandle相关引用的对象的常用方法有以下几种：
  
 
-- 对象创建：napi_create_xxx()系列接口，包括[napi_create_object()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-object#napi_create_object)、 [napi_create_int32()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-basic-data-types#napi_create_int32)、 [napi_create_string_utf8()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-string#napi_create_string_utf8)等接口，用于在Native侧创建对应的ArkTS数据类型。
+- 对象创建：napi_create_xxx()系列接口，包括[napi_create_object()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-object#napi_create_object)、[napi_create_int32()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-basic-data-types#napi_create_int32)、[napi_create_string_utf8()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-string#napi_create_string_utf8)等接口，用于在Native侧创建对应的ArkTS数据类型。
 
-- 属性访问：napi_get_property()系列接口，包括[napi_get_named_property()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-property#napi_get_named_property)、 [napi_set_named_property()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-property#napi_set_named_property)、 [napi_get_property()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-property#napi_get_property)等接口，用于在Native侧读取或修改ArkTS对象的属性。
+- 属性访问：napi_get_property()系列接口，包括[napi_get_named_property()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-property#napi_get_named_property)、[napi_set_named_property()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-property#napi_set_named_property)、[napi_get_property()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-property#napi_get_property)等接口，用于在Native侧读取或修改ArkTS对象的属性。
 
 - 方法调用：[napi_call_function()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-about-function#napi_call_function)接口，用于从Native侧调用ArkTS侧的函数，实现“Native回调ArkTS”或“Native调用ArkTS方法”。
 
@@ -87,17 +87,17 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
 
 问题现象
  
-开发者单击应用“LocalHandle memory leak”按钮两次，第二次单击按钮时剩余内存不足申请内存失败，触发应用进程OOM闪退，系统生成jscrash日志和rawheap二进制快照文件。
+开发者单击应用“LocalHandle memory leak”按钮两次，第二次单击按钮时因剩余内存不足导致申请内存失败，触发应用进程OOM闪退，系统生成jscrash日志和rawheap二进制快照文件。
  
 代码示例
  
 代码中前端按钮调用Native接口no_open_close_handle_scope()，该接口在UV异步任务后触发AfterWorkCallback()回调函数。在AfterWorkCallback()函数中存在300次循环，每次循环创建一个内存大小为1MB的string对象。LocalHandle持有创建的对象，但不添加napi_open_handle_scope()/napi_close_handle_scope()来管理生命周期，该字符串对象为LocalHandleRoot。示例如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-5YOQDYnSXy6ApUExo3hXA/zh-cn_image_0000002810551364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/W-nNy01FQpOo00D_Mle81g/en-us_image_0000003600142226.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/BVGkeYyDQk-Lqgiv95T1ZQ/zh-cn_image_0000002810551362.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0pgvzWRiQN6PV4ZDpu1h_Q/en-us_image_0000003600201768.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/eLA_OGCQSZ61ZQ_IKLK21w/zh-cn_image_0000002838671297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/8qUcJKG2TaqYqOODK0nyBw/en-us_image_0000003600082280.png)
  
 问题分析思路
  
@@ -107,11 +107,11 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
  
 3. 参考[运维态内存泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview#section1289738624)，发现内存快照中有大量Distance为1的string对象，在内存快照中占用了最多的内存。查看string对象的根节点类型为LocalHandleRoot，说明是LocalHandle持有ArkTS对象导致泄漏。内存快照如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/lVhOBpHTRkKZehIyzMPoDg/zh-cn_image_0000002838551287.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/062SQ5EcT26_e7hynKd0ow/en-us_image_0000003600142227.png)
  
 4. 使用[Handle泄漏检测工具使用方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview#section1943877608)进行进一步分析，找到对应创建LocalHandle引用的调用栈。检测工具获取的调用栈如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Y0xprYQ3Suy5WPIi56PhDA/zh-cn_image_0000002838671295.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/CWX5wvY0T264XsckV7Ungg/en-us_image_0000003600201769.png)
  
 5. 分析调用栈可知泄漏对象创建路径，结合业务代码分析是否存在内存泄漏场景。查看该调用栈，发现开发者没有调用napi_open_handle_scope()和napi_close_handle_scope()合理管控napi_value的生命周期导致内存泄漏。
  
@@ -123,6 +123,6 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
  
 开发者在使用napi_value时应使用napi_open_handle_scope()和napi_close_handle_scope()来管理对象生命周期。本次泄漏示例中，开发者可在Native接口no_open_close_handle_scope()中使用napi_open_handle_scope()和napi_close_handle_scope()来解决本次泄漏问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/7LgJWd5bQc2QiOTxmMf6zg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-lk__kHhS6eqaq6RCFJrYw/note_3.0-en-us.png) 
  
 使用LocalHandle的关键在于严格遵守其自动化生命周期和作用域规则。LocalHandle无需也绝不能手动释放，但必须确保只在创建LocalHandle的作用域内访问该句柄。一旦业务逻辑需要跨越异步边界或多次方法调用，就应升级为使用GlobalHandle，即[napi_ref](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-life-cycle#napi_ref)。

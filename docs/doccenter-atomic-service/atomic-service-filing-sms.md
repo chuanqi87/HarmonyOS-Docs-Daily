@@ -81,7 +81,7 @@
 
 
 - 打开[工信部核准（备案）管理系统](https://beian.miit.gov.cn/#/Integrated/ComplaintA)，在“短信核验”页签下如实填写短信验证码、手机号、证件号码后6位后，点击“提交” 。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/DnHrvMqPQAWEborpsOYfjw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/KScmMye1TKm0-xNag1HjyQ/note_3.0-zh-cn.png) 
 
 
 - 若主体负责人和元服务负责人不是同一人，需核验2次。
@@ -91,7 +91,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/My81tW7rQ9ehsR45OLCdiQ/zh-cn_image_0000002311105737.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/Eb8jmM4PSUuktpmWk9e_5Q/zh-cn_image_0000002311105737.png)
  
 
 - 短信核验通过后，核准（备案）申请将流转至通管局进行终审，审核时间为2~20个工作日，请耐心等待通管局的审核结果，最终的审核结果会发送至您的手机或邮箱。
@@ -103,10 +103,16 @@
 
 若负责人未收到短信验证码，您可以在“短信重发”页签下如实填写手机号、证件号码后6位后，点击“提交”。负责人收到短信验证码后，请及时进行[短信核验](#section4239128163111)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/qgXXmcwMSEyab42IK9n5Xg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/-SQa8eOKQViOei3hfxlPYA/caution_3.0-zh-cn.png) 
 
 短信重发的次数限制为2次，请谨慎操作，尽量减少误操作。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/gEhyTnInQ2unJhgLAw86qQ/zh-cn_image_0000002310992725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/20f5WnUtTTKYgOncNaP0cQ/zh-cn_image_0000002310992725.png)
+ 
+ 
+[]()[]()
+#### 元服务核准（备案）常见问题
+
+鉴于核准（备案）业务一致性，可参见[快应用核准（备案）常见问题](https://developer.huawei.com/consumer/cn/doc/quickApp-Guides/quickapp-icp-faq-0000002372500781)。

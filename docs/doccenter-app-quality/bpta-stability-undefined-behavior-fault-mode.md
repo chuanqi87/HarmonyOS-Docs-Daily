@@ -96,7 +96,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈获取详细代码位置。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/F3rucKcLQKSJyFOJmIwO0A/zh-cn_image_0000002838551433.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/elzeCpJVTeyo5l9TmpR9Ig/en-us_image_0000003600142214.png)
   
 ubsanTest.cpp第75行代码触发异常，结合代码确认为执行*pointer=42时触发的异常。对异常代码逐行解析如下：
   
@@ -114,7 +114,7 @@ c. 代码第75行：代码尝试向未对齐的地址写入一个int32_t值（4�
  
 修复建议
  
-在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未对齐的内存地址直接转换为对象指针并访问成员。对于原始内存数据解析场景，应采用安全的数据拷贝方式（如 memcpy()）将数据复制到满足对齐要求的对象中，再进行访问。
+在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未对齐的内存地址直接转换为对象指针并访问成员。对于原始内存数据解析场景，应采用安全的数据拷贝方式（如memcpy()）将数据复制到满足对齐要求的对象中，再进行访问。
  
   
 []()[]()
@@ -145,7 +145,7 @@ c. 代码第75行：代码尝试向未对齐的地址写入一个int32_t值（4�
 问题分析步骤如下：
  
 
-- 查看UBSan日志中的关键报错字段，确认故障类型。通过member access within misaligned address关键字，并结合for type 'struct x' 字段获取访问对象类型，其中 x 表示发生未对齐访问的结构体名称，初步确认为成员指针未对齐访问。
+- 查看UBSan日志中的关键报错字段，确认故障类型。通过member access within misaligned address关键字，并结合for type 'struct x'字段获取访问对象类型，其中x表示发生未对齐访问的结构体名称，初步确认为成员指针未对齐访问。
 
 - 根据UBSan输出的调用栈信息，分析报错栈，确认触发异常位置，并通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，即可定位到触发异常的代码位置，分析对象指针来源。
 
@@ -193,7 +193,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/ZRsCOBwSTpOoJOUZxEp5Kg/zh-cn_image_0000002810391504.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/11V7iP67Q5O0c7Y2iM9JNg/en-us_image_0000003600201756.png)
   
 ubsanTest.cpp第109行代码触发异常，结合代码确认为执行pointer->i32=7时触发的异常。对异常代码逐行解析如下：
   
@@ -213,7 +213,7 @@ d. 代码第109行：通过结构体指针访问成员，此时程序根据Illeg
  
 修复建议
  
-在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未满足对齐规则的内存地址直接转换为对象指针并访问结构体成员。对于原始内存数据解析场景，应避免直接通过强制类型转换访问未对齐数据，可采用安全的数据拷贝方式（如 memcpy()）将数据复制到满足对齐要求的目标对象中，再进行后续访问。
+在进行对象访问或指针类型转换时，应确保内存地址满足目标类型的对齐要求，避免将未满足对齐规则的内存地址直接转换为对象指针并访问结构体成员。对于原始内存数据解析场景，应避免直接通过强制类型转换访问未对齐数据，可采用安全的数据拷贝方式（如memcpy()）将数据复制到满足对齐要求的目标对象中，再进行后续访问。
  
   
 []()[]()
@@ -293,7 +293,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/qutd9YIJQHeAzUXen4L6DA/zh-cn_image_0000002810391502.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Rhd-w3XJQzq5bji7SNhKYw/en-us_image_0000003600082268.png)
   
 ubsanTest.cpp第58行代码触发异常，结合代码确认为执行res+=2时触发的异常。对异常代码逐行解析如下：
   
@@ -393,7 +393,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1yGmeCmLQA-fMtiUShL1cQ/zh-cn_image_0000002838551431.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/SU3bJwNQR9iZomqLWaPQYA/en-us_image_0000003600142215.png)
   
 ubsanTest.cpp第48行代码触发异常，结合代码确认为执行int32_t result=a+b时触发的异常。对异常代码逐行解析如下：
   
@@ -405,7 +405,7 @@ b. 代码第48行：操作数达到类型最大值后继续累加（2147483647+1
  
 问题结论与总结
  
-程序在进行有符号整数运算时，未充分考虑变量的数据范围，导致计算结果超过设置变量类型可表示范围，引发 signed integer overflow 未定义行为。该问题可能导致计算结果异常，进而影响程序逻辑正确性。
+程序在进行有符号整数运算时，未充分考虑变量的数据范围，导致计算结果超过设置变量类型可表示范围，引发signed integer overflow未定义行为。该问题可能导致计算结果异常，进而影响程序逻辑正确性。
  
 修复建议
  
@@ -462,11 +462,11 @@ b. 代码第48行：操作数达到类型最大值后继续累加（2147483647+1
 问题分析
  
 
-- 
-查看日志内容，确认故障类型。
-  
-证据1：日志中明确给出异常为：outside the range （数值超出了表示的范围）。
-  
+- 查看日志内容，确认故障类型。
+
+ 
+证据1：日志中明确给出异常为outside the range（数值超出了表示的范围）。
+ 
 ```screen
 Module name:com.example.dfx_test
 Version:1.0.1
@@ -482,12 +482,12 @@ D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30: runtime error: 1
 SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30 in
 ==com.example.dfx_test==43896==Process memory map follows:
 ```
-  
+ 
 
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/eilWhQjtTza9MR7cbeDDjA/zh-cn_image_0000002810391500.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/e5bQqdI9QzG8_CDZc1IxVA/en-us_image_0000003600201757.png)
   
 ubsanTest.cpp第39行代码触发异常，结合代码确认为执行int m=static_cast<int>(n)时触发的异常。对异常代码逐行解析如下：
   
@@ -585,7 +585,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/9HIm4YnMTG61M1z7MKPAxA/zh-cn_image_0000002838551429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/MNzyNV4CTnCvtOhSC32M3w/en-us_image_0000003600082269.png)
   
 ubsanTest.cpp第17行代码触发异常，结合代码确认为执行sum/=i时触发的异常。对异常代码逐行解析如下：
   

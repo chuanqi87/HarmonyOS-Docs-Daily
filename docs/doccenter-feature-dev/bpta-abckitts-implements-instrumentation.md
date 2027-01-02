@@ -29,7 +29,7 @@ AbcKitTS是基于C++版[AbcKit](https://gitcode.com/openharmony/arkcompiler_runt
 
 AbcKitTS通过AbcManager统一管理字节码文件，并提供链式查询API供开发者快速定位目标方法。其元数据模型在设计上独具匠心：底层虽然遵循源程序的"树形结构"，但对外提供了扁平化的查询视图，极大地简化了数据检索过程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Vtp26Zv0Qg6yWG-QpWcTUw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/q-n7qBf4TpKsDz4pS8AdeQ/note_3.0-en-us.png) 
  
 AbcManager是字节码操作统一管理器，其核心功能包括加载、查询和修改字节码。
   
@@ -71,7 +71,7 @@ AbcManager是字节码操作统一管理器，其核心功能包括加载、查�
 
 IsaKit是AbcKitTS提供的核心指令操作工具，用于操作方法的Block及Instruction。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/3XKKSC-vRASQ8f9eC20iaw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/t_TiFDK3SMqo5QwOhchDTw/caution_3.0-en-us.png) 
  
 使用时需要特别注意：
   
@@ -125,7 +125,7 @@ IsaKit是AbcKitTS提供的核心指令操作工具，用于操作方法的Block�
 
 开发者要使用AbcKkitTS对HarmonyOS工程进行插桩，需要完成两个步骤：编写插桩代码和注册插件。其中，插桩代码的编写会根据具体业务逻辑而有所不同，本文将在[场景示例](#场景示例)中根据不同业务场景详细介绍实现方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/1vH2I7r1TM-GQbYrnehv_w/zh-cn_image_0000002810445372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/QVH0B-y6Q_6YWmi44AkxLQ/en-us_image_0000003600199963.png)
  
   
 []()[]()
@@ -322,7 +322,7 @@ function aspectPlugin(): HvigorPlugin {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/wuqE-Pl9QVSWUdMG4rQ7Kg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/mG57SbqNQM6QaQJ17gR3Eg/note_3.0-en-us.png) 
  
 
 - 
@@ -776,7 +776,7 @@ export class PrivacyApiScanTask {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ub-_TR0WT0Wp25VHo3J4Tw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/EVDjhWpHTta6o0LkOExLug/note_3.0-en-us.png) 
  
 调用点分析通常不确定调用点位置，因此需要对范围内的方法进行全量指令扫描，范围限定越精确，定位调用点耗时越少。
   
@@ -1320,7 +1320,7 @@ export class EventCbTask {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/jJvMXxq0QHuV5hfQpkNjQg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_lY4PgGlThqM7dp0AnNtVw/note_3.0-en-us.png) 
  
 **initialRender()**函数是HarmonyOS应用页面级渲染的入口函数，onClick()回调通常以匿名函数形式嵌套在其中。
   

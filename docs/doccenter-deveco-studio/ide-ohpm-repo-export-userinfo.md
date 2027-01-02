@@ -56,7 +56,7 @@ ohpm-repo export_userinfo
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/m2Fh3BDYTWaS0pWON7Kbhw/zh-cn_image_0000002810590116.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/ZhlxH0E-THq1cXE4r8MQHg/zh-cn_image_0000002792863628.png)
  
 ```screen
 PS D:\> ohpm-repo export_userinfo

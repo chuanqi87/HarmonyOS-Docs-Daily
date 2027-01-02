@@ -23,7 +23,7 @@
   
 
 - 
-隐私保护的措施：隐私保护的一些建议和方法，以及隐私保护的一些[最佳实践](#隐私保护最佳实践)。
+隐私保护的措施：隐私保护的一些建议和方法，以及[隐私保护最佳实践](#隐私保护最佳实践)。
   
 
  
@@ -43,7 +43,7 @@
 - 
 数据收集和使用最小化
  
-应用收集个人数据应与目的相关，适当、必要。开发者应匿名化或化名个人数据，降低风险。仅收集和处理必需的个人数据，不进行无关处理。
+应用收集个人数据应与目的相关，适当且必要。开发者应匿名化或化名个人数据，降低风险。仅收集和处理必需的个人数据，不进行无关处理。
   
 
 - 
@@ -93,7 +93,7 @@
 - 
 减少使用存储权限。
  
-过多的存储访问权限可能会导致用户隐私数据的泄露，应该减少使用存储权限，仅请求访问应用程序所需的数据，可以用[@ohos.file.picker (选择器)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-picker)来减少对用户存储数据的访问权限。
+过多的存储访问权限可能会导致用户隐私数据的泄露，应该减少使用存储权限，仅请求访问应用程序所需的数据，可以用[@ohos.file.picker（选择器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-picker)来减少对用户存储数据的访问权限。
   
 
 - 
@@ -153,7 +153,7 @@
  
 使用模糊定位获取位置信息
  
-对于大多数与位置相关的场景，请求粗略位置信息的访问权限即可满足要求。例如，天气应用可以基于用户所在城市或地区提供准确的天气预报，而无需获取具体经纬度。HarmonyOS在API9以后，提供模糊位置信息的能力，可为应用提供精确到5公里内的用户位置估算值，这种精度对应用的许多功能而言已足够。
+对于大多数与位置相关的场景，请求粗略位置信息的访问权限即可满足要求。例如，天气应用可以基于用户所在城市或地区提供准确的天气预报，而无需获取具体经纬度。HarmonyOS在API 9以后，提供模糊位置信息的能力，可为应用提供精确到5公里内的用户位置估算值，这种精度对应用的许多功能而言已足够。
  
 表1 位置权限申请方式介绍
   
@@ -171,11 +171,11 @@
   
  
  
-在API9以后，当应用同时申请ohos.permission.APPROXIMATELY_LOCATION和ohos.permission.LOCATION权限时，可以获取用户精准位置，精准度达到米级。如果应用仅申请ohos.permission.APPROXIMATELY_LOCATION权限，权限弹框仅显示模糊位置权限。用户授权后，应用将获得模糊位置权限，只能获取模糊位置。这两种情况下的权限申请弹框如下：
+在API 9以后，当应用同时申请ohos.permission.APPROXIMATELY_LOCATION和ohos.permission.LOCATION权限时，可以获取用户精准位置，精准度达到米级。如果应用仅申请ohos.permission.APPROXIMATELY_LOCATION权限，权限弹框仅显示模糊位置权限。用户授权后，应用将获得模糊位置权限，只能获取模糊位置。这两种情况下的权限申请弹框如下：
  
 图1 权限申请弹窗
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZtgnESYPSa-tEsuCcTBkdQ/zh-cn_image_0000002810392216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7YvjtJhlQfKJ8yN7RWpk-w/en-us_image_0000003600081433.png)
  
 接下来介绍模糊位置申请的实现方法：
  
@@ -257,7 +257,7 @@ geoLocationManager.getCurrentLocation(requestInfo).then(result => {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/yLwsUijuRYOunJdeUz2gBg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/yrwpkJv-RkeGvTFfVW9NyA/note_3.0-en-us.png) 
  
 权限的申请具体可以参考：[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)。
   
@@ -269,9 +269,9 @@ geoLocationManager.getCurrentLocation(requestInfo).then(result => {
 
 应用获取“存储”权限后，能够读取手机内部存储上的所有文件，包括所有照片，这会带来隐私风险：它可能在用户不知情的情况下，分析文件和图片，泄露用户隐私。
  
-用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API9版本之后引入了@ohos.file.picker，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
+用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API 9版本之后引入了@ohos.file.picker，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/OUiASB7ERc-BTW0v-XS-Og/zh-cn_image_0000002838552147.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/G9CQZVZxSOWGwY3x2WnQcQ/en-us_image_0000003600141380.png)
  
 示例代码如下：
  
@@ -403,7 +403,7 @@ accessManager.requestPermissionsFromUser(this.getUIContext().getHostContext(), [
   
 
  
-请注意，这些HarmonyOS隐私最佳实践适用于常见场景，具体实施策略应根据应用的特定需求和法律法规要求调整。你应该根据应用类型和用户定位，结合适用的隐私法规采取全面且具体的隐私保护措施。
+请注意，这些HarmonyOS隐私最佳实践适用于常见场景，具体实施策略应根据应用的特定需求和法律法规要求调整。开发者应该根据应用类型和用户定位，结合适用的隐私法规采取全面且具体的隐私保护措施。
  
   
 []()[]()

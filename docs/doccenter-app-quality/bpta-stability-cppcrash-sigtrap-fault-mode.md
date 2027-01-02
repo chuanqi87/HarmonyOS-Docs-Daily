@@ -95,7 +95,7 @@ TRAP_BRKPT
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/te4iV0UpTLaggbBxXTW9Qw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/JfUXbUuyQFi_dpjOQnC5YA/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   
@@ -184,7 +184,7 @@ napi_value TriggerBrkInstruction(napi_env env, napi_callback_info info)
 - 
 查看崩溃文件内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ExghsBj1SyWtZhXgRnF-5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/hXTRF33WQ4u6bTHDo2UryA/note_3.0-en-us.png) 
   
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
   

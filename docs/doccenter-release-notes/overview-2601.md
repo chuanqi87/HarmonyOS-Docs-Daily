@@ -13,7 +13,7 @@ Windows/macOS版DevEco Studio能力进一步增强：支持开发API 26.0.1工�
 []()[]()
 #### 版本信息
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/y0XUkQ8MRDKLBJq1Ykfo1w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/rRHKUeqtTe2_M-35ue3iYA/note_3.0-zh-cn.png) 
 
 
 - 使用正确的配套关系进行应用开发可以获得更流畅的开发体验。
@@ -58,6 +58,14 @@ DevEco Studio（Windows/macOS版）
    | 
 Release
    | 
+DevEco Studio 26.0.1 Release (26.0.1.470)
+ 
+（Patch版本）
+   | 
+2026/12/29
+  
+ 
+ | 
 DevEco Studio 26.0.1 Release (26.0.1.450)
    | 
 2026/11/30
@@ -93,7 +101,7 @@ HarmonyOS SDK 26.0.1 Release
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/1aDP4r9sQBG7u6AhFPIong/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/m1eOWlGJQWKZry-4_Lckyg/note_3.0-zh-cn.png) 
 
 
 - API版本请在设备的“设置”中点击设备名称，进入“关于本机”进行查询。

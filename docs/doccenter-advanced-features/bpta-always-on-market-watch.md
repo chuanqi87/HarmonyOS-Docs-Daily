@@ -13,13 +13,13 @@
 
  | 闪控球  | 闪控窗  | 防窥保护  | 锁屏卡片  | 待机屏保 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/zA7UwyZMTmefGHiHxHrv2A/zh-cn_image_0000002838586995.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ksnRWPAiTCiRyyfqEhpERQ/zh-cn_image_0000002810587076.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/GaiJkJxiSv-k4qAKNAbDag/zh-cn_image_0000002838707011.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/N8KgybEfSkWu9ZB6SOxOPQ/zh-cn_image_0000002810427084.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/M3P61CVhTemBW7C-ll2sJA/zh-cn_image_0000002838586997.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/T4Z7Zl4kTrSHxVG7aKDqWg/en-us_image_0000003600081992.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Vx7czGP8SAOvdsyI6Qv_Qw/en-us_image_0000003600141939.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/mQfmhXx-QOOldm_Vdg8oWA/en-us_image_0000003600201481.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/-te1TAfhSXW-zerDo-CADQ/en-us_image_0000003600081993.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/4FGXFw9USFy1IYJRdaPmAA/en-us_image_0000003600141940.png) 
   
  
  
 全链路盯盘涉及多项系统能力的综合运用，各能力之间的协作关系如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/_k7fJ8RQS022Z4hi6uIIow/zh-cn_image_0000002810587078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/0EylzloZTNC-mNNXuJXvJQ/en-us_image_0000003600201482.png)
  
 本文主要内容如下：
  
@@ -39,9 +39,9 @@
 
  | 系统能力  | 注意事项 
   
- | [@ohos.window.floatingBall (闪控球窗口)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball)  | 需申请ohos.permission.USE_FLOAT_BALL权限，并通过[floatingBall.isFloatingBallEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#floatingballisfloatingballenabled)判断设备是否支持。 
+ | [@ohos.window.floatingBall（闪控球窗口）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball)  | 需申请ohos.permission.USE_FLOAT_BALL权限，并通过[floatingBall.isFloatingBallEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#floatingballisfloatingballenabled)判断设备是否支持。 
  
- | [@ohos.window.floatView (闪控窗)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview)  | 需申请ohos.permission.FLOAT_VIEW权限，并通过[floatView.isFloatViewEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewisfloatviewenabled)判断设备是否支持。 
+ | [@ohos.window.floatView（闪控窗）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview)  | 需申请ohos.permission.FLOAT_VIEW权限，并通过[floatView.isFloatViewEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewisfloatviewenabled)判断设备是否支持。 
  
  | [防窥保护](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-dlpantipeep)  | 需要设备上存在防窥保护选项。开发者可通过在设备上选择“设置 > 隐私与安全 > 防窥保护”查看是否存在该选项。 
  
@@ -63,13 +63,13 @@
  
 闪控球
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/eQOW1l4MSNCHRG_4wbCOXg/zh-cn_image_0000002838707013.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ro3uPiEcQwuZx8ghE7ykDw/en-us_image_0000003600081994.png)
   
 
 
  | 闪控窗正常态（直板机）  | 闪控窗正常态（双折叠展开态）  | 闪控窗正常态（平板） 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/smxVWvxHT7-gjueI2_v14w/zh-cn_image_0000002810427086.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/uIF7JPbTQ1uvjffUWpekUw/zh-cn_image_0000002838586999.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/k41g5QUGSL2yv38YOQJKVQ/zh-cn_image_0000002810587080.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/z4lMA3g5SjCidGATtrpo4Q/en-us_image_0000003600141941.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/HW3s4ceyToORC6x-EXooKg/en-us_image_0000003600201483.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/nNWZgGoCTIW-4Jk2vqY21w/en-us_image_0000003600081995.png) 
   
  
   
@@ -77,7 +77,7 @@
 
  | 闪控窗横幅态（直板机）  | 闪控窗横幅态（双折叠展开态）  | 闪控窗横幅态（平板） 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Qd02I1oOR4OJNl0ejyARqw/zh-cn_image_0000002838707015.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/eJQ1Dxa5TW-6IfPIfsfcnQ/zh-cn_image_0000002810427088.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/MC9ZEK66T1-awQbXsFaLKQ/zh-cn_image_0000002838587001.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/7oXncCW-Tw6o1cLhuOrMvA/en-us_image_0000003600141942.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/rXZaIk0ySTqBrsvMuqHAcw/en-us_image_0000003600201484.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/5mlVbKzHQ-ugp6woXagkJA/en-us_image_0000003600081996.png) 
   
  
  
@@ -87,29 +87,29 @@
 
 桌面盯盘功能基于闪控球（floatingBall）和闪控窗（floatView）两个系统能力协同工作。闪控球是轻量级的桌面入口，单击后可展开为闪控窗，以展示详细行情信息。两者通过floatView.bind()接口绑定，实现联动控制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/UXIhzGYqRfeLLs3BivtU2A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/KGTlDcfdQ1iqbRAUYb1uoA/note_3.0-en-us.png) 
  
 核心API说明如下：
   
 
 - 
-[floatingBall.create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#floatingballcreate) ：创建闪控球控制器实例，传入context参数初始化。
+[floatingBall.create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#floatingballcreate)：创建闪控球控制器实例，传入context参数初始化。
   
 
 - 
-floatingBallController.[startFloatingBall()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#startfloatingball) ：启动闪控球，传入FloatingBallParams配置标题、内容等参数。
+floatingBallController.[startFloatingBall()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#startfloatingball)：启动闪控球，传入FloatingBallParams配置标题、内容等参数。
   
 
 - 
-[floatView.create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewcreate) ：创建闪控窗控制器实例，配置context和templateType参数。
+[floatView.create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewcreate)：创建闪控窗控制器实例，配置context和templateType参数。
   
 
 - 
-[floatView.bind()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewbind) ：将闪控窗控制器与闪控球控制器绑定，实现联动。
+[floatView.bind()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewbind)：将闪控窗控制器与闪控球控制器绑定，实现联动。
   
 
 - 
-floatingBallController.[setWindowSize()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#setwindowsize) ：设置闪控窗窗口大小。
+floatingBallController.[setWindowSize()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#setwindowsize)：设置闪控窗窗口大小。
   
 
 - 
@@ -121,16 +121,16 @@ floatingBallController.[setWindowSize()](https://developer.huawei.com/consumer/c
  
 桌面盯盘的初始化流程如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/77j08s4pQi-hdwBvvhU2Dg/zh-cn_image_0000002810587082.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yeREarTRTuOJ2MnOuQo5-w/en-us_image_0000003600141943.png)
  
   
 []()[]()
 #### [h2]开发步骤
 
 
-- 申请闪控窗权限：使用[abilityAccessCtrl.createAtManager()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#abilityaccessctrlcreateatmanager)创建权限管理器，调用[requestPermissionsFromUser()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestpermissionsfromuser9)方法请求ohos.permission.FLOAT_VIEW权限。
-
- 
+- 
+申请闪控窗权限：使用[abilityAccessCtrl.createAtManager()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#abilityaccessctrlcreateatmanager)创建权限管理器，调用[requestPermissionsFromUser()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestpermissionsfromuser9)方法请求ohos.permission.FLOAT_VIEW权限。
+     
 ```TypeScript
 const PERMISSION_ARRAY: Permissions[] = ['ohos.permission.FLOAT_VIEW'];
 
@@ -149,11 +149,11 @@ async function requestFloatViewPermission(context: Context): Promise<boolean> {
   return false;
 }
 ```
- 
+  
 
-- 创建闪控球控制器：调用floatingBall.create()方法创建[FloatingBallController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#floatingballcontroller)实例，传入UIAbilityContext参数。
-
- 
+- 
+创建闪控球控制器：调用floatingBall.create()方法创建[FloatingBallController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatingball#floatingballcontroller)实例，传入UIAbilityContext参数。
+     
 ```TypeScript
 public static async createFloatingBall(context: common.UIAbilityContext): Promise<void> {
   let ballConfig: floatingBall.FloatingBallConfiguration = {
@@ -167,13 +167,13 @@ public static async createFloatingBall(context: common.UIAbilityContext): Promis
   }
 }
 ```
- 
+  
 
-- 创建闪控窗控制器：先通过[floatView.isFloatViewEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewisfloatviewenabled)检查设备是否支持闪控窗能力，再调用floatView.create()创建控制器实例。
-
- 
+- 
+创建闪控窗控制器：先通过[floatView.isFloatViewEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewisfloatviewenabled)检查设备是否支持闪控窗能力，再调用floatView.create()创建控制器实例。
+     
 ```TypeScript
-public static async createFloatView(context: common.UIAbilityContext): Promise<void> {
+  public static async createFloatView(context: common.UIAbilityContext): Promise<void> {
   if (!floatView.isFloatViewEnabled()) { //The device does not support Float view
     Logger.error('Float view is not enabled on this device');
     return;
@@ -193,11 +193,11 @@ public static async createFloatView(context: common.UIAbilityContext): Promise<v
   }
 }
 ```
- 
+  
 
-- 初始化闪控窗UI和尺寸：调用setUIContent设置闪控窗页面路径，通过DisPlayUtil获取设备屏幕断点信息，根据断点值设置闪控窗初始尺寸。
-
- 
+- 
+初始化闪控窗UI和尺寸：调用setUIContent设置闪控窗页面路径，通过DisplayUtil获取设备屏幕断点信息，根据断点值设置闪控窗初始尺寸。
+     
 ```TypeScript
 initFloatView() {
   FloatViewController.setUIContent('pages/FloatView');
@@ -212,11 +212,11 @@ initFloatView() {
   // ...
 }
 ```
- 
+  
 
-- 在闪控窗页面的aboutToAppear()中监听屏幕尺寸变化，根据屏幕断点值调整闪控窗尺寸。在aboutToDisappear()中解除监听。
-
- 
+- 
+在闪控窗页面的aboutToAppear()中监听屏幕尺寸变化，根据屏幕断点值调整闪控窗尺寸。在aboutToDisappear()中解除监听。
+      
 ```TypeScript
 aboutToAppear(): void {
   DisplayUtil.getInstance().subscribeDisplayChange(this.getUIContext(), (disPlayWidthBp) => {
@@ -230,11 +230,11 @@ aboutToDisappear(): void {
   DisplayUtil.getInstance().unsubscribeDisplayChange();
 }
 ```
- 
+  
 
-- 在闪控窗正常态的向上箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的横幅态；在闪控窗横幅态的向下箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的正常态。同时在切换过程中加入过渡动效，以提升用户体验流畅度。
-
- 
+- 
+在闪控窗正常态的向上箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的横幅态；在闪控窗横幅态的向下箭头图标中设置单击事件，通过switchTemplate()接口切换为指定尺寸的正常态。同时在切换过程中加入过渡动效，以提升用户体验流畅度。
+     
 ```TypeScript
 @Builder
 buildSwitchSymbolGlyph() {
@@ -276,7 +276,7 @@ buildSwitchSymbolGlyph() {
   .justifyContent(FlexAlign.Center);
 }
 ```
- 
+     
 ```TypeScript
 @Builder
 buildSwitchSymbolGlyph() {
@@ -309,11 +309,11 @@ buildSwitchSymbolGlyph() {
     });
 }
 ```
- 
+  
 
-- 完成闪控窗横幅态下的UI布局以及跑马灯动效的实现。
-
- 
+- 
+完成闪控窗横幅态下的UI布局以及跑马灯动效的实现。
+     
 ```TypeScript
 @Builder
 buildStockRow() {
@@ -369,11 +369,11 @@ buildStockRow() {
   .backgroundColor($r('app.color.ths_deep_grey'));
 }
 ```
- 
+  
 
-- 绑定闪控球与闪控窗并启动：调用floatView.bind()将两个控制器绑定，然后调用startFloatPanel()启动闪控球。
-
- 
+- 
+绑定闪控球与闪控窗并启动：调用floatView.bind()将两个控制器绑定，然后调用startFloatPanel()启动闪控球。
+     
 ```TypeScript
 bindControllers(): Promise<void> {
   let ballParams: floatingBall.FloatingBallParams =
@@ -394,13 +394,15 @@ bindControllers(): Promise<void> {
   }
 }
 ```
- 
+     
 ```TypeScript
 async startFloatPanel() {
   let ballParams: floatingBall.FloatingBallParams = StockFloatViewModel.getInstance().getFloatingBallParams();
   FloatingBallController.onClickCreateFloatingBall(ballParams.template, ballParams.title, ballParams.content);
 }
 ```
+  
+
  
   
 []()[]()
@@ -415,14 +417,14 @@ async startFloatPanel() {
   
 防窥保护
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/qO6ndvAUTTW482PKF8Uy9Q/zh-cn_image_0000002838707011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/4xhY18_pTt-_MjPuywWxPw/en-us_image_0000003600201481.png)
   
 []()[]()
 #### [h2]实现原理
 
 防窥保护基于DeviceSecurityKit中的[DlpAntiPeep（防窥保护）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-dlpantipeep-api)模块实现。系统通过智能判断，识别长期通过人脸解锁手机的用户为机主。当检测到非机主与机主同时注视屏幕时，系统会回调通知应用进入被窥视状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/pl1fXvl6QgKWBW3AnMWyOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/MixmLRJoTXOy0q_CjL1z4w/note_3.0-en-us.png) 
  
 核心API说明如下：
   
@@ -452,16 +454,16 @@ async startFloatPanel() {
  
 防窥保护的监听流程如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/0PXfiEmsReiWjZ_SXxkNGg/zh-cn_image_0000002838707017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/1WOULk-HRcewLinHJEGa0Q/en-us_image_0000003600201485.png)
  
   
 []()[]()
 #### [h2]开发步骤
 
 
-- 封装防窥保护工具类：将防窥保护的核心操作封装为独立工具方法，包括canUseAntiPeep()检测当前设备是否支持防窥保护能力、isAntiPeepOn()查询防窥保护开关是否开启、getAntiPeepInfo()获取当前窥视状态的枚举。
-
- 
+- 
+封装防窥保护工具类：将防窥保护的核心操作封装为独立工具方法，包括canUseAntiPeep()检测当前设备是否支持防窥保护能力、isAntiPeepOn()查询防窥保护开关是否开启、getAntiPeepInfo()获取当前窥视状态的枚举。
+       
 ```TypeScript
 /**
  * can use screen privacy capability
@@ -498,11 +500,11 @@ export function getAntiPeepInfo(): dlpAntiPeep.DlpAntiPeepStatus {
   }
 }
 ```
- 
+  
 
-- 注册防窥保护状态监听：调用dlpAntiPeep.on()注册状态回调，根据返回的DlpAntiPeepStatus枚举值更新窥视状态，枚举值为0表示无人窥视，为1则表示有除机主以外的人在窥视。
-
- 
+- 
+注册防窥保护状态监听：调用dlpAntiPeep.on()注册状态回调，根据返回的DlpAntiPeepStatus枚举值更新窥视状态，枚举值为0表示无人窥视，为1则表示有除机主以外的人在窥视。
+      
 ```TypeScript
 /**
  * listen on screen privacy
@@ -526,11 +528,11 @@ export function listenOnAntiPeepStatus(antiPeepCB: AntiPeepCallback): boolean {
   }
 }
 ```
- 
+  
 
-- 在应用页面中初始化防窥保护：在onPageShow()生命周期中依次检查设备支持、开关状态和当前窥视状态，完成初始化后注册监听。
-
- 
+- 
+在应用页面中初始化防窥保护：在onPageShow()生命周期中依次检查设备支持、开关状态和当前窥视状态，完成初始化后注册监听。
+       
 ```TypeScript
 private initAntiPeepStatus() {
   if (canUseAntiPeep()) { //Check if the device canUseAntiPeep
@@ -565,11 +567,11 @@ private initAntiPeepStatus() {
   }
 }
 ```
- 
+  
 
-- 处理窥视状态变化：根据回调返回的DlpAntiPeepStatus值执行对应策略。当状态为HIDE时，若距上次触发已超过冷却时间，则调用setAntiPeepMaskLayer()拉起系统蒙层进行隐私保护。
-
- 
+- 
+处理窥视状态变化：根据回调返回的DlpAntiPeepStatus值执行对应策略。当状态为HIDE时，若距上次触发已超过冷却时间，则调用setAntiPeepMaskLayer()拉起系统蒙层进行隐私保护。
+     
 ```TypeScript
 private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
   Logger.info(`[handleAntiPeepStatus] ${status}`);
@@ -593,6 +595,8 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
   }
 }
 ```
+  
+
  
   
 []()[]()
@@ -606,7 +610,7 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
  
 锁屏卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/JbTprYLBQXmSE7APewU9fA/zh-cn_image_0000002810427090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/wJm5mNSxRD-QXP8mdb-8fQ/en-us_image_0000003600081997.png)
  
   
 []()[]()
@@ -628,8 +632,6 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
 - 
 配置锁屏卡片信息：在form_config.json中配置卡片名称、页面路径、尺寸和渲染模式。锁屏卡片必须配置renderingMode和supportDimensions字段。其中renderingMode字段仅支持配置为“singleColor”或者“autoColor”。supportDimensions字段取值中必须包含"1*1"或"1*2"。
   
-
- 
 ```json
 {
    "forms": [
@@ -652,11 +654,11 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
    ]
  }
 ```
- 
+  
 
-- 实现锁屏卡片UI：使用LocalStorageProp接收盯盘股票数据，通过ForEach遍历展示股票信息，包括名称、涨跌幅。
-
- 
+- 
+实现锁屏卡片UI：使用LocalStorageProp接收盯盘股票数据，通过ForEach遍历展示股票信息，包括名称、涨跌幅。
+     
 ```TypeScript
 let storageUpdateByMsg = new LocalStorage();
 
@@ -724,9 +726,11 @@ struct LockScreenCard {
   }
 }
 ```
- 
+  
 
-- 实现卡片数据管理与刷新：通过Push Kit远端推送卡片股票行情数据刷新。详见：[推送卡片刷新消息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-form-update#%25E5%25BC%2580%25E5%258F%2591%25E5%258D%25A1%25E7%2589%2587)。
+- 
+实现卡片数据管理与刷新：通过Push Kit远端推送卡片股票行情数据刷新。详见：[推送卡片刷新消息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-form-update#%25E5%25BC%2580%25E5%258F%2591%25E5%258D%25A1%25E7%2589%2587)。
+  
 
  
   
@@ -739,7 +743,7 @@ struct LockScreenCard {
 
 当设备插入充电器或开启“不充电可显示”开关，设备横屏锁屏并与桌面夹角45°至90°稳定摆放（折叠机需切换为外屏；同时折叠机支持帐篷模式显示），即可进入待机屏保界面。用户可在待机屏保编辑界面添加全链路盯盘卡片，在充电待机状态下持续查看股票行情。待机屏保盯盘功能效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/OdJ-kfwTQem6UivP-6FRqg/zh-cn_image_0000002838587003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/TdbyUX4KRnGphIPvdvJxbg/en-us_image_0000003600141944.png)
  
   
 []()[]()
@@ -759,8 +763,6 @@ struct LockScreenCard {
 - 
 配置待机屏保卡片信息：在form_config.json中为待机屏保卡片配置standby字段，设置isSupported为true声明支持待机屏保展示，isAdapted为true表示已适配待机屏保UX规范。
   
-
- 
 ```json
 {
    "forms": [
@@ -787,11 +789,11 @@ struct LockScreenCard {
    ]
  }
 ```
- 
+  
 
-- 实现待机屏保卡片UI：通过LocalStorageProp接收盯盘股票数据，展示股票名称和涨跌幅信息。
-
- 
+- 
+实现待机屏保卡片UI：通过LocalStorageProp接收盯盘股票数据，展示股票名称和涨跌幅信息。
+     
 ```TypeScript
 let storageUpdateByMsg = new LocalStorage();
 
@@ -882,6 +884,8 @@ struct WidgetCard {
   }
 }
 ```
+  
+
  
   
 []()[]()

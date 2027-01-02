@@ -19,7 +19,7 @@
   
 
  
-为了有效去测量手机运行时的功耗，DevEco Profiler提供实时监控（Realtime Monitor）能力，可帮助开发者实时监控设备资源（如CPU、内存、FPS、GPU、Energy等）使用情况，其中Energy以3秒为周期进行刷新，体现统计周期内总功耗以及各耗能部件（包括CPU、Display、GPU、Location、Other）的功耗占用情况。综合考虑业界共识指标和实际用户使用体验，实验将主要对比显示耗电量、CPU耗电量、GPU耗电量以及最终总耗电量，关键指标如下所示：
+为了有效测量手机运行时的功耗，DevEco Profiler提供实时监控（Realtime Monitor）能力，可帮助开发者实时监控设备资源（如CPU、内存、FPS、GPU、Energy等）使用情况，其中Energy以3秒为周期进行刷新，体现统计周期内总功耗以及各耗能部件（包括CPU、Display、GPU、Location、Other）的功耗占用情况。综合考虑业界共识指标和实际用户使用体验，实验将主要对比显示耗电量、CPU耗电量、GPU耗电量以及最终总耗电量，关键指标如下所示：
  
 
 - 
@@ -63,7 +63,7 @@ GPU耗电量：类似于CPU，高性能的图形任务会导致较高的GPU耗�
  
 图1 总耗电量对比（相对于正常模式）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/PdIJT1RVR2uX5qb_A_J5aA/zh-cn_image_0000002810551582.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/tvfKTbPrT8GzUAbBZEUA8w/en-us_image_0000003600201673.png)
  
   
 []()[]()
@@ -73,7 +73,7 @@ GPU耗电量：类似于CPU，高性能的图形任务会导致较高的GPU耗�
 []()[]()
 #### [h2]DevEco Profiler
 
-DevEco Profiler 应用调优工具（以下简称 Profiler）已内置在 DevEco Studio 中，提供场景化的调优体验。Profiler 不仅帮助开发者及时了解应用或服务的 CPU、内存和图形资源使用情况，还提供高效的问题定位功能，帮助开发者快速找到问题代码。使用 Profiler 测试应用程序功耗的方法如下：
+DevEco Profiler应用调优工具（以下简称Profiler）已内置在DevEco Studio中，提供场景化的调优体验。Profiler不仅帮助开发者及时了解应用或服务的CPU、内存和图形资源使用情况，还提供高效的问题定位功能，帮助开发者快速找到问题代码。使用Profiler测试应用程序功耗的方法如下：
  
 
 - 
@@ -109,9 +109,9 @@ Profiler耗电量示意图如下所示，详细信息及使用可参考[性能�
  
 图2 ProfilerEnergy模块示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6EDN4w2PTJG5NsCu6es6YA/zh-cn_image_0000002810391572.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/-cVy7jAXTyicj1F8NogXLw/en-us_image_0000003600082185.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ctjhkPwlTOe2Nky8sA0V8A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/r-cvB7zLTtKr7xaNXctaig/note_3.0-en-us.png) 
  
 
 - 
@@ -197,7 +197,7 @@ HarmonyOS默认提供了电源模式的特性，主要分为以下三类：
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/7U4DBOc7SpKJ6VWVim0uzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/cyZPMGMbRLqdpnsAPgCvaA/note_3.0-en-us.png) 
  
 在电源管理方面，HarmonyOS采用了自动切换配置，通过更改不同的配置项来实现不同的电源模式。例如，在正常模式下，系统会自动调节屏幕旋转，以保证用户在横屏和竖屏模式下都能够获得最佳的视觉效果；而在省电模式下，系统会关闭自动调节屏幕旋转功能，以降低屏幕旋转带来的能耗。
   
@@ -291,7 +291,7 @@ export struct ArticleCardView {
  
 图3 使用省电模式前后耗电量对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/muapWJqKRva_ATeuBjE5iw/zh-cn_image_0000002838671515.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/g0fN9YGgRKuPd7mESIKzcw/en-us_image_0000003600142132.png)
  
 从测试数据可以看出：
  
@@ -343,7 +343,7 @@ CPU和GPU模块的耗电量几乎没有变化。这表明在测试条件下，�
  
 图4 创建深色模式资源文件夹
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fIbWfytLR0STnNY3dl2hZg/zh-cn_image_0000002838671513.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/B-oV00xGR4iYVPymH3Y4wA/en-us_image_0000003600201674.png)
   
 
 - 
@@ -365,7 +365,7 @@ CPU和GPU模块的耗电量几乎没有变化。这表明在测试条件下，�
  
 图5 深色模式示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/iGvZBJdFTG26gdMX2xFHqA/zh-cn_image_0000002810551578.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/zydGficERf6pnb-idBXivQ/en-us_image_0000003600082186.png)
  
   
 []()[]()
@@ -375,7 +375,7 @@ CPU和GPU模块的耗电量几乎没有变化。这表明在测试条件下，�
  
 图6 使用深色模式前后耗电量对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/wZ1n7KPxQmG1W5UguMSZgg/zh-cn_image_0000002838671507.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/cl9nnUQySk6fLlIYSyyN4w/en-us_image_0000003600142133.png)
  
 根据测试数据分析，得出以下结论：
  
@@ -502,7 +502,7 @@ export default class EntryAbility extends UIAbility {
  
 图7 省电和深色模式下停止冗余动效
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7_aws3JcRXS0RBM5heZwiw/zh-cn_image_0000002810551584.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/g5ojI-RyQ62nqdkWtMwR-g/en-us_image_0000003600201675.gif)
  
 在省电模式下，停止点赞和收藏动画，具体代码实现如下：
  
@@ -597,11 +597,11 @@ export struct ArticleCardView {
  
 图8 主动降低应用亮度前后耗电量对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IwwCCn7iQkCPH9GIUoPd2g/zh-cn_image_0000002838551497.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/EqIaIHdNTi2btAAISSxObg/en-us_image_0000003600082187.png)
  
 图9 去掉冗余动画前后耗电量对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/T9TOKfLjQyGYN8ntGaySvg/zh-cn_image_0000002810391566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/KGDkpewXT8yKbbn17_y3aw/en-us_image_0000003600142134.png)
  
 测试数据显示：
  

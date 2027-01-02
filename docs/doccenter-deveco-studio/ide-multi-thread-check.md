@@ -21,7 +21,7 @@
 - 方式一
 点击Run > Edit Configurations > Diagnostics，勾选Multi Thread Check。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/D06gqc6RTZiWf2fSZY8Cgg/zh-cn_image_0000002838712099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/qewjLxsHS3-K6Mbo5OmeAw/zh-cn_image_0000002821743875.png)
  
 
  
@@ -53,7 +53,7 @@ hdc shell aa start -a {abilityName} -b {bundleName} -R
 
 如果是通过方式三调用setMultithreadingDetectionEnabled接口开启，发生多线程安全问题时，该接口支持应用崩溃和不崩溃两种场景。若设置为崩溃，则应用退出并生成cppcrash日志；若设置为不崩溃，应用不会退出，同时生成arktsenvsan日志，此时应用可通过[hiAppEvent订阅地址越界事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-address-sanitizer-events-arkts)来感知多线程安全问题，并生成hilog日志。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VYkTBkCpT8SSwnLE1qdICw/zh-cn_image_0000002810592168.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Wpcx0YvrRy2zKBYKm3vIgw/zh-cn_image_0000002821823883.png)
  
 
 
@@ -75,7 +75,7 @@ hdc shell aa start -a {abilityName} -b {bundleName} -R
 - 方式一
 点击Run > Edit Configurations > Diagnostics，勾选Enhanced Error Info。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/sB-sGjLIQNariaDaIDPhaA/zh-cn_image_0000002838592083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/q94YcfajR7y-SpmSsM8jVQ/zh-cn_image_0000002821743873.png)
  
 
  
@@ -99,4 +99,4 @@ hdc shell aa start {abilityName} {bundleName} -E
 - 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/2UwABIgtQH2IICl41u-Iog/zh-cn_image_0000002810432168.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/p-AjebZjT0qd0hUoVs895Q/zh-cn_image_0000002792863970.png)

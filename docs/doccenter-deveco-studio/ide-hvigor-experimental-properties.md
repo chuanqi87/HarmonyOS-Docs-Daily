@@ -77,7 +77,7 @@
  
 可能影响：单文件解析后写入磁盘的时序被提前，可能导致用户自定义源码插桩插件在文件写入磁盘后执行，无法生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/1C5l4TccRqWaliLD5fRpLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/XURs5xR3RKa-J4lyHyaBNw/note_3.0-zh-cn.png) 
 
 
 - 仅在debug模式下生效。
@@ -135,7 +135,7 @@
  
 可能影响：无影响。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/NGcdPNQXREyo_p2x8TmiMg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/uTUp3BIDSg-KPpSBH31QTA/note_3.0-zh-cn.png) 
 
 以下场景均不支持该字段，配置后也会生成中间态的js代码：
  
@@ -205,11 +205,11 @@
 - 按照以上方式开启开关Enable ohpm execution by hvigor。
 
 - 在工程级build-profile.json5的module字段下，添加工程中不存在的模块，如testModule。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/adkqCQbJTrOu4cPGMlK6lQ/zh-cn_image_0000002810591802.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/JoqHbjXDSKGaPOMcbYngNw/zh-cn_image_0000002792862904.png)
  
 
 - 调用excludeNodeByName方法，排除不存在的模块testModule。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/t91_65bdRNSP-tKE_eeB7g/zh-cn_image_0000002838591719.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/2gIK-AhpT_aNTB-OOJEAtw/zh-cn_image_0000002821742811.png)
  
 
 - 执行构建成功。
@@ -219,7 +219,7 @@
  
 调用[setDependenciesOpt()](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section18789410129)、[setOverrides()](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section469812496459)等方法动态修改oh-package.json5中的依赖信息后，执行sync或build等操作时，DevEco Studio会执行两次ohpm install操作，开启开关后，Hvigor仅执行一次ohpm install，可提升构建的效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/lG7PwuHxTOWMKkF067JMig/zh-cn_image_0000002838711731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/XoRYrI7-RYCub0gkhP-SWg/zh-cn_image_0000002821822815.png)
  
  
 []()[]()

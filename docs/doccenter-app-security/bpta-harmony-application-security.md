@@ -23,7 +23,7 @@
  
 不对外交互的应用组件应显式设置exported属性为false，防止遗漏和错误配置。这可避免内部接口被恶意应用利用，导致信息泄露、功能异常或应用拒绝服务等问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9Rm7KiqwRrGLceJqaHfpeA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/VKf2U042QBWjEWENhsFsMw/note_3.0-en-us.png) 
  
 当应用组件的exported属性设置为false时，使用DevEco Studio启动调试或运行应用/服务，或通过命令行拉起时，会出现安装HAP错误，提示“error: failed to start ability. error: ability visible false deny request”。系统安全权限不允许拉起exported属性设置为false的应用/服务。建议在调试阶段将exported属性设置为true，正式上架发布时再设置为false。
   
@@ -471,7 +471,7 @@ struct WebComponent {
               hilog.error(0x0000, 'privacy', `ErrorCode: ${error.code},  Message: ${error.message}`);
             })
           if (e) {
-            hilog.info(0x0000, 'privacy', 'url: ', e.url);
+            hilog.info(0x0000, 'privacy', 'url: %{public}s', e.url);
           }
         })
     }
@@ -533,7 +533,7 @@ struct WebComponent {
               hilog.error(0x0000, 'privacy', `ErrorCode: ${error.code},  Message: ${error.message}`);
             })
           if (e) {
-            hilog.info(0x0000, 'privacy', 'url: ', e.url);
+            hilog.info(0x0000, 'privacy', 'url: %{public}s', e.url);
           }
         })
     }
@@ -567,7 +567,7 @@ struct WebComponent {
               hilog.error(0x0000, 'privacy', `ErrorCode: ${error.code},  Message: ${error.message}`);
             })
           if (e) {
-            hilog.info(0x0000, 'privacy', 'url: ', e.url);
+            hilog.info(0x0000, 'privacy', 'url: %{public}s', e.url);
           }
         })
     }

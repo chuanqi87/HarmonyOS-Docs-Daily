@@ -47,7 +47,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/0XlcZLwgR1SxXJnehaV2eA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/DKYRi_NhQ8u1BtjQn1j9qg/note_3.0-en-us.png) 
  
 [uiObserver.on('navDestinationUpdate')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-observer#uiobserveronnavdestinationupdate)所属的[@ohos.arkui.observer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-observer)（无感监听）模块接口当前未废弃，可正常使用，但官方文档已推荐使用[UIObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uiobserver)进行组件监听，即先通过UIContext的getUIObserver()方法获取UIObserver实例，再调用其同名接口（例如this.getUIContext().getUIObserver().on('navDestinationUpdate', callback)）。本文示例基于uiObserver模块级接口实现，新开发场景推荐使用UIObserver。
   
@@ -152,7 +152,7 @@ public unregisterNavigationListener(): void {
 
 图1视频播放页面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/tA4tXB0AQ0iiT_a6j5ioag/zh-cn_image_0000002838585769.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/F5XGPogVTiCcn89LnisgfQ/en-us_image_0000003600081472.gif)
  
 注：录屏无法录制亮度变化，以真机为准。
  
@@ -291,7 +291,7 @@ public unregisterNavigationListener(): void {
 
 图2付款码页面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/2mqgDYtjT6ui8qzNQHA7hg/zh-cn_image_0000002838705785.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/lop41CW_QRmwpEGafVAt7w/en-us_image_0000003600141419.gif)
  
 注：录屏无法录制亮度变化，以真机为准。
  

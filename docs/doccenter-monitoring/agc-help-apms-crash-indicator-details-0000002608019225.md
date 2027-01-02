@@ -4,17 +4,17 @@
 # 指标详情
  
 
-终端用户使用鸿蒙应用的过程中，可能出现JS ERROR、CPP CRASH问题导致应用崩溃。这些崩溃问题会上报并呈现到崩溃指标页面。开发者可以在该页面查看崩溃次数、崩溃率等趋势、维度分布与Top崩溃问题。
+终端用户使用鸿蒙应用的过程中，可能出现JS ERROR、CPP CRASH等问题导致应用崩溃。这些崩溃问题会上报并呈现到崩溃指标页面。开发者可以在该页面查看崩溃次数、崩溃率等趋势、维度分布与Top崩溃问题。
  
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击“应用管理”。
 
-- 在左上角的应用列表中选择对应应用/元服务。
+- 在左上角的应用列表中选择对应HarmonyOS应用/元服务。
 
 - 左侧导航栏选择“质量和运维 > APMS >故障指标”，进入故障指标主界面
 
 - 选择“崩溃”页签，进入崩溃页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/2FkfqKoFR9awc1hZyiAZBw/zh-cn_image_0000002738445126.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/6kQRkTBSSnGkt2pgzxwbeA/zh-cn_image_0000002836311919.png)
  
 以下为崩溃指标图表对应的筛选条件说明： 
 
@@ -35,6 +35,12 @@
 系统版本
    | 
 应用运行的系统版本
+  
+ 
+ | 
+设备类型
+   | 
+设备类型，例如：phone
   
  
  | 
@@ -106,7 +112,7 @@ ROM版本
  
 
 - 点击右下角“展开”按钮可以展开全部的条件筛选区，点击“收起”按钮则将条件筛选区折叠为两行。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/l9BoOKGETiWCbjJK1497Hg/zh-cn_image_0000002738605174.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/k6TbLgrUQ3yvkEu8CalxLA/zh-cn_image_0000002836311917.png)
  
 
  
@@ -115,15 +121,15 @@ ROM版本
 
 崩溃趋势分析呈现崩溃数据随时间的变化情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/fj7Jz4V7RGCAWlkEIRPB7A/zh-cn_image_0000002748530063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/HMYKmtoDQw66tOw96mJOcQ/zh-cn_image_0000002808111906.png)
  
 
-- 点击左上角的“崩溃率”、“崩溃次数”、“崩溃设备数”按钮，可以切换崩溃数据的指标计算方式。
+- 点击左上角的“崩溃率”、“崩溃次数”、“崩溃设备数”、“设备总数”按钮，可以切换崩溃数据的指标计算方式。
 
 - 点击右上角的“↓”按钮，可以下载当前趋势图表的指标数据。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/sHnKxU_YQ3i_XyExJMLerg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/5s1brD90SdSIdopgCcQ79w/note_3.0-zh-cn.png) 
 
 指标统计方式：
 
@@ -133,6 +139,8 @@ ROM版本
 
 - 崩溃设备数：崩溃次数基于设备标识符（系统升级会重置）去重得到。
 
+- 设备总数：全部设备数量。
+
  
  
 
@@ -141,13 +149,13 @@ ROM版本
 []()[]()
 #### 版本对比
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/kwsYWzEtQ0K-6W1BBMijIQ/zh-cn_image_0000002748610141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/zOE-fmQrSCGKGOwuklLfLg/zh-cn_image_0000002836311913.png)
  
 
 - 趋势图表默认开启版本对比功能，使用该功能可以对比当前版本与对比版本间的崩溃趋势变化。鼠标悬停在趋势图上时，会展示当前位置的对应时间段的对比数据与优劣化百分比。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/ahqr-oRGQCy88hzEDkredA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Tobm0N3iS6WPGlEkL4nAow/note_3.0-zh-cn.png) 
 
 当前版本为筛选区指定的应用版本，若筛选区未选择，则为全部版本。
  
@@ -165,12 +173,20 @@ ROM版本
 
 崩溃维度分析呈现崩溃数据与应用版本等维度的集中分布关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/XP3dSVUASw2HdO_NDGy9nA/zh-cn_image_0000002748530059.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/6Y465c2VQlu4saiCjJEldQ/zh-cn_image_0000002808271928.png)
  
 
 - 维度分布图表默认展示崩溃的“发生次数”在“应用版本”、“系统版本”、“设备型号”三个维度上的Top5分布情况，展示对应维度值与占比。
 
 - 切换右上角下拉筛选可以更新维度分布的计算依据，支持“发生次数”与“影响设备数”。
+
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/f6YQXsfFRnKjpQxEJEWxUA/note_3.0-zh-cn.png) 
+
+发生次数占比：当前应用版本/系统版本/设备型号的崩溃发生次数占总崩溃次数的占比。
+ 
+影响设备数占比：当前应用版本/系统版本/设备型号的设备数占总设备数的占比。
+ 
 
  
  
@@ -179,13 +195,13 @@ ROM版本
 
 崩溃Top问题呈现的是出现频率最高、最具代表性的故障问题集合。其展示了问题的特征ID、发生次数等基础信息，并且支持跳转查看问题分析报告。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/FDh8Da5DSx-gkhPMJjk17A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/ws4DfcUOScyCURkCif4ojg/note_3.0-zh-cn.png) 
 
 崩溃问题是将同类故障及其上报的日志文件进行聚合分析，从而形成统一的问题记录。但是，应用崩溃日志文件上报策略为半小时聚合上报一次。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/YNPePhv2Qvaxq7u4QSSAHw/zh-cn_image_0000002718930236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/G0z4sC_tRXeA6-EayMtnNg/zh-cn_image_0000002808111902.png)
  
 
 - 点击某一问题右侧操作栏的“查看”，可以跳转“故障分析”，查看当前问题的故障分析报告。
@@ -204,7 +220,7 @@ ROM版本
  | 
 问题特征ID
    | 
-算法汇聚的某一类问题特征标识符
+基于故障类型、错误类型、故障模块维度信息进行哈希生成特征ID，用于问题聚合。
   
  
  | 
@@ -232,7 +248,7 @@ ROM版本
   
  
  | 
-崩溃设备数(占比)
+影响设备数(占比)
    | 
 发生此类崩溃问题的设备数与在全量崩溃设备数中的占比
   

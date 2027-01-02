@@ -171,19 +171,19 @@ C: vulkan image (Total memory: 2097152000)
 - 
 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/y2F5gcNEQDmPdL1ZQmSwIw/zh-cn_image_0000002810391862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/VQMcR2vGSZCwPPf8I3MBDg/en-us_image_0000003600082300.png)
   
 
 - 
 结合ArkTS栈分析发现单击按钮“GPU-Leak-Vulkan-Sync”后，应用会申请一次GPU内存，且未进行释放：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/GttrkNq8T9SN673IwXjpyw/zh-cn_image_0000002838551795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Xgm9gsuoRqmmGAyeD2-sGg/en-us_image_0000003600142247.png)
   
 
 - 
 结合Native调用栈定位至LeakMemoryGPUVkAllocateMemorySync()，泄漏点为通过VulkanImageExample方式动态分配了大量GPU内存，但是没有主动释放导致的泄漏问题：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/dM5cfzLDT9eJxMhJ6fio4Q/zh-cn_image_0000002838671809.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8LjRsKzMTLWRyUUlphK-aQ/en-us_image_0000003600201789.png)
   
 
   
@@ -195,7 +195,7 @@ C: vulkan image (Total memory: 2097152000)
 - 
 开发者在调试过程中，如果遇到应用闪退问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，发现上一次闪退原因为“ResourceLeak:Gpu Leak”如下图④处所示，说明应用在调试过程中发生了GPU内存泄漏故障。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/slA6XKa6QIiCAQWO87h3kg/zh-cn_image_0000002810391866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8BumP1kvQjWvqlDHwN9tUA/en-us_image_0000003600082301.png)
   
 
  
@@ -207,7 +207,7 @@ C: vulkan image (Total memory: 2097152000)
 - 
 抓取GPU内存申请趋势之前需要先增加筛选Graphic Memory泳道，然后启动录制：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ssmiOK1RT6e1zZzzQTyqtQ/zh-cn_image_0000002810391868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/RhnWOL97S1Cn9IdTrPSVlQ/en-us_image_0000003600142248.png)
   
 
 - 
@@ -217,25 +217,25 @@ C: vulkan image (Total memory: 2097152000)
 - 
 录制完成后，选中Graphic Memory中的Vulkan泳道：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/scYA9DI2RnuSFq4MC7SgvA/zh-cn_image_0000002838551793.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/fchid7AgTraTeVmKjQD0fg/en-us_image_0000003600201790.png)
   
 
 - 
 单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/U3fxa7avRpaoxHQM-4Pm-g/zh-cn_image_0000002810391870.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/NQC5qolaRHqBviDAtAkueQ/en-us_image_0000003600082302.png)
   
 
 - 
 结合ArkTS栈分析发现单击按钮“GPU-Leak-Vulkan-Sync”后，应用会申请一次GPU内存，且未进行释放：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/BYaUNIvkQHaTXRcSixeHdg/zh-cn_image_0000002838551795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ycuwrs2aQuaKJJC--GPIJw/en-us_image_0000003600142247.png)
   
 
 - 
 结合Native调用栈定位至LeakMemoryGPUVkAllocateMemorySync()，泄漏点为通过VulkanImageExample方式动态分配了大量GPU内存，但是没有主动释放导致的泄漏问题：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/15JYbHsHSLi-AhBiml27FQ/zh-cn_image_0000002838671809.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/nA_aVeKyRZexjCqYo5HFxw/en-us_image_0000003600201789.png)
   
 
  

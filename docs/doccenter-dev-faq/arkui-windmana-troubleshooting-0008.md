@@ -51,13 +51,13 @@
 []()[]()
 #### [h2]分析结论
 
-未适配分屏模式：未监听windowStatusChange事件且未监听windowSizeChange事件，并且动态调整布局和设置[小窗口布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-purax-guide#section79201599366)。
+未适配分屏模式：未监听windowStatusChange事件且未监听windowSizeChange事件，并且动态调整布局和设置[小窗口布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#纵向断点的使用案例)。
  
  
 []()[]()
 #### [h2]修改建议
 
-参考[应用布局适配智慧多窗的方案](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-layout-adapt#section185481329133318)、[小窗口布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-purax-guide#section79201599366)实现页面分屏适配。
+参考[应用布局适配智慧多窗的方案](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-layout-adapt#应用布局适配智慧多窗的方案)、[小窗口布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#纵向断点的使用案例)实现页面分屏适配。
  
  
 []()[]()
@@ -85,7 +85,7 @@
 []()[]()
 #### [h2]修改建议
 
-参考[应用分屏后内容显示不全，无法通过上下滑动展示未显示的内容](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode#section1611382919595)增加Scroll组件。
+参考[应用分屏后内容显示不全，无法通过上下滑动展示未显示的内容](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode#界面被截断无法上下滑动应用分屏后内容显示不全无法通过上下滑动展示未显示的内容)增加Scroll组件。
  
  
 []()[]()
@@ -218,7 +218,7 @@ struct Index {
 []()[]()
 #### [h2]修改建议
 
-在module.json5文件中abilities标签里preferMultiWindowOrientation配置项配置支持横向悬浮窗的设置。（默认为竖向悬浮窗）可参考[官方示例](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode#section16977171113215)。
+在module.json5文件中abilities标签里preferMultiWindowOrientation配置项配置支持横向悬浮窗的设置。（默认为竖向悬浮窗）可参考[官方示例](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode#视频或游戏类应用在横屏模式下开启悬浮窗若应用未适配横屏悬浮窗可能会导致内容显示不全影响用户体验)。
  
  
 []()[]()

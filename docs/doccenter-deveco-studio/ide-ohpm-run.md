@@ -178,7 +178,7 @@ ohpm run testSuc
  
 执行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/TY2DDB_4QqiXqUFCrvthFg/zh-cn_image_0000002810591022.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/SRM27ltnTYq8F5PtFtOD7Q/zh-cn_image_0000002821823663.png)
  
  
 []()[]()
@@ -192,7 +192,7 @@ ohpm run testFail
  
 执行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/IRFVLmkQROi8byyP3uMKMQ/zh-cn_image_0000002838590935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/krZC2QJmTN6VzTeXfTa3jA/zh-cn_image_0000002793023714.png)
  
  
 []()[]()
@@ -206,4 +206,4 @@ ohpm run testLogic
  
 执行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fLqLcdncT463Z9UhlT3NBg/zh-cn_image_0000002810431024.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/pyqkeK30TZy_TRTsNsvyQA/zh-cn_image_0000002821823665.png)
